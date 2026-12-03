@@ -1,0 +1,84 @@
+---
+name: draft-playtest-critic
+description: Playtest the Dodger Drafts bucket drafter with agents that draft real seeds from card text alone and then audit what the engine believed, producing structured findings about wrong tags, wrong scores, bad bundles and offer logic. Use when Alex asks to playtest, critique, audit or stress-test the drafter or its offers, wants to know how drafts feel after a change, or as the playtest step of an improvement cycle.
+---
+
+# Playtest critic
+
+The simulator's bots judge bundles with the engine's own scores and tags, so they cannot notice when those are wrong. A critic drafts the way a person does, from the cards' rules text, and only afterwards looks at what the engine believed. The disagreements are the findings.
+
+## Setup
+
+Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/improvement-process.md` (principles Alex has stated) and sections 6 and 10 of `docs/scoring-guide.md` (anchor cards for the 1-10 scale). The format: 12 picks, each a choice of three bundles of three cards, for a 36-card pool; the deck is about 23 nonland cards, usually two colors, plus basics to 40.
+
+## Running a playtest (lead)
+
+1. Pick a run name (`cycle-007`, or `adhoc-<date>`) and seeds: default 12 drafts, random six-digit seeds. Add any seed Alex flagged recently, since he has already told us something is off there.
+2. Spawn one critic agent per two seeds, in the background, on Opus. Give each a different drafter persona so the offers get exercised from several sides:
+   - **power**: takes the strongest cards, colors later;
+   - **loyal**: commits to two colors by pick 3 and stays;
+   - **build-around**: chases synergy and will take a risky payoff early;
+   - **newcomer**: picks what looks fun and readable, underrates subtle cards;
+   - **greedy**: splashes and stretches to three colors.
+   Prompt: `You are critic C03 (persona: loyal) for run cycle-007, seeds 418222 and 90731. In /path/to/dodger-drafts read skills/draft-playtest-critic/SKILL.md and follow "Being a critic" exactly. Write only data/playtests/cycle-007/C03.findings.jsonl and your playtest state files.`
+3. When all are done: `python3 tools/triage.py <run>`. It validates every finding, groups them by card, and writes `data/playtests/<run>/triage.md`. Fix or drop any rejected lines it lists.
+4. Commit the run folder. Report: drafts played, complaints per draft, the findings two or more critics agree on, the offer-logic themes, and what the critics praised. If this is part of an improvement cycle, the cycle skill takes it from here.
+
+## Being a critic
+
+### Blind phase: draft first, with no engine information
+
+```
+node tools/playtest.mjs start SEED --run RUN          # prints pick 1: three bundles, rules text only
+node tools/playtest.mjs pick SEED B --run RUN --why "one line"
+```
+
+For each pick, before choosing, jot down (in your own scratch notes) what a person at the table would think:
+- Is each bundle a coherent thing to take, or three unrelated cards?
+- Does a card obviously need other cards to be worth playing, and are those cards in the bundle or already in your pool?
+- Is there a real choice, or is one bundle plainly best or all three plainly wrong for this pool?
+- From pick 7 on: do the bundles serve the deck you are building, with at most a splash or one flexible card, or are they pulling you into new colors?
+- What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?
+
+Then pick as your persona would. Don't peek: `reveal` before the draft is done spoils the blind judgment that makes this worth doing.
+
+### Reveal phase: compare with the engine
+
+```
+node tools/playtest.mjs reveal SEED --run RUN
+```
+
+This shows every offer with the bundle kinds, each card's scores (`unsupported→supported`), its is-tags, roles and needs, how well your pool supported it, which bundle the engine's own drafters would take, and the deck the engine would build from your pool. Go through it against your blind notes and look for:
+
+- **tag**: a need or is-tag that the card's text doesn't justify, or one that is missing. Computed tags come from text rules, so a wrong one usually means a rule misfired: report those as **rule**, with the card as the example.
+- **score**: a card whose score is off by 2 or more against the anchor cards or against clearly comparable cards you saw. Especially: a build-around with equal scores (the gap is missing), or a gap resting on the wrong need.
+- **offer**: a bundle or a whole pick that the engine got wrong even though the card data is right: a synergy card without its support, a late pivot, a non-choice, three bundles too alike, a deck need that never got offered.
+- **cull**: a card nobody should ever be offered in this format.
+- **vocab**: a need you had to describe in words because no tag says it.
+- **praise**: something that worked well. Fixes should not break what already works, so this matters as much as the complaints.
+
+### Known blind spots (yours and the annotators')
+
+The agents that scored these cards share your instincts, so agreement with the engine is weak evidence. Alex's spot-check found that agents:
+- **compress synergy**: he gave a supported-score gap on two thirds of cards, agents on a fifth. Devotion, tribal, "matters" cards and expensive build-arounds almost always deserve a gap;
+- **underrate** mana creatures and premium cantrips (he scores Llanowar Elves, Ponder at 6);
+- **overrate** on-curve vanilla bodies (a 3-mana 3/3 with no text is a 3).
+
+Don't report a one-point difference of opinion; it is noise. Don't report something because the engine and you differ if you can't say what in the card text makes you right.
+
+### Write findings
+
+One JSON object per line in `data/playtests/RUN/<your id>.findings.jsonl`:
+
+```
+{"critic":"C03","seed":418222,"pick":5,"type":"tag","cards":["Trinket Mage"],"claim":"Tagged needs artifacts, but it only fetches an artifact with mana value 1 or less; my pool's four artifacts cost 3+ and it was offered as supported.","fix":"needs=has:artifact+mv<=1","confidence":"high"}
+{"critic":"C03","seed":418222,"pick":9,"type":"offer","cards":[],"claim":"All three bundles were mono-red aggressive creatures while my WG pool had no two-drops and no removal; nothing addressed either gap.","confidence":"medium"}
+```
+
+- `type`: tag, score, offer, cull, vocab, rule or praise.
+- `cards`: exact names as printed by the tool (triage rejects anything else). Empty for offer-level findings.
+- `claim`: one or two sentences that someone can verify from the card text or the pick. Quote the text that proves it.
+- `fix` (card-level findings only): ops in the `data/fixes` format, e.g. `ps=6 needs=tribe-goblin`, `needs-=graveyard`, `is+=wincon`. Never propose hand-adding a computed tag.
+- `confidence`: high only when the card text settles it.
+
+Aim for the dozen findings per draft you would defend, not every thought you had. Finish with a three-line reply: drafts done, number of findings by type, and the single most important one.

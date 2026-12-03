@@ -87,3 +87,17 @@ Later files override earlier ones for the same index. See `docs/scoring-guide.md
 ## Data and images
 
 Card data and images come from [Scryfall](https://scryfall.com). Per Scryfall's guidelines, card images are shown uncropped and unaltered, and data is cached rather than fetched per visitor. Magic: The Gathering is © Wizards of the Coast; this is unofficial fan content.
+
+## Improving it
+
+`docs/improvement-process.md` describes the loop that refines card data and offer logic: Alex's examples (`data/examples/`) and site flags (GitHub issues titled `[flag]`), blind agent playtests (`tools/playtest.mjs`), triage, cycle fixes (`data/fixes/`), checks and a report per cycle (`docs/cycles/`). The three skills that run it are in `skills/`: `draft-teach-by-example`, `draft-playtest-critic`, `draft-improvement-cycle`.
+
+| Tool | What it does |
+| --- | --- |
+| `tools/check_examples.mjs` | Do Alex's examples hold, and how much would the pipeline have produced without them? |
+| `tools/playtest.mjs` | Draft a seed from card text alone (`start`, `pick`), then `reveal` the engine's view; `log` decodes a draft log from a site flag. |
+| `tools/feedback.py` | Pull site flags from GitHub issues. |
+| `tools/triage.py RUN` | Merge critic findings and flags into one worklist. |
+| `tools/rescore_sheet.py` | Comparison sheet for re-scoring cards against reference cards. |
+| `tools/apply_rules.py` | Data rules, cycle fixes and examples, applied on every rebuild. |
+| `engine/sim.mjs` | Simulated drafts; prints the guardrails every change must stay inside. |

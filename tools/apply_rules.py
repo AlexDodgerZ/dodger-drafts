@@ -69,7 +69,8 @@ for ex in examples.parse():
     if "ps" in ex: c["ps"] = ex["ps"]
     if not c["needs"] and c["ps"] > c["pu"]: c["ps"] = c["pu"]
     c["ps"] = max(c["ps"], c["pu"])
-    c["reviewed"] = "example:" + ex["file"]
+    c["example"] = ex["file"]                      # tags are Alex's
+    if "pu" in ex or "ps" in ex: c["reviewed"] = "example:" + ex["file"]   # scores are Alex's too
     applied += 1
 print(f"{applied} examples applied")
 json.dump(cards, open(dst, "w"), ensure_ascii=False, separators=(",", ":"))
