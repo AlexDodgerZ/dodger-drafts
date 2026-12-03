@@ -1,9 +1,24 @@
-// Build the static site: copy the engine and a slim card list into site/.
+// Build the static site into site/: the engine, a compact card list, and rules text loaded only as a fallback.
 // Usage: node tools/build_site.mjs [cards.json]
 import fs from "node:fs";
+import { prepareCards } from "../engine/engine.js";
 const src = process.argv[2] || "data/cards.json";
-const cards = JSON.parse(fs.readFileSync(src, "utf8"));
-const slim = cards.map(({ set, ...c }) => c);
+const cards = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
+// Short ids: the first 10 characters of the Scryfall oracle id, lengthened if two collide.
+let len = 10;
+while (new Set(cards.map((c) => c.id.slice(0, len))).size < cards.length) len += 2;
+const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny"];
+const slim = cards.map((c) => {
+  const o = { id: c.id.slice(0, len) };
+  for (const k of keep) if (c[k] !== undefined && c[k] !== null && !(Array.isArray(c[k]) && c[k].length === 0) && c[k] !== false) o[k] = c[k];
+  for (const k of ["subtypes", "roles", "enables", "requires", "colors"]) o[k] ??= [];
+  o.land ??= false; o.creature ??= false;
+  if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
+  return o;
+});
+const text = Object.fromEntries(cards.map((c) => [c.id.slice(0, len), c.text || ""]));
 fs.copyFileSync("engine/engine.js", "site/engine.js");
 fs.writeFileSync("site/cards.json", "[\n" + slim.map((c) => JSON.stringify(c)).join(",\n") + "\n]\n");
-console.log(`site/ built: ${slim.length} cards, ${slim.filter((c) => c.image).length} with images`);
+fs.writeFileSync("site/cards-text.json", JSON.stringify(text));
+const kb = (f) => (fs.statSync(f).size / 1024).toFixed(0) + " KB";
+console.log(`site/ built: ${slim.length} cards; cards.json ${kb("site/cards.json")}, cards-text.json ${kb("site/cards-text.json")}`);

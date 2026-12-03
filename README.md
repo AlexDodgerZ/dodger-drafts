@@ -19,6 +19,7 @@ An offer engine builds each pick from annotated card data. AI does its work offl
 | `docs/scoring-guide.md` | How to give a card its two power scores. Annotators (people and agents) follow it. |
 | `data/test-pool/` | The 500-card test pool: raw picks, seeded tags, the hand-review annotation files, and its card database. |
 | `data/pool-3k/` | The all-eras pool (2,293 cards from 1993-2024 + 120 multicolor lands): seeded cards, agent annotation files, calibration set and key, consistency report. |
+| `data/overrides/` | Human score overrides (`Card name | pu ps | needs`), applied after every merge so annotation passes never overwrite them. |
 | `data/sims/` | Saved simulation results. |
 | `tools/` | Data pipeline (Python 3, no dependencies beyond the standard library). |
 | `.github/workflows/pages.yml` | Builds `site/` and deploys it to GitHub Pages on every push to `main`. |
@@ -52,6 +53,10 @@ python3 add_facts.py /tmp/lands.json ../data/cards.json              # mana prod
 ```
 
 `scryfall_bulk.py` downloads Scryfall bulk files (cached daily in `~/.cache/scryfall`). Scryfall serves bulk data as gzipped JSON Lines via `jsonl_download_uri`.
+
+## Engine performance
+
+The engine precomputes, once per card list, weighted indexes per color pair, color, theme and subtype (`buildIndex`). Each offer draws a ~450-card shortlist per color pair in O(log n) per card and corrects each card's weight for its chance of being drawn, so offers behave the same as sampling the full pool. Benchmark (`/tmp/bench.mjs`-style, 10 drafts): about 18 ms per offer at 3,000 cards and 31 ms at 30,000. The site ships a compact `cards.json` (computed tags precomputed, no rules text) and loads `cards-text.json` only if card images fail. `cullAtOrBelow` in the engine config removes useless cards from offers (off by default).
 
 ## Annotation format
 

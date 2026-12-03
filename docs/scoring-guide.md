@@ -140,3 +140,26 @@ Eight annotators hit the same judgment calls repeatedly; these are now the rule.
 - **Mono-color cards whose abilities need another color:** score the castable part as `pu` and use `r:multicolor` for the rest.
 - **A needs tag with equal scores is fine.** It marks a light preference and helps the engine bridge themes.
 - **Needs with no tag yet** (party, venture, heroic, madness/discard, devotion, poison, legendary): propose with `?:`, keep `ps = pu`, and say in the comment what `ps` would be. These will be scored when the tag is added.
+
+## 10. Lessons from Alex's spot-check (v1.2)
+
+Alex re-scored 27 cards. Annotators matched him within 1 point on about half, but the big gap was in **supported scores**: Alex gave a synergy gap on 18 of 27 cards (average +1.4), annotators on 5. Score with these in mind:
+
+- **Gaps are common.** Expensive cards are better with ramp; cost-cheating and madness cards with discard outlets; devotion cards with permanents of their color; legend payoffs with legends; tribal cards with their tribe; steal effects with sacrifice outlets. If a deck can be built to make the card better, give it a gap and a needs tag.
+- **Use the full range for build-arounds.** A card that is weak alone but excellent with support can go from 1–3 to 7–8 (Gray Merchant 3 → 8, Emrakul, the World Anew 2 → 8, Reverent Hunter 2 → 6).
+- **Mana creatures and premium cantrips are strong.** One-mana mana creatures (Elvish Mystic, Fyndhorn Elves) are 6. The best cheap card-selection spells (Ponder, Serum Visions) are 6.
+- **Vanilla bodies are worth less than they look.** An on-curve vanilla creature (Centaur Courser, a 3-mana 3/3) is 3. Old bodies with a weak ability (Ancient Hydra) are 3.
+- **Useless cards are 1.** Orcish Farmer-level cards are 1/1 and are candidates for removal from the pool.
+
+New needs tags for these: `devotion-W/U/B/R/G`, `legendary`, `discard`, `ramp`. New anchors:
+
+| Card | Scores | Need |
+| --- | --- | --- |
+| Elvish Mystic, Fyndhorn Elves | 6 / 6 | — |
+| Ponder, Serum Visions | 6 / 6 | — |
+| Centaur Courser | 3 / 3 | — |
+| Gray Merchant of Asphodel | 3 → 8 | devotion-B |
+| Emrakul, the World Anew | 2 → 8 | discard |
+| Karn's Temporal Sundering | 1 → 5 | legendary |
+| Sundering Titan | 4 → 5 | ramp |
+| Orcish Farmer | 1 / 1 | — (cull candidate) |

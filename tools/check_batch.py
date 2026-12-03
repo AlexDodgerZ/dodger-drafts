@@ -26,9 +26,9 @@ for n, raw in enumerate(open(ann_path), 1):
         m = re.match(r"^(\+|-|e:|-e:|p:|-p:|r:|\?:)(.+)$", o)
         if not m: problems.append(f"{i}: unknown op '{o}'"); continue
         kind, t = m.groups()
-        if kind in ("+", "-") and kind == "+" and t not in ROLES: problems.append(f"{i}: role '{t}' not in tag list (use ?:{t} to propose)")
+        if kind in ("+", "-") and t not in ROLES: problems.append(f"{i}: role '{t}' not in tag list (use ?:{t} to propose)")
         if kind == "e:" and t not in IS: problems.append(f"{i}: is-tag '{t}' not in tag list (use ?:{t} to propose)")
-        if kind in ("r:", "p:") and not (t in NEEDS or t.startswith("tribe-")): problems.append(f"{i}: need '{t}' not in tag list (use ?:{t} to propose)")
+        if kind in ("r:", "p:") and not (t in NEEDS or t.startswith("tribe-") or t.startswith("devotion-")): problems.append(f"{i}: need '{t}' not in tag list (use ?:{t} to propose)")
         if kind in ("r:", "p:"): needs.add(t)
         if kind == "-p:": needs.discard(t)
     if ps > pu and not needs and "x" not in p[3:]: problems.append(f"{i}: supported > unsupported needs an r: tag")

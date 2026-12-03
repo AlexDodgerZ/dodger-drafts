@@ -94,7 +94,16 @@ import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepare
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-let CARDS = [], st = null, deck = null, inDeck = new Set();
+let CARDS = [], st = null, deck = null, inDeck = new Set(), TEXT = null, textLoading = false;
+const imgUrl = (c) => c.img ? "https://cards.scryfall.io/normal/" + c.img : (c.image || "");
+const cardText = (c) => (TEXT ? TEXT[c.id] : c.text) || "";
+// Rules text is only needed when card images can't load; fetch it then and redraw.
+function needText() {
+  if (TEXT || textLoading) return;
+  textLoading = true;
+  fetch("./cards-text.json").then((r) => r.json()).then((t) => { TEXT = t; rerender(); }).catch(() => {});
+}
+function rerender() { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); }
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 function frame(c) { return c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]; }
@@ -108,15 +117,18 @@ function card(c, extra = "") {
   const url = "https://scryfall.com/search?q=" + encodeURIComponent('!"' + c.name.split(" // ")[0] + '"');
   const tag = extra ? "div" : "a";
   const href = extra ? "" : `href="${url}" target="_blank" rel="noopener"`;
-  const img = c.image ? `<img class="art" src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy">` : "";
-  return `<${tag} class="card ${c.image ? "hasimg" : ""} ${extra}" ${href} data-id="${esc(c.id)}" style="--f:var(--${frame(c)})">${img}
+  const src = imgUrl(c);
+  const img = src ? `<img class="art" src="${esc(src)}" alt="${esc(c.name)}" loading="lazy">` : "";
+  return `<${tag} class="card ${src ? "hasimg" : ""} ${extra}" ${href} data-id="${esc(c.id)}" style="--f:var(--${frame(c)})">${img}
     ${showSc ? `<span class="badge">${scTxt}</span>` : ""}
     <div class="txt"><header><span class="name">${esc(c.name)}</span><span class="cost">${pips((c.cost || "").split(" // ")[0])}</span></header>
-    <div class="type">${esc(c.type)}</div><div class="text">${esc(c.text)}</div>
+    <div class="type">${esc(c.type)}</div><div class="text">${esc(cardText(c))}</div>
     <footer>${showSc ? `<span class="sc">${scTxt}</span>` : "<span></span>"}<span>${pt}</span></footer></div></${tag}>`;
 }
 // Card images load on hosts that allow them (GitHub Pages); elsewhere fall back to the text frame.
-document.addEventListener("error", (e) => { if (e.target.classList && e.target.classList.contains("art")) e.target.closest(".card").classList.add("noimg"); }, true);
+document.addEventListener("error", (e) => {
+  if (e.target.classList && e.target.classList.contains("art")) { e.target.closest(".card").classList.add("noimg"); needText(); }
+}, true);
 
 function renderPool() {
   const pool = st ? st.pool : [];
@@ -195,7 +207,7 @@ $("main").addEventListener("click", (e) => {
 });
 $("go").onclick = () => { const v = parseInt($("seed").value, 10); start(Number.isFinite(v) && v !== (st && st.seed) ? v : Math.floor(Math.random() * 1e6)); };
 $("seed").addEventListener("keydown", (e) => { if (e.key === "Enter") { const v = parseInt($("seed").value, 10); if (Number.isFinite(v)) start(v); } });
-$("scores").onchange = () => { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); };
+$("scores").onchange = rerender;
 
 fetch("./cards.json").then((r) => r.json()).then((data) => {
   CARDS = prepareCards(data);

@@ -15,6 +15,20 @@ ids = set(); out = []
 for c in test + new + lands:
     if c["id"] in ids: continue
     ids.add(c["id"]); out.append(c)
+# Human overrides (data/overrides/*.txt) win over annotator scores.
+import glob
+by = {c["name"]: c for c in out}
+applied = 0
+for f in sorted(glob.glob("../data/overrides/*.txt")):
+    for raw in open(f):
+        line = raw.split("#")[0].strip()
+        if not line: continue
+        name, scores, needs = [x.strip() for x in line.split("|")]
+        if name not in by: print("OVERRIDE: no card named", name); continue
+        pu, ps = map(int, scores.split())
+        c = by[name]; c["pu"], c["ps"], c["needs"] = pu, ps, needs.split()
+        c["reviewed"] = f.split("/")[-1]; applied += 1
+print(applied, "human overrides applied")
 json.dump(out, open("/tmp/pool3k_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(test), "test-pool +", len(new), "new +", len(lands), "lands =", len(out), "cards")
 PY

@@ -17,6 +17,8 @@ export const DEFAULT_CONFIG = {
   qualityWeight: { 1: 0.12, 2: 0.45, 3: 0.8, 4: 1 },
   valueExp: 1.5,            // power is non-linear: one 9 > two 5s
   candidatesPerSlot: 10,
+  shortlistSize: 450,
+  cullAtOrBelow: 0,         // never offer cards whose supported score is at or below this (0 = off)       // cards drawn per color pair per offer (keeps offers fast on a 30k-card pool)
   maxAttemptsPerSlot: 40,
   balanceTolerance: 0.12,
   // An off-plan card's worth to the player: players stay flexible early and commit later.
@@ -46,7 +48,7 @@ const EVASION_KEYWORDS = new Set(["Flying", "Menace", "Shadow", "Fear", "Intimid
 // (see data/tags-v1.json "computed"). Call once after loading cards.json.
 export function prepareCards(raw) {
   return raw.map((c) => {
-    if (c.enables) return c; // already prepared
+    if (c.enables) return c.payoffs ? c : { ...c, payoffs: c.requires }; // already prepared (site build)
     const ty = c.type || "";
     const text = c.text || "";
     const is = new Set(c.is || []);
@@ -63,11 +65,14 @@ export function prepareCards(raw) {
     if ((c.keywords || []).some((k) => EVASION_KEYWORDS.has(k))) roles.add("evasion");
     if (c.land && (c.produced || []).filter((m) => "WUBRG".includes(m)).length >= 2) roles.add("fixing");
     if (roles.has("ramp") || /search your library for [^.]*land/i.test(text)) is.add("landfall");
+    // Discard outlets (for madness and similar): your own discards and cycling, not making an opponent discard.
+    if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || (c.keywords || []).includes("Cycling")) is.add("discard");
     const needs = c.needs || [];
-    return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs };
+    const fixAny = /any color|any one color|basic land/i.test(text);
+    return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs, fixAny };
   });
 }
-const GENERIC = new Set(["tribe-any", "creatures", "etb", "lands", "big-creatures", "card-draw", "burn", "multicolor"]);
+const GENERIC = new Set(["tribe-any", "creatures", "etb", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
 
 export function rng(seed) {
@@ -112,14 +117,14 @@ export function splashColor(c, plan) {
 function fixesFor(c, color) {
   if (!c.roles.includes("fixing")) return false;
   if (c.land) return c.colors.includes(color);
-  return /any color|any one color|basic land/i.test(c.text);
+  return c.fixAny ?? /any color|any one color|basic land/i.test(c.text || "");
 }
 
 // ---------- pool profile ----------
 
 export function profile(cards) {
   const p = { n: cards.length, color: { W: 0, U: 0, B: 0, R: 0, G: 0 }, enablers: {}, payoffs: {}, tribe: {}, demand: {},
-    creatures: 0, big: 0, cheap: 0, removal: 0, fixing: 0, draw: 0, burn: 0, top: [], active: [],
+    creatures: 0, big: 0, cheap: 0, removal: 0, fixing: 0, draw: 0, burn: 0, ramp: 0, legendary: 0, permColor: { W: 0, U: 0, B: 0, R: 0, G: 0 }, top: [], active: [],
     curve: [0, 0, 0, 0, 0, 0, 0], planCreatures: 0, planRares: 0, themes: new Set(), cards };
   for (const c of cards) {
     for (const col of c.colors) p.color[col] += c.land ? 0.5 : c.pu;
@@ -131,6 +136,9 @@ export function profile(cards) {
     if (c.roles.includes("fixing")) p.fixing++;
     if (c.roles.includes("card-advantage")) p.draw++;
     if (c.roles.includes("burn")) p.burn++;
+    if (c.roles.includes("ramp")) p.ramp++;
+    if (/Legendary/.test(c.type)) p.legendary++;
+    if (isPermanent(c)) for (const col of c.colors) p.permColor[col]++;
   }
   const ranked = COLORS.slice().sort((a, b) => p.color[b] - p.color[a]);
   p.top = ranked.filter((c) => p.color[c] > 0).slice(0, 2);
@@ -154,12 +162,16 @@ export function profile(cards) {
   return p;
 }
 
+function isPermanent(c) { return !c.land && !/Instant|Sorcery/.test(c.type.split(" // ")[0]); }
+
 function threshold(t, cfg = DEFAULT_CONFIG) {
   if (t.startsWith("tribe-")) return 4;
+  if (t.startsWith("devotion-")) return 7;
   return cfg.supportThreshold[t] ?? cfg.supportThreshold.default;
 }
 
 function supportFor(t, p) {
+  if (t.startsWith("devotion-")) return p.permColor[t.slice(9)] || 0;
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return Math.max(0, ...Object.values(p.tribe));
     return Math.max(0, ...t.slice(6).split("|").map((k) => p.tribe[k] || 0));
@@ -172,12 +184,15 @@ function supportFor(t, p) {
     case "burn": return p.burn;
     case "lands": return 99;
     case "landfall": return 2 + (p.enablers.landfall || 0); // every deck makes land drops
+    case "ramp": return p.ramp;
+    case "legendary": return p.legendary;
     default: return p.enablers[t] || 0;
   }
 }
 
 // Does card c help satisfy requirement t?
 export function contributes(c, t) {
+  if (t.startsWith("devotion-")) return isPermanent(c) && c.colors.includes(t.slice(9));
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return c.creature;
     const want = t.slice(6).split("|");
@@ -190,6 +205,8 @@ export function contributes(c, t) {
     case "card-draw": return c.roles.includes("card-advantage");
     case "burn": return c.roles.includes("burn");
     case "lands": return true;
+    case "ramp": return c.roles.includes("ramp");
+    case "legendary": return /Legendary/.test(c.type);
     default: return c.enables.includes(t);
   }
 }
@@ -260,13 +277,81 @@ function needWeight(c, p, pick, cfg) {
   return (1 + b) * m;
 }
 
-function weight(state, c, p) {
-  const cfg = state.cfg;
+// Weight that doesn't depend on the player's pool: rarity, color breadth, rough quality, outliers.
+function staticWeight(c, cfg) {
   let w = (cfg.rarityWeight[c.rarity] ?? 1) * (c.land ? cfg.landWeight : (cfg.colorBreadthWeight[Math.min(3, c.colors.length)] ?? 1));
-  if (!c.land) w *= cfg.qualityWeight[clamp(Math.round(effValue(c, p)), 1, 4)];
+  if (!c.land) w *= cfg.qualityWeight[clamp(Math.round((c.pu + c.ps) / 2), 1, 4)];
   if (c.pu >= cfg.outlierPu) w *= cfg.outlierWeight;
-  if (state.recent.has(c.id)) w *= cfg.recentWeight;
-  return w * needWeight(c, p, state.pick, cfg);
+  return w;
+}
+
+// Weight that depends on the pool: needs, curve, and quality given current support.
+function dynamicWeight(c, p, pick, cfg) {
+  let w = needWeight(c, p, pick, cfg);
+  if (!c.land) w *= cfg.qualityWeight[clamp(Math.round(effValue(c, p)), 1, 4)] / cfg.qualityWeight[clamp(Math.round((c.pu + c.ps) / 2), 1, 4)];
+  return w;
+}
+
+// ---------- indexes (built once per card list and config) ----------
+
+const INDEXES = new WeakMap();
+function weightedEntry(list, cfg) {
+  const cum = new Float64Array(list.length);
+  let t = 0;
+  list.forEach((c, i) => { t += staticWeight(c, cfg); cum[i] = t; });
+  return { list, cum, total: t, mean: list.length ? t / list.length : 0 };
+}
+
+export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
+  let cards = allCards;
+  const sig = JSON.stringify([cfg.rarityWeight, cfg.landWeight, cfg.colorBreadthWeight, cfg.qualityWeight, cfg.outlierPu, cfg.outlierWeight, cfg.cullAtOrBelow]);
+  let byCfg = INDEXES.get(allCards);
+  if (!byCfg) { byCfg = new Map(); INDEXES.set(allCards, byCfg); }
+  let ix = byCfg.get(sig);
+  if (ix) return ix;
+  if (cfg.cullAtOrBelow > 0) cards = cards.filter((c) => c.land || c.ps > cfg.cullAtOrBelow);
+  ix = { pair: {}, mono: {}, strong: cards.filter((c) => !c.land && c.pu >= 5), fixers: cards.filter((c) => c.roles.includes("fixing")), theme: {}, sub: {} };
+  for (const pr of pairs) ix.pair[pr.join("")] = weightedEntry(cards.filter((c) => fits(c, pr)), cfg);
+  for (const k of COLORS) ix.mono[k] = weightedEntry(cards.filter((c) => !c.land && c.colors.length === 1 && c.colors[0] === k), cfg);
+  for (const c of cards) {
+    if (c.land) continue;
+    for (const t of new Set([...c.requires, ...c.enables])) (ix.theme[t] ||= []).push(c);
+    for (const s of c.subtypes) (ix.sub[s.toLowerCase()] ||= []).push(c);
+  }
+  byCfg.set(sig, ix);
+  return ix;
+}
+
+// Cards that feed or want a theme (for tribe needs, cards with any listed subtype).
+function themeCards(ix, t) {
+  const base = ix.theme[t] || [];
+  if (!t.startsWith("tribe-") || t === "tribe-any") return base;
+  return [...new Set([...base, ...t.slice(6).split("|").flatMap((k) => ix.sub[k] || [])])];
+}
+
+// Weighted draw of up to k unseen cards from an index entry: O(k log n).
+function draw(state, ent, k) {
+  const { r, cfg } = state;
+  const n = ent.list.length;
+  if (n <= k * 1.5) return ent.list.filter((c) => !state.seen.has(c.id));
+  const out = new Set();
+  let tries = 0;
+  for (; out.size < k && tries < k * 4; tries++) {
+    const x = r() * ent.total;
+    let lo = 0, hi = n - 1;
+    while (lo < hi) { const m = (lo + hi) >> 1; if (ent.cum[m] < x) lo = m + 1; else hi = m; }
+    const c = ent.list[lo];
+    if (state.seen.has(c.id) || (state.recent.has(c.id) && r() > cfg.recentWeight)) continue;
+    out.add(c);
+  }
+  // A drawn card's chance of being picked from the shortlist should equal its chance from the full list,
+  // so weight it by static weight / probability it made the shortlist (heavy cards are drawn more than once).
+  for (const c of out) {
+    const w = staticWeight(c, cfg);
+    const incl = 1 - Math.exp(-tries * w / ent.total);
+    state.sampled.set(c.id, w / Math.max(incl, 1e-9));
+  }
+  return [...out];
 }
 
 // ---------- bundle builders ----------
@@ -275,9 +360,20 @@ function buildBundle(state, kind, p) {
   const { r, cfg } = state;
   const pick = state.pick;
   const plan = p.top.length === 2 ? p.top : null;
-  const avail = state.avail;
+  const ix = state.ix;
   const wcache = state.wcache;
-  const nw = (c) => { let v = wcache.get(c.id); if (v === undefined) { v = weight(state, c, p); wcache.set(c.id, v); } return v; };
+  // Full weight = static part (for drawn cards, corrected for how likely they were to be drawn) x the pool-dependent part.
+  const nw = (c) => {
+    let v = wcache.get(c.id);
+    if (v === undefined) {
+      const s = state.sampled.has(c.id) ? state.sampled.get(c.id) : staticWeight(c, cfg) * (state.recent.has(c.id) ? cfg.recentWeight : 1);
+      v = s * dynamicWeight(c, p, pick, cfg);
+      wcache.set(c.id, v);
+    }
+    return v;
+  };
+  const cached = (key, make) => { let v = state.colorCache.get(key); if (!v) { v = make(); state.colorCache.set(key, v); } return v; };
+  const unseen = (list) => list.filter((c) => !state.seen.has(c.id));
   const chosen = [];
   // Favor cards that support synergy cards already in the bundle.
   const add = (list, wf) => {
@@ -287,7 +383,9 @@ function buildBundle(state, kind, p) {
     if (c) chosen.push(c);
     return c;
   };
-  const inColors = (cols) => { const k = cols.join(""); let v = state.colorCache.get(k); if (!v) { v = avail.filter((c) => fits(c, cols)); state.colorCache.set(k, v); } return v; };
+  const key = (cols) => COLORS.filter((x) => cols.includes(x)).join("");
+  const inColors = (cols) => cached(key(cols), () => draw(state, ix.pair[key(cols)], cfg.shortlistSize));
+  const splashOffs = () => cached("splash:" + key(plan), () => unseen(ix.strong).filter((c) => splashColor(c, plan)));
 
   let colors, style = kind, splash = null, theme = null;
   if (kind === "open") colors = weightedPick(r, pairs, () => 1);
@@ -301,10 +399,10 @@ function buildBundle(state, kind, p) {
 
   if (style === "splash") {
     // A strong single-pip card from a third color, a way to cast it, and a card in your colors.
-    const off = add(avail.filter((c) => c.pu >= 5 && splashColor(c, plan)), (c) => nw(c) * (c.pu - 3));
+    const off = add(splashOffs(), (c) => nw(c) * (c.pu - 3));
     if (off) {
       splash = splashColor(off, plan);
-      const fixer = add(avail.filter((c) => fixesFor(c, splash) && fits(c, [...plan, splash])), (c) => (c.land ? 3 : 1) * (1 + c.pu / 5));
+      const fixer = add(cached("fix:" + key(plan) + splash, () => unseen(ix.fixers).filter((c) => fixesFor(c, splash) && fits(c, [...plan, splash]))), (c) => (c.land ? 3 : 1) * (1 + c.pu / 5));
       if (!fixer) { chosen.length = 0; style = "flex"; }
     } else style = "flex";
     if (style === "splash") add(inColors(plan), nw);
@@ -312,7 +410,7 @@ function buildBundle(state, kind, p) {
   if (style === "flex") {
     // Two cards in your colors (leaning on your main color) plus one interesting card from outside them.
     const offCols = COLORS.filter((x) => !plan.includes(x));
-    const off = add(avail.filter((c) => !c.land && c.colors.length === 1 && offCols.includes(c.colors[0])),
+    const off = add(cached("flex:" + key(plan), () => offCols.flatMap((x) => draw(state, ix.mono[x], Math.ceil(cfg.shortlistSize / 3)))),
       (c) => nw(c) * Math.pow(c.pu / 4, 2) * (1 + (p.color[c.colors[0]] > 0 ? 0.5 : 0)));
     if (!off) return null;
     splash = off.colors[0];
@@ -321,7 +419,8 @@ function buildBundle(state, kind, p) {
   if (style === "spike") {
     const late = pick >= cfg.pivotUntil && plan;
     const anchorOk = (c) => c.pu >= 6 && (fits(c, colors) || (late && splashColor(c, plan)));
-    const anchor = add(avail.filter(anchorOk), (c) => nw(c) * (c.pu - 4));
+    const anchorPool = late ? [...inColors(colors), ...splashOffs()] : inColors(colors);
+    const anchor = add(anchorPool.filter(anchorOk), (c) => nw(c) * (c.pu - 4));
     if (!anchor) return null;
     const anchorCols = fits(anchor, colors) ? anchor.colors : [];
     for (let i = 0; i < 2; i++) {
@@ -330,8 +429,12 @@ function buildBundle(state, kind, p) {
     }
   } else if (style === "package") {
     const pool = inColors(colors);
-    const themes = {};
-    for (const c of pool) for (const t of c.requires) if (!GENERIC.has(t) || t.startsWith("tribe-") && t !== "tribe-any") themes[t] = (themes[t] || 0) + 1;
+    const base = cached("themecount:" + key(colors), () => {
+      const n = {};
+      for (const c of pool) for (const t of c.requires) if (!GENERIC.has(t)) n[t] = (n[t] || 0) + 1;
+      return n;
+    });
+    const themes = { ...base };
     for (const t of Object.keys(p.demand)) if (themes[t]) themes[t] += 3;
     for (const t of p.themes) if (themes[t]) themes[t] += 2;
     // Emergent themes: the pool has the enablers but no payoffs yet.
@@ -340,11 +443,19 @@ function buildBundle(state, kind, p) {
     if (!theme) return null;
     const isPayoff = (c) => c.requires.includes(theme) || c.payoffs.includes(theme);
     const isEnabler = (c) => contributes(c, theme);
+    // Shortlists can miss a niche theme's cards, so add up to 150 of that theme's cards in these colors.
+    const lists = cached("theme:" + theme + ":" + key(colors), () => {
+      let extra = unseen(themeCards(ix, theme)).filter((c) => fits(c, colors));
+      if (extra.length > 150) extra = shuffle(r, extra).slice(0, 150);
+      const ids = new Set(pool.map((c) => c.id));
+      const tpool = [...pool, ...extra.filter((c) => !ids.has(c.id))];
+      return { payoffs: tpool.filter(isPayoff), enablers: tpool.filter(isEnabler) };
+    });
     const nPay = p.demand[theme] ? 1 : (r() < 0.5 ? 1 : 2);
-    for (let i = 0; i < nPay; i++) add(pool.filter(isPayoff), nw);
+    for (let i = 0; i < nPay; i++) add(lists.payoffs, nw);
     // Cards that feed many themes would otherwise be picked by every theme's bundles.
     const spread = (c) => 1 / Math.sqrt(Math.max(1, c.enables.filter((t) => !BROAD_SOURCES.has(t) && !COMPUTED_TYPE_TAGS.has(t)).length));
-    while (chosen.length < 3 && add(pool.filter(isEnabler), (c) => nw(c) * spread(c)));
+    while (chosen.length < 3 && add(lists.enablers, (c) => nw(c) * spread(c)));
   } else if (style === "toolkit") {
     for (let i = 0; i < 3; i++) add(inColors(colors), (c) => nw(c) * nw(c) * (0.5 + c.pu / 10));
   }
@@ -384,8 +495,9 @@ export function nextOffer(state) {
   const template = shuffle(r, phase.templates[Math.floor(r() * phase.templates.length)]);
   const p = profile(state.pool);
   state.wcache = new Map();
-  state.avail = state.cards.filter((c) => !state.seen.has(c.id));
+  state.ix = buildIndex(state.cards, cfg);
   state.colorCache = new Map();
+  state.sampled = new Map();
   const fallback = { open: "open", pivot: "open", spike: "plan", plan: "toolkit", toolkit: "plan", flex: "plan", splash: "flex" };
   const slots = template.map((kind) => {
     let k = kind;
