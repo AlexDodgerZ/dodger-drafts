@@ -1,6 +1,6 @@
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, bundleValue } from "./engine.js";
-const cards = JSON.parse(fs.readFileSync(process.argv[2] || "data/cards.json", "utf8"));
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, bundleValue, prepareCards } from "./engine.js";
+const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2] || "data/cards.json", "utf8")));
 const score = (b, pool, pick) => bundleValue(b, pool, pick);
 const win = {}, seen = {}, lop = {}, phaseLop = {};
 let cheapOffered = 0, offersLate = 0;

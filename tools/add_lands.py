@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Append new multicolor lands from the subset's sets to a merged card DB.
+"""Append new multicolor lands from the subset's sets to a merged card DB (schema v1; fixing is computed).
 Usage: python3 add_lands.py IN.json OUT.json"""
 import json, sys, re
 from scryfall_bulk import fetch
@@ -21,8 +21,9 @@ for c in first.values():
     ci = sorted(c["color_identity"])
     pu = 4 if len(ci) >= 3 or "enters tapped" not in t else 3
     added.append({"id": c["oracle_id"], "name": c["name"], "cost": "", "cmc": 0, "colors": ci, "type": c["type_line"],
-        "subtypes": c["type_line"].split(" — ")[1].split() if " — " in c["type_line"] else [], "rarity": c["rarity"], "set": c["set"],
-        "image": (c.get("image_uris") or {}).get("normal"), "pt": [None, None], "text": t,
-        "pu": pu, "ps": pu, "roles": ["fixing"], "enables": [], "payoffs": [], "requires": [], "land": True, "creature": False})
+        "subtypes": c["type_line"].split(" — ")[1].split(" // ")[0].split() if " — " in c["type_line"] else [], "rarity": c["rarity"], "set": c["set"],
+        "image": (c.get("image_uris") or {}).get("normal") or ((c.get("card_faces") or [{}])[0].get("image_uris") or {}).get("normal"),
+        "pt": [None, None], "text": t, "keywords": c.get("keywords", []), "land": True, "creature": False,
+        "pu": pu, "ps": pu, "roles": [], "is": [], "needs": [], "tagv": 1, "note": "auto: multicolor land"})
 json.dump(cards + added, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
 print(len(added), "multicolor lands added:", ", ".join(sorted(a["name"] + " " + "".join(a["colors"]) for a in added)))

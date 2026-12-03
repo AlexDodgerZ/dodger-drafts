@@ -1,4 +1,4 @@
-// Bucket Draft offer engine v1.
+// Bucket Draft offer engine v1 (card schema v1: judgment tags in data, computed tags derived here).
 // Pure ES module: runs unchanged in the browser and in Node simulations.
 
 export const DEFAULT_CONFIG = {
@@ -35,6 +35,35 @@ export const DEFAULT_CONFIG = {
 };
 
 const COLORS = ["W", "U", "B", "R", "G"];
+const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall"]);
+const COMPUTED_TYPE_TAGS = new Set(["spells", "artifacts", "enchantments", "equipment", "vehicles"]);
+const EVASION_KEYWORDS = new Set(["Flying", "Menace", "Shadow", "Fear", "Intimidate", "Horsemanship", "Skulk"]);
+
+// Turn schema-v1 card data into engine cards: add the tags that are computed from Scryfall facts
+// (see data/tags-v1.json "computed"). Call once after loading cards.json.
+export function prepareCards(raw) {
+  return raw.map((c) => {
+    if (c.enables) return c; // already prepared
+    const ty = c.type || "";
+    const text = c.text || "";
+    const is = new Set(c.is || []);
+    if (/Instant|Sorcery/.test(ty)) is.add("spells");
+    if (!c.creature && !c.land) is.add("noncreature");
+    if (/Artifact/.test(ty)) is.add("artifacts");
+    if (/Enchantment/.test(ty)) is.add("enchantments");
+    if (/Equipment/.test(ty)) is.add("equipment");
+    if (/Vehicle/.test(ty)) is.add("vehicles");
+    const front = c.name.split(" // ")[0];
+    if (is.has("tokens") || /\bwhen this (creature|card|permanent) dies|\b(Treasure|Food|Clue) tokens?\b/i.test(text) || text.includes(`When ${front} dies`)) is.add("sacrifice");
+    const roles = new Set(c.roles || []);
+    if (c.creature && c.cmc <= 2) roles.add("cheap-creature");
+    if ((c.keywords || []).some((k) => EVASION_KEYWORDS.has(k))) roles.add("evasion");
+    if (c.land && (c.produced || []).filter((m) => "WUBRG".includes(m)).length >= 2) roles.add("fixing");
+    if (roles.has("ramp") || /search your library for [^.]*land/i.test(text)) is.add("landfall");
+    const needs = c.needs || [];
+    return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs };
+  });
+}
 const GENERIC = new Set(["tribe-any", "creatures", "etb", "lands", "big-creatures", "card-draw", "burn", "multicolor"]);
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
 
@@ -139,6 +168,7 @@ function supportFor(t, p) {
     case "card-draw": return p.draw;
     case "burn": return p.burn;
     case "lands": return 99;
+    case "landfall": return 2 + (p.enablers.landfall || 0); // every deck makes land drops
     default: return p.enablers[t] || 0;
   }
 }
@@ -180,6 +210,7 @@ export function needyUnsupported(cards, pool, cfg = DEFAULT_CONFIG, pp = profile
 
 // recent: optional Set of card ids this player saw in their last few drafts (browser storage on the site).
 export function createDraft(cards, seed, config = {}, recent = new Set()) {
+  if (cards.length && !cards[0].enables) cards = prepareCards(cards);
   const cfg = { ...DEFAULT_CONFIG, ...config };
   return { cards, cfg, seed, r: rng(seed), pick: 0, pool: [], seen: new Set(), recent, offers: [], history: [] };
 }
@@ -207,7 +238,8 @@ function needWeight(c, p, pick, cfg) {
   if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) b += nb.cheap;
   if (pick >= 5 && c.roles.includes("removal") && p.removal < 3) b += nb.removal;
   // Bridging: cards touching the pool's live themes, extra for touching two at once.
-  const touches = new Set([...c.enables, ...c.payoffs, ...c.requires].filter((t) => p.themes.has(t))).size;
+  // Broad computed sources (any noncreature spell, any token as fodder, any ramp) don't count as bridging.
+  const touches = new Set([...c.enables.filter((t) => !BROAD_SOURCES.has(t)), ...c.requires].filter((t) => p.themes.has(t))).size;
   let m = 1 + nb.bridge * touches + (touches >= 2 ? nb.bridge2 : 0);
   // Curve, creature count and rares, for cards in the player's colors.
   if (pick >= 3 && p.top.length === 2 && !c.land && fits(c, p.top)) {
@@ -306,7 +338,9 @@ function buildBundle(state, kind, p) {
     const isEnabler = (c) => contributes(c, theme);
     const nPay = p.demand[theme] ? 1 : (r() < 0.5 ? 1 : 2);
     for (let i = 0; i < nPay; i++) add(pool.filter(isPayoff), nw);
-    while (chosen.length < 3 && add(pool.filter(isEnabler), nw));
+    // Cards that feed many themes would otherwise be picked by every theme's bundles.
+    const spread = (c) => 1 / Math.sqrt(Math.max(1, c.enables.filter((t) => !BROAD_SOURCES.has(t) && !COMPUTED_TYPE_TAGS.has(t)).length));
+    while (chosen.length < 3 && add(pool.filter(isEnabler), (c) => nw(c) * spread(c)));
   } else if (style === "toolkit") {
     for (let i = 0; i < 3; i++) add(inColors(colors), (c) => nw(c) * nw(c) * (0.5 + c.pu / 10));
   }

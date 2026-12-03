@@ -1,9 +1,9 @@
 // Headless simulation harness for the bucket draft engine.
 // Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards } from "./engine.js";
 
-const cards = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2], "utf8")));
 const N = +(process.argv[3] || 500);
 const overrides = process.argv[4] ? JSON.parse(fs.readFileSync(process.argv[4], "utf8")) : {};
 const cfg = { ...DEFAULT_CONFIG, ...overrides };

@@ -1,0 +1,129 @@
+# Scoring guide v1
+
+How to give a card its two power scores for the bucket draft. Every annotator — a person or an agent scoring a 100-card batch — uses this guide, so that a 4 means the same thing in every batch and every era.
+
+The reasoning method comes from the `mtg-design-principles` skill (section 3, "Limited card evaluation heuristics", and the color pie in section 1). Load it before scoring. This guide adds what is specific to this format: two scores, one scale across all eras, and our anchor cards.
+
+## 1. What a score means
+
+Scores are 1–10 and describe how much the card improves a **40-card, two-color bucket-draft deck**, playing against other bucket-draft decks.
+
+| Score | Meaning | In a deck |
+| --- | --- | --- |
+| 10 | Wins the game on its own if unanswered, and is hard to answer | Always played; the reason to be in its color |
+| 9 | Bomb | Always played; worth splashing |
+| 8 | Excellent: premium removal with upside, a big threat with value | Always played |
+| 7 | Very good: efficient removal, strong two-for-ones | Always played |
+| 6 | Good: solid removal or a creature that clearly beats the curve | Played in nearly every deck of its colors |
+| 5 | Solid playable | Makes most decks of its colors |
+| 4 | Fine filler | Makes the deck when it fills a need |
+| 3 | Weak playable | 23rd card; played only when short |
+| 2 | Bad | Played only in desperation |
+| 1 | Unplayable in this format | Never (consider flagging `x`) |
+
+Scores are not linear. The engine raises them to the power 1.5, so one 8 is worth much more than two 4s. Don't inflate scores to make a card "count".
+
+## 2. The two scores
+
+- **Unsupported (`pu`):** the card's value in a normal two-color deck that does **nothing special** for it. Assume a typical mix: about 15 creatures, 8 noncreature spells, 17 lands, no theme. A Goblin lord with no other Goblins, a prowess creature with the usual 6–8 spells, an artifact payoff with no artifacts.
+- **Supported (`ps`):** the card's value when the deck **reliably provides** what it needs. "Reliably" means about four sources of the need (six for noncreature spells, three colors for multicolor).
+
+Rules:
+
+1. `ps` is never below `pu`.
+2. If `ps > pu`, the card must have at least one needs tag that says what the support is. A gap with no needs tag is an error.
+3. Equal scores mean the card works on its own. Most cards should be equal: synergy cards are the exception.
+4. Score `pu` honestly low for build-arounds. The engine will offer them with support; it doesn't need the score to be generous.
+5. A gap of 1 is a light preference. A gap of 2 or more makes the card "needy": the engine will only offer it next to a supporting card or to a pool that already supports it.
+
+## 3. Method for each card
+
+Work through these quickly, then place the card against the anchors in section 6.
+
+1. **Body (creatures):** vanilla test. A playable vanilla creature has power + toughness ≈ 2 × mana value: 2-mana 2/2, 3-mana 3/3, 4-mana 4/4 or 3/3 flier, 5-mana 5/5. A good evergreen keyword is worth about a mana.
+2. **Effect:** what does it do beyond the body? Removal, card advantage, evasion, tempo.
+3. **Removal:** good removal costs 3 or less. Unconditional beats conditional. Bite beats fight. Exile and "can't attack or block" answer bombs; damage may not.
+4. **Card advantage:** two-for-ones and ETB value are the backbone of strong commons.
+5. **Cost and timing:** instant speed, flash, cycling and modal choices add flexibility. Sorcery speed, symmetric drawbacks and conditions subtract.
+6. **Weak patterns:** walls and purely defensive creatures, 1-mana 1/1s, counterspells, Auras that only help on your turn, 3-mana mana rocks with no upside, narrow sideboard cards.
+7. **Compare:** pick the closest anchors and place the card above, at, or below them.
+
+## 4. Format adjustments
+
+These are the ways this format differs from a normal Limited set.
+
+1. **One scale for all eras.** Score what the card does against today's bucket-draft decks, not how it played in its original set. Older creatures are often smaller for their cost, and older removal often costs more; those cards score lower. A strong card from any era is still strong.
+2. **No set support.** In retail Limited, a synergy card is good partly because its set is full of support. Here, nothing is guaranteed: `pu` assumes zero help, and the engine supplies support through bundles and the player's pool.
+3. **More bombs.** Decks average about four rares. Cheap, flexible removal and answers to big threats (exile, "can't attack or block", bounce of any permanent) are worth a little more than usual. Durdly cards that lose to a bomb are worth a little less.
+4. **Splashing is real.** Don't lower a strong single-pip card for being hard to cast; the engine handles color. Do lower cards with heavy color requirements (WW in a 2-drop) by at most 1.
+5. **Gold cards.** Score as if the deck is in those colors. Color restriction is the engine's job.
+6. **Set-specific mechanics that need other cards** (speed, Shrines, party, Sliver-style lords): `pu` is what the card does with none of them. Give the need a tag.
+
+## 5. Special cases
+
+- **Dual lands:** tapped dual 3, untapped or near-untapped dual 4, a dual with real upside (cycling, a utility ability) 4–5. Utility lands that don't fix: score the ability.
+- **Modal double-faced cards, adventures, split cards:** score the stronger mode, plus 1 if both halves are useful.
+- **Equipment and Vehicles:** score in a normal deck with ~15 creatures. Crew 1–2 Vehicles are usually fine; crew 3+ is a real cost.
+- **X spells and mana sinks:** score at a realistic 5–6 mana.
+- **Sagas and planeswalkers:** count the value of each chapter or activation the card is likely to deliver before being answered.
+- **Unplayable (`x`):** multiplayer-only effects, ante, Conspiracy draft-matters cards, sideboard-only hosers with no main-deck use, cards that need an outside-the-game sideboard. Flag them; the merge drops them from the pool.
+
+## 6. Anchor cards
+
+All anchors are from the 498-card test pool. Where an anchor disagrees with your instinct, trust the anchor and note it.
+
+| Score | Anchors |
+| --- | --- |
+| 10 | None in the test pool. Historical examples: Pack Rat, Elspeth, Sun's Champion, Grave Titan. |
+| 9 | The Coming of Galactus |
+| 8 | Debris Beetle; Smaug, Wicked Worm; Beorn the Fierce; Red Hulk |
+| 7 | Stormplain Detainment; Salt Road Skirmish; Gurmag Rakshasa; Warden of the Grove |
+| 6 | Crash and Burn; Ride's End; Fuel the Flames; Riling Dawnbreaker |
+| 5 | Streaking Oilgorger; Trip Up; Sagu Pummeler; Adorned Crocodile |
+| 4 | Engine Rat; Risky Shortcut; Grim Javelineer; Clamorous Ironclad; Maximum Overdrive |
+| 3 | Pothole Mole; Mardu Devotee; Heritage Reclamation; Wingspan Stride |
+| 2 | Gogo, Master of Mimicry; Slick Imitator; Fungal Colossus |
+| 1 | Dracogenesis; Stolen Uniform |
+
+**Synergy gaps** (`pu` → `ps`, need):
+
+| Card | Scores | Need | Why |
+| --- | --- | --- | --- |
+| Interface Ace | 2 → 5 | vehicles | A 0/4 wall alone; a strong crew engine with Vehicles |
+| Voyage Home | 3 → 6 | artifacts | Overcosted draw-three alone; cheap with affinity |
+| Devoted Duelist | 3 → 5 | spells | A 2/1 haste alone; flurry pings add up with cheap spells |
+| Ketramose, the New Dawn | 4 → 7 | graveyard | Can't attack or block without seven exiled cards |
+| Champion of the Weird | 2 → 6 | tribe-goblin | Can't be cast without a Goblin to behold |
+| Gurmag Rakshasa | 7 → 7 | — | Works in any deck: equal scores |
+
+## 7. Output format (annotation files)
+
+One line per card, keyed by its index in the batch file:
+
+```
+<index> <pu> <ps> [ops...]
+```
+
+| Op | Meaning |
+| --- | --- |
+| `+role` / `-role` | add or remove a role (removal, fixing, card-advantage…) |
+| `e:tag` / `-e:tag` | add or remove an "is" tag |
+| `r:tag` | add a needs tag (`r:spells`, `r:tribe-elf|goblin`) |
+| `?:tag` | propose a tag that isn't in the tag list yet; describe it in a `#` comment |
+| `!low` | low confidence in the score; a person should look |
+| `x` | unplayable in this format |
+
+Example: `57 5 6 r:spells ?:second-spell # flurry: cares about casting two spells in one turn`
+
+Only use tags from the current tag list (`data/tags-v1.json`); anything else goes in `?:`. Computed facts (mana value, card types, creature types, keywords, mana produced) are never tagged by hand.
+
+## 8. Checks after each batch
+
+Run automatically by the merge step; failures go back to the annotator.
+
+- Every card has two scores, and `ps ≥ pu`.
+- Every card with `ps > pu` has a needs tag, and every needs tag has at least one source.
+- Every tag is in the tag list (proposals excluded).
+- **Similar cards, similar scores:** cards with the same mana value, card type and power/toughness and little text should be within 1 of each other.
+- **Distribution:** per rarity, the average and spread of `pu` should look like the test pool's (commons 4.1, uncommons 4.3, rares 4.6, mythics 5.2). Older sets will run lower; a modern-era batch far off gets a second look. A batch far off gets a second look.
+- **17lands check (when data is available):** compare scores to win rates for sets 17lands covers, and flag cards that disagree strongly for a person to decide. 17lands is a check, not the answer: its win rates come from normal retail drafts, not from this format.

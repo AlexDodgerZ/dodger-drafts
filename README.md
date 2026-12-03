@@ -14,7 +14,9 @@ An offer engine builds each pick from annotated card data. AI does its work offl
 | `engine/sim.mjs` | Headless simulator: simulated drafters, auto-deckbuilding, metrics. |
 | `engine/diag.mjs` | Which bundle types win, and how lopsided offers are, by draft phase. |
 | `site/` | The static website. `engine.js` and `cards.json` are generated into it by `npm run build`. |
-| `data/cards.json` | The card database the engine reads: Scryfall facts + tags + two power scores per card. |
+| `data/cards.json` | The card database: Scryfall facts plus judgment data (two power scores, roles, "is" and "needs" tags). Computed tags are derived by `prepareCards()` in the engine. |
+| `data/tags-v1.json` | Tag vocabulary v1: allowed "is" tags, roles and needs, plus the rules for computed tags. |
+| `docs/scoring-guide.md` | How to give a card its two power scores. Annotators (people and agents) follow it. |
 | `data/test-pool/` | The 500-card test pool: raw picks, seeded tags, and the hand-review annotation files. |
 | `data/sims/` | Saved simulation results. |
 | `tools/` | Data pipeline (Python 3, no dependencies beyond the standard library). |
@@ -34,8 +36,9 @@ Rebuild the test-pool card database from scratch:
 cd tools
 python3 build_subset.py ../data/test-pool/subset_raw.json 500 1      # pick 500 new cards from recent sets
 python3 seed_tags.py ../data/test-pool/subset_raw.json ../data/test-pool/subset_seeded.json
-python3 merge_ann.py ../data/test-pool/subset_seeded.json ../data/test-pool/annotations /tmp/base.json
-python3 add_lands.py /tmp/base.json ../data/cards.json               # add the sets' dual lands
+python3 merge_ann.py ../data/test-pool/subset_seeded.json ../data/test-pool/annotations /tmp/base.json   # validates against data/tags-v1.json
+python3 add_lands.py /tmp/base.json /tmp/lands.json                  # add the sets' dual lands
+python3 add_facts.py /tmp/lands.json ../data/cards.json              # mana produced + keywords from Scryfall
 ```
 
 `scryfall_bulk.py` downloads Scryfall bulk files (cached daily in `~/.cache/scryfall`). Scryfall serves bulk data as gzipped JSON Lines via `jsonl_download_uri`.
@@ -45,15 +48,25 @@ python3 add_lands.py /tmp/base.json ../data/cards.json               # add the s
 Files in `data/test-pool/annotations/` have one line per card, keyed by its index in `subset_seeded.json`:
 
 ```
-<index> <unsupported 1-10> <supported 1-10> [ops...]
+<index> <unsupported 1-10> <supported 1-10> [ops...]   # optional comment
 ```
 
-Ops: `+role` / `-role`, `e:theme` / `-e:theme` (is tags), `p:theme` / `-p:theme` (payoffs), `r:need` (needs tags, e.g. `r:spells`, `r:tribe-elf|goblin`), `x` (unplayable). Later files override earlier ones for the same index.
+| Op | Meaning |
+| --- | --- |
+| `+role` / `-role` | add or remove a role |
+| `e:tag` / `-e:tag` | add or remove an "is" tag |
+| `r:tag` | add a needs tag (`r:spells`, `r:tribe-elf\|goblin`) |
+| `?:tag` | propose a tag not yet in `data/tags-v1.json` (explain in the comment) |
+| `!low` | low confidence; flag for a person |
+| `x` | unplayable in this format |
+
+Later files override earlier ones for the same index. See `docs/scoring-guide.md` for how to score. `merge_ann.py` rejects scores out of range, supported below unsupported, and a score gap with no needs tag; it warns on tags outside the vocabulary.
 
 ## Docs
 
 - [Offer engine design](https://claude.ai/artifact/H9TYX4ayD3NG5TLPJNDABN)
 - [Tag reference](https://claude.ai/artifact/BUdJfGcttG8uLm3gLY59PN)
+- [Scoring guide (review copy)](https://claude.ai/artifact/N9TptmEBGCnxAChJMCd9tN); the repo copy is `docs/scoring-guide.md`
 
 ## Data and images
 

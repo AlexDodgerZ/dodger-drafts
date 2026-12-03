@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "notes": "Tag vocabulary v1. 'is' and 'roles' are judgment tags written by annotators; 'computed' tags are derived by the engine (engine/engine.js prepareCards) and must never be hand-tagged. 'needs' may also use tribe-<type> or tribe-<a>|<b>|... for creature types. Propose new tags with ?:name in annotation files.",
+  "is": {
+    "tokens": "Creates tokens.",
+    "counters": "Puts +1/+1 counters on creatures.",
+    "graveyard": "Fills your graveyard: mill, surveil, discard, cycling, self-sacrifice.",
+    "artifacts": "Makes artifact tokens (Treasure, Clue, Food, Map...). Artifact cards are computed; only tag non-artifact cards that make artifacts.",
+    "enchantments": "Makes enchantment tokens or returns enchantments. Enchantment cards are computed.",
+    "lifegain": "Gains life (including lifelink and Food).",
+    "spells": "Copies or casts extra instants/sorceries. Instant and sorcery cards are computed.",
+    "equipment": "Makes or fetches Equipment. Equipment cards are computed.",
+    "vehicles": "Makes or fetches Vehicles. Vehicle cards are computed."
+  },
+  "roles": {
+    "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
+    "burn": "Deals direct damage.",
+    "card-advantage": "Draws, looks at or generates extra cards.",
+    "fixing": "Helps cast other colors (nonland: any-color mana, land search). Multicolor lands are computed.",
+    "ramp": "Adds mana or extra lands.",
+    "evasion": "Hard to block beyond keywords (can't be blocked, trample-matters). Flying, menace, shadow etc. are computed from keywords.",
+    "combat-trick": "Instant-speed pump or protection.",
+    "recursion": "Returns cards from the graveyard.",
+    "counterspell": "Counters spells.",
+    "sweeper": "Hits many creatures at once.",
+    "tutor": "Searches the library for a nonland card."
+  },
+  "needs": {
+    "spells": "Instants and sorceries (prowess-style, flurry, magecraft).",
+    "tokens": "Tokens.",
+    "counters": "+1/+1 counters.",
+    "graveyard": "A full graveyard.",
+    "artifacts": "Artifacts.",
+    "enchantments": "Enchantments.",
+    "lifegain": "Life gain.",
+    "equipment": "Equipment.",
+    "vehicles": "Vehicles to crew.",
+    "sacrifice": "Fodder to sacrifice or creatures dying.",
+    "landfall": "Lands entering beyond one per turn.",
+    "creatures": "Lots of creatures.",
+    "big-creatures": "Creatures with power 4 or more.",
+    "etb": "Creatures entering the battlefield.",
+    "card-draw": "Drawing extra cards.",
+    "burn": "Direct damage sources.",
+    "multicolor": "Three or more colors in the deck.",
+    "lands": "Lands (always satisfied)."
+  },
+  "computed": {
+    "spells (is)": "Type line contains Instant or Sorcery.",
+    "noncreature (is)": "Not a creature and not a land.",
+    "artifacts (is)": "Type line contains Artifact.",
+    "enchantments (is)": "Type line contains Enchantment.",
+    "equipment (is)": "Type line contains Equipment.",
+    "vehicles (is)": "Type line contains Vehicle.",
+    "sacrifice (is)": "Makes tokens, has a 'dies' trigger, or makes Treasure/Food/Clue.",
+    "landfall (is)": "Ramp, land search, or a land that fetches. Every deck also gets a baseline of 2.",
+    "cheap-creature (role)": "Creature with mana value 2 or less.",
+    "evasion (role)": "Keywords include Flying, Menace, Shadow, Fear, Intimidate, Horsemanship or Skulk.",
+    "fixing (role)": "A land that produces two or more colors."
+  }
+}
