@@ -24,7 +24,7 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 
 ## Engine
 - Color balance: synergy decks lean white, red, black (Alex's dial).
-- Culling: `cullAtOrBelow` exists and is off; culls need Alex's approval by category.
+- Culling: `cullAtOrBelow` exists and is off; culls are suggested in batches Alex reviews.
 
 ## From the first playtest trial (trial-001, 3 Dec 2026; 4 drafts, 23 complaints, full list in data/playtests/trial-001/triage.md)
 - **Offer logic:** the suggested deck splashed a third color with no fixing in the pool (two seeds).
@@ -50,8 +50,9 @@ Also from the trial: `has:` cannot express colors or keywords yet (reach, red cr
 - **Gaps waiting on missing tags** (panelists wanted a gap and had no tag): speed, food, modal spells, opponent's cards in exile, defender, sagas, exhaust, power-up, menace, reach. `has:` cannot express keywords or colors.
 - Pattern: plain bodies came down (Savannah Lions 4 to 3, Mesa Unicorn 5 to 3) and build-arounds gained gaps (Lattice Library 3 to 3/6, Sedge Sliver 3 to 3/5), matching Alex's spot-check. 1,131 more Sonnet-annotated cards have build-around wording with equal scores.
 
-## Cull categories awaiting Alex (docs/cull-proposals.md)
-score-1-no-upside (2,066), multiplayer-leftover (183), vanilla-below-rate (154), low-confidence-weak (114), color-hoser (17). None approved.
+## Culls
+- Batch 001 (multiplayer, 639 cards) is with Alex for review: https://claude.ai/artifact/8ZVBcbP7q1wMT2RQ8bs7k2. Apply with `cull_batch.py apply 001-multiplayer EDITED.csv` when he is done.
+- Score-based batches not yet made (suggest only, he reviews): color-hoser 17, low-confidence-weak 114, vanilla-below-rate 154, score-1-no-upside 2,066. Hold the large one until scores are refined further.
 
 ## From the tag health report (data/tag-health.md)
 - Is-tags with no use yet: recursion, tap-ability (until untappers need it), combat-trick, attack-trigger, transform, tutor, wincon.

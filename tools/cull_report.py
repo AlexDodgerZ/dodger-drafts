@@ -11,13 +11,13 @@ keep = {p[0] for p in R.read_list("keep.txt")}
 approved = {p[0]: p for p in R.read_list("approved.txt")}
 rnd = random.Random(11)
 show = lambda c: f"  - {c['name']} ({c['pu']}{'→' + str(c['ps']) if c['ps'] > c['pu'] else ''}) {c.get('cost', '')} {c['type']}: {(c.get('text') or '(no text)').replace(chr(10), ' / ')[:170]}"
-L = ["# Cull report", "", f"{len(cards)} cards in the pool now. Nothing below is removed until Alex approves the category (data/culls/approved.txt).", ""]
+L = ["# Cull report", "", f"{len(cards)} cards in the pool now. Categories only suggest. Alex reviews each batch as a spreadsheet (tools/cull_batch.py); nothing is culled automatically.", ""]
 total = 0
-for cid, (title, fn) in R.CATEGORIES.items():
+for cid, (title, fn, score_based) in R.CATEGORIES.items():
     hits = [c for c in cards if fn(c) and not R.protected(c, keep)]
-    state = f"APPROVED ({approved[cid][1] if len(approved[cid]) > 1 else ''})" if cid in approved else "proposed"
+    state = "rests on scores" if score_based else "does not depend on scores"
     L += [f"## `{cid}`: {len(hits)} cards [{state}]", "", title + ".", ""]
-    if cid in approved or not hits: L.append(""); continue
+    if not hits: L.append(""); continue
     total += len(hits)
     L += ["Highest-scored cards it would remove:"] + [show(c) for c in sorted(hits, key=lambda c: (-c["ps"], -c["pu"], c["name"]))[:5]]
     L += ["Five at random:"] + [show(c) for c in rnd.sample(hits, min(5, len(hits)))] + [""]
@@ -27,4 +27,4 @@ out = sys.argv[1] if len(sys.argv) > 1 else None
 text = "\n".join(L) + "\n"
 if out: open(out, "w", encoding="utf-8").write(text)
 else: print(text)
-print(f"{total} cards in proposed categories (categories overlap); {len(approved)} categories approved", file=sys.stderr)
+print(f"{total} cards suggested by active categories", file=sys.stderr)

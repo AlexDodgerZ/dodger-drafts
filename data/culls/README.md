@@ -1,10 +1,16 @@
 # Culls
 
-Cards removed from the pool, always by Alex's decision. Applied on every rebuild by `tools/apply_rules.py`;
-deleting a line here brings the cards back on the next rebuild.
+Cards removed from the pool, always by Alex's decision. Nothing is culled automatically: categories in
+`tools/cull_rules.py` only suggest, and Alex reviews each batch of suggestions as a spreadsheet.
 
-- `approved.txt`: one approved category per line: `category-id | date | what Alex said`. Categories are defined in `tools/cull_rules.py`.
-- `cards.txt`: single cards: `Card Name | reason` (for example a card Alex flagged "Shouldn't be in the card pool").
-- `keep.txt`: card names that must never be culled, whatever a category says.
+- `batches/NAME.csv`: a batch of suggested culls (`python3 tools/cull_batch.py make NAME [category ...]`). Alex marks the
+  Spare column, or deletes rows, for cards to keep.
+- `cards.txt`: the cards actually culled: `Card Name | reason`. Written by `cull_batch.py apply NAME EDITED.csv`, and by hand
+  for a single card Alex flags "Shouldn't be in the card pool". Applied on every rebuild by `tools/apply_rules.py`; deleting a
+  line brings the card back.
+- `keep.txt`: cards Alex spared. Never suggested or culled again.
 
-`python3 tools/cull_report.py` shows what each category would remove.
+Standing rule from Alex: cards built around several opponents, voting, goad or monarch are culled even when strong.
+Score-based suggestions are allowed but never applied without his review.
+
+`python3 tools/cull_report.py` shows what each category catches.

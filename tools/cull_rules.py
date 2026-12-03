@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Cull categories: named groups of cards that could be removed from the pool. A category only takes effect once Alex
-approves it (a line in data/culls/approved.txt). Add a category by adding a function here; keep each one narrow enough
-that its samples can be judged at a glance."""
+"""Cull categories: rules that SUGGEST cards for removal. Nothing is removed by a category on its own: tools/cull_batch.py turns
+the suggestions into a list Alex reviews in a spreadsheet, and only the cards he does not spare are culled (data/culls/cards.txt).
+Add a category by adding a function here. score_based marks categories that rest on a card's score (worth less while scores are still being refined)."""
 import json, os, re
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 COLOR = r"(white|blue|black|red|green)"
@@ -17,17 +17,27 @@ def color_hoser(c):
         or re.search(rf"\b(destroy|damage to)\b[^.]*\b{BASIC}\b(?! card)", t) or "circle of protection" in c["name"].lower() or re.search(r"^rune of protection", c["name"].lower())
     return bool(hits) and not re.search(r"you control|from your (hand|graveyard)|choose one|gets? \+", t)
 
+MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense with several opponents
+    ("goad", r"\bgoad(s|ed)?\b"), ("voting", r"\bvotes?\b|council's dilemma|will of the council|secret council"), ("monarch", r"\bmonarch\b"),
+    ("myriad", r"\bmyriad\b"), ("melee", r"\bmelee\b"), ("undaunted", r"\bundaunted\b"), ("tempting offer", r"tempting offer"), ("join forces", r"join forces"),
+    ("scales with the number of opponents", r"for each opponent|number of opponents|each opponent who|for each player|each other player|an opponent other than|a player other than"),
+    ("commander", r"\bcommanders?\b|command zone|lieutenant"),
+]
+def multiplayer(c):
+    """Cards built around several opponents, voting, goad, the monarch or a commander, whatever their score."""
+    t = re.sub(r"can be your commander|partner with [^\n]*", "", body(c), flags=re.I)   # legal-as-commander text is not a multiplayer mechanic
+    return next((name for name, pat in MULTI if re.search(pat, t, re.I)), None)
+
+# id: (title, test, score_based). test returns a truthy reason (or True) when the card belongs.
+# Every category only suggests. Alex reviews each batch in a spreadsheet; nothing is culled automatically, score-based or not.
 CATEGORIES = {
-    "score-1-no-upside": ("Scored 1 with no supported score above it (the annotators' floor: does next to nothing in this format)",
-                          lambda c: c["pu"] == 1 and c["ps"] == 1 and not c.get("land")),
-    "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser),
-    "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower",
-                           lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2),
-    "multiplayer-leftover": ("Weak cards built around several opponents, voting, goad or the monarch",
-                             lambda c: c["ps"] <= 2 and bool(re.search(r"each opponent|your opponents|for each opponent|\bgoad|\bvote|council's dilemma|will of the council|\bmonarch\b", body(c), re.I))),
-    "low-confidence-weak": ("Cards the annotators were unsure about and scored 2 or lower",
-                            lambda c: bool(c.get("low")) and c["ps"] <= 2),
+    "multiplayer": ("Built around several opponents, voting, goad, the monarch or a commander (any score)", multiplayer, False),
+    "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser, True),
+    "score-1-no-upside": ("Scored 1 with no supported score above it", lambda c: c["pu"] == 1 and c["ps"] == 1 and not c.get("land"), True),
+    "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower", lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2, True),
+    "low-confidence-weak": ("Cards the annotators were unsure about and scored 2 or lower", lambda c: bool(c.get("low")) and c["ps"] <= 2, True),
 }
+ACTIVE = dict(CATEGORIES)
 
 def read_list(name):
     path = os.path.join(ROOT, "data", "culls", name)
@@ -40,7 +50,7 @@ def protected(c, keep):
 def culled(cards):
     """(card, reason) for every card removed by an approved category or an approved single card."""
     keep = {p[0] for p in read_list("keep.txt")}
-    approved = [p[0] for p in read_list("approved.txt") if p[0] in CATEGORIES]
+    approved = []   # whole-category approvals are no longer used: Alex reviews each batch card by card
     single = {p[0]: (p[1] if len(p) > 1 else "approved") for p in read_list("cards.txt")}
     out = []
     for c in cards:

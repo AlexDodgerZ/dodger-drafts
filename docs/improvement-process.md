@@ -21,7 +21,7 @@ How the card data and the offer engine get better without Alex grading cards.
 | `draft-playtest-critic` | Agents draft blind, then audit what the engine believed. | None. |
 | `draft-tag-steward` | Adopts, merges, aliases or rejects tags; writes and measures their rules; repairs the vocabulary. | Can veto any tag. |
 | `draft-score-reconciler` | Re-scores suspect cards by a three-agent comparison panel. | None; contested cards are good material for an example. |
-| `draft-pool-culler` | Prepares cull categories and applies approved ones. | Approves each category. |
+| `draft-pool-culler` | Suggests culls in batches and applies the ones not spared. | Marks cards to spare in each batch's spreadsheet. |
 | `draft-offer-experiment` | Tests one offer-logic change as an A/B experiment. | Says how offers feel; can switch any change off. |
 
 Copies of all of them are in `skills/`. Agents working inside a cycle read those copies.
@@ -34,7 +34,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 | Score overrides | `data/overrides/*.txt` | Alex | annotations |
 | Data rules | `tools/apply_rules.py` | from Alex's stated principles | annotations |
 | Cycle fixes | `data/fixes/cycle-NNN.txt` | the improvement cycle | annotations, never Alex's cards |
-| Culls | `data/culls/` | Alex approves; the culler applies | removes cards from the pool; never Alex's cards |
+| Culls | `data/culls/` | the culler suggests batches; Alex spares cards; the rest are applied | removes cards from the pool; never Alex's cards |
 | Experiments | `data/experiments/NNN-name/` | the offer-experiment skill | a setting in `DEFAULT_CONFIG`, off until it earns its default |
 | Examples | `data/examples/*.txt` | Alex (the skill files them) | everything |
 | Computed tags | `engine/engine.js` `prepareCards` | rules read from Scryfall text | never hand-tagged |
@@ -48,6 +48,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - A card that needs one specific card or property says exactly that: `card:Midnight_Scavengers`, `has:artifact+mv<=1`.
 - Gaps between the two scores are common (devotion, tribal, build-arounds). Agents compress them; watch for it.
 - Mana creatures and premium cantrips are good (6). On-curve vanilla bodies are filler (3).
+- Cards built around several opponents, voting, goad or monarch are culled even when strong. Nothing is culled automatically: every cull, score-based ones included, is a suggestion Alex reviews in a batch.
 - Synergy cards must come with support. Late picks flex or splash, they don't pivot. 2-5 rares per deck. Weak cards still make decks.
 
 ## Measures (tracked in every cycle report)
