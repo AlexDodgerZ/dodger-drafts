@@ -1,6 +1,6 @@
 {
- "version": "1+mech",
- "notes": "Tag vocabulary v1. 'is' and 'roles' are judgment tags written by annotators; 'computed' tags are derived by the engine (engine/engine.js prepareCards) and must never be hand-tagged. 'needs' may also use tribe-<type> or tribe-<a>|<b>|... for creature types. Propose new tags with ?:name in annotation files. tribe- needs match any subtype on the type line (creature types, Shrine, Gate...); tribe-any counts the most common subtype. Added 2 Dec 2026 after Alex's spot-check: discard, ramp, legendary, devotion-<color>.",
+ "version": "2",
+ "notes": "Tag vocabulary v2. 'is' = what a card provides, 'needs' = what it asks for, 'roles' = jobs in a deck. Tags in 'computedIs' are derived by engine/engine.js prepareCards from Scryfall text and must never be hand-tagged; the rest of 'is' and 'roles' are curated (annotators, Alex's examples). 'parents': a card with the child tag also has the parent. 'aliases': other names accepted in examples and annotations. 'needs' may also be tribe-<type> or tribe-<a>|<b> (any subtype on the type line), devotion-<color>, card:<Card_Name> (one specific card; underscores for spaces) or has:<cond>+<cond> (any card matching every condition: type-line words, mv<=N, mv>=N, pow<=N, tou>=N). Some needs are computed too: card: from 'Melds with / Partner with / named', has: from restricted tutors, interaction from crime text. Expensive cards are not tagged as needing ramp: the engine reads mana value. Propose new tags with ?:name in annotation files.",
  "is": {
   "tokens": "Creates tokens.",
   "counters": "Puts +1/+1 counters on creatures.",
@@ -33,7 +33,17 @@
   "colorless-mana": "Sources of {C}: lands/rocks producing colorless, Eldrazi Spawn/Scion makers (computed). Need: cards with {C} in the cost.",
   "high-toughness": "Creatures with toughness greater than power (computed). Need: Doran-style payoffs.",
   "fliers": "Creatures with flying (computed). Need: flier payoffs.",
-  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling."
+  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling.",
+  "interaction": "Parent tag: anything that interacts with the opponent's cards (removal, burn, counterspell, sweeper, bounce, tapper, opp-discard). Computed from its children.",
+  "bounce": "Returns opposing permanents or spells to hand (computed).",
+  "tapper": "Taps a target permanent (computed).",
+  "opp-discard": "Makes an opponent discard (computed).",
+  "tap-ability": "Creature with an activated ability that costs {T} (computed). Need: untap effects.",
+  "attack-trigger": "Creature with a 'whenever this attacks' trigger (computed).",
+  "etb": "Permanent with an enters trigger (computed). Need: flicker, bounce-your-own and copy effects.",
+  "transform": "Transforming or melding card (computed).",
+  "crime": "Cares about committing crimes (computed from text; such cards also need interaction).",
+  "wincon": "Can win the game by itself if unanswered (curated)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -62,14 +72,14 @@
   "landfall": "Lands entering beyond one per turn.",
   "creatures": "Lots of creatures.",
   "big-creatures": "Creatures with power 4 or more.",
-  "etb": "Creatures entering the battlefield.",
+  "etb": "Flicker, self-bounce and copy effects that want permanents with enters triggers.",
   "card-draw": "Drawing extra cards.",
   "burn": "Direct damage sources.",
   "multicolor": "Three or more colors in the deck.",
   "lands": "Lands (always satisfied).",
   "snow": "Snow permanents or snow mana.",
   "discard": "Discard outlets (madness and similar).",
-  "ramp": "Mana acceleration, for expensive cards.",
+  "ramp": "Real ramp build-arounds only (X spells, mana sinks, cards that barely function without extra mana). Never on a card just because it is expensive.",
   "legendary": "Legendary cards (legendary sorceries, legend payoffs).",
   "devotion-W": "White permanents (devotion). Same for devotion-U, devotion-B, devotion-R, devotion-G.",
   "devotion-U": "Permanents of that color (devotion).",
@@ -96,7 +106,14 @@
   "colorless-mana": "Sources of {C}: lands/rocks producing colorless, Eldrazi Spawn/Scion makers (computed). Need: cards with {C} in the cost.",
   "high-toughness": "Creatures with toughness greater than power (computed). Need: Doran-style payoffs.",
   "fliers": "Creatures with flying (computed). Need: flier payoffs.",
-  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling."
+  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling.",
+  "interaction": "Wants cards that are 'interaction' (see the is-tag).",
+  "tap-ability": "Wants cards that are 'tap-ability' (see the is-tag).",
+  "attack-trigger": "Wants cards that are 'attack-trigger' (see the is-tag).",
+  "transform": "Wants cards that are 'transform' (see the is-tag).",
+  "crime": "Wants cards that are 'crime' (see the is-tag).",
+  "wincon": "Wants cards that are 'wincon' (see the is-tag).",
+  "bounce": "Wants cards that are 'bounce' (see the is-tag)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -128,5 +145,69 @@
    "venture",
    "x-spells"
   ]
- }
+ },
+ "parents": {
+  "removal": "interaction",
+  "burn": "interaction",
+  "counterspell": "interaction",
+  "sweeper": "interaction",
+  "bounce": "interaction",
+  "tapper": "interaction",
+  "opp-discard": "interaction"
+ },
+ "aliases": {
+  "token-gen": "tokens",
+  "token": "tokens",
+  "mana-dork": "ramp",
+  "flicker": "etb",
+  "face-down": "morph",
+  "surveil": "scry",
+  "infect": "poison"
+ },
+ "computedIs": [
+  "spells",
+  "noncreature",
+  "artifacts",
+  "enchantments",
+  "equipment",
+  "vehicles",
+  "sacrifice",
+  "landfall",
+  "discard",
+  "poison",
+  "venture",
+  "morph",
+  "scry",
+  "kicker",
+  "explore",
+  "adventure",
+  "reanimation",
+  "minus-counters",
+  "heroic",
+  "energy",
+  "lessons",
+  "x-spells",
+  "oil",
+  "connive",
+  "planeswalkers",
+  "second-spell",
+  "colorless-mana",
+  "high-toughness",
+  "fliers",
+  "mill",
+  "interaction",
+  "bounce",
+  "tapper",
+  "opp-discard",
+  "tap-ability",
+  "attack-trigger",
+  "etb",
+  "transform",
+  "crime"
+ ],
+ "computedRoles": [
+  "cheap-creature",
+  "evasion",
+  "fixing"
+ ]
 }

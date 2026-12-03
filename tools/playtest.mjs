@@ -1,0 +1,104 @@
+// Blind playtest harness: draft a seed from card text alone, then reveal what the engine believed.
+//
+//   node tools/playtest.mjs start  SEED [--run NAME]          print pick 1 (card text only: no scores, tags or bundle kinds)
+//   node tools/playtest.mjs pick   SEED A|B|C [--run NAME] [--why "reason"]   take a bundle, print the next pick
+//   node tools/playtest.mjs show   SEED [--run NAME]          print the current pick again
+//   node tools/playtest.mjs reveal SEED [--run NAME]          after the draft: every offer with the engine's scores, tags, bundle kinds and its own choice
+//   node tools/playtest.mjs log    "v1.SEED.VER~..."          decode a draft log from a site feedback issue (what the player was offered and took)
+//
+// State lives in data/playtests/<run>/<seed>.json (just the list of picks; the engine is deterministic for a seed).
+import fs from "node:fs";
+import path from "node:path";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, supportFraction, buildDeck, bundleValue, prepareCards } from "../engine/engine.js";
+
+const root = new URL("..", import.meta.url).pathname;
+const args = process.argv.slice(2);
+const opt = (name, d) => { const i = args.indexOf("--" + name); return i >= 0 ? args.splice(i, 2)[1] : d; };
+const run = opt("run", "adhoc"), why = opt("why", "");
+const [cmd, a1, a2] = args;
+if (!cmd || !a1) { console.error("usage: playtest.mjs start|pick|show|reveal SEED [A|B|C] [--run NAME] [--why TEXT]  |  playtest.mjs log LOGSTRING"); process.exit(2); }
+
+const cards = prepareCards(JSON.parse(fs.readFileSync(root + "data/cards.json", "utf8")));
+const one = (s) => (s || "").replace(/\n/g, " / ");
+const line = (c) => `${c.name} ${c.cost || ""} — ${c.type}${c.pt && c.pt[0] != null ? ` — ${c.pt[0]}/${c.pt[1]}` : ""} [${c.rarity}]`;
+const blind = (c, k) => `  ${k}. ${line(c)}\n     ${one(c.text) || "(no rules text)"}`;
+const tags = (c) => `${c.pu}${c.ps > c.pu ? "→" + c.ps : ""} | is: ${c.enables.join(", ") || "-"} | roles: ${c.roles.join(", ") || "-"} | needs: ${c.requires.join(", ") || "-"}`;
+
+if (cmd === "log") {
+  const parts = a1.replace(/`/g, "").split("~");
+  const [, seed, ver] = parts[0].split(".");
+  const find = (id) => cards.find((c) => c.id.startsWith(id)) || { name: "?" + id, pu: 0, ps: 0, enables: [], roles: [], requires: [], cost: "", type: "?", rarity: "?" };
+  const STYLE = { s: "spike", p: "package", t: "toolkit", f: "flex", x: "splash", o: "?" };
+  console.log(`Draft log: seed ${seed}, site version ${ver}. Tags and scores shown are today's, not necessarily the version the player saw.`);
+  const pool = [];
+  parts.slice(1).forEach((p, n) => {
+    if (p.startsWith("S")) { const out = p.split(".").slice(1).map((id) => find(id).name); console.log(`\nSideboarded by the player (${out.length}): ${out.join("; ") || "none recorded"}`); return; }
+    const [head, ...ids] = p.split(".");
+    const chosen = +head[0];
+    console.log(`\nPick ${n + 1} — took ${"ABC"[chosen]}`);
+    for (let b = 0; b < 3; b++) {
+      console.log(` Bundle ${"ABC"[b]} (${STYLE[head[1 + b]] || "?"})${b === chosen ? "  <= taken" : ""}`);
+      // ids contain one hyphen each, so they were split on "." intact
+      ids.slice(b * 3, b * 3 + 3).forEach((id) => { const c = find(id); console.log(`   ${line(c)}\n      ${tags(c)}`); if (b === chosen) pool.push(c); });
+    }
+  });
+  process.exit(0);
+}
+
+const seed = +a1;
+const dir = path.join(root, "data/playtests", run);
+const file = path.join(dir, seed + ".json");
+let state = { seed, picks: [], why: [] };
+if (cmd === "start") { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify(state)); }
+else if (fs.existsSync(file)) state = JSON.parse(fs.readFileSync(file, "utf8"));
+else { console.error(`no playtest for seed ${seed} in run "${run}": use start first`); process.exit(2); }
+
+if (cmd === "pick") {
+  const i = "ABC".indexOf((a2 || "").toUpperCase());
+  if (i < 0) { console.error("pick needs A, B or C"); process.exit(2); }
+  if (state.picks.length >= 12) { console.error("draft is already complete: use reveal"); process.exit(2); }
+  state.picks.push(i); state.why.push(why);
+  fs.writeFileSync(file, JSON.stringify(state));
+}
+
+// Replay the draft up to the current pick.
+const st = createDraft(cards, seed);
+const seen = [];
+for (const i of state.picks) { const offer = nextOffer(st); seen.push({ offer, chosen: i, pool: st.pool.slice() }); pickBundle(st, i); }
+
+function printPool() {
+  if (!st.pool.length) return;
+  console.log(`\nYour pool (${st.pool.length}):`);
+  for (const c of st.pool.slice().sort((x, y) => x.cmc - y.cmc)) console.log(`  ${line(c)}`);
+}
+
+if (cmd === "reveal") {
+  seen.forEach(({ offer, chosen, pool }, n) => {
+    const vals = offer.bundles.map((b) => bundleValue(b, pool, n));
+    const pw = offer.bundles.map((b) => bundleValue(b, pool, n, undefined, true));
+    const best = (v) => "ABC"[v.indexOf(Math.max(...v))];
+    console.log(`\nPick ${n + 1} — you took ${"ABC"[chosen]}${state.why[n] ? ` ("${state.why[n]}")` : ""}; engine's synergy drafter takes ${best(vals)}, its power drafter ${best(pw)}`);
+    offer.bundles.forEach((b, k) => {
+      console.log(` Bundle ${"ABC"[k]}: ${b.kind}/${b.style}${b.theme ? ` theme=${b.theme}` : ""}${b.splash ? ` off-color=${b.splash}` : ""} colors=${b.colors.join("")} value=${vals[k].toFixed(0)}`);
+      const p = profile(pool.concat(b.cards));
+      for (const c of b.cards) console.log(`   ${line(c)}\n      ${tags(c)}${c.ps > c.pu ? ` | support if taken ${(100 * supportFraction(c, p)).toFixed(0)}%` : ""}`);
+    });
+  });
+  if (isDone(st)) {
+    const d = buildDeck(st.pool);
+    const p = profile(d.cards);
+    console.log(`\nEngine's build: ${d.colors.join("")}${d.splash ? " splash " + d.splash : ""} — ${d.viable ? "viable" : "NOT viable"}, ${d.creatures} creatures, ${d.rares} rares, score ${d.score.toFixed(0)}`);
+    for (const c of d.cards) console.log(`  ${effValue(c, p).toFixed(1)}  ${line(c)}${c.ps > c.pu ? `  (gap ${c.pu}→${c.ps}, supported ${(100 * supportFraction(c, p)).toFixed(0)}%)` : ""}`);
+    const bench = st.pool.filter((c) => !d.cards.includes(c) && !d.lands.includes(c));
+    console.log(`Bench (${bench.length}): ${bench.map((c) => c.name).join("; ")}`);
+  } else console.log(`\n(draft not finished: ${state.picks.length} of 12 picks made)`);
+} else if (isDone(st)) {
+  printPool();
+  console.log(`\nDraft complete. Write your blind notes first, then run: node tools/playtest.mjs reveal ${seed} --run ${run}`);
+} else {
+  const offer = nextOffer(st);
+  console.log(`Seed ${seed} — pick ${st.pick + 1} of 12. Take one bundle of three cards.`);
+  offer.bundles.forEach((b, k) => { console.log(`\nBundle ${"ABC"[k]}`); b.cards.forEach((c, j) => console.log(blind(c, j + 1))); });
+  printPool();
+  console.log(`\nNext: node tools/playtest.mjs pick ${seed} A|B|C --run ${run} --why "one line"`);
+}

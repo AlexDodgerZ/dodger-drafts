@@ -1,6 +1,7 @@
 // Build the static site into site/: the engine, a compact card list, and rules text loaded only as a fallback.
 // Usage: node tools/build_site.mjs [cards.json]
 import fs from "node:fs";
+import { execSync } from "node:child_process";
 import { prepareCards } from "../engine/engine.js";
 const src = process.argv[2] || "data/cards.json";
 const cards = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
@@ -20,5 +21,9 @@ const text = Object.fromEntries(cards.map((c) => [c.id.slice(0, len), c.text || 
 fs.copyFileSync("engine/engine.js", "site/engine.js");
 fs.writeFileSync("site/cards.json", "[\n" + slim.map((c) => JSON.stringify(c)).join(",\n") + "\n]\n");
 fs.writeFileSync("site/cards-text.json", JSON.stringify(text));
+// Version stamp shown on the site and attached to feedback, so a flagged draft can be matched to the data it ran on.
+let sha = "dev";
+try { sha = execSync("git rev-parse --short HEAD", { encoding: "utf8" }).trim(); } catch {}
+fs.writeFileSync("site/version.json", JSON.stringify({ sha, built: new Date().toISOString().slice(0, 10), cards: slim.length }));
 const kb = (f) => (fs.statSync(f).size / 1024).toFixed(0) + " KB";
 console.log(`site/ built: ${slim.length} cards; cards.json ${kb("site/cards.json")}, cards-text.json ${kb("site/cards-text.json")}`);

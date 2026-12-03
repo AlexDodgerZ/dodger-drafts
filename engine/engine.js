@@ -31,22 +31,72 @@ export const DEFAULT_CONFIG = {
     { until: 9, templates: [["plan", "spike", "flex"], ["plan", "toolkit", "flex"], ["plan", "spike", "splash"]] },
     { until: 12, templates: [["toolkit", "plan", "splash"], ["toolkit", "plan", "flex"], ["toolkit", "plan", "spike"]] },
   ],
-  needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5 },
+  needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
+  // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
+  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4 },
+  maxNeedBoost: 6,          // cap on stacked need boosts for one card
+  topEndMv: 6,              // "expensive" is read from mana value, never tagged
+  rampTopEnd: 1,            // what ramp in the pool adds to an expensive card's value (at 3+ ramp cards)
   curveTarget: [0, 1.5, 5.5, 4.5, 4, 2.5, 2], // per mana value (6 = 6+), for a 23-spell deck
   creatureTarget: 15,
   rareTarget: [2, 5],
   needyGap: 2,              // ps - pu at which a card must come with support
-  supportThreshold: { default: 4, spells: 6, creatures: 12, multicolor: 3, "card-draw": 4, etb: 8, "big-creatures": 4, burn: 3 },
+  supportThreshold: { default: 4, spells: 6, creatures: 12, multicolor: 3, "card-draw": 4, "big-creatures": 4, burn: 3 },
 };
 
 const COLORS = ["W", "U", "B", "R", "G"];
-const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall"]);
+// Is-tags that describe common card properties: they support needs, but holding a few of them is not a theme.
+const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall", "interaction", "etb", "fliers", "high-toughness", "second-spell", "scry",
+  "kicker", "tap-ability", "attack-trigger", "transform", "x-spells", "mill", "colorless-mana", "heroic", "discard", "bounce", "tapper", "opp-discard"]);
+// Parent tags: a card with the child tag also has the parent (see data/tags-v1.json "parents").
+export const PARENTS = { removal: "interaction", burn: "interaction", counterspell: "interaction", sweeper: "interaction", bounce: "interaction", tapper: "interaction", "opp-discard": "interaction" };
+const TUTOR_BROAD = { artifact: "artifacts", enchantment: "enchantments", equipment: "equipment", creature: "creatures" };
+export const nameKey = (c) => c.name.split(" // ")[0].replace(/ /g, "_");
+const isStructured = (t) => t.startsWith("card:") || t.startsWith("has:");
+// Structured needs. "card:Midnight_Scavengers" is one named card; "has:artifact+mv<=1" is any card matching every condition
+// (type-line words, mv / pow / tou comparisons).
+const HAS = new Map();
+function parseHas(t) {
+  let f = HAS.get(t);
+  if (!f) {
+    f = t.slice(4).split("+").map((x) => {
+      const m = x.match(/^(mv|pow|tou)(<=|>=|=)(\d+)$/);
+      return m ? { k: m[1], op: m[2], n: +m[3] } : { k: "type", w: x.toLowerCase(), re: new RegExp("\\b" + x + "\\b", "i") };
+    });
+    HAS.set(t, f);
+  }
+  return f;
+}
+function matchHas(c, t) {
+  return parseHas(t).every((f) => {
+    if (f.k === "type") return f.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : f.re.test(c.type);
+    const v = f.k === "mv" ? c.cmc : c.pt ? +c.pt[f.k === "pow" ? 0 : 1] : NaN;
+    return f.op === "<=" ? v <= f.n : f.op === ">=" ? v >= f.n : v === f.n;
+  });
+}
+// Other cards this card's text names ("Melds with X", "Partner with X", "a creature named X").
+function namedCards(text, self, names) {
+  const out = new Set();
+  const re = /(?:named|Melds with|Partner with) /g;
+  let m;
+  while ((m = re.exec(text))) {
+    if (text.slice(Math.max(0, m.index - 6), m.index) === "token ") continue;
+    const rest = text.slice(m.index + m[0].length, m.index + m[0].length + 60);
+    for (let i = rest.length; i > 2; i--) {
+      if (i < rest.length && /[A-Za-z0-9]/.test(rest[i])) continue;
+      const cand = rest.slice(0, i);
+      if (names.has(cand)) { if (cand !== self) out.add(cand); break; }
+    }
+  }
+  return [...out];
+}
 const COMPUTED_TYPE_TAGS = new Set(["spells", "artifacts", "enchantments", "equipment", "vehicles"]);
 const EVASION_KEYWORDS = new Set(["Flying", "Menace", "Shadow", "Fear", "Intimidate", "Horsemanship", "Skulk"]);
 
 // Turn schema-v1 card data into engine cards: add the tags that are computed from Scryfall facts
 // (see data/tags-v1.json "computed"). Call once after loading cards.json.
 export function prepareCards(raw) {
+  let names = null;
   return raw.map((c) => {
     if (c.enables) return c.payoffs ? c : { ...c, payoffs: c.requires }; // already prepared (site build)
     const ty = c.type || "";
@@ -63,8 +113,9 @@ export function prepareCards(raw) {
     const roles = new Set(c.roles || []);
     if (c.creature && c.cmc <= 2) roles.add("cheap-creature");
     if ((c.keywords || []).some((k) => EVASION_KEYWORDS.has(k))) roles.add("evasion");
-    if (c.land && (c.produced || []).filter((m) => "WUBRG".includes(m)).length >= 2) roles.add("fixing");
-    if (roles.has("ramp") || /search your library for [^.]*land/i.test(text)) is.add("landfall");
+    if ((c.produced || []).filter((m) => "WUBRG".includes(m)).length >= 2) roles.add("fixing");
+    // Landfall sources put extra lands onto the battlefield; a mana creature does not.
+    if (/search your library for [^.]*land|put [^.]*land cards? [^.]*onto the battlefield|additional land/i.test(text)) is.add("landfall");
     // Discard outlets (for madness and similar): your own discards and cycling, not making an opponent discard.
     if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || (c.keywords || []).includes("Cycling")) is.add("discard");
     // Mechanic enablers read from Scryfall text/keywords (never hand-tagged).
@@ -79,7 +130,8 @@ export function prepareCards(raw) {
     if (/Adventure/.test(ty)) is.add("adventure");
     if (/return [^.]*creature cards? [^.]*from (a|your|any|target player's) graveyards? to the battlefield|put [^.]*creature card [^.]*from (a|your) graveyard onto the battlefield/i.test(text)) is.add("reanimation");
     if (/\b(put|with|distribute) [^.]*-1\/-1 counters?/i.test(text)) is.add("minus-counters");
-    if (!c.creature && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(text)) is.add("heroic");
+    // Spells and Auras that target your own creature (reminder text and Equipment don't count).
+    if (!c.creature && !/Equipment/.test(ty) && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(text.replace(/\([^)]*\)/g, ""))) is.add("heroic");
     if (/\{E\}/.test(text)) is.add("energy");
     if (/Lesson/.test(ty)) is.add("lessons");
     if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
@@ -91,12 +143,40 @@ export function prepareCards(raw) {
     if (c.creature && c.pt && +c.pt[1] > +c.pt[0]) is.add("high-toughness");
     if (c.creature && kw.has("Flying")) is.add("fliers");
     if (/\bmills?\b/i.test(text)) is.add("mill");
-    const needs = c.needs || [];
+    // Interaction and its kinds (roles removal / burn / counterspell / sweeper come from the data).
+    const own = text.replace(/"[^"]*"/g, ""); // without abilities this card grants to other things
+    if (text.split(/[.\n]/).some((s) => /to (its|their) owners?'s? hands?/i.test(s) && /\b(target|each|all)\b/i.test(s) && !/you control|you own/i.test(s))) is.add("bounce");
+    if (/(?:^|[\s(])tap (?:up to \w+ )?target (?!creature you control|permanent you control|land you control|artifact you control)/im.test(text)) is.add("tapper");
+    if (/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) is.add("opp-discard");
+    // Bounce is its own kind of interaction, not removal.
+    if (is.has("bounce") && !/destroy|exile|damage|gets? [-+]\d+\/-\d|fights?|sacrifices?|on (the )?(top|bottom) of/i.test(text)) roles.delete("removal");
+    for (const t of [...roles, ...is]) if (PARENTS[t]) is.add(PARENTS[t]);
+    const subj = [...new Set(["this creature", "this permanent", "this artifact", "this enchantment", "this vehicle", "this land", front, front.split(",")[0]])]
+      .map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
+    if (c.creature && /\{T\}[^:\n]*:/.test(own)) is.add("tap-ability");
+    if (c.creature && new RegExp(`whenever (${subj})( enters( the battlefield)?( or|,))? attacks`, "i").test(own)) is.add("attack-trigger");
+    if (!/Instant|Sorcery/.test(ty.split(" // ")[0]) && new RegExp(`when(ever)? (${subj}) enters`, "i").test(own)) is.add("etb");
+    if (has("Transform", "Daybound", "Disturb", "Craft") || /\b(transforms?|meld(s|ed)?)\b/i.test(text)) is.add("transform");
+    let needs = (c.needs || []).slice();
+    // Needs that can be read from the card's own text.
+    if (/commit(s|ted)? a crime/i.test(text)) { is.add("crime"); if (!needs.includes("interaction")) needs.push("interaction"); }
+    if (/\b(named|Melds with|Partner with) /.test(text)) {
+      names ||= new Set(raw.map((x) => x.name.split(" // ")[0]));
+      for (const n of namedCards(text, front, names)) { const t = "card:" + n.replace(/ /g, "_"); if (!needs.includes(t)) needs.push(t); }
+    }
+    const tm = text.match(/search your library for (?:a|an|up to (?:one|two|three)) ([a-z]+ )?(artifact|creature|enchantment|instant|sorcery|land|equipment|aura|planeswalker|permanent) cards? with (mana value|converted mana cost|power|toughness) (\d+) or (less|greater)/i);
+    if (tm) {
+      const kind = tm[2].toLowerCase(), adj = (tm[1] || "").trim().toLowerCase();
+      const sub = adj && !/^(white|blue|black|red|green|colorless|multicolored|nonland|basic)$/.test(adj) ? adj + "+" : "";
+      const t = `has:${sub}${kind}+${/mana/i.test(tm[3]) ? "mv" : tm[3].toLowerCase() === "power" ? "pow" : "tou"}${tm[5] === "less" ? "<=" : ">="}${tm[4]}`;
+      needs = needs.filter((x) => x !== TUTOR_BROAD[kind] && x !== "tribe-" + adj && !x.startsWith("has:"));
+      needs.push(t);
+    }
     const fixAny = /any color|any one color|basic land/i.test(text);
     return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs, fixAny };
   });
 }
-const GENERIC = new Set(["tribe-any", "creatures", "etb", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
+const GENERIC = new Set(["tribe-any", "creatures", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
 
 export function rng(seed) {
@@ -148,7 +228,7 @@ function fixesFor(c, color) {
 
 export function profile(cards) {
   const p = { n: cards.length, color: { W: 0, U: 0, B: 0, R: 0, G: 0 }, enablers: {}, payoffs: {}, tribe: {}, demand: {},
-    creatures: 0, big: 0, cheap: 0, removal: 0, fixing: 0, draw: 0, burn: 0, ramp: 0, legendary: 0, permColor: { W: 0, U: 0, B: 0, R: 0, G: 0 }, top: [], active: [],
+    creatures: 0, big: 0, cheap: 0, removal: 0, fixing: 0, draw: 0, burn: 0, ramp: 0, legendary: 0, topEnd: 0, sx: {}, permColor: { W: 0, U: 0, B: 0, R: 0, G: 0 }, top: [], active: [],
     curve: [0, 0, 0, 0, 0, 0, 0], planCreatures: 0, planRares: 0, themes: new Set(), cards };
   for (const c of cards) {
     for (const col of c.colors) p.color[col] += c.land ? 0.5 : c.pu;
@@ -161,6 +241,7 @@ export function profile(cards) {
     if (c.roles.includes("card-advantage")) p.draw++;
     if (c.roles.includes("burn")) p.burn++;
     if (c.roles.includes("ramp")) p.ramp++;
+    if (!c.land && c.cmc >= DEFAULT_CONFIG.topEndMv) p.topEnd++;
     if (/Legendary/.test(c.type)) p.legendary++;
     if (isPermanent(c)) for (const col of c.colors) p.permColor[col]++;
   }
@@ -177,7 +258,7 @@ export function profile(cards) {
   for (const t of new Set([...Object.keys(p.enablers), ...Object.keys(p.payoffs)])) {
     if (GENERIC.has(t)) continue;
     if ((p.payoffs[t] || 0) >= 1 && (p.enablers[t] || 0) >= 1) p.themes.add(t);
-    else if ((p.payoffs[t] || 0) >= 2 || (p.enablers[t] || 0) >= 3) p.themes.add(t);
+    else if ((p.payoffs[t] || 0) >= 2 || ((p.enablers[t] || 0) >= 3 && !BROAD_SOURCES.has(t))) p.themes.add(t);
   }
   for (const c of cards) {
     if (c.ps <= c.pu) continue;
@@ -189,12 +270,14 @@ export function profile(cards) {
 function isPermanent(c) { return !c.land && !/Instant|Sorcery/.test(c.type.split(" // ")[0]); }
 
 function threshold(t, cfg = DEFAULT_CONFIG) {
+  if (isStructured(t)) return 1;
   if (t.startsWith("tribe-")) return 4;
   if (t.startsWith("devotion-")) return 7;
   return cfg.supportThreshold[t] ?? cfg.supportThreshold.default;
 }
 
 function supportFor(t, p) {
+  if (isStructured(t)) return (p.sx[t] ??= p.cards.filter((c) => contributes(c, t)).length);
   if (t.startsWith("devotion-")) return p.permColor[t.slice(9)] || 0;
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return Math.max(0, ...Object.values(p.tribe));
@@ -202,7 +285,7 @@ function supportFor(t, p) {
   }
   switch (t) {
     case "multicolor": return p.active.length;
-    case "creatures": case "etb": return p.creatures;
+    case "creatures": return p.creatures;
     case "big-creatures": return p.big;
     case "card-draw": return p.draw;
     case "burn": return p.burn;
@@ -216,6 +299,8 @@ function supportFor(t, p) {
 
 // Does card c help satisfy requirement t?
 export function contributes(c, t) {
+  if (t.startsWith("card:")) return nameKey(c) === t.slice(5);
+  if (t.startsWith("has:")) return matchHas(c, t);
   if (t.startsWith("devotion-")) return isPermanent(c) && c.colors.includes(t.slice(9));
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return c.creature;
@@ -224,7 +309,7 @@ export function contributes(c, t) {
   }
   switch (t) {
     case "multicolor": return c.roles.includes("fixing") || c.colors.length >= 2;
-    case "creatures": case "etb": return c.creature;
+    case "creatures": return c.creature;
     case "big-creatures": return c.creature && +c.pt[0] >= 4;
     case "card-draw": return c.roles.includes("card-advantage");
     case "burn": return c.roles.includes("burn");
@@ -242,7 +327,13 @@ export function supportFraction(card, p) {
   return s / card.requires.length;
 }
 
-export function effValue(card, p) { return card.pu + (card.ps - card.pu) * supportFraction(card, p); }
+// Value of a card in a pool: raw score, plus its synergy gap as far as the pool supports it,
+// plus what ramp adds to an expensive card (read from mana value, not from a tag).
+export function effValue(card, p, cfg = DEFAULT_CONFIG) {
+  let v = card.pu + (card.ps - card.pu) * supportFraction(card, p);
+  if (!card.land && card.cmc >= cfg.topEndMv && !card.requires.includes("ramp")) v += cfg.rampTopEnd * Math.min(1, p.ramp / 3);
+  return v;
+}
 
 // Synergy rule: a card that needs support must find it in the pool or in its own bundle.
 export function needyUnsupported(cards, pool, cfg = DEFAULT_CONFIG, pp = profile(pool)) {
@@ -281,10 +372,20 @@ function needWeight(c, p, pick, cfg) {
   for (const t of c.requires) if (supportFor(t, p) >= threshold(t) * 0.5) b += nb.payoff;
   if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) b += nb.cheap;
   if (pick >= 5 && c.roles.includes("removal") && p.removal < 3) b += nb.removal;
+  // Like with like, and cards that share a need with something already drafted.
+  for (const t in cfg.likeWithLike) {
+    const n = t === "ramp" ? p.ramp : p.enablers[t] || 0;
+    if (n >= 1 && n < cfg.likeWithLike[t] && (c.enables.includes(t) || c.roles.includes(t))) b += nb.like;
+  }
+  for (const t of c.requires) if (!GENERIC.has(t) && p.payoffs[t]) b += nb.like;
+  // Ramp and expensive cards want each other (computed from mana value).
+  if (c.roles.includes("ramp") && p.topEnd >= 2 && p.ramp < 3) b += nb.rampForTop;
+  if (!c.land && c.cmc >= cfg.topEndMv && p.ramp >= 2) b += nb.topForRamp;
   // Bridging: cards touching the pool's live themes, extra for touching two at once.
   // Broad computed sources (any noncreature spell, any token as fodder, any ramp) don't count as bridging.
   const touches = new Set([...c.enables.filter((t) => !BROAD_SOURCES.has(t)), ...c.requires].filter((t) => p.themes.has(t))).size;
-  let m = 1 + nb.bridge * touches + (touches >= 2 ? nb.bridge2 : 0);
+  // Touching more than two themes doesn't make a card better; without the cap, cards with many tags crowd out the rest.
+  let m = 1 + nb.bridge * Math.min(touches, 2) + (touches >= 2 ? nb.bridge2 : 0);
   // Curve, creature count and rares, for cards in the player's colors.
   if (pick >= 3 && p.top.length === 2 && !c.land && fits(c, p.top)) {
     const prog = (pick / cfg.picks) * 1.3;
@@ -298,7 +399,7 @@ function needWeight(c, p, pick, cfg) {
   }
   // Late in the draft a dual land in exactly your colors is a real pick.
   if (pick >= 6 && c.land && p.top.length === 2 && c.colors.length === 2 && fits(c, p.top)) m *= 3;
-  return (1 + b) * m;
+  return (1 + Math.min(b, cfg.maxNeedBoost)) * m;
 }
 
 // Weight that doesn't depend on the player's pool: rarity, color breadth, rough quality, outliers.
@@ -341,6 +442,15 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
     if (c.land) continue;
     for (const t of new Set([...c.requires, ...c.enables])) (ix.theme[t] ||= []).push(c);
     for (const s of c.subtypes) (ix.sub[s.toLowerCase()] ||= []).push(c);
+  }
+  // Structured needs: index the cards that satisfy each one, so bundles can pair them.
+  const structured = new Set(cards.flatMap((c) => c.requires.filter(isStructured)));
+  if (structured.size) {
+    const byName = new Map(cards.map((c) => [nameKey(c), c]));
+    for (const t of structured) {
+      const hits = t.startsWith("card:") ? [byName.get(t.slice(5))].filter(Boolean) : cards.filter((c) => contributes(c, t));
+      (ix.theme[t] ||= []).push(...hits);
+    }
   }
   byCfg.set(sig, ix);
   return ix;

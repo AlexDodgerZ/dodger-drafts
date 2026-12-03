@@ -1,0 +1,43 @@
+# Alex's tagging examples: the reference the pipeline is measured against.
+#
+# Format: one block per card.
+#   == Card Name
+#   is: tag, tag          what the card provides (leave out anything Scryfall states outright: color, type, creature type)
+#   needs: tag, tag       what it wants from the rest of the deck ("-" = nothing, "?" = undecided)
+#   pu: N / ps: N         optional scores (unsupported / supported)
+#   split: teach | test   teach = rules and agent instructions may be written from it;
+#                         test = held out, only used to measure whether the pipeline agrees with Alex
+#   why: free text        the reasoning; this is what gets generalized
+#
+# On every rebuild these win over agent tags for the named card (tools/apply_rules.py),
+# and tools/check_examples.mjs reports how much of each example the pipeline produced by itself.
+
+== Elvish Mystic
+is: ramp, tap-ability
+needs: -
+split: teach
+why: Anything readable from Scryfall data (green, creature, Elf) needs no tag. Doesn't need anything specific to be good. tap-ability might matter for cards that untap creatures.
+
+== Unsummon
+is: bounce, interaction
+needs: -
+split: teach
+why: Interaction is a broad parent category for anything that lets you interact with your opponent; removal, bounce, counterspell and so on are its subcategories. A creature that cares about committing crimes might care about interaction.
+
+== Hardbristle Bandit
+is: ramp, tap-ability, fixing, crime
+needs: interaction
+split: teach
+why: crime = a card that cares about committing crimes. Several crime cards in one deck make sense. Not required, but the engine should think "this person has a mana dork, their deck may want another mana dork"; same for landfall and so on. Matching isn't only is-to-needs: it can also be is-to-is or needs-to-needs.
+
+== Grave Titan
+is: wincon, token-gen, attack-trigger, etb
+needs: -
+split: teach
+why: Being expensive, it does get better with ramp or ways to delay the game, but that shouldn't be a tag on every expensive card. Synergy evaluation should be able to use criteria other than tags, read from Scryfall characteristics (here: mana value).
+
+== Graf Rats
+is: transform
+needs: ?
+split: teach
+why: Open question: cards that need one specific other card, or other dynamic rules, should be able to say "this does not work unless you have that card or those characteristics". Trinket Mage can't just care about artifacts; it needs an artifact with mana value 1 or less. The engine should pull that from Scryfall data.

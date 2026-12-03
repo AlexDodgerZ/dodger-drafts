@@ -126,3 +126,21 @@ const byPu = {};
 for (const c of cards) { const k = c.pu; byPu[k] ??= { n: 0, deck: 0 }; byPu[k].n++; byPu[k].deck += deckCount.get(c.id) || 0; }
 console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map(([k, v]) => `${k}:${(v.deck / v.n / draftTotal * 100).toFixed(1)}%`).join("  "));
 console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));
+
+// Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), synergyRealized: R.synergyRealized / R.deckCards }; };
+const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
+const limits = [
+  ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],
+  ["no failed offers", Object.values(summary.bots).every((b) => b.failed === 0)],
+  ["synergy drafter gets a viable deck in 85%+ of drafts", summary.bots.synergy.viable >= 0.85],
+  ["loyal drafter gets a viable deck in 90%+ of drafts", summary.bots.loyal.viable >= 0.9],
+  ["2-5 rares in 60%+ of synergy decks", summary.bots.synergy.raresOk >= 0.6],
+  ["lopsided offers under 3%", summary.bots.synergy.lopsided < 0.03],
+  ["late pivots under 5%", summary.bots.synergy.latePivot < 0.05],
+  ["most-offered card in under 10% of drafts", summary.mostOffered < 0.1],
+];
+summary.broken = limits.filter(([, ok]) => !ok).map(([name]) => name);
+console.log("\nGuardrails: " + (summary.broken.length ? "BROKEN — " + summary.broken.join("; ") : "all " + limits.length + " hold"));
+if (process.env.SIM_JSON) fs.writeFileSync(process.env.SIM_JSON, JSON.stringify(summary, null, 1));
+if (summary.broken.length) process.exitCode = 1;

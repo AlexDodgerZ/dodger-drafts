@@ -1,5 +1,6 @@
 #!/bin/sh
-# Assemble data/cards.json from the full-pool annotations + multicolor lands + human overrides.
+# Assemble data/cards.json from the full-pool annotations + multicolor lands + human overrides,
+# then apply data rules and Alex's examples (tools/apply_rules.py) and check the examples (tools/check_examples.mjs).
 # Run from the repo root once every index in data/pool-full/new_seeded.json has an annotation line.
 set -e
 python3 tools/merge_ann.py data/pool-full/new_seeded.json "data/pool-full/annotations/b*.txt" /tmp/full_new.json | grep -v '^WARNING' || true
@@ -26,4 +27,6 @@ for f in sorted(glob.glob("data/overrides/*.txt")):
 print(applied, "human overrides;", len(new), "annotated +", len(lands), "lands =", len(out))
 json.dump(out, open("/tmp/full_all.json", "w"), ensure_ascii=False, separators=(",", ":"))
 PY
-cd tools && python3 add_facts.py /tmp/full_all.json ../data/cards.json
+python3 tools/apply_rules.py /tmp/full_all.json /tmp/full_ruled.json
+cd tools && python3 add_facts.py /tmp/full_ruled.json ../data/cards.json && cd ..
+node tools/check_examples.mjs

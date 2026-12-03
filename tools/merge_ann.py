@@ -75,7 +75,7 @@ def main():
         for t in is_tags - allowed_is: warnings.append(f"{where}: is-tag '{t}' not in tag list")
         for t in roles - allowed_roles: warnings.append(f"{where}: role '{t}' not in tag list")
         for t in needs:
-            if not (t in allowed_needs or t.startswith("tribe-") or t == "snow"): warnings.append(f"{where}: need '{t}' not in tag list")
+            if not (t in allowed_needs or t.startswith(("tribe-", "devotion-", "card:", "has:")) or t == "snow"): warnings.append(f"{where}: need '{t}' not in tag list")
         faces = c.get("faces") or [c]
         card = {
             "id": c["id"], "name": c["name"], "cost": c.get("mana_cost") or faces[0].get("mana_cost", ""),

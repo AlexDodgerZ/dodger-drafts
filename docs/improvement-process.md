@@ -1,0 +1,54 @@
+# Improvement process
+
+How the card data and the offer engine get better without Alex grading cards.
+
+## The loop (one cycle)
+
+1. **Collect.** Pull Alex's site flags (`tools/feedback.py`), read new examples in `data/examples/`, read `docs/backlog.md`.
+2. **Teach.** Turn each new example into rules or targeted passes (skill: draft-teach-by-example).
+3. **Playtest.** Agents draft real seeds from card text alone, then compare with what the engine believed (skill: draft-playtest-critic).
+4. **Triage.** `tools/triage.py RUN` merges critic findings and Alex's flags into one worklist.
+5. **Fix.** Card-level fixes go to `data/fixes/cycle-NNN.txt`; rule fixes go to `engine/engine.js` `prepareCards`; offer-logic ideas become experiments.
+6. **Check.** `sh tools/assemble_full.sh` (rebuild + example check), `node engine/sim.mjs data/cards.json 60` (guardrails), browser smoke test.
+7. **Ship and report.** Commit, push, verify the deploy, write `docs/cycles/NNN.md` with the numbers and the decisions Alex needs to make.
+
+## Who can change what
+
+| Layer | File | Who writes it | Wins over |
+| --- | --- | --- | --- |
+| Agent annotations | `data/pool-full/annotations/` | annotation passes | - |
+| Score overrides | `data/overrides/*.txt` | Alex | annotations |
+| Data rules | `tools/apply_rules.py` | from Alex's stated principles | annotations |
+| Cycle fixes | `data/fixes/cycle-NNN.txt` | the improvement cycle | annotations, never Alex's cards |
+| Examples | `data/examples/*.txt` | Alex (the skill files them) | everything |
+| Computed tags | `engine/engine.js` `prepareCards` | rules read from Scryfall text | never hand-tagged |
+
+## Principles Alex has stated
+
+- Anything Scryfall states outright (color, type, creature type, mana value, keywords) is read, never tagged.
+- Tags have parents: `interaction` covers removal, burn, counterspell, sweeper, bounce, tapper, opp-discard.
+- Matching is not only is-to-needs. Like wants like (a second mana creature, another crime card), and cards that share a need belong together.
+- A need is not a tag when it can be computed: expensive cards are not tagged "needs ramp"; the engine reads mana value.
+- A card that needs one specific card or property says exactly that: `card:Midnight_Scavengers`, `has:artifact+mv<=1`.
+- Gaps between the two scores are common (devotion, tribal, build-arounds). Agents compress them; watch for it.
+- Mana creatures and premium cantrips are good (6). On-curve vanilla bodies are filler (3).
+- Synergy cards must come with support. Late picks flex or splash, they don't pivot. 2-5 rares per deck. Weak cards still make decks.
+
+## Measures (tracked in every cycle report)
+
+- **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
+- **Critic complaints per draft**: from `triage.json`. Should fall over cycles.
+- **Alex's flags per draft**: from site feedback. The number that matters most.
+- **Guardrails**: printed by `engine/sim.mjs`; a cycle that breaks one does not ship.
+
+## Change budget
+
+One cycle may change at most 300 cards through `data/fixes/`, add at most 5 tags, and ship at most 1 offer-logic change. Bigger moves go to Alex as a decision in the cycle report.
+
+## Scores without Alex grading
+
+Scores are refined by evidence, not by re-grading:
+- **Disagreement**: a card critics keep taking over higher-scored cards (or passing despite a high score) is queued for re-scoring.
+- **Comparison, not absolute grading**: a queued card is placed among 6-8 trusted reference cards of the same type and mana value (Alex's examples and overrides first) by three independent agents; the median is applied only if it differs from the current score.
+- **Alex's drafts**: every draft log he sends shows which bundle he took and which cards he benched; repeated benching of a high-scored card, or picking against the engine's favorite, is a re-score signal.
+- **Consistency**: `data/pool-full/report.md` lists near-identical cards with different scores.

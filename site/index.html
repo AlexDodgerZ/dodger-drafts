@@ -94,6 +94,24 @@ aside h2{margin-bottom:8px}
 .mini:hover,.mini:focus-visible{z-index:5}
 @media(prefers-reduced-motion:no-preference){.mini{transition:transform .12s}.mini:hover{transform:translateY(-6px)}}
 .empty{font-size:13px;color:var(--mute);padding:8px 0}
+.side{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+button.flag{min-height:40px;padding:0 12px;background:transparent;color:var(--mute);font-size:14px}
+button.flag[data-on=true]{color:var(--accent);border-color:var(--accent)}
+.fbform{grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:10px}
+.fbform h3,.fbp h3{font:700 14px/1.2 "Source Sans 3",system-ui,sans-serif;margin:0;color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:40px;padding:0 12px;border-radius:20px;font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+textarea{font:inherit;width:100%;min-height:84px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
+textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.pickflag{margin:0 0 14px}
+.fbp{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.fbl{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px;font-size:13px}
+.fbl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:6px 8px}
+.fbl li.sent{opacity:.55}
+.fbl b{display:block}
+.fbl button{min-height:32px;padding:0 10px;font-size:13px}
 label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);min-height:44px}
 @media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static}}
 @media(max-width:600px){.bundle{grid-template-columns:minmax(0,1fr)}.cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.cards .card{scroll-snap-align:start}.take{width:100%}}
@@ -110,7 +128,7 @@ label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mut
 </div>
 <div class="wrap">
   <main id="main"></main>
-  <aside id="pool"></aside>
+  <aside><div id="pool"></div><div id="fb" class="fbp"></div></aside>
 </div>
 <script type="module">
 import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepareCards } from "./engine.js";
@@ -119,6 +137,8 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false;
 let sortMode = "mv";
+let VER = "dev", flagOpen = null, fbMsg = "";
+const REPO = "AlexDodgerZ/dodger-drafts";
 try { sortMode = localStorage.getItem("bd-sort") || "mv"; } catch {}
 const imgUrl = (c) => c.img ? "https://cards.scryfall.io/normal/" + c.img : (c.image || "");
 const cardText = (c) => (TEXT ? TEXT[c.id] : c.text) || "";
@@ -199,7 +219,123 @@ function applySuggestion() {
   side = new Set(st.pool.filter((c) => !keep.has(c.id)).map((c) => c.id));
 }
 
+// ---------- feedback: flag bundles and picks while drafting; notes stay in this browser until sent as one GitHub issue ----------
+const REASONS = {
+  bundle: ["Cards don't belong together", "Synergy card without support", "Too weak", "Too strong", "Wrong for my pool", "Wrong tags or score", "Shouldn't be in the card pool", "Great bundle"],
+  pick: ["No real choice", "Nothing fits my deck", "All three too similar", "Pushed off my colors", "Great pick"],
+  draft: ["Deck came together", "Deck never came together", "Too many dead picks", "Colors never settled", "Needed fixing and never saw it", "Loved it"],
+};
+const notes = () => store.get("bd-notes", []);
+const STYLE = { spike: "s", package: "p", toolkit: "t", flex: "f", splash: "x" };
+// Compact replayable record of a draft, made only of URL-safe characters: v1.seed.version~<chosen><styles>.<9 ids>~...~S.<sideboard ids>
+function draftLog() {
+  const picks = st.history.map((h) => h.chosen + h.offer.bundles.map((b) => STYLE[b.style] || "o").join("") + "." + h.offer.bundles.flatMap((b) => b.cards.map((c) => c.id)).join("."));
+  return ["v1." + st.seed + "." + VER, ...picks, "S" + [...side].map((id) => "." + id).join("")].join("~");
+}
+function saveLog() {
+  if (!st || !st.history.length) return;
+  const logs = store.get("bd-logs", {});
+  logs[st.seed] = draftLog();
+  const keys = Object.keys(logs);
+  for (const k of keys.slice(0, Math.max(0, keys.length - 6))) delete logs[k];
+  store.set("bd-logs", logs);
+}
+const noteKey = (n) => [n.seed, n.pick, n.scope, n.bundle ?? ""].join("|");
+function flagContext(scope, i) {
+  const offer = st.offers[st.offers.length - 1];
+  const b = scope === "bundle" ? offer.bundles[i] : null;
+  const top = profile(st.pool).top.join("");
+  return {
+    seed: st.seed, scope, pick: scope === "draft" ? 0 : st.pick + 1, bundle: b ? "ABC"[i] : null,
+    cards: b ? b.cards.map((c) => c.name) : scope === "pick" ? offer.bundles.map((x) => x.cards.map((c) => c.name).join(" + ")) : [],
+    pool: `${st.pool.length} cards${top ? ", " + top : ""}`,
+    engine: b ? [b.style, b.theme, b.splash ? "off-color " + b.splash : "", "value " + b.value.toFixed(0)].filter(Boolean).join(" · ") : "",
+  };
+}
+function flagForm(scope, i) {
+  const ctx = flagContext(scope, i);
+  const old = notes().find((n) => noteKey(n) === noteKey(ctx)) || {};
+  const chip = (label, group, on) => `<button type="button" class="chip" data-chip="${group}" aria-pressed="${on ? "true" : "false"}">${esc(label)}</button>`;
+  const title = scope === "bundle" ? `Flag bundle ${ctx.bundle}` : scope === "pick" ? "Note on this whole pick" : "Note on this draft";
+  return `<div class="fbform" id="fbform" data-scope="${scope}" data-i="${i ?? ""}">
+    <h3>${title}</h3>
+    ${scope === "bundle" ? `<div><div class="note">About which card? Leave all off for the whole bundle.</div><div class="chips">${ctx.cards.map((n) => chip(n, "about", (old.about || []).includes(n))).join("")}</div></div>` : ""}
+    <div class="chips">${REASONS[scope].map((r) => chip(r, "reason", (old.reasons || []).includes(r))).join("")}</div>
+    <textarea id="fbtext" aria-label="Your note" placeholder="What's on your mind? Optional.">${esc(old.text || "")}</textarea>
+    <div class="row"><button class="take" id="fbsave">Save note</button><button id="fbcancel">Cancel</button>${old.id ? `<button data-del="${old.id}">Delete note</button>` : ""}</div>
+  </div>`;
+}
+function saveFlag() {
+  const f = $("fbform");
+  const scope = f.dataset.scope, i = f.dataset.i === "" ? null : +f.dataset.i;
+  const on = (g) => [...f.querySelectorAll(`[data-chip=${g}][aria-pressed=true]`)].map((x) => x.textContent);
+  const n = { ...flagContext(scope, i), about: on("about"), reasons: on("reason"), text: $("fbtext").value.trim(), ver: VER };
+  if (!n.reasons.length && !n.text) { $("fbtext").focus(); return; }
+  const all = notes().filter((x) => noteKey(x) !== noteKey(n));
+  n.id = Date.now().toString(36) + Math.floor(Math.random() * 1e4).toString(36);
+  all.push(n); store.set("bd-notes", all);
+  flagOpen = null; fbMsg = ""; rerender();
+}
+function noteMd(n) {
+  const where = n.scope === "draft" ? "whole draft" : n.scope === "pick" ? `pick ${n.pick}` : `pick ${n.pick} · bundle ${n.bundle}`;
+  const L = [`### Seed ${n.seed} · ${where}`];
+  if (n.scope === "bundle") L.push(`**Cards:** ${n.cards.join(" · ")}`);
+  if (n.scope === "pick") n.cards.forEach((c, k) => L.push(`**${"ABC"[k]}:** ${c}`));
+  if (n.about && n.about.length) L.push(`**About:** ${n.about.join(" · ")}`);
+  if (n.reasons.length) L.push(`**Reasons:** ${n.reasons.join("; ")}`);
+  L.push(`**Pool then:** ${n.pool}`);
+  if (n.engine) L.push(`**Engine:** ${n.engine}`);
+  if (n.text) L.push("", n.text.split("\n").map((x) => "> " + x).join("\n"));
+  return L.join("\n");
+}
+function feedbackBody() {
+  saveLog();
+  const open = notes().filter((n) => !n.sent);
+  const logs = store.get("bd-logs", {});
+  const seeds = [...new Set(open.map((n) => n.seed))];
+  if (!seeds.length && st && st.history.length) seeds.push(st.seed);
+  const title = open.length ? `[flag] ${open.length} note${open.length > 1 ? "s" : ""} · seed ${seeds.join(", ")}` : `[flag] draft log · seed ${seeds.join(", ")}`;
+  const body = [`Site version ${VER}`, "", ...open.map(noteMd).flatMap((x) => [x, ""]), "<details><summary>Draft logs</summary>", "", ...seeds.filter((x) => logs[x]).map((x) => "`" + logs[x] + "`"), "", "</details>"].join("\n");
+  return { title, body, count: open.length };
+}
+function renderFeedback() {
+  const all = notes();
+  const open = all.filter((n) => !n.sent).length;
+  const label = (n) => (n.scope === "draft" ? "Whole draft" : n.scope === "pick" ? `Pick ${n.pick}` : `Pick ${n.pick} · ${n.bundle}`) + ` · seed ${n.seed}`;
+  $("fb").innerHTML = `<h2>Feedback${open ? " · " + open : ""}</h2>
+    <p class="note">Flag a bundle or a pick as you draft. Notes stay in this browser until you send them; sending opens one GitHub issue with all of them.</p>
+    ${all.length ? `<ul class="fbl">${all.map((n) => `<li class="${n.sent ? "sent" : ""}"><span><b>${esc(label(n))}${n.sent ? " · sent" : ""}</b>${esc([...(n.about || []), ...n.reasons].join(", "))}${n.text ? " — " + esc(n.text.slice(0, 90)) + (n.text.length > 90 ? "…" : "") : ""}</span><button data-del="${n.id}" aria-label="Delete note">Delete</button></li>`).join("")}</ul>` : ""}
+    <div class="row"><button class="take" id="fbsend">${open ? `Send ${open} to GitHub` : "Send this draft's picks"}</button><button id="fbcopy">Copy</button>${all.some((n) => n.sent) ? `<button id="fbclear">Clear sent</button>` : ""}</div>
+    <p class="note" id="fbmsg" role="status">${esc(fbMsg)}</p>`;
+}
+async function sendFeedback(copyOnly) {
+  const { title, body, count } = feedbackBody();
+  let url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  let copied = false;
+  if (copyOnly || url.length > 7500) { try { await navigator.clipboard.writeText(body); copied = true; } catch {} }
+  if (copyOnly) { fbMsg = copied ? "Copied." : "Couldn't copy from this browser."; renderFeedback(); return; }
+  if (url.length > 7500) url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent("(Paste the copied notes here.)")}`;
+  window.open(url, "_blank", "noopener");
+  store.set("bd-notes", notes().map((n) => ({ ...n, sent: true })));
+  fbMsg = (count ? `Opened GitHub with ${count} note${count > 1 ? "s" : ""}.` : "Opened GitHub with this draft's picks.") + " Submit the issue there." + (copied ? " It was too long for a link, so the text is on your clipboard: paste it into the issue." : "");
+  renderFeedback();
+}
+document.addEventListener("click", (e) => {
+  const fl = e.target.closest("[data-flag]");
+  if (fl && st) { const v = fl.dataset.flag; flagOpen = v === "pick" || v === "draft" ? { scope: v, i: null } : { scope: "bundle", i: +v }; rerender(); const ta = $("fbtext"); if (ta) ta.focus(); return; }
+  const ch = e.target.closest("[data-chip]");
+  if (ch) { ch.setAttribute("aria-pressed", ch.getAttribute("aria-pressed") === "true" ? "false" : "true"); return; }
+  if (e.target.closest("#fbsave")) return saveFlag();
+  if (e.target.closest("#fbcancel")) { flagOpen = null; rerender(); return; }
+  const del = e.target.closest("[data-del]");
+  if (del) { store.set("bd-notes", notes().filter((n) => n.id !== del.dataset.del)); flagOpen = null; rerender(); return; }
+  if (e.target.closest("#fbsend")) return void sendFeedback(false);
+  if (e.target.closest("#fbcopy")) return void sendFeedback(true);
+  if (e.target.closest("#fbclear")) { store.set("bd-notes", notes().filter((n) => !n.sent)); fbMsg = ""; renderFeedback(); }
+});
+
 function renderPool() {
+  renderFeedback();
   const pool = st ? st.pool.filter((c) => !side.has(c.id)) : [];
   const p = profile(pool);
   const max = Math.max(1, ...Object.values(p.color));
@@ -217,11 +353,15 @@ function renderPool() {
 function renderOffer() {
   const offer = st.offers[st.offers.length - 1];
   $("status").textContent = `Pick ${st.pick + 1} of ${st.cfg.picks} · seed ${st.seed}`;
+  const flagged = new Set(notes().filter((n) => n.seed === st.seed && n.pick === st.pick + 1).map((n) => n.bundle || "pick"));
   $("main").innerHTML = offer.bundles.map((b, i) => `<section class="bundle" aria-label="Bundle ${i + 1}">
       <div><div class="cards">${b.cards.map((c) => card(c)).join("")}</div>
       ${$("scores").checked ? `<div class="note dbg">${esc(b.style)}${b.theme ? " · " + esc(b.theme) : ""}${b.splash ? " · off-color " + esc(b.splash) : ""} · value ${b.value.toFixed(0)}</div>` : ""}</div>
-      <button class="take" data-take="${i}">Take these 3</button></section>`).join("") +
-    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built.</p>` +
+      <div class="side"><button class="take" data-take="${i}">Take these 3</button>
+        <button class="flag" data-flag="${i}" data-on="${flagged.has("ABC"[i])}">${flagged.has("ABC"[i]) ? "Flagged · edit" : "Flag"}</button></div>
+      ${flagOpen && flagOpen.scope === "bundle" && flagOpen.i === i ? flagForm("bundle", i) : ""}</section>`).join("") +
+    `<div class="pickflag">${flagOpen && flagOpen.scope === "pick" ? `<section class="bundle">${flagForm("pick", null)}</section>` : `<button class="flag" data-flag="pick" data-on="${flagged.has("pick")}">${flagged.has("pick") ? "Note on this pick · edit" : "Note on this whole pick"}</button>`}</div>` +
+    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
     `<section class="tracker" id="tracker"></section>`;
   renderTracker();
 }
@@ -232,6 +372,7 @@ function renderDeck() {
       <div class="note">Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares.</div></div>
       <div class="ctl"><b id="deckcount"></b> <button id="copy">Copy list</button></div></div>
     <p class="note" id="copied"></p>
+    <div class="pickflag">${flagOpen && flagOpen.scope === "draft" ? `<section class="bundle">${flagForm("draft", null)}</section>` : `<button class="flag" data-flag="draft" data-on="${notes().some((n) => n.seed === st.seed && n.scope === "draft")}">Note on this draft</button>`}</div>
     <section class="tracker" id="tracker"></section>`;
   renderTracker();
   $("copy").onclick = async () => {
@@ -244,7 +385,7 @@ function renderDeck() {
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
-  deck = null; side = new Set(); touched = false;
+  deck = null; side = new Set(); touched = false; flagOpen = null; fbMsg = "";
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
   nextOffer(st); renderOffer(); renderPool();
@@ -254,27 +395,28 @@ function start(seed) {
 function finish() {
   const r = store.get("bd-recent", []); r.push([...st.seen]); store.set("bd-recent", r.slice(-3));
   const mine = side; applySuggestion(); for (const id of mine) side.add(id); // keep anything you sideboarded yourself
-  renderDeck(); renderPool();
+  saveLog(); renderDeck(); renderPool();
 }
 
 $("main").addEventListener("click", (e) => {
   const t = e.target.closest("[data-take]");
   if (t && st && !isDone(st)) {
-    pickBundle(st, +t.dataset.take);
+    pickBundle(st, +t.dataset.take); flagOpen = null; saveLog();
     if (isDone(st)) finish(); else { nextOffer(st); renderOffer(); renderPool(); }
     scrollTo({ top: 0 });
     return;
   }
   const mv = e.target.closest("[data-move]");
-  if (mv && st) { const id = mv.dataset.move; side.has(id) ? side.delete(id) : side.add(id); touched = true; renderTracker(); renderPool(); return; }
+  if (mv && st) { const id = mv.dataset.move; side.has(id) ? side.delete(id) : side.add(id); touched = true; saveLog(); renderTracker(); renderPool(); return; }
   const so = e.target.closest("[data-sort]");
   if (so) { sortMode = so.dataset.sort; try { localStorage.setItem("bd-sort", sortMode); } catch {} renderTracker(); return; }
-  if (e.target.closest("#suggest") && st) { applySuggestion(); touched = true; renderTracker(); renderPool(); }
+  if (e.target.closest("#suggest") && st) { applySuggestion(); touched = true; saveLog(); renderTracker(); renderPool(); }
 });
 $("go").onclick = () => { const v = parseInt($("seed").value, 10); start(Number.isFinite(v) && v !== (st && st.seed) ? v : Math.floor(Math.random() * 1e6)); };
 $("seed").addEventListener("keydown", (e) => { if (e.key === "Enter") { const v = parseInt($("seed").value, 10); if (Number.isFinite(v)) start(v); } });
 $("scores").onchange = rerender;
 
+fetch("./version.json").then((r) => r.json()).then((v) => { VER = v.sha || "dev"; }).catch(() => {});
 fetch("./cards.json").then((r) => r.json()).then((data) => {
   CARDS = prepareCards(data);
   const m = location.hash.match(/^#seed-(\d+)$/);

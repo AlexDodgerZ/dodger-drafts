@@ -1,0 +1,75 @@
+#!/usr/bin/env python3
+"""Data rules applied on every rebuild, after annotations and score overrides. Usage: apply_rules.py IN.json OUT.json
+1. Expensive cards: "needs ramp" is dropped from cards with mana value 5+ whose gap is at most 1
+   (the engine reads mana value and adds the ramp bonus itself; the tag stays only on real ramp build-arounds).
+2. Cycle fixes (data/fixes/*.txt) from the improvement process; never applied to cards Alex reviewed.
+3. Alex's examples (data/examples/*.txt) are applied to their cards and win over everything else."""
+import json, sys, os
+sys.path.insert(0, os.path.dirname(__file__))
+import examples
+src, dst = sys.argv[1], sys.argv[2]
+cards = json.load(open(src)); V = examples.vocab()
+ROLES, COMPUTED = set(V["roles"]), set(V["computedIs"])
+
+n = 0
+for c in cards:
+    if c.get("reviewed") or c.get("land"): continue
+    needs = c.get("needs", [])
+    if "ramp" in needs and c.get("cmc", 0) >= 5 and c["ps"] - c["pu"] <= 1:
+        c["needs"] = [t for t in needs if t != "ramp"]
+        if not c["needs"]: c["ps"] = c["pu"]
+        n += 1
+print(f"rule expensive-not-tagged: 'ramp' need dropped from {n} cards")
+
+# 2. Cycle fixes: data/fixes/*.txt, one per line:  Card Name | ops | reason
+#    ops (space-separated): pu=N ps=N needs=a,b needs+=a needs-=a is+=a is-=a roles+=a roles-=a cull
+#    They never touch a card Alex scored or tagged himself.
+import glob
+by = {c["name"]: c for c in cards}
+fixed = culled = skipped = 0
+for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt"))):
+    for raw in open(path, encoding="utf-8"):
+        line = raw.split("#")[0].strip()
+        if not line: continue
+        parts = [x.strip() for x in line.split("|")]
+        c = by.get(parts[0])
+        if not c or len(parts) < 2: print(f"FIX {os.path.basename(path)}: can't apply '{line[:60]}'"); continue
+        if c.get("reviewed"): skipped += 1; continue
+        for op in parts[1].split():
+            if op == "cull": c["cull"] = True; culled += 1; continue
+            m = __import__("re").match(r"^(pu|ps|needs|is|roles)(\+=|-=|=)(.+)$", op)
+            if not m: print(f"FIX {os.path.basename(path)}: unknown op '{op}' on {parts[0]}"); continue
+            k, how, v = m.groups()
+            if k in ("pu", "ps"): c[k] = int(v)
+            else:
+                cur = [] if how == "=" else list(c.get(k, []))
+                for t in v.split(","):
+                    if how == "-=": cur = [x for x in cur if x != t]
+                    elif t not in cur: cur.append(t)
+                c[k] = cur
+        c["ps"] = max(c["ps"], c["pu"])
+        if not c.get("needs") and c["ps"] > c["pu"]: c["ps"] = c["pu"]
+        c["fixed"] = os.path.basename(path)
+        fixed += 1
+cards = [c for c in cards if not c.get("cull")]
+print(f"cycle fixes: {fixed} applied, {culled} culled, {skipped} skipped (card reviewed by Alex)")
+
+by = {c["name"]: c for c in cards}
+applied = 0
+for ex in examples.parse():
+    c = by.get(ex["name"])
+    if not c: print("EXAMPLE: no card named", ex["name"]); continue
+    c["exPrev"] = {"is": list(c.get("is", [])), "roles": list(c.get("roles", [])), "needs": list(c.get("needs", [])), "pu": c["pu"], "ps": c["ps"]}
+    for t in ex["is"] or []:
+        if t in COMPUTED: continue                # a rule has to produce it; check_examples reports if none does
+        key = "roles" if t in ROLES else "is"
+        if t not in c.setdefault(key, []): c[key].append(t)
+    if ex["needs"] is not None: c["needs"] = list(ex["needs"])
+    if "pu" in ex: c["pu"] = ex["pu"]
+    if "ps" in ex: c["ps"] = ex["ps"]
+    if not c["needs"] and c["ps"] > c["pu"]: c["ps"] = c["pu"]
+    c["ps"] = max(c["ps"], c["pu"])
+    c["reviewed"] = "example:" + ex["file"]
+    applied += 1
+print(f"{applied} examples applied")
+json.dump(cards, open(dst, "w"), ensure_ascii=False, separators=(",", ":"))
