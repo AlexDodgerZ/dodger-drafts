@@ -127,3 +127,16 @@ Run automatically by the merge step; failures go back to the annotator.
 - **Similar cards, similar scores:** cards with the same mana value, card type and power/toughness and little text should be within 1 of each other.
 - **Distribution:** per rarity, the average and spread of `pu` should look like the test pool's (commons 4.1, uncommons 4.3, rares 4.6, mythics 5.2). Older sets will run lower; a modern-era batch far off gets a second look. A batch far off gets a second look.
 - **17lands check (when data is available):** compare scores to win rates for sets 17lands covers, and flag cards that disagree strongly for a person to decide. 17lands is a check, not the answer: its win rates come from normal retail drafts, not from this format.
+
+## 9. Clarifications from the 3,000-card pass (v1.1)
+
+Eight annotators hit the same judgment calls repeatedly; these are now the rule.
+
+- **Seeded tags that the engine computes** (instant/sorcery, artifact, enchantment, Equipment, Vehicle "is" tags; keyword evasion such as flying; `cheap-creature`) need no op. The merge and the engine handle them.
+- **Remove seeded needs on self-sufficient cards.** Flashback, unearth, escape, disturb, self-recursion and self-mill don't need a graveyard deck; cards that sacrifice only themselves or their own tokens don't need sacrifice fodder; cards that care about the opponent's artifacts or enchantments don't need yours; charge, -1/-1 and other counters are not `counters` (+1/+1).
+- **Land search is `fixing`, not `tutor`.** `tutor` is for nonland cards.
+- **One-color hosers are `x`** (Scarabs, Circles of Protection, "whenever an opponent casts a red spell"). Lands that are strictly worse than a basic land score 1, not `x`. Narrow but main-deckable cards score 1–3, not `x`.
+- **Creature-type needs:** `r:tribe-<type>` works for any subtype on the type line, including Shrine and Gate. "Choose a creature type" payoffs use `r:tribe-any`.
+- **Mono-color cards whose abilities need another color:** score the castable part as `pu` and use `r:multicolor` for the rest.
+- **A needs tag with equal scores is fine.** It marks a light preference and helps the engine bridge themes.
+- **Needs with no tag yet** (party, venture, heroic, madness/discard, devotion, poison, legendary): propose with `?:`, keep `ps = pu`, and say in the comment what `ps` would be. These will be scored when the tag is added.
