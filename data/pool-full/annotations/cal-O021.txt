@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # 3-mana 4/5 flier once stationed; charge counters not +1/+1; tappers with high power station faster
+1 5 7 r:ramp   # 7-mana mass reanimation; keep P:graveyard (creatures in yard)
+2 3 5   # 5-mana 5/4; attack-sac draws; keep P:artifacts,sacrifice
+3 3 4   # 3-mana 3/2; landfall tap/untap; keep P:landfall
+4 6 6   # card-advantage engine paying life; BBB
+5 3 5 r:creatures   # slow 6-mana enchantment; value per creature cast
+6 6 6 +removal   # swap a weak creature for their best
+7 2 4 -e:graveyard r:tribe-goblin|shaman   # kinship discard hits opponent
+8 2 2   # opponent's permanents enter tapped; minor tempo
+9 5 6 -ramp +removal r:ramp   # 7-mana steal anything, split second
+10 5 5   # 3-mana 3/2 raid card draw
+11 4 4   # 6-mana instant two-for-one tempo
+12 2 5 r:sacrifice   # threaten plus rummage; wants sac outlet
+13 4 5   # 4 to face + 1 ping; flips into 4/4 prowess amplifier; keep P:spells
+14 4 4 +removal   # 6-mana instant; turn their bomb into a copy of a dork

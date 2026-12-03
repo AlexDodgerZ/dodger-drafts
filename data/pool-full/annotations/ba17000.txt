@@ -1,0 +1,100 @@
+17000 3 3
+17001 3 5 r:sacrifice   # revolt 4/3 for 2
+17002 5 5 -p:sacrifice -burn   # ETB fight + draw
+17003 5 6 -p:graveyard r:artifacts   # looter; artifact discards become thopters
+17004 3 3
+17005 2 2   # blocker that also shuts off your ETBs
+17006 4 4 -e:graveyard   # mills the opponent
+17007 2 2   # slow exile mana sink
+17008 4 4 -tutor
+17009 3 3
+17010 2 4
+17011 2 2
+17012 2 2
+17013 2 2
+17014 4 5 r:creatures
+17015 3 3
+17016 6 6
+17017 2 2 -e:graveyard
+17018 4 4
+17019 1 1   # steals opponent's Equipment only
+17020 2 2
+17021 5 5
+17022 3 4 r:tribe-vampire
+17023 2 2   # self-mill enabler
+17024 3 3
+17025 4 4
+17026 6 6 -p:graveyard   # wrath or historic reanimation
+17027 2 2
+17028 2 4 r:multicolor   # wants another gold permanent
+17029 5 6 r:tribe-cleric|rogue|warrior|wizard
+17030 3 3 -card-advantage   # bounty gives the opponent cards in 1v1
+17031 2 3 -removal
+17032 3 4 r:tribe-any
+17033 6 6
+17034 1 1 x   # discard only hits opponent's Spirit/Arcane
+17035 3 3
+17036 1 1
+17037 4 4
+17038 3 4
+17039 1 1 x   # landwalk hoser
+17040 6 6
+17041 3 4 -tutor -p:sacrifice r:artifacts   # wants Clues/Food
+17042 4 4
+17043 1 2 r:spells   # 4-mana Twincast; commander clause blank
+17044 7 7
+17045 3 3
+17046 4 4
+17047 5 6 r:graveyard
+17048 4 4
+17049 3 3
+17050 1 1
+17051 2 7   # 3-mana 5/5 flier that manifests every turn; needs six cards in yard
+17052 1 1 -ramp   # needs tax cards
+17053 1 1
+17054 3 3 -recursion
+17055 1 1 -p:graveyard
+17056 1 1 -p:sacrifice   # symmetric
+17057 3 3 -p:graveyard   # anchor; self-mill
+17058 1 2 -p:sacrifice r:artifacts
+17059 1 1 x   # red/green hoser
+17060 4 4
+17061 3 4 r:creatures
+17062 2 2
+17063 2 4 r:tokens
+17064 2 3 -p:graveyard r:artifacts
+17065 4 4
+17066 4 4
+17067 6 7 r:sacrifice   # threaten mode wants a sac outlet
+17068 2 4
+17069 2 3 -p:graveyard r:tribe-spirit
+17070 1 1 x   # blue hoser
+17071 5 6 r:ramp
+17072 5 5
+17073 5 7 r:ramp
+17074 2 4 r:tribe-vampire
+17075 7 7
+17076 4 4
+17077 4 5 r:x-spells
+17078 1 1
+17079 2 2 -tutor   # Mercenary search is near-blank
+17080 3 3
+17081 2 3 r:tribe-gate
+17082 6 6
+17083 4 5 r:sacrifice
+17084 6 6 -e:graveyard   # Control Magic; opponent can pay two cards to undo
+17085 3 5 -p:graveyard r:discard   # mayhem makes it one-sided
+17086 3 3
+17087 2 2
+17088 3 4 r:ramp
+17089 6 6 -p:sacrifice
+17090 2 2
+17091 4 5
+17092 4 4
+17093 3 4 r:creatures
+17094 2 2
+17095 3 4 r:tribe-elemental
+17096 1 2 -p:sacrifice r:tokens
+17097 3 3
+17098 3 3
+17099 6 6

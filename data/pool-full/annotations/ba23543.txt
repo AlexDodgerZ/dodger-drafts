@@ -1,0 +1,100 @@
+23543 2 3 -p:counters r:ramp
+23544 4 4
+23545 3 3
+23546 2 4
+23547 3 3 # lieutenant needs commander
+23548 1 1
+23549 5 5 -p:sacrifice
+23550 2 2
+23551 3 3 # grandeur blank in singleton
+23552 1 1
+23553 5 6
+23554 3 3
+23555 4 4
+23556 4 4
+23557 2 2
+23558 2 2
+23559 3 5 r:ramp
+23560 3 5 r:tribe-ally
+23561 2 2
+23562 2 3
+23563 6 6
+23564 7 8 r:ramp
+23565 4 4
+23566 7 7
+23567 2 4 -p:graveyard
+23568 4 4
+23569 4 4
+23570 5 7 -p:graveyard r:tribe-elf
+23571 3 4 -p:graveyard r:spells
+23572 3 3
+23573 5 5
+23574 3 4 r:counters
+23575 5 5
+23576 6 6
+23577 1 1
+23578 3 3
+23579 4 4 -p:sacrifice
+23580 4 4 -tutor
+23581 1 1
+23582 6 6
+23583 3 4 -p:graveyard r:artifacts
+23584 6 6
+23585 4 4
+23586 2 2
+23587 4 4
+23588 8 8
+23589 3 3
+23590 3 4
+23591 4 5
+23592 4 5 -p:graveyard -p:sacrifice
+23593 4 4 -p:sacrifice
+23594 7 7
+23595 4 5 r:tribe-elf
+23596 9 9
+23597 3 3
+23598 2 4 -p:sacrifice r:artifacts # needs Clues to transform
+23599 2 2 -removal
+23600 1 1 -p:sacrifice
+23601 2 4
+23602 1 1
+23603 4 6 r:discard
+23604 2 3 -p:counters r:tribe-dragon
+23605 5 6 r:tribe-rogue|warlock|pirate|assassin|mercenary # outlaws
+23606 5 5 -p:sacrifice
+23607 5 5
+23608 4 5
+23609 5 6 r:lessons
+23610 3 3 -p:graveyard
+23611 6 6
+23612 2 2
+23613 3 3
+23614 5 5
+23615 4 5 r:legendary
+23616 3 3
+23617 4 5 r:tribe-knight
+23618 5 6
+23619 3 3 -p:artifacts -p:counters
+23620 5 5 -tutor
+23621 4 4
+23622 4 4
+23623 5 6
+23624 1 1
+23625 7 7 -tutor -recursion # Monk search blank
+23626 3 3
+23627 3 4 r:equipment
+23628 2 2
+23629 4 6
+23630 2 3 r:big-creatures # crew 6
+23631 1 1
+23632 2 2
+23633 2 3 r:tribe-dinosaur
+23634 7 7
+23635 8 8
+23636 5 5
+23637 2 2
+23638 1 1 -p:sacrifice
+23639 4 4
+23640 1 5
+23641 2 2
+23642 6 7 -p:graveyard r:legendary r:artifacts

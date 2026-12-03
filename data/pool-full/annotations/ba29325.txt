@@ -1,0 +1,100 @@
+29325 2 3 r:tribe-sliver   # 3-mana two 1/1 Slivers
+29326 6 6 -p:graveyard   # 3-mana 3/4 vigilance with prepared Regrowth
+29327 7 7   # 3-mana 4/5 menace, gives them one deathtouch counter
+29328 4 5   # 5-mana 3/3 flier, grows on lifegain; keep P:lifegain
+29329 2 2   # hexproof Aura, one blocker max
+29330 5 5   # instant edict + damage, or Run team pump
+29331 4 4   # 2-mana pick one of three
+29332 3 3   # 3-mana 1/3 flier, +1/+0 to attackers
+29333 3 4 -p:graveyard   # 2-mana 2/2 self-recursion, crews like power 4; keep P:vehicles
+29334 6 6   # 3-mana Arrest + scry 2
+29335 4 5 r:counters   # 3-mana 4/4, can't attack alone without a counter
+29336 4 4   # 4-mana 2/4, first strike pump each attack
+29337 3 4 -p:graveyard r:etb   # 1/1 copy of a creature, flashback
+29338 4 4   # 4-mana freeze Aura
+29339 3 3   # slow pinging Equipment, equip 4
+29340 3 3   # +1/+1 equip 3, venture on attack
+29341 1 1   # 1-mana 1/1 peek
+29342 2 2   # 2-mana 2/2; Yanggu ability blank
+29343 5 5   # 3-mana 3-color 4/2 vigilance, finds a creature on death
+29344 7 8 r:enchantments   # 6-mana 6/6 flier vigilance; exile on attack when enchanted
+29345 4 4   # X GGG Hydra; commander clause blank
+29346 4 4   # 2-mana 1/3, draws in aggressive turns
+29347 2 2   # +0/+3, phase out
+29348 4 5 r:tribe-assassin   # impulse two; freerunning X
+29349 5 5   # 4-mana four 1/1s
+29350 3 3   # 2-mana 1/2 connive
+29351 1 3 ?:planeswalkers   # 3-mana 1/3 cheats planeswalkers for a turn; ?planeswalkers = planeswalker cards
+29352 3 4 r:tribe-dragon   # 2-mana 2/2, flies with a Dragon
+29353 3 3   # 3-mana rock + venture
+29354 1 1 x   # black hoser Aura
+29355 2 2   # slow mill-for-Zombie artifact
+29356 3 3   # strive +2/+2 untap
+29357 4 5 r:etb   # 5-mana 4/5 vigilance, exiles your creatures to grow; flicker with ETB creatures
+29358 2 2   # symmetric land wipe
+29359 1 3 r:minus-counters   # kills creatures with -1/-1 counters each upkeep
+29360 3 4   # 2-mana 3/3 defender, attacks after spells; keep P:spells
+29361 3 3   # 3-mana discard two, cycling
+29362 2 4 r:artifacts   # sac artifact for impulse draw; keep P:sacrifice
+29363 1 2 -p:graveyard r:enchantments   # 1-mana 1/1, sac to regrow an enchantment
+29364 2 2 -removal   # 1 damage to opponent per upkeep with small hand
+29365 6 6   # 5-mana walker: drain 2 or raise dead; keep P:graveyard
+29366 4 4   # can't die while you control a creature
+29367 6 6   # 3-mana 3-color 3/4 trample, drain 2
+29368 2 3 r:tribe-phyrexian   # colorless land, Phyrexian-only fixing
+29369 1 5 r:legendary   # legendary X burn to three targets
+29370 2 3   # 1-mana 1/1, sac to protect countered creature; keep P:counters
+29371 6 7 r:ramp   # 7-mana 10/10, attacks as 20/20
+29372 4 5   # 6-mana regrow creature + damage by its power; keep P:graveyard
+29373 1 1 -p:sacrifice -e:graveyard   # sac everything for 5 life loss
+29374 2 2   # 1-mana 1/1, R firebreathing
+29375 2 4   # colorless land, artifact-scaled dig; keep P:artifacts
+29376 4 4   # 5-mana 4/4 vigilance menace
+29377 5 6 r:spells   # 4-mana 4/3 vigilance menace, 6/5 after two spells
+29378 5 5   # 4-mana 2/2 repeatable X damage to combatants
+29379 4 4   # 3-color 3/4 ward, symmetric draw two; keep P:graveyard
+29380 5 5 -ramp   # 4-mana destroy nonland permanent, they get two Treasures
+29381 1 2   # sac creature ritual for creatures; keep P:sacrifice
+29382 1 1   # fog
+29383 5 5   # 1-mana 5 damage, discard or pay 5
+29384 5 5   # 4-mana 4/3 raid looter
+29385 6 6   # draw two flier, evoke
+29386 5 5   # 4-mana flash counter on 2/2
+29387 1 2 r:enchantments   # 7-mana epic enchantment cheat
+29388 1 1   # 4+4 mana to cheat historic permanents
+29389 4 6 r:tribe-goblin   # 2-mana Goblin pinger, scales with Goblins
+29390 5 5   # 2-mana 1/3 any-color dork
+29391 3 5 r:ramp   # 8-mana 7/7 cascade
+29392 2 2   # X damage to fliers only
+29393 1 1   # 4-mana 2/2 banding, artifact-ability tax
+29394 3 5 r:tokens   # 3-mana 1/3 trample haste, power doubles per creature entering
+29395 2 2   # +0/+2 prevention Equipment
+29396 3 3   # 3-mana 2/3, leaves a Spawn; myriad blank in 1v1
+29397 3 3   # pinger Equipment, equip 3
+29398 6 6   # 1-mana creature dig or instant exile (leaves a 3/3)
+29399 4 4   # 2-mana instant artifact/enchantment/planeswalker kill
+29400 3 3   # instant enchantment kill, clash bonus
+29401 1 1 -p:graveyard   # land sacrifice
+29402 4 4   # deathtouch cantrip trick
+29403 3 4 r:tribe-sliver   # 2-mana 2/2 Sliver reach lord
+29404 7 7   # 3-mana 3/4 vigilance, Map on ETB and attack
+29405 3 5 r:scry   # 2-mana 2/2, counter per scry
+29406 1 1   # untap your nonland permanents each end step
+29407 3 3   # 5-mana 4/5 vanilla
+29408 4 4   # 2-mana instant regrow any card; keep P:graveyard
+29409 2 4 r:tribe-goblin|rogue   # 2-mana 1/1 haste, Goblin/Rogue discount
+29410 8 8   # 6-mana 5/5 flier, drain 5 on death
+29411 6 6 -p:sacrifice   # edict, discard, reanimate best creature
+29412 6 6   # 4-mana lockdown any permanent + 4 life
+29413 3 3   # artifact kill or ping their team
+29414 5 6   # 5-mana 4/3 flier, team pump per noncreature spell; keep P:spells
+29415 4 4   # 4-mana 2/3 flier, pump each combat
+29416 1 1   # haste
+29417 4 4   # 3-mana 1/2 evasive Treasure maker
+29418 3 3   # 3-mana 3/3, can't attack alone
+29419 6 6   # 3-color 3/3, Saproling on ETB and attack, self-recursion; keep P:graveyard,sacrifice
+29420 5 5   # 6-mana edict + draw by power
+29421 2 2 -removal   # kicked 5 to face
+29422 5 5   # 3-mana Pacifism Aura
+29423 5 5   # 3-mana 2/1 + Pest or card
+29424 2 2   # cantrip, permanents enter tapped

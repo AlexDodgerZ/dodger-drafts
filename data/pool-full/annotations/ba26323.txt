@@ -1,0 +1,78 @@
+26323 4 4   # 5-mana 7/7 trample haste, one attack
+26324 6 7 r:ramp r:counters   # 7-mana 5/5 flying trample, eats counters
+26325 4 6 r:tribe-human   # 3 mana 1/1 + Soldier engine per Human
+26326 3 5 r:creatures   # drain per attacker
+26327 6 6   # 1-mana level-up mana sink to 4/4, 6/6 pro everything
+26328 2 2 -tutor   # basic land to hand
+26329 2 2   # 1-mana 2/1 can't block
+26330 7 7   # 1-mana 3 to any target
+26331 2 4 r:counters   # yard hate; shares abilities with countered creatures
+26332 4 4   # one-sided bounce by Island count; foretell
+26333 3 4 r:sacrifice   # 2-mana 0/3, 3 damage on death
+26334 2 2   # +2/+0 goad equipment
+26335 2 2   # 4-mana 2/3 vig morph
+26336 3 3   # can't-attack aura that returns
+26337 6 6   # 5-mana 3/4 flash double strike haste
+26338 4 4   # 1-mana +2/+2 trick
+26339 7 7 -p:sacrifice   # 5-mana 5/5 wither, one-sided ping
+26340 3 4 r:ramp   # 8-mana 11/11 bounces own team
+26341 3 3   # 2-mana 2/1 deathtouch attacker
+26342 3 3   # 1-mana 1/1 haste, power-up double strike
+26343 5 5   # X hydra, counters on death
+26344 6 6   # 6-mana mass reanimate any yard, costs life
+26345 5 5 -tutor   # 6 mana: Beasts + lands
+26346 2 5   # 6-mana spell recaster; keep P:graveyard,spells
+26347 4 4   # 1-mana equip +1/+1 surveil, clue
+26348 3 3   # 2-mana 1/1 lifelink pro MV3+
+26349 1 1   # artifacts/lands enter tapped
+26350 2 2   # 4-mana 0/3 Moat
+26351 3 3   # 5-mana 5/5 pro white, lose 5
+26352 1 1 x   # one-color hoser
+26353 7 7   # 3-mana gold kill creature/artifact
+26354 2 2   # R pump enchantment
+26355 1 2   # symmetric death draws; keep P:sacrifice
+26356 6 6   # 3-mana instant 3 damage + rummage
+26357 4 5 r:sacrifice   # 5-mana 8/3, doubles death triggers; keep P:graveyard
+26358 3 5   # 3-mana 2/2 drain on deaths; keep P:artifacts,sacrifice
+26359 3 4   # 3-mana 2/2 flier, sac pump; keep P:sacrifice
+26360 5 7   # 6-mana 4/4 flier casts free spell; cheap with full yard; keep P:graveyard
+26361 4 5 r:creatures   # team +2/+2 vig lifelink
+26362 4 4 -p:graveyard   # 6-mana instant kill or reanimate
+26363 7 7   # 5-mana 4/4 flier vig, Mercenary per creature ETB
+26364 3 3   # 2-mana instant cantrip, team afterlife
+26365 2 2   # flash aura +1/+1 reach
+26366 6 6 -p:sacrifice   # drain 2 twice then big Horror
+26367 2 4 r:counters   # 2 damage each end step you placed a counter
+26368 4 4 -p:sacrifice   # 3-mana 2/3 repeatable flier pinger
+26369 2 4 r:sacrifice   # threaten + Treasure
+26370 2 2   # 3-mana 0/1 wall
+26371 5 6 r:counters   # 4-mana 3/4 vig, Knights on countered deaths; keep P:sacrifice
+26372 4 5 r:devotion-B r:devotion-G   # 3-mana; yard exile makes deathtouch snakes; 5/5 rarely
+26373 5 5   # 5-mana edict + 2/2
+26374 2 4   # 2-mana 2/2 enchantment discount; keep P:enchantments
+26375 4 4   # 4-mana 3/4, symmetric draw + clues
+26376 4 4   # filter land, counter with spells; keep P:spells
+26377 3 3   # 4-mana 3/2, energy lure
+26378 2 2 -p:graveyard   # 1-mana impulse, self unearth
+26379 1 2 r:sacrifice   # aura drain on death
+26380 4 4   # 6-mana 3/4 flier, team grows on damage
+26381 6 6   # 5-mana 4/4 that doubles
+26382 6 6   # 5-mana 3/4 Zombie engine
+26383 4 5 r:creatures   # team +2/+1 untap instant
+26384 3 3 r:tribe-gate   # 6-mana 3/4 flier
+26385 4 4   # 5-mana 4 damage scry 1
+26386 6 6   # 3-mana instant kill (gives 2/1s) or draw 2
+26387 6 6   # 2-mana mana dork + 7-mana mill-cheat adventure
+26388 2 5 r:artifacts   # 3-mana 1/4; extra Thopter per artifact token
+26389 2 2   # 4-mana 2/2 self-bounce
+26390 6 6   # 5-mana 9/7 vanilla
+26391 8 9 r:ramp   # 7-mana 8/7 flying indestructible haste
+26392 4 4   # 2-mana counter + flying + indestructible
+26393 3 4 r:spells ?:second-spell   # 4-mana 2/3 flier grows on second spell # ?second-spell = two spells a turn enablers
+26394 5 5   # 3-mana edict enchantment
+26395 2 2   # 4-mana 2/5 vanilla
+26396 4 4   # kicked 4 damage to nonfliers and players
+26397 2 4 r:enchantments   # Auras grant unblockable +1/+1
+26398 2 3 -tutor +fixing r:multicolor   # basic to hand; 3-color token sac
+26399 4 5 -p:sacrifice r:ramp   # 7-mana 7/7 trample; sac land ok
+26400 2 4   # 2-mana 2/2, artifacts become equips; keep P:artifacts

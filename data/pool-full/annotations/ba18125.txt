@@ -1,0 +1,100 @@
+18125 5 6 r:equipment   # 3/3 flying first strike for 5; returns Auras/Equipment
+18126 1 2   # 1 life a turn or reanimate a 1-drop; keep P:graveyard
+18127 1 1 x   # no mana cost; only usable spliced onto Arcane
+18128 3 3   # 2/1 forestwalk for 2
+18129 4 4   # 4/2 for 4; venture on land drops
+18130 3 4 -p:graveyard r:spells   # 0/3 rummager; sac to regrow a spell
+18131 4 6 -ramp r:creatures   # all your permanents copy their bomb
+18132 2 4 r:tribe-ally   # 2/3 for 4; Ally lifelink and growth
+18133 3 3   # 4-mana wheel plus one
+18134 1 1   # singleton makes the Demon clause dead; 1/1 for 1
+18135 2 2   # 0/1 shade for 3
+18136 1 1   # 1/1 first strike for 1
+18137 3 3   # 1/5 with expensive draw-two
+18138 2 2   # 3/2 for 3; mill one
+18139 2 2   # 5-mana double the damage dealt this turn
+18140 3 5   # pay 2 to draw on lifegain; lifelink token sink; keep P:lifegain
+18141 2 2   # pick discard
+18142 3 3   # 2/2 plus counter or Servo
+18143 1 5   # becomes 5/5 flying haste when enchantments enter; keep P:enchantments
+18144 2 3 r:creatures   # +1/+0 to attackers
+18145 3 5 r:equipment   # 2/2 ward; free equip on attack
+18146 3 6   # affinity draw three; keep P:artifacts
+18147 5 6 -tutor -p:sacrifice r:tribe-squirrel   # 2-mana mana creature; forage fixing; Squirrel tutor; keep P:graveyard
+18148 2 2   # 5/1 for 4
+18149 3 5   # 3/1 pings per artifact entering; keep P:artifacts
+18150 5 6 r:tribe-assassin|mercenary|pirate|rogue|warlock   # 2/4 plus two Mercenaries; outlaw haste
+18151 2 2   # cantrip with a poison counter
+18152 4 7 r:ramp -p:sacrifice   # 9-mana 9/9 flier saga: two kills, draw two
+18153 1 1   # prevent damage to you on your turn
+18154 7 7   # 5/5 flier for 6; mana sink makes fliers
+18155 3 4   # instant draw three; delirium discount; keep P:graveyard
+18156 2 4 r:ramp   # 10-mana double strike dragon with RRRR upkeep
+18157 3 4 r:tribe-human   # +1/+1 vigilance equip 2; extra power on Humans
+18158 3 5 r:energy   # 1-mana 3/4 needs energy or bounces
+18159 3 3   # 2/2 firebreather
+18160 3 3   # 2/1 for 2 with late drain
+18161 2 5 r:counters   # 4/4 flier for 4; needs counters to keep
+18162 4 4   # 2/2 for 2 with protection tricks
+18163 5 5   # 3/4 crew 1 vehicle for 2; explore
+18164 6 6   # 1/3 pseudo-deathtouch that draws
+18165 1 1   # life per creature card in yard
+18166 2 2   # 5-mana flying/fog activations
+18167 1 1   # counter manipulation
+18168 3 3   # colorless land; unblockable activation
+18169 2 2   # 5/4 trample for 6
+18170 6 7   # 4/4 for 4; earthbends on creature deaths; keep P:sacrifice
+18171 2 2   # tapped Island with mini scry
+18172 2 2   # 2/2 swampwalk for 3
+18173 4 6 r:heroic   # 2/3 flier; recasts targeted spells; keep P:graveyard
+18174 3 5   # 2/2 grows on deaths, cashes counters for mana; keep P:sacrifice
+18175 1 1   # one-shot two-mana rock
+18176 2 2   # defender aura; target can still block
+18177 4 4   # instant pick two of four
+18178 3 4 r:tribe-assassin   # flash +1/+0 first strike; deathtouch for Assassins
+18179 5 6 r:tribe-bird   # 4/5 flier for 5; Fish per Bird
+18180 2 4   # colorless snow land; 4 damage with snow mana; keep P:snow
+18181 3 3   # 1/10 that can swing as 10/1
+18182 2 4 r:scry   # 2/1 unblockable on scry turns
+18183 3 3   # 2/2 flash; copies opponent's counters
+18184 2 2   # 2/2 for 3 with clash
+18185 4 4   # 1/1 reach vigilance deathtouch
+18186 4 4   # 3/3 that discards two to shoot X
+18187 4 5 r:spells   # 4/4 for 2 after another spell
+18188 2 4   # 1/3 prowess; keep P:spells
+18189 5 5   # instant kill MV<=3, Food on your turn
+18190 3 3   # 2/3 that flips to 4/6
+18191 3 3   # 2/6 defender or 6/6 must-attack
+18192 6 7 r:tribe-cleric|rogue|warrior|wizard   # 3/3 flier for 3; party lockdown
+18193 5 5   # 2/1 flash flier with tap
+18194 3 3   # two-creature pump
+18195 3 3   # 4/3 reach for 4
+18196 3 5 -p:artifacts r:tribe-assassin|mercenary|pirate|rogue|warlock   # 5/4 trample; cheaper per outlaw
+18197 4 6 r:tribe-any   # 7-mana one-sided wrath with a tribe
+18198 4 4   # 1-drop that levels to a 5/5 first striker
+18199 2 6 r:tribe-any   # tribal anthem plus draw per tribal creature
+18200 2 2   # soft counter
+18201 4 4 -p:graveyard   # 5/5 reach for 5; token from yard later
+18202 6 7 r:ramp   # 7-mana steal a creature every upkeep
+18203 2 2   # 2/4 that exiles your land
+18204 4 6 r:multicolor   # 2 damage, or kill with a black permanent
+18205 3 3   # 2/1 ritual for BBB
+18206 1 1   # graveyard artifact exile
+18207 2 2   # 5/5 that rarely can attack
+18208 2 4 r:discard   # creature regrowth; madness 0; keep P:graveyard
+18209 2 2 -tutor -p:sacrifice   # sac a land to fetch two basics
+18210 8 8   # 6/5 flier that grows the team
+18211 3 3   # deathtouch plus returns if it dies
+18212 2 3 -p:graveyard r:tribe-desert   # 0/4 wall; pings with a Desert
+18213 2 2   # 1/4 changeling with switch
+18214 3 3 -removal   # 6/4 for 6 that pings players
+18215 3 3   # 6-mana +7/+7 trample aura
+18216 2 2   # 4/5 vanilla for 5
+18217 4 4   # 1-mana pump plus Role
+18218 4 4   # 6-mana kill creature plus land
+18219 4 5 -p:graveyard   # 2/3 grows on landfall; land recursion; keep P:landfall
+18220 2 3 r:creatures   # team haste
+18221 5 5   # 6-mana wrath
+18222 3 4   # 2/2 prowess; keep P:spells
+18223 1 1   # 0/1 conditional prevention
+18224 4 6   # mass regrowth of a type; flashback; keep P:graveyard

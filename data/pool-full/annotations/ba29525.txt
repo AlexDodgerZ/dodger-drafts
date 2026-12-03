@@ -1,0 +1,100 @@
+29525 2 2   # +1/-1 aura, sac to kill blockers
+29526 3 3   # 5-mana 2/5 flash, defensive energy
+29527 3 4   # 3-mana 3/2, sac for flying
+29528 4 4   # 2-mana 2/2 mana sink
+29529 3 5 -p:graveyard -p:sacrifice r:spells   # self-mill draws, recasts instants/sorceries
+29530 3 7 r:devotion-W   # tokens equal to devotion
+29531 3 5 r:artifacts r:enchantments   # 3/2 gains deathtouch/menace
+29532 3 3   # 2-mana 1/1 flier, Force Spike
+29533 4 4   # tap + stun 3, scry
+29534 2 2 -fixing -ramp   # mostly a colorless land
+29535 1 1   # steal an instant/sorcery from hand; weak
+29536 2 2   # anti-reanimation cantrip
+29537 5 5 +removal   # +3/-3 kills 3-toughness
+29538 4 5 r:big-creatures   # creature mana rock, draws with 4-power
+29539 3 3 -p:graveyard   # 1-mana 2/1, can't block, recastable
+29540 1 6 -p:sacrifice r:tribe-goblin   # 1-mana 5 damage with a Goblin
+29541 6 6 -ramp   # 3-color 4/4 menace with ward 9 life
+29542 3 6 r:artifacts r:legendary   # 2/2 flier reanimating on historic spells
+29543 1 1   # random retargeting; chaos
+29544 2 2   # 3-mana 2/3 vanilla
+29545 1 1   # phasing-only
+29546 5 5   # 2-mana tapper-lite
+29547 3 5 ?:reach   # ?reach = creatures with reach; draw engine for reach attackers
+29548 5 5   # 3-mana grower, tokens on death
+29549 6 6   # exile sweeper with fractal compensation
+29550 2 3 r:etb   # sneak small ETB creatures each turn
+29551 6 6 -tutor   # four 1/1 fliers or landcycling
+29552 4 4   # 2/3 reach deathtouch
+29553 6 6   # 3-mana 4/4 trample, returns as ramp
+29554 3 6   # counters by creature cards in yard
+29555 1 5 r:tribe-any r:ramp   # 7-mana tribal cheat
+29556 6 6   # sweeper with protection; cheap modes
+29557 1 1   # 0/4 banding wall
+29558 3 6 r:equipment   # 2/2 trample, grows/draws with equipped creatures
+29559 2 2   # temporary copy trick
+29560 2 2   # 1/1 morph fog
+29561 4 6 r:tokens   # grows with creature count
+29562 9 9   # 4/4 flier + discard, flips into walker
+29563 4 6 r:etb r:artifacts   # 2/1 flash flier, rebuy ETBs
+29564 5 5 -p:graveyard   # 5/4 cantrip with unearth
+29565 4 5 r:tribe-knight   # 2/2 flier, gives a Knight flying
+29566 4 4   # +2/+0, food, dogs
+29567 3 3   # 1/1 wither regenerator
+29568 6 6 -p:spells   # two-mode command incl. -3/-3 and bounce
+29569 4 4   # card selection for life
+29570 3 4 r:creatures   # team +2/+0
+29571 2 2   # punishes empty hands
+29572 1 1   # colorless land, commander text
+29573 2 2   # 1/1 intimidate, sac for discard two
+29574 6 7 r:ramp   # 7/7 trample, gain 7, draws on death
+29575 2 2   # symmetric upkeep bounce
+29576 2 2   # narrow modal charm
+29577 4 4   # cantrip plus land drop
+29578 2 2   # 1-mana 1/1 attack pumper
+29579 2 5   # 1/1 grows on sacrifice, burns on death
+29580 3 3 -p:spells   # 2/3 with slow free-spell activation
+29581 6 6   # makes a Devil every turn
+29582 1 5   # +1/+1 per enchantment
+29583 5 6   # 3/2 + landfall Cat, lands off the top
+29584 5 5   # copies the best creature each upkeep
+29585 5 6 r:tribe-ninja|rogue   # 2/2 shadow, makes Rat Rogues
+29586 2 2   # one-source damage prevention
+29587 4 4   # 6-mana symmetric wheel that untaps lands
+29588 8 9 r:tribe-dragon   # 6-mana 6/6 flier, dragon payoff
+29589 4 4   # 2/4 vigilance, suspect removes a blocker; draw text blank 1v1
+29590 1 1   # ability copier; little to copy
+29591 4 4   # 5-mana 4/4, sometimes unblockable
+29592 1 1   # copy opponent's creatures entering this turn
+29593 6 6   # instant kill, cheap after damage
+29594 3 3   # 4-mana 2/2 parley; symmetric draw
+29595 4 4   # 1-mana 1/2 Clue
+29596 2 2   # -2/-0 recurring aura
+29597 4 4   # 3/1 first strike on your turn, loots
+29598 1 1   # same-name search; blank in singleton
+29599 2 4   # improvise; servos from dying artifacts
+29600 2 2   # bouncing 0/7 wall
+29601 3 3   # 2/1 pro artifacts
+29602 6 6   # exile sweeper by hand size
+29603 3 3   # 2/1 ritual
+29604 1 2 -ramp -p:sacrifice r:tribe-desert   # Desert recursion; needs Deserts
+29605 4 5 r:graveyard   # 4/3, pings when cards leave yard
+29606 4 4 -tutor   # 2-mana land ramp
+29607 4 4 -tutor   # two lands
+29608 2 4 r:ramp   # 10 mana
+29609 4 5 r:heroic   # 3/1 valiant, sac Disenchant
+29610 5 5   # 3-mana 3/4 flier, dies to targeting
+29611 5 5   # 3/2 flier with attack tax
+29612 2 4 r:ramp   # 9-mana 8/5 trample
+29613 3 3 -p:artifacts   # dual mana rock, manland looter
+29614 3 3   # 3/1 morph
+29615 2 4 -p:graveyard -p:sacrifice ?:food   # ?food = Food token makers; recurs with Food
+29616 2 2   # tapped RR land, temporary
+29617 2 2   # protection between W and B
+29618 1 3   # constellation pump
+29619 6 6   # 4/5 pings on attack
+29620 2 2   # 3-mana 2/2
+29621 4 4 -p:artifacts   # 3/4 with attacking twin
+29622 5 5 -p:landfall   # 2/4 card advantage via lands
+29623 3 3 -p:graveyard   # 2/2 flier, griffin recursion
+29624 3 3   # 3/3 token or lifegain fused

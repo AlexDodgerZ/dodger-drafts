@@ -1,0 +1,100 @@
+26402 2 2   # 3-mana 1/3 defender + 1/1 Squid
+26403 3 5   # 3-mana 2/3 flash, draws per enchantment ETB; keep P:enchantments
+26404 2 2   # 4-mana 2/1, destroy Aura
+26405 4 4   # 2-mana 1/3 deathtouch, crime tutor
+26406 4 4   # 1-mana +2/+2 or +4/+4 main phase
+26407 3 5 -p:graveyard r:tokens   # 2-mana 2/2 makes a token unblockable; embalm self
+26408 3 3   # 1-mana 1/1 sac ping attacker/blocker
+26409 3 4 r:artifacts   # 3-mana 3/2 finds artifacts on attack
+26410 3 3 -tutor   # 4-mana 2/2 artifact-creature killer
+26411 5 6 -burn -removal r:ramp   # 7-mana 5/5 flying haste; lieutenant blank
+26412 5 6 r:ramp   # 6-mana 4/7, X Saprolings when kicked
+26413 7 7   # 3-mana 2/1 repeatable 2 damage, channel 4
+26414 3 3   # 4-mana 3/3 islandwalk
+26415 8 9 -p:artifacts r:ramp   # 7-mana 7/7 flier, edict on attack
+26416 4 4   # 6-mana 5/4 trample, spawn on hit
+26417 2 2   # 1-mana 1/1 pump
+26418 6 6   # 1-mana instant 2 damage
+26419 3 3   # 1-mana +2/+2 reach untap
+26420 7 7   # 6-mana 5/7 flier, grants indestructible
+26421 7 7   # 4-mana 4/4 GGG, Squirrel tokens, mana sink
+26422 3 5   # 4-mana 3/3 exploit threaten; keep P:sacrifice
+26423 3 3   # 3-mana 1/2 flier, grows on opp green yard
+26424 1 1   # Spirit-only pinger
+26425 2 2   # 2-mana 2/2 exile opponent's top
+26426 1 1   # bounce own artifacts; keep P:artifacts
+26427 5 6 r:morph   # 2-mana 2/2, manifest sink; face-down unblockable
+26428 3 4 r:multicolor   # 3-mana 1/3 vig impulse; sacrificed without W
+26429 1 2 r:morph   # face-down cost reducer
+26430 1 1   # 1-mana 1/1 changeling
+26431 3 4 r:tribe-human   # +3/+0 equip 3, lifelink on Humans
+26432 3 4   # 6-mana 5/5, sac a creature; keep P:sacrifice
+26433 6 6   # 4-mana 4/2 flash flier, flash enabler
+26434 4 4   # 4-mana 2/4 any-color mana
+26435 2 2   # 2-mana cantrip mana artifact
+26436 6 6   # O-Ring that exiles a creature each turn for 3 turns
+26437 3 4 r:multicolor   # 2-mana; sac for 5 damage with R
+26438 1 5   # 10-mana minus spells; two 3/3 flying haste; keep P:graveyard,spells
+26439 3 3   # 1-mana cantrip artifact, G pump mode
+26440 8 8   # 5-mana 5/5 flying haste, looting, miracle
+26441 6 6   # 5-mana: each player picks one of their creatures; two-for-one
+26442 4 4 -p:counters   # 1-mana 1/2 deathtouch
+26443 4 4   # 3-mana 2/3 frost ETB
+26444 3 3   # 2-mana 1/3 unblockable sink
+26445 1 2 r:tribe-sliver   # 2-mana 1/1 frenzy
+26446 6 6   # 2-mana instant bite or kill artifact
+26447 1 2 r:tribe-cave   # 8-mana 5/5 lifelink, Cave discount; keep P:graveyard
+26448 4 5 r:big-creatures   # 3-mana 3-color 5/5 flier at station 8; keep P:artifacts
+26449 3 4   # 2-mana 2/1, flier with threshold; keep P:graveyard
+26450 3 3   # 4-mana modal 3/3, 2/2 flier, or 1/6
+26451 5 5   # 4-mana flash clone of their creature
+26452 8 8 -p:graveyard   # BBB instant exile / regrow 2 / pump
+26453 1 1   # no library searching
+26454 2 4   # draw by card types in yard; keep P:graveyard
+26455 4 4   # 3-mana 3/1 + counter, evasion vs tokens
+26456 1 1 x   # damage per W/U permanents: color hoser
+26457 4 4   # 3-mana 2/2 G/U mana dork
+26458 5 5   # 5-mana 6/6 flying haste; gives three 2/2 FS
+26459 2 2   # 2-mana 1/5 vanilla
+26460 7 7 -tutor   # 6-mana 4/4 + initiative, copies second spell
+26461 1 1   # 1-mana 1/1 vanilla
+26462 4 5 r:creatures   # pump per creature + trample
+26463 5 5 -p:graveyard   # 4-mana 3/3 token, flashback 5/5
+26464 3 3   # 1-mana tapper, discard cost
+26465 3 3   # 2-mana 2/2 scry on tap
+26466 1 1   # color change
+26467 2 2   # cantrip redirect 1
+26468 5 6   # 3-mana 3/3 ward haste, prowess; copies on big spells; keep P:spells
+26469 4 4   # 3-mana 1/4 deathtouch, drain on deathtouch attacks
+26470 4 5 ?:modal   # 3-mana 3/3 menace, drain 2 per modal choice # ?modal = modal spells/abilities (charms, choose-one); ps 5
+26471 3 3   # 3-mana 3/2 conditional drain 2
+26472 3 3 -tutor   # 1-mana 0/3 that ramps a basic
+26473 3 3   # growing archer aura
+26474 3 4 r:tokens   # 2-mana 2/2, bargain exiles artifact/enchantment; keep P:sacrifice
+26475 2 2   # 5-mana 3/3 mountainwalk
+26476 2 3 -p:sacrifice r:artifacts   # 2-mana 1/2, sac artifact +2/+2
+26477 2 2   # 4-mana 2/2 narrow prevent
+26478 3 4 ?:ingest   # 4-mana 3/2 bounce if opponent has exiled cards # ?ingest = ingest/exile-opponent's-cards enablers; ps 4
+26479 8 8   # 6-mana 6/5 menace edict, or cycle-edict
+26480 9 9   # 4-mana 5/5, monstrosity mass removal
+26481 2 2   # 1-mana 1/2 ping on attack
+26482 5 6   # Jace with 5 loyalty, sac creature for 4/4; keep P:sacrifice
+26483 4 4   # 3-mana 1/1 creature tutor
+26484 1 3 r:legendary   # colorless land; hideaway needs four legends
+26485 2 2   # 2-mana 0/2 bushido 2
+26486 2 2   # punisher drain 5
+26487 3 4 -p:graveyard r:tribe-snake   # two 1/1s, recurs with Snakes
+26488 1 1 x   # red hoser
+26489 4 4   # 6-mana destroy all nonland permanents
+26490 5 6 r:big-creatures   # 2-mana 2/2 vig, clues on bigger creatures
+26491 1 1 -e:graveyard   # 1-mana 0/3 mills opponent
+26492 4 5 r:tribe-spirit   # 6-mana 6/4, discard on Spirit/Arcane
+26493 4 5 -p:graveyard r:enchantments   # 5-mana 3/3 flier; two Spirits from yard
+26494 3 3   # 4-mana 5/1 hexproof
+26495 6 6   # 4-mana 4/4 haste crew 1, ramps lands
+26496 3 3   # 2-mana cantrip, can't attack/block once
+26497 1 1   # clunky combat removal
+26498 6 6   # 3-mana gold +2/+2 fight
+26499 2 4 r:etb   # team flicker with counters
+26500 2 2   # 3-mana 1/3 toughness pump
+26501 3 3   # 2-mana 1/1 token or +3/+0 FS

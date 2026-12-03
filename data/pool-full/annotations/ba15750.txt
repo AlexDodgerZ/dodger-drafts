@@ -1,0 +1,88 @@
+15750 4 4
+15751 3 6
+15752 4 4
+15753 3 4
+15754 1 1
+15755 4 4
+15756 3 3
+15757 5 5
+15758 2 2 ?:prepare # copies prepared spells; enablers = creatures with prepare spells; ps would be 4
+15759 4 8 r:tribe-goblin
+15760 3 4 r:counters
+15761 3 3
+15762 4 4 # exiles only G/W creatures
+15763 3 5
+15764 5 6 -ramp r:tribe-rogue
+15765 3 3
+15766 3 5 r:artifacts # needs three card types to sacrifice
+15767 1 1
+15768 3 5
+15769 1 1
+15770 3 3
+15771 1 3 -p:sacrifice r:tokens
+15772 3 3 -p:graveyard
+15773 2 3 r:tribe-crab # itself a Crab; mill 2 per land
+15774 6 6
+15775 3 5 r:graveyard # needs creatures milled this turn
+15776 3 3 -ramp # goad treasure never triggers in 1v1
+15777 6 7 r:creatures
+15778 3 3
+15779 4 5 r:energy
+15780 3 3
+15781 4 5 r:sacrifice
+15782 3 6 r:equipment
+15783 3 3
+15784 4 4
+15785 1 1
+15786 4 4
+15787 3 4 r:counters
+15788 4 4
+15789 3 4 r:tribe-cleric|rogue|warrior|wizard
+15790 5 5
+15791 2 2
+15792 1 1
+15793 6 6
+15794 2 2
+15795 4 5 r:spells
+15796 3 5 r:heroic
+15797 1 1
+15798 4 5
+15799 5 5
+15800 6 6
+15801 5 5 -tutor
+15802 2 2
+15803 1 1
+15804 2 3 r:counters
+15805 5 5
+15806 3 3 -p:graveyard # self-recursion
+15807 3 3
+15808 2 2
+15809 3 3 # crime payoff; enablers are targeted removal
+15810 1 1 # name a card in singleton
+15811 3 3
+15812 3 4 r:legendary
+15813 4 4
+15814 6 6
+15815 1 1
+15816 1 2 -p:graveyard r:tribe-dinosaur|merfolk|pirate|vampire
+15817 3 4 r:ramp
+15818 3 3
+15819 4 6 r:big-creatures
+15820 3 3
+15821 4 4
+15822 3 3
+15823 3 6 r:tribe-goblin
+15824 5 6
+15825 4 4
+15826 4 4
+15827 5 5
+15828 2 2
+15829 5 5
+15830 5 5
+15831 2 2
+15832 4 4
+15833 4 4
+15834 2 2 # counters only red/green
+15835 3 5 r:tribe-vampire
+15836 1 1
+15837 5 6 -p:sacrifice r:tokens

@@ -1,0 +1,78 @@
+24860 4 4 # growing attacker that phases out; goad 1v1 minor
+24861 2 4 # magecraft 0/2 flier
+24862 2 5 r:ramp # cost reduction from creature cards in yard
+24863 5 5 # 5 dmg to attacker/blocker at instant
+24864 5 6 -p:graveyard # raise dead on menace body; enchantment synergy light
+24865 3 4 r:tokens # tap four creatures for disenchant
+24866 4 5 r:artifacts # 3/4 with conditional draw
+24867 3 5 # sac outlet that draws
+24868 5 5 # 5/4 trample gain 3 plot
+24869 2 2 !low # symmetric land lock
+24870 2 4 r:tribe-ninja|turtle # colorless land; tribal fixing and evasion
+24871 2 2 -p:spells
+24872 2 2 # narrow enchantment exile
+24873 4 5 # grows with artifacts, makes Treasure
+24874 3 4 r:energy # 4/2 with can't-block
+24875 3 3 # 1-drop with death -1/-1
+24876 1 1
+24877 4 4 -p:graveyard # self-mill recursion is self-sufficient
+24878 2 2 # 4-mana 2/2 pro black
+24879 1 5 r:minus-counters # token per -1/-1 counter
+24880 1 1 -p:sacrifice ?:planeswalkers # does nothing without a walker; ps 3 with planeswalkers ?planeswalkers = planeswalker cards in deck
+24881 2 4 r:tribe-cleric # slow sac-to-draw outlet
+24882 5 5 # repeatable 2 damage divided
+24883 3 3 # 6-mana 3/3 flier
+24884 6 7 # 4/4 that is removal, sac outlet
+24885 4 4 # flexible 1-drop
+24886 5 5 # X flier
+24887 7 7
+24888 1 4 -tutor r:tribe-cave # Cave-only modes; else enchantment removal
+24889 3 5 # artifact-sac copy engine
+24890 3 4 r:multicolor # converge discard
+24891 4 5 -p:graveyard r:ramp # 6-mana 6/6 vigilance
+24892 4 4 # 5-mana counter plus steal
+24893 1 3 r:multicolor # abilities need B/R
+24894 3 4 -p:graveyard r:equipment # 6-mana 4/6
+24895 1 1 !low # lose the game when it leaves
+24896 3 3 # pumper on your turn
+24897 2 2 -evasion # defender wall
+24898 2 2 # 2/1 first strike for 3
+24899 4 4 # conditional instant removal
+24900 1 1 -tutor -p:sacrifice # land swap; near-blank in limited
+24901 5 6 r:tribe-vampire # 3/2 flier with Blood rummage
+24902 3 4 r:etb # 4/3 for 3, rebuy ETB
+24903 4 5 # 5-mana 3/3 flier, ascend growth
+24904 2 2 # 0/1 indestructible wall
+24905 1 1
+24906 7 7 # removal walker
+24907 3 3 # mana-sink 4/4
+24908 4 4 # loot walker; steals opponent artifacts
+24909 3 3 # soft counter + decayed token
+24910 2 2
+24911 2 2 -evasion # swampwalk only vs swamps
+24912 4 6 -p:sacrifice r:creatures r:artifacts # mass counter ETB, proliferate engine
+24913 5 5 # 3-color lifelink card engine
+24914 7 7 # 4/4 trample vigilance card engine
+24915 4 6 r:ramp # 8-mana 8/20 ward
+24916 3 4 r:sacrifice # egg into 4/4 flier
+24917 4 4 # 2/1 leaving scion
+24918 2 4 r:tribe-shaman|warlock|wizard # equip 4 otherwise
+24919 1 4 -p:enchantments r:discard # cycling payoff
+24920 3 5 r:tribe-warrior # tapper with Warrior
+24921 2 2
+24922 1 4 -p:graveyard r:enchantments # mass enchantment return
+24923 4 4 # saga into 2/4 flier
+24924 1 4 r:multicolor # domain cost reduction
+24925 3 3 -p:graveyard # recastable menace aura
+24926 3 4 -p:sacrifice r:scry # grows on opposing deaths
+24927 6 6 # 5/3 haste that returns
+24928 4 5 # 3/5 ramp from creature cards in yard
+24929 3 3
+24930 5 5 # X ground sweeper
+24931 2 4 # keyword sharing from yard
+24932 3 4 r:tribe-bobblehead # any-color rock with token sink
+24933 3 3 # 1/1 two Food
+24934 2 2
+24935 2 2 # vanilla 2/3 for 3
+24936 4 4 # recurring 1/1 that returns as 4/4
+24937 4 5 r:adventure # 3/4 for 3

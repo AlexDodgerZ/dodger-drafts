@@ -1,0 +1,100 @@
+16600 3 4 r:multicolor   # vivid pump ~+2 in two colors
+16601 2 4   # 0/4 wall that hits for 3 off noncreature spells
+16602 5 6 -p:sacrifice r:tribe-squirrel   # makes and sacs its own tokens
+16603 3 3   # overcosted body, cycling
+16604 3 3   # needs your removal to kill their creatures
+16605 8 8 -p:sacrifice   # sweeper + rummage + 4/4 flier
+16606 2 2   # sorcery cantrip; time travel rarely matters
+16607 4 5 r:minus-counters !low   # self-renewing persist; resets other persisters
+16608 10 10   # Grave Titan
+16609 2 2 -p:counters   # counters are self-made
+16610 3 3
+16611 3 4 -p:graveyard -recursion   # loots on artifact ETB
+16612 4 4 -card-advantage   # deathtouch 3-drop with selection
+16613 3 5 r:creatures   # value engine on creature casts
+16614 3 3
+16615 2 4 r:discard
+16616 5 6 -p:enchantments r:etb   # Doubt rebuys ETB creatures and draws
+16617 1 2 -p:sacrifice r:tribe-goblin
+16618 2 2
+16619 4 4   # can give itself deathtouch
+16620 5 5
+16621 6 6   # repeatable sweeper for small creatures
+16622 1 1 -p:sacrifice   # land destruction by sacrificing your lands
+16623 3 3
+16624 6 6 r:discard
+16625 4 5 r:sacrifice
+16626 3 3
+16627 3 5 r:ramp   # 8-mana regrowth of the whole yard
+16628 4 4 -p:graveyard   # flashback is self-sufficient
+16629 4 5
+16630 1 5 r:legendary
+16631 4 5   # landfall 2/2s
+16632 1 2 r:tribe-goblin
+16633 3 5 r:tokens   # draws off power-1 attackers
+16634 5 7 r:creatures   # anthem + deathtouch + extra combat
+16635 3 4 r:sacrifice
+16636 1 3   # dies without snow lands
+16637 3 3   # narrow anti-flier
+16638 2 4 -p:sacrifice r:equipment
+16639 4 4
+16640 2 3 r:tribe-dragon
+16641 2 2
+16642 4 5 r:tribe-zombie
+16643 2 2
+16644 2 3
+16645 3 3
+16646 3 3
+16647 5 5 -fixing -ramp -e:tokens   # treasure goes to opponent
+16648 2 2
+16649 4 4
+16650 3 3
+16651 4 6 -p:graveyard   # 2/5 flier; sac payoff spreads counters
+16652 4 4
+16653 4 4   # repeatable but random-discard burn
+16654 2 2   # mostly a cycler
+16655 3 5 r:sacrifice   # revolt -3/-3 with clues/treasure/fodder
+16656 5 5
+16657 1 1   # fading only
+16658 3 3   # 3-mana 3/3 reach in two pieces
+16659 4 4
+16660 2 4 r:tribe-sliver
+16661 6 6
+16662 1 1
+16663 6 7 r:creatures   # 4/4 that draws creatures after attacking
+16664 3 3
+16665 4 5 -p:sacrifice r:minus-counters
+16666 2 5 r:tribe-villain
+16667 5 6 r:tokens   # colorless land; token sink and 9/7 flip
+16668 4 4
+16669 4 4   # 3/3 that can wheel when hands are empty
+16670 3 3
+16671 6 6
+16672 2 2
+16673 6 6   # usually 4-mana instant exile
+16674 3 3
+16675 1 1 x   # outside-the-game
+16676 7 8   # three-for-one removal; delirium Ooze
+16677 3 3
+16678 3 3
+16679 1 1
+16680 3 4 r:artifacts   # powerstones only cast artifacts
+16681 5 5 -burn   # bite
+16682 5 5   # 2/3 flier; conjured Power Nine thin the deck with strong cards
+16683 3 4 r:sacrifice ?:speed   # max-speed sac-draw outlet
+16684 4 5
+16685 4 4
+16686 3 3 -card-advantage   # removal that gives them a random creature
+16687 3 5 r:tribe-any
+16688 3 3
+16689 6 6   # crew 3 is a cost
+16690 5 6
+16691 8 8
+16692 6 7 r:ramp
+16693 1 1 -p:spells
+16694 1 1 -removal
+16695 4 5 r:etb
+16696 1 3 r:tokens
+16697 5 5
+16698 6 7 r:creatures
+16699 4 4

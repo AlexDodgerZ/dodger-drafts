@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures # station with charge counters; impulse draw each turn, better with big tappers
+1 4 7 r:ramp # 7-mana mass reanimation; huge with a stocked yard
+2 4 5 # 5/4 attacker; sac fodder turns it into draw engine
+3 4 5 # landfall tapper on a 3/2
+4 6 6 r:lifegain # play off the top, pay life
+5 2 4 r:creatures # 6-mana do-nothing enchantment alone
+6 6 6 +removal # swap a chump for their best creature
+7 2 3 r:tribe-goblin|shaman # kinship discard rarely triggers alone
+8 2 2 # mild tempo enchantment
+9 6 7 -ramp +removal r:ramp # 7-mana steal anything, uncounterable
+10 6 6 # raid card advantage on a 3-drop
+11 4 4 +removal # 6-mana two-for-one bounce
+12 3 5 r:sacrifice # threaten + rummage
+13 5 5 r:burn # 4 face + ping, flips to damage amplifier
+14 5 5 +removal # turn their bomb into your token

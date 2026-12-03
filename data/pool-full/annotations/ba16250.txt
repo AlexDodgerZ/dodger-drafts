@@ -1,0 +1,50 @@
+16250 3 3
+16251 4 4
+16252 3 3
+16253 4 4
+16254 3 6 -p:graveyard r:spells
+16255 3 3
+16256 4 4
+16257 2 2 -tutor
+16258 4 4 -e:tokens # token goes to opponent
+16259 1 1 x # lifegain hoser
+16260 7 7 -p:graveyard
+16261 2 2 -e:graveyard
+16262 4 4
+16263 2 3 -p:enchantments r:burn
+16264 1 1 -p:landfall
+16265 6 7 r:equipment
+16266 3 4 r:graveyard
+16267 3 3
+16268 6 7 r:ramp
+16269 4 4 -p:graveyard
+16270 2 4 -p:artifacts r:card-draw r:counters
+16271 3 4
+16272 4 4
+16273 3 3
+16274 2 2
+16275 2 2
+16276 4 4 -p:graveyard
+16277 2 5
+16278 2 2
+16279 3 3 -tutor +fixing
+16280 3 3
+16281 6 7 r:counters
+16282 4 4
+16283 2 2
+16284 3 3
+16285 3 3 -p:sacrifice
+16286 5 5
+16287 4 6
+16288 6 6 -e:graveyard
+16289 3 3
+16290 4 4
+16291 4 4
+16292 5 5
+16293 1 1 x # white-only removal
+16294 1 6 r:tribe-elemental
+16295 3 4
+16296 4 4
+16297 5 6
+16298 4 5 r:multicolor # domain
+16299 3 3 ?:tapper # payoff for tapping opponent's creatures; enablers = tappers/tap effects; ps would be 6

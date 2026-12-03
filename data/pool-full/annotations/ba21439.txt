@@ -1,0 +1,100 @@
+21439 3 5   # enchantment-count land animation; seeded P:enchantments
+21440 6 7 r:creatures   # team flying
+21441 5 5   # equipment or 7-mana angel
+21442 4 4   # 2-damage sweeper, alt cost
+21443 3 4 -tutor r:multicolor   # basic fetch; 5-color sac mode
+21444 3 3 -p:graveyard   # unearth self-sufficient
+21445 2 2 -tutor   # basic land fetch
+21446 2 4 -p:sacrifice r:enchantments   # copies Auras to attackers
+21447 4 4 ?:high-toughness   # deals 4; would be 5 with ?high-toughness = creatures with toughness above power
+21448 4 4   # 3/2 flier
+21449 3 3   # 4-mana 2/2 flier, bolster
+21450 5 5   # 2-mana double striker, delayed
+21451 3 3 -p:artifacts   # 3/3 that can switch sides
+21452 1 4 r:tribe-hero   # Hero reanimation
+21453 5 6 r:minus-counters   # wither flier locks countered creatures
+21454 4 4   # crime-unblockable drawer
+21455 1 1 -p:graveyard   # text change, near-blank
+21456 6 7 r:burn   # 6/6 haste; burn makes tokens
+21457 3 4 r:discard   # cycling payoff
+21458 1 4 r:big-creatures   # power-5 discover
+21459 4 4 -tutor   # removal or landcycling
+21460 2 2   # slow counterspell
+21461 1 1   # minor lifegain
+21462 4 5   # tapper on noncreature spells; seeded P:spells
+21463 5 6 -p:sacrifice r:counters   # 3/2 flier mentor
+21464 4 5 -p:counters   # needs a creature in graveyard; seeded P:graveyard
+21465 6 6 r:creatures   # 6/5 plus green 3-drop
+21466 1 3 r:sacrifice   # needs deaths to be castable
+21467 5 5   # 3-mana exile small creature
+21468 4 5 r:artifacts   # draw two; artifacts avoid discard
+21469 2 2   # weak aura
+21470 1 1 -p:spells   # colorless land costing life
+21471 8 8   # 6/6 flying trample value
+21472 1 4 -p:graveyard r:equipment   # Aura/Equipment tutor
+21473 7 8   # 3/4 flier with counter sink; seeded P:counters
+21474 2 2 -removal   # 2/1, Wall clause blank
+21475 3 4   # sac-for-mana 3/3
+21476 2 2 -tutor +fixing ?:speed   # would be 3 with ?speed = start-your-engines/speed sources
+21477 1 1   # weak mill
+21478 8 8   # 5/5 flier ward making dragons
+21479 2 2   # 5-mana 3/3
+21480 5 5   # 3/5 flier surveil, warp
+21481 4 5 r:creatures   # team evolve
+21482 5 5   # removal or cantrip
+21483 2 5 r:multicolor   # converge
+21484 1 1   # symmetric enchantment wipe
+21485 4 4   # symmetric draw 2/4 haste
+21486 7 7   # 4/6 card engine
+21487 2 2   # weak draw
+21488 3 5 r:big-creatures   # landfall station; seeded P:landfall
+21489 5 5   # pinger
+21490 2 2   # weak 2/2
+21491 3 3   # colorless land with edict
+21492 2 4   # affinity counterspell; seeded P:artifacts
+21493 8 8   # flier making fliers
+21494 3 4 r:ramp   # 6-mana 6/4 soulbond trample
+21495 4 5 r:spells   # flurry birds
+21496 5 5   # draw two, cycling
+21497 4 7 r:ramp   # 9-mana 7/7 flier, color lock
+21498 3 4   # counters into mana; seeded P:counters
+21499 6 6   # 5-mana exile
+21500 2 5 r:spells   # second-spell copy engine
+21501 4 5 r:legendary   # flash 3/5 protects a legend; seeded P:spells
+21502 3 4 r:etb   # flicker mana sink
+21503 4 4   # one-sided X/1 sweeper
+21504 3 4 r:tribe-elf r:scry   # elf attack scry pump
+21505 3 3   # 3/2 defender, pay to attack
+21506 3 4   # sac outlet grower
+21507 2 2 -tutor   # named search blank; 1/1 flier
+21508 6 6   # fight plus double
+21509 3 3   # counterspell
+21510 5 6 -p:sacrifice r:tribe-knight   # 5/5 menace; Knight deaths draw
+21511 1 1   # forced block only
+21512 3 3   # shade
+21513 6 6   # 6/5 or 4-mana vehicle
+21514 2 2   # drain 2
+21515 1 1 -card-advantage   # symmetric draw
+21516 6 6   # value planeswalker
+21517 6 8 r:ramp   # 8-mana 8/8 flier, recursion
+21518 3 5   # lifegain counters; seeded P:lifegain
+21519 1 1 ?:mill   # would be 2 with ?mill = cards that mill the opponent
+21520 4 6 r:tribe-rat   # rat lord and finder
+21521 8 8   # 6/6 flier trample draw engine
+21522 2 5 r:tribe-elf   # elf-count pump
+21523 4 4   # draw engine with drawbacks
+21524 6 6   # MDFC value god or flier
+21525 5 7   # 7-mana flier; sac fodder for removal
+21526 1 1   # same-name recursion blank in singleton
+21527 6 6   # small-creature sweeper
+21528 3 4 r:tribe-goblin   # goblin haste and ritual
+21529 4 4   # wither 2-drop
+21530 4 4   # bounce plus scry
+21531 1 1   # weak prevention
+21532 4 5   # landfall grower; seeded P:landfall
+21533 1 1   # vigilance aura
+21534 3 3   # flash 2/2, opponent searches rare
+21535 4 4   # ninjutsu 6/3
+21536 4 5 r:tokens   # 5/5 trample crewed by two creatures
+21537 2 4 r:tribe-any   # shared-type aura
+21538 3 4 r:tribe-skeleton   # skeleton anthem plus token

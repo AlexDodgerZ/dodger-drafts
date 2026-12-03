@@ -1,0 +1,100 @@
+16900 1 5 r:tribe-elf
+16901 3 3
+16902 1 1   # extra turn then lose
+16903 5 6 r:graveyard   # clones the best creature in any yard as a 4/4
+16904 2 2
+16905 4 4
+16906 6 6 -e:tokens   # clue goes to opponent
+16907 4 5
+16908 3 3 -counterspell -removal   # 2-mana draw two
+16909 1 3 r:tribe-elemental
+16910 2 2
+16911 5 5
+16912 4 5
+16913 5 5
+16914 6 6
+16915 3 3
+16916 5 6
+16917 3 3
+16918 6 7 r:ramp
+16919 1 2 r:lifegain
+16920 3 5 -p:sacrifice r:artifacts r:ramp
+16921 1 1 -recursion -p:graveyard
+16922 3 5   # prepared copies of a double pump off tokens
+16923 1 1
+16924 3 3
+16925 2 4 r:tribe-illusion
+16926 1 1 x   # commander-only payoff
+16927 4 5
+16928 4 4
+16929 3 4 r:creatures
+16930 4 5 -p:graveyard r:landfall !low   # wants fetch/sac lands for 5/3s
+16931 2 2
+16932 7 7
+16933 2 2
+16934 5 6
+16935 4 4
+16936 2 2
+16937 4 5
+16938 6 6 -p:enchantments
+16939 4 4
+16940 6 6
+16941 6 6
+16942 5 5
+16943 1 1 ?:level-up   # would be ps 4 with level-up creatures; ?level-up = level up cards
+16944 4 4
+16945 2 3 r:poison
+16946 4 4
+16947 3 3
+16948 2 2
+16949 4 4
+16950 3 3
+16951 4 5 r:sacrifice
+16952 5 5 -tutor +fixing   # swampcycling is land search
+16953 2 2
+16954 3 5 r:spells   # anchor
+16955 1 1
+16956 1 1 -p:sacrifice
+16957 4 4
+16958 3 3
+16959 5 6 -burn r:etb   # flicker plus bite
+16960 3 3 -removal -burn   # pings only its blockers
+16961 3 3
+16962 6 6
+16963 2 2
+16964 3 3
+16965 3 3
+16966 5 5 -p:spells   # counters opponent's spell
+16967 3 4 r:artifacts !low   # donate spare Treasure/Clues for cards
+16968 5 5
+16969 7 7   # hybrid: reanimate and -3/-3; evoke option
+16970 3 3
+16971 4 5 r:tribe-mount
+16972 6 7 r:ramp
+16973 3 3 -p:graveyard -recursion
+16974 1 1 -removal   # nonbasic-land hate
+16975 2 4 r:tribe-dwarf
+16976 6 6 -p:sacrifice
+16977 3 3
+16978 2 3 r:oil
+16979 2 4 r:tribe-cleric|rogue|warrior|wizard
+16980 4 4
+16981 4 4
+16982 6 7 r:tribe-elf
+16983 1 1
+16984 2 3 r:creatures
+16985 2 2
+16986 2 2
+16987 6 6 -burn   # bite
+16988 2 3 r:tribe-cleric|rogue|warrior|wizard
+16989 2 3 r:ramp
+16990 3 3
+16991 7 7
+16992 3 3 -p:counters
+16993 5 5
+16994 4 4 -p:sacrifice
+16995 2 2
+16996 6 6
+16997 4 4
+16998 2 2
+16999 3 4 r:counters

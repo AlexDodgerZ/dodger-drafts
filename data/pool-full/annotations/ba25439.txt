@@ -1,0 +1,100 @@
+25439 2 6   # */* artifact count, artifact lord; keep P:artifacts
+25440 1 1 -e:graveyard   # slow opponent discard
+25441 1 1 -p:artifacts   # Chalice; symmetric and narrow in Limited
+25442 2 2 -tutor +ramp -p:sacrifice   # Mountain, haste/counters turn, then sac a land
+25443 3 4 -p:graveyard r:artifacts   # slow utility engine; keep P:sacrifice
+25444 1 1   # pay-per-color damage prevention
+25445 5 5   # 5-mana reanimate from any yard
+25446 1 1   # does nothing in Limited
+25447 4 4   # 2-mana 2/1 that cashes in for a card
+25448 2 2   # 2-mana 1/1 horsemanship
+25449 4 4   # 5-mana 6/4 forces a block
+25450 3 6 r:ramp r:sacrifice   # 9-mana 9/9 flier trample; alt cost sacs three black creatures
+25451 2 5 r:ramp   # 10-mana flier army
+25452 3 3   # RRR 4/4 that switches sides when damaged
+25453 2 2   # 5-mana 3/5 vanilla
+25454 1 1   # artifact destruction
+25455 3 4 r:multicolor   # 3-mana 4/1; double strike with two gold permanents
+25456 3 3 -p:counters   # 4-mana 2/2 (bloodthirst 3/3) with evasion/lure sinks
+25457 3 3   # 4-mana 2/4 extra G each turn
+25458 4 4   # 1-mana +2/+0 with trample/deathtouch
+25459 4 4   # 2-mana 2/2 mana creature
+25460 3 3   # 4-mana 1/4 vigilance tapper
+25461 1 1   # land destruction
+25462 2 2   # 1-mana +1/+1 Aura, sac for +3/+3
+25463 3 3   # 2-mana +2/+2 flying Aura
+25464 3 3   # 4-mana 2/4 vigilance extort
+25465 3 3   # +2/+0 to two creatures, instant
+25466 4 5 r:equipment   # +3/+3 ward; equip cheaper with other Equipment
+25467 6 7 r:tribe-wolf|werewolf   # 6-mana walker making 3/3 Wolves
+25468 2 2   # random reanimation, damages you
+25469 2 2   # Aura growing on opponent's creature spells
+25470 2 2   # 3-mana 2/2; sac for 4 life
+25471 3 4 r:creatures r:tribe-merfolk   # convoke double bounce; Merfolk tokens
+25472 3 3   # 3-mana 2/2 evasive
+25473 1 1   # mill-or-not one card
+25474 4 4   # 2-mana 1/3 with draw-two power-up
+25475 3 3 -p:sacrifice   # equip 1 grower; own creature dying
+25476 4 4   # 2-mana 2/1 leaves Treasure
+25477 2 2   # 0/7 defender
+25478 3 5 r:creatures   # draw per flier, or per creature with cleave
+25479 3 4 r:card-draw   # 6-mana */* flier = hand size
+25480 3 3   # raise dead + venture; keep P:graveyard
+25481 3 4 r:discard   # 2-mana 1/3 reach; grows on discards
+25482 1 1   # Aura that burns on death
+25483 3 6 r:legendary   # +1/+1 per land; equip 3 only for legends
+25484 3 4 -p:graveyard r:artifacts r:enchantments   # 3-mana 2/3; land bounce returns artifacts/enchantments and draws
+25485 9 9   # 6-mana 6/6 flying haste firebreather
+25486 3 3   # +2/+0 unblockable Aura
+25487 2 4 -p:artifacts r:graveyard   # 2/2 that grows when cards leave your yard
+25488 3 4 r:big-creatures   # 2-mana 3/3 defender; attacks with 8 power
+25489 4 5 r:poison   # 4-mana 3/4 toxic; spreads toxic
+25490 5 5   # escalate: edict an attacker, untap, lifegain
+25491 2 2   # sac X lands for two X/X tokens
+25492 5 5   # Forest-like land that becomes an X/X Hydra
+25493 2 2   # 2-mana 2/1; sac for 3 face
+25494 8 8   # 6-mana walker: colored-permanent removal and card-bearing tokens
+25495 4 5 -p:sacrifice r:tribe-elf   # Forests become 1/1 Elves; sacs Elves for +3/+3
+25496 6 6   # 4-mana 5/4 trample; free card per hit
+25497 3 3   # 2-mana counter creature spell
+25498 3 4 -p:graveyard r:discard   # 3/1 connive; banks discarded cards
+25499 2 3 r:tribe-cleric   # 3-mana 2/2; Cleric cost reduction
+25500 5 5   # 2-mana flash 2/1 flier; taps and blanks a creature
+25501 4 4   # land becomes 4/4 reach haste; returns to hand
+25502 3 4 r:poison   # 3-mana 1/3 deathtouch toxic
+25503 2 2   # +1/+1 equip 1
+25504 2 2   # cast spells from opponent's yard this turn
+25505 5 5   # BB 1/1 repeatable -1/-1 and grows
+25506 2 2   # X damage to fliers only
+25507 5 6 r:ramp   # 7-mana 4/4 pro-creatures; kills creatures that hit you
+25508 4 6 r:tribe-bird r:landfall   # 3-mana 3/2; plays lands/Birds off top; doubles land triggers
+25509 5 5   # kill tapped creature; expensive temporary reanimate
+25510 4 5 r:spells   # 3-mana 2/3 flier; draws on instant-speed spells
+25511 4 5 r:tokens   # 5-mana 3/3 exploit -3/-3; keep P:sacrifice
+25512 1 1 -tutor   # Forest search
+25513 1 1   # cantrip that exiles three cards
+25514 4 4 -p:sacrifice   # 2-mana 0/4 flash; Clues on lone combat deaths
+25515 3 3   # 5-mana 1/3 flier with mana tricks
+25516 5 5   # 3-mana 3/2 first strike; casts exiled cards on attack
+25517 5 5   # instant: opposing creatures 0/1 this turn
+25518 4 5 -p:graveyard r:etb   # bounce, with self-flashback that rebuys your ETB creature
+25519 7 8 -p:artifacts r:devotion-R   # 5-mana 3/3 flier, attackers +1/+0; 2/1 fliers per red spell
+25520 3 3   # 4-mana 4/4 reach
+25521 5 5   # 5-mana 5/4 menace token plus +3/+3 equipment
+25522 3 3   # 4-mana 2/3 flier
+25523 3 4   # 2-mana reanimate small creature; keep P:graveyard
+25524 6 6   # 6-mana 5/5; first draw each turn is free
+25525 4 4   # 2-mana 2/2 rummager
+25526 3 3   # 6-mana 5/4 haste
+25527 2 2   # 1-mana 0/1 flier, regenerates
+25528 6 6 -p:artifacts   # 2/2 + two thopters; unblockable engine with its own artifacts
+25529 4 4   # crew 3 4/4 toxic vehicle that cantrips
+25530 3 4 r:enchantments   # 2-mana 2/2 lifelink; grows off Saga lore counters
+25531 2 2   # 1-mana 1/1 indestructible sink
+25532 4 4   # pay-life draw engine
+25533 6 6 r:tribe-dragon   # 2-mana instant bite; surveil with a Dragon
+25534 1 1 x   # life per opponent Mountain: one-color hoser
+25535 5 5   # 2-mana 1/1 haste grower that burns on death
+25536 2 2   # artifact sweeper
+25537 5 5   # UUBB 3/3 hexproof copier
+25538 6 6   # 6-mana 8-damage sweeper or artifact kill + Treasures

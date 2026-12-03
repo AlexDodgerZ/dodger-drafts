@@ -1,0 +1,100 @@
+22169 3 3
+22170 1 2 -removal r:sacrifice   # threaten their artifact
+22171 3 3 -tutor
+22172 6 6
+22173 1 1
+22174 3 3
+22175 2 3 r:vehicles
+22176 5 5
+22177 3 3
+22178 1 1
+22179 6 7   # descend 8
+22180 6 7 r:ramp
+22181 2 2
+22182 4 5   # equip by sacrificing fodder
+22183 5 5
+22184 6 7 -p:graveyard r:sacrifice   # death trigger sweeper
+22185 4 4
+22186 5 5
+22187 5 6 r:tokens   # spares tokens
+22188 4 5 r:counters
+22189 2 2
+22190 5 6
+22191 4 4 -p:sacrifice
+22192 3 6 r:legendary   # auto-attach needs a legend
+22193 3 6 r:devotion-U   # copies need a blue permanent
+22194 3 3
+22195 5 6 r:tribe-elf
+22196 3 4 r:artifacts   # colorless spells
+22197 5 5
+22198 1 4
+22199 4 4
+22200 3 3
+22201 4 4
+22202 5 5 -p:graveyard
+22203 4 4
+22204 2 6 r:artifacts
+22205 4 5 -tutor +fixing r:ramp
+22206 2 2 +fixing
+22207 5 5
+22208 6 6
+22209 3 4 r:creatures
+22210 3 3
+22211 1 2 -p:artifacts
+22212 4 4
+22213 4 4
+22214 2 2
+22215 4 6 r:devotion-W r:devotion-B
+22216 1 1
+22217 1 1
+22218 2 5 r:artifacts r:legendary   # untaps on historic spells
+22219 4 4
+22220 1 3 r:counters   # 8/0 needs toughness
+22221 7 7
+22222 5 5
+22223 5 6 r:ramp
+22224 3 4 r:devotion-R   # red creatures first strike
+22225 6 6
+22226 4 4
+22227 2 2
+22228 4 5
+22229 2 4 r:card-draw
+22230 4 5 -p:sacrifice r:tribe-warrior
+22231 5 5 -removal
+22232 3 3
+22233 1 1
+22234 2 2
+22235 3 3
+22236 4 4
+22237 4 4
+22238 5 6 r:graveyard
+22239 2 3
+22240 7 8
+22241 4 4
+22242 3 3
+22243 3 5 r:spells
+22244 2 2
+22245 3 4 r:spells   # instant-speed spells
+22246 2 2
+22247 4 4
+22248 4 5
+22249 2 2
+22250 3 3 -tutor -p:sacrifice
+22251 3 4 r:discard
+22252 1 1
+22253 2 4
+22254 4 4
+22255 3 4
+22256 3 3 -tutor -p:graveyard   # named-card search
+22257 3 4 r:multicolor   # red ability on a white card
+22258 4 5 r:creatures
+22259 1 1
+22260 4 5 r:discard   # mayhem
+22261 4 4 -tutor
+22262 4 4
+22263 4 4
+22264 3 3
+22265 3 3 -tutor
+22266 6 6
+22267 6 7 r:ramp
+22268 1 4 r:tribe-any

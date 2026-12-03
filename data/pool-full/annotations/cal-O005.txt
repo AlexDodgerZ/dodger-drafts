@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # station by tapping creatures; charge counters not +1/+1; impulse draw each station turn
+1 5 7   # 7-mana mass reanimation; keep P:graveyard (self-mill)
+2 4 5   # 5/4 for 5; attack sac for card + counter; keep P:sacrifice,artifacts
+3 3 4   # 3/2 for 3, landfall tap/untap; keep P:landfall
+4 6 6   # 6-mana card engine paying life; sac-ten clause rarely matters
+5 2 3 r:creatures !low   # 6-mana do-nothing; needs matching P+T creatures in singleton
+6 6 6 +removal   # swap your worst creature for their best
+7 2 3 r:tribe-goblin|shaman   # 4-mana 3/2; kinship discard
+8 2 2   # opponent's stuff enters tapped; minor tempo
+9 6 7 -ramp +removal r:ramp   # 7-mana split-second steal anything
+10 5 5   # 3/2 raid draw each turn you attack
+11 4 4   # 6-mana double bounce/tuck
+12 2 5 -card-advantage r:sacrifice   # threaten + rummage; wants sac outlet
+13 4 5   # 4 face + 1 ping; flips to damage amplifier; keep P:spells
+14 4 4 +removal   # turn their bomb into a copy of your worst creature

@@ -1,0 +1,61 @@
+22713 1 4 r:counters r:ramp   # 12 mana without counters to remove
+22714 5 5
+22715 1 4 r:tribe-zombie
+22716 3 3
+22717 1 1
+22718 3 3
+22719 6 7 r:legendary r:artifacts   # historic creatures get double strike
+22720 3 4
+22721 8 8
+22722 7 7 -p:graveyard
+22723 3 4 -p:graveyard r:discard   # mayhem
+22724 6 6
+22725 3 3
+22726 3 3
+22727 5 6 r:ramp   # squad scales with mana
+22728 1 1
+22729 8 8 -p:artifacts -p:enchantments
+22730 4 5
+22731 2 2 -ramp -p:graveyard
+22732 5 5 -p:sacrifice
+22733 2 3
+22734 3 3
+22735 3 4 r:legendary r:artifacts
+22736 3 4 -p:sacrifice r:artifacts
+22737 2 2
+22738 3 3
+22739 2 4 r:tribe-shrine
+22740 5 5
+22741 3 3 -tutor +fixing
+22742 7 7
+22743 1 1
+22744 2 3
+22745 3 4   # colorless utility land, Robot sink
+22746 7 7   # monarch on a 3/5
+22747 3 3
+22748 2 2
+22749 3 3
+22750 1 1
+22751 2 3 r:graveyard
+22752 7 7
+22753 5 6 r:creatures
+22754 3 3
+22755 3 4 r:kicker
+22756 7 7
+22757 3 3
+22758 2 2   # needs a duplicate name; opponent tokens at best
+22759 4 4
+22760 4 4 -sweeper -p:graveyard
+22761 3 3
+22762 7 7
+22763 1 1
+22764 5 6 r:legendary   # mana dork; legends tap for any color
+22765 6 6
+22766 2 6 r:devotion-G   # cost falls with green creatures
+22767 5 5
+22768 3 3
+22769 1 1 -removal
+22770 5 5 -p:graveyard
+22771 3 4 r:big-creatures
+22772 2 4 r:tribe-ally
+22773 3 4

@@ -1,0 +1,100 @@
+25823 3 3   # 1-mana slow-build burn artifact
+25824 5 5   # monarch on ETB; mill is irrelevant
+25825 3 4 r:tribe-any   # colorless land; fixing for a chosen type
+25826 4 4   # 2-mana 1/1 menace that grows
+25827 6 6   # 3-mana 3/3 trample with counter sink, flips to 4/4
+25828 5 5   # 3-mana 3/3 crew 1, gives deathtouch on attack
+25829 5 5 -p:sacrifice   # gives opp two rats, then 3/3 flying haste that steals them and sacs to draw
+25830 2 6 -p:artifacts r:tribe-elf   # 6-mana 4/3 with Elf affinity and Elf card advantage
+25831 1 1   # fragile damage prevention
+25832 6 6   # 3-mana instant bite + tokens
+25833 2 4   # 1-mana 1/2, oil-fueled refill
+25834 6 6 -removal   # 6-mana 4/4 flying trample, grows on deaths
+25835 3 3   # flier-only instant burn
+25836 6 7 -p:counters -p:sacrifice r:ramp   # 7-mana 6/6 + six counters
+25837 6 6 -p:sacrifice   # +3/+3 first strike equipment, makes zombies
+25838 3 3   # 2-mana 2/1, name-lock rarely matters
+25839 3 3   # 4-mana 4/3 vanilla
+25840 1 4 -p:sacrifice r:enchantments   # 12-mana 10/10 discounted by enchantments
+25841 3 3   # 2-mana 2/2 vanilla
+25842 3 3   # +1/+0 flying equipment
+25843 2 2   # colorless land, grants haste
+25844 3 3 -removal   # 2-mana 2/2, equipment hate
+25845 3 5   # 3-mana 2/3, Clue per artifact spell
+25846 3 3   # 3-mana, 7 to exile a creature; fragile
+25847 3 4   # 4-mana 2/4 grows on deaths
+25848 4 4   # instant tap two + stun
+25849 2 3 r:tribe-dragon   # 3-mana rock, Dragon haste
+25850 2 4 r:tribe-elf   # surveil each upkeep, Elf token sink
+25851 5 6 -p:graveyard r:tribe-dinosaur   # 3-mana 2/3 any-color mana dork
+25852 5 5   # 5-mana 3/4 flier, scry 2
+25853 4 4   # 3-mana 3/2, pick one of three
+25854 8 9 r:ramp   # 7-mana 7/7 flying ward, counters on team each upkeep
+25855 5 6 r:creatures   # 4-mana 2/3 draw per creature spell
+25856 3 6 r:tribe-goblin   # Goblin death pinger and token maker
+25857 7 7 -p:sacrifice   # two 5/5s then double, 3 colors
+25858 2 5 r:multicolor   # 3-mana 1/4, drain sink needs B
+25859 1 1 ?:clash   # clash payoff; ?clash = clash cards; ps would be 3
+25860 4 6 r:sacrifice   # 7-mana 6/6 flier, 4 mana after a sacrifice
+25861 7 7   # 3-mana 4/3 vigilance + Clue
+25862 4 4 -p:graveyard   # tapped B land, regrow a creature
+25863 2 2   # 3-mana 2/2 discard to give flying
+25864 3 3   # 4-mana 3/3
+25865 2 4 r:tribe-elf   # Elf lord: shroud + forestwalk
+25866 3 7 -e:graveyard r:ramp   # 10-mana 12/12, poison and annihilator
+25867 5 6 r:etb   # 6-mana 4/4 flier, flicker another
+25868 4 4   # 4-mana 3/3 or 7-mana 6/6 haste
+25869 2 2   # team +0/+2
+25870 6 6   # 2-mana 2/2 first strike, boast 5/5 Dragon
+25871 1 4 r:tribe-griffin   # 2-mana 1/1; 4/4 flier with a Griffin
+25872 6 6   # 1/1 flier every turn for life
+25873 6 6   # 3-mana 1/2 flier, makes birds and grows
+25874 4 4 -p:graveyard ?:flashback   # 6-mana 4/4 flier; ?flashback = flashback/disturb cards; ps would be 5
+25875 4 5   # 3-mana 1/1 grows with Treasures from deaths
+25876 3 3   # 4-mana 3/1 flier
+25877 4 4   # 3-mana 2/2 frost tapper
+25878 3 3   # 4-mana 3/3, poison on unblocked
+25879 4 5   # 4-mana */* = greatest MV in yard, kicked self-mill
+25880 1 1 -p:landfall   # 3-mana 1/1 opponent mill
+25881 4 5 r:creatures   # 1-mana instant damage = creatures you control
+25882 1 1 x   # black-only removal (color hoser)
+25883 3 3   # 3-mana 2/2 + counter
+25884 2 2   # lands become 2/2s
+25885 3 5 r:equipment   # 2-mana 1/1 hexproof unblockable
+25886 4 4   # 1-mana -4/-1 instant
+25887 3 3   # 4-mana ramp two tapped lands
+25888 2 4 -p:sacrifice r:tribe-goblin   # Goblin death -> Goblin from top
+25889 3 4 r:ramp   # 7-mana 7/7 vanilla
+25890 1 1   # poisonous 3 aura
+25891 3 3 -tutor   # 2-mana 2/1, land to top
+25892 1 1   # tiny lifegain at low life
+25893 3 3   # 3-mana 1/1 colorless mana creature
+25894 1 1   # prevent 1 damage per source
+25895 3 3   # 1-mana 1/1 haste, can't-block sink
+25896 5 5   # 4-mana 6/6, blight 2 or lose 3 each turn
+25897 2 2   # 7-mana 4/4 first strike
+25898 4 4   # fixing rock that becomes a 2/2 flier
+25899 3 3   # 5-mana tapped rock for five
+25900 7 7   # 2-mana 3/3, monstrous hexproof indestructible
+25901 5 5 +removal   # swap creatures
+25902 4 4   # 5-mana 5/4 reach + extra land adventure
+25903 3 3   # 2-mana 1/1, opponent discards
+25904 2 2   # 5-mana 6/4 that rarely attacks
+25905 3 5 r:adventure   # 3-mana 2/2; paradox counters from non-hand casts
+25906 3 4 -p:graveyard   # 2-mana 1/3 prowess; mill is opponent-side
+25907 8 8   # 3-mana 3/3 menace lifelink ward or 7-mana 7/5
+25908 3 4 -tutor r:lessons   # 3-mana Forest ramp + learn
+25909 4 5 r:tribe-human   # 3-mana 2/3 tapper, untaps on Humans
+25910 7 7   # 5-mana 2/6, attackers deathtouch, draws on hits
+25911 4 4   # 3-mana 4/3 flier, dies to your next spell
+25912 4 4   # 4-mana 3/4, pings per opponent draw
+25913 2 4   # 2-mana 1/1 artifact dig, grows
+25914 3 3   # 1 damage to two, can't block
+25915 3 4 r:sacrifice   # 4-mana 1/3 lure, draws after deaths
+25916 2 6 r:tribe-snake   # Snake lord with card draw
+25917 3 3   # 2-mana 1/1 Brain Maggot
+25918 3 3   # 3-mana counter + 3 life loss
+25919 3 3   # tapped B cycling land
+25920 2 2   # 6-mana 4/3 bushido 2
+25921 4 4 -tutor   # 2-mana ramp, land becomes Fractal creature
+25922 2 4 r:tribe-goblin   # 2-mana 2/2 fear with Goblin reveal, else 5 mana

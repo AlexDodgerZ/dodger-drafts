@@ -1,0 +1,100 @@
+22269 3 3
+22270 4 5 r:tribe-any   # one-sided mass bounce with a tribe
+22271 4 4 -p:graveyard   # flashback is self-sufficient
+22272 2 2 -p:sacrifice
+22273 3 4 r:creatures
+22274 4 4
+22275 5 5 !low   # playtest land-drop cost
+22276 3 4
+22277 1 1
+22278 1 1 -p:landfall
+22279 4 4
+22280 4 4
+22281 2 2
+22282 3 3 +removal !low   # steal if you can target the creature
+22283 5 5
+22284 5 5 -tutor
+22285 2 2
+22286 2 2 -p:sacrifice
+22287 4 4
+22288 3 3
+22289 3 4 r:kicker
+22290 4 5 r:creatures
+22291 1 6 r:artifacts   # dies without an artifact
+22292 4 4
+22293 4 6 r:tribe-cleric|rogue|warrior|wizard   # party
+22294 2 2
+22295 2 2
+22296 3 3
+22297 4 4
+22298 3 3
+22299 6 6
+22300 3 3
+22301 1 1
+22302 3 4 r:artifacts
+22303 6 6
+22304 3 3
+22305 3 3
+22306 4 6 r:spells
+22307 5 5 -p:vehicles   # saddle uses creatures
+22308 3 3
+22309 5 5
+22310 2 2
+22311 2 2
+22312 3 5
+22313 6 6
+22314 3 3 ?:time-counters   # ?time-counters = suspend/vanishing/time-counter cards; ps would be 5
+22315 5 5
+22316 4 4
+22317 3 4 r:tribe-warrior
+22318 1 5
+22319 4 4
+22320 5 5
+22321 3 3
+22322 5 5
+22323 2 2
+22324 5 6 -tutor r:ramp   # searches opponent's library
+22325 2 4
+22326 5 5 -p:sacrifice   # makes its own Clue to sacrifice
+22327 5 7
+22328 8 8
+22329 3 5 r:tribe-spacecraft
+22330 3 4 -removal r:tribe-sliver
+22331 2 2
+22332 4 5 r:devotion-W r:devotion-U   # lord for white and blue creatures
+22333 1 5 r:tribe-treefolk|warrior   # champion
+22334 1 1
+22335 3 4 r:tribe-ally
+22336 2 2
+22337 4 4 -p:graveyard
+22338 4 4
+22339 2 4
+22340 3 4 r:tribe-zombie
+22341 7 7
+22342 5 5
+22343 2 3 r:etb
+22344 4 5 r:spells
+22345 3 3
+22346 2 2
+22347 6 6
+22348 4 4
+22349 2 2
+22350 2 2
+22351 3 4 r:big-creatures
+22352 2 4 r:multicolor   # land-type bonuses
+22353 1 1
+22354 7 7
+22355 1 1
+22356 3 3
+22357 5 5
+22358 4 5 r:creatures
+22359 3 3
+22360 3 3
+22361 2 5
+22362 3 3
+22363 5 5
+22364 3 3
+22365 2 3 r:tribe-demon
+22366 4 4
+22367 7 7
+22368 4 5

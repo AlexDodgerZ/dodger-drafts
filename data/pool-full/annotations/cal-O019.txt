@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # station = charge counters, not +1/+1; card per turn once stationed; high-power crew stations faster
+1 5 8 r:ramp   # 7-mana mass reanimate; great with a stocked yard; keep P:graveyard
+2 4 5   # 5-mana 5/4; sac fodder turns attacks into cards; keep P:sacrifice,artifacts
+3 4 5   # 3-mana 3/2 tapper on land drops; extra land drops improve it; keep P:landfall
+4 5 5   # life-paid card engine; BBB
+5 3 5 r:creatures   # 6-mana enchantment; doubles creature drops in a creature-heavy deck
+6 6 7 +removal r:tokens   # swap a token or weak creature for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # 4-mana 3/2; kinship discard is opponent's
+8 2 2   # opponents' permanents enter tapped; minor tempo
+9 6 7 -ramp +removal r:ramp   # 7-mana steal anything, split second
+10 5 5   # 3-mana 3/2 that draws each turn it attacks
+11 4 4   # 6-mana double bounce/tuck
+12 3 5 r:sacrifice   # threaten + rummage; sac outlets make it removal
+13 4 5 r:burn   # 4 face + ping; flip side amplifies noncombat damage; keep P:spells
+14 4 5 +removal r:tokens   # turn their bomb into a token copy (or yours into their bomb)

@@ -1,0 +1,86 @@
+23288 2 3 r:multicolor # converge tapper
+23289 6 6 # repeatable-once exile any permanent
+23290 4 5 r:ramp # your lands count, ~6/6+
+23291 2 2
+23292 6 7 r:ramp
+23293 2 2
+23294 4 4
+23295 3 5 -p:counters r:big-creatures # grows on 4+ MV spells
+23296 3 3
+23297 3 3
+23298 5 6 # 5/5 flying trample edict, needs fodder
+23299 4 4
+23300 4 4 -tutor
+23301 2 4 r:etb
+23302 2 3 r:tribe-beast
+23303 2 2
+23304 3 3
+23305 2 2
+23306 6 7 r:tribe-officer
+23307 4 5
+23308 6 6 -ramp # 6/6 copy of your best permanent
+23309 6 7 r:artifacts r:enchantments # instant kill, cheaper with both
+23310 1 1 # opponent just declines in 1v1
+23311 3 3 -p:graveyard
+23312 5 6 r:legendary # monarch from legends; scaling equip
+23313 1 1
+23314 5 5 -e:graveyard
+23315 2 5
+23316 4 4
+23317 3 3
+23318 3 4
+23319 3 5 r:counters
+23320 5 6 r:multicolor # fused bite + counters in BRG
+23321 3 3
+23322 4 5
+23323 3 5 -removal r:sacrifice
+23324 6 7 -p:graveyard r:equipment # hexproof unblockable 3-drop, returns Equipment
+23325 5 5 -p:graveyard
+23326 4 4
+23327 4 4
+23328 1 1
+23329 3 4 r:big-creatures
+23330 4 5
+23331 4 4
+23332 4 4
+23333 2 2
+23334 4 4
+23335 2 2
+23336 4 4
+23337 2 4 r:etb # copies your exiled creature: re-buys an ETB
+23338 3 5 -p:graveyard
+23339 3 3
+23340 3 4 r:tribe-elf
+23341 4 4
+23342 5 5
+23343 4 4 -p:artifacts
+23344 8 8
+23345 2 4
+23346 1 3 r:counters
+23347 5 5
+23348 5 5 -p:graveyard # dredge is self-recursion
+23349 9 9
+23350 3 4 r:multicolor
+23351 1 3 # mills opponent per spell
+23352 3 3
+23353 3 4 r:creatures
+23354 3 4 r:artifacts
+23355 9 9
+23356 1 1
+23357 6 6
+23358 3 3
+23359 4 5 # 1-mana 2/2 modular
+23360 4 4
+23361 4 6 -p:sacrifice r:big-creatures r:counters # cheat creature, then double counters
+23362 2 2
+23363 1 1
+23364 6 6
+23365 4 5 r:sacrifice
+23366 4 4
+23367 3 5
+23368 3 3 -tutor +fixing
+23369 6 6 -evasion
+23370 4 4
+23371 2 2
+23372 6 6 -p:graveyard
+23373 3 4 r:big-creatures

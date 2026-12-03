@@ -27,7 +27,13 @@
   "lessons": "Lesson cards (computed). Need: learn payoffs.",
   "x-spells": "Spells with {X} in their cost (computed). Need: X-spell payoffs.",
   "oil": "Oil-counter cards (computed). Need: oil payoffs.",
-  "connive": "Connive cards (computed). Need: connive payoffs."
+  "connive": "Connive cards (computed). Need: connive payoffs.",
+  "planeswalkers": "Planeswalker cards (computed). Need: planeswalker payoffs.",
+  "second-spell": "Cheap instants/sorceries, MV 2 or less (computed). Need: second-spell-each-turn payoffs.",
+  "colorless-mana": "Sources of {C}: lands/rocks producing colorless, Eldrazi Spawn/Scion makers (computed). Need: cards with {C} in the cost.",
+  "high-toughness": "Creatures with toughness greater than power (computed). Need: Doran-style payoffs.",
+  "fliers": "Creatures with flying (computed). Need: flier payoffs.",
+  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -84,7 +90,13 @@
   "lessons": "Lesson cards (computed). Need: learn payoffs.",
   "x-spells": "Spells with {X} in their cost (computed). Need: X-spell payoffs.",
   "oil": "Oil-counter cards (computed). Need: oil payoffs.",
-  "connive": "Connive cards (computed). Need: connive payoffs."
+  "connive": "Connive cards (computed). Need: connive payoffs.",
+  "planeswalkers": "Planeswalker cards (computed). Need: planeswalker payoffs.",
+  "second-spell": "Cheap instants/sorceries, MV 2 or less (computed). Need: second-spell-each-turn payoffs.",
+  "colorless-mana": "Sources of {C}: lands/rocks producing colorless, Eldrazi Spawn/Scion makers (computed). Need: cards with {C} in the cost.",
+  "high-toughness": "Creatures with toughness greater than power (computed). Need: Doran-style payoffs.",
+  "fliers": "Creatures with flying (computed). Need: flier payoffs.",
+  "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",

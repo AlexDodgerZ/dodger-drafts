@@ -1,0 +1,100 @@
+23943 6 7 r:creatures # attacking creatures get double strike
+23944 6 7 r:ramp # XXGG; scales hard with mana
+23945 6 6 -p:sacrifice # triggers on opponent's best creature dying
+23946 2 3 # stores instants/sorceries to recast
+23947 4 5
+23948 2 2
+23949 7 7 -p:sacrifice r:artifacts # brings its own thopters; more artifacts = more shocks
+23950 6 6 -ramp # steal a tapped permanent
+23951 2 4 r:card-draw # X = cards drawn this turn
+23952 2 3 -e:graveyard # delve discard-two
+23953 3 6
+23954 3 3
+23955 4 4 ?:exile # ?exile = cards put into exile from anywhere; would be ps 6
+23956 5 5
+23957 2 2
+23958 2 5 r:equipment # +2/+2 per Equipment
+23959 4 4
+23960 6 6 -p:graveyard # self-recursion; makes attacking Goblins
+23961 6 6
+23962 7 8 r:artifacts # artifact tokens become 5/5 flying Dragons
+23963 2 2 -p:sacrifice -evasion # eats a land every upkeep
+23964 2 5
+23965 5 6
+23966 3 3
+23967 7 7
+23968 3 3
+23969 3 6
+23970 6 8 r:tokens # tokens enter as 6/6 copies
+23971 5 5
+23972 7 7
+23973 2 4 r:tribe-elf # dies: tutor an Elf
+23974 3 3
+23975 1 1 x # tap all blue creatures: one-color hoser
+23976 4 5 r:spells # free spells scale with spells cast this turn
+23977 4 4
+23978 2 2 -tutor
+23979 4 5 r:ramp # cycling or 11/11
+23980 2 2 -evasion
+23981 2 5 r:multicolor # converge tutor-cast
+23982 3 3 -p:graveyard # cantrip artifact; hates opponent's graveyard
+23983 5 6 r:creatures # creature dig or Overrun-lite
+23984 7 7 # 1v1: each attack makes a 2/1 flier attacking
+23985 6 6
+23986 2 4 -p:enchantments r:multicolor # shocks on multicolored spells
+23987 1 1 x # anti-tutor/extra-turn hoser
+23988 4 5 r:sacrifice # draws when your creatures die; Ring clause blank
+23989 1 1
+23990 2 2 -e:graveyard # opponent discards
+23991 5 5
+23992 3 4 r:lifegain
+23993 2 2
+23994 4 5 r:tokens # attacking tokens fly
+23995 7 7
+23996 2 2
+23997 3 3 # finds your best bomb at 4 mana
+23998 6 6 # two X/X incubators for land count
+23999 5 5
+24000 7 7
+24001 4 4 # instant exile; they get a 4/4
+24002 3 5 r:multicolor # converge exile scales with colors
+24003 6 6 # 6/5 that strips a creature's abilities
+24004 3 3 -card-advantage # symmetric draw
+24005 4 4
+24006 4 6 r:tribe-warrior
+24007 5 5 # 3/3 lifelink token for 4, equipment after
+24008 2 2 # symmetric noncreature bounce
+24009 6 6
+24010 7 7
+24011 7 7 -p:vehicles # makes its own 5/5 flying Zeppelins
+24012 1 1 # colorless land, tribal regenerate
+24013 2 2
+24014 3 5 r:tribe-bird # kicked X Bird lord
+24015 3 3 -removal
+24016 3 3
+24017 3 4 r:counters
+24018 1 1 x # artifact-damage hoser
+24019 1 1 # needs opponent's Forest to attack
+24020 2 4 r:explore
+24021 4 4
+24022 7 7
+24023 4 5
+24024 2 2 -evasion
+24025 1 4
+24026 5 5 # crew 3 4/4 flying vigilance
+24027 6 6 # journal draws per noted type
+24028 2 4 r:artifacts # artifact-only mana
+24029 1 5 r:tokens # needs three creatures to sacrifice on ETB
+24030 1 5
+24031 1 6
+24032 4 4
+24033 7 7
+24034 3 3
+24035 6 6 -tutor -p:graveyard # ramp + aftermath removal
+24036 3 4 -p:artifacts r:ramp # 7-mana token maker
+24037 6 6
+24038 4 6
+24039 1 4 # threshold free creatures on opponent's spells
+24040 5 6 r:minus-counters # proliferate extra -1/-1 counters
+24041 3 3
+24042 1 1

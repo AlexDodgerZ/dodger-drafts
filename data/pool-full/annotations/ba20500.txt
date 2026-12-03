@@ -1,0 +1,100 @@
+20500 5 5   # 2-mana 1/3 mobilize 2; opponents can't cast on your turn
+20501 4 4   # indestructible equipment, equip 2
+20502 5 6 r:tribe-human r:artifacts   # 4-mana 3/4; digs for Human or artifact on ETB and attack
+20503 2 2   # 3-mana 2/2; Goat steal near-blank
+20504 2 2   # X fog to you + cantrip
+20505 5 5   # sac one, bounce the other
+20506 4 4   # 4-mana 2/3 makes an attacking 1/1 flier each attack
+20507 4 4   # 3-mana 3/1 ninja-style sneak, draws on hit
+20508 2 2   # two-artifact instant; opponent-dependent
+20509 4 4   # planeswalker token maker; walker payoffs near-blank
+20510 3 3   # 1-mana +2/+2 to attacker
+20511 3 4 r:creatures   # extra combat twice via rebound
+20512 2 4 -e:counters r:tokens   # devour 2; keep P:sacrifice
+20513 4 4   # untapped-ish red land with impulse sink
+20514 3 3   # X 1/1 Goblins at RR+1
+20515 3 3   # 2-mana 2/1 Treasure on attack
+20516 3 4   # tap-freeze + draw; casualty copy; keep P:sacrifice
+20517 2 4 r:poison   # 3-mana 3/1; infect once opponent poisoned
+20518 3 3 ?:crime   # 3-mana 1/4 vigilance, +2/+0 after targeting opponents' stuff; ?crime = cards that target opponents or their permanents; would be 4
+20519 5 5   # -1/-1 to their team twice (haunt)
+20520 5 6 r:tribe-merfolk   # level up to 4/4 flier; Merfolk lord
+20521 3 5 r:counters   # 2-mana 2/2; token each end step with a pumped creature
+20522 4 4   # 4-mana 3/4 flier with UU phasing upkeep
+20523 1 1   # 0/1 banding
+20524 4 4   # 4-mana 2/2; sac for 2 to each creature
+20525 4 4   # 4-mana 4/2; random free spell from yards
+20526 8 8   # 5-mana 3/5 flier; free spells each ETB/attack
+20527 8 8 -p:graveyard   # modal edict + raise two / small wipe; raise mode naturally fed
+20528 2 2   # 4-mana 3/2, haste if red
+20529 1 3 r:artifacts   # animates noncreature artifacts
+20530 3 3   # 1-mana 1/1 plus a +1/+1 counter and 1 life
+20531 1 1   # tiny lifegain sorcery
+20532 5 6   # 4-mana 2/5 flier; Clues on deaths with exalted; keep P:sacrifice
+20533 4 4   # +3/+0 equipment with disguise
+20534 2 4 r:tokens   # sac a creature: draw two; keep P:sacrifice
+20535 1 1 x   # punishes only red/green permanents: color hoser
+20536 3 3   # counter + 3 life
+20537 2 2 -e:graveyard   # mill opponent 8, steal an artifact from their yard
+20538 3 3   # 5-mana 7/7 trample that shrinks as you tap lands
+20539 4 5 r:ramp   # 7-mana 4/5 flying vehicle, crew 3; free exile casts
+20540 6 6   # 6-mana 4/4; dies into +2/+2 flying anthem
+20541 4 6 r:spells   # 4-mana dual land that wakes into 12/12
+20542 6 7 -p:graveyard   # 5-mana sweeper sparing one small creature each; craft into 5/3 flier; keep P:artifacts
+20543 4 4 -p:graveyard ?:cast-elsewhere   # 3-mana 3/1 deathtouch; ?cast-elsewhere = flashback/foretell/plot/exile casting; would be 5
+20544 3 5 r:big-creatures   # sac a creature: draw its power; keep P:sacrifice
+20545 2 2   # soft counter + suspect
+20546 5 7 r:big-creatures   # 7-mana one-sided sweeper sized by a creature in hand
+20547 3 3   # 2-mana 2/2 gain 2
+20548 5 5   # 6-mana total wipe with cycling
+20549 7 8 r:tribe-zombie|skeleton   # 5-mana 4/4 ward; two Zombies per crime turn; Zombie lord
+20550 4 4 -p:landfall   # 5-mana 3/3 flier; lifegain off opponent's lands
+20551 3 4 r:multicolor   # 2-mana 1/2; kicked (blue) bounce; +2/+0 per spell; keep P:spells
+20552 5 6 r:ramp   # 7-mana 8/8 animating artifacts; keep P:artifacts
+20553 3 3   # 5-mana 7/3 vanilla
+20554 2 2   # 4-mana 2/4 fading
+20555 1 1   # 1/1 shuffler
+20556 5 5 -p:graveyard   # 4-mana 3/3 raise dead
+20557 2 3 r:artifacts   # 2-mana 1/1 regenerates artifact creatures
+20558 4 4 -e:counters   # 3-mana 2/3 that grows each turn via exhaust
+20559 1 1 x   # hits only white creatures: color hoser
+20560 4 5 r:poison   # 4-mana 4/5 infect; you get poisoned each upkeep
+20561 2 2   # 2-mana 2/1 haste granter
+20562 4 5 -e:counters r:big-creatures   # 3-mana copies your best creature each combat
+20563 6 7 -evasion r:big-creatures   # damage equal to your biggest power; kicked adds 6/6 flier
+20564 3 5 r:heroic   # 2-mana 2/2 heroic counters; Auras cheaper
+20565 6 6   # Pacifism with exile option
+20566 7 7   # 4-mana split-second kill (equal toughness)
+20567 6 6   # 5-mana 10/6 that forces all blocks
+20568 2 2 -removal   # 4-mana 3 (+3) to face
+20569 7 8   # 4-mana 4/4 flier with escalating sac rewards; keep P:sacrifice
+20570 6 6   # 5-mana kill + 2 Treasures
+20571 5 5   # one-sided small sweeper; foretold it deals 2
+20572 2 2   # tap with buyback
+20573 3 3   # colorless land, late token sink
+20574 5 7 r:discard   # 4-mana 5/5 menace vehicle; Zombies per discard
+20575 7 8 r:ramp   # 4-mana 4/4 trample haste; 7-mana transform 8/8 team haste
+20576 4 4   # 2-mana tap-lock Aura that breaks on targeting
+20577 3 5 r:tribe-vampire   # 2-mana 2/2 menace; Vampire counters
+20578 4 5 -p:graveyard   # 5-mana walker: rummage 3 or spell mana; keep P:spells
+20579 4 4   # 5-mana draw three, gift stun
+20580 5 6 r:lifegain   # 6-mana 2/5 flying lifelink, doubles lifegain
+20581 1 1   # 1-mana 1/1 trample
+20582 2 2   # shroud trick with cycling
+20583 5 6 r:counters   # 3-mana 2/3; nontoken creatures enter with a counter, proliferate
+20584 5 7 r:ramp   # 8-mana BBB; makes 5/5 lifelink haste Demons from graveyards each turn
+20585 3 3   # 1-mana 1/2 that pings all fliers
+20586 3 3 -p:artifacts   # 6-mana draw three + mana; opponent can steal it
+20587 2 2 -p:spells   # 1-mana cantrip
+20588 4 6   # 5-mana 3/5 vigilance reach; discover on artifact-creature attacks; keep P:artifacts
+20589 2 4 r:sacrifice   # 5-mana threaten with storm
+20590 3 4 r:tribe-human   # first-strike equip, +1/+1 on Humans
+20591 2 2   # tapped storage land
+20592 4 5 -p:counters r:sacrifice   # 3-mana 2/2 flash; counters per creature died this turn
+20593 1 3 r:tribe-gate   # pings per Gate
+20594 3 5   # sac for two cards; manifest dread when sacrificed; keep P:sacrifice
+20595 2 2   # cantrip with weak name-lock
+20596 4 4   # 3-mana 1/1 + 2/2 Detective
+20597 2 2 -removal   # land tapper
+20598 3 5   # X/X deathtouch by lands in yard, retrace; keep P:graveyard
+20599 4 4   # 5-mana extra draw each turn for 1

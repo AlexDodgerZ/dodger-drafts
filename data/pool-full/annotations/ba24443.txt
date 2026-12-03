@@ -1,0 +1,100 @@
+24443 3 3 -evasion # 2/2 for 2, minor evasion
+24444 5 5 # 3 dmg any target + scry, sorcery 4
+24445 5 6 r:burn # 6/6 trample, cheaper/kills with noncombat damage
+24446 2 2 -removal -p:enchantments # hits opponent's enchantments only
+24447 3 3 # 1-mana defensive trick
+24448 4 4 # 3/2 landwalk hybrid
+24449 7 7 # cheap exile, kicker any creature
+24450 2 2 -removal # artifact kill only on opponent's artifact
+24451 4 4 # random damage
+24452 3 5 # counters from instants/sorceries in yards
+24453 3 3 # temporary blockers / ambush
+24454 8 8
+24455 2 5 r:artifacts r:enchantments # needs cheap noncreature permanents
+24456 3 5 r:devotion-G # one-sided-ish flier sweeper with devotion
+24457 1 1
+24458 2 4 # 1/2 flier, taps with artifacts
+24459 3 6 # 2/4 reach, draws on tokens
+24460 6 6
+24461 2 2 -ramp # colorless land
+24462 2 5 r:tribe-any
+24463 3 5 r:artifacts r:legendary # 3-color 2/4, historic draw
+24464 5 5
+24465 3 4 r:big-creatures # pack tactics
+24466 5 5 # 4/4 trample, landfall counters
+24467 1 3 r:tribe-cave !low # blank without Caves
+24468 2 2 # 4-mana 3/3 vanilla
+24469 2 3 # tutor engine eating creatures
+24470 3 5 r:tribe-cleric|rogue|warrior|wizard # party
+24471 4 4 # cantrip, tempo
+24472 4 5 r:counters
+24473 2 2 # usually a 4/4 for 6 in green
+24474 5 5
+24475 3 5 -ramp r:x-spells
+24476 4 4 # flexible land-to-card
+24477 5 6 r:big-creatures # boast copies power
+24478 3 3
+24479 2 2
+24480 1 1
+24481 1 4 -tutor # snow land search
+24482 2 4 -ramp r:tribe-eldrazi # colorless land unless Eldrazi
+24483 2 5 r:poison
+24484 7 8 r:ramp
+24485 3 3
+24486 1 5 -p:artifacts r:tribe-any
+24487 6 6
+24488 3 3
+24489 6 7 # sac for nonland removal, grows with creatures in yard
+24490 2 4 -p:graveyard r:discard
+24491 3 3 -tutor +fixing # wall that fetches basics
+24492 4 4
+24493 2 2 -card-advantage -ramp -e:counters # commander-only trigger; 4-mana 3/3
+24494 3 4 r:tribe-illusion
+24495 3 3 # changeling copies itself
+24496 8 8 # anchor
+24497 4 5 -p:graveyard r:ramp # 7-mana 5/5 flier
+24498 4 4
+24499 1 6 ?:colorless-mana !low # {C}{C} uncastable without colorless sources; ?colorless-mana = lands/rocks/Eldrazi Spawn that make {C}
+24500 9 9
+24501 2 2
+24502 2 2
+24503 2 3 r:tribe-kithkin
+24504 6 6 # fight that survives
+24505 6 6 -p:counters
+24506 3 5 # evolve draws
+24507 5 6 r:ramp # 7-mana, wins in 1v1 if it resolves
+24508 5 5
+24509 3 3
+24510 4 5 r:big-creatures
+24511 4 5 r:counters # proliferate engine
+24512 3 3
+24513 4 5 -tutor +fixing -p:sacrifice r:big-creatures # station
+24514 2 2
+24515 4 5 r:tribe-wizard
+24516 3 3
+24517 4 4
+24518 1 1 -removal # symmetric token hoser
+24519 2 5 r:artifacts
+24520 5 6 r:etb # bounce own creatures
+24521 5 5
+24522 4 4
+24523 1 7 # exile needs snow land
+24524 6 6 -p:graveyard
+24525 3 3
+24526 9 9
+24527 2 4
+24528 1 1
+24529 2 4
+24530 4 4
+24531 3 4
+24532 3 6 r:sacrifice # shrinks as permanent cards hit your yard
+24533 3 4 r:big-creatures
+24534 2 2
+24535 6 6 -fixing r:legendary
+24536 3 3 -tutor
+24537 1 1
+24538 4 4
+24539 2 2 -p:graveyard
+24540 2 4 r:multicolor
+24541 2 3 -p:graveyard r:tribe-demon
+24542 2 4 -p:graveyard r:multicolor

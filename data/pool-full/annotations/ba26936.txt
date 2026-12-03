@@ -1,0 +1,100 @@
+26936 3 3   # 6-mana counter, then cast it free
+26937 4 4
+26938 2 2   # filter mana only, no ramp
+26939 6 7 -tutor r:creatures   # Hoplite search near-blank in singleton
+26940 8 8   # monarch + edict in 1v1
+26941 6 6
+26942 4 5 r:enchantments
+26943 4 7 r:scry   # surveil grows it; recursion scales
+26944 1 6 -evasion r:tribe-human   # needs three Humans
+26945 3 3
+26946 1 4 r:artifacts   # colorless land; artifact tutor with 3+ artifacts
+26947 4 4
+26948 5 5
+26949 3 3
+26950 2 5 -p:artifacts r:card-draw   # second-draw trigger
+26951 5 5
+26952 4 6 -evasion -p:sacrifice r:tribe-vampire
+26953 6 6
+26954 2 7 r:tokens   # devour tokens -> pest engine
+26955 4 4 -p:graveyard   # self-exile discover
+26956 6 7 r:tokens   # go-wide X/X mana sink
+26957 4 7 r:tokens   # 1v1 one Food -> 4/4; tokens make it repeatable
+26958 4 4
+26959 3 4 -evasion r:creatures
+26960 4 4
+26961 2 6 r:legendary
+26962 2 2
+26963 1 1 x   # hexproof for player: sideboard-only
+26964 6 6 -p:graveyard   # own flashback
+26965 4 4 -p:graveyard   # own embalm
+26966 3 3
+26967 6 7 r:ramp   # kicked at 9 mana copies their board
+26968 3 3
+26969 3 3
+26970 5 5
+26971 5 6 r:tokens   # alliance triggers
+26972 4 4
+26973 4 5   # sac fodder -> shock
+26974 2 5 r:energy
+26975 4 4
+26976 3 4 r:sacrifice   # descend via permanents to graveyard
+26977 4 4
+26978 3 3
+26979 5 6
+26980 3 4 r:creatures
+26981 4 5 -p:graveyard r:creatures   # aftermath self
+26982 3 3
+26983 4 4
+26984 2 5   # sac outlet; wants fodder
+26985 6 6 r:tribe-human   # flash with a Human; anthem + recruit
+26986 2 3 r:multicolor   # deathtouch needs black mana
+26987 3 3
+26988 4 4 -tutor -card-advantage -recursion   # Dovin search near-blank in singleton
+26989 4 4   # alt cost sac two Mountains late
+26990 1 5 -p:enchantments r:tribe-human
+26991 1 4   # lands in graveyard needed
+26992 2 2
+26993 4 6 r:tribe-ninja
+26994 5 5 -p:sacrifice
+26995 3 3
+26996 3 4 r:sacrifice
+26997 2 3 r:tribe-any
+26998 4 4
+26999 4 4
+27000 3 4 r:big-creatures   # wants MV5+ spells
+27001 7 8 -p:graveyard r:tribe-knight   # Knight loot + recursion
+27002 5 5
+27003 3 3
+27004 2 7 r:artifacts   # 9 mana with affinity
+27005 2 2
+27006 2 2
+27007 5 5
+27008 1 1   # alt-win impossible in singleton; scry 1 enchantment
+27009 5 5
+27010 2 6   # power = artifact count
+27011 3 3
+27012 2 2
+27013 3 4 r:creatures   # green creatures entering
+27014 1 4 r:oil   # token needs oil removal
+27015 3 4
+27016 5 5
+27017 1 1   # 8-mana five-color, needs 3-color spells
+27018 3 3
+27019 2 2
+27020 2 5 r:tribe-villain
+27021 3 6 r:tokens   # copy tokens each turn
+27022 4 6 r:tokens   # scales with creatures and Auras
+27023 2 2
+27024 3 4 r:tribe-rat
+27025 6 6 -burn r:tribe-kithkin   # pump+fight is strong removal
+27026 4 4
+27027 3 3 -p:graveyard   # own unearth
+27028 4 5 r:artifacts
+27029 5 5
+27030 3 3 !low   # symmetric tutor lock
+27031 2 5 r:big-creatures
+27032 5 8 r:graveyard   # cost drops with 10 creature cards in graveyards
+27033 3 4
+27034 4 4 -p:graveyard
+27035 5 5

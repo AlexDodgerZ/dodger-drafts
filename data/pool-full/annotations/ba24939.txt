@@ -1,0 +1,100 @@
+24939 4 4 -p:graveyard ?:speed # 3-mana 2/2 flier; ps 5 with speed
+24940 5 5 # tempo exile + draw
+24941 2 3 r:multicolor # 1/5 reach, pump needs R
+24942 4 4 r:tribe-beast # morph 3/3
+24943 6 6 -tutor # initiative in 1v1
+24944 3 3 # 3/2 lifelink for 4
+24945 3 3 -tutor +fixing # two basics plus scry
+24946 3 3 # vanilla 5/5 for 5
+24947 2 3 r:tokens # trample aura, go-wide bonus
+24948 4 4 -p:sacrifice # symmetric draw then partial wipe
+24949 4 6 r:ramp # 8-mana 8/8 team trample/ward
+24950 4 4 -p:artifacts # 2/3 menace, symmetric Treasure
+24951 4 5 r:tribe-citizen # 2-mana 2/3
+24952 7 7 # level-up mana sink into flier
+24953 4 6 r:sacrifice # flash flier sized by deaths
+24954 3 3 # painful 5-color land
+24955 1 1
+24956 4 4 # 2/2 bushido pro white
+24957 5 5 # 6/4 first strike haste
+24958 2 4 r:ramp # 13/13 with upkeep; morph
+24959 4 5 r:card-draw # 2/1 vigilance grower, Clue on death
+24960 5 6 # 4/4 flier, counter spread
+24961 1 1
+24962 3 3 # 0/5 flier wall or transmute
+24963 8 8 -p:artifacts # repeated 2-damage Meteorites
+24964 7 7 # adventure tokens plus token engine
+24965 4 6 -p:artifacts r:tribe-knight r:legendary # anthem + token maker
+24966 5 5 # 3/3 battle cry indestructible attacker
+24967 4 4 # 5/4 trample phyrexian-cost
+24968 1 1 -tutor # same-name search near-blank in singleton
+24969 7 7 # 2-mana 4 damage or ping sweep
+24970 7 7 # instant scalable exile
+24971 2 2 -p:graveyard
+24972 2 5 r:tribe-elf # Elf tutor onto battlefield
+24973 3 3 # werewolf 1-drop
+24974 3 3 # 3/5 soulbond reach
+24975 3 3 # -1/-1 aura with cycling
+24976 4 4 # 2-drop discard
+24977 3 5 -p:counters r:multicolor # kickers need U/B
+24978 5 5 # flier haste or draw-two omen
+24979 4 4 # 3/3 exert drain
+24980 2 2 -tutor # land fetch
+24981 1 1 x # only hits equipped creatures; sideboard
+24982 4 5 -p:artifacts # 3/3 + thopter via collect evidence
+24983 6 6 -tutor -p:landfall # 2/2 card advantage, late walker
+24984 4 4 # 2/2 flier for 3
+24985 1 1 x # Island hoser
+24986 3 3 # 1/3 land digger
+24987 5 5 -p:graveyard # 3-color reanimation with self-mill
+24988 4 5 r:multicolor # 3/2 first strike with gold permanent
+24989 6 6 # 3 damage aura
+24990 5 5 # 4/3 that makes Clues on attack
+24991 4 4 # tokens per Plains
+24992 5 5 -burn # fight with counter
+24993 2 3 -p:graveyard r:tokens # +1/+2 equip, 1/1 recursion
+24994 5 6 r:legendary # 2-mana looter, late 5/5
+24995 1 1 x # artifact hoser
+24996 3 7 # token draw engine + anthem
+24997 3 3 # 3/3 for 4 that grows
+24998 3 4 r:counters # 6/6 defender until counters
+24999 1 1
+25000 7 7 # 4/4 flier for 4
+25001 4 4 +removal # tap and stun 3
+25002 5 5 # flash equipment, draw on hit
+25003 5 5 -p:spells # 3/4 lifelink
+25004 4 4 # exalted + tapper
+25005 3 3 # attack tax
+25006 1 2 r:tribe-merfolk
+25007 3 5 r:tribe-vampire # lord
+25008 4 4 +card-advantage # two cards at instant speed
+25009 9 9 # flier menace with ETB kill and drain
+25010 3 3 -p:graveyard # cantrip with escape
+25011 3 5 r:tribe-knight # +2/+2, cheap Knight equip
+25012 2 2
+25013 2 2
+25014 2 4 # counter mover 1-drop
+25015 1 2 # ritual from creature cards in yard
+25016 3 6 r:counters # counter doubler, mana
+25017 2 2 # lure 2/4
+25018 3 3 # land aura ramp
+25019 3 5 r:artifacts # bounce, draws with artifact
+25020 6 7 r:tribe-dinosaur # 3-mana 5/4
+25021 2 5 r:creatures # conspire copies
+25022 2 3 -p:sacrifice r:enchantments # atog
+25023 2 3 r:creatures # conditional counter
+25024 4 6 r:ramp r:tokens # 8-mana 7/5, makes team 5/3
+25025 6 6 # 2-mana flier mana creature
+25026 3 5 # threshold 3/3 flier
+25027 1 3 -removal -sweeper r:artifacts # symmetric artifact swap
+25028 4 4 # mana fixer creature
+25029 1 1
+25030 3 5 r:ramp # 9-mana life swap + token
+25031 4 5 r:tokens # 4/3 haste, cheat creature
+25032 3 4 r:sacrifice
+25033 5 5 -tutor -recursion -card-advantage # 5-mana kill
+25034 1 1 x # forbidden: needs off-deck access
+25035 2 2 # vanilla 3/2 for 3
+25036 2 2 -evasion -e:tokens # gives opponent the token
+25037 4 5 -p:graveyard # sac outlet with card return
+25038 4 5 r:creatures # mobilize, power = creatures

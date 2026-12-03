@@ -1,0 +1,100 @@
+19383 3 3   # 2-mana pick-a-card discard
+19384 4 6 r:tokens r:card-draw   # 6-mana 3/5; doubles extra draws and tokens
+19385 3 3   # 2-mana 2/2 reach
+19386 2 5 r:legendary   # 1-mana kill, only with a legendary in combat
+19387 5 5 -tutor   # land search is fixing/ramp
+19388 1 2 r:artifacts   # symmetric, 5 mana do-nothing
+19389 3 3   # defender aura; target can still block fliers
+19390 2 2 -p:graveyard   # flashback self-sufficient; discard weak in limited
+19391 6 7 -p:sacrifice r:spells   # 4/4 flier lifelink + two lifelinkers; sacrifices itself
+19392 3 3   # situational draw
+19393 5 5   # 2/2 + two 2/2 fliers over time, anthem for fliers
+19394 7 7   # 5 mana in 1v1: instant two-for-one kill
+19395 2 6   # lifegain -> 4/4 tramplers
+19396 7 7   # 3/3 flier + free creature; 3 colors
+19397 1 1   # unplayable
+19398 4 4   # extra loot each turn or protection
+19399 3 3   # 5-mana sorcery counters
+19400 3 3   # narrow counter + cantrip
+19401 5 7 r:tribe-cat   # 2/2 + 2/2 token alone; cat lord
+19402 2 4 r:ramp   # 9 mana; can't lose
+19403 3 5   # 2/4 that makes a 4/4 flier on constellation
+19404 4 5 r:tribe-pirate   # 2/2 flier treasure on pirate damage
+19405 3 3   # 2-mana 3/3 haste land, risky to bounce/exile
+19406 4 4   # 2/2 first strike pro-black
+19407 2 6 -p:graveyard r:reanimation   # 5/5 flier if reanimated or cast from yard
+19408 3 3   # 4-mana 3/2 flash; redirect blank in 1v1
+19409 4 4   # 4/4 haste or can't-block adventure
+19410 6 6 -p:graveyard   # 6/6 annihilator with cycling
+19411 3 3   # indestructible blocker with coin-flip kill
+19412 4 6 r:artifacts r:enchantments   # instant bounce + 2/2; copies with artifact and enchantment
+19413 5 5   # 4-mana 5/3 hexproof
+19414 4 5 +removal   # steal with sac cost; tokens make it cheap
+19415 1 2 r:etb   # bounce own permanents to reuse ETBs
+19416 2 4 -p:graveyard r:spells   # regrow instant/sorcery twice
+19417 3 3   # creature counter + loot
+19418 4 5 r:burn   # repeatable kill of damaged creatures
+19419 4 4 -tutor   # partner tutor irrelevant; 3/3 counters on hit
+19420 6 6 !low   # repeatable kill if colors line up
+19421 4 4   # 2-mana 2/1 flier
+19422 5 6 r:tribe-elf   # squad mana sink; elf lord
+19423 2 2   # 6 life or cycle
+19424 7 7   # 4-mana 4/4 flying trample
+19425 5 5   # 2/3 lifegain, draws on leave
+19426 5 5   # 6-mana -3/-3 plus pump
+19427 4 5 r:creatures   # overrun or forced attack
+19428 4 5 r:spells   # 3/3 with spell triggers
+19429 2 2   # 6-mana 2/5 gain 4
+19430 4 5   # 5/5 for 4 with untap drawback
+19431 1 1   # counter MV2 only
+19432 7 7   # 6-mana walker: double bounce, fog-ish +1
+19433 4 5 r:counters   # 2/2 counter sink and draw engine
+19434 3 3   # slow drain, later draw two
+19435 4 4   # 3-mana 4/2 rummager
+19436 3 3   # 3-mana 2/1 power doubler
+19437 3 4 r:legendary   # untapped W with a legend; conditional draw
+19438 1 4 -removal r:tribe-beast   # beasts hit face for 4
+19439 3 3   # instant two counters
+19440 1 1 x   # only matters vs black/red attackers: hoser
+19441 5 6   # 4/4 lifelink + entomb for flashback/recursion
+19442 2 2   # 1-mana 1/1
+19443 3 4   # 1/2 flier prowess-ish (P:spells kept)
+19444 5 5   # 7/5 for 5; symmetric mana
+19445 4 5 r:creatures   # lifegain walker with team pump
+19446 7 7   # 6/6 regenerating
+19447 4 6 r:ramp   # 8-mana flier, double bounce
+19448 3 5 -p:graveyard r:tribe-bird|cleric   # returns birds/clerics on death
+19449 2 2   # symmetric 7-mana land wipe + sweep
+19450 4 6   # venture on creature cards hitting yard
+19451 4 4   # 4/4 reach
+19452 5 5 r:ramp   # 7/6 for 6
+19453 5 5   # instant 3 to creature + 3 face
+19454 3 4 r:sacrifice   # 3/5 that ventures when creatures die
+19455 2 2   # 1/3 expensive life sink
+19456 5 5   # 2/2 menace leaving Mutagen value
+19457 5 6   # 4/4 menace, token deaths draw
+19458 8 8   # repeatable draw-two plus pilot every turn
+19459 4 6 r:counters   # 3/3, cheer draw + proliferate
+19460 3 6   # spells -> 2/2 zombies
+19461 2 2   # discard-on-hit enchantment
+19462 1 1   # hellbent draw only
+19463 5 6 r:discard   # 5/4 indestructible haste, wants empty hand
+19464 4 4   # 1/2 flier deathtouch
+19465 2 3 -removal r:creatures   # mass can't block finisher
+19466 5 5   # bounce half their board
+19467 4 6 r:legendary   # exploit -> counters on team (P:sacrifice kept)
+19468 1 1   # combo piece, nothing in limited
+19469 1 6 +removal r:tribe-giant   # steal anything with a Giant
+19470 5 5   # mana any color, hexproof
+19471 8 8   # premium sword
+19472 4 4   # drain curse / 4/4 lifelink at night
+19473 3 3   # 5-mana 3/2 unblockable
+19474 3 4 r:scry   # 3/2 grows on scry
+19475 6 7   # 6/6 flier crew 2; artifacts make knights
+19476 2 3 r:vehicles   # colorless land with vehicle utility
+19477 2 2   # 3-mana 2/2
+19478 5 5 -p:graveyard   # impulse three, flashback self-sufficient
+19479 2 6 r:spells   # cost needs varied spells in yard; second spell -> dragons
+19480 4 4   # flexible soft counter or stun + draw
+19481 2 2   # soft counter
+19482 3 5   # spell tutor; flip copies spells

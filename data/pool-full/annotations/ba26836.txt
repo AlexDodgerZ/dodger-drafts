@@ -1,0 +1,100 @@
+26836 3 3   # rock with a late manland
+26837 6 6   # 1-mana bite
+26838 3 4   # 2/2 that pumps on sacrifice
+26839 6 7   # 4/4 flier plus two Clues; copies spells with artifacts
+26840 2 2   # odd copy sorcery
+26841 4 4   # 3/1 battle cry
+26842 4 4   # instant bounce plus surveil
+26843 1 1 x   # cycling hoser
+26844 4 6 r:tribe-pirate r:sacrifice   # threaten on each Pirate ETB
+26845 3 3   # dig four
+26846 4 4   # 0/3 flier and two thopters
+26847 3 3   # pinger sweep cantrip
+26848 2 4 r:etb   # blink cantrip
+26849 2 2   # 6-mana 3/4
+26850 5 5   # 2/2 flier on your turn, leaves a token
+26851 3 5 r:poison   # three infect tokens over time
+26852 6 6   # draw three plus burn
+26853 4 4   # 2/5 flier with bounce
+26854 4 6   # 5/4 for 2 with a sacrifice
+26855 4 6 r:ramp   # 8-mana 6/6 flier, mass sac then mass return
+26856 3 4 -tutor r:tribe-dragon   # 2/1 that ramps with a Dragon
+26857 5 6 r:multicolor   # domain sweeper
+26858 3 3   # 2/2 with enchantment answer
+26859 2 4 r:artifacts   # trade an artifact token for a random artifact
+26860 3 4   # flier killer with sac fodder
+26861 6 7 r:etb   # walker that blinks ETB permanents
+26862 3 5 -p:sacrifice r:ramp   # 7-mana dig and cheat
+26863 3 3   # lifelink 2/1, flies for a discard
+26864 2 2 -p:graveyard   # 1-mana 1/1 with unearth
+26865 4 5 ?:speed   # 2/3 ping; ?speed = speed/start-your-engines enablers; max speed gives deathtouch haste
+26866 5 6 -p:graveyard   # sac a creature: kill plus reanimate
+26867 5 5 -p:sacrifice   # exiles three creatures for a few turns; vote fails 1v1
+26868 3 3   # double tap-down
+26869 3 6 -tutor +fixing   # grows with creature cards in yard; sac fodder ramps
+26870 1 1 -removal   # symmetric land sacrifice
+26871 2 3 r:tokens   # lifegain per creature entering
+26872 3 3 -e:graveyard   # discard on untap, opponent side
+26873 3 4 -p:counters r:devotion-R   # 4/1 haste, 5/2 with RRR
+26874 4 4 -p:graveyard -p:sacrifice   # two zombies plus life
+26875 6 6   # 1-mana 3 damage
+26876 1 1   # life swap for 12 mana
+26877 3 4 r:big-creatures   # 5-mana rock for three
+26878 5 6 r:tribe-assassin   # 3/3 deathtouch disguise, Assassin lord
+26879 3 3 -p:graveyard   # Swamp, sometimes tapped
+26880 5 5   # 3/3 plus token, pump-trample on your turn
+26881 2 2   # tutor with random discard
+26882 3 4 -p:counters r:big-creatures   # 3/2 or 4/3
+26883 5 5 -p:spells   # 6/6 plus an instant bounce adventure
+26884 6 6 -e:tokens   # 6/6 trample, mutate kills a noncreature permanent
+26885 6 6   # 4/4 trample lifelink
+26886 7 7   # bounce six permanents
+26887 1 1   # taxes your own white spells
+26888 2 6   # flier sized by creature cards in your yard
+26889 1 1   # symmetric land-count burn
+26890 4 5 r:big-creatures   # 2/3 flier that refunds five mana
+26891 5 8 r:ramp   # 8-mana 8/8 that makes 8/8s
+26892 5 5   # three fliers, haunt for more
+26893 4 4 -p:graveyard   # cantrip then draw two on flashback
+26894 2 2 -e:graveyard   # slow random creature discard
+26895 1 1   # slow black mana battery
+26896 4 5   # draw two; descend flip with a full yard
+26897 6 6   # instant 3 damage, attack lock
+26898 2 4 r:heroic   # 3/3 flier once enchanted
+26899 5 6   # 4/4 deathtouch lifelink on a manifest
+26900 3 3   # 6-mana 5/3 blocker
+26901 3 3   # soft counter
+26902 3 3   # 1/4 flier; wish is blank
+26903 4 4   # 4/1 haste trample shroud
+26904 4 4   # 3/3 that cheats in attackers
+26905 2 2   # forced-attack 1/1
+26906 4 5 r:creatures   # scales with creature count
+26907 3 3   # 2/2 first strike
+26908 5 6 -p:graveyard ?:exhaust   # 4/2 that grows, returns when you exhaust; ?exhaust = cards with exhaust abilities
+26909 6 7 r:tribe-phyrexian   # 3/3 flier plus incubators
+26910 3 3   # level-up mana sink
+26911 1 1 x   # nonbasic-land hoser
+26912 6 6   # 4/4 flier that loots on deaths
+26913 2 2 -p:enchantments   # creature-tax burn
+26914 3 6 r:tribe-skeleton|vampire|zombie r:sacrifice   # lord plus skeleton engine
+26915 5 6 r:tokens   # 3/3 haste, dragon form with two ETBs
+26916 4 5   # 4/5 that draws with dead creatures in yard
+26917 3 4 r:creatures   # scaling pump
+26918 4 4   # 4/3 first strike, three colors
+26919 2 5 -p:counters r:tribe-kithkin   # Kithkin-scaled counters and tokens
+26920 2 2   # 2/1 artifact
+26921 5 5   # cast their dead creatures
+26922 5 5   # X ooze tokens
+26923 3 3   # flash -3/-0
+26924 6 6   # 3/3 flier immune to combat damage
+26925 4 4   # 2/1 flier with haste option
+26926 5 5   # 2/1 flier plus a card
+26927 4 5 r:etb   # 3/3 vigilance blink
+26928 5 5   # 3/4 flier, taps lands at end step
+26929 4 5 r:tribe-sliver   # Sliver looters
+26930 3 3   # colorless rock with life
+26931 5 6 r:energy   # 3/3 trample; energy unlocks the draw
+26932 4 4 -p:enchantments   # attack pump
+26933 2 2   # one-shot 4/4
+26934 4 4   # 0/4 pump-cycler with blue ramp
+26935 3 3   # pro-black 2/1

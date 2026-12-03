@@ -1,0 +1,100 @@
+17300 1 4   # threshold sweeper of non-fliers
+17301 3 3 -recursion   # copies from opponent's yard only
+17302 5 5   # two 4/5s; GGGG
+17303 1 1
+17304 2 3 r:big-creatures
+17305 3 3
+17306 2 4 r:tribe-human
+17307 2 2
+17308 4 4
+17309 4 6 r:big-creatures   # free spell per attack, capped by power
+17310 4 5 r:big-creatures
+17311 5 5
+17312 2 2 -combat-trick
+17313 2 2
+17314 3 5 -p:graveyard r:spells
+17315 2 2 -e:graveyard
+17316 5 5
+17317 1 1 -e:graveyard
+17318 5 5   # normal land drop turns on -4/-4
+17319 4 6
+17320 3 4 r:tribe-warrior
+17321 5 5 -p:sacrifice   # makes and uses its own Food
+17322 4 4
+17323 5 5   # symmetric in 1v1: opponent's first spell pings you
+17324 3 4 r:etb
+17325 3 3
+17326 4 4
+17327 5 5
+17328 4 6 r:vehicles
+17329 4 4 -p:sacrifice
+17330 2 2
+17331 2 4 -p:artifacts
+17332 3 3
+17333 3 3 -tutor
+17334 6 6
+17335 7 7
+17336 1 3 -p:sacrifice r:tribe-dinosaur r:big-creatures
+17337 2 2 +tutor -card-advantage   # singleton: random-cost instant tutor
+17338 3 3
+17339 3 3
+17340 5 5
+17341 3 3
+17342 3 3
+17343 1 3 r:legendary
+17344 1 1 x -fixing   # nonbasic-land hoser
+17345 4 4
+17346 3 5 r:counters
+17347 1 1   # needs colorless mana
+17348 6 6
+17349 2 2
+17350 6 6
+17351 3 5 r:spells !low   # prepared Bolt copies off third spell each turn
+17352 4 5 r:tribe-aetherborn
+17353 4 4
+17354 4 4
+17355 3 3 -p:graveyard -removal   # Spider clause rarely matters
+17356 4 5 r:tribe-kavu
+17357 4 4 -p:vehicles   # saddle uses own creatures
+17358 7 7
+17359 2 2 -p:sacrifice
+17360 3 3
+17361 2 3 r:counters
+17362 3 4 -p:graveyard r:spells
+17363 2 5   # fetches/flashback/off-hand casts make 3/3s
+17364 1 1
+17365 4 5
+17366 4 5 r:equipment
+17367 4 6 r:tribe-sliver
+17368 1 1
+17369 4 4
+17370 3 3
+17371 1 1 x   # red-spell hoser
+17372 3 4 r:counters
+17373 7 7
+17374 5 6 r:tribe-knight
+17375 5 6
+17376 4 4
+17377 5 6
+17378 6 6 -p:graveyard
+17379 3 4 r:multicolor
+17380 2 2
+17381 5 5
+17382 7 8 r:card-draw
+17383 5 5
+17384 4 6 r:sacrifice
+17385 3 3
+17386 1 1 ?:prepare   # would be ps 3; ?prepare = creatures with prepare spells
+17387 3 3
+17388 2 5 -p:sacrifice r:tribe-zombie
+17389 1 1
+17390 2 2
+17391 1 4 r:tribe-merfolk
+17392 7 7
+17393 4 4
+17394 3 5 r:creatures
+17395 6 6
+17396 3 3
+17397 4 4
+17398 1 1
+17399 4 4

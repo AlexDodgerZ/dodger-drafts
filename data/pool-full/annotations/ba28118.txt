@@ -1,0 +1,100 @@
+28118 4 6 r:graveyard # returns up to three cheap creatures
+28119 2 2 # incidental life, energy enabler only
+28120 2 2 # 0/4 wall with minor life
+28121 6 6 # recursive 5/3 flier
+28122 3 4 r:artifacts # pumps/grants evasion to artifact creatures
+28123 3 3 !low # 6/6 trampler but drops you to 1
+28124 7 7 -p:sacrifice # 4 dmg + threaten, rummage, edict on nontoken permanent
+28125 3 3
+28126 5 6 r:tokens # 3 bodies; tokens get first strike attacking
+28127 5 6 r:tribe-dinosaur # bites with itself for 2 or with a bigger Dinosaur
+28128 3 5 r:card-draw # second-draw payoff
+28129 2 3 -p:graveyard -card-advantage r:enchantments # enchantment removal + regrowth enchantment
+28130 4 5 r:ramp
+28131 2 2 -e:graveyard # one card discard in singleton
+28132 2 4 # needs nontoken fodder
+28133 4 5 r:graveyard # sized by chosen graveyard
+28134 6 6 -p:vehicles # saddle is not vehicles
+28135 1 1 x # Island/white hoser
+28136 4 6 r:artifacts # flings colorless creatures (artifact creatures, Eldrazi spawn)
+28137 4 4 -card-advantage # Time Lord clause near blank
+28138 7 7 -p:graveyard # self-mill powers its own removal
+28139 2 4 r:multicolor # powerstones from gold spells
+28140 4 5 -p:counters r:creatures # size scales with creature count
+28141 1 1
+28142 2 2
+28143 2 5 r:tribe-goblin
+28144 4 4 -p:counters # counts its own counters
+28145 5 7 -p:sacrifice r:graveyard # forage recasts creatures from yard
+28146 7 7 -p:graveyard # flashback is self-sufficient
+28147 1 5 # affinity, needs artifacts
+28148 4 4 # usually a big trample haster for some life
+28149 4 4
+28150 2 5 r:tribe-any
+28151 4 4
+28152 2 2
+28153 2 2
+28154 3 4 r:creatures
+28155 2 5 # copies spells
+28156 3 3
+28157 3 3
+28158 4 5 -recursion r:ramp # draw two, or draw seven with waterbend
+28159 5 6 r:spells # discounts targeted spells
+28160 3 3 -card-advantage
+28161 3 3
+28162 2 2 r:discard # enchantment removal; madness
+28163 1 1
+28164 8 8 -p:graveyard # 7/7 fight or haste; discard mode self-sufficient
+28165 5 5 r:counters # fight + proliferate
+28166 3 3
+28167 3 3
+28168 4 4
+28169 6 6 # O-ring style
+28170 8 8 -p:sacrifice # double strike + 4/1 trampler; grows on its own
+28171 3 5 r:artifacts # animates an artifact into a 4/4
+28172 7 7 # vigilance haste body + attack-trigger impulse draw
+28173 3 3
+28174 7 8 r:tribe-cat # three bodies, lord for Cats
+28175 6 6 # shock now, shock again later
+28176 2 4 r:big-creatures # one-sided fog with ferocious
+28177 5 5 # cheap removal + Clue
+28178 5 6 -p:graveyard r:discard # flying/haste equipment; mayhem recast
+28179 9 9 # one-sided wipe of all nonland permanents
+28180 2 2
+28181 4 6 r:tribe-elf # -X/-X scales with Elves
+28182 4 5 r:ramp # 7-mana reanimate from any yard
+28183 3 4 r:etb # copy best creature
+28184 1 1 # charge counters only
+28185 5 5
+28186 4 6 r:spells # replays instants from the yard on attack
+28187 3 3 # defender until it blocks 3 times
+28188 7 7
+28189 3 5 # sac-to-draw engine
+28190 9 9 # double-strike flier + monarch with protection
+28191 4 4 -p:sacrifice # sacs its own Soldiers
+28192 4 4
+28193 4 4
+28194 3 3
+28195 5 7 # edict on every sacrifice
+28196 2 2 # cantrip enchantment
+28197 9 9 # 6/5 flier trample, shrinks their whole team
+28198 1 1 # symmetric land destruction
+28199 1 3 r:enchantments !low # copies Saga chapters from graveyards
+28200 3 3
+28201 1 1 # banding land, worse than basic
+28202 4 4
+28203 4 4
+28204 4 4 -p:graveyard
+28205 2 2
+28206 3 3
+28207 5 5
+28208 3 3
+28209 3 5 # copies cheap instants/sorceries
+28210 7 7 -p:graveyard # monarch + recursion + drain
+28211 1 1 -tutor -p:sacrifice # named-card search, near blank
+28212 2 5 # 3/3 flier on noncreature spells
+28213 3 4 -p:graveyard r:tribe-spirit
+28214 5 5 -p:graveyard # clone with disturb
+28215 3 3
+28216 5 5 # answers legendary bombs
+28217 5 7 r:spells # free spells from sacrificed power

@@ -1,0 +1,100 @@
+22069 4 4
+22070 3 3 -p:sacrifice   # sacrifices own lands
+22071 2 3   # sac outlet wants fodder
+22072 4 4 -tutor
+22073 4 4
+22074 3 4 r:creatures
+22075 3 3 -p:graveyard
+22076 4 4
+22077 1 1
+22078 2 5 r:morph
+22079 8 9 r:ramp
+22080 3 5 r:devotion-U
+22081 3 5
+22082 4 4
+22083 3 3
+22084 4 4
+22085 3 3
+22086 4 4
+22087 5 5
+22088 4 4
+22089 3 3 !low   # gives opponent the monarch first
+22090 4 5
+22091 4 5 r:creatures   # X = creature types
+22092 5 5
+22093 3 4
+22094 2 2
+22095 3 5 r:discard
+22096 2 2
+22097 3 6 r:artifacts
+22098 3 3
+22099 2 2
+22100 3 3
+22101 1 1
+22102 5 5
+22103 4 4
+22104 5 6
+22105 7 7
+22106 2 2 -p:artifacts
+22107 2 4 r:artifacts
+22108 2 2
+22109 2 2
+22110 2 2
+22111 3 3
+22112 3 4 r:etb
+22113 3 3
+22114 5 5
+22115 3 3
+22116 6 7 r:ramp   # entwine at 9
+22117 3 5
+22118 3 3 ?:swamps   # ?swamps = Swamps you control (mostly-black deck); ps would be 6
+22119 5 5
+22120 4 5 r:multicolor   # domain
+22121 2 3 -p:graveyard r:artifacts
+22122 2 5 r:lifegain
+22123 4 6 r:creatures
+22124 3 3 -p:graveyard
+22125 2 2
+22126 6 6 +removal   # swap for their best creature
+22127 2 2
+22128 3 4
+22129 1 1
+22130 5 5 -p:graveyard   # Dawn recurs its own graveyard
+22131 3 5 r:tribe-goblin
+22132 3 4 r:heroic
+22133 3 3 -tutor +fixing
+22134 1 5 r:tribe-ally
+22135 3 3   # demonstrate gives opponent a copy too
+22136 3 3 -tutor
+22137 3 3
+22138 3 3
+22139 1 3 -p:graveyard r:artifacts
+22140 2 2   # goad-only in 1v1
+22141 3 3 -p:counters
+22142 3 3 -p:graveyard
+22143 5 5
+22144 2 2
+22145 2 2
+22146 8 9
+22147 6 6
+22148 3 3
+22149 2 2
+22150 5 6 r:tribe-any
+22151 1 3 r:heroic !low   # needs a flying grant
+22152 2 2
+22153 4 5 r:heroic
+22154 3 3
+22155 1 1
+22156 6 6 -p:sacrifice   # sacs its own artifact tokens
+22157 3 3
+22158 2 2
+22159 5 5
+22160 5 5
+22161 6 6
+22162 3 3
+22163 2 3 -p:sacrifice r:tribe-saproling
+22164 3 5
+22165 3 5 r:devotion-W
+22166 4 4
+22167 1 1
+22168 2 4 r:devotion-U r:devotion-B

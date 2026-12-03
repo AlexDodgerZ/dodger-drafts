@@ -1,0 +1,100 @@
+25723 2 2 -ramp   # 3-mana 2/2, sac for BB once
+25724 2 4   # colorless snow land; snow-fueled 2/3 freezer
+25725 5 5   # B land, 3/3 menace manland
+25726 3 6 r:multicolor   # 3-mana 2/2; B kicker kills nonblack, W kicker gains 3
+25727 6 6   # 4-mana 1/4 increment mana engine, X token sink
+25728 3 3   # 4-mana 2/2 flier pro red
+25729 6 7 r:ramp   # 7-mana 7/7 + two hasty fish + treasures; foretell
+25730 2 3 -p:graveyard r:tribe-rebel   # 4-mana 2/2, 6-mana Rebel recursion
+25731 3 3   # 5-mana 4/4 with drawback, morph
+25732 5 6 r:ramp   # X hydra, haste, uncounterable
+25733 1 3 r:legendary   # legendary-only equipment lord
+25734 5 5 -tutor   # 6-mana wrath
+25735 5 6   # 4-mana 2/4 double strike prowess, 3 colors
+25736 5 5   # 3-mana 1/4 flier changeling, pumpable
+25737 1 1   # 3-mana 1/1 untapper
+25738 4 6 r:big-creatures   # 3-mana 2/3, 6-mana dig for power 5+ creature
+25739 4 4 -counterspell   # two squirrels + 3 life / grave hate
+25740 7 7   # 2-mana instant nearly unconditional kill
+25741 3 5 -removal -p:graveyard   # 2-mana 2/2 sac outlet, 2 to player, self-recursion
+25742 5 5   # 6-mana free-cast engine each upkeep
+25743 5 5   # 4-mana 2 damage to two creatures
+25744 5 6 r:ramp   # 7-mana 7/6 trample, dies deals 7
+25745 4 4 -p:graveyard   # 4-mana bounce permanent, flashback
+25746 2 2   # 5-mana 4/2 pro Clerics, morph
+25747 4 5 r:ramp   # X tutor permanent to battlefield, 3 colors
+25748 3 3   # tapped land of a chosen color, 5-mana 1/1 rat
+25749 4 5 r:creatures   # convoke tap two with stun counters
+25750 5 6 r:artifacts   # 3-mana 1/1 + 3/3 Golem; more Golems with artifacts
+25751 3 3   # colorless land, tap creature for any color
+25752 3 3 -removal   # 5-mana 3/3 tax effect
+25753 6 6 -p:sacrifice   # saga makes own fodder, 6/6 flying trample
+25754 3 5   # 4-mana 3/2, flier token per noncreature spell
+25755 7 7   # 5-mana exile most nonland permanents, flips to 5/5 card engine
+25756 4 5 r:tribe-spirit   # 5-mana 2/2 ETB bounce, reusable with Spirits
+25757 2 3   # threshold regrowth of dead creatures
+25758 3 3   # 2-mana exile green or blue creature
+25759 7 7 -p:sacrifice -e:graveyard   # 4-mana 4/3 menace, flips to 7/7 saga: discard/draw, double edict
+25760 3 3   # damage redirect, pitchable
+25761 1 1 -p:graveyard   # opponent mill only
+25762 5 5   # 3-mana instant edict exile
+25763 2 2 -tutor   # tutor three then discard three at random
+25764 2 2   # 4-mana 2/3, pay for flying
+25765 3 4 -p:vehicles   # 2-mana 2/2 saddle, pumps with creature cards in yard
+25766 4 6 r:sacrifice   # threaten three blockers at instant speed
+25767 7 7   # 2-mana instant 4 damage
+25768 6 7   # 4-mana 4/4, sac to upgrade into a creature each turn
+25769 3 3   # 4-mana 5/6 flying defender
+25770 1 1 -p:spells   # copy a single-target spell to all targets; mostly blank
+25771 7 7   # 5-mana 4/5 flier, free spell on hit
+25772 1 1 -tutor -card-advantage   # 1-mana 0/3; named-card search blank in singleton
+25773 4 4   # 1-mana 1/1 that grows
+25774 3 3   # 3-mana rock that saves up mana
+25775 4 4   # protection trick with rebound
+25776 6 6 -e:graveyard   # 4-mana 3/3 repeatable bounce
+25777 3 4   # 3-mana 3/3 effectively, passes counters on death
+25778 3 3 -p:graveyard   # 1-mana 1/1 vigilance, later two counters from yard
+25779 3 3   # +2/+2 menace equipment, equip 3
+25780 4 5   # 3-mana 4/1, adventure mill four; menace deathtouch with creatures in yard
+25781 2 2   # 4-mana 2/2, slow artifact/land kill
+25782 2 4 -p:graveyard r:enchantments   # 2-mana 1/3 Saga accelerator
+25783 4 4   # 3-mana 2/2, unblockable except by defenders
+25784 5 5   # 5-mana counterspell + three Clues
+25785 4 4 -tutor +fixing   # fetchland
+25786 1 1   # colorless land, needs 7+ colorless spells
+25787 3 3 ?:defender   # 4-mana 0/3 defender + bird per defender; ?defender = creatures with defender; ps would be 5
+25788 5 5   # 4-mana 2/3 connives on ETB and attack, unblockable sink
+25789 5 5   # 2-mana 1/3 first strike menace + attacking monkey
+25790 8 8   # 4-mana 4/3 flying first strike lifelink
+25791 1 1   # 1-mana 1/1, lifegain on discard
+25792 2 3 -p:artifacts r:creatures   # symmetric Myr maker on nontoken creature ETB
+25793 1 1   # same-name free cast; blank in singleton
+25794 2 2   # instant artifact kill + scry 2
+25795 1 1 x -p:enchantments   # Forest hoser
+25796 7 7 -tutor   # 4-mana 4/4 first strike trample, tutors two cheap cards (kept as value)
+25797 2 4   # 4-mana 1/2 artifact cheater
+25798 4 7 -tutor r:ramp   # 9-mana 12/12 trample indestructible
+25799 3 3   # soft counter or -5/-0
+25800 3 5 r:big-creatures   # team haste; formidable fight each attack
+25801 5 5   # 6-mana 4/5, counter on ETB and attack
+25802 2 3   # 5-mana 4/4 trample, needs sacrifices to untap
+25803 8 8 -p:artifacts -p:sacrifice   # 6-mana 8/8 deathtouch ward 2
+25804 2 5 r:multicolor   # 4-mana 2/1 flier + two 1/1s only with U spent
+25805 3 4 r:tokens   # 3-mana 2/1 flier, 4/1 first strike with three tokens
+25806 4 5 r:discard   # 3-mana 4/3 on your turn, madness
+25807 4 4   # 2-mana 1/1 flier, draws on death
+25808 8 8 -p:graveyard   # 6-mana 5/4 ETB kill + 3 life, encore
+25809 1 1   # tapped colorless land, tap two lands
+25810 3 3   # 3-mana 3/1 first-strike sink
+25811 2 6 r:tribe-elf   # Elf lord that draws on Elf casts
+25812 3 3 -removal   # 2-mana 1/1 discard outlet making 1/1s
+25813 1 1   # everything becomes enchantments
+25814 4 4   # impulse draw three
+25815 2 2   # trample, kicked lifelink-ish
+25816 3 3   # 3-mana 5/5 that taxes attacking and blocking
+25817 4 5 r:etb   # copy a creature or counter an ability
+25818 3 3   # 5-mana instant +X/+X per land
+25819 1 5 r:artifacts   # artifact creatures +2/+2
+25820 1 1   # lifegain on colored spells
+25821 3 3   # 4-mana 3-color counter + drain 3
+25822 3 3   # 3-mana 2/3, symmetric discard

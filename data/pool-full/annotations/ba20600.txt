@@ -1,0 +1,100 @@
+20600 5 5   # 5-mana 4/3 flash; bounces what entered this turn
+20601 2 2   # 1-mana +1/+1 trample
+20602 4 4   # 2-mana 2/1; disguise into a 6/5
+20603 2 3 -p:graveyard r:lessons   # 1-mana 1/2 with pump sink; firebending needs a Lesson in yard
+20604 3 4 r:equipment   # 2-mana 1/1 double strike; great with pumps/equipment
+20605 4 4   # 3-mana 1/3 hard to block; Treasure on hit
+20606 3 3   # 1-mana 1/1; dies gain 3; sac to Disenchant
+20607 4 5 r:ramp   # 2-mana 2/3 vigilance; 4/5 at six lands
+20608 3 4 r:tokens   # 3-mana 3/3; celebration menace
+20609 2 2   # cast from opponent's graveyard; opponent-dependent
+20610 4 5 r:tokens   # 4-mana 4/2 symmetric edict
+20611 3 3   # 1-mana flying Aura; ventures
+20612 3 3   # 5-mana mill 4, draw per creature
+20613 2 2   # 4-mana 3/4 enters tapped
+20614 3 3   # 4-mana 4/3 Ring tempts
+20615 5 5   # 3-mana 3/4; attackers indestructible
+20616 5 5   # 3-mana instant pile split from four
+20617 3 3   # 2-mana 1/3 looter with blight cost
+20618 5 5   # 4-mana 4/4 gain 4, team regenerate
+20619 1 3 r:artifacts   # colorless creatures become fight-tappers; mostly artifact creatures
+20620 3 3   # 4-mana 2/3 flier pro red
+20621 4 6   # 4-mana 4/3 reach; two counters per lifegain; keep P:lifegain
+20622 3 3 -tutor   # 6-mana walker; forced attack + 3 to tapped creatures; weak 1v1
+20623 1 1 ?:planeswalkers   # Aura for your planeswalker; ?planeswalkers = planeswalker cards; would be 4
+20624 2 2   # deathtouch-like Aura
+20625 1 1   # exile only if power >= your life
+20626 3 3   # 3-mana 2/3; transforms to 5/4
+20627 2 5 r:tribe-merfolk   # Merfolk lord
+20628 2 5 r:artifacts   # 3-mana 1/5; dig two per artifact turn
+20629 6 6 -tutor   # 4-mana walker: double strike or 2 damage divided
+20630 5 5   # 4-mana 3/2 dash; target can't block
+20631 3 6 r:graveyard   # 4-mana instant multi-destroy; collect evidence = MV targeted
+20632 3 5 r:devotion-G   # 4-mana hexproof */* by green permanents
+20633 2 3 r:heroic   # 4-mana 2/3; 3/3 per Aura cast on it
+20634 4 4   # 3-mana; incubate 4 (4/4 for 2 more)
+20635 4 6 r:tribe-dinosaur   # 6-mana 6/6 trample; draw per Dinosaur
+20636 4 4   # 3-mana 1/1 double strike or bestow
+20637 4 4 -tutor   # 4-mana 3/4; mutate ramps a basic
+20638 3 3   # 1-mana +1/+0 equipment making Blood
+20639 1 1 -removal   # land destruction that fixes them
+20640 3 4 r:multicolor   # 2-mana 2/1; 3/2 shroud with another gold permanent
+20641 3 3   # 4-mana exile artifact/enchantment + draw
+20642 2 2 -e:graveyard   # 7-mana discard their hand
+20643 4 6 r:devotion-R   # 5-mana 2/2 chroma burn (2 from itself)
+20644 2 2   # 6-mana 6/4 vanilla
+20645 5 5 ?:crime   # 5-mana 2/3; steals creatures you target; would be 7 with targeted effects
+20646 3 3   # anchor
+20647 6 7   # 4-mana 3-color; Eggs into free creatures; keep P:sacrifice
+20648 4 4 -tutor +fixing -p:sacrifice   # 3-mana 1/1; land-for-two-basics ramp
+20649 1 4 r:multicolor   # WUBRG 8/8
+20650 1 1   # symmetric Oath; helps the player behind on creatures
+20651 3 4 r:card-draw   # 5-mana 9/9 with nine stun counters; Tentacles from off-turn draws; keep P:sacrifice
+20652 3 3   # 3-mana 2/X by green creatures
+20653 6 7 r:legendary   # 4 damage on ETB, sweeper mode; equip only to red/white legends
+20654 3 3   # 2-mana 2/1 lifegain/scry when tapped
+20655 4 5 r:ramp   # 7-mana 5/5 regenerating
+20656 5 5   # 3-mana +1/+1 trample Aura with discover 3
+20657 4 4   # 2-mana 3/2 can't attack alone; bestow +3/+2
+20658 4 4   # 2-mana 3/1 exert unblockable
+20659 3 5 r:multicolor   # 3-mana 3/1; blue kicker bounces any permanent
+20660 4 4 -p:graveyard   # +2/+2 flying Aura with self-recursion
+20661 4 5 -p:graveyard r:spells   # 6-mana 4/4 regrowing an instant/sorcery
+20662 1 1 ?:planeswalkers   # Aura for your planeswalker; would be 3
+20663 3 4 r:ramp   # morph 7/6 at 7 mana
+20664 5 5   # 5-mana 4/3 flier gain 2 on attack
+20665 5 5 -e:tokens   # 3-mana 3/3 taps a blocker each attack; myriad blank 1v1
+20666 7 7   # 6-mana exile creature and copy its stats
+20667 1 1 ?:colorless-mana   # needs CC from colorless sources; ?colorless-mana = Wastes/colorless lands/rocks; would be 5
+20668 2 3 r:tribe-ally   # 2-mana 1/3 Ally miller
+20669 4 4   # instant bounce and/or +1/+1
+20670 7 8 r:ramp   # 7-mana 5/5 flier, 3 to each non-flier
+20671 1 1 -p:enchantments   # 7-mana damage = their hand size on deaths
+20672 4 6 r:artifacts   # 4-mana 4/4 trample; bolster per artifact token name
+20673 1 1   # one-turn can't-lose
+20674 3 3   # colorless land with cycling
+20675 3 3   # 2-mana 3/1 pack tactics
+20676 3 3 ?:processor   # 3-mana 3/2; -3/-3 needs an opponent card in exile; ?processor = cards that exile opponents' cards; would be 5
+20677 2 5 r:artifacts   # artifact becomes a 5/5
+20678 5 5 -p:graveyard   # 5-mana 3/3 flier; 1v1 vote returns one or two of your cards
+20679 3 3   # signet
+20680 2 5   # drain per artifact, sac to kill with two artifacts; keep P:artifacts
+20681 6 6   # GGG instant: bite with counter / tutor / exile artifact-enchantment
+20682 7 7   # X-cost flying vehicle making Soldiers on enter/attack; self-crews
+20683 4 4 -tutor   # 3-mana 2/4 Food every turn
+20684 6 6 -p:graveyard   # 4-mana 4/3 trample reanimating a 3-drop
+20685 3 3   # 4-mana 1/2 flier + 1/1 flier
+20686 2 2   # 4-mana 0/1 flier firebreathing
+20687 3 3   # 5-mana 2/5 looter on non-Human ETB
+20688 5 5 -p:graveyard   # 4/4 token with flashback
+20689 6 7 r:sacrifice   # 4-mana 4/3; repeatable threaten
+20690 8 8   # Brimaz
+20691 1 1   # symmetric cast-swapping lock
+20692 1 1   # symmetric gives opponent three cards
+20693 1 2 r:multicolor   # 1-mana 1/1 with off-color tap abilities
+20694 2 5 -e:counters r:tribe-human   # 3-mana ward 2; +2 counters per other Human
+20695 3 3   # 5-mana activation random creature
+20696 3 3 -p:graveyard   # 3-mana 2/1 swampwalk, scavenge
+20697 3 3   # Disenchant with cycling
+20698 5 5   # 2-mana 2/3 any-color mana
+20699 3 3   # 2-mana 1/1 flier, dies: draw

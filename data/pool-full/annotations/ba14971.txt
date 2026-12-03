@@ -1,0 +1,100 @@
+14971 2 4 r:heroic   # 1-mana battle cry; heroic Kobold tokens
+14972 3 4   # 2-mana 2/1 lifelink; pumps on artifact ETB
+14973 4 4   # 3-mana 3/2 fixer
+14974 3 5 r:devotion-B   # black creature lord + deathtouch granter
+14975 4 5 r:artifacts   # 2-mana 1/2 Treasure; Treasure-cast creatures get counters
+14976 4 4   # 3-mana 2/2 flier or reinforce 2
+14977 2 2   # cantrip artifact with discard
+14978 2 2   # 1-mana +2/+1 aura
+14979 5 5   # 3 dmg instant, cheaper at night
+14980 8 8   # 5-mana 5/4 trample + earthbend 4 + extra combat
+14981 3 3   # 1-mana 1/1 with pump/untap
+14982 8 9   # 3 mana: 3 dmg + 3 life; escape makes it a recurring bomb
+14983 5 5   # +3/+3 and/or -3/-3 sorcery
+14984 4 6 -p:graveyard r:equipment   # 2-mana 2/2 vigilance menace; +2/+0 per Equipment; self-recursion
+14985 3 5 r:tribe-goblin   # Goblin lord with flying sac trick
+14986 5 6   # 2-mana 2/2 reanimator with unearth
+14987 3 4   # 2-mana 3/3 that eats graveyard cards
+14988 5 6 r:ramp   # 7-mana 8/5 haste, hard to target
+14989 4 4   # 4-mana 2/2 flier, draws on death
+14990 3 3   # fog one attacker + draw
+14991 5 5   # counter + 3 dmg
+14992 4 5 r:discard   # 3-mana 3/2 trample impulse; madness
+14993 2 2   # 1-mana 0/4 defender with slow venture
+14994 7 7   # 4-mana 3/4 flash; graveyard hate + token engine
+14995 3 3   # 6-mana flier often 3/4 in blue
+14996 2 2 -p:sacrifice   # 3-mana Clue + mill
+14997 1 1   # mill curse
+14998 6 6   # 3-mana card-draw walker
+14999 4 4   # 2-mana 1/1 flier mill pump
+15000 3 3   # 3-mana 3/2 menace
+15001 1 1   # +0/+2 artifact
+15002 3 3   # 5-mana 3/4 cycling
+15003 5 5   # exile any nonland permanent (6 for creatures)
+15004 4 4   # 2-mana 2/1 leaves a 1/1
+15005 4 5 r:multicolor r:creatures   # domain overrun
+15006 7 7   # monarch + counter each combat
+15007 6 6   # 3-mana 2/3 flier; creature spells copy a counter sorcery
+15008 4 5   # 3-mana 3/2 exert reanimate 2-drop
+15009 5 5   # 2-mana 1/3 mana creature
+15010 5 6 r:big-creatures   # ETB team counters; station 8 to 5/4 flying trample
+15011 3 4   # 1/1 Hero + spell-pump equipment
+15012 4 4 -e:graveyard   # 4-mana 3/2 flier; blight for discard
+15013 2 2   # 4-mana 3/4 vanilla
+15014 4 6   # 3-mana 1/3 flying lifelink; team counters on targeted spells
+15015 3 3 -removal   # 5-mana 2/4; blockers get sacrificed
+15016 3 5 r:tokens   # 3-mana 2/4; sac tokens to draw
+15017 3 4 r:tribe-ally   # 3-mana 3/2; cohort loot
+15018 2 2   # 4-mana 4/1; hellbent shadow
+15019 2 2   # 1-mana 1/1 mana filter
+15020 2 2 -p:counters   # 2-mana 1/1 flier; one-shot enchantment kill
+15021 4 4   # aura: land becomes 4/5 vigilance haste
+15022 1 1   # 6-mana 2/6 reach
+15023 1 1   # counter activated ability
+15024 3 3   # 2-mana 1/1 skulk deathtouch
+15025 5 6 r:counters   # 6-mana 6/6; untaps permanents with counters
+15026 4 6 -p:sacrifice r:tribe-sliver   # 4-mana 4/4; sliver afflict + amass
+15027 4 4 -removal -e:graveyard   # 2-mana 2/2 pinger/discard guildmage
+15028 3 3   # 6-mana kill 4+ power
+15029 5 6   # 4-mana 3/3 flier; animates and grows noncreature artifacts
+15030 5 5   # 4-mana 3/4; team hexproof/deathtouch + untapper
+15031 2 2   # copy shell artifact
+15032 6 6   # 4-mana 3/4 vigilance; Food on attack into Human tokens
+15033 4 4 -tutor   # 6-mana 5/4 trample haste with mountaincycling
+15034 4 4   # 3-mana 2/2 trample, copies on hit
+15035 4 4   # X creature tutor for several cards
+15036 3 3   # +1/+3 reach mana aura or channel mana dork
+15037 3 3   # colorless manland
+15038 6 6 -p:counters   # 2-mana 2/2 graveyard hate + reanimating adapt
+15039 3 3   # colorless land with late tuck removal
+15040 6 6   # +2/+2 fight sorcery or green land
+15041 4 4 -p:graveyard   # impulse two with flashback
+15042 7 7   # 7-mana 5/5 flier; one-sided sweep on attack
+15043 4 4   # 2-mana instant -2/-2
+15044 5 5   # 5-mana 3/5 deathtouch; halves life on hit
+15045 1 1 -e:graveyard   # random-discard regeneration
+15046 4 4 -p:sacrifice ?:blood   # 5-mana 4/4; draws only by sacrificing Blood tokens; ps ~6 (?blood = Blood token makers)
+15047 5 5   # 6-mana instant kill + -2/-0 rest
+15048 1 3 -e:graveyard r:discard   # flying Spirits whenever anyone discards
+15049 3 3   # 2-mana 1/1 flier, may return on death
+15050 4 5   # 3-mana 2/2 draws on hit; copies from big spells
+15051 3 5 r:tribe-goblin|orc   # Goblins/Orcs cash in hits for cards/Treasure
+15052 6 6   # 3-color token engine on attacks
+15053 2 2 -p:spells   # noncreature counterspell
+15054 2 4   # draws more after other instants/sorceries
+15055 1 4 r:counters   # +1/+1 per counter on equipped creature
+15056 7 7   # 4-mana 3/3 trample; +2 counters per creature cast
+15057 4 4   # 2-mana 2/2 enrage grower
+15058 4 5   # 4-mana 3/3 trample; threshold killer
+15059 6 7 -e:graveyard r:scry   # 6-mana; free card each turn on scry/surveil
+15060 1 1   # extra blocks
+15061 6 6 -recursion   # 4-mana 3/5 copies the best creature each turn
+15062 4 4   # 4-mana 3/3 monstrosity sink
+15063 6 6   # +2 counters then bite
+15064 4 4   # 2-mana flash vehicle + trample trick
+15065 4 4   # 5-mana 3/3 tapper
+15066 3 3   # -1/-1 aura + +1/+1 counter
+15067 4 4   # 1-mana tapper equipment, late discover 10
+15068 3 3 -fixing -ramp   # 3-mana 3/2 flash; rarely triggers in limited
+15069 6 6   # 2-mana unblockable looter; adventure swaps permanents
+15070 2 2   # echo team pump

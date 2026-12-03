@@ -1,0 +1,6 @@
+29018 3 4 r:devotion-U   # 2-mana 1/3, devotion-scaled selection; win clause irrelevant
+29019 8 9   # 6-mana 6/6 trample, 4/4 per land; keep P:landfall
+29020 2 2 -p:graveyard   # 1-mana 1/2 self-recursion only
+29021 4 5 r:tribe-cleric|rogue|warrior|wizard   # 5-mana draw three from 3+party
+29022 4 4 -tutor +fixing   # two basics ramp
+29023 6 6   # 5-mana 6/5 trample must attack, 4 to face on death

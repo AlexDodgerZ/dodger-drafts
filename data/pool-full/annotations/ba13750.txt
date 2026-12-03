@@ -1,0 +1,100 @@
+13750 3 4 r:tokens
+13751 3 3
+13752 3 3 -p:graveyard
+13753 3 5 r:creatures
+13754 1 1 x   # opponent's tapped artifacts only
+13755 3 3
+13756 1 1
+13757 2 2 -p:enchantments
+13758 4 4
+13759 3 3
+13760 2 3 r:creatures
+13761 2 2
+13762 2 2
+13763 3 3
+13764 7 8   # steal two + fight; sac outlets keep them
+13765 3 5 r:tribe-rogue
+13766 3 3
+13767 5 5
+13768 4 5
+13769 3 3 -p:spells   # triggers on opponent's spells
+13770 4 4
+13771 5 5
+13772 2 2
+13773 6 6
+13774 5 5 -p:sacrifice   # can sacrifice its own Beast
+13775 4 5 r:morph
+13776 2 3 r:tokens   # ascend
+13777 8 8
+13778 4 5 r:etb
+13779 1 1
+13780 1 1 x   # destroys opponent's artifacts only
+13781 2 2
+13782 3 4 -p:graveyard r:artifacts
+13783 2 2
+13784 3 3 -tutor
+13785 2 2 ?:exile   # ?exile = foretell/plot/exile-based removal and flicker you control; ps would be 4
+13786 4 5 r:etb
+13787 7 7
+13788 3 4 r:creatures
+13789 4 5 r:ramp
+13790 3 3
+13791 4 4   # on your own creature: must attack, draws a card each attack
+13792 6 6
+13793 6 6
+13794 2 2
+13795 3 4 r:ramp
+13796 2 4
+13797 2 2
+13798 2 2 -p:enchantments
+13799 3 3 -p:graveyard
+13800 2 4 r:tribe-elf
+13801 1 1 x   # nonbasic-land hoser
+13802 6 6
+13803 6 7 r:equipment
+13804 2 2 -recursion
+13805 3 3
+13806 2 2
+13807 6 6
+13808 3 3
+13809 2 4
+13810 6 6
+13811 3 4 r:etb   # tempo exile or blink your own ETB
+13812 2 2
+13813 4 4
+13814 4 5
+13815 6 6
+13816 5 6
+13817 2 5 r:tribe-human
+13818 1 2 r:artifacts
+13819 1 1
+13820 3 3 -tutor +fixing
+13821 5 5
+13822 2 4
+13823 4 5 r:burn
+13824 6 6 -p:sacrifice   # bounty triggers on opponent's creatures
+13825 3 4 r:artifacts
+13826 4 4
+13827 3 3
+13828 1 5 -p:graveyard -p:sacrifice r:tribe-dragon
+13829 6 7 r:morph
+13830 6 6
+13831 1 1
+13832 3 3 -tutor
+13833 7 8
+13834 2 2
+13835 5 5
+13836 5 6 r:big-creatures
+13837 2 4 r:tokens
+13838 5 7
+13839 1 1
+13840 1 1
+13841 9 9
+13842 4 4
+13843 1 3 r:discard
+13844 5 5
+13845 1 1 -p:sacrifice
+13846 3 5 r:card-draw r:tribe-merfolk
+13847 2 3 r:tribe-wizard
+13848 2 2
+13849 3 4 r:creatures

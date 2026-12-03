@@ -1,0 +1,100 @@
+22975 3 4 r:artifacts !low   # 3-color 3/3 haste; draw needs your Treasures handed over
+22976 5 5   # 4-mana 5/4 trample, must attack
+22977 3 3   # instant cantrip + connive
+22978 3 3   # +3/+3 convoke trick
+22979 1 1   # 1/1 that dodges blocks
+22980 2 2   # +3/+1 aura
+22981 1 3 r:ramp   # 9 mana; huge payoff if cast
+22982 3 4   # temporary hasty reanimation each upkeep
+22983 4 4   # 4/3 with two pseudo-vigilance attacks
+22984 4 4   # 4/3 ward 2, morbid growth
+22985 8 8   # 4/4 vigilance Knight factory + removal
+22986 1 3 r:reanimation   # mill ten; only for graveyard decks
+22987 4 4   # 2/4 flash, protects a creature
+22988 8 9 r:spells   # 5/5 flier, pings on every draw
+22989 7 7   # 2-mana 4 damage exile
+22990 3 3 -p:graveyard   # symmetric wheel
+22991 2 2   # slow counter engine
+22992 2 2   # 1-mana enchantment kill
+22993 3 3   # 4-mana face-down 2/2 double strike
+22994 4 5   # 3/4 prowess + surveil 2
+22995 3 3   # 1/1 repeatable discard
+22996 2 2   # artifact/enchantment kill held in play
+22997 2 2   # +2/+2 must-attack aura
+22998 4 5 r:artifacts   # 3/3 + Robot; pumps an artifact creature each combat
+22999 2 3 r:multicolor   # 2/1; R+W spell payoff
+23000 1 4 r:tribe-merfolk|fish|serpent|crab|kraken|leviathan|octopus|otter|shark|turtle|whale|squid   # sea-creature anthem
+23001 1 1 -p:sacrifice   # can't attack without opp Island
+23002 1 1   # forced attacks
+23003 2 2   # 6-mana artifact/enchantment/land kill
+23004 5 5   # 1/1 deathtouch with draw sink
+23005 7 8   # 4/4 flier; lifegain gives counters and indestructible
+23006 2 4 r:equipment   # 2/1; modified attack fling-ping
+23007 5 5   # flash protection + flying equipment
+23008 1 1   # 1/1 for 1
+23009 7 7   # 3/3 menace, free spells on hit
+23010 1 1   # name-matching counter
+23011 1 1 x   # only stops black/red sources
+23012 4 4 -p:graveyard   # 2/3 gain 2, self-eternalize
+23013 8 8   # one-sided X sweeper + face
+23014 1 1 x   # forestwalk only
+23015 1 1   # needs twenty creatures
+23016 7 7 -p:graveyard   # 3-mana PW: fixing, 3/3 land attacker, card advantage
+23017 3 3 -p:sacrifice   # pain land with Desert reach
+23018 3 3   # 2/2 double strike for 4
+23019 2 2   # can't-block cantrip
+23020 4 4 -p:graveyard   # 3/3 self-mill; lands back on death
+23021 2 3 r:big-creatures   # instant cheat a green creature
+23022 4 5   # instant draw 2; bargain digs
+23023 5 7 r:creatures   # team double strike + lifelink
+23024 2 6   # 2/2 magecraft draw engine
+23025 5 6 -p:artifacts r:etb   # 2/2 flier ward 2; blink engine
+23026 1 2 r:spells   # storm lifegain; 50 life unreachable
+23027 3 4 r:tokens   # symmetric edict+draw or symmetric reanimate
+23028 4 4   # 2/2 + 1/1 Goblin
+23029 3 4 r:sacrifice   # 4/2 that untaps only when creatures die
+23030 4 4 -p:sacrifice   # scry engine into 3 Treasures + land
+23031 4 4   # flash +2/+2 protection aura
+23032 6 6   # 6-mana +1 draw PW
+23033 3 4 r:creatures   # 1/2 alliance; pumps attackers
+23034 4 5 r:legendary   # Swamp; amass when creatures die
+23035 2 3 r:multicolor   # 2/1; B+G spell payoff
+23036 1 1 -removal -sweeper   # symmetric land cap
+23037 5 5   # 2/1 flier token + counter/token levels
+23038 4 4   # 3/4 that wheels into 3 cards; companion blank
+23039 5 5   # 4-mana 3/3 flash flier
+23040 5 6 -p:graveyard r:tribe-assassin|mercenary|pirate|rogue|warlock   # 4/4; outlaw encore
+23041 3 3   # X haste trampler for one turn
+23042 4 4   # double +2/+2 trample trick
+23043 4 6 -p:sacrifice   # land that makes Constructs; wants artifacts
+23044 2 2   # 3-mana 2/2 vigilance
+23045 6 6   # 3/3 flying haste; egg counters draw
+23046 6 6 -p:spells   # 4/4 flier; free spell from opp mill
+23047 4 4   # 1/2 flier + Servo
+23048 3 3   # signet
+23049 3 3   # 1/1 life on ETB; hexproof outlet
+23050 4 4 -tutor   # 1/1 deathtouch; halve life on hit; partner blank
+23051 3 4 r:ramp   # 8-mana refill engine
+23052 1 1   # symmetric lock
+23053 7 7   # 1/4 flier; attack pings + token maker
+23054 4 4   # 1/3 skulk + freeze
+23055 6 7 r:etb   # flash 3/3 flier; protective blink
+23056 4 4   # cantrip artifact; unblockable
+23057 6 7 r:tokens   # morph that swaps a token/worst creature for their best
+23058 3 3   # Myr + cantrip with W
+23059 2 4 r:tribe-mutant|ninja|turtle   # Clue per Mutant/Ninja/Turtle
+23060 5 5   # 2/2 double strike for 3
+23061 4 4   # 3-color 5/4 vanilla for 3
+23062 2 4 r:graveyard   # threshold 3/3 + pump
+23063 3 3 r:multicolor   # 2/1; green pump
+23064 1 1   # bounce costs two Islands
+23065 3 3   # 2/2-ish Hero with lifegain
+23066 5 7 -p:graveyard r:tribe-vampire   # 5/4; reanimates Vampires each attack
+23067 4 5 r:equipment   # 4/5 reach trample; free equip
+23068 3 3   # 2/1 flier; costly bounce
+23069 7 8 r:etb   # 6-mana flash 5/5 flier; blinks ETB creatures
+23070 6 6   # makes attacking 2/2 Knights each attack
+23071 2 3 r:etb   # temporary copies of yard creatures
+23072 5 5   # repeatable draw for life
+23073 4 4   # 2/2 + 2 damage
+23074 2 4 r:counters   # grows with counters

@@ -1,0 +1,100 @@
+21039 6 6   # 6-mana 3/6 flying lifelink; ventures on creature ETBs
+21040 4 4   # scry/draw Book, gain 4
+21041 4 4 -p:graveyard   # 5-mana 3/3 regrows a cheap creature
+21042 4 6 r:creatures   # 3-mana */* by creature count
+21043 7 7 -evasion   # 2-mana instant kill; they get a 1/1 flier
+21044 4 5 r:big-creatures   # 3-color 4/3; spells cheaper per power-4 creature
+21045 5 6 r:burn   # 4-mana 2/4 doubling all damage to the opponent
+21046 6 6   # Renegade Freighter
+21047 4 5 r:tribe-samurai|warrior   # 5-mana 4/3 haste; lone Samurai/Warrior pump
+21048 3 3   # 4-mana 5/4 tapped by any spell
+21049 5 5   # 4-mana 4/4 looting on ETB and attack
+21050 5 5   # 1-mana fight
+21051 4 4   # one-sided ping + no blocks
+21052 3 5 -p:graveyard   # Mirran mode: Myr per artifact spell; Phyrexian: loot each turn; keep P:artifacts
+21053 3 3   # 1-mana 1/2; mana needs land cards in yards; drain/gain modes
+21054 4 4   # 5-mana 2/2 token with +2/+1 vigilance equipment
+21055 5 5 -p:sacrifice   # 3-mana 4/3 must attack; attackers that die return to hand
+21056 5 5   # 4-mana 3/3 flier; lieutenant blank
+21057 4 5 r:kicker   # 2-mana mana creature; double mana for kicked spells
+21058 3 5 -tutor r:counters   # 4-mana 2/2 that ramps by power on death
+21059 2 2   # 3-mana 0/3 + a counter
+21060 6 6   # instant damage equal to your lands
+21061 4 4   # 2-mana 0/1 colorless mana + self-mill
+21062 3 3   # 7-mana 2/2 + three counters
+21063 1 1   # discard your hand
+21064 2 2   # free cantrip
+21065 5 6 -p:artifacts r:creatures   # Room: Toy per attack; 6-mana door sets base P/T to creature count
+21066 3 3   # 4-mana 3/3 vigilance
+21067 6 6   # -3/-3 sweep + free 3-drop
+21068 4 4   # 6-mana 5/5 ward 2
+21069 7 7   # 4-mana instant kill + menace counter
+21070 2 2   # 2-mana 1/3 symmetric ETB stopper
+21071 5 6 r:creatures   # 1-mana damage equal to your creatures
+21072 6 6   # adventure tap + Cursed Role, then 4-mana 3/4
+21073 6 7 r:ramp   # 7-mana 6/7 manifesting each opponent upkeep
+21074 2 3 r:tokens   # sac the hitter for an extra combat
+21075 6 6   # 4-mana 2 damage to each of two targets
+21076 2 5 r:tribe-goblin   # Goblin tutor-onto-battlefield
+21077 3 4   # 5-mana 3/2 menace landfall pump; keep P:landfall
+21078 3 3   # colorless Desert, can't-block sink
+21079 4 5   # rummage any number; Spirit at 7 in yard; keep P:graveyard
+21080 5 6 r:tribe-knight   # 2-mana 3/1 flash, deathtouch lifelink to a Knight (itself)
+21081 4 4 -p:sacrifice ?:food   # 3-mana 1/3 + Food; drain 3 per Food; ?food = Food makers; would be 6
+21082 3 3   # tapped dual Gate
+21083 4 4   # 2-mana destroy any permanent; they get a random replacement
+21084 3 4 r:tribe-zombie   # Zombie menace + graveyard Zombie sink; keep P:graveyard
+21085 3 3   # +4/+0 and -4/-0
+21086 2 2   # 2-mana 1/1 regenerator
+21087 4 4   # bounce + loot with ferocious
+21088 7 7 -p:graveyard   # instant: three modes of -2/-2, draw, regrow
+21089 3 3 -p:counters   # 3-mana 2/2 artifact, 3/3 with adamant
+21090 6 6   # 5-mana 4/4 flying haste Rebel; equip 5
+21091 2 2 -removal   # 1/4 reach wall that locks a flier it blocked
+21092 6 6   # 2-mana 2/1 lifelink or megamorph kill power 4+
+21093 3 3   # 5-mana 3/2 raid shock
+21094 3 5 -p:graveyard r:sacrifice   # 2-mana legend; Rat + counter when your permanents leave
+21095 3 3   # team indestructible or symmetric draw two
+21096 5 5   # 2-mana 1/3 tapper
+21097 4 4   # 6-mana 4/4; draw on combat damage; unblockable needs colorless mana
+21098 4 4   # 3-mana 2/2 lifelink hand disruption
+21099 6 7 r:multicolor   # flash O-Ring; 4 mana in two colors, cheaper with more types
+21100 4 5 r:lifegain   # 5-mana 4/5 vigilance; 6/5 after lifegain
+21101 6 6   # 4-mana 3/3 that draws and grows attacking with two
+21102 5 5   # 6-mana 5/5 regenerating, damage as unblocked
+21103 6 6   # 6-mana 4/4 flier firebreathing
+21104 7 7   # 5-mana vehicle exiling a creature on ETB/attack
+21105 2 2   # singleton: cantrip
+21106 2 2   # counter creature + Treasure
+21107 6 7 -p:sacrifice r:tribe-eldrazi   # 5-mana 2/2 + three Spawn; sac Eldrazi to shock
+21108 3 3 -counterspell   # 2-mana 1/1 flier pro red
+21109 1 1 -removal -sweeper   # symmetric land destruction; near-blank in two colors
+21110 2 2 -p:graveyard   # 4-mana 2/1 menace token; commander recursion blank
+21111 2 2   # later: mill 3, draw
+21112 3 3 -tutor +fixing   # 3/6 defender with landcycling
+21113 1 1   # damage prevention tax
+21114 3 3   # 2-mana 2/2 pro red
+21115 2 5   # 3-mana 2/3 pings per artifact, sac two to impulse; keep P:artifacts
+21116 1 1   # lifegain sorcery
+21117 4 5 r:sacrifice   # 3-mana 3/1 flash; draw per creature died this turn
+21118 1 1   # untap Aura
+21119 3 4   # 3-mana 2/2 vigilance prowess; keep P:spells
+21120 4 5 r:tribe-dragon   # 6-mana 3/3 flying hexproof; megamorph Dragon pump
+21121 4 4   # 2-mana dig four for creatures or lands
+21122 3 3   # 3-color creature counter + two counters
+21123 3 3   # forced-attack Aura, 3 damage per tap
+21124 4 6 r:multicolor r:ramp   # 8-mana 3-color wrath that draws
+21125 3 3   # 4-mana 3/1 flier
+21126 6 6 -p:graveyard   # 2-mana flash 5 to a tapped creature; craft 5/5 vehicle; keep P:artifacts
+21127 4 5 r:creatures   # 5-mana overrun-style team pump
+21128 6 7 r:tokens   # 5-mana 3/3 vigilance + 1/1; waterbend sets team base P/T
+21129 1 2 r:artifacts   # symmetric mass artifact/enchantment return
+21130 6 7   # 5-mana walker: two 2/1 Spiders, draw; keep P:sacrifice
+21131 1 3 r:tribe-elf   # 2-mana 1/1 lifegain per Elf
+21132 3 6   # 2-mana 2/2; artifacts are Food, sac for 3 face damage; keep P:artifacts,sacrifice
+21133 6 6   # 3-mana 3/1 flier; feather turns any creature into a 3/1 flier
+21134 4 6   # 6-mana 4/4 flier; artifact creatures fly; keep P:artifacts
+21135 5 5   # 3-mana Pacifism
+21136 5 6 r:big-creatures   # 3-mana 2/3; mana equal to biggest power, draw on big ETBs
+21137 5 6 r:tokens   # GGWW 2/5 lifegain on ETB, populate
+21138 2 6 -p:graveyard r:enchantments   # */* flying lifelink by Spirits/enchantments; disturb self-sufficient

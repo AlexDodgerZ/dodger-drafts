@@ -1,0 +1,100 @@
+22875 5 5   # 2/1 that tucks itself plus a creature
+22876 2 2   # 0/4; colorless-only/ability mana
+22877 1 1 -removal   # triggers only when opp destroys your noncreature permanent
+22878 5 5   # repeatable tapper
+22879 3 4 r:spells   # 7-mana tutor for three instants
+22880 7 7   # 2-mana exile creature; they get a basic
+22881 6 6   # X-scaling body plus counter tokens
+22882 6 6   # 2/3 flier, yard hate, casts from top
+22883 3 4   # 1/4 sac outlet ping, no opp lifegain
+22884 3 3 -p:graveyard   # 1/1 loot twice
+22885 2 3 r:etb   # 1-mana blink / exile-until-end-step
+22886 2 4 r:artifacts   # colorless anthem + mana; wants colorless creatures
+22887 4 4   # 3/5 that makes attackers unblockable
+22888 1 2 r:tribe-zombie   # embalm/unearth discount; Zombie mill
+22889 7 8 -p:sacrifice -p:graveyard   # 3-mana first strike deathtouch; artifact regrowth as opp creatures die
+22890 3 4   # 3/1 indestructible on noncreature spell
+22891 3 3   # 3/3 for 4; Teferi clause blank
+22892 4 4   # 1-mana trick + Clue
+22893 4 4   # 2/1 cantrip
+22894 4 4 -p:graveyard   # 3/1 sac-for-counter, dredge itself
+22895 4 6 r:tokens   # 4/3 for 3; token-tapping engine
+22896 3 4 r:creatures   # team +2/+0 on attack
+22897 4 5   # 2/2 flier; noncreature cost reducer
+22898 3 3   # 3-mana manifest with selection
+22899 1 1 -p:sacrifice   # fog with land-sac buyback
+22900 5 5   # Jace token: 2+2 damage then surveil, or draw
+22901 2 2 -p:sacrifice   # +1/+0 equipment, life on death
+22902 3 5 -p:graveyard r:tribe-merfolk   # tap Merfolk to reanimate a 3-drop
+22903 1 1 -removal   # player hexproof; near blank
+22904 3 4   # 1/2 prowess
+22905 6 7 r:ramp   # 7-mana 6/6 trample that comes back
+22906 3 3   # 1/3 mill 2
+22907 2 2   # 5-mana 3-color phase out/stifle modes
+22908 3 5 r:tribe-zombie   # Zombie death draws
+22909 5 5   # draw 3 (cleave at 5 without drawback)
+22910 3 3   # symmetric 2-damage pinger
+22911 5 5   # growing 3/3 for 5
+22912 3 3   # +2/+0 first strike trick
+22913 4 4 -p:graveyard   # two Squirrels + flashback two more
+22914 3 4 r:legendary   # Swamp that gives legends fear
+22915 2 3   # 1/3 flier; untap on artifact spells
+22916 2 5 r:explore   # explore payoff removal
+22917 6 6 -p:sacrifice   # 4/5 menace for 5 or punisher Lantern
+22918 3 3 ?:speed   # 2/2 token; max speed tutor (ps 4 with speed) ?speed = cards that make opponent lose life to raise speed
+22919 1 1   # 0/1 flier
+22920 1 1 x   # only hits Island controllers' creatures
+22921 3 3   # first strike trick + scry
+22922 3 5   # 1-mana 3 damage; needs sac fodder
+22923 3 3   # 4-mana instant bounce any permanent
+22924 2 5 r:card-draw   # copies on second draw each turn
+22925 4 5 r:equipment   # 2/3 flier; free equip
+22926 3 4 r:ramp   # 8 mana; cast opp's cards twice with rebound
+22927 4 4   # 3/1 vigilance explore
+22928 5 5   # 3/4 that turns discards into damage
+22929 2 3 r:legendary   # colorless land; counters on legends
+22930 5 6 r:ramp   # 7-mana 6/6 with fling
+22931 7 7 -tutor   # 3/4 + initiative
+22932 7 7   # 4-mana 4/4 flier
+22933 6 6   # 6/6 reach with landfall card advantage
+22934 4 4   # 7-mana 6/8 reach or cycle + Spawn
+22935 4 5 r:ramp   # 6/6 gain 4
+22936 4 5 -p:enchantments   # Room: raise dead + Horror tokens on recursion
+22937 1 1   # 1/1 yard hate
+22938 5 5   # evasive 2/2 that trades for a kill
+22939 2 3 r:sacrifice   # tutor creature onto battlefield on death
+22940 2 2   # 5-mana 2/5 vanilla
+22941 8 8   # 6/6 flier ward 3 with Clues/Treasure (two votes)
+22942 2 5 r:tribe-elemental   # Elemental lord + cheat
+22943 2 4 r:artifacts   # artifact discount, dig, copies
+22944 4 4   # 1/4 flier that loots on flying attacks
+22945 3 3   # 4-mana 2/2 flier
+22946 4 4   # 3-mana hard counter
+22947 3 4   # 2/5; 4/5 with descend 4
+22948 3 3 -p:graveyard   # 1-mana cantrip with harmonize
+22949 6 7 r:ramp   # X steal creature; copy at X 5+
+22950 4 4   # 1/4 flier with oil pump
+22951 2 2 !low   # random creature swap aura
+22952 6 7   # kill for B + sac, or 5 mana
+22953 1 1 -p:artifacts   # punishes land destruction only
+22954 6 6   # 2/3 double strike for RRR; punishes non-attackers
+22955 3 3   # 2/2; myriad blank 1v1
+22956 2 2   # X/X for one turn
+22957 5 5   # 4/4 trample or 3/3 + Servo
+22958 4 4   # instant -1/-1 on attackers
+22959 5 5   # 2/1 flier; creature cards cycle
+22960 5 6 r:legendary   # 4/5 flash; doubles legend/artifact triggers
+22961 2 2 -removal   # land destruction + 2
+22962 5 5   # 1-mana colorless mana creature
+22963 4 4   # 5-mana 3/4 flier
+22964 3 3   # 4-mana 3/4
+22965 3 4 -tutor r:landfall   # Lander + counters per land entered
+22966 1 2 r:tribe-spirit   # 2/1 for 5; Spirit-cast regen
+22967 5 5 -p:graveyard   # 1-mana mana creature; mills itself
+22968 4 4   # double strike equipment/vehicle; equip 4
+22969 4 4   # flash cantrip Food
+22970 1 1 -tutor   # 1-mana basic land to hand
+22971 3 3   # instant double artifact/enchantment kill
+22972 7 7   # 3/4 that cloaks a card each turn
+22973 2 2   # 1/1 firebreather
+22974 1 1   # Arcane tutor

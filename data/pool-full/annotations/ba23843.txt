@@ -1,0 +1,100 @@
+23843 4 5 r:ramp # 7-mana 6/7 reach vigilance
+23844 5 5 # MDFC land / death protection
+23845 3 3
+23846 4 6 # +1 digs for artifacts; -3 drain scales with artifacts
+23847 1 3 r:ramp r:graveyard # 9 mana; triple-casts a graveyard spell
+23848 4 4
+23849 4 4
+23850 3 3
+23851 4 4
+23852 1 1 -card-advantage
+23853 2 3
+23854 2 4 # doesn't untap without snow mana
+23855 4 4
+23856 6 7 -p:graveyard r:lifegain # own lifelink triggers raise
+23857 2 2 -e:graveyard # opponent discards
+23858 4 5 r:devotion-B # Phyrexian-mana cost; grows on black spells
+23859 2 3 r:graveyard # self-wheel engine on yourself
+23860 7 8 -p:spells r:ramp # 7-mana does-everything instant
+23861 3 3
+23862 4 5 r:reanimation # 3/4 flier; discarding three wants reanimation/graveyard payoffs
+23863 4 4
+23864 3 3
+23865 3 4 r:multicolor # needs green for the pump
+23866 6 7 r:ramp # warp hit or 7/7 that draws
+23867 3 3
+23868 3 4 -removal
+23869 6 6
+23870 3 3 # 2 colorless postcombat if opponent lost life
+23871 7 8 r:creatures # team horsemanship = team unblockable
+23872 4 5 r:equipment
+23873 3 3
+23874 5 6
+23875 7 7
+23876 3 3 -removal
+23877 2 2 -burn -removal # needs six Mountains; tapped red land
+23878 3 5 r:sacrifice # team counters on any sacrifice
+23879 3 3
+23880 1 1 -evasion
+23881 3 5 -tutor r:tribe-shrine # X basics per Shrine
+23882 4 4
+23883 3 4 -p:artifacts r:devotion-G # charges on green spells
+23884 6 7 r:tribe-dinosaur # 3-mana 6/6, stuns itself without another Dinosaur
+23885 7 7
+23886 2 2
+23887 3 5
+23888 1 1
+23889 3 4 r:legendary # flash blink of a historic permanent
+23890 3 3 -evasion
+23891 5 5 # land with bear-making mana sink
+23892 2 2 -evasion
+23893 7 7
+23894 4 4
+23895 3 3
+23896 5 5
+23897 5 5 # cheap reanimation door + attack-counter door
+23898 4 5
+23899 6 6
+23900 4 5
+23901 2 2 -recursion -p:graveyard # usually a tapped Island
+23902 5 5
+23903 3 3
+23904 2 3 r:tribe-sliver
+23905 4 4
+23906 4 4
+23907 3 3 # commander tax clause blank
+23908 4 6 r:spells # X = spells cast this turn
+23909 6 6
+23910 3 4
+23911 2 2
+23912 2 2
+23913 5 6
+23914 7 7
+23915 2 2
+23916 3 4 r:creatures # convoke counter/loot
+23917 2 2
+23918 3 5 r:venture # needs completed dungeon for 3/4 flier
+23919 9 9
+23920 2 2
+23921 4 4 # 1v1: both vote; stun-taps one or two creatures
+23922 2 4 r:tribe-faerie
+23923 5 5
+23924 5 5
+23925 4 5
+23926 2 4 r:discard # grows on cycling
+23927 3 4 r:card-draw
+23928 4 5 -tutor
+23929 5 5
+23930 3 3
+23931 4 5 r:tribe-any # two creatures sharing a type
+23932 7 7
+23933 3 5 r:tokens # sacrifice nonland permanents to cast from top
+23934 3 5 -tutor -p:counters r:card-draw # grows per draw, cashes in
+23935 1 1
+23936 2 4 -p:graveyard r:artifacts # returns artifact cards
+23937 5 5
+23938 4 4
+23939 8 8
+23940 2 2
+23941 7 8 r:tribe-human # 4/4 flying trample Human lord
+23942 3 4 r:spells # recasts 1-mana spells from graveyard

@@ -1,0 +1,100 @@
+29676 3 4   # delve 3/5 deathtouch
+29677 5 5   # 1/3 lifelink, powers up to 3/5 flier
+29678 4 4   # instant mass fight-ability; timing dependent
+29679 3 3   # 1-mana menace firebreather
+29680 4 4   # 2-mana 3/1, battalion flier
+29681 5 5 -p:graveyard   # 5-mana instant 6 damage
+29682 4 4   # 2/3 flier with mana sink
+29683 4 5 -p:enchantments   # landfall counters, indestructible at four
+29684 3 4   # 3/1 trample, threshold regen
+29685 2 2   # 6-mana 3/6, gain 5
+29686 2 2   # 0/7 wall
+29687 4 4   # repeatable 1-damage ground sweep, symmetric
+29688 5 5   # instant draw two plus 1/1
+29689 6 7 r:tribe-soldier   # 5-mana 5/5 vigilance Soldier lord
+29690 3 3   # 3-mana 3/2 haste
+29691 2 6 r:ramp ?:fliers   # 8/8 flash flier, cheaper per flier power
+29692 6 6   # 4-mana 4/3 flash plus 2/2 Wolf
+29693 3 3   # free 2/2
+29694 1 1   # aura for opponent's artifact
+29695 4 4   # 3/4 venture
+29696 5 5 -p:graveyard   # 2 damage twice via jump-start
+29697 3 4   # 1/3 prowess
+29698 3 4 -p:graveyard r:creatures   # counters + harmonize recast
+29699 7 7 r:tribe-dragon   # 2-mana 4 damage, flash with Dragon
+29700 7 7   # 3/3 that makes a Dog every upkeep
+29701 4 4   # counter or tap two
+29702 4 4 -tutor   # ramp or late X/X
+29703 3 3   # 1-mana raise dead
+29704 3 5 r:etb   # 2/2 flash flier, rebuys an ETB creature
+29705 5 7 -p:sacrifice r:morph   # 4/4 haste lord for face-down creatures
+29706 4 6 r:creatures   # draw per creature
+29707 4 5 r:kicker   # 2/4 dual dork
+29708 2 5 -p:graveyard r:ramp   # 9-mana 9/9 leaving three 3/3s
+29709 4 5 ?:speed   # ?speed = start-your-engines/opponent life-loss enablers; 5/4 makes Zombies at max speed
+29710 3 3 -tutor   # 2/2 fetching a land
+29711 4 4   # 1/1 firebreather, death removal
+29712 2 3 r:etb   # 2/2 slow flicker
+29713 1 1   # can't attack without Island on their side
+29714 2 2   # damage redirect aura
+29715 7 8 r:tokens   # 6-mana 4/4 flying haste, devour
+29716 5 6 r:heroic   # 5-mana 5/5 haste, grows when targeted
+29717 4 4   # 3/2 discard, afterlife 2
+29718 3 4 r:tribe-zombie   # 3/3, protects attacking Zombies
+29719 5 6 ?:opp-discard   # 2/2 flier discards; 5/5 with empty hand
+29720 5 6 r:graveyard   # reanimation from any graveyard
+29721 1 1   # slow pump artifact
+29722 2 2   # flying granter
+29723 2 2   # cantrip filter
+29724 5 6 r:spells   # 3/4 regrowth, flurry tap
+29725 7 8   # 4/5, dead creatures come back as hasty Spirits
+29726 1 1   # land-tapping aura; weak
+29727 4 4   # 2/2 firebreather
+29728 3 4   # 5-mana 3/5 reach changeling, lifegain
+29729 4 4 -p:graveyard   # 3-mana 3/4 reach; meld blank
+29730 5 5   # 4/6 with repeatable deathtouch trick
+29731 2 4 r:tokens   # 1/2 sac outlet; Klingon counters
+29732 5 5   # cascade bounce
+29733 5 6   # 3/3 flier, copies a spell after damage
+29734 1 1   # damage redirect
+29735 3 4 r:multicolor   # -X/-X by differently named lands
+29736 3 3   # 1-mana +2/+2
+29737 5 6 r:spells   # two hasty 1/1s per turn; flashback a spell
+29738 2 2   # delayed cantrip
+29739 1 1 x   # punishes opponent's multicolor spells; hoser
+29740 5 5   # +X/-X sweeper
+29741 2 2   # small trick, counters on death
+29742 1 2 r:sacrifice   # threaten opponent's artifact
+29743 4 4   # any-color mana creature
+29744 1 1   # anchor
+29745 2 4 -p:graveyard   # spell-only mana; crafts with red spells
+29746 3 5   # 3/4, taps on enchantment ETB
+29747 3 3   # 4/3, forces team attacks
+29748 3 4 r:tokens   # 2/2 lifegain per creature
+29749 2 2   # mill X
+29750 4 5 r:ramp   # 6/5 regenerator
+29751 7 7   # 3/3 kill power 3 or less; sneak
+29752 6 6   # 2/5 digging creatures per ETB
+29753 6 6   # 4/3 renown with WW tapper
+29754 6 6   # hasty pinger
+29755 1 1 -p:spells   # symmetric tax
+29756 2 2   # cantrip; singleton
+29757 2 2   # double life total
+29758 4 4   # 3/2 raid bounce
+29759 4 5 r:poison   # reanimation; corrupted steals too
+29760 2 2   # colorless land, late any-color mana
+29761 1 1 x   # punishes white cards in hand; hoser
+29762 2 5 r:artifacts   # 2/2 or 4/4 with metalcraft
+29763 8 8   # 6-mana 6/6 flier draws on their deaths
+29764 3 3   # 5-mana 6/2
+29765 2 2   # tapped Island, copy ability
+29766 3 4 r:tribe-wolf|werewolf   # 2/2, 3/2 trample with Wolf
+29767 7 7 -tutor r:tribe-dragon   # 4/5 flier lifegain, omen ramp
+29768 5 5   # 2/2 tapper
+29769 2 3 -tutor +fixing r:multicolor   # land fetch, Mardu tokens
+29770 5 5   # unblockable 1/1 grower/draw
+29771 2 2   # tapped temporary mana
+29772 3 3   # 2/2 flier, steal enchantments on death
+29773 2 2   # colorless land, Treasure activation
+29774 6 6   # 1-mana lockdown aura
+29775 8 8   # 6/5 that puts -2/-2 auras on their board; cycling

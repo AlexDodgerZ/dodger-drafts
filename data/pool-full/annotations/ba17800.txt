@@ -1,0 +1,75 @@
+17800 2 2 -p:artifacts   # 5-mana hand exile; pings on matching spells
+17801 3 3 -p:sacrifice !low   # both sides get goaded Warriors that grow; IV can exile all Warriors
+17802 2 4 r:discard   # +2/+2 trample; madness for R
+17803 1 1   # life per white spell
+17804 3 3   # 1/3 flying vigilance for 3
+17805 3 3   # 2/3 for 4; soulbond hexproof
+17806 3 4 r:energy   # flash +2/+0; reequip needs energy
+17807 3 3   # instant -1/-1 to opponent's team
+17808 3 3   # 6-mana 4/4; shadow mode as evasive 3/3
+17809 4 6 r:spells   # 4/4 ward 2; amass 2 on second spell
+17810 5 5   # X instant -X/-X or free by pitching a black card
+17811 4 4   # instant -2/-2 sweeper
+17812 4 4 -p:graveyard   # 2/3 flying vigilance; puts a spell on top
+17813 5 6 r:creatures   # 6-mana +3/+3 anthem
+17814 4 5 r:creatures   # counters on every creature that attacks
+17815 2 3 r:graveyard   # pump lone attacker by card types in yards
+17816 4 4   # 3/3 menace plus 1/1 for 4
+17817 3 3   # permanent regrowth plus proliferate; keep P:graveyard
+17818 1 1   # 1/1 can't block
+17819 4 4   # exile toughness 4+
+17820 2 5 r:tribe-soldier   # */* Soldier count; suspend makes Soldiers
+17821 3 3   # +2/-2 kills X/2s
+17822 3 3   # flash +2/+2 aura with hexproof
+17823 7 8 -burn r:heroic   # 8/7 vigilance for 6; fights when you target your creatures
+17824 4 4   # 5-mana 4 damage to non-Elemental
+17825 2 2   # 6-mana 4/4 or morph
+17826 5 5   # 1-mana kill, leaves a 3/3
+17827 5 5   # 1/1 unblockable looter, draws with threshold; keep P:graveyard
+17828 1 1   # sorcery tutor to top of library
+17829 4 5 r:tribe-merfolk   # 1/1 for 1; exhaust draws X; Merfolk counters
+17830 5 5   # 6/6 for 6; usually opponent sacrifices a permanent
+17831 3 3   # 2/2 pro-blue for 2
+17832 3 3   # 1 damage to opponent's team plus scry
+17833 4 6   # 3/3 sac engine: counters, Treasure, fliers; keep P:sacrifice
+17834 7 7   # 5/5 crew 2; ETB mana fuels immediate X damage
+17835 4 4   # 1-mana tuck a blocker/attacker
+17836 3 4 r:creatures   # 2/2 team pump on attack
+17837 5 5   # flash 1/1 no-abilities aura
+17838 3 3   # creature counter plus 1/1 flier
+17839 3 4 r:sacrifice   # 2/3 drain 2 when a creature died
+17840 3 5 r:multicolor   # 2/1 for 2; Island bonus and tapper need blue
+17841 4 4   # X draw X
+17842 2 5 r:heroic   # 3/3 for 5; 5/5 flying first strike trample when enchanted
+17843 4 4   # draw two plus Treasure
+17844 7 8 r:tribe-cat   # two bodies for 2; flips into walker when Cats die
+17845 6 7   # 4-mana walker: discard, -X/-X; keep P:graveyard
+17846 1 4 r:heroic   # 1/1 heroic X counters
+17847 3 3   # tapped Island; hideaway fires late in 40 cards
+17848 2 2   # 1/3; discard for 3/1 haste attacker
+17849 2 2   # 3-mana any-color rock
+17850 6 6   # 2/3 deathtouch plus stolen card
+17851 1 2 r:enchantments   # enchantment tutor
+17852 2 2 -tutor   # 2 life plus Lander
+17853 2 3 -p:graveyard r:big-creatures   # crew 3 vehicle; power = biggest creature MV
+17854 3 3   # 2-mana counter with blight or pay 1
+17855 6 7 r:ramp   # 7-mana 7/7 flier that steals creatures
+17856 2 2 -p:graveyard -recursion   # 4-mana hard counter
+17857 2 2   # 1/1 for 3 that grants unblockable to small creatures
+17858 3 7 r:ramp   # 10-mana; cast trigger exiles two permanents
+17859 7 7   # mana-sink 1-drop that grows to 8/8
+17860 3 5 -p:enchantments r:sacrifice   # draws per creature card to yard; three 2/2s
+17861 4 4   # 4/4 for 3 dies to targeting; bestow +4/+4
+17862 1 3 r:enchantments   # mass Aura return; keep P:graveyard
+17863 7 8 r:ramp   # 7-mana 7/8 flash; bounce per spell
+17864 2 2   # 1-mana tap-down aura
+17865 2 3 r:ramp   # 7-mana 5/5 that borrows keywords; keep P:graveyard
+17866 3 4 r:multicolor   # 2/3 for 2 must attack; regen needs black
+17867 5 5   # 3-color 3/3 deathtouch plus hand exile
+17868 2 3 -p:artifacts r:devotion-U   # grows with blue spells; cash in for card selection
+17869 5 5   # 5-mana 7/7; champion another creature
+17870 6 6   # instant 3 damage exile
+17871 5 6 -p:graveyard r:tribe-spirit   # 4/4 flier for 5; returns Spirits each upkeep
+17872 4 4   # 3/4 flier for 5; goad
+17873 3 3 -tutor +fixing   # 3/3 for 3; both players fetch a basic
+17874 3 3   # 1/3 unblockable vigilance

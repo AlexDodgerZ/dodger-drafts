@@ -1,0 +1,100 @@
+17400 5 5   # 2/1 flier plus 1/1 for 3
+17401 4 4   # +2/+2 indestructible, equip 4 is steep
+17402 3 4 r:tokens   # 5-mana 3/3; one-turn team pump; suspend 5 too slow
+17403 4 4   # attack pings each nonflier; kills X/1s
+17404 1 1 x -removal   # opponent nonbasic land hoser
+17405 3 5 r:lifegain   # 1/3 for 2; Blood and flip need lifegain
+17406 3 4   # 3-color 3/3 for 4; drain per artifact; keep P:artifacts
+17407 2 4 r:multicolor   # 6-mana 5/5 trample needs a Mountain to attack
+17408 3 3   # exiles power 5+; situational answer to fatties
+17409 4 4   # 2-mana pseudo-deathtouch blocker
+17410 2 2   # 2/2 that often can't attack
+17411 2 2   # 2/3 that phases out every other turn
+17412 2 2   # 3/2 for 4; returns to top of library
+17413 4 5 -p:graveyard   # 2/4 lifelink for 3; artifact recursion; keep P:artifacts,lifegain
+17414 6 6   # draw every end step; blight can go on itself
+17415 2 6 r:tribe-human   # 5-mana 2/2 Human lord
+17416 3 6   # 2/2 draws per enchantment; keep P:enchantments
+17417 1 4 r:legendary   # colorless land; venture needs a legend
+17418 5 5   # extra card every turn plus growing pump
+17419 2 2   # soft counter cantrip
+17420 5 5   # 4/4 flier or edict
+17421 2 2   # equip 3 is too heavy
+17422 3 4 r:minus-counters   # 2-mana -1/-1 ping; proliferate engine
+17423 8 8 -burn r:tribe-wolf   # two 3/3s, fight, 3 life
+17424 3 5 r:ramp   # 9-mana 9/9; morph for 3 then 8 to flip
+17425 3 3   # kills fliers based on Forests
+17426 5 7 r:devotion-W   # X lifelink 1/1s; devotion W/B 7 gives 4/3 fliers each turn
+17427 5 5 +removal   # permanent steal of MV<=3 creature
+17428 5 5   # 3-mana instant 2-damage sweeper
+17429 3 3   # colorless land; slow 4/4 haste
+17430 2 2   # 0/4 defender
+17431 2 2   # 3/2 vanilla for 3
+17432 3 3   # 3/3 lifelink haste for 5
+17433 1 3 -p:sacrifice r:enchantments   # needs your enchantments to sac
+17434 4 4   # 3/3 flier for 5, 3 to each
+17435 1 2 r:tribe-cave   # colorless land; fixing only for Caves
+17436 5 5   # instant pick two of three
+17437 4 5 r:multicolor   # WUBRG wrath
+17438 5 6 r:creatures   # 6-mana 3/3 plus a token per nontoken creature
+17439 2 2 -p:counters   # 2/2 can't block, undying is self-contained
+17440 2 3 r:multicolor   # +2/+2 aura; first strike needs W or B
+17441 5 5   # 2/6 deathtouch, halves life on hit
+17442 6 6   # -4/-4 sweeper plus monarch
+17443 2 4 r:poison   # 4-mana 3/1 infect
+17444 2 5   # 1/2 loots per spell; keep P:spells
+17445 3 3   # 2/1 for 2 with team trample pump
+17446 6 7   # 4/4 flier; Blood on opp deaths; keep P:artifacts,sacrifice
+17447 1 3 r:graveyard   # */* lands in graveyards; needs self-mill
+17448 1 1   # narrow damage prevention
+17449 4 4   # 3/3 for 3, mill two, Saprolings
+17450 6 7 -p:graveyard r:poison   # 6/6 trample toxic for 6; second Wurm at 3 poison; flashback is self-contained
+17451 7 7   # 3/5 unblockable that exiles a creature per hit
+17452 5 6 r:creatures   # 3/3 for 4 that grows per attacker
+17453 4 4 +removal   # edict-style steal; copy mode needs a commander for both
+17454 3 3   # instant raise dead; storm rarely matters; keep P:graveyard
+17455 4 5   # 3/3 for 4 grows on your landfall; keep P:landfall
+17456 3 3   # conditional catch-up spell
+17457 6 7   # 6-mana walker: +1 draw; keep P:artifacts
+17458 1 5 r:heroic   # 1/1 for 2 that scales with Auras on it
+17459 3 3 +fixing   # 2-mana two-color signet
+17460 2 2   # 1/3 reach exalted
+17461 6 6 -p:graveyard   # repeatable counter/flier-kill/life; deathtouch attackers
+17462 4 5   # 2-mana grows with landfall; keep P:landfall
+17463 3 3   # recurring 2/2 flier for 5, skips draws
+17464 5 5   # 1-mana exile an attacker
+17465 3 3   # 6-mana anthem plus mana; slow
+17466 3 3   # 2/2 for 2 with reach/deathtouch on demand
+17467 2 5 r:tokens   # token haste; +2/+0 team on attack
+17468 4 4   # 1-mana hexproof save
+17469 1 5   # damage = instants/sorceries in yard; keep P:graveyard,spells
+17470 3 4 r:devotion-B   # -X/-X per black card revealed from hand; wants heavy black
+17471 3 3   # double power trick
+17472 4 5 r:counters   # 6-mana 5/5; draws when creatures with counters die; keep P:sacrifice
+17473 2 2   # 3/4 vanilla for 4
+17474 3 3   # 2/4 for 4 mill four
+17475 3 3   # cantrip rock with any-color filter
+17476 5 5   # 1-mana bounce on every creature cast
+17477 3 3   # 5/3 for 3 that dies next turn unless it connects
+17478 2 4 r:creatures   # 8-mana 4/5 flier; convoke
+17479 1 1 -p:graveyard   # color-word change
+17480 2 3   # 6-mana combat-only temporary reanimation; keep P:graveyard
+17481 3 4 r:tribe-gate   # 2/4 for 4; 2/2 Knight with two Gates
+17482 3 3   # 1-mana counter or indestructible
+17483 6 7   # X hydra; attacks with copies from graveyard; keep P:graveyard
+17484 6 6 -tutor -evasion +card-advantage   # initiative plus Treasure
+17485 2 2   # strive can't-block finisher
+17486 4 4   # 1/4 reach deathtouch with counter sink
+17487 2 4 -p:sacrifice r:tribe-zombie   # 2/4 for 4; copies sacrificed Zombies
+17488 4 4   # modal disenchant or double explore
+17489 4 4   # 4/3 flier for 5; revolt lifegain
+17490 2 4 r:tribe-barbarian   # 2/2 Barbarian lord for 3
+17491 4 5 r:adventure   # 4/4 vigilance for 4; haste with an Adventure in exile
+17492 2 2   # tutor that exiles 13 of a 40-card deck
+17493 2 2 -p:artifacts   # 1/1 flier for 3; hits opponent's artifacts only
+17494 2 4   # snow-cost cantrip fixer; keep P:snow
+17495 5 5   # 3/3 for 4 tap+stun; offspring for a second
+17496 2 4   # 1-mana aura scales with creature cards in yard; keep P:graveyard
+17497 4 4   # 2/2 first strike for 4 that grows with R/W spells
+17498 4 4   # +3/+3 trample instant
+17499 2 3 -p:graveyard r:tribe-cleric   # Cleric kill/regrowth or 2 life loss

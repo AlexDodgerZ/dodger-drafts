@@ -1,0 +1,100 @@
+26536 5 5   # 6/3 haste plus a free spell
+26537 6 6   # repeatable ping and tap
+26538 2 2   # 4-mana 1/1 flier
+26539 1 1   # narrow damage redirect
+26540 4 4   # 4/3 with trample or menace
+26541 3 4 r:creatures   # team pump wants a wide board
+26542 4 4   # 5-mana extra turn
+26543 4 4 -p:graveyard r:etb   # 2/1 haste, recast from yard by bouncing an ETB creature
+26544 2 4   # +4/+2 but equip costs a creature; tokens make it cheap
+26545 5 5   # 6/6 that spawns 9/9s on hits
+26546 3 3   # defensive trick
+26547 6 6 -e:counters -e:tokens   # 3-mana instant exile; the opponent gets the incubator
+26548 4 6 -tutor r:ramp   # ramp plus a 4/4 that wakes at seven lands
+26549 5 5   # flier that grants flying
+26550 5 5   # one-drop mana creature, off-color mana
+26551 2 2   # phasing halves its use
+26552 5 5   # 2-mana edict
+26553 3 3   # 1-drop that leaves a rat
+26554 8 8   # 6/6 flying gold bomb
+26555 3 4   # three-creature regrowth later
+26556 3 3   # 3/4, symmetric death trigger
+26557 1 3 r:tribe-sliver   # ward-ish for slivers only
+26558 4 5 r:creatures   # menace 2-drop that rummages on small creatures
+26559 2 2   # control swaps every upkeep, attacks you too
+26560 5 5 -p:graveyard   # bounce plus permanent regrowth
+26561 5 5   # 4-color 3/3 that makes many tokens
+26562 4 4   # 4/3 first striker
+26563 7 7 -p:graveyard -p:sacrifice   # 4/6 menace, combat deaths make zombies, self-recursion
+26564 3 3   # vanilla-ish 3/2
+26565 5 5   # 2-drop that taps big threats, late reach
+26566 3 3   # filtering rock; flip rarely happens
+26567 1 4 r:legendary r:artifacts   # cost and equip need historic permanents and legends
+26568 3 3   # 1-mana 2/1
+26569 3 3   # tapped dual
+26570 3 5 r:tribe-sliver   # pumps all slivers
+26571 1 1   # singleton makes this graveyard hate only
+26572 4 4   # flier with a small death sweep
+26573 2 3 -ramp r:ramp   # grows only with floating green mana
+26574 3 3   # 4/2 for 3
+26575 6 6   # instant destroy any nonland permanent, cheap on tapped
+26576 3 3   # +2/+2 menace aura on own creature; goad useless
+26577 3 3   # shadow 1/2
+26578 3 3   # one-sided combat fog
+26579 1 1 -removal   # weak aura
+26580 2 2   # symmetric creature-color wipe engine
+26581 5 5   # 4/4 menace plus two Blood
+26582 3 3   # cantrip unblockable
+26583 2 3 r:tribe-gate   # gate untapper
+26584 4 6 -p:graveyard r:tribe-goblin   # menace engine that regrows Goblins
+26585 5 5   # 3/4 flier, grants flying
+26586 7 7   # ward 2/2 unblockable, rebuyable
+26587 4 4   # discard outlet that turns counters into cards
+26588 4 5 r:counters   # instant +2/+2 baseline, more on countered creatures
+26589 4 4   # instant -X/-X by hand size
+26590 2 3 r:devotion-R   # chroma haste attacker
+26591 3 4   # 3/4 for 5; counters make team hard to block
+26592 2 2   # 5-mana 3/3
+26593 4 4   # ninjutsu copy of an attacker
+26594 3 4 r:devotion-G   # 4/3 with devotion pump
+26595 1 4 r:tribe-dragon   # Dragon tutor only
+26596 3 3   # colorless utility land, goat sink
+26597 3 3   # slow artifact/enchantment removal
+26598 2 2   # haste enabler 1/1
+26599 3 3   # free counter with a heavy delayed tax
+26600 5 7 r:tribe-elf   # repeatable removal on attack; elf equip is cheap
+26601 5 5   # 3/4 flier for 5
+26602 3 3 -p:graveyard   # 1/3 plus mill; recursion to library is weak
+26603 3 3 -p:counters   # 3/3 islandwalker sometimes
+26604 5 5   # repeatable pinger, late -6/-6
+26605 3 4 -p:sacrifice r:tribe-elf   # elf payoff
+26606 6 7 r:counters   # 5/5 that grows; draws off countered attackers
+26607 4 4   # 3/1 surveil twice
+26608 1 1 -removal   # symmetric upkeep tax
+26609 4 4   # 3/1 or bloodrush, recursive
+26610 3 3   # cheap combat trick plus scry 2
+26611 2 2   # discard every upkeep or lose it
+26612 4 4   # sorcery library tuck
+26613 6 7   # flier that pumps and draws with artifact creatures
+26614 3 3   # 3/2 colorless, finds a land
+26615 4 4   # 5/4 or disguise
+26616 3 3 -p:spells   # 3/4; payoff is on opponent's spells
+26617 2 4 r:tribe-sliver   # sliver haste and pump
+26618 4 4   # flash 3/2 tapper
+26619 7 7   # ETB counter then sac-to-kill
+26620 1 3 -p:graveyard r:artifacts   # artifact reanimation
+26621 6 6   # clone that multiplies
+26622 6 6   # modal ETB value
+26623 2 2   # artifact removal only
+26624 1 1   # tapped mono land
+26625 5 5   # 3/3 draw two
+26626 4 4 -tutor   # 5/7 or islandcycling
+26627 1 1   # burns cards for mana
+26628 4 4   # tapper for small creatures
+26629 3 3   # 1/4 flier for 4
+26630 5 5   # 3/3 for 3, can't-block ability
+26631 5 5   # stun tapper, convoke
+26632 3 3   # random 3/3
+26633 3 3   # 1-mana haste 1/1
+26634 3 3 -tutor   # 1/3 that sets up a land
+26635 4 5 -ramp -p:graveyard r:sacrifice   # revolt reanimates a 2-drop

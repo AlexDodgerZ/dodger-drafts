@@ -1,0 +1,100 @@
+24243 3 4 r:artifacts   # 6-mana 4/5, bounce if artifact/enchantment
+24244 3 3   # 3-mana 4/2, mills on death
+24245 6 7 r:ramp   # 7-mana 5/5 flier, cast their spell
+24246 3 4   # 5-mana reanimation with lifelink
+24247 6 6   # Vindicate + counters on your team
+24248 3 4 r:multicolor   # 2/4, draws with a green permanent
+24249 2 3   # regrow a sorcery
+24250 3 3   # 1-mana 2/2 echo
+24251 4 4   # 6-mana kill + drain 2
+24252 2 2   # symmetric draw
+24253 2 5   # spell-count Elemental, flashback
+24254 7 7   # tiered 2/4/8 damage instant
+24255 5 6 r:tribe-ally   # 4/4 haste, hastes Allies
+24256 5 5   # 6-mana exile creature + learn
+24257 2 2 -p:landfall -burn   # 2/1, punishes opp ramp only
+24258 3 3   # 2/2 uncounterable
+24259 4 5 r:tribe-goblin   # 2/1, death kills power<=2
+24260 1 1 -removal   # nonbasic land destruction
+24261 3 3   # +1/+2 equip, attack indestructible
+24262 2 2   # 2/2 taps creatures to pump
+24263 8 8   # 3-dmg sweeper + landfall 4/4 Dragons
+24264 3 3   # counter, card neutral
+24265 3 3   # +2/+2 lifelink aura
+24266 4 5   # instant reanimation
+24267 2 2 -p:counters   # 1/3 wall, kicked 2/4
+24268 5 5   # 2/2, steals cards on combat damage
+24269 3 3 -p:sacrifice   # 1/4 + two Food
+24270 5 5   # 2-mana cantrip/ramp body
+24271 2 3 r:tribe-saga   # 1/3, Saga read ahead
+24272 5 8 r:multicolor   # 4/4 flier; WB repeatable kill
+24273 6 6   # 2-mana instant bite
+24274 3 4 -p:counters r:multicolor   # sunburst flier
+24275 2 2   # 5 life or prevent
+24276 3 3   # 4/4 flier with Island upkeep
+24277 2 2   # reach trick
+24278 3 3   # 7-mana 7/7 defender
+24279 6 6   # 5-mana PW: draw, cast their spells
+24280 1 1 -p:sacrifice   # snow-land fog
+24281 5 6   # 5-mana 6 dmg instant, delirium draw
+24282 1 1 -p:sacrifice   # sac to prevent damage
+24283 3 3   # 3/2 scry 1
+24284 4 6 r:equipment   # 4/4 exert, fetches Equipment
+24285 6 6   # 4-mana 3/4 flier
+24286 6 6   # Birds of Paradise
+24287 3 5 r:tokens   # sac fodder into 4/1 menace attackers
+24288 3 5   # 2/2 vigilance, flier tokens on targeting spells
+24289 7 7   # 5-mana 10/8, risk of giving cards
+24290 5 6 r:ramp   # 10/10 vehicle crew 4, 5 dmg on attack
+24291 7 7 -p:sacrifice   # four bodies + monarch
+24292 2 2   # random regrowth
+24293 3 3   # 2/3 raid token
+24294 3 3   # 2/1 sac Disenchant
+24295 3 4 -p:graveyard   # 2/2 can't block, drain 2, sac-fodder recursion
+24296 2 2   # one-shot bounce via a creature
+24297 6 7 r:ramp   # 8-mana 6/6 flier, doubles damage
+24298 5 5   # instant damage = hand size, wheel
+24299 5 5   # symmetric wrath
+24300 3 4   # hexproof grower on deaths
+24301 5 5   # 4/3 bounce ETB
+24302 3 3   # symmetric Death Cloud
+24303 4 4   # 1/1 pinger token + equipment
+24304 5 5   # instant fight
+24305 2 2   # 1/2 pro red, cycling
+24306 6 6   # X sweeper by mana value
+24307 1 4 r:artifacts   # any-color land needs artifacts
+24308 4 5 r:ramp   # 7-mana wolf per Forest
+24309 5 5 -p:graveyard   # cascade, retrace
+24310 1 1   # flash aura, damage to life
+24311 5 6 -p:graveyard   # 3/2 surveil on spells; returns as 5/5 flier
+24312 4 4   # 5-mana 4 damage sorcery
+24313 3 6 r:discard   # cycling payoff removal
+24314 3 3   # 2/2 pro white
+24315 4 4 ?:expensive-spells   # draws on mv4+ spells; ?expensive-spells = spells with mana value 4+; ps would be 5
+24316 3 4 r:tribe-sliver   # Sliver sac pingers
+24317 2 3 r:tribe-ally   # 0/3 defender grows on Allies
+24318 2 4 r:creatures   # 8-mana convoke 4/7
+24319 4 4   # 3-mana 2/3 flier
+24320 2 2 ?:empty-hand   # 5/5 needs empty hand; ?empty-hand = hellbent enablers; ps would be 4
+24321 3 3   # 3/3 mill 4
+24322 1 1   # weak tax aura
+24323 3 4   # 5-mana reanimate
+24324 5 5 -tutor   # instant bounce + land
+24325 3 4 r:creatures   # entwine team pump
+24326 3 5   # flying for countered creatures
+24327 3 3 -p:spells   # 2/1, loots on opp noncreature spells
+24328 4 4   # 3/3 flier or suspend
+24329 4 5 -p:artifacts r:sacrifice   # fabricate, drain on deaths
+24330 1 3 r:legendary   # temporary legend reanimation
+24331 2 4 -p:counters r:artifacts   # grows by revealed artifacts
+24332 3 5 r:equipment   # double strike for equipped
+24333 1 1 -tutor   # same-name search, blank in singleton
+24334 5 5   # instant tuck permanent
+24335 6 6   # X trample that splits
+24336 6 7   # 5/4 flier, Wizard tokens on spells
+24337 3 5   # squirrel each turn, threshold anthem
+24338 5 5   # 1/1 flying deathtouch + ramp
+24339 4 4   # +4/+4 equipment
+24340 1 3   # symmetric spell copy
+24341 3 3   # repeat bounce aura
+24342 7 7   # flash lockdown + draw

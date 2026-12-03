@@ -1,0 +1,100 @@
+22442 2 2   # narrow: white or blue creatures only
+22443 5 5
+22444 2 2
+22445 4 4
+22446 2 2
+22447 3 7   # needs creatures dying
+22448 6 6 -p:sacrifice   # 1v1: kill their best creature, they get a 3/3
+22449 3 3
+22450 4 4
+22451 4 6 r:tribe-elf   # elf lord
+22452 3 3 -p:sacrifice
+22453 4 4
+22454 4 4 -tutor -p:sacrifice
+22455 2 4 r:sacrifice
+22456 3 4 r:artifacts r:legendary   # storied tax
+22457 2 3 r:big-creatures
+22458 3 5 r:tokens
+22459 4 4
+22460 3 4 r:tribe-dragon
+22461 2 3
+22462 3 4 r:etb
+22463 2 2
+22464 2 2   # kills only face-down creatures
+22465 8 8
+22466 4 5 r:big-creatures   # loot 2; station to 4/4 flier
+22467 5 5
+22468 7 7
+22469 1 1
+22470 4 5 -p:graveyard r:artifacts
+22471 1 1
+22472 5 5
+22473 2 3
+22474 3 3 -tutor
+22475 4 5 -p:sacrifice ?:second-spell   # copies/burn on second spell; needs artifacts
+22476 6 6   # 1v1: you get a 5/1 haste trampler every turn; theirs can't attack you
+22477 5 5
+22478 7 7
+22479 3 3
+22480 5 5   # 5-mana 5/3 flier; faerie text irrelevant
+22481 2 2
+22482 2 2
+22483 3 3
+22484 3 4
+22485 3 3
+22486 5 5   # 3/3 first strike; symmetric draw
+22487 6 7 r:multicolor   # more modes in more colors
+22488 4 4 -p:sacrifice   # mana sink, sacrifices own tokens
+22489 4 5 r:card-draw
+22490 3 4 r:discard   # creature discards make 3/2s
+22491 5 5 r:tokens   # gift tokens/food each turn for growing allies
+22492 2 2 -recursion
+22493 3 3
+22494 4 4
+22495 1 1 -removal   # aura on your own creature
+22496 3 3
+22497 4 5 r:counters
+22498 1 1
+22499 2 2
+22500 2 2
+22501 5 6 r:big-creatures
+22502 4 4 -p:graveyard
+22503 1 1 -p:sacrifice
+22504 1 1
+22505 4 4
+22506 4 4
+22507 4 4
+22508 3 3
+22509 4 4   # anti-synergy with wide boards
+22510 3 4 -removal -p:sacrifice r:tribe-giant
+22511 1 1   # needs planeswalkers
+22512 3 3 -tutor
+22513 3 3
+22514 5 5
+22515 4 5 r:creatures
+22516 4 5 r:creatures
+22517 4 4 -p:graveyard
+22518 5 5 -p:graveyard
+22519 2 2
+22520 3 3
+22521 2 4 r:sacrifice
+22522 4 4
+22523 1 1 -p:sacrifice
+22524 2 2 -e:graveyard
+22525 1 1
+22526 3 3
+22527 2 3 r:tribe-spirit
+22528 6 6
+22529 5 5
+22530 3 4 r:creatures
+22531 2 2
+22532 1 1
+22533 3 5
+22534 4 4
+22535 3 3
+22536 3 5 r:tokens
+22537 3 3 -p:sacrifice   # opponent's creatures dying
+22538 2 3
+22539 4 5
+22540 3 3 -p:spells ?:steal   # payoff for stolen cards; ps 5 with steal effects
+22541 4 4

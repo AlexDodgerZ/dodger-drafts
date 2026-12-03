@@ -1,0 +1,100 @@
+23743 6 7 r:ramp # 7-mana 6/6 lifelink flier, BBB
+23744 3 3
+23745 4 4
+23746 4 4 -e:lifegain # opponent can't gain life; damage halves their life
+23747 4 4
+23748 3 3
+23749 5 5 # 5/3 haste that bounces itself; recast repeatedly
+23750 4 4
+23751 4 5
+23752 3 5 r:discard # 9/9 trample with an empty hand
+23753 3 5 r:enchantments # mana walker; Aura spells make tokens
+23754 3 3 -p:landfall # triggers on opponent's lands
+23755 1 1
+23756 1 1
+23757 1 1
+23758 2 2 -counterspell # artifact-ability hoser on a 2/2
+23759 8 8 # 2-mana instant exile
+23760 1 1 x # symmetric enchantment wipe; sideboard only
+23761 5 6
+23762 4 4
+23763 4 4 -e:graveyard -e:tokens # myriad blank in 1v1; opponent discards
+23764 4 5 r:big-creatures # big-toughness creature becomes a burn walker
+23765 2 3 r:tribe-any
+23766 4 5 r:x-spells # finds lands or X spells
+23767 4 5 -p:graveyard r:big-creatures # copies greatest power
+23768 6 6 # 2/3 for 2 or 5/5 for 5; sacs into 15/15
+23769 5 5
+23770 4 5 r:creatures # X creatures to hand
+23771 2 2
+23772 2 2 # defender; morph 2/2 for 3
+23773 3 4 r:sacrifice # reanimate everything that died this turn
+23774 3 4
+23775 3 3 # slow removal; enchanted creature hits you first
+23776 3 4 r:etb # blue/black creature ETB draw or discard
+23777 1 1 # 5-mana 2/2; flanking payoff
+23778 4 4
+23779 3 4 r:spells # copies cheap instants/sorceries
+23780 5 5
+23781 7 7
+23782 3 5
+23783 2 2 -e:tokens # myriad blank 1v1; legend-token rule rarely matters
+23784 3 5 r:tribe-dragon # attack trigger finds Dragons
+23785 3 3 -tutor -p:sacrifice +fixing # ramp +1 and two basics
+23786 5 5
+23787 2 2 -evasion # plainswalk only vs Plains
+23788 1 1 # colorless land, Griffin-only ability
+23789 2 4 -p:graveyard # +1/+0 per artifact; self-recursion
+23790 5 5 -e:counters # counters check is on opponent's creature
+23791 2 2
+23792 5 5 # haste trick body or two 2/2 vigilance tokens
+23793 1 1 # naming a card is near-blank in singleton
+23794 3 4 -p:graveyard r:tribe-spirit # soulshift returns Spirits
+23795 4 4 -card-advantage # 2-mana 3/3 vehicle, land drop on attack
+23796 5 5
+23797 6 7 -p:artifacts r:sacrifice # dying creatures return as yours
+23798 5 6 r:graveyard # recasts exiled instants/sorceries
+23799 4 4
+23800 4 5 -e:lifegain # drains on lifegain
+23801 2 4
+23802 5 5 -p:graveyard # 3/4 + Blood token; discarded lands come back
+23803 3 3 -card-advantage # tapped cycling land
+23804 5 5
+23805 1 1
+23806 6 7 r:tribe-wizard # taps itself to bounce; more Wizards more bounces
+23807 2 5
+23808 4 4 # self-blink on discard
+23809 3 5 r:tokens # polymorph tokens into real creatures
+23810 3 5 r:tribe-dragon
+23811 3 5 # lifegain spreads counters
+23812 3 5 r:tribe-zombie # Zombie lord
+23813 5 5 -e:graveyard # opponent discards
+23814 2 5 r:tribe-elf # tap two Elves for any color
+23815 5 5 -tutor # attacks make Lander ramp tokens
+23816 5 5
+23817 3 4 r:etb # rebuy an ETB creature
+23818 2 3 r:legendary # draws two when a historic permanent leaves
+23819 5 5 -recursion -p:graveyard # shock; recursion needs opponent lifegain
+23820 1 1 -recursion
+23821 2 4
+23822 4 4
+23823 4 4
+23824 2 2 # symmetric random tokens
+23825 3 4 r:tribe-mount # Mount/Vehicle counters when saddled
+23826 9 9
+23827 3 6 # delve reanimation of two
+23828 4 5 # dying nontoken creatures come back
+23829 3 5 r:tribe-klingon|warrior # cost reducer and ping per Klingon/Warrior
+23830 5 5 # two X/X for Forest count
+23831 7 7
+23832 4 4
+23833 3 3 # enchantment exile with cycling
+23834 3 3
+23835 4 4
+23836 3 3 -tutor
+23837 3 4 r:etb # clone of your best creature
+23838 3 3
+23839 4 6 r:counters
+23840 1 1 -removal # land destruction
+23841 7 8 r:ramp # 7-mana 4/7 flier reanimating each turn
+23842 1 1

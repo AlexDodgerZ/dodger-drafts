@@ -1,0 +1,100 @@
+30176 1 3 r:tribe-werewolf   # Werewolf anthem/regen
+30177 5 6   # 3/4 drain on second draw, sac-to-draw; P:sacrifice kept
+30178 4 4   # 4 mana for a 4/3 manifest plus heavy-equip Equipment
+30179 3 3 -p:sacrifice   # sac lands for Goblin tokens
+30180 4 4   # 3/6 that animates Forests
+30181 3 3   # 5-mana 6/5 must attack
+30182 3 4 r:card-draw   # 3/3 grows on second draw
+30183 4 6 r:legendary   # counters on legendaries per W/B spell
+30184 2 2 -tutor +fixing   # colorless panorama fetch
+30185 4 4   # 5-mana 3/3 flier + Royal Role
+30186 3 3   # 1/1 fear with team pump activation
+30187 5 6 r:energy   # 3/3 energy attacker / reconfigure
+30188 4 4   # 2/2 that flies on attack
+30189 4 5 r:tribe-minotaur   # 2/3 deathtouch lord
+30190 2 2   # 0/4 defender exalted
+30191 2 2   # 5-mana 3/3, kills artifact creatures for RRR
+30192 3 4 -p:sacrifice r:counters   # stun two tapped creatures, counter proliferation
+30193 4 6   # 1/4 flier that tutors cheap enchantments; P:enchantments kept
+30194 3 4 r:equipment   # 3/3 draws with Equipment
+30195 2 2   # 0/4 defender, team haste
+30196 4 5   # 3/4 menace sac outlet; P:sacrifice kept
+30197 5 5   # 6-mana 4/4 reach + 3/3 or 7/7
+30198 3 3   # 2/5 flier
+30199 3 4 ?:second-spell   # 2/4 vigilance, 4/4 on two spells a turn
+30200 3 3   # 3-mana any-color rock plus Food
+30201 2 2   # symmetric draw 2/3
+30202 2 2   # guessing-game card advantage
+30203 3 5 r:discard   # 4/3 with madness and discard pump
+30204 2 2   # 1/3 discard-pump outlet
+30205 1 1   # symmetric Plains lifegain
+30206 2 2   # first strike wall
+30207 4 5 -tutor r:counters   # 2/1 deathtouch draws per counter
+30208 2 3 r:artifacts   # crew-2 2/4; Mechtitan needs five artifact creatures
+30209 1 1   # life = permanent count
+30210 4 4 -p:sacrifice   # instant bounce, two with kicker
+30211 5 5   # 3/3 or +3/+3 bestow with pump outlet
+30212 3 3   # 1-mana kill small combatant
+30213 2 3 r:tribe-cleric   # 2/4 Cleric vigilance lord
+30214 2 2 -removal -sweeper   # random face damage
+30215 5 7 r:equipment r:counters   # 4/4 making menace Spirits, counters on modified creatures
+30216 3 4 r:equipment   # 2/2 renown tutors Equipment
+30217 5 5   # 1-drop plus Brainstorm
+30218 4 5 r:tokens   # lockdown aura, taps and scries with a token
+30219 2 3 r:creatures !low   # drain on creature ETB by power-toughness gap
+30220 5 6 r:tribe-cleric|rogue|warrior|wizard   # 4/6 discounted by party, digs party cards
+30221 5 5   # auto-attach +1/+1, taps blocker on attack
+30222 2 2   # 5-mana 2/4 rampage
+30223 4 4   # 2-mana colorless dork, mills
+30224 3 4 r:card-draw   # draws become 2/2 Bears for 1 each
+30225 3 4 r:tribe-spirit   # 2/3 flier, gain 3 with Spirit
+30226 3 5 r:tokens   # 7-mana 7/5 trample, cheaper per sacrifice; P:sacrifice kept
+30227 3 3   # 1/1 first strike dethrone
+30228 4 5 -e:tokens r:ramp   # 7-mana 8/8, gives opponent a must-attack token
+30229 4 4   # 3/3 first strike haste
+30230 6 6   # 5-mana kill creature or enchantment, plus Role
+30231 2 2   # card-disadvantage creature tutor
+30232 6 6   # 3/3 flier with Disenchant ETB or 2-mana kill
+30233 4 5 r:tribe-sliver   # combat pinger, Slivers share it
+30234 3 4 r:heroic   # 3/2, team pump when targeted
+30235 2 2   # flash +2/+1 aura
+30236 3 4 r:tribe-dragon   # chosen-color land, untapped with Dragons
+30237 3 5 -p:graveyard   # lifegain class; P:lifegain kept
+30238 3 3   # 2/3, kicked lure
+30239 1 2   # colorless sac-outlet land; P:sacrifice kept
+30240 3 4 r:tribe-pirate   # 2/2 sets up a Pirate, drains per Pirate
+30241 4 4   # 6-mana triple bounce
+30242 6 6   # 1/1 plus 3/3 first strike Golem
+30243 3 3 -p:sacrifice   # 1/4 plus Blood token
+30244 5 5   # instant double P/T or 5 to a flier
+30245 2 2   # hybrid aura
+30246 5 5   # repeatable removal on a 2-drop
+30247 6 6 -p:graveyard   # cascade haste 4/3 with escape
+30248 4 4   # 2/2 Citizen plus Disenchant
+30249 4 4   # repeatable -1/-1 trader
+30250 2 4   # draws/copies off 3+ MV spells; P:spells kept
+30251 5 5   # +2/+2 trick with permanent flying and scry
+30252 6 6 -removal -tutor   # 2-mana 2/2 flier first strike
+30253 7 7   # 3/1 first strike haste pinger
+30254 4 4   # 1/3 deathtouch, mobilize, surveil
+30255 3 3   # instant team +1/+1
+30256 2 2   # opposing artifact or land
+30257 4 5 r:tribe-assassin|mercenary|pirate|rogue|warlock   # token per crime each turn, outlaw first strike
+30258 6 6   # 3/4 deathtouch with -3/-3 sweep on leaving, evoke
+30259 2 4 r:tribe-merfolk   # 2/3 islandwalk, sets up a Merfolk
+30260 3 3   # 5-mana 5/4 with small ETB
+30261 6 6   # 3 to creature + 2 face, instant
+30262 2 2 -removal   # face-only pinger
+30263 2 2   # 3-mana 1/3 flier scry
+30264 3 3 -tutor   # 6-mana 3/4 flier or islandcycling
+30265 6 6   # 2/1 flier that blanks a blocker
+30266 5 5   # 2-mana any-color mana creature
+30267 6 6   # 6/6 trample with draw-or-burn ETB
+30268 4 4   # 7-mana symmetric 6-damage sweeper
+30269 2 4 -p:enchantments r:card-draw   # 8/8 Kraken after eight draws, cycling
+30270 5 5   # 2/1 flier deathtouch for 2
+30271 2 2   # kills only green/white creatures
+30272 4 5 r:etb   # 3/4 for 2, rebuys own ETB
+30273 4 5 r:vehicles   # 5/4 haste crew-2, exhaust with other Vehicles
+30274 4 5 r:card-draw   # flash 1/2 flier, grows on second draw
+30275 4 4   # 2/2 Lizard when opponent casts no creature

@@ -1,0 +1,100 @@
+25339 1 1   # 4-mana 1/2; draws only vs black creatures
+25340 3 3   # 5-mana 2/2; one shock then dies
+25341 4 4 -e:graveyard   # 3-mana 2/2 hit = discard + draw; discard is opponent's
+25342 5 6   # 3-mana 3/4 repeatable reanimator; shrinks own team; keep P:graveyard
+25343 2 2   # 1-mana 1/1; blocked = 2 to each combatant
+25344 2 2 -e:graveyard   # 3-mana 2/2; mills opponent
+25345 5 5   # 2-mana flash -5/-0 loses abilities
+25346 5 6   # 4-mana 3/3 first strike haste, unleash; grants haste to countered creatures; keep P:counters
+25347 2 2   # 1 damage to nonblack creatures
+25348 3 5 r:creatures   # 0/2 flier evolve; draws via countered attackers; keep P:counters
+25349 4 6 r:morph   # 2-mana 2/2 deathtouch; face-up triggers make big Oozes
+25350 2 2   # draw 4 discard 3 at random
+25351 3 3   # 4-mana 2/2; tap: LD or 2 to face
+25352 4 4 -p:graveyard   # ping with flashback; self-sufficient
+25353 5 5   # 3-mana lockdown Aura; proliferate bonus
+25354 2 5 -p:sacrifice r:tribe-scarecrow r:artifacts   # 1/2; sacs Scarecrows; reanimates artifact creatures; keep P:graveyard
+25355 2 4   # 2-mana 1/2; land card per artifact; keep P:artifacts
+25356 1 1   # 2-mana 1/1 swampwalk
+25357 4 4 -p:graveyard   # 5-mana 4/3 with unearth; self-recursion
+25358 6 6   # 4-mana -4/-4 sweeper
+25359 2 5 r:energy r:sacrifice   # 4-mana engine; slow alone; free spells with energy and dying permanents
+25360 4 5 r:ramp   # 8-mana 6/6 trample token maker
+25361 4 5 r:card-draw   # */* = hand size; draws when damaged
+25362 2 2   # slow artifact/enchantment removal
+25363 4 5 -p:artifacts   # 3-mana 3/2 trample, crew 1; animates on noncreature spells; keep P:spells
+25364 2 3 -p:sacrifice r:artifacts   # 3-mana 2/2; eats artifacts for first strike
+25365 3 4 r:big-creatures   # equip 3; free spell scaled by combat damage
+25366 5 5   # 3-mana 2/2 deathtouch with cycling
+25367 6 7 r:sacrifice   # 4-mana 3/3 flier; team counters per death
+25368 5 5   # 2-mana card selection plus impulse
+25369 3 3   # 4-mana 3/3; minor evasion
+25370 2 4 r:tribe-wizard r:etb   # 2-mana 2/1; doubles Wizard ETB triggers
+25371 7 8 r:artifacts   # 4/4 + two thopters; sacs artifacts for removal/burn
+25372 6 6   # 4-mana 3/4 lifelink with monstrosity sink
+25373 4 4 -tutor   # 5-mana draw three or islandcycling 1
+25374 3 3 -p:sacrifice   # 5-mana 2/5; forces small creatures to attack into it
+25375 3 4 r:counters   # support 2; protects countered creatures
+25376 6 7 r:creatures   # P/T = lands + creatures; creatures tap for mana
+25377 4 5 r:tribe-assassin   # 4-mana reanimate; cheaper with Assassins; keep P:graveyard
+25378 4 4   # 4-mana 5/3
+25379 3 4 r:artifacts   # 3-mana 2/2 that tutors a cheap artifact
+25380 1 1   # opponent mill
+25381 3 4 r:morph   # manifests dread; draws with colorless attackers
+25382 1 2 r:counters   # storm proliferate
+25383 5 5   # MDFC: draw-filtering instant or tapped land
+25384 4 5 r:spells   # 2-mana 2/2 flier; pings on opponent-turn spells
+25385 4 6 r:tribe-cleric|rogue|warrior|wizard   # 3-mana 3/3; casts party types from library top
+25386 4 4   # cycling land
+25387 3 3   # 2-mana 3/2 defender; attacks on landfall; keep P:landfall
+25388 4 5 r:tribe-hero r:card-draw   # 3-mana 2/2 flier with power-up; pings with a Hero
+25389 6 6   # free kill nonblack; pay 2B next turn
+25390 4 4   # instant two 1/1 fliers
+25391 2 2   # expensive tap/untap engine
+25392 6 7 r:poison   # 4-mana 2/5 flier vigilance toxic; steals cards when corrupted
+25393 1 1   # 3-mana 1/3 with weak prevention
+25394 5 6   # 6-mana 3/3; grows on any death, pings; keep P:sacrifice
+25395 1 1   # drain 2; buyback too expensive
+25396 3 6 r:ramp   # 10-mana Eldrazi; steal-and-attack on cast
+25397 3 3 -p:artifacts   # slow charge-counter burn; red spells speed it
+25398 2 2   # shrinking */* by Islands
+25399 5 5   # flexible X body; draws at X=5
+25400 6 6   # 4-mana instant exile creature
+25401 4 6 -p:graveyard r:lessons   # 3-mana 3/6 mana fixer; attacks/blocks only with three Lessons in yard
+25402 4 5 r:etb   # 5-mana 4/4 lifelink; champion re-buys an ETB creature
+25403 5 5 -p:sacrifice   # threaten + fling with entwine; self-sufficient
+25404 3 4 -p:artifacts r:ramp   # 3-mana 2/1; thopters on 4+ mana spells
+25405 4 4   # 2-mana 1/1 deathtouch that makes a Servo
+25406 4 4   # impulse two; Treasure with teamwork
+25407 4 5 r:tokens   # 2-mana 2/2; makes Spawn; tokens evolve
+25408 1 1   # artifact or land destruction, sorcery
+25409 1 1   # 1-mana 1/3 defender
+25410 3 4 r:tokens   # 4-mana 2/4 exploit dig; keep P:sacrifice
+25411 2 2   # 4-mana 3/3
+25412 4 4 -p:graveyard   # one-color fog with free flashback
+25413 5 5   # 5-mana 2/5 indestructible; draws creatures on attack
+25414 4 6   # rats per creature card in yard, flashback; keep P:graveyard
+25415 3 3   # 5-mana 3/4; lifegain and tapper while attacking
+25416 3 4 r:equipment   # 4-mana 2/2 cantrip; free equips
+25417 4 4   # 3-mana 3/1 flier haste
+25418 2 2   # 1-mana 1/1; kills a small blocker
+25419 4 4   # 2-mana 1/1 cantrip
+25420 7 8 r:creatures   # 5-mana flash +2/+2 anthem
+25421 3 3 ?:land-type   # +X/+X per Forest, makes Forest Dryads; ?land-type = lands of a basic type you control (Forest/Plains count); ps would be 6
+25422 5 6   # 6-mana 4/4 flier; descend bounce; keep P:graveyard
+25423 4 5 -p:graveyard r:enchantments   # 5-mana 4/4 flier; recursion costs two enchantments
+25424 5 5 -p:sacrifice   # 4-mana 3/3; exiles opponent's dead creatures to draw or reanimate
+25425 4 4   # 5-mana 4/4; slow Saprolings
+25426 3 4   # 5-mana 5/3; delirium menace; keep P:graveyard
+25427 2 4 r:legendary   # draw engine; cheap with legendary creatures
+25428 3 3   # BBB 6-mana 5/5 pro-white
+25429 1 1   # 4-mana 0/5 defender
+25430 6 6 -tutor   # bite with counter or basic landcycling
+25431 6 6   # 4-mana Arrest plus drain
+25432 1 1   # 1-mana 1/1; first strike only for green
+25433 2 2   # 2-mana 3/3 flier that needs upkeep
+25434 4 5 r:lifegain   # +2 counters trick; indestructible with infusion
+25435 5 5   # 2-mana 2/2 with pump and token sinks
+25436 5 5   # 2-mana kill flier/artifact/enchantment
+25437 1 2   # affinity +1/+0 tapper; keep P:artifacts
+25438 4 5   # 4-mana 3/3 menace; sacs for +2/+2; keep P:sacrifice

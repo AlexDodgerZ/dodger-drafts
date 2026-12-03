@@ -1,0 +1,15 @@
+28239 3 5 # copies artifact creature/Equipment spells
+28240 5 5 # menace + repeat connive
+28241 3 5 r:artifacts # draw 3, discard an artifact
+28242 4 4 -p:sacrifice # grows from bigger creatures entering
+28243 3 3 -p:graveyard # retrace is self-sufficient
+28244 6 6 -card-advantage # 2-mana Pacifism
+28245 1 1
+28246 5 5 -e:lifegain
+28247 8 8 # 5/5 flying menace, rad mill makes Zombies
+28248 3 5 r:tribe-cat|dog|hero r:lifegain
+28249 2 2
+28250 6 7 r:ramp # reanimates from opponent's yard
+28251 3 3 -card-advantage # tapped land with cycling
+28252 7 7 # 3-drop haste with impulse draw, grows
+28253 3 4 # devour wants tokens

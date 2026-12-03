@@ -1,0 +1,100 @@
+23643 3 3 -evasion # shroud/flanking 2/2 for 3
+23644 5 5 # 6-mana wrath
+23645 6 6 # ETB -2/-2 plus equipment
+23646 3 3
+23647 4 5 # spree reanimation of two cheap creatures; entomb mode
+23648 6 7 r:tribe-minotaur # 4/4 + 2/3 token; more Minotaurs = more tokens
+23649 4 4
+23650 3 4 # cost reducer for noncreature spells
+23651 7 7 # menace body, ETB and dies -X/-X removal
+23652 3 3
+23653 5 5 # dies: reanimate a 2-drop
+23654 7 7
+23655 3 6 r:tribe-goblin # goblin cost reduction and haste
+23656 5 5
+23657 5 5
+23658 8 8 -p:spells # 6/6 flier with card draw; spell lock hits opponent
+23659 3 3
+23660 4 4 # goad in 1v1 forces their creature into you; 4/4 for 4
+23661 1 1 x # destroy target Wall: sideboard hoser
+23662 4 4 -p:graveyard # escape is self-sufficient; kills X/1s repeatedly
+23663 3 4 -p:sacrifice r:big-creatures # damage equals sacrificed creature's power
+23664 1 1 -tutor -recursion -card-advantage +fixing # named card blank in singleton; basic land to hand only
+23665 6 6
+23666 5 5
+23667 4 4 # copying targeted activated abilities: no tag
+23668 3 3 # vanilla 6/6 for 6
+23669 2 2 ?:exile # ?exile = cards put into exile; would be ps 3
+23670 6 6 # +5/+5 exile on damage, slow at 8 mana total
+23671 1 1 -tutor -recursion -card-advantage +fixing # named cards blank in singleton
+23672 6 6
+23673 3 3
+23674 3 4 -p:graveyard r:enchantments # recurs enchantment cards
+23675 5 5 r:sacrifice # grows when creatures die
+23676 4 4
+23677 4 6 r:tribe-wizard # spells pump Wizards
+23678 4 4 +card-advantage # net +1 card for U
+23679 7 7 r:creatures # convoke X lifelink tokens at instant speed
+23680 4 4 -p:sacrifice # cheap equipment with late-game saga
+23681 5 6 # any-color mana dork, untaps with lifegain
+23682 3 3 -card-advantage # symmetric loot land
+23683 4 4 -removal -tutor # 5/4 haste; LD gives them a basic back
+23684 5 5 # 2-mana sweeper for small creatures
+23685 2 2
+23686 2 2
+23687 3 3
+23688 8 9 r:ramp # 7-mana 8/8 flier trample + 5 divided
+23689 2 2 -evasion
+23690 2 2 # mana only for abilities
+23691 1 1 x # artifact-damage hoser
+23692 3 3
+23693 5 5 # mana dork that cashes in for a card
+23694 4 4 # 1/4 flier, impulse draw when it untaps
+23695 7 7
+23696 3 3 # cheap bite, only vs red or white permanents
+23697 6 6 # 3-mana edict on a 2/2
+23698 1 1 -card-advantage # delayed cantrip with a near-blank effect
+23699 3 3
+23700 4 5 r:etb # rebuys an ETB permanent
+23701 3 3
+23702 3 4 # eerie drain
+23703 4 4
+23704 3 4 r:tokens # pumps when creatures enter
+23705 3 3 -counterspell
+23706 4 4
+23707 4 5 # spells draw cards
+23708 3 4 r:tribe-detective # 1/1 lifelink flier, Detective pump
+23709 3 3 -p:sacrifice # sacrifices own lands
+23710 6 6 # huge token but UUU GGG
+23711 4 4
+23712 2 2
+23713 4 5
+23714 4 4 -tutor # basic land search is fixing
+23715 6 6 -p:artifacts # flier or living-metal vehicle that adapts
+23716 5 6 r:creatures # mass tap finisher for wide boards
+23717 5 6 r:etb # blinks an attacker each combat
+23718 4 4
+23719 7 7
+23720 2 2 -card-advantage # symmetric
+23721 3 3 -sweeper
+23722 3 4 # draws when your enchantments die (Auras, Sagas)
+23723 5 5
+23724 4 4 -e:graveyard # opponent discards
+23725 4 5 r:sacrifice # level 2 card selection; level 1 drains when creatures die
+23726 4 5 r:heroic
+23727 3 5 r:ramp # warp hit for 9, recast later at 9
+23728 5 5
+23729 4 4
+23730 5 5
+23731 2 5 -p:sacrifice r:artifacts # sacrifices artifacts for shock
+23732 1 3 -p:graveyard r:tribe-doctor # Doctor matters; alt-win irrelevant
+23733 1 1
+23734 4 5 r:poison # toxic 3/3; treasure sacs give poison
+23735 4 4 +removal # prevents enchanted creature's damage
+23736 3 3 -e:graveyard # opponent discards
+23737 3 5 # ETB damage = instants/sorceries in graveyard
+23738 4 5 # sacrifice fodder grows it
+23739 3 4 r:ramp
+23740 7 7 # roughly 10/10 for 5 early
+23741 4 5
+23742 4 4 -p:artifacts # counts opponent's artifacts

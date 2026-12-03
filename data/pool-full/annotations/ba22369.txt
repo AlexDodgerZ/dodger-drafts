@@ -1,0 +1,72 @@
+22369 8 8 -p:sacrifice   # 7/5 haste trampler, ch.I kills two small creatures; sacrifices itself
+22370 6 6   # 2-mana Pacifism for ground creatures
+22371 3 3   # 4-mana 2/2 flier with freeze
+22372 1 4   # makes nothing without enchantments
+22373 3 3 -e:graveyard   # opponent discards
+22374 3 3
+22375 5 5 -p:graveyard   # evasive 2-drop, megamorph regrowth of any card
+22376 3 3
+22377 6 6   # 4-mana 6 damage, exile
+22378 2 4 -counterspell !low   # counters your own spells; token engine with cheap spells
+22379 4 4   # 2/2 with mana sink
+22380 5 5   # 4/5 ward 3, late card draw
+22381 1 1 -p:spells   # cumulative upkeep, opponent's spells
+22382 6 7 r:equipment   # token every turn
+22383 1 1 -burn   # 3-mana 1/1; opponent's second instant each turn
+22384 3 4   # 2/4, counters when creatures die
+22385 3 3 -tutor -card-advantage -recursion   # named-card search; body only
+22386 4 5 r:artifacts   # discard-or-sac draw two
+22387 4 4
+22388 3 4 r:sacrifice   # 6/6 trample with revolt
+22389 4 4
+22390 4 4 -p:graveyard   # self-sufficient
+22391 2 2
+22392 2 2
+22393 3 4 r:legendary
+22394 4 4
+22395 1 1 -combat-trick
+22396 4 5 -p:graveyard   # prowess flier
+22397 4 4
+22398 3 3 -tutor
+22399 4 4
+22400 4 6 r:sacrifice   # flips into reanimating land when creature dies
+22401 3 3
+22402 5 5
+22403 2 2
+22404 1 4 r:counters !low   # needs countered creatures dying
+22405 4 5 r:counters   # grows each draw; counters creatures fly
+22406 3 3
+22407 4 4   # 6/6 trample that dies to targeting
+22408 6 8 r:ramp   # 8 mana one-sided wrath on a 6/6 flier
+22409 3 3   # steals only opponent's legends
+22410 2 3 r:burn
+22411 2 2
+22412 4 4   # 1v1: 6-mana 5/5 flier for you
+22413 4 5 -p:graveyard r:ramp   # 7-mana free spell each turn
+22414 2 3 r:tribe-beast|goblin|soldier|wizard|zombie
+22415 2 2
+22416 5 6 -p:sacrifice r:energy   # two stuns then free spell scaling with energy
+22417 1 5 -e:tokens r:tokens r:counters   # does nothing alone
+22418 5 5   # unblockable free-spell engine
+22419 4 4
+22420 4 4
+22421 3 3
+22422 3 4
+22423 4 4   # 1v1 the +10/+10 never matters
+22424 6 6
+22425 3 3
+22426 4 4
+22427 5 5
+22428 4 5 r:ramp   # mana-creature lord
+22429 2 4 r:sacrifice
+22430 5 6 r:ramp   # 4-damage sweeper; fused 9 mana one-sided
+22431 2 2 -p:snow
+22432 1 1
+22433 5 5   # symmetric goaded birds in 1v1
+22434 5 5 +removal   # steal a 2-drop
+22435 3 3 -removal -p:graveyard
+22436 6 6 -p:artifacts   # opponent's artifacts
+22437 8 8
+22438 3 3
+22439 2 3 r:tribe-rebel
+22440 1 1

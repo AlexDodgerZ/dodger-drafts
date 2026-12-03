@@ -5,7 +5,7 @@ export const DEFAULT_CONFIG = {
   picks: 12,
   options: 3,
   perBundle: 3,
-  rarityWeight: { common: 1, uncommon: 0.75, rare: 0.4, mythic: 0.18 },
+  rarityWeight: { common: 1, uncommon: 0.75, rare: 0.3, mythic: 0.13 },
   landWeight: 0.3,          // lands sample rarely unless the pool needs fixing
   // Colorless cards fit every color pair and gold cards fit only one, so even out exposure.
   colorBreadthWeight: { 0: 0.3, 1: 1, 2: 1.6, 3: 1.6 },
@@ -85,6 +85,12 @@ export function prepareCards(raw) {
     if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
     if (/oil counter/i.test(text)) is.add("oil");
     if (has("Connive") || /\bconnives?\b/i.test(text)) is.add("connive");
+    if (/Planeswalker/.test(ty)) is.add("planeswalkers");
+    if (!c.creature && !c.land && c.cmc <= 2 && /Instant|Sorcery/.test(ty)) is.add("second-spell");
+    if ((c.produced || []).includes("C") || /Eldrazi (Spawn|Scion)/.test(text)) is.add("colorless-mana");
+    if (c.creature && c.pt && +c.pt[1] > +c.pt[0]) is.add("high-toughness");
+    if (c.creature && kw.has("Flying")) is.add("fliers");
+    if (/\bmills?\b/i.test(text)) is.add("mill");
     const needs = c.needs || [];
     const fixAny = /any color|any one color|basic land/i.test(text);
     return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs, fixAny };

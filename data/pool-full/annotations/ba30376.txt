@@ -1,0 +1,100 @@
+30376 5 6 r:creatures   # dig 8, teamwork puts several creatures in
+30377 4 4 -tutor   # 4/4 + Forest
+30378 5 6 r:ramp   # 6-mana 8/8
+30379 5 5   # 3/3 flier + loot-two copy
+30380 5 5   # firebreathing flier
+30381 3 4 r:ramp   # vanilla 7/6 for 6
+30382 3 3 -p:sacrifice   # 3/1 for 2, Food lure
+30383 3 3 +fixing   # mana from defenders
+30384 1 1   # graveyard hate
+30385 6 7   # prowess flier that freezes on spells
+30386 4 4   # 1/3 + hasty land creature
+30387 2 2 -ramp   # creature-tap fixer
+30388 7 7   # instant destroy with convoke
+30389 6 6   # UR lord + creature cheat
+30390 1 1   # near-blank symmetric enchantment
+30391 3 4 -p:counters r:etb   # flicker trick
+30392 4 5 r:big-creatures   # ferocious team counters
+30393 2 2   # -3/-0 + scry
+30394 4 7 r:artifacts   # energy from artifacts -> 5/5 hasty copies
+30395 6 6   # 2-mana instant kill MV<=3
+30396 4 4   # 4/4 flier + life
+30397 2 4   # sac-draw engine
+30398 7 7 -p:graveyard   # flier that returns two small creatures
+30399 2 4 -p:enchantments r:spells   # second-spell pinger
+30400 2 2   # discard + exile copies
+30401 4 4 -p:graveyard   # self-fuelling raise dead
+30402 2 3 r:spells   # symmetric spell storage
+30403 2 5 r:tribe-any   # copy spells of chosen type
+30404 4 5 -p:graveyard r:tribe-elf   # menace 3/3, elf drain
+30405 2 2   # slow 1/1
+30406 4 5 r:tokens   # small-creature card draw
+30407 5 5   # bounce + draw
+30408 6 7 r:artifacts   # 5/5 trample, counters on colorless creatures
+30409 2 2   # narrow discard
+30410 1 1 -p:enchantments   # symmetric ping
+30411 3 3   # 1/1 flier loot
+30412 3 5 -p:artifacts -p:enchantments r:tribe-cat   # cat lord
+30413 7 7   # 4/4 flier first strike, bestow
+30414 3 3 -removal   # 4/3 with conditional land destruction
+30415 6 6   # crew 2, edict or steal on attack
+30416 2 3 r:tribe-myr   # slow token maker
+30417 3 4 r:tribe-faerie   # soft counter
+30418 3 5 -p:graveyard r:devotion-W   # tap three white creatures: exile
+30419 4 4   # 2/2 token on an enchantment
+30420 5 5   # 2/1 flier, team indestructible
+30421 2 4 r:etb   # copy ETB creatures
+30422 3 4 -p:graveyard r:discard   # clone of your creature, mayhem
+30423 5 6 -combat-trick r:tribe-wizard   # flash spell copy, wizard lord
+30424 5 5   # flash 3/2 that protects team
+30425 3 3   # 4/3 kicker haste
+30426 2 5   # */* from creature cards in gy
+30427 3 5 r:tribe-ninja   # 2/4 ninja trigger doubler
+30428 1 1   # first strike aura
+30429 3 3   # counters from opponent's graveyard
+30430 1 1   # tuck your own permanent
+30431 2 2 -removal   # 2/2, Dinosaur-only kill
+30432 4 4   # mind rot or -1/-1 sweep
+30433 2 2   # symmetric artifact/enchantment bounce
+30434 1 1   # graveyard hate
+30435 5 6 r:creatures   # two creatures from top eight
+30436 1 1   # graveyard hate 1/1
+30437 3 4 +fixing r:spells   # flurry 2/2 with fixing
+30438 2 2   # symmetric sacrifice tax
+30439 3 3   # 2/1 flying first strike for 4
+30440 4 6 -p:sacrifice   # 4/4 ward; sac artifacts to copy spells
+30441 3 3   # land aura ramp
+30442 2 2   # slow ramp/fixing
+30443 4 5 r:etb   # copies a creature on untap
+30444 1 3 r:ramp !low   # needs mana creatures
+30445 6 6   # 4/3 for 3 that digs creatures
+30446 2 3 r:tribe-spirit   # Spirit/Arcane tapper
+30447 3 4 r:multicolor   # +1/+1 and unblockable with Islands
+30448 3 3 -tutor   # 1/2 + basic land
+30449 3 3   # tapped land with two any-color uses
+30450 3 3   # self-mill insect maker
+30451 4 4   # 2/1 symmetric edict
+30452 2 2 +fixing   # 3-mana rock
+30453 3 3   # steal-on-death aura
+30454 4 4   # tapped Swamp with discover 4
+30455 2 2   # cycling graveyard hate
+30456 3 3   # tap/untap a permanent each attack
+30457 4 5   # landfall -1/-1
+30458 2 2   # 2/3 lifegain for 4
+30459 3 3   # hand refresh; flips to land-discard burn
+30460 3 3   # 1/3 flier + enchantment removal
+30461 6 6   # 4/4 ETB fight
+30462 4 5   # 1/4 flier, spells pump and draw
+30463 6 7 r:ramp   # 7-mana haste trampler, team counters
+30464 3 4 r:tribe-merfolk   # hexproof 2/2 with counter
+30465 1 1 -removal   # land destruction
+30466 4 5 r:artifacts   # cheap instant bounce
+30467 3 3   # 4/4 for 5
+30468 5 5   # flexible edict
+30469 1 1   # small pump aura
+30470 1 1   # surveil artifact
+30471 2 2   # small trick
+30472 3 3   # repeatable explore 1/1
+30473 1 1   # 1/2 vanilla
+30474 6 6 -ramp -p:snow   # 4 damage for 3
+30475 3 3   # aura that draws two

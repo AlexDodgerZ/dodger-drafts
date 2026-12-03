@@ -1,0 +1,100 @@
+21969 3 3   # slow mass bounce
+21970 4 4   # 1-mana deathtouch/lifelink trick with token
+21971 5 6 -p:artifacts r:creatures   # makes artifacts, does not need them; wants many attackers
+21972 5 6   # double strike prowess
+21973 5 5 r:legendary   # 4-mana 3/3 flash flier
+21974 3 5   # lands in graveyard; retrace eats flood
+21975 6 7 r:devotion-R   # +2 on each red source
+21976 3 4 r:tribe-dragon
+21977 4 4
+21978 4 5 r:legendary   # storied wants artifacts/legends
+21979 1 1
+21980 2 7 r:tribe-elf   # behold an Elf to cast
+21981 3 3
+21982 6 6
+21983 7 8 r:ramp
+21984 2 2 -p:spells   # opponent's spells
+21985 2 2   # fog
+21986 3 3 -p:sacrifice   # opponent creatures dying
+21987 2 2 -p:graveyard
+21988 5 5   # 2-mana mana creature
+21989 6 7   # artifact count pump
+21990 3 5   # delirium
+21991 4 4
+21992 3 3 !low   # 1v1: opponent can hand it back and draw too
+21993 4 4
+21994 2 2
+21995 6 6
+21996 3 4 -p:graveyard r:artifacts
+21997 2 2
+21998 3 3
+21999 6 7 r:etb   # shrinks counters as creatures enter
+22000 5 6 r:creatures
+22001 2 5 -p:artifacts   # needs instants/sorceries
+22002 2 2   # only red/green targets, cumulative upkeep
+22003 6 6
+22004 2 3
+22005 3 3
+22006 3 4 r:etb   # adventure flicker
+22007 6 6
+22008 5 5 -e:lifegain
+22009 6 6
+22010 6 6
+22011 7 7
+22012 5 6 r:ramp
+22013 3 5 r:spells
+22014 4 4
+22015 4 4 -removal   # land destruction only
+22016 2 2
+22017 4 4
+22018 3 4 r:multicolor
+22019 4 4 -removal -p:sacrifice
+22020 5 6 r:counters
+22021 1 4   # needs snow lands
+22022 3 4 r:big-creatures   # formidable
+22023 6 6
+22024 4 4 -burn
+22025 4 5   # flashback counts creature cards
+22026 4 4
+22027 4 4
+22028 5 6 -p:sacrifice r:legendary
+22029 5 5
+22030 3 3
+22031 1 1 x   # green hoser
+22032 2 4 r:tribe-goblin
+22033 2 3 r:sacrifice   # loop engine; hurts draws otherwise
+22034 3 3
+22035 3 3
+22036 2 2
+22037 5 5
+22038 4 4
+22039 3 3
+22040 1 1
+22041 2 2
+22042 5 6 -p:artifacts r:tribe-frog
+22043 4 5 r:multicolor   # wants red/white permanents
+22044 6 6
+22045 3 3
+22046 3 4 r:energy
+22047 6 6
+22048 2 3 r:tribe-merfolk
+22049 3 3
+22050 2 3 -p:counters r:multicolor   # sunburst
+22051 4 5
+22052 4 4
+22053 4 5
+22054 2 5 r:sacrifice r:tribe-demon !low   # temporary steal without a Demon
+22055 4 6 r:ramp
+22056 2 2
+22057 6 6
+22058 2 2
+22059 4 5 r:creatures
+22060 3 3 -p:graveyard
+22061 4 5 r:creatures   # waterbend taps creatures/artifacts
+22062 5 6 r:ramp
+22063 5 5
+22064 2 4
+22065 4 4 -p:graveyard
+22066 4 4 -removal -p:sacrifice
+22067 4 4 -removal
+22068 5 5

@@ -1,0 +1,100 @@
+21869 3 5 r:tribe-goblin # Goblin lord-ish: blocked Goblins blow up blockers
+21870 4 4 # instant artifact/enchantment removal plus Junk
+21871 3 3 # symmetric 7-mana sacrifice sweep
+21872 5 5 # 5/5 reach trample haste
+21873 2 2 -p:enchantments # symmetric combat damage enchantment
+21874 3 3 # 4/5 vanilla
+21875 3 3 # in 1v1 nearly always a symmetric wheel
+21876 2 5 r:sacrifice # Threaten plus scry
+21877 2 4 # noncreature spells make hasty Goblins
+21878 3 4 r:tribe-vampire # 2/2 discard-pump for Vampires
+21879 4 5 # 1/2 that leaves a 3/2; delirium 4/2
+21880 6 7 r:lifegain # 3/2 lifelink with -X/-X ETB plus Food adventure
+21881 4 5 # 4/3 flier with improvise
+21882 8 8 -p:sacrifice # 4 damage removal plus four impulse draws
+21883 4 4 # flash 2/4 that blocks every attacker
+21884 8 8 # 2-mana kill creature or walker
+21885 5 5 -p:graveyard -p:sacrifice # surveil/lifegain, flashback into a 4/4 saga creature
+21886 2 4 -ramp r:sacrifice # revolt free permanents
+21887 2 3 r:tribe-faerie|elf # 1/1 flier lifelink granter
+21888 3 3 # 3/2 that enters tapped
+21889 3 3 # 2/3 flier with bolster
+21890 4 4 # 4/4 reach vigilance
+21891 5 6 r:card-draw # 2/3 flier plus Clue; second draw makes Spirits
+21892 5 5 -removal # 6/3 intimidate; Angel-only kill
+21893 3 3 # cheap auto-attaching +1/+1
+21894 2 2 # flash +1/+1 aura
+21895 3 6 r:ramp # 9-mana 5/5 that draws two each upkeep
+21896 5 6 # 3/4 that grows with life gain
+21897 2 3 r:sacrifice # temporary 4/4 haste token
+21898 5 5 # draw plus a 3/3 incubator
+21899 5 5 # counter plus fight; flips to a 4/4
+21900 2 2 # 1/3 firebreather; myriad blank in 1v1
+21901 4 5 # 4/5 that sacs artifacts to draw
+21902 1 3 r:tribe-cleric # sized by Clerics
+21903 1 1 # 4-mana 1/1 prevention
+21904 5 5 # 5/5 with an opponent-chooses fight sink
+21905 3 3 # cheap artifact/enchantment answer or graveyard hate
+21906 3 3 # 4/4 with can't-block sink
+21907 4 4 # 1/3 plus Clue
+21908 7 7 -p:graveyard # 5/6 reach that ramps and self-mills
+21909 3 3 # 2/1 that tutors a keyword creature to top
+21910 2 4 r:equipment # 3/3 flier when equipped
+21911 1 2 # sac outlet for life
+21912 1 1 # 2/1 defender wall
+21913 2 2 # colorless land with surveil sink
+21914 5 6 r:big-creatures # 6/5; big creatures can't be double-blocked
+21915 6 6 # Aura answer to any nonland permanent
+21916 4 4 # 4-mana draw two of four
+21917 5 5 # 5-mana walker: pump or ping-and-no-block
+21918 4 4 # two 2/2 vigilance bodies for 4
+21919 2 2 # flash +1/+2 aura
+21920 6 6 # 6-mana instant multi-mode answer and cards
+21921 3 3 # fabricate 1 three-drop
+21922 3 4 # 2/3 fear regenerator; transmute for a 4-drop
+21923 3 3 # slow symmetric-ish card engine
+21924 4 4 # 4/2 plus an impulse card
+21925 3 4 # 2/2 flier growing with life changes
+21926 3 5 # 1-mana kill for a sacrificed creature
+21927 5 6 r:tribe-cleric|rogue|warrior|wizard # 3/1 flier digging party creatures
+21928 3 4 r:sacrifice # morbid counter trick
+21929 6 6 -p:graveyard # 2/5 deathtouch self-mill with delirium recursion
+21930 3 5 # delve draw three
+21931 6 6 # 3-mana 5/4 with evasion
+21932 1 1 -removal # land destruction
+21933 4 4 # 1-mana scry 2, later draw two
+21934 4 4 # 3/3 that moves counters and animates lands
+21935 1 1 # punishes nonbasic lands; near blank in Limited
+21936 3 3 # temporary 4/4 haste lure
+21937 4 4 -p:counters # scalable multikicker body
+21938 1 1 # skip opponent's combat once
+21939 2 4 r:tribe-soldier # Soldiers tap to shoot attackers/blockers
+21940 1 1 x # blue hoser aura
+21941 5 5 # 4/5 cost reducer
+21942 4 4 # 3/2 flying haste
+21943 5 6 r:creatures # 4/4 for 3 that grows with green creatures
+21944 3 3 # soft counter for creatures/walkers
+21945 2 2 -tutor # 1/1 conditional land search
+21946 5 6 r:ramp # 7-mana 5/5 reach plus bolster 5
+21947 6 7 # double strike 3/3, extra land drop, landfall counters
+21948 4 4 # colorless manland 2/2
+21949 4 4 # menace equipment that makes Treasure
+21950 5 7 r:equipment # 4/4 reach; Equipment makes Rebels and auto-attaches
+21951 1 1 # 1/1 that becomes a wall
+21952 4 4 # 2/2 free discard outlet
+21953 4 5 # reanimate two cheap creatures; sneak discount
+21954 4 5 -p:sacrifice r:tribe-goblin # 2/1 that turns one Goblin into two
+21955 4 4 # 2/2 extort
+21956 3 5 r:multicolor # 3/3 pumped by gold spells
+21957 4 5 -p:counters r:multicolor # converge vigilance trampler
+21958 5 5 # cheap mill/Clue or free spell from their graveyard
+21959 8 8 # 5/5 flier every end step
+21960 1 1 -burn -removal # fog; commander-damage clause blank
+21961 1 3 # one turn of escape from graveyard
+21962 1 1 x # can't attack the stolen player in 1v1: blank
+21963 2 2 # 1/3 vanilla
+21964 2 2 # edict only against green/white
+21965 2 2 # 2/2 for 3 with a minor pump
+21966 2 2 # 2/3 banding
+21967 7 7 # wrath; you get Borg tokens for everything destroyed
+21968 5 6 r:ramp # 7-mana 8/8 with a small stun ETB

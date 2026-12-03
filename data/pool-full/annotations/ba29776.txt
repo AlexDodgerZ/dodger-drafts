@@ -1,0 +1,100 @@
+29776 7 7   # 2-mana instant kill MV 3 or less
+29777 5 6 -p:graveyard r:creatures   # 3-color 3/3; counters fuel permanent recursion
+29778 6 7 r:graveyard   # instant 5 damage exile, cheaper when cards leave yard
+29779 8 9 r:ramp   # 7-mana flier, monarch, Dragon each upkeep
+29780 3 4 r:graveyard   # counters per creature card in all yards
+29781 5 5   # 3/3 menace grows on attack
+29782 2 3 -p:sacrifice r:tribe-wall   # 0/4 wall, cashes itself in
+29783 9 9   # flash lifelink exile, free evoke
+29784 3 3   # 4-mana 3/5 vigilance vanilla
+29785 5 6 r:morph   # 4/4 vigilance, mana for face-down
+29786 5 5   # 3-mana 3/3 token, sometimes repeats
+29787 3 3   # tapped Forest that cycles
+29788 4 5 r:tokens   # 4/5; symmetric end-step burn, sac outlet
+29789 3 3   # 2-mana dig for a permanent
+29790 4 4   # +6 counters aura, decays
+29791 1 1   # narrow untap
+29792 3 4 r:ramp   # 7-mana draw four
+29793 4 4   # 6-mana 4/5, kills a flier
+29794 4 4   # 3/3 plus Royal Role adventure
+29795 6 6   # 5-mana 4/4 flier, forces attacks
+29796 1 1   # draws only when they target your creatures
+29797 6 7 r:lifegain   # 4/6 vigilance lifelink
+29798 5 5 -p:vehicles   # 2/2 draws per attack; saddle uses creatures
+29799 4 4   # cascade plus 4 life
+29800 7 7   # O-ring any nonland plus recruit
+29801 4 4 -tutor   # 5-mana 3/3 flier; Rebel search near-blank
+29802 5 6 r:tokens   # 3/3 that exiles with fodder
+29803 4 4   # 5-mana 3/3 flash flier
+29804 2 4   # creature-death card engine
+29805 4 4   # modal kill flier/artifact/enchantment, cycling
+29806 4 4   # 3/2 leaves a Role on death
+29807 4 4   # 1-mana tapper
+29808 2 4 r:tribe-ally   # 2/2 trample grows with Allies
+29809 8 8   # 6-mana walker: draw each turn, -2 removal
+29810 5 5   # 2-mana instant fight
+29811 1 1 x   # anti-counterspell sideboard card
+29812 4 4   # surveil 2 / manifest dread room
+29813 2 2   # X creatures can't block
+29814 8 8 -p:artifacts   # 4-mana 4/4 flier
+29815 3 4 r:creatures   # 3/2 battalion grower
+29816 4 6 r:tribe-wolf|werewolf   # 2/2 intimidate Wolf lord
+29817 3 3   # 2/3 flash; redirect text weak 1v1
+29818 3 4 -p:graveyard r:tribe-any   # +2/+2 aura that hops to same-type creature
+29819 1 1   # stops enchanted creatures
+29820 6 6 -tutor   # 6 damage + counter, or landcycling
+29821 4 4   # +2/+2 or +4/+4 untap trick
+29822 3 3 -p:graveyard   # +1/+2 twice
+29823 2 2   # bounce Plains for team pump
+29824 3 5 -p:artifacts r:tribe-citizen   # 3/3 flier, affinity for Citizens
+29825 3 6   # 2/2 vigilance draws on counters
+29826 2 2   # 2-mana 1/3 with blocking tax
+29827 2 2   # artifact/enchantment removal, fuse
+29828 2 2   # symmetric creature lock, opponent can break it
+29829 4 4   # 1-mana kill small attacker
+29830 5 7 r:tokens   # 3-color 3/4 flier, Bird per token turn
+29831 3 3   # counters plus unblockable
+29832 3 3   # tapped any-color land with tax
+29833 5 5   # 2/2 grows per creature cast
+29834 4 5 r:equipment   # 2/3 menace, cheaper equipment
+29835 4 4   # 1-mana +3/+3
+29836 3 3 -tutor -fixing   # 2-mana 1/2 flier, gain 2, land to top
+29837 2 3 -p:graveyard r:big-creatures   # haste firebreathing aura; returns on big creatures
+29838 7 8 r:ramp   # 7-mana 8/8 trample haste; cycling for Treasures
+29839 3 3   # 1/1 plus counter
+29840 5 6 -p:sacrifice ?:fliers   # 3/1 flier, recursion when fliers die
+29841 2 2   # draw three, discard three
+29842 4 4   # 1/4 flier with disguise
+29843 6 6   # lockdown aura
+29844 5 5 -tutor   # scry walker making fractals
+29845 1 1   # can't attack without their Island
+29846 3 3   # 2/1, sometimes deathtouch
+29847 3 3   # 2 to face plus pick discard
+29848 8 8 -tutor   # 5-mana 6/6 reach trample, two Forests
+29849 1 1 -p:sacrifice   # 1/2 that sacrifices lands
+29850 1 3   # draws when enchantments die
+29851 5 6 r:etb   # 2/1 flash flier, rebuys an ETB
+29852 4 4   # mana rock that becomes a hasty Golem
+29853 4 6 r:card-draw   # grows per draw, makes Insects
+29854 6 6   # flexible ping sweep / burn / artifact kill
+29855 4 4   # 6 mana for 4/4 flier + 1/1
+29856 5 5   # kill tapped creature, awaken
+29857 2 4 r:tokens   # +3/+3 with upkeep sacrifice
+29858 2 2   # 4/2 lure
+29859 3 5 -p:graveyard r:equipment   # 4/4 returning Equipment
+29860 2 5 r:tribe-any   # recurs a chosen-type creature each turn
+29861 3 3   # pick discard plus surveil
+29862 2 3 -p:sacrifice r:tribe-atog   # 5-color 5/5; sacrifices only Atogs
+29863 3 3   # 2/7 damage sponge
+29864 3 3   # discard two, gain 2
+29865 3 3   # modal 1-mana trick
+29866 5 5 -tutor   # 3/5 flier or landcycling
+29867 2 5 r:counters   # counter booster
+29868 4 4   # 4/5 punishing damage
+29869 3 4 r:reanimation   # 3/4, menace/lifelink when creature cards leave yard
+29870 3 3   # 5/5 defender, dies to targeting
+29871 1 1   # weak trick
+29872 4 6   # 5/5 pinging on sacrifice
+29873 2 2   # 2/2 with upkeep cost
+29874 8 8   # flash double strike haste vigilance
+29875 3 5 r:tribe-zombie   # 2/2 Zombie regrowth

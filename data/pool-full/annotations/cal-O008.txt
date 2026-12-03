@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # 3-mana station ship; 4/5 flier vigilance + impulse draw each station turn; charge counters not +1/+1, high-power crew stations faster
+1 4 7   # 7-mana mass reanimate; keep P:graveyard
+2 4 5 -e:counters   # 5-mana 5/4 attack-sac for card + counter on itself; keep P:sacrifice,artifacts
+3 4 5   # 3-mana 3/2 tap/untap per land drop; keep P:landfall
+4 5 5   # BBB play off top paying life; card engine, life cost
+5 3 5 r:creatures   # 6-mana creature-cheat enchantment; needs a creature-dense deck
+6 6 6 +removal   # 4-mana swap a weak creature for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # 4-mana 3/2 kinship discard
+8 2 2   # opponent stuff enters tapped; minor tempo
+9 5 6 -ramp +removal r:ramp   # 7-mana split-second steal anything
+10 5 5   # 3-mana 3/2 raid card advantage
+11 4 4   # 6-mana instant two-for-one tuck + bounce
+12 3 5 r:sacrifice   # threaten + rummage; sac the stolen creature
+13 4 5   # 3-mana 4 to face + 1 ping; flips to damage-boost 4/4 prowess; keep P:spells
+14 4 4 +removal   # 6-mana instant: turn their bomb into a copy of your weak creature or vice versa

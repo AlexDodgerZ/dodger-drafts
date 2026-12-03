@@ -1,0 +1,83 @@
+25639 5 6   # 4-mana 3/3; counters and flying on noncreature spells, draws on hit; keep P:spells
+25640 3 4   # 3-mana 2/4 ninjutsu; drops artifacts on hit; keep P:artifacts
+25641 1 1   # */* by opponent's nonbasic lands
+25642 4 4   # 6-mana mass bounce + two Faeries
+25643 4 5 r:tokens   # 6-mana instant exile; populate
+25644 4 4   # 3-mana 2/3 menace daybound, 4/3 at night
+25645 3 4 r:tribe-lizard|mouse|otter|raccoon   # colorless/creature-R land; haste for its tribes
+25646 2 2   # tapped colorless land with exalted
+25647 5 5   # exile creature; 3 mana vs tapped
+25648 1 1   # 1-mana 1/1 soulbond pro-Zombies
+25649 3 4   # 4-mana 2/5; pumps on enchantments; keep P:enchantments
+25650 2 2   # 0-mana delayed cantrip
+25651 4 5 r:spells   # 4-mana 1/5; draws per card type cast each turn
+25652 1 1   # untap lands; no Limited use
+25653 5 5   # 5-mana instant 6 damage
+25654 2 3 r:tribe-town   # 2-mana 1/3; lands untapped; Town payoffs
+25655 4 4   # 3-mana 1/2 flier + Clue
+25656 1 1   # land destruction
+25657 3 4 r:creatures   # instant team +1/+1
+25658 4 5 r:ramp   # 6-mana 5/5; sometimes 9/9
+25659 5 6 r:ramp   # 7-mana free spell + Treasures
+25660 5 5   # painland any-color fixer, untapped early
+25661 1 1   # symmetric sac-on-ETB enchantment
+25662 3 4 r:tribe-knight   # 4-mana 3/4; menace for Knights
+25663 6 8 r:tokens   # 4-mana 2/4; sac outlet that draws and shrinks; keep P:sacrifice
+25664 2 2 -removal   # slow 5 to face
+25665 4 4   # 3-mana 2/3, ETB -3/-0; warp for tempo
+25666 5 6 r:tribe-villain   # 4-mana 4/4; copies Villains on attack, draws
+25667 1 1   # discard when permanents bounce; no Limited use
+25668 1 1   # symmetric land destruction
+25669 2 4 r:equipment r:tribe-cat   # 7-mana 3/4; Cat lord while equipped
+25670 6 6   # 6-mana 4/4 flier; pair returns on death
+25671 6 6   # 1-mana Aura: 0/2 with no abilities
+25672 3 3   # artifact/enchantment kill; draws two kicked
+25673 3 4 r:tribe-warrior   # 2-mana 2/2; Warriors have haste
+25674 5 5   # 6-mana 4/4; mass reanimate on death; keep P:graveyard
+25675 3 3 -p:graveyard   # hybrid 3-mana 2/2 with discard/top-deck rider
+25676 5 6 r:spells   # 4-mana 3/4; recasts instants/sorceries from yard; keep P:graveyard
+25677 6 6   # 5-mana exile-sweeper for MV 3 or less
+25678 3 4 r:big-creatures   # drain X = greatest power
+25679 4 5 -p:counters r:sacrifice   # 4-mana 4/3 trample; counters per death this turn
+25680 3 4 r:creatures   # draw per distinct power
+25681 3 4 r:big-creatures   # Aura: hasty tokens = power each turn
+25682 4 5   # 4-mana 4/3 trample; grows on spells; keep P:spells
+25683 6 7   # 5-mana 3/3 flier; grows and burns per spell; keep P:spells
+25684 5 7 r:equipment   # 4-mana 4/4; finds and cheapens Equipment/Vehicles; keep P:vehicles
+25685 2 2   # cantrip mana filter
+25686 7 7   # 3-mana 3/3 flier; discard to grow/haste team
+25687 5 6 r:burn   # 5-mana walker: two shocks; +1 to red damage
+25688 2 2   # 1-mana flying Aura, bounceable
+25689 4 5   # 3-mana 1/1 pinger; threshold -2/-2; keep P:graveyard
+25690 4 5 r:spells   # 3-mana 2/3; draws on hit; evasion/pump from colored spells
+25691 3 3   # 1-mana 1/1 flier germ; costly equip
+25692 3 4 r:etb   # sac + double reanimate next upkeep; keep P:graveyard,sacrifice
+25693 6 7 r:discard   # 4-mana kill anything; madness for 2
+25694 3 6   # 6-mana */* flier by yard size; taps without sac fodder; keep P:graveyard,sacrifice
+25695 2 2   # BB 1/1 flier, regenerates
+25696 3 3   # 2-mana 2/1 flier; dies to targeting
+25697 3 3   # 1-mana leveler; 4/2 flier late
+25698 3 3   # 4-mana 2/5; 4/5 indestructible attacking alone
+25699 4 4   # 4-mana 4/4; symmetric haste and mana doubling
+25700 6 7 r:ramp   # 7-mana edict every upkeep
+25701 3 3   # 4-mana instant +2 counters; keep P:graveyard
+25702 1 1 -p:enchantments   # coin-flip win con with no flips
+25703 4 4   # 1-mana 2/1 with one-shot double rummage
+25704 3 5 r:etb   # 4-mana 1/1; upkeep sac-reanimate engine; keep P:graveyard,sacrifice
+25705 2 2 -e:graveyard   # 1-mana creature discard
+25706 3 3   # 6-mana 3/6 flier or hexproof
+25707 3 4 r:discard   # 6-mana drain 2 per opponent draw; madness 4
+25708 2 4   # BBB 7-mana sum of exiled creatures; keep P:graveyard
+25709 5 5   # UUU play off the top
+25710 4 5   # 5-mana 5/4 trample; descend counters; keep P:graveyard
+25711 5 7 r:creatures   # 4-mana 3/3; experience counters from small creatures
+25712 4 4   # Room: manifest dread with counters; face-up/counter door
+25713 1 2 r:tribe-ally   # 2-mana clone of an Ally only
+25714 7 7   # 6-mana 5/5 flying firebreather
+25715 3 3   # 3-mana 2/1 flier with scry
+25716 1 1   # symmetric mass land bounce
+25717 5 5 -p:counters   # 4-mana 5/5 flier that shrinks on damage
+25718 3 3   # 4-mana 4/5 that shrinks your creature
+25719 4 4   # instant +4/+4 scry 2
+25720 1 1   # regrow enchantments only
+25721 3 3   # 2-mana 2/3 enters tapped

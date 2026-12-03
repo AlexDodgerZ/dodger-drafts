@@ -1,0 +1,100 @@
+25539 1 1   # 1-mana 0/1 lure
+25540 5 5 -tutor   # 6-mana 7/7 reach or forestcycling
+25541 3 3   # 4-mana 3/3; 3 life on death
+25542 4 4   # instant regrow two permanents; keep P:graveyard
+25543 3 4 -removal r:tokens   # tap creatures to ping face
+25544 3 3   # XX colorless body; manifests on death
+25545 5 5 -p:graveyard   # two 2/2s, flashback for two more with counters
+25546 2 3 r:poison   # 5-mana 3/3 infect
+25547 3 4 -p:counters r:ramp   # 7-mana 6/6 graft
+25548 4 6   # 5-mana 4/4 grows per life gained; keep P:lifegain
+25549 5 5 -p:spells   # 4-mana 3/5 draws on attack
+25550 3 3 -p:sacrifice   # 1-mana deathtouch trick
+25551 2 3   # undergrowth black tutor; keep P:graveyard
+25552 2 3 r:heroic   # 4-mana 3/2; draws on Auras
+25553 2 3 r:tribe-sliver   # 4-mana 2/2; Slivers grow when damaged
+25554 2 2 -e:graveyard   # 3-mana 2/2; sac for opponent random discard
+25555 5 5   # mana sink 1/3; extra turns at level 7
+25556 3 3   # 4-mana 2/2 flier; kills only black creatures
+25557 3 3   # instant mass bounce
+25558 4 4 !low   # symmetric Balance; situational in Limited
+25559 5 5 ?:land-type   # 1-mana exile by Plains count; ?land-type = lands of a basic type you control; ps would be 7
+25560 3 3   # discard, draw two, amass 1
+25561 6 6   # flexible one-sided-ish sweeper
+25562 7 7   # regrow two or 6-mana sweeper
+25563 1 1   # Time Walk-lite stall
+25564 5 5   # 5-mana 3/3 flier haste; grants haste
+25565 3 6 r:multicolor   # 4-mana 2/2; GG team pump and UU bounce need other colors
+25566 4 4   # 2-mana 2/1; sac to reanimate; keep P:graveyard
+25567 2 3 r:spells   # 1-damage storm
+25568 3 3 ?:backup   # 2-mana 2/2 vigilance; copies backup triggers; ?backup = cards with backup; ps would be 4
+25569 3 4   # 2-mana 2/2 surveil copier; fodder grows it; keep P:sacrifice
+25570 3 4 r:tribe-giant   # 2-mana 2/1; 3/2 first strike with a Giant
+25571 5 5   # 2-mana card-advantage Class, menace at level 2
+25572 5 5   # 3-mana 3/3; raise dead on hit; keep P:graveyard
+25573 5 5   # morph that shocks when flipped
+25574 3 3   # +2/+2 Aura that returns the creature
+25575 2 5   # dig for two artifacts; affinity; keep P:artifacts
+25576 2 4 r:tribe-merfolk   # 4-mana 3/2; stacks a Merfolk, grows on Merfolk
+25577 6 7   # MDFC walker: 0/2 shrink, draw two, pings; keep P:spells
+25578 3 3   # 7-mana mass bounce, end turn
+25579 3 4 r:kicker   # colorless land; doubles mana for kicked spells
+25580 6 8 -p:graveyard r:lifegain   # 5-mana 4/4 deathtouch; edict + regrow on lifegain turns
+25581 3 5 -p:artifacts r:sacrifice   # 4-mana 2/2 flier; grows when your stuff dies
+25582 4 6 r:lifegain   # 2-mana 2/3 deathtouch; sac outlet; exile at high life; keep P:sacrifice
+25583 1 1   # 1-mana 1/1
+25584 1 1 x -p:snow   # destroys snow lands: hoser
+25585 3 3 -tutor -card-advantage -recursion   # 4-mana 3/3; named-card search is blank
+25586 5 6   # 2-mana 3/2 reach trample; bigger with countered creatures; keep P:counters
+25587 3 5   # 2-mana 2/1; grows on lifegain; keep P:lifegain
+25588 5 5   # bounce + draw; cheap vs tapped creature
+25589 1 1 -p:graveyard   # self-mill / reshuffle wand
+25590 4 5   # 4-mana 4/5; exiles a creature card from yard; keep P:graveyard
+25591 1 1   # prevent 1 damage per yard card
+25592 3 3   # 3-mana 1/4 reach or 0/3 + Servo
+25593 4 4   # cycling land
+25594 3 3   # deathtouch + regenerate trick
+25595 7 7   # 3-mana instant destroy any nonland permanent
+25596 3 3   # 3-mana 1/2 + 1/1 thopter
+25597 3 3   # slow colorless sweeper land
+25598 1 1   # kills only blue/black fliers
+25599 5 5 -tutor   # 7-mana 6/5 or cycling + basic land
+25600 4 4   # 2-mana 2/2 flier with lifelink option
+25601 5 5   # bounce small creature then 6-mana 6/5
+25602 5 6 -p:sacrifice r:tokens   # 2-mana 3 to combatant; bargain to destroy
+25603 3 3   # 2-mana cantrip artifact, mana or life
+25604 3 3   # tapped mana rock with land filter
+25605 4 5   # 3-mana 3/2 prowess; makes a blocker unable to block; keep P:spells
+25606 2 3 r:multicolor   # 3-mana 0/3 domain firebreather
+25607 4 4   # 2-mana 2/1 flier can't block; edict with colorless mana
+25608 4 5 r:artifacts   # 4-mana 3/2 flier; fetches cheap artifact
+25609 2 2 -tutor   # set up a land, sac to draw
+25610 4 4   # 2-mana fixing rock
+25611 4 4 -tutor   # 3-mana 3/3; ramps on attack
+25612 4 5 r:burn   # 2-mana 1/1 menace, 3/3 with bloodthirst
+25613 5 5   # 2-mana 2/1 deathtouch; squad scales late
+25614 1 1   # symmetric draw
+25615 3 3   # 1-mana 2 damage to a creature (it gets +2/+0)
+25616 1 1   # 5-mana land destruction + 1-damage sweep
+25617 4 4   # 5-mana 3/3 flier vigilance, surveil
+25618 2 5 r:lifegain   # 4/4 Angel on 4-life turns
+25619 4 4   # kickable 1-2 damage instant sweeper
+25620 6 7 -p:artifacts r:scry   # 5-mana 4/4 flier; thopter per scry/surveil turn
+25621 4 4   # 2-mana +2/+2, coven draw
+25622 3 3   # 2-mana 3/2 vigilance, can't attack alone
+25623 4 5 -p:sacrifice r:artifacts   # 3-mana 2/2 reach; kill artifact or eat one to grow
+25624 3 3   # 4-mana 3/2 menace
+25625 4 4   # 4-mana 3/3 first strike + Fly-pump copy
+25626 4 4 -p:spells   # 4-mana 1/3 flier; free spells from exile on attack
+25627 4 4   # 2-mana 2/2 vigilance, surveil on attack
+25628 7 7   # 6-mana 5/5 flier; team indestructible on attack
+25629 3 4 -p:graveyard r:tribe-cave   # 3-mana land ramp; craft with a Cave into 5/5
+25630 4 4   # BB 1/1 regenerating grower
+25631 1 1   # symmetric random fight engine
+25632 6 6 -p:sacrifice   # 3-mana 3/3 vigilance + Clue; Clues become draw X
+25633 5 5   # 2-mana 1/3 lifelink flier; Sign in Blood copy
+25634 3 3   # 2-mana 2/2 flanking
+25635 2 2 -e:graveyard   # opponent discards two
+25636 5 5   # 4-mana instant kill attacker/blocker
+25637 1 1   # symmetric anti-flier
+25638 3 5 r:tribe-dragon   # 4-mana 4/3; tutors a Dragon on death

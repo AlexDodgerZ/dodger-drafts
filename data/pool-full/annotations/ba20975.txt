@@ -1,0 +1,63 @@
+20975 8 9 r:big-creatures   # 5-mana 5/5 flier; impulse per power-4 creature on ETB/attack
+20976 4 4   # 3-mana 4/2 vehicle; taps for any color, gain 2
+20977 1 1   # tap/untap a permanent
+20978 6 6   # 3-mana two 1/1 fliers; exiles a creature later
+20979 2 2 -p:graveyard   # +1/+1 Aura with self-regrowth
+20980 1 1   # graveyard hate
+20981 2 2   # 1-mana 2/1 vanilla
+20982 4 5 r:tribe-raccoon   # 3-mana 3/4; expend 4 pumps Raccoons
+20983 5 5 -p:graveyard   # 5-mana reanimate with a counter
+20984 2 2   # 3-mana 2/2 pump when blocked
+20985 7 7   # X modal burn: flier, ground creature and face
+20986 3 3   # +1/+1 haste equipment
+20987 2 2   # cantrip with clash
+20988 3 5   # 5-mana 3/4; artifacts become Clues, unblockable on sac; keep P:artifacts,sacrifice
+20989 3 5 -p:sacrifice -p:graveyard   # 2-mana saga: free cheap spell, mill, recast a spell; keep P:spells
+20990 4 4   # 2-mana mana creature
+20991 1 1   # symmetric mill
+20992 6 6 -tutor +fixing   # 4-mana 2/2 + 4/4 Bear; basic lands on big attacks
+20993 5 5 -tutor   # 4-mana 4/3 menace + Lander
+20994 3 3 -tutor +fixing   # colorless panorama
+20995 4 4   # 3-mana 3/2 exert 5/4
+20996 5 6 r:ramp   # 7-mana four bodies, 10 power
+20997 4 4   # 3-mana 6/2 menace; gives them two 1/1s; dies drain 3
+20998 3 4 r:poison   # 2-mana 2/2 toxic 1, dies proliferate
+20999 6 8 r:tokens   # Skullclamp; keep P:sacrifice
+21000 1 1   # change a creature's type; tribal trick only
+21001 3 3 -removal   # 3-mana 2/2 flanking
+21002 1 2 -p:enchantments   # returns your dead artifacts or 3 damage; keep P:artifacts
+21003 6 6   # 2-mana instant counter + fight; monarch needs commander
+21004 5 6 r:artifacts   # 3-mana 2/2 vigilance trample; surveil grows or draws
+21005 2 2   # block tax
+21006 4 4   # 1-mana one-sided ping sweep
+21007 5 5   # 4-mana 3 damage, conspire copy
+21008 4 5 r:creatures   # 5-mana 2/5 flier, +1/+1 per other creature on attack
+21009 3 3   # 3-mana 2/2 pro black, cycling
+21010 3 3 -p:artifacts   # affinity for Swamps 3/2 fear
+21011 1 1   # steals only opponent's artifacts
+21012 3 4 r:multicolor   # 1-mana 2/2 in a Gx deck with R or W; 3/3 in Naya
+21013 1 1 -p:landfall   # symmetric land tapping
+21014 4 6   # 3-mana -X/-X sweep by card types in yard; keep P:graveyard
+21015 1 1   # land-type changer
+21016 3 3 -p:graveyard   # 1-dmg ping with flashback
+21017 3 3   # 2-mana 2/2, sac to destroy enchantment
+21018 2 2   # +2/+0 equip 2
+21019 4 6   # 4-mana 3/2, -X/-X by permanent cards in yard; keep P:graveyard
+21020 3 3   # 4-mana 3/4 artifact
+21021 2 2   # 6-mana 4/4 symmetric damage
+21022 5 5   # 5-mana instant -4/-4
+21023 2 2   # Aura that bounces their attacker
+21024 2 3   # sac outlet for mana; keep P:sacrifice
+21025 1 1   # 2-mana 1/2 pro red
+21026 2 2   # 3-mana 1/3 regenerating drain on untap
+21027 2 2   # 6-mana 3/4 intimidate
+21028 6 7   # MDFC: untapped Swamp or mass reanimation; keep P:graveyard
+21029 5 5   # 3-mana 1/3 flier tapper
+21030 1 4 r:legendary   # legends get +2/+2
+21031 3 3   # 5-mana draw three
+21032 3 6 r:counters   # 4-mana 3/3; countered creatures get double strike
+21033 4 6 r:equipment   # 6-mana 4/4 vigilance; free equip each combat
+21034 5 6   # 5-mana 5/5; play snow cards from top; keep P:snow
+21035 4 4   # 5-mana instant draw 4 discard 2
+21036 6 6 -p:sacrifice   # 5-mana saga: discard, tutor, reanimate from any yard
+21037 3 4 -e:counters r:card-draw   # 3-mana 3/2 vigilance grows on second draw

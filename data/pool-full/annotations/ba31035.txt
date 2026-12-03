@@ -1,0 +1,86 @@
+31035 3 5 r:artifacts   # drain on artifact-creature attacks
+31036 6 6   # instant four -1/-1 counters
+31037 5 5   # 3/3 that stuns
+31038 3 5 r:tokens   # token doubler with ward
+31039 3 4 r:big-creatures   # 3/3; cheats creatures in late
+31040 2 2   # team vigilance and extra blocks
+31041 2 3 r:counters   # counter spreader + shield
+31042 7 7 -p:sacrifice   # 4-mana 5/5 trample + two Food + dig
+31043 4 4 -p:graveyard   # 3/3 with double raise dead
+31044 4 5   # 2/2 flier sac outlet that grows
+31045 2 2   # mana sink equipment
+31046 5 6   # 5 damage exile, cheap with fodder
+31047 4 5   # looter rock that flips into big mana
+31048 5 5   # Wrath, sometimes cheap
+31049 3 4 r:big-creatures   # 4/3 reach, 2 face with big buddy
+31050 3 3   # 2/1 flier with gy hate
+31051 1 1   # weak 1/1 utility
+31052 3 3 -p:graveyard   # expensive instant reanimation
+31053 3 4 r:tribe-rogue   # post-combat flier tokens; prowl extra turn
+31054 4 4   # 3/2 flier on your turn
+31055 3 3   # 2/1 flier
+31056 3 4   # sac outlet that grows
+31057 2 3 -p:sacrifice r:creatures   # counters on creature casts
+31058 3 3   # 4/4 trick with cycling
+31059 2 4   # oil flier grows on noncreature spells
+31060 1 1   # awkward card-flow enchantment
+31061 2 2   # cumulative upkeep 3/5
+31062 1 1   # artifact/land destruction
+31063 2 2   # evasion aura
+31064 1 4 r:adventure   # adventure-creature draw
+31065 4 5 r:equipment   # Sword token; double strike for equipped creatures
+31066 3 3   # 6-mana draw two gain 7
+31067 4 5   # first-strike 3/2 pinging on deaths
+31068 2 3 r:tribe-wizard   # -4/-0 trick, cantrip with Wizard
+31069 4 4   # 4/2 cantrip
+31070 1 1   # unblockable trick
+31071 1 1   # curse
+31072 1 1   # time counters only
+31073 4 5 r:lifegain   # life engine, draws above 20
+31074 4 4   # 2/2 tapper on attack
+31075 4 5 -evasion r:etb   # 3/2 scry engine, ring tempts
+31076 3 4 r:creatures   # team +2/+0
+31077 2 3 -p:artifacts -p:graveyard r:sacrifice   # deaths fuel reanimation
+31078 1 4 r:discard   # castable only from graveyard; needs self-mill/discard
+31079 1 1   # islandwalk depends on opponent
+31080 4 4   # 2-drop tapper
+31081 4 4   # 3/3 + counter, channel option
+31082 2 2   # damage prevention with life upkeep
+31083 3 5 r:big-creatures   # cheats creatures/Vehicles into play
+31084 5 5   # modal edict/token/life
+31085 3 5 r:sacrifice   # trade fodder for X permanents
+31086 2 2   # expensive three-way destroy
+31087 5 5   # 4/3 trample backup with card advantage
+31088 3 3   # sorcery dig
+31089 1 1 x   # commander-only
+31090 4 5 r:big-creatures   # 3-mana 6/6 vehicle, crew 4
+31091 1 1   # Arcane splice trick
+31092 4 4 -p:graveyard   # 3/2 flier + raise dead
+31093 4 4 -p:graveyard   # shock with flashback
+31094 3 5   # affinity 3/4 flier
+31095 1 1   # team haste sorcery
+31096 2 2   # 2/1 defender
+31097 4 4 -p:graveyard   # 2/2 + regrow biggest creature
+31098 6 6   # draw-a-card planeswalker
+31099 5 5   # kill power 4+ or protect
+31100 3 3   # deathtouch equipment
+31101 1 1   # Tron piece, colorless
+31102 1 1 -p:spells   # goad in 1v1 just forces an attack into you
+31103 4 4   # any-color mana creature
+31104 2 3 r:multicolor   # lure ability needs green
+31105 3 3   # land or 2/2
+31106 2 4 -p:artifacts r:tribe-goblin|orc   # wall that makes flying attackers with Goblins/Orcs
+31107 1 1 x   # white hoser
+31108 4 4   # 3-mana 4/3 crew 1
+31109 7 8 -p:artifacts r:sacrifice   # 3/4 flier making Robots every attack
+31110 2 2   # goad aura
+31111 2 2   # 2/1
+31112 3 4 ?:menace   # ?menace = creatures with menace; makes menace near-unblockable
+31113 2 3 r:graveyard   # grows when cards leave graveyard
+31114 2 3   # slow regrowth engine
+31115 4 5 r:big-creatures   # menace 3/3 that cashes in for a creature
+31116 3 4   # counter + trample
+31117 2 5 -p:sacrifice r:legendary   # legend counters and card draw
+31118 1 4 r:artifacts r:tribe-dinosaur   # artifact casts make 3/1 Dinosaurs
+31119 4 5   # 2/3 flier growing on deaths
+31120 1 1   # symmetric land recursion

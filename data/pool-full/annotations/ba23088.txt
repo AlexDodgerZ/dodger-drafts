@@ -1,0 +1,100 @@
+23088 2 2   # 4/5 flying wall
+23089 5 6 -p:graveyard   # X amass + mill + free spell + flashback
+23090 4 4   # X dig for creature + land
+23091 6 6   # 3/5 flying crew-1 vehicle with card advantage
+23092 6 6 -tutor   # 4/4 for 4 (hybrid), unblockable by monocolored
+23093 3 4 r:creatures   # 1/1 grows by tapping two creatures
+23094 4 4 -tutor +fixing   # Treasure + rummage; 3/4 trample land-tutor flip
+23095 5 5 -p:graveyard   # 2/2 menace into 3/4 surveil
+23096 4 4   # shadow looter
+23097 2 5 -p:vehicles   # needs artifact creatures connecting for energy jets
+23098 4 6 r:tribe-warrior   # 3/3 Warrior lord + double strike
+23099 1 1   # ramp by tapping your creature
+23100 8 9 r:ramp   # 7-mana 5/5; 5/5 per land drop
+23101 5 5   # 5/4 with boast ping
+23102 3 3   # artifact/enchantment kill; also removes monarch/initiative
+23103 2 2   # artifact kill + counter
+23104 8 8   # 5/5 flier with team firebreathing
+23105 6 7 r:equipment   # 5/5 vigilance menace; free equips, draws
+23106 6 7 r:tribe-demon   # 6/5 flier draw 1 (more with Demons)
+23107 5 6 r:ramp   # 8 mana; 4/4 flier + two 3/3 flying copies
+23108 3 3 -removal   # 3/1 that flings 3 to face
+23109 2 2 -tutor -recursion -card-advantage   # 5/2; named-card search blank
+23110 4 4   # +2/+2 hexproof trick
+23111 4 4 -tutor   # 1/4 averaging a card a turn
+23112 5 5   # 1/3 flier that steals on hit
+23113 6 7 r:tribe-villain   # 3/3 + 3/3 per nontoken Villain (counts itself)
+23114 4 5 r:big-creatures   # X tap; ferocious freeze finisher
+23115 5 6 r:sacrifice   # 2/3 lifelink; draws when creatures die
+23116 6 6   # turns a creature into a land
+23117 4 4   # 2/4 combat pinger
+23118 5 5   # 1-mana 2 damage
+23119 5 5   # 4/4 trample + Food
+23120 3 4 r:etb   # 4/4 first strike; rebuy an ETB creature
+23121 3 4 r:legendary   # Plains that protects legends
+23122 7 7   # 4/4 flying vigilance ward; blink adventure
+23123 4 4 -p:graveyard   # 4/4 regrow creature on death
+23124 2 2   # land-drop Construct
+23125 3 4 r:poison   # 2/4 reach infect
+23126 1 1   # 1v1 fog + forced second attack
+23127 3 3   # 2-mana 2/2 vanilla
+23128 4 4   # +3/+3 or +5/+5 trick
+23129 4 4   # 2/1 flying vigilance artifact
+23130 3 3   # damage-preventing 2/2
+23131 5 5   # 4/4 haste; legend-death extra combat
+23132 3 3   # lure and freeze
+23133 3 3   # symmetric cheap-permanent wipe
+23134 4 5 r:multicolor   # domain dig instant
+23135 7 7   # 4/3 flier, afterlife 2
+23136 6 6   # instant 3 (5 morbid) to any target
+23137 2 3 r:ramp   # 7-mana 6/6 vanilla
+23138 3 3   # 2/2 with costly -1/-1
+23139 2 2   # 1/1 leaves a Squirrel
+23140 6 7 r:equipment   # 3-mana 4/4; throws Equipment as damage
+23141 3 3   # 6-mana 5/4
+23142 3 4 r:tribe-spirit   # 6-mana 3/3 flier; Spirit/Arcane draw
+23143 3 4   # 1-mana reanimate a 3-drop
+23144 3 3   # 2/2 flier germ; equip 6
+23145 7 7   # 5/6 for 5; Tarmogoyf tokens on hit
+23146 9 9 -p:graveyard   # 6/6 fight engine with escape
+23147 1 1   # artifact regen
+23148 1 4 -p:sacrifice r:tribe-warrior|klingon   # mass Warrior/Klingon reanimation
+23149 3 3   # 3-mana blue rock
+23150 3 3   # 3/3 + pump ETB
+23151 7 8 r:multicolor   # 5-color 6/6 flier; payoff from gold permanents
+23152 2 3 r:equipment   # 1/1; haste when equipped, death ping
+23153 1 1   # put yard card on top
+23154 2 2   # colorless land; imprint rarely used
+23155 3 4   # 5-mana return a 3-drop + draw engine
+23156 5 7   # 4/4 flier; ETB scales with artifacts
+23157 7 8   # steal, force attacks, damage tapped; sac outlet keeps steal value
+23158 4 4 -p:graveyard   # instant regrow two creatures
+23159 6 6 -p:artifacts -p:spells   # 4-mana 3/5 flier; trigger rarely relevant
+23160 3 4 r:sacrifice   # 3/3 morbid growth
+23161 4 4   # 3/4 with symmetric upkeep value
+23162 5 5   # 2/2 that grows each attack
+23163 4 4   # 5-mana draw 3
+23164 4 5 r:burn   # 2/2 flier; kills damaged creature
+23165 6 6   # clone with X size
+23166 2 2   # tutor
+23167 7 7   # token every turn
+23168 4 4   # 1v1 curse: draw a card each upkeep
+23169 2 4 r:tribe-sliver   # 3/3 for 5; Slivers first strike
+23170 2 2   # buff only with exactly one creature
+23171 1 3 -p:artifacts   # spell copier
+23172 3 4 r:big-creatures   # X/X from greatest toughness
+23173 5 5   # 4/4 vehicle + two Mice to crew
+23174 4 4   # draw 3 put 1 back
+23175 8 8   # 2/4 double strike vigilance; suspects then exiles
+23176 1 4 -p:enchantments r:connive   # connive payoff
+23177 3 3   # instant dig 3
+23178 4 6 r:ramp   # 7-9 mana 8/8; free spell each attack
+23179 2 2   # tap all creatures
+23180 1 1 -ramp   # symmetric chaos
+23181 4 4   # 5-mana 3/3 flash flier
+23182 5 5   # emerge 3/4 flier + draw
+23183 1 1   # damage prevention for life
+23184 2 2 -p:graveyard   # loot with flashback
+23185 6 6   # 2/4 doubling impulsive draws
+23186 2 6   # needs spells in yard
+23187 3 4 r:creatures   # 3/2; alliance can't-block

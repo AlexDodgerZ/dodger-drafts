@@ -1,0 +1,100 @@
+30676 3 4 r:tribe-human   # 4-mana 3/3; human ETB team pump
+30677 5 5   # 6-mana wipe of all nonland permanents
+30678 5 5   # upkeep steal-a-card engine
+30679 7 8 -recursion r:ramp   # 6-mana 6/6 trample, protects team
+30680 4 7 -p:graveyard r:discard r:ramp   # 8-drop; mayhem for 5 with discard outlet
+30681 5 5   # evasive card-drawer
+30682 5 6   # sac outlet drain; late transform recursion
+30683 3 4 r:enchantments   # 2/3 for 2; enchantment cost reducer
+30684 4 4   # +3/+0 intimidate, equip 3
+30685 4 6 r:ramp   # 8-mana 7/7 token maker
+30686 4 4   # 2/4 flier, can swap
+30687 3 4 r:tribe-pirate   # flash -2/-0 on enemy, or Pirate shield
+30688 2 2   # weak 3-mana 2/2
+30689 6 7   # 4/4 first striker; spell payoff and saga flip
+30690 3 5 r:tribe-sliver   # Sliver lord
+30691 2 2 -tutor   # slow land fetcher
+30692 2 2   # cantrip +0/+2 aura
+30693 6 7 -removal -p:sacrifice r:devotion-R   # indestructible 2-a-turn clock; devotion B/R makes it a 7/5
+30694 1 4 -p:counters r:minus-counters   # -1/-1 counter payoff
+30695 3 5 r:ramp r:tribe-snake   # 8-drop; snake offering
+30696 4 4 -tutor -p:graveyard   # modal charm: land, regrowth, flying
+30697 3 3   # tapped land with expensive shadow-granting
+30698 2 4 r:tribe-any   # morph; team pump of chosen type
+30699 4 4   # one-sided-ish mass bounce
+30700 3 4 r:equipment   # +1/+1 and ward alone; more with stacked gear
+30701 4 4   # 5-mana draw three
+30702 1 1   # vanilla 1/1
+30703 2 2   # 5-mana 3/4
+30704 5 5   # instant tuck + Clue
+30705 4 5   # 4/3; scions when creatures die
+30706 5 6   # 2/3 ward flier that grows from graveyard
+30707 4 4   # 2/2 that swings as 4/4
+30708 3 3   # colorless land, late 2/2
+30709 4 4   # 2/3 plus +1/+1 ward role
+30710 4 4   # 3-color wheel, card-heavy late
+30711 7 8 -p:graveyard r:ramp   # 7-mana 7/7 evasive with 3 damage ETB
+30712 3 5 r:tribe-human   # exploit card engine for humans
+30713 6 7   # double strike 3/3; recasts small creatures from gy
+30714 1 4 r:tribe-any   # tribal cheat into play
+30715 1 4 r:tribe-elf   # elf-count pump
+30716 3 4 r:tribe-dragon   # draw 3, cheaper with a Dragon
+30717 5 5   # 3/4 connive on attack, drain
+30718 4 4   # X loot plus spirit tokens
+30719 2 2   # 0/1 flier firebreather
+30720 3 3   # 6-mana 4/1 unblockable
+30721 2 2   # vanilla 2/1 for 1
+30722 5 5   # raid goblin token every turn
+30723 4 4 -p:graveyard   # 2/1 plus two counters, unearth
+30724 2 5 -p:enchantments r:devotion-U   # power = devotion to blue
+30725 3 3   # 3/2 with colorless pump
+30726 2 4 -removal r:enchantments   # 2/1 flier that needs an enchantment to return
+30727 6 6   # 3 damage + 3 life, then +2/+1 equipment
+30728 2 2   # delayed cantrip graveyard hate
+30729 3 3   # 5-mana 2/2 tapper
+30730 3 3   # 5-mana vanilla 5/4
+30731 6 6   # deathtouch flier cantrip
+30732 2 2   # vanilla 2/1
+30733 3 4   # prowess 1/1, cantrips on death
+30734 3 4 -e:graveyard ?:speed   # ?speed = start-your-engines/speed enablers; max-speed 3/2 menace
+30735 4 4   # 1-mana 2/2 haste
+30736 3 3 -recursion   # 5-mana 2/5 ward flier
+30737 3 5 r:tribe-soldier   # needs five Soldiers to exile
+30738 3 4 r:artifacts   # 2/3; gives artifact creatures menace
+30739 2 2   # weak 3-drop
+30740 1 1 -removal   # kills only Walls
+30741 1 1   # near-blank
+30742 1 1   # ripple does nothing in singleton
+30743 3 4 r:tribe-soldier   # attack pump equipment, auto-attaches to Soldiers
+30744 4 4   # self-feeding energy 2-drop
+30745 6 6   # 3/5 flying looter
+30746 4 4   # cheap loot/counter equipment
+30747 5 5   # shock + equipment
+30748 3 3 -removal   # 2/2 that pings blockers
+30749 6 6   # instant kill + 3 face
+30750 3 3   # mana rock / manland
+30751 3 3   # 2/1 with small-blocker evasion
+30752 3 3   # tax aura; kills cheap creatures over time
+30753 5 6 -p:artifacts r:creatures   # every creature spell makes a 2/2
+30754 2 2   # +2/+0 equipment
+30755 5 5   # buyback token engine
+30756 4 4   # flash ping, kills Dragons; reach equipment
+30757 4 7 r:creatures r:ramp   # 8-mana overrun finisher
+30758 5 6 r:sacrifice   # revolt upgrades to MV 4
+30759 2 4   # spell ramp artifact
+30760 4 6 r:equipment r:tribe-phyrexian   # living weapon for gear, Phyrexian lord
+30761 3 3   # 1-mana lock, red/green targets only
+30762 4 4   # 4/3 with late mana sink
+30763 3 4 r:big-creatures   # +2/+1 aura, draws on biggest creature
+30764 4 4   # deathtouch 2/2 that leaves a token
+30765 2 2   # weak aura
+30766 3 4 -p:counters r:multicolor   # converge flier
+30767 4 5 r:tribe-dragon   # instant edict, lifegain with Dragon
+30768 3 3   # 6-mana 3/3 flier gain 3
+30769 4 4   # 3/2 flier for 4
+30770 5 5   # tap+cantrip or two thopters
+30771 5 6 r:tribe-mutant   # 2/5 that hits like 4 unblocked; Mutant attack doubler
+30772 2 2 -p:graveyard   # tempo counter
+30773 4 4   # reach deathtouch 2-drop
+30774 4 5 r:big-creatures   # 1/1 flier ninja; flying card-draw equipment
+30775 4 4   # suspend engine

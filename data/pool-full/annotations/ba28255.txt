@@ -1,0 +1,100 @@
+28255 3 3 # opponent picks the weaker mode
+28256 3 5 r:sacrifice # steal with cumulative upkeep; sac before it costs too much
+28257 5 6 # 4/2 that refills; trance copies enchantments
+28258 2 4
+28259 1 1 -counterspell -e:graveyard
+28260 5 5 # deathtouch mana dork, any color
+28261 6 6
+28262 4 4 # any-color rock that draws only you a card late
+28263 5 5 # body + scaling equipment
+28264 7 7 -p:sacrifice # opponent's sacrifice, not ours
+28265 1 1
+28266 4 4
+28267 5 5 -p:landfall # normal land drops fuel it
+28268 2 5 # anchor: crews Vehicles
+28269 3 5
+28270 7 7
+28271 1 2 r:counters
+28272 2 3 r:creatures # convoke
+28273 2 2
+28274 2 2 -tutor # named-card search, body only
+28275 1 1 # coin-flip bomb
+28276 3 4 # discard outlet that regrows creatures
+28277 5 7 # noncreature spells tap blockers / lifelink
+28278 5 7 r:spells # cascades off first spell each turn
+28279 4 4 # extra card each draw step; hideaway rarely triggers
+28280 2 2
+28281 1 1 -card-advantage -recursion -p:graveyard # regrows basic lands only
+28282 1 1 # symmetric counters
+28283 7 7 # 8/8 trampler or cycling trick
+28284 2 2 !low # devotion mana rock, enters tapped
+28285 7 8 r:creatures # anthem/haste or bolt
+28286 7 8 -p:artifacts -p:sacrifice r:ramp # makes its own artifact fodder
+28287 3 3
+28288 4 4
+28289 2 3 r:etb # rebuys ETB creatures
+28290 3 3
+28291 3 3
+28292 1 2 -p:sacrifice r:enchantments # narrow enchantment answers
+28293 3 4 r:creatures # team pump
+28294 5 5 -p:artifacts -p:enchantments # hits opponent's artifacts/enchantments
+28295 6 6 # repeatable pinger
+28296 4 4 -p:graveyard
+28297 2 5 -p:artifacts # affinity for enchantments
+28298 3 3
+28299 5 5 # wall that trades for 4-damage removal
+28300 4 4
+28301 2 2
+28302 5 6 # grows from any creature dying
+28303 4 4 !low # takes a creature from their yard
+28304 3 3
+28305 3 3
+28306 1 2 r:tribe-any
+28307 8 8 -p:artifacts -p:enchantments # 7/6 ETB fight; hits opponent's artifacts/enchantments
+28308 5 6 r:tokens # two bodies; pumps tokens
+28309 3 4 -p:sacrifice # forage for +2 counters
+28310 1 5 -p:graveyard # symmetric token doubling; flashback self-sufficient
+28311 7 7 r:morph # cloaks a 2/2 flier every upkeep
+28312 6 6 # wrath + Clue
+28313 2 2 -p:graveyard # harmonize is self-sufficient
+28314 4 4 # indestructible blocker that pings
+28315 2 4 # temporary exile per enchantment ETB
+28316 7 7 # card engine + 4/4 Vehicle
+28317 3 3
+28318 4 5 r:artifacts # 2 mana after sacrificing an artifact
+28319 3 3 !low # symmetric phase-out reset
+28320 1 1
+28321 2 5 r:sacrifice
+28322 2 5 r:counters
+28323 6 6 # kicked: 2-for-1 random discard plus growing body
+28324 3 4 r:creatures
+28325 3 3
+28326 1 1 -recursion -p:artifacts
+28327 2 2
+28328 4 4 -tutor +fixing # sac for Forest + Plains
+28329 3 5
+28330 4 4 # vote in 1v1 still gives protection from a color or two
+28331 1 1
+28332 2 2
+28333 2 3 -p:graveyard r:multicolor
+28334 2 3 # needs a creature to sac
+28335 7 7 # 6/5 flying haste once one creature stations it
+28336 7 7 # mills ten per attack in a 40-card deck
+28337 2 2
+28338 3 6 r:creatures # team flying
+28339 3 3
+28340 4 4
+28341 6 7 # sac on attack for -2/-2
+28342 6 8 # tokens from noncreature spells
+28343 3 3
+28344 2 6
+28345 4 4
+28346 5 6 r:multicolor
+28347 3 4
+28348 4 4
+28349 1 1
+28350 3 3 -p:graveyard # mills itself
+28351 7 7 # flier with exile-a-permanent death trigger
+28352 1 1
+28353 3 3
+28354 2 4 r:discard # cycling cards cast free spells

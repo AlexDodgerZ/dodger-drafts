@@ -1,0 +1,100 @@
+29425 3 4 r:ramp   # 7-mana 10/10, enters tapped, two attacks at most
+29426 1 4   # draw engine only with repeat lifegain
+29427 4 4   # 2-mana 2/1 first strike
+29428 3 4 +fixing r:multicolor   # 3-color mana dork
+29429 2 2   # punishes attacking; weak
+29430 4 6 -p:graveyard -p:sacrifice   # cheap +2/+0 equip; crafts into repeatable removal with artifacts
+29431 3 3   # 0/4 defender reach, flying granter
+29432 3 6 r:artifacts   # germ grows with artifacts/enchantments
+29433 2 4   # 5-mana copy engine for spells
+29434 1 3 ?:opp-discard   # ?opp-discard = effects that make the opponent discard
+29435 4 4   # repeatable tapper
+29436 4 5 r:tribe-any   # can't-attack aura; exile with two same-type creatures
+29437 5 5   # 3-mana 5/3, dash
+29438 2 2   # fog with cycling
+29439 3 6 -p:graveyard -p:sacrifice   # regrows an instant and a sorcery, then copies
+29440 4 6 r:ramp   # 8-mana 6/6 trample reanimator; cycling
+29441 7 7   # 2-mana 4 damage
+29442 4 6   # 3/3 trample, delirium grows
+29443 2 2   # 1-mana dig for creature/land
+29444 4 6 r:ramp   # 7 mana draw seven
+29445 4 4   # creature counter that cantrips
+29446 5 6 r:tokens   # cheap scaling removal, modal
+29447 5 7   # 6-mana token burst plus sac-draw engine
+29448 7 7   # tucks one creature each end step
+29449 3 3   # small Jace token: surveil/draw
+29450 5 6   # instant exile, cheaper with creature cards in yard
+29451 3 3   # 1-mana dig for permanent
+29452 6 6   # 4-mana 4/4 ward, unblockable while rad stays
+29453 5 6 r:sacrifice   # 2/2 double strike, revolt grows
+29454 3 4 -p:sacrifice r:artifacts   # 6-mana 4/4, 6/6 + drain with an artifact
+29455 2 2   # 3-mana 4/1 vanilla
+29456 4 4   # cantrip trick with lifelink
+29457 3 3   # 2-mana 2/2 flash; hoser text mostly blank
+29458 1 2 -removal r:tribe-giant   # 4 to face only; draws with a Giant
+29459 2 2   # mass phase-out; protection only
+29460 4 5   # 4-mana 4/3 trample, grants trample to countered creatures
+29461 3 3 +removal   # neuters a creature's combat damage
+29462 6 6 -p:graveyard   # 6-mana 6/6 haste, evasive, toxic
+29463 3 5 ?:exile   # ?exile = effects that exile opponents' cards; 4/4 vigilance with them
+29464 3 3 -p:landfall   # symmetric snake per land
+29465 5 5   # 2/4 flier, gives another attacker flying
+29466 3 3   # tapped any-color snow land
+29467 2 6   # X spell-cascade, needs many instants/sorceries
+29468 5 5   # 3/3 body plus Disenchant
+29469 4 4   # 2-mana 2/2 lifelink; reconfigure rarely
+29470 3 3   # 4-mana 3/3 raid mana
+29471 4 5   # 6-mana 6/4, undergrowth pump
+29472 2 2 -p:graveyard   # 1v1: opponent picks silence, 4 dmg face plus flashback
+29473 4 4   # 1-mana deathtouch
+29474 3 3   # 3-mana 2/1 flash, first strike trick
+29475 7 7   # flexible one-or-two-mode sweeper
+29476 2 5 r:tribe-spider   # 2/2 draws per Spider
+29477 4 5 r:artifacts   # 1/3 flier vigilance, 3/3 with two artifacts
+29478 1 3 -p:graveyard r:tribe-elemental|elf|faerie|giant|goblin|kithkin|merfolk|treefolk   # tribal lifegain/regrowth trinket
+29479 2 2   # redirect; situational
+29480 7 8 r:lifegain   # 4-mana 4/4 lifelink, grows with lifegain
+29481 2 2   # 2-mana 1/3, hoser text mostly blank
+29482 2 2 -p:sacrifice   # 1/1 that eats your own Swamps
+29483 4 6 r:morph   # megamorph body; payoff for turning face up
+29484 5 6 r:sacrifice   # reanimation with flashback; cheaper after deaths
+29485 2 3 r:tribe-sliver   # 2/2, draws only when opponent targets slivers
+29486 3 3   # 3-mana 2/3 mountainwalk
+29487 3 5 -ramp r:ramp   # 8-mana 7/7 tapper
+29488 2 7   # one-sided sweeper scaling with instants/sorceries in yard
+29489 4 4   # RR 2/2 first strike
+29490 4 4   # 2-mana 1/2 flier, late tap-three
+29491 2 2   # unblockable cantrip
+29492 4 4   # two Treasures, levels add ramp and burn
+29493 5 5   # draw three, scry
+29494 5 5   # 2-mana 2/1 flier
+29495 4 6 r:tribe-elf   # mana sink counters on Elves (itself included)
+29496 3 5 ?:fliers   # ?fliers = creatures with flying; pump-and-untap trick for fliers
+29497 2 3 r:devotion-R   # pings when red spells are cast
+29498 4 5 r:vehicles   # drain 2 then 2/2 menace; vehicles get menace
+29499 1 1 x   # counters artifact activations; sideboard only
+29500 4 4 -p:counters   # flexible multikicker swampwalker
+29501 2 2   # redirect; situational
+29502 6 7 r:ramp   # 7-mana 5/5 flier with die bonus
+29503 1 4 -p:artifacts r:tribe-spirit|arcane   # animates on Spirit/Arcane spells
+29504 4 4   # draw two
+29505 6 6   # impulse five plus extra land
+29506 4 4   # 3/4 trample draw, morph
+29507 2 2   # stops activated abilities
+29508 3 6 r:sacrifice   # board-swap threaten
+29509 4 4   # 5/3 haste champion
+29510 3 7 r:tokens   # go-wide counter engine
+29511 1 1   # draws only when you skip land drops
+29512 7 7 -p:sacrifice   # kill + 2/2 + deathtouch pump
+29513 4 4   # evolve flier
+29514 4 4   # 0/4 flier drains 2 per attack
+29515 2 2   # can't-block aura
+29516 1 1   # near-blank
+29517 4 6 r:tokens   # sac a creature for 4/3 flier; populate engine
+29518 2 4 -p:graveyard   # self-mill per spell, or lands from yard
+29519 3 3 -tutor   # 1/1 that cashes in for a Forest
+29520 2 4 r:tokens   # 5/5 locked until ten permanents
+29521 7 7 -tutor   # repeatable one-sided ping sweep
+29522 6 7 r:ramp   # 8-mana evasive hasty angel
+29523 4 5 r:tokens   # -2/-2 sweep, one-sided with ascend
+29524 5 6 r:creatures   # flash convoke 3/3 with bounce

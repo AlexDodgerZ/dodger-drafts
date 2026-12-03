@@ -1,0 +1,100 @@
+29225 2 2   # 2-mana 1/1, discard for -1/-1
+29226 1 1   # +1/+2 Aura
+29227 1 1   # 2-mana 1/1, pings on their creature ETB
+29228 1 1   # skip attacks one turn
+29229 2 4 r:multicolor   # double strike + cantrip, multicolored creatures only
+29230 4 4   # 3-mana instant 2 damage + 2 life
+29231 3 3   # draw three put two back
+29232 5 5   # 6-mana 4/4 flier + temporary cheap creature
+29233 3 3   # 4-mana 4/3 vanilla
+29234 6 6   # 3-mana tuck creature, awaken 4/4 land at 6
+29235 3 4   # 2-mana 2/2 landfall pump; keep P:landfall
+29236 4 4   # 4-mana 2/2 deathtouch, passes counters
+29237 5 6 r:tribe-dwarf   # 5-mana 4/5 Dwarf, Treasures on hits
+29238 4 4   # 3-mana 2/2, only fliers block
+29239 3 4 r:ramp   # 8-mana instant 5 divided
+29240 3 3   # 3-mana two 1/1 fliers
+29241 2 4   # */3 by creature cards in yard; keep P:graveyard
+29242 4 5   # 6-mana 3/4, returns dying creatures; keep P:sacrifice
+29243 3 3   # 2-mana 2/2 ETB +1/+1
+29244 5 5 -e:graveyard   # 4-mana 4/4 + 4 life
+29245 3 4   # 2-mana 2/2, delirium flier; keep P:graveyard
+29246 4 6 r:poison   # 6-mana 4/4 flier, double strike when corrupted
+29247 4 4   # basics trigger it: 2-mana draw engine
+29248 2 3 r:poison   # soft counter, hard with corrupted
+29249 5 6 r:oil   # 6-mana 5/5 vigilance pinger sweep, oil discount
+29250 2 4 r:tribe-human   # Human anthem + tapper
+29251 2 2   # 4-mana 5/4, GG upkeep
+29252 4 4   # 3-mana 2/1 + token or Treasure
+29253 5 5   # 4-mana 3/2, pick one of three
+29254 6 6   # 2-mana instant bite; keep P:spells
+29255 5 6 r:tribe-dragon   # 5-mana 3/4 trample Dragon, attacks as 6/4
+29256 3 3   # 6-mana extra turn
+29257 3 3   # 1-mana +2/+2 and 2 life
+29258 2 2 -p:sacrifice   # 2-mana 1/2, makes chump Homunculi
+29259 3 4   # Treasure per combat hit, flips to mana land; keep P:artifacts
+29260 2 2   # 2-mana 2/2, pings you on death
+29261 1 1   # tap creatures for life
+29262 1 1   # Time Walk-lite land freeze
+29263 4 4 -tutor -card-advantage -recursion   # 5-mana double bounce; Jace search near-blank
+29264 3 3   # 5-mana 4/4 trample
+29265 2 2   # unblockable Aura for small creatures, forecast
+29266 5 5   # X-mana scaling counters body, protects countered creatures; keep P:counters
+29267 2 4 r:tribe-dinosaur   # 5-mana 3/4, protects Dinosaurs
+29268 4 5 r:ramp   # 7-mana 6/6, manifests on blocked hits
+29269 3 3   # 2-mana face-down 2/2 + mill
+29270 3 4   # X land ramp; keep P:graveyard
+29271 2 3 r:artifacts   # 1-mana 1/1, sac artifact or land to draw; keep P:sacrifice
+29272 1 1   # 5-mana lifegain artifact
+29273 3 3   # 2-mana 1/1 first strike firebreathing
+29274 4 4   # 4-mana 3/2 intimidate
+29275 2 2 -tutor -removal +fixing   # 4-mana ramp; LD mode rarely matters
+29276 2 3 r:counters   # moves counters off dying permanents
+29277 3 4 -e:graveyard r:tribe-faerie   # 3-mana 1/1 flier, Faerie-scaled discard
+29278 2 2   # colorless land, undoes steals
+29279 4 5 r:tribe-knight   # 5-mana 3/3 trample haste, Knight boost
+29280 1 1   # sac for a black creature trick
+29281 3 3 -p:graveyard   # 1-mana 1/1 lifelink, cashes in from graveyard
+29282 6 7 -p:counters r:reanimation   # 6-mana 4/2 undying, damage on graveyard entry; keep P:graveyard
+29283 4 4   # 3-mana 2/2 vigilance + 1/1
+29284 6 6   # X sweeper + Treasure on their deaths
+29285 2 3 r:multicolor   # 1-mana 1/2, R/W double strike
+29286 2 3 r:card-draw   # skip draws to bank a draw-seven
+29287 6 7 r:equipment   # 5-mana 5/5 vigilance haste, damage per Equipment
+29288 3 3   # 1-mana 2/1 first strike deathtouch on your turn, enters stunned
+29289 7 7   # 5-mana 4/5 flier, 3/3 per hit; keep P:spells,tokens
+29290 5 6   # 5-mana 2/5 growing, reanimates power 2 or less each turn; keep P:graveyard
+29291 6 7 r:ramp   # X sorcery: 5 at five mana, scales hard
+29292 3 3   # 6-mana 7/7 trample regen, GG upkeep
+29293 2 2   # 1-mana +1/+2 or save
+29294 4 5   # 3-mana 3/3, conditional draw; keep P:counters
+29295 4 4   # 5-mana hybrid 4/5 trample, expend pump
+29296 2 3 -p:graveyard -card-advantage r:tribe-spirit   # 3-mana 2/2, drain per Spirit spell
+29297 2 2 -p:sacrifice   # 3-mana 1/2 flier
+29298 2 2   # +1/+0 trample Aura, cycling
+29299 3 4   # 4-mana 2/4, threshold flier; keep P:graveyard
+29300 3 3 -p:spells   # 2-mana 1/3 evolve; draws off opponent's spells
+29301 7 7   # 4-mana instant exile + cast it
+29302 3 4 r:equipment -p:sacrifice   # two Treasures + Equipment tutor
+29303 4 4   # 3-mana 2/2 unblockable
+29304 3 3   # 3-mana hard counter
+29305 1 1   # 5-mana 2/2 lifegain taps
+29306 6 6 +removal   # 5-mana steal a tapped creature
+29307 3 4   # creature chain tutor; keep P:sacrifice
+29308 2 2   # 1-mana 1/1 discard evasion granter
+29309 4 4   # 4-mana 2/3 W/U discount + tax
+29310 6 7 +removal r:ramp   # steal X creatures, 6 mana for one
+29311 5 6 r:tribe-pirate   # 4-mana 3/3 flash flier, Pirate taps two
+29312 4 5 r:ramp   # 7-mana 7/7 trample + 5 life
+29313 5 6   # 2-mana 2/3, landfall Jace token draws/surveils; keep P:landfall
+29314 1 1   # forced attack, buyback
+29315 6 8   # 4-mana 4/4, magecraft rummage, second spell sweeps; keep P:spells
+29316 3 3   # 2-mana 2/2 reach
+29317 4 5   # 3-color 0/5 Doran, sac to draw; keep P:sacrifice
+29318 3 4 r:creatures   # creatures tap for any color
+29319 3 4 r:creatures   # convoke double +2/+1
+29320 1 1 -p:spells   # counters only their instants/sorceries, they take 4 instead
+29321 2 2   # 4-mana 1/4 firebreathing
+29322 5 6   # 3-mana 3/2 first strike, recasts noncreature spell; keep P:graveyard
+29323 2 2   # 2-mana 1/1 small-blocker evasion
+29324 2 2   # surveil 5

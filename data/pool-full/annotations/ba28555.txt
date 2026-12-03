@@ -1,0 +1,100 @@
+28555 4 4   # 1-mana instant bounce
+28556 3 3   # 3-mana 2/1 flier
+28557 1 2 -p:sacrifice r:etb   # sac a creature to reset your ETBs; near-blank
+28558 3 5 -ramp   # reanimate a 3-drop permanent twice (seeded P:graveyard kept)
+28559 2 3 -p:counters r:artifacts   # 1/1 lifelink; modular wants artifact creatures
+28560 4 4 -p:sacrifice !low   # symmetric 2-turn phase-out, draw 2, gain 5; sacs its own token
+28561 6 6   # value engine that grows each upkeep
+28562 6 6 -p:sacrifice   # 5-mana ETB destroy; flip is a bonus
+28563 3 3   # repeatable can't attack/block, slow
+28564 5 7   # menace haste; boast fling with fodder (seeded P:sacrifice kept)
+28565 4 4   # 3-mana 4/2 with tempt
+28566 3 3   # cheap haste equipment with tap
+28567 4 4   # draw 2 plus 1/1
+28568 1 1 x   # one-type damage prevention hoser
+28569 3 4 -tutor r:ramp   # landcycling 2; 8-mana finisher
+28570 2 2 !low   # symmetric hand dump on suspend
+28571 4 5 r:spells   # MDFC land / dig for instant or sorcery
+28572 2 3 -e:graveyard r:tribe-pirate   # crew 3 vehicle; pirate lord; opponent discards
+28573 5 5 r:creatures   # 3/3 + 1/1; pump scales with creature types
+28574 1 1   # counters only kicked spells
+28575 7 7 +removal   # permanent steal at X
+28576 2 2   # 4-mana 2/4
+28577 4 4   # 2/1 toxic mana fixer
+28578 5 5 -e:graveyard   # 3/4 flier, conditional opponent discard
+28579 3 4 r:tribe-zombie   # team pump, kicked bonus for Zombies
+28580 3 3   # 2-mana 1/1 flier
+28581 3 4   # saproling on each death (seeded P:sacrifice kept)
+28582 2 2   # sideboard-ish artifact/enchantment exile
+28583 6 6   # 4/4 menace deathtouch plus life loss
+28584 4 4 -p:graveyard   # 3/1 flier with self-encore
+28585 4 4   # modal dig or soft counter
+28586 1 7 r:tribe-vampire   # 2-mana kill only with two Vampires
+28587 5 6   # 4/5; exile own creature card for Clues (seeded P:graveyard kept)
+28588 7 7   # flash -13/-13 plus flip upside
+28589 2 2   # 4-mana double trick
+28590 4 5 r:big-creatures   # 3/3 defender for 2; attacks with a 4-power creature
+28591 2 3 r:lessons   # 0/4 wall; learn
+28592 2 5   # 4/5 for 3 that only untaps on lifegain (seeded P:lifegain kept)
+28593 4 5   # 6-mana 4/4 flier, storm (seeded P:spells kept)
+28594 2 3 r:devotion-W   # grows only white creatures
+28595 4 4   # 1-mana soft pacifism
+28596 4 5   # 3/3 prowess with a ritual copy (seeded P:spells kept)
+28597 2 2   # 1-drop boast drain
+28598 3 3   # tapped cycling land
+28599 6 6   # 5/6 reach that makes tokens
+28600 4 4   # 2/1 that grows, energy first strike
+28601 3 6 r:enchantments   # Aura drain engine; wants Auras
+28602 3 3   # 3/5 with graveyard hate
+28603 2 2   # 4/4 that ramps the opponent
+28604 4 5 r:multicolor   # 2-mana card engine; kicker G/W needs a third color
+28605 2 2 !low   # three 1/1s for you, a 4/4 for the opponent
+28606 2 4 r:tribe-cleric   # 2/2 for 4, grows with Clerics
+28607 3 4 r:creatures   # team pump plus haste on ETB
+28608 4 4 !low   # symmetric exile of cheap creatures/artifacts
+28609 4 6 -p:sacrifice r:tribe-zombie   # deathtouch Zombie lord
+28610 5 5   # 1-mana aura neuter
+28611 3 6 -p:graveyard r:discard   # discard-to-draw engine (seeded P:spells kept)
+28612 3 3   # random destroy, needs three targets
+28613 3 3   # 1/3 flier with small pump
+28614 3 3   # 3/2 trample
+28615 4 4   # 4/2 that attacks indestructible
+28616 1 2   # returns lands from yard (seeded P:graveyard kept)
+28617 1 3 r:artifacts r:ramp   # 12 mana to turn artifacts in library into Myr
+28618 2 5 r:tribe-gate   # grows with Gates
+28619 4 4   # 5-mana 4/4 riot
+28620 1 2 r:artifacts   # regrow artifact/enchantment, conspire
+28621 4 4   # flash two 1/1s plus 2 life
+28622 4 5 r:creatures   # 2/2 reach lifelink; team outlast
+28623 2 4 -p:artifacts r:etb   # rebuy ETB permanents
+28624 4 5 r:big-creatures   # 3/3 trample; impulse on 4+ mana spells
+28625 1 1   # bounces opponent's artifacts; narrow
+28626 7 7   # instant 4 to any target
+28627 6 7 r:morph   # repeatable manifest mana sink; lifegain on face-up
+28628 8 8 -tutor   # 4-mana PW: beasts and pump
+28629 3 6 r:ramp   # 10-mana 10/10 with four cascades
+28630 6 6   # instant X tokens plus team indestructible
+28631 6 6   # 3/3 that flings 3 damage divided
+28632 4 5   # 3/2 haste, delirium 4/3 trample (seeded P:graveyard kept)
+28633 1 1   # slow tapped-artifact pump
+28634 2 3 r:heroic   # 1/3; heroic digs for enchantments
+28635 5 6 r:tribe-warrior   # 3-mana double striker
+28636 3 3   # 2/1 haste (seeded P:vehicles kept)
+28637 2 3 -p:sacrifice r:artifacts   # 4/1 regenerates by saccing artifacts
+28638 3 3   # 0/4 that cashes in for a card
+28639 5 6 r:creatures   # attack counters; level 3 team counters per spell
+28640 2 2   # 4/5 defender
+28641 4 4   # crew 1 first strike trample haste
+28642 4 4 -removal   # 2/2 first strike; Goblin kill is narrow
+28643 2 4 r:devotion-R   # one-sided-ish sweeper if hand is full of red cards
+28644 3 4   # -X/-0 aura with self-mill (seeded P:graveyard kept)
+28645 3 3   # 3-mana rock that animates
+28646 1 5 r:tokens   # populate each turn; blank without creature tokens
+28647 2 3 r:poison   # 1/4 wall; corrupted draw (seeded P:sacrifice kept)
+28648 4 4   # X card advantage paid in life
+28649 2 4 r:heroic   # 2/4 that copies targeting spells (seeded P:spells kept)
+28650 6 6   # Esper attack engine: unblockable connive plus double strike
+28651 3 3   # 1/2 investigate sink
+28652 3 3   # flying first strike trick
+28653 3 3   # 2/2 that pings late
+28654 6 6   # 1-mana mana creature

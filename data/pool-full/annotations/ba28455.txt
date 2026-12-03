@@ -1,0 +1,100 @@
+28455 4 4 -tutor # fetches a basic
+28456 9 9 -p:graveyard # lifelink haste flier that makes growing Rebel waves
+28457 3 4 -p:graveyard r:sacrifice # temporary token; flashback self-sufficient
+28458 3 7 -p:graveyard r:tribe-zombie
+28459 5 6 r:creatures # play creatures/lands off the top
+28460 2 2
+28461 2 2 # cost reduction needs differently named lands
+28462 3 4 # untapped with Vehicles; makes a Pilot
+28463 3 5 r:tribe-any # digs for creatures sharing a type
+28464 2 3
+28465 6 6 # 2-mana edict between two
+28466 6 6 # creatures tap for GG
+28467 4 5 r:ramp # 7-mana 1/7, huge attacks
+28468 1 1 # symmetric hand reset
+28469 4 4 # spell fixing + creature land
+28470 5 6 r:creatures # attack trigger finds creatures
+28471 1 1
+28472 4 4
+28473 4 5 r:spells # transforms off milled instants/sorceries
+28474 4 5 r:creatures # team extort
+28475 3 4
+28476 3 4 r:tribe-vampire
+28477 4 6 r:tribe-shrine
+28478 4 5 -p:counters r:creatures # training supplies its own counters
+28479 3 4 ?:defender # pings per defender creature; ?defender = creatures with defender
+28480 5 5
+28481 3 4 -p:sacrifice r:tribe-fungus|saproling
+28482 3 5 r:enchantments # digs enchantments from top seven
+28483 3 4
+28484 3 3 -tutor
+28485 4 4
+28486 3 3
+28487 8 8 -tutor # 4/4 flying deathtouch with death value
+28488 1 1
+28489 5 5
+28490 3 5 r:devotion-W # white anthem
+28491 3 3
+28492 4 4
+28493 4 4 -p:counters
+28494 7 7
+28495 5 5
+28496 4 5 r:graveyard # clone from any graveyard
+28497 2 2
+28498 1 1
+28499 4 4
+28500 4 4
+28501 5 7 r:etb # copies ETB creatures each turn
+28502 4 4
+28503 4 6
+28504 4 4
+28505 2 2
+28506 3 3
+28507 1 1
+28508 4 5 # returns a power-1 creature on leaving
+28509 4 4
+28510 2 2
+28511 1 1 x # one-color hoser
+28512 3 3
+28513 2 2
+28514 4 4
+28515 2 5 r:counters r:equipment # end-step value needs counters/auras/equipment
+28516 2 2 -p:spells # counters opponent's noncreature spells
+28517 5 5
+28518 5 5 # 6/6 trampler on a Germ, heavy equip
+28519 4 5 -p:graveyard r:discard # mayhem recast after discard
+28520 4 4
+28521 4 4
+28522 4 4
+28523 1 1 # name-a-card in singleton
+28524 4 4
+28525 2 2
+28526 4 6 -p:graveyard r:big-creatures
+28527 3 5
+28528 5 5 -p:counters # undying is self-contained
+28529 3 3
+28530 4 5
+28531 4 6 # improvise and artifact recovery
+28532 1 1
+28533 2 3 r:tokens
+28534 7 7 -p:sacrifice # chain-reaction sweeper on a 4/4 menace
+28535 5 5
+28536 4 5 r:ramp
+28537 1 4 r:counters # costs less per counter
+28538 2 3 -p:graveyard r:multicolor
+28539 1 1 x # Djinn/Efreet hoser
+28540 6 6 # makes a 4/4 Angel every attack
+28541 5 6 r:creatures # anthem + mana doubling
+28542 5 6 r:big-creatures
+28543 5 6 r:tribe-knight
+28544 3 3
+28545 5 6 r:big-creatures
+28546 6 7 r:legendary # casts legendary creatures free
+28547 2 2
+28548 4 4 -p:graveyard # self-mill
+28549 3 3
+28550 3 5 r:burn # 3 damage after noncombat damage
+28551 2 5 r:tribe-merfolk
+28552 3 3
+28553 2 2
+28554 5 5 # mana dork, GG with a big creature

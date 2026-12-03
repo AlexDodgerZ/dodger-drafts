@@ -1,0 +1,100 @@
+27918 4 5 r:tribe-dwarf r:equipment # 3/3 haste, restricted ramp
+27919 6 6 # 2-mana kill on tapped, 5-mana instant otherwise
+27920 2 2 # 6/1 for 5
+27921 3 5 r:legendary r:artifacts # play historic from top
+27922 2 2 # 2/4 reach for 5
+27923 1 1 # vanilla 1/1
+27924 4 5 r:creatures # bolster per tapped creature
+27925 7 7 # free 4 damage divided
+27926 2 2 # aura on their creature, value when it dies
+27927 3 3 # tapped dual
+27928 2 2 # defender that sometimes attacks
+27929 6 6 # 2-mana -X/-X, usually large
+27930 3 3 # 6/6 for 6
+27931 4 4 # instant flier/artifact/ench removal
+27932 4 4 # draw 3 discard 1, cheaper after a spell
+27933 2 3 r:enchantments # aura move cantrip
+27934 6 7 -p:sacrifice r:tokens # 3-mana 7/5 with sac/discard tax
+27935 3 4 r:sacrifice # steal their worst; buyback
+27936 3 4 -p:counters -p:graveyard r:multicolor # converge pinger
+27937 2 4 # XXUUU graveyard copies
+27938 3 3 # cantrip lifelink aura
+27939 2 2 # 1 damage to nonfliers
+27940 2 2 # 4-mana 2/2 lifegain
+27941 1 1 # life reset
+27942 8 8 -p:sacrifice # saga: kill, threat, draw 2
+27943 4 5 # prowess trampler, transforms
+27944 2 6 -p:sacrifice r:artifacts # 8/8 haste; sac artifacts for energy
+27945 5 5 # flash 3/4, team indestructible
+27946 3 6 -p:artifacts r:tribe-beast|bird # copies beasts/birds
+27947 3 3 # discard hand, tutor 3
+27948 2 2 # 1/1 pumper
+27949 7 8 r:ramp # 7-mana 6/6 haste edict on attack
+27950 4 4 r:tribe-merfolk # bounce cantrip
+27951 5 5 # exile, gives a 4/4 flier
+27952 3 3 # colorless utility land
+27953 3 3 # 3/3 surveil
+27954 6 6 # recurring sacrifice aura
+27955 5 5 # 2/3 reach surveil 2, token sink
+27956 2 3 # sac-outlet drain
+27957 1 1 # singleton: near blank
+27958 4 4 -p:graveyard # 4/2 + raise dead
+27959 3 3 # 3/3 flanking
+27960 2 2 # slow pinger
+27961 3 3 # sorcery noncreature removal
+27962 2 3 # 1/1 squirrel, rebuy on deaths
+27963 6 6 # cheap tapping equipment
+27964 3 3 -p:sacrifice # 3/3 for 4
+27965 6 6 # X instant kill
+27966 5 5 # 2/3 flier tapper
+27967 3 3 # +3/+0 must attack
+27968 3 3 # 3/4 reach or 2/3 + 1/1
+27969 5 5 # 1-mana stun or kill attacker
+27970 3 5 r:equipment # 2/4; artifact mana, equipped fly+haste
+27971 3 4 r:creatures # menace + card theft
+27972 2 2 # 2/1 graveyard hate
+27973 5 6 r:tribe-villain # 3-color 3/3 connives each combat
+27974 7 7 # 4/4 flier for 4
+27975 4 4 -p:graveyard # cantrip scry 2, flashback
+27976 2 2 # mass tap
+27977 3 3 # symmetric draw
+27978 4 4 -p:graveyard # 2/1, thopter later
+27979 3 3 # recurring +2/+0
+27980 2 4 # flier grows with artifacts
+27981 2 3 -p:enchantments # death-fueled mana
+27982 5 7 r:lifegain r:tribe-angel|cleric # 2/4 flier, team anthem at +7 life
+27983 3 4 r:ramp # 7-mana instant exile
+27984 9 9 # bomb
+27985 3 4 r:ramp # 4/3; team pump at 8 lands
+27986 2 2 # 1/1 regen
+27987 3 3 -tutor # 2/2 that ramps a Plains
+27988 8 8 -p:sacrifice # 5 bodies + goblin-sac burn
+27989 4 5 r:creatures # team pump finisher
+27990 1 1 # symmetric tokens
+27991 6 6 # instant kill or 2/2
+27992 3 6 r:artifacts # PW artifact ramp/tutor
+27993 3 3 # 3/4 for 3 with discard cost
+27994 2 2 # slow tutor
+27995 5 5 # 4/4 flier + disenchant/lifegain
+27996 4 5 -p:graveyard r:artifacts # 2/3 flier, artifact regrowth
+27997 5 5 # 3/2 ninja card advantage
+27998 5 5 # 4/3 explores
+27999 4 4 # kills power 4+
+28000 3 3 # 1/2 horsemanship
+28001 4 4 -p:graveyard # raise dead / 2/2, entwine
+28002 6 7 r:multicolor # kicked steals a creature
+28003 3 3 -p:graveyard # tapped Plains
+28004 3 3 # bolster 4 instant
+28005 3 6 r:discard # discard payoffs: counters/treasure/fight
+28006 4 4 # -4/-2 instant
+28007 5 5 # ping, tap, lifegain artifact
+28008 5 6 r:ramp # X draw instant
+28009 2 6 # food artifacts, lifegain tokens/counters
+28010 5 5 -p:graveyard # regrowth body, eternalize
+28011 6 6 # 4/3 flier + flier/artifact/ench kill
+28012 6 6 # saga: draw, then big flier
+28013 4 4 # rummage on attack, burn on discard
+28014 3 5 # flying + sac pump aura, returns
+28015 4 4 # repeatable draw artifact
+28016 1 3 r:tribe-ally # land animator for allies
+28017 3 5 r:sacrifice # counters + life on deaths

@@ -1,0 +1,100 @@
+20150 1 1   # protects lands from aura/destruction; blank
+20151 3 4   # landfall counters, channel man-land
+20152 4 4 -p:sacrifice   # 2/1 reach, counter, double strike
+20153 3 4 r:creatures   # 1-mana 2/3 vehicle, crew 1
+20154 5 5   # 3/4 trample, exert copies
+20155 2 2   # 2/1 rarely pumped
+20156 2 2 -removal   # land destruction with cycling
+20157 4 4   # 3/2 graveyard hate that grows
+20158 5 5   # 4/3 rummager
+20159 3 3   # 2/1 rummager
+20160 3 3   # 2/2 flicker gamble
+20161 2 2   # unblockable equipment, fragile
+20162 4 6 r:tribe-bird|soldier   # 6-mana 3/5 flier lord
+20163 3 3   # 2/2 with pump for life
+20164 5 5   # 4/4 reach trample with late power-up
+20165 3 5 -p:graveyard r:spells   # recast a spell from yard
+20166 3 3   # 4-mana 3/3
+20167 1 1   # weak trick
+20168 2 2   # mill = life total
+20169 1 1   # puts dead creatures on top
+20170 3 3   # 6-mana 5/6 vanilla
+20171 3 3 -p:graveyard   # counter twice via flashback
+20172 2 2   # colorless land, small evasion
+20173 4 4 -p:graveyard   # tapped land with reanimation late
+20174 2 2   # pump-then-sacrifice
+20175 5 6 r:tribe-rat r:multicolor   # 2/4 + snail; UBR sac burn/draw (P:sacrifice kept)
+20176 3 3   # +2/+2 equip 3
+20177 4 5   # 2/2 first strike, delirium double strike
+20178 6 6   # 1 mana for 2 or 4 damage
+20179 3 3 -p:graveyard   # 2/1 surveil
+20180 1 6   # needs snow permanents (P:snow kept)
+20181 3 3   # 3-mana 4/1
+20182 7 7   # 3/3 first strike, pings their board
+20183 4 4   # 2/2 with recurring +2/+0
+20184 6 6   # flier lord-ish with token sink
+20185 5 5   # 5/5 trample + ramp adventure
+20186 2 2   # 1/1 unblockable enabler
+20187 6 7   # 1-mana kill with sac or 5-mana kill (P:sacrifice kept)
+20188 6 6   # modal tokens/pump/kill
+20189 6 6   # 5-mana 4/4 flier land-blighter
+20190 3 3   # +2/+0 equipment
+20191 2 2 -tutor -removal   # land destruction ramp
+20192 3 3 -p:artifacts   # 3/4 vehicle crew 2
+20193 4 4   # ninja card draw
+20194 2 3 r:artifacts   # looter rock
+20195 5 5   # ping each end step + impulse
+20196 5 5   # instant bounce cantrip
+20197 7 8 -p:sacrifice r:equipment   # 4/4 + equipment double strike
+20198 5 5   # 2-mana instant -5/-5 conditional
+20199 4 4 -p:graveyard   # 2 + 2 from yard; doubler
+20200 5 5   # 3/3 trample haste, attack pump
+20201 7 7   # double lord + worm each upkeep
+20202 7 7   # instant destroy creature + surveil
+20203 2 3 -p:graveyard r:spells   # random instant regrowth with rebound
+20204 3 3   # 1-mana dig
+20205 4 4   # 2/2 + loot walker
+20206 3 3   # 1/1 shadow attacker
+20207 5 5 -ramp   # reanimate permanent; flip makes fliers
+20208 5 5   # 3/3 flash regenerate
+20209 6 6 +removal -ramp   # steal anything, UUU
+20210 2 3 r:etb   # temporary copy
+20211 2 2 -tutor   # basic lands to hand or extra drops
+20212 1 1 ?:gold   # ?gold = multicolored creatures; ps would be 3
+20213 1 1 -removal   # pseudo-shroud aura
+20214 4 5   # two thopters + drain by artifacts
+20215 4 6   # 4/4 copying enchantments (P:enchantments kept)
+20216 6 6   # 3/3 + two 2/2 zombies
+20217 5 5   # 2-mana bounce + 1/1 army
+20218 4 4   # 3/3 + 1/1
+20219 3 3   # cantrip grave hate or artifact/enchantment wipe
+20220 3 3   # haste/trample/first strike equip 1
+20221 1 1 x   # only vs black creatures
+20222 2 5 -p:enchantments r:legendary   # legends make food; food pump attacks
+20223 4 4   # 3-mana 5/5 trample, punishing drawback
+20224 3 3   # +1/+1 equipment with disenchant
+20225 6 6   # 2/1 explore twice
+20226 5 5   # 3/3 flash ambush, extra 3/3 on their turn
+20227 2 2   # 1/1 regenerate discard
+20228 2 2 -p:graveyard   # 5-mana 3/5
+20229 6 6   # modal: kill flier/enchantment or draw+food
+20230 5 5 !low   # 3-mana instant exile; they get a free random sideboard card
+20231 5 5   # 1/4 repeatable small reanimation
+20232 4 4 -p:counters   # 2-mana flier, 2/3 with raid
+20233 2 2   # 5-mana 3/3 trample
+20234 3 4 r:creatures   # pumps on each ETB
+20235 5 6 r:sacrifice   # 2/5 that makes tokens when permanents leave
+20236 6 6   # bite with replicate
+20237 3 3   # 2/3 rummage sink
+20238 1 1 -p:graveyard   # mill opponent
+20239 1 1   # self-mill 1/1
+20240 4 5 -p:graveyard r:discard   # 2/1 menace; mayhem from discard
+20241 4 4   # instant impulse three
+20242 3 3   # 1/3 menace
+20243 3 3   # 2/1 flash regenerate
+20244 4 4   # 1/4 pseudo-fog engine
+20245 1 3   # needs basic land in yard (P:graveyard kept)
+20246 1 1   # card disadvantage discard
+20247 6 6   # repeatable flier pinger / fighter
+20248 2 5 r:tribe-bird   # bird-tap bounce engine
+20249 8 8   # two 5/5 fliers, encore

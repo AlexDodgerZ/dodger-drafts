@@ -1,0 +1,100 @@
+14562 5 5   # 3-mana 3/3; discard-on-attack experience pump
+14563 5 5   # 2-mana 2/2 with ETB pump; adventure -1/-1 sweep
+14564 8 8 -p:graveyard   # 4-mana 3/4 flier recasting cheap permanents each turn
+14565 1 1   # only flips opposing face-down creatures
+14566 1 1   # 1-mana 2/2 that rarely attacks or blocks
+14567 4 4   # 2-mana 2/2 with pump
+14568 3 3   # cantrip aura haste
+14569 4 4   # fabricate 2 on 3 mana
+14570 1 3 r:etb   # copies your triggers or activations three times
+14571 1 1 x   # nonbasic land hoser
+14572 7 7   # 5-mana 4 dmg instant + pick best of four
+14573 1 1 -removal   # land destruction
+14574 2 2 -p:snow   # 3-mana 2/3; swampwalk needs opponent snow swamps
+14575 4 5 r:creatures   # 4-mana 3/3 first strike; coven double strike
+14576 6 6   # 4-mana 5/3 haste trample vehicle
+14577 3 3   # +3/+0 first strike trick
+14578 5 6 r:reanimation   # 5-mana 3/3 persist; draws on graveyard returns
+14579 2 3 -e:graveyard r:sacrifice   # 3-mana 1/1 death discard
+14580 5 5   # 4-mana 4/3 menace + cheap counter adventure
+14581 8 8   # 4 dmg drain + 4/4 army
+14582 6 6   # squad; attacking Ninja tokens every combat
+14583 3 3   # defensive instant: kill attackers that connect
+14584 4 4   # 5-mana reanimate creature
+14585 4 5 r:creatures   # creates 1/1 flying copies of revealed creatures (both players)
+14586 1 1   # weak lifegain enchantment
+14587 7 8   # removal + card-flow walker; better with sac fodder
+14588 3 3 -removal   # 6 face damage or cycle
+14589 5 7   # 5-mana 3/5 reach; delirium three spiders
+14590 3 3   # attack pump or cycle
+14591 2 2   # defender 1/4 reach regenerator
+14592 4 4   # free +4/+4 trick
+14593 4 4   # +1/+1 lifelink aura that kills an x/1
+14594 4 5 -p:graveyard r:lifegain   # double creature regrowth; free after gaining 3
+14595 1 1 -p:enchantments   # slow damage doubler
+14596 1 3 r:tribe-any   # colorless mana per shared creature type
+14597 7 7 -p:graveyard   # 2-mana instant kill, flexible
+14598 5 5   # 2-mana 3 dmg to attacker/blocker
+14599 7 7   # 6-mana 5/5 flier, steals on death
+14600 3 3 -e:graveyard   # 2-mana 1/1 ETB opponent discards
+14601 4 4   # flash 2/2 flier + trick
+14602 8 8   # 6-mana 5/5 flier with catch-up value
+14603 7 7   # X vigilant 2/2s; flips to Teferi
+14604 2 5 -p:sacrifice r:artifacts   # 6-mana 3/4; sac artifacts for +3/+3 trample
+14605 4 6 r:creatures   # 7-mana team +10/+10 finisher
+14606 2 4   # 3-mana 2/1 sac-a-creature pinger
+14607 1 1 -recursion   # shuffle graveyard cards back
+14608 3 3   # 7-mana 5/6 reach with cycling
+14609 5 5   # 5 dmg to flier or +3/+3; entwine both
+14610 2 2   # 2-mana 2/2; discard-hand ritual
+14611 1 3   # 7-mana; all spells rebound
+14612 4 4   # 1-mana lockdown aura
+14613 2 4 r:artifacts   # dig for blue/artifact card + unblockable finisher
+14614 4 6 r:creatures   # 6-mana token doubler with rebound
+14615 7 7   # X exile removal; they get 2/2s
+14616 3 3   # 2-mana rock with fixing
+14617 2 2   # suspend-3 mana rock
+14618 6 6   # 4-mana 5/5 shroud, fading 3
+14619 2 2   # creature counter
+14620 3 3   # counter + first strike + 2 life
+14621 3 5 r:counters   # 2-mana grower; spends +1/+1 counters to draw
+14622 8 8   # 6-mana 6/6 menace pinger, Blood draws
+14623 4 4   # 4-mana impulse 2 with mana to cast them
+14624 6 7 r:tokens   # 4-mana 4/4; sac on attack for tokens/draw/burn
+14625 6 6   # 3-mana 2/2 flier; edict or draw
+14626 1 4 -p:sacrifice r:tribe-doctor r:vehicles   # saga tutors Doctors/companions/Vehicles x3
+14627 2 3 r:heroic   # 4-mana 2/3; flips to 4/5 with two Auras
+14628 4 5 r:artifacts   # Food + earthbend land creature; scales with Foods
+14629 4 6 r:devotion-B   # BBB 2/3; drains per black creature ETB, sac to draw
+14630 4 4   # 6-mana 18/6 vanilla, chumpable
+14631 3 5 r:x-spells   # 2-mana 1/4; card selection on X spells
+14632 4 6 r:poison   # 4-mana 6/6; ETB sac a creature unless corrupted (or fodder)
+14633 5 5   # 3-mana 1/3 flier double strike vigilance
+14634 2 5 r:card-draw   # cat per second draw each turn
+14635 5 6 r:creatures   # 4-mana 4/4 anthem for multi-type non-Humans
+14636 3 4 r:heroic   # 2-mana 2/2; valiant rummage
+14637 6 7   # 5-mana 5/5 sac-to-draw engine, returns as artifact
+14638 3 5 r:creatures r:tokens   # */* equal to creature count
+14639 6 6 -p:sacrifice   # saga: 6 dmg removal + artifact kill + mana
+14640 4 4   # 3-mana 4/2 attacker, 2/4 blocker
+14641 2 4 r:heroic   # 4-mana 2/2; 2 dmg each time you target it
+14642 3 3   # 5-mana 6/3; locks your other attackers
+14643 5 6   # 4-mana 2/4 double strike prowess
+14644 2 2   # 1-mana bounce enchanted permanent
+14645 2 2   # 5-mana bounce with storm
+14646 6 6 -p:graveyard   # 6-mana 6/6 trample; mutate regrowth
+14647 5 5   # 3-mana 3/2 repeatable tap-down + copy
+14648 5 7 -p:counters   # 7-mana; exile creature on ETB/attack; affinity for artifact creatures
+14649 7 7 -tutor   # 5-mana 5/4 trample + initiative
+14650 3 3   # 1-mana instant 2/2 + graveyard hate
+14651 2 3 r:tribe-vampire   # 5-mana 3/3 Vampire pump
+14652 7 7   # repeatable draw that cheats creatures in as tokens
+14653 3 3 -removal -sweeper   # 4-mana 4/4 trample with coin-flip risk
+14654 4 4   # 1-mana 1/1 menace, treasure maker, pump
+14655 2 6 r:card-draw   # 0/4; 3 dmg per second draw
+14656 1 1 x   # multiplayer curse (attackers gain life)
+14657 5 6 -p:graveyard r:big-creatures   # instant -3/-3 + regrowth with 4-power creature
+14658 3 3   # 2-mana 0/4 bounce-on-block
+14659 5 5   # 6-mana 13 dmg + LD
+14660 1 1   # 1-mana 1/1 swampwalk
+14661 5 6 r:equipment   # 3 mana: 2/2 double strike; cheaper equips

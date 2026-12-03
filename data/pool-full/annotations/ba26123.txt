@@ -1,0 +1,100 @@
+26123 7 7 r:tribe-assassin   # 4-mana instant kill, often draws; freerunning wants Assassins
+26124 2 3 r:ramp   # 8-mana 6/6 regen
+26125 2 4 r:artifacts   # 2-mana 2/1; draws when an artifact entered
+26126 3 3   # counterspell, cheap with raid
+26127 3 3   # discard one, draw two
+26128 5 5   # 4-mana 3/3 flier scry 2
+26129 3 3   # 3-mana 2/1 dethrone
+26130 2 2   # 5 mana: gain 6, draw 1
+26131 3 4 r:creatures   # counter on each creature
+26132 2 3 r:equipment   # 2-mana 1/3; 2/4 vigilance equipped
+26133 2 3 r:artifacts !low   # needs artifact + enchantment + land targets; often uncastable
+26134 5 5   # 2-mana instant 4 to tapped creature or kill enchantment
+26135 2 2   # 4-mana 1/6 wall
+26136 3 3   # 3-mana 2/2, 3/3 attacking
+26137 4 5   # 5-mana 4/4 3-color; counters on deaths; keep P:sacrifice
+26138 3 3   # 4-mana 2/4 symmetric upkeep ping
+26139 5 5   # 4-mana 4/4 flying vehicle crew 2 plus 1/1
+26140 2 4 r:multicolor r:artifacts   # ~8 mana in two colors; 5/5 vig trample draws per artifact color
+26141 2 3 r:etb   # 1-mana flicker; protection or ETB reuse
+26142 7 7   # 4-mana 4/2 flash flier, loots, returns as token
+26143 3 3   # 3-mana 2/1 flier / morph
+26144 2 4   # counter trick; copies per spell; keep P:spells
+26145 1 2   # sac artifacts to mill; keep P:artifacts,sacrifice
+26146 4 4   # +2/+2 instant plus land drop
+26147 3 5   # 5-mana instant -X/-X; keep P:graveyard
+26148 5 5 -tutor -card-advantage -recursion   # 5-mana 6 damage; Chandra search near-blank
+26149 3 5 r:multicolor   # kicked WW one-sided-ish wrath; unkicked kills only yours
+26150 2 3 r:tribe-merfolk   # instant counters; second for Merfolk
+26151 6 6   # 5-mana 3-color 3/3 flying haste card-draw
+26152 8 9 r:ramp   # 8-mana Archon bomb
+26153 3 4 -p:graveyard r:spells   # 2/2 army; recurs an instant/sorcery to top
+26154 5 5   # 6-mana wrath
+26155 3 4 r:sacrifice   # 1-mana 1/2, death drain 2
+26156 7 7   # scry2+draw twice, then 4/3 token maker
+26157 2 2   # artifact/enchantment removal
+26158 4 4   # flash equip, unblockable; equip 3
+26159 3 4 r:lifegain   # 3-mana 2/4 vig; cost reduction with lifegain
+26160 2 2 -p:counters   # 2-mana 1/1 bloodthirst flanking
+26161 4 4   # +2/+2 flying trick plus Jace token
+26162 3 3   # flash aura +1/+1 regenerate
+26163 3 3   # 3-mana 4/4 defender, pay 3 to attack
+26164 1 1   # symmetric creature tax
+26165 3 5   # 6-mana 4/4 landfall +4/+4; keep P:landfall
+26166 5 6 r:creatures   # 6-mana PW, +1 counter each turn
+26167 4 4   # 3-mana 3/2 flash, hexproof another
+26168 5 6   # 4-mana 3/3 menace grows; keep P:graveyard
+26169 6 7 r:creatures   # 3-mana PW counters / soldiers
+26170 4 5 r:artifacts   # 4-mana 3/4; sac artifact: counter + draw; keep P:sacrifice
+26171 4 4   # equip 3, zombie tokens on damage
+26172 7 7   # 3-mana instant kill creature or PW
+26173 2 4 r:equipment   # 2-mana 1/1 grows with Auras/Equipment; Junk on death
+26174 6 6   # X hydra with trample, death draws
+26175 2 4 r:artifacts   # */3 counting artifacts/enchantments; keep P:enchantments
+26176 2 2   # slow land ramp enchantment
+26177 2 2   # 4-mana 2/3 flash; threshold minor; keep P:graveyard
+26178 3 3   # draw per Island; ~3-4 in two colors
+26179 6 6 r:legendary   # 3-mana instant 4 damage, cheaper with legend
+26180 5 5   # 6-mana 6/3 regen, temporary 6 drain
+26181 3 3 -p:sacrifice r:tribe-sliver   # 4-mana 3/3; grows off opponent's creatures dying
+26182 3 3 -p:counters   # 3-mana 3/1 bloodthirst
+26183 3 4 r:multicolor   # 2-mana clue engine on combat damage; G ability; keep P:graveyard
+26184 5 5   # 5-mana wrath
+26185 2 2 -p:graveyard   # wheel your hand; self flashback
+26186 3 3   # 2-mana 1/2, grows once via energy
+26187 3 4 r:creatures   # equip 1, attacks alone +1/+1 per other creature
+26188 5 5   # 5-mana sorcery kill + 3 life
+26189 4 4   # 2-mana 2/2 persist pinger; discard cost
+26190 4 5 r:spells   # 3-mana 4/2; ping on instant cast in opponent's turn
+26191 3 6 r:discard   # 6-mana instant kill nonblack; madness B
+26192 3 4 r:creatures   # mass tap finisher
+26193 1 1   # small creatures unblockable once
+26194 4 5 -ramp -fixing r:tokens   # token anthem; discard for 4 to attacker/blocker
+26195 2 3 r:card-draw   # 5-mana 3/3, grows on second draw
+26196 3 4 -tutor r:lifegain   # 3-mana 3-color 2/3; 111-life clause irrelevant
+26197 4 4   # 3-mana 2/2 frost ETB
+26198 4 4   # 2-mana 2/2 deathtouch
+26199 6 6   # 4-mana 4/4 surveil 2 card draw; keep P:graveyard
+26200 3 3   # 5-mana 3/4, borrow abilities
+26201 2 2   # 2-mana 0/4; PW recursion near-blank
+26202 2 2 -e:graveyard   # 1-mana opponent discard
+26203 3 3   # 4-mana 2/2 flier pro blue
+26204 2 2 -sweeper   # symmetric land destruction on a 5-mana 3/3
+26205 6 7 -p:sacrifice   # 3-mana 3/2 menace ward; pests per spell; keep P:spells
+26206 3 4 r:multicolor   # 4-mana 2/2 flier, 3-color counters
+26207 3 3   # draw 3 discard 2
+26208 2 3 r:ramp   # 8-mana 1/1 makes 7/7s
+26209 4 4 -p:graveyard   # 4-mana instant 3/3, self flashback
+26210 5 5   # 5-mana 4/4 hexproof
+26211 2 2   # creature counterspell
+26212 1 1   # ritual for one spell
+26213 4 4 +fixing   # 6-mana 4/5 drain 2 scry 2; land-fixer mode
+26214 4 4   # X land-creature tokens
+26215 6 6   # 3-mana modal gold Knight
+26216 1 4 r:sacrifice   # threaten; 1 mana with menace
+26217 2 4 r:etb   # 4-mana 1/4 flicker
+26218 9 9   # Garruk bomb
+26219 2 2   # attack safely
+26220 5 5 -p:enchantments   # 4-mana 3/4; goad aura on own creature = +2/+2 attacker that investigates
+26221 2 2   # 2-mana 1/1 mostly unblockable
+26222 3 5 r:counters   # counter doubler; overload

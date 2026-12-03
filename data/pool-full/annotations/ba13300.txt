@@ -1,0 +1,100 @@
+13300 1 1 -ramp   # X to untap X lands nets no mana
+13301 1 1 x -recursion -p:graveyard   # only vs opponent discard
+13302 6 7 r:tribe-any   # X Dwarf tokens then Dwarf anthem
+13303 5 5   # scry-2 cantrip, kicker land drop
+13304 2 4 r:tribe-merfolk|faerie
+13305 1 3 r:tribe-any
+13306 4 5 r:big-creatures   # two tokens; station 6 to 4/4 flier
+13307 3 3
+13308 6 7 r:ramp   # 7-mana 10/10
+13309 3 4 r:artifacts   # wants Treasure mana
+13310 4 4
+13311 2 3 r:multicolor   # W activation
+13312 6 6   # flash exile mv3+, opp draws; monarch later
+13313 3 3
+13314 4 4 -recursion -p:graveyard   # tap ability useless 1v1 (goaded creature attacks you)
+13315 4 4
+13316 2 2
+13317 2 5 r:tribe-cat
+13318 8 8 -p:graveyard -p:landfall
+13319 2 2
+13320 3 3 -recursion -e:counters   # commander text dead
+13321 5 5
+13322 3 3
+13323 1 1
+13324 7 8 r:creatures
+13325 4 4
+13326 2 2
+13327 3 4
+13328 2 2
+13329 5 6 -p:artifacts
+13330 1 2 r:heroic   # needs to be enchanted
+13331 6 6
+13332 2 5 r:tribe-giant
+13333 5 5
+13334 2 5 r:devotion-W
+13335 4 4
+13336 4 5 r:creatures
+13337 3 5 r:enchantments
+13338 4 5
+13339 3 4 -p:counters r:sacrifice   # revolt
+13340 3 3
+13341 7 7 -p:graveyard   # aftermath is self-sufficient
+13342 2 2
+13343 1 4 -p:spells r:heroic
+13344 5 5
+13345 2 2
+13346 5 6
+13347 2 4 r:tribe-any
+13348 3 3 -recursion
+13349 9 9
+13350 5 5
+13351 5 5   # 3-mana 4/3 flying vehicle, pay to make it a creature
+13352 4 4
+13353 2 2
+13354 3 3
+13355 3 3 !low   # phases out excess creatures on your turn only
+13356 2 2
+13357 2 5 -p:artifacts r:tokens   # sac outlet pinger
+13358 3 3
+13359 5 5   # tap their team + loot equipment
+13360 1 1
+13361 1 4 r:equipment r:vehicles
+13362 2 5 r:equipment r:counters
+13363 1 1
+13364 2 2 -p:sacrifice   # sacrifices a land, not fodder
+13365 3 3
+13366 2 4
+13367 3 3
+13368 3 3
+13369 4 4
+13370 3 3
+13371 3 3 -p:graveyard
+13372 1 3 -p:graveyard r:discard
+13373 3 3 -tutor +fixing
+13374 3 3
+13375 4 6 r:ramp
+13376 3 4 r:graveyard
+13377 4 5 -p:sacrifice r:creatures
+13378 3 4 r:card-draw
+13379 3 3
+13380 3 3 -tutor   # partner search is named-card
+13381 2 2 -p:graveyard
+13382 5 6 r:tribe-faerie
+13383 3 3
+13384 4 4
+13385 1 4 r:ramp !low   # creature-mana only; mana dorks
+13386 4 4
+13387 4 4
+13388 5 6 r:ramp
+13389 3 3
+13390 4 4 -tutor +fixing
+13391 7 7
+13392 6 6   # repeatable free spell from their library
+13393 3 4 r:legendary
+13394 3 3
+13395 3 4
+13396 4 4
+13397 3 3
+13398 2 2
+13399 5 6 r:big-creatures

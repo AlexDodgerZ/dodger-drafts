@@ -1,0 +1,15 @@
+0 5 6 -p:counters r:big-creatures   # charge counters, not +1/+1; station wants big tappers
+1 4 7 r:ramp   # mass reanimation; needs creatures in yard and mana
+2 4 5   # 5/4 for 5; sac artifact/creature on attack for card
+3 4 4   # natural land drops trigger it; light preference
+4 6 7 r:lifegain   # card engine; life as resource
+5 2 4 r:creatures !low   # matching P+T copies unreliable in 40-card singleton
+6 6 7 +removal r:tokens   # swap your worst for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # kinship
+8 2 2   # mild tempo, durdly
+9 5 7 -ramp +removal r:ramp   # 7-mana steal anything, split second
+10 5 5   # 3/2 raid card draw each attack
+11 5 5   # 6-mana double bounce/tuck instant
+12 3 6 r:sacrifice   # threaten + rummage; great with sac outlet
+13 5 5   # 4 face + 1 ping; flip side is a bonus
+14 4 4 +removal   # 6-mana instant: turn their bomb into a lesser creature

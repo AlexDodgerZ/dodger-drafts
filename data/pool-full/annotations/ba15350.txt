@@ -1,0 +1,100 @@
+15350 4 5 -removal -sweeper -p:graveyard r:tribe-dinosaur # 3/3 haste token then a land; dino escape/mana
+15351 3 4 r:spells # 7/5 for one attack; second-spell proliferate keeps it around
+15352 3 4 # 5-mana 3 dmg, threshold 5
+15353 2 3 -p:graveyard r:creatures # extra combat, flashback self-sufficient
+15354 4 5 r:lifegain # 1-mana trick scales with lifegain
+15355 4 4 # four 1/1s plus a 3/3 for 6 if echo skipped
+15356 1 5 r:artifacts # needs artifact creatures to fetch
+15357 4 4 # deathtouch-like 1/1 flier
+15358 3 3
+15359 2 2
+15360 3 3
+15361 2 2 # 5-mana 3/3, green-only text
+15362 4 5 r:spells # flurry drain
+15363 7 7 -burn -fixing # anthem + fight walker
+15364 3 3
+15365 3 6 -ramp r:ramp # 7-mana mass return
+15366 5 6 r:ramp # 7-mana one-sided-ish wipe of all nonland permanents
+15367 3 4 r:artifacts # copy best artifact/enchantment
+15368 1 2 -p:graveyard r:tribe-elf
+15369 3 3
+15370 2 2
+15371 5 5
+15372 3 5 r:tribe-rogue
+15373 8 8 -p:graveyard # self-mill mode
+15374 5 6 r:creatures
+15375 4 6 r:tribe-goblin|orc
+15376 7 7
+15377 4 5
+15378 3 3
+15379 5 6 -p:graveyard # recasts itself from yard
+15380 2 2 # opponent usually pays 2
+15381 3 3 -p:spells -p:sacrifice # food comes from opponent's spells
+15382 3 3
+15383 1 1
+15384 3 4 r:creatures
+15385 3 4 r:tokens
+15386 5 5
+15387 3 3
+15388 4 6 r:tokens # symmetric edict; wants fodder
+15389 3 4 r:etb # blink/protect
+15390 1 3
+15391 2 2
+15392 3 3
+15393 5 6 -p:graveyard r:tokens # encore self; symmetric sac/discard wants fodder
+15394 5 5
+15395 1 1 x # Forest hoser
+15396 3 3
+15397 2 3 r:graveyard # self-mill payoff
+15398 3 3
+15399 6 6
+15400 1 4 r:artifacts # colorless creature payoff
+15401 4 4
+15402 7 7 r:creatures
+15403 7 7 -e:tokens # token goes to opponent
+15404 3 3 -ramp
+15405 2 2
+15406 5 5 # X = Mountains; ~5-6 dmg in two colors
+15407 6 6
+15408 2 2
+15409 6 7 r:etb # copies an ETB creature each attack
+15410 4 6 r:big-creatures
+15411 3 3 -e:graveyard # opponent discards
+15412 5 5
+15413 4 4 # in 1v1 both choices hit only opponent's artifacts/enchantments
+15414 3 3
+15415 7 8 r:creatures
+15416 5 7
+15417 3 3
+15418 4 5 r:ramp # suspend option
+15419 4 4
+15420 7 7
+15421 5 5 -burn
+15422 2 2
+15423 4 4
+15424 4 4 -p:sacrifice # sacrifices a Forest
+15425 3 3
+15426 3 3
+15427 1 1 r:legendary
+15428 3 3
+15429 6 7 r:tribe-human
+15430 4 4
+15431 5 5
+15432 5 6
+15433 4 5 r:big-creatures # ETB reanimate small creature; station 10 slow
+15434 6 6
+15435 3 5 -p:graveyard r:discard r:spells # madness + spell regrowth
+15436 7 7
+15437 2 2
+15438 5 5
+15439 1 1 # feeds opponent cards
+15440 3 5 r:big-creatures
+15441 5 6 r:creatures
+15442 2 2
+15443 4 4
+15444 3 6
+15445 4 4
+15446 3 5 -p:graveyard # flashback self; wants fodder
+15447 3 4 r:poison
+15448 2 6
+15449 3 5 r:equipment # equip targets your creature: draws

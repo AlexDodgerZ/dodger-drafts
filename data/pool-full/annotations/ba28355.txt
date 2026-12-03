@@ -1,0 +1,100 @@
+28355 5 6 r:tribe-cleric|rogue|warrior|wizard # O-ring, cheaper with party
+28356 2 5 -p:sacrifice r:tribe-any # type lord enchantment
+28357 2 2
+28358 7 8 r:ramp # 6/6 flier ward 3, draw three
+28359 2 4 r:tribe-ogre
+28360 6 6 # scalable sweeper body
+28361 2 2
+28362 5 5
+28363 5 5 -tutor # Forest landcycling
+28364 3 4 -p:graveyard r:creatures
+28365 3 5 r:tokens
+28366 6 6
+28367 2 2 # clone sized by differently named lands
+28368 5 5 # edict + discard + 3 life
+28369 2 2
+28370 4 4
+28371 4 4
+28372 4 4
+28373 4 4
+28374 3 3
+28375 3 3
+28376 1 1
+28377 3 5 r:heroic
+28378 2 5 r:sacrifice # needs fodder to sac
+28379 2 2
+28380 2 2
+28381 2 2
+28382 5 6 -p:graveyard r:scry # 3/8 lifelink flier; replays surveilled cards
+28383 2 2
+28384 4 5 -p:sacrifice r:artifacts # Treasure per historic spell
+28385 4 4
+28386 4 4
+28387 3 4 r:big-creatures
+28388 5 5
+28389 6 6 -p:graveyard # recover is self-sufficient
+28390 3 5 r:graveyard # draws when you use graveyard cards
+28391 5 5
+28392 4 4 # slow one-sided-ish wipe
+28393 1 1
+28394 4 4 # deathtouch 2-drop; spell only after opponent's second draw
+28395 4 4
+28396 2 2
+28397 2 2 -tutor -removal # colorless land, hits nonbasics
+28398 6 7 r:graveyard # looter that flips at 14 cards
+28399 3 5 r:artifacts # historic permanents become 7/7s
+28400 3 4 r:tribe-bat|bird|mouse|rabbit
+28401 7 8 r:ramp
+28402 8 8 # 6/6 that swaps your worst creature for their best
+28403 3 3
+28404 3 3
+28405 4 5 r:ramp
+28406 2 3 r:tribe-beast
+28407 1 1 # name-a-card exile, near blank in singleton
+28408 2 2 -removal
+28409 2 5 ?:colorless-mana !low # {C} in cost; kickers bounce/exile. ?colorless-mana = sources of {C} (Wastes, colorless lands, Eldrazi Spawn/Scions)
+28410 4 4 # GG each main phase, or flier fight
+28411 4 4
+28412 3 5 r:tokens # symmetric sacrifice; tokens feed it
+28413 3 3
+28414 5 5 # repeatable -1/-1 counter + tap
+28415 6 6
+28416 3 3
+28417 1 1
+28418 5 5
+28419 4 4
+28420 3 4 r:creatures
+28421 6 6 # clone that locks down the copied creature
+28422 2 4 r:morph
+28423 4 6 r:counters # one-sided bounce with counters
+28424 4 4 -p:graveyard # mills its own lands
+28425 6 6 # repeatable 2 to face, 4/5 reach
+28426 4 4
+28427 5 5
+28428 2 2
+28429 4 4
+28430 4 4 -tutor # crew 5 is steep; fetches a basic
+28431 6 6 # 3-mana 5 damage
+28432 4 4 -p:enchantments # wants a smooth curve of spells
+28433 3 3
+28434 5 5
+28435 3 6 r:artifacts r:ramp # artifact offering
+28436 4 5 # threshold protection
+28437 7 7
+28438 4 4
+28439 1 2 r:heroic
+28440 1 5 r:card-draw # taps itself each upkeep
+28441 6 6 -p:graveyard # Ring recursion rarely matters
+28442 4 4
+28443 4 6 r:tribe-giant
+28444 2 4 r:multicolor # pump needs U and R
+28445 1 1
+28446 5 5
+28447 1 1 # exiles your library
+28448 6 6 # first striker that converts creature ETBs into cards/life
+28449 1 1 -p:graveyard
+28450 2 2
+28451 6 6 -p:graveyard # self-looting reaches threshold
+28452 5 6 # grows as creatures die
+28453 1 1
+28454 2 4 # sac a creature to tutor

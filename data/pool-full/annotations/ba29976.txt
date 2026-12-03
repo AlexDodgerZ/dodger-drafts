@@ -1,0 +1,100 @@
+29976 3 6 r:equipment   # 2/4 that makes Cats per attached Equipment
+29977 5 6 r:ramp   # 7-mana 5/5 indestructible
+29978 1 1   # partial fog
+29979 7 7   # 3-mana 3/1 flier, taps/freezes each turn
+29980 3 3   # morph redirect
+29981 3 4 r:etb   # 2/2 flier, rebuy own ETB, filtering
+29982 2 4 r:enchantments   # pumps enchanted/enchantment creatures
+29983 1 4 -p:enchantments   # Borg token per nontoken artifact; P:artifacts kept
+29984 2 3 r:tribe-sliver   # Sliver regen
+29985 3 4 r:big-creatures   # upkeep discard if you have the biggest creature
+29986 5 6 r:creatures   # 4/4 plus counters per other creature
+29987 5 5   # double strike, pro B and G
+29988 4 4   # 2/3 flier, cheaper on their turn
+29989 3 3   # 2/1 pings blockers
+29990 1 1   # colorless land, banding text
+29991 4 4   # 2/2 first strike haste
+29992 2 5   # copies itself with noncreature spells; P:spells kept
+29993 3 4 r:creatures   # battalion can't-block
+29994 5 6 r:creatures   # 2/5 ward, team pump on attack
+29995 2 2   # first strike aura, alt cost
+29996 4 4   # flash equipment save
+29997 4 5 -p:counters r:creatures   # undying, team menace on attack
+29998 3 3   # 5-mana hasty 5/5 flier for one hit
+29999 3 3   # 1-mana clue with surveil
+30000 3 3   # +3/+0 menace aura
+30001 4 6   # 3/3 that plays off the top with delirium; P:graveyard,landfall kept
+30002 4 4   # 3/3 gain 3
+30003 1 1   # 1/1 sac fog one creature
+30004 1 1 -removal   # land destruction
+30005 3 3   # +2/+2 vigilance aura with ETB pump
+30006 2 3 r:heroic   # 2/2 that grows when targeted
+30007 5 5   # +3/+3 and a Saproling every upkeep
+30008 1 3 -p:sacrifice r:artifacts   # sac lands to dig artifacts/lands
+30009 5 6 r:ramp   # 7-mana 7/7 trample
+30010 5 6 -p:graveyard r:spells   # 2-mana kill tapped creature
+30011 5 5   # 4/2 near-unblockable, team +1/+0
+30012 5 6 r:multicolor   # vivid ETB damage
+30013 1 1   # symmetric draw denial
+30014 3 4 -tutor r:tribe-dinosaur   # 3/2 that grants counters to Dinosaurs
+30015 3 5 r:tribe-scout|pirate|rogue   # steal top cards on combat damage
+30016 2 2   # reflect one damage source
+30017 1 3 ?:cast-elsewhere   # ?cast-elsewhere = flashback, foretell, plot, impulse/exile-play, adventure; 1/1 grows per such cast
+30018 3 3   # 2/2 army plus Treasure
+30019 5 5   # modal 2-damage sweeper, can be one-sided
+30020 3 3   # 5-mana 2/3 drain 1 per turn
+30021 1 1   # gain 1 per spell
+30022 2 2   # flying aura
+30023 4 4   # cheap equipment that becomes a 3-damage shot
+30024 1 1   # opposing noncreature artifact only
+30025 5 6 r:ramp   # 7-mana 5/5 flier, extra life
+30026 5 5 -p:graveyard   # instant draw two with jump-start
+30027 5 5 -p:sacrifice   # 3/4 flier that steals what it kills
+30028 2 2 -p:counters   # regenerating blocker, kicker 1/2
+30029 3 3   # flying aura that draws on attack
+30030 5 7   # 1-mana fight, indestructible with snow; P:snow kept
+30031 4 4   # 6-mana instant 5 damage, rare miracle
+30032 4 5 r:big-creatures   # instant fling-without-sac
+30033 5 5   # 3 damage to creature and same-type ones
+30034 3 3   # 1/4 tapper on attack
+30035 1 4 r:tribe-merfolk r:artifacts   # quest for an 8/8 token; P:spells kept
+30036 4 4   # tax aura, usually kills or slows
+30037 3 3   # 0/4 flying wall plus symmetric draw
+30038 6 6   # lockdown aura plus monarch
+30039 1 4   # flashback your yard; P:graveyard,spells kept
+30040 1 3 ?:planeswalkers   # ?planeswalkers = planeswalker cards in deck; tutor two of them
+30041 2 6 r:ramp   # 10-mana draw-four annihilator
+30042 4 5 r:creatures   # 3/2 for 2, pumps other attackers
+30043 1 2 r:tribe-merfolk   # untap Merfolk
+30044 6 7 r:tokens   # 3/3 + 3/3 token, upgrades all tokens
+30045 3 4 r:creatures   # counter on each creature
+30046 4 6 r:tribe-goblin   # 4/2 ETB damage per Goblin
+30047 7 7   # 5-mana 4/3 flier lifelink haste
+30048 2 3 r:tribe-goblin|shaman   # kinship wheel
+30049 1 1   # fog
+30050 2 3 -removal r:tribe-wizard   # flash 1/2, wizardcycling
+30051 6 6 -p:sacrifice   # 3/3 flier + two Bats, makes more, regenerates
+30052 2 2   # narrow protection counter
+30053 5 5   # 4/4 for 4 (RRR) with slow burn
+30054 2 2   # symmetric attack lock, needs empty hand
+30055 3 4 -removal -tutor r:multicolor   # ramp + domain face damage
+30056 1 3 r:ramp   # 8-mana free-cast enchantment
+30057 8 8   # 6-mana walker: hasty attackers, sweeper, card filtering
+30058 5 7 r:legendary r:artifacts   # 5/5 trample, 3 damage per historic spell
+30059 1 1 -p:graveyard   # tapped Plains; seven Plains rarely
+30060 2 2   # can't-block cantrip artifact
+30061 4 5 -tutor r:etb   # 3/3 vigilance, flicker-and-counters
+30062 7 7   # 4-mana 4/4 flier with conditional value
+30063 3 3   # 5-mana 2/2 bolster 2
+30064 4 5 r:sacrifice   # 4/2 flier deathtouch, 2 mana after a death
+30065 6 6   # 5 damage instant, cheaper on attacks
+30066 7 7   # deathtouch haste + monarch, recovers monarch with Assassins
+30067 4 4 -tutor +fixing   # 5/3 regenerate or swampcycling
+30068 4 4   # 2/1 flier first strike
+30069 5 7 -p:sacrifice r:spells   # 3/5 vigilance making 3/2s off noncreature spells; P:graveyard kept
+30070 3 3   # 2/5 with pump
+30071 1 1   # skip draws for life
+30072 2 3 r:tribe-sliver   # Sliver regen
+30073 4 5 r:etb   # 4/4 that flickers your permanents into tokens
+30074 3 3 !low   # 1/5; 1v1 opponent picks 0 and casts one of your top cards free, you get one
+30075 2 2   # opponent-chosen regrowth; P:graveyard kept

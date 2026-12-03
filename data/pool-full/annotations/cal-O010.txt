@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures # station counts power; charge counters are not +1/+1
+1 4 7 # mass reanimation; wants a stocked graveyard
+2 4 5 # 5/4 that eats fodder for cards
+3 4 5 # 3/2 tapper/untapper on landfall
+4 5 6 r:lifegain # life-for-cards engine; sac-ten clause rarely matters
+5 4 5 r:creatures # slow value engine; needs creature density
+6 6 6 +removal # swap worst creature for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman # kinship makes opponent discard
+8 2 2 # mild tempo enchantment
+9 5 6 -ramp +removal r:ramp # 7-mana Control Magic for any permanent
+10 5 5 # repeatable card draw on a 3-drop attacker
+11 4 5 r:ramp # 6-mana double bounce/tuck
+12 2 5 -card-advantage r:sacrifice # Threaten plus rummage; great with sac outlets
+13 4 5 # 4 to face plus a ping; flip side 4/4 prowess amplifier
+14 5 5 +removal # flexible Polymorph answer to a bomb

@@ -1,0 +1,100 @@
+17700 5 5   # 2/3 flying trample for 3; energy with no spender
+17701 3 3   # hard counter plus loot
+17702 2 2   # 3-mana rock, cash in to draw
+17703 4 5   # 3/3 for 4 with sac outlet and draw; keep P:counters,sacrifice
+17704 2 4   # 4/3 for 2 that needs sacrifices to untap; keep P:sacrifice
+17705 1 1   # 2/2 for 4 or free giving opponent 5 life
+17706 2 2   # 3/1 first strike for 4
+17707 3 3 -tutor   # cheap land search
+17708 3 3   # cantrip artifact, cashes for another card
+17709 3 3   # colorless land; sac to shock
+17710 4 4   # bounce and draw
+17711 4 4   # 3/3 plus Clue for 4
+17712 4 4   # 3/2 for 3 with -1/-1 ping
+17713 3 3   # 2/1 for 2, Clue when burned
+17714 5 5   # 2/3 flier for 3 with surveil
+17715 3 4 r:heroic   # Aura +2/+2 per Aura on creature
+17716 4 4   # X hydra; opponent-only activation just grows it
+17717 2 2   # 1/1 for 3 that grows only on damage taken
+17718 2 2   # +1/+5 equip or 1/5 flier for 3
+17719 2 3 r:tokens   # small creatures unblockable+haste
+17720 5 5   # card per attack; equip by discard
+17721 4 4   # X pump plus a 1/1
+17722 6 7 r:burn   # 5/4 for 4; doubles your noncombat damage
+17723 2 3 r:multicolor   # 1/1 discard pinger needs black
+17724 6 7 r:ramp   # 4/3 edict; squad copies are extra edicts
+17725 4 4   # return two permanents; keep P:graveyard
+17726 4 4   # 1/1 double strike draw or 7-mana 3/3
+17727 2 2 -p:spells   # 1/1 flier; taxes opponent's spells
+17728 2 4 r:tribe-merfolk   # 2/1 cantrip; costs 5 without a Merfolk
+17729 1 1   # temporary 3/3 flier land
+17730 4 4   # instant bounce any nonland permanent
+17731 4 5 r:big-creatures   # 4/4 for 5; draws on power 3+ creatures
+17732 4 5 r:ramp   # 7-mana 5/5 wither with untap-shot
+17733 7 7   # 4/5 vigilance; token per creature cast; mana
+17734 5 6 r:ramp   # 7-mana 4/4 flier shock
+17735 2 3 r:multicolor   # 1/1 exalted; ping needs W
+17736 1 1   # 1/1 morph; time counter tricks
+17737 3 4   # 2/1 reach; threshold 4/3; keep P:graveyard
+17738 3 4 r:tribe-spider   # +4/+4 instant; cheaper on Spiders
+17739 3 4   # 3/3 haste; threshold team pump; keep P:graveyard
+17740 3 4   # 3/3 for 4; threshold 5/5; keep P:graveyard
+17741 5 6 r:tribe-dinosaur   # 5/5 trample that redirects damage it takes
+17742 2 2   # 1/2 pump-and-gain tapper
+17743 1 5 r:sacrifice   # 1-mana threaten
+17744 3 4 r:burn   # 2/2 kills a damaged creature; haunt repeats
+17745 3 3   # 4/4 for 5; duplicates rare in singleton
+17746 3 3   # disenchant + 3 life
+17747 6 6   # 5 damage plus card selection, instant
+17748 3 4 r:ramp   # 7-mana 5/6 flash trample
+17749 3 5 r:artifacts   # 2/3 that cheats artifacts from hand
+17750 1 1   # 4-mana blue battery
+17751 3 3   # 2/1 for 2; pump only G/U creatures
+17752 5 5 -tutor   # instant exile; basic landcycling is fixing
+17753 6 6   # 2-mana 3 damage any target
+17754 2 2   # 1/1 for 3, soft-counter tapper
+17755 5 5 -p:artifacts   # 3/6 for 5; free spell or Clue per attack; more artifacts don't reliably help
+17756 6 6   # 5/4 ninja; Treasure and manifest per hit
+17757 2 2   # 6/1 for 5
+17758 2 2   # G cantrip
+17759 2 2   # 4-mana drain 3
+17760 7 7   # 4/5 for 4 with catch-up bonuses
+17761 2 2   # 2/2 for 3
+17762 4 4   # instant kill flier/artifact/enchantment
+17763 3 3   # 4/4 flier for 4 that phases out every other turn
+17764 5 5   # 2/2 flash deathtouch for 2
+17765 7 8 r:counters   # 6/6 trample haste; doubles your counters
+17766 4 4 -tutor   # 2/1 becomes 4/3 or two Landers
+17767 2 2   # kills only black or red combatants
+17768 6 6   # 3/1 flier for 3 plus hand disruption
+17769 2 2   # 1/1 regenerator
+17770 1 1 -p:snow   # needs opponent's snow lands
+17771 3 3   # conditional catch-up sorcery
+17772 1 1 -removal   # 4-mana land destruction
+17773 3 4 -p:graveyard   # 3/3 enters tapped; returns on noncreature spells; keep P:spells
+17774 3 5 r:ramp   # 9-mana 5-color 10/10 flier that draws on attack
+17775 3 3   # +3/+3 must-attack aura
+17776 2 2   # 1/1 extort
+17777 7 7   # 5/3 vigilance; exiles two on death
+17778 3 3   # 2/1 unblockable with detain
+17779 5 5 -tutor   # 5/6 menace ping; Mountaincycling is fixing
+17780 3 6   # 2/4; second-spell impulse draw, copies; keep P:spells
+17781 7 7 -p:artifacts   # 5/5 trample haste; Blood per hit; pings from own Blood
+17782 4 6 r:tribe-goblin|orc   # X Army with double strike haste; team bonus for Goblins/Orcs
+17783 5 5   # 2 damage exile instant
+17784 2 2   # 1/1 regenerator
+17785 7 8 r:ramp   # 7-mana 6/4 flying trample, double strike on attack
+17786 7 7   # cheap tuck removal or 4/4 flier token
+17787 5 6 r:ramp   # 7-mana 7 damage divided
+17788 9 9   # 5/5 flier that kills a creature every turn
+17789 2 2   # 1/4 defender
+17790 2 2   # 5/5 regenerator that shrinks in a black deck
+17791 10 10   # 6/6 that shoots 3 on ETB and attack
+17792 6 6   # 5-mana wrath plus drain
+17793 3 3 -p:graveyard   # 2/2 for 2 that reanimates itself
+17794 5 6   # 2/2 that adds counters per landfall; keep P:landfall
+17795 2 3 r:creatures   # draws on square creatures
+17796 3 3   # 4/4 vanilla for 4
+17797 3 4   # 4/6 for 6; unblockable activation; keep P:graveyard
+17798 4 6 r:discard   # 4/4 haste; copies per discard this turn
+17799 1 3 r:artifacts   # 7-mana symmetric artifact mass reanimation

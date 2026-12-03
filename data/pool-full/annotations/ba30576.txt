@@ -1,0 +1,100 @@
+30576 5 6 -p:enchantments r:creatures   # every creature enters with +2 counters
+30577 3 3   # +2/+1 auto-attach
+30578 4 4   # 2/2 detain
+30579 4 4 !low   # symmetric goaded Tribbles; odd in 1v1
+30580 2 2 -removal   # 1/1 for 3
+30581 4 4   # instant dig three
+30582 6 6   # kill power 4+, enchantment, team counters
+30583 1 1   # 1/1 banding
+30584 3 4 r:sacrifice   # 0/4 defender scry, flips to 4/4 when sacrificed
+30585 3 3   # 1/1 discard
+30586 3 4 r:heroic   # 3/4 valiant
+30587 2 2   # 1/4 day/night tapper
+30588 6 6   # 5/6 flier for 6
+30589 3 5 r:etb   # ETB trigger doubler + copy adventure
+30590 3 3   # 6/5 haste, shrinks in red boards
+30591 1 1   # mana filter 1/1
+30592 4 5 r:big-creatures   # 1/8 reach, soulbond draw
+30593 3 3   # 4/4 can't block alone
+30594 1 1 x !low   # meld back face with no cost; not castable as a card
+30595 2 4 r:tribe-wizard   # Wizard counter
+30596 4 5   # reanimate + double explore
+30597 5 5   # reanimate from any graveyard
+30598 6 6   # Bant 2/3 that exiles their creature
+30599 4 4   # 4/4 effective + shield token
+30600 1 1   # storage land
+30601 4 5 r:tribe-assassin|mercenary|pirate|rogue|warlock   # outlaw pinger
+30602 1 3 r:poison   # counter only vs poisoned
+30603 2 2   # discard + delayed draw
+30604 4 5 -p:sacrifice   # protection + reanimation saga
+30605 7 7   # three destroys for 3
+30606 2 3 r:multicolor   # 1/2 deathtouch with B
+30607 2 4 r:tribe-goblin|rogue   # prowl, recursion
+30608 4 4   # random damage + card
+30609 2 4 r:discard   # grows with cycling cards in gy
+30610 2 3 r:spells   # morph spell copier
+30611 4 5   # prowess 2/1 + impulse card
+30612 5 5   # anchor
+30613 3 4 r:discard   # 2/3 pump on cycle/discard
+30614 1 3 r:tribe-rat   # */1 rat count
+30615 3 4 r:tribe-soldier   # soldier lord
+30616 2 2 -tutor   # 2/2 flier for 5; named-card search
+30617 3 3   # untap +2/+2 trick
+30618 5 5   # 3/1 evasive, transforms to token maker
+30619 3 3   # 4/5 hexproof for 6
+30620 3 3   # damage-prevention pacifism
+30621 3 4 r:enchantments   # 2/4 menace reach, afraid draw
+30622 4 4   # 1-mana deathtouch, counter removal
+30623 3 5 -removal r:ramp   # 8-mana +10/+10 annihilator
+30624 5 5   # split-second edict
+30625 3 3   # UB borderpost
+30626 3 6   # 3-color draw engine on noncreature spells
+30627 3 5 r:artifacts   # historic -> Clue
+30628 3 3   # 2/3 that passes a counter on death
+30629 6 6 -p:graveyard   # instant -5/-5
+30630 4 4   # hasty looter
+30631 6 6   # O-ring creature + Food
+30632 4 4 -burn -removal   # Questing Beast role on a 2-drop
+30633 2 5 -p:graveyard   # crew 6 6/10 artifact lord
+30634 7 7   # exile on ETB and transform
+30635 3 4   # 2/2 trample, team counters on big artifacts
+30636 3 5   # sac-a-creature kill
+30637 4 6 ?:vanilla   # ?vanilla = creatures with no abilities; ps 6
+30638 2 5 r:tribe-any   # symmetric tribal mass reanimation
+30639 2 2   # 1/1 menace surveil
+30640 6 7 r:ramp   # 7-mana flash 6/6 flier
+30641 4 4   # 2/3 reach, punishes fliers
+30642 9 9 -p:sacrifice   # anchor
+30643 2 3 -tutor r:multicolor   # basic land; solve needs 5 colors
+30644 2 3 r:counters   # 1/3 reach proliferate
+30645 3 4   # threshold draw
+30646 7 7   # 3/5 flying crew 1
+30647 3 3   # double freeze
+30648 3 4 -p:enchantments -p:graveyard   # landfall raise two
+30649 1 1   # near blank
+30650 6 6   # flash lockdown
+30651 1 1   # trample granter
+30652 1 1   # first strike granter
+30653 6 7 r:creatures   # others enter with +2 counters
+30654 3 4 r:lessons   # 1/1 token + learn
+30655 2 5 -p:artifacts r:heroic   # copies targeted creatures
+30656 6 7 r:artifacts   # 3/4 flier digging artifact creatures
+30657 3 5 r:heroic   # 1/1 haste + copy targeted spells
+30658 2 4 r:sacrifice   # emerge 5/7 flash
+30659 3 3   # tapped land with two any-color uses
+30660 5 5   # WWW 3/3 flying lifelink
+30661 4 4   # card + body
+30662 5 5   # 4 to any target for 5
+30663 4 4 -removal -p:sacrifice   # 6/6 trample for 4, opponent can tuck by saccing a land
+30664 4 5 r:counters   # growing haste 2-drop
+30665 4 5   # 3/4 drain on artifacts
+30666 5 6 -p:artifacts   # landfall +2 counters
+30667 6 7 r:ramp   # 7-mana Kraken with mass bounce
+30668 2 2 -tutor   # opponent's artifact/enchantment
+30669 4 6 -p:sacrifice r:creatures   # X = other creatures' toughness
+30670 4 6 r:tribe-merfolk   # merfolk lord + draw
+30671 3 3 -tutor   # instant ramp + counters
+30672 2 2   # +3/+1 aura
+30673 1 1 -removal -p:sacrifice   # WUBRG activation; 3-mana 2/2
+30674 2 2   # 1/1 flier vigilance
+30675 7 7   # 4/4 for 3 with oil abilities

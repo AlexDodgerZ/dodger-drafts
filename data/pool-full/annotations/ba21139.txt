@@ -1,0 +1,100 @@
+21139 1 1 -card-advantage   # symmetric land reveal, exiles your own spells
+21140 6 6 +card-advantage   # 3/2 plus two creature tutors
+21141 4 5 -p:graveyard   # self-recursion; keeps P:sacrifice for fodder
+21142 3 4   # sac outlet wants fodder
+21143 4 4   # draw three at a poison cost
+21144 1 4 -removal -p:enchantments r:tokens   # needs power-1 attackers
+21145 2 5 r:artifacts   # needs artifact-token makers
+21146 4 5 r:tribe-human   # 4/4 that pumps a Human
+21147 2 6 r:tribe-elf   # mana only for Elves
+21148 3 5 -tutor r:spells   # partner tutor blank; second-spell draw
+21149 3 3   # creature counterspell
+21150 3 3 -tutor -recursion   # named-card search blank; 6-mana 4/3 flier
+21151 3 5   # surveil engine; flips with full graveyard
+21152 7 7 r:tribe-goblin   # makes its own Goblins
+21153 2 2   # weak body, near-blank effect
+21154 3 3   # 2-mana rock, fixing depends on opponent
+21155 5 5   # punishes attacks with soldiers
+21156 2 2 -p:sacrifice   # 2/2 with land-loss drawback
+21157 5 5 -card-advantage   # exile twice; opponent gets random creatures
+21158 5 6 r:creatures   # team protection plus counters
+21159 6 6 -p:graveyard   # self-exile from graveyard
+21160 4 5 r:ramp   # X spell, two creatures at 6+ mana
+21161 3 3   # signet
+21162 3 4 -p:sacrifice   # sacrifices own land; threshold kept
+21163 4 6 r:tokens   # extra Food per token event, draws on lifegain
+21164 3 3   # 5-mana 6/4 vanilla
+21165 4 4   # draw three at 5
+21166 4 6 -p:sacrifice r:tokens   # copies tokens five times
+21167 5 6   # flier; threshold kept
+21168 3 3   # 5-mana draw two
+21169 3 3 r:enchantments   # light preference
+21170 3 4 r:tokens   # lifegain per creature
+21171 7 7   # strong planeswalker
+21172 2 2   # 1-mana 1/1
+21173 3 3   # narrow but main-deckable
+21174 3 4   # 6-mana 6/3; sac fodder for regen
+21175 3 3   # colorless utility land
+21176 3 4 r:tribe-soldier   # flying only for Soldiers
+21177 3 4   # landfall seeded
+21178 1 1 -card-advantage !low   # Time Lord only; no tribe tag for a two-word subtype
+21179 2 3 r:ramp   # 7-mana 5/7
+21180 2 2   # wall
+21181 4 4   # tapped fixing land, cashes in
+21182 8 8   # 6-mana 5/5 flier making a 5/5 flier each turn
+21183 4 5 r:tribe-treefolk|shaman   # kinship
+21184 4 5 r:creatures   # doubles creature count
+21185 2 2   # card-neutral filter
+21186 3 3 -p:sacrifice   # goad weak in 1v1; tap plus pump
+21187 1 3 r:discard   # needs cycling
+21188 6 6   # 4-mana 4/4 flier
+21189 6 6   # 3-damage instant, any target
+21190 2 2   # redirect, narrow
+21191 3 3   # two 1/1s at instant speed
+21192 4 5 -p:artifacts r:creatures   # oil from going wide; removal that gives them two cards
+21193 2 2   # narrow enchantment answer
+21194 3 3   # 4-mana 2/2 flier
+21195 3 4 r:sacrifice   # morbid populate
+21196 3 5 -ramp r:ramp   # 8-mana 6/6 flier
+21197 4 4   # flying mana fixer
+21198 6 6 -p:counters -p:graveyard   # escape is self-sufficient
+21199 1 1 -tutor   # needs other Curses; does nothing alone
+21200 2 6 r:legendary   # legendary instant
+21201 3 3   # 1/4 lifegain body
+21202 1 1 x   # one-color hoser
+21203 4 4   # explore 2-drop body
+21204 3 3 !low   # 6-mana 4/2, life swap comeback
+21205 4 4   # 3-mana 4/5 that shrinks itself
+21206 2 2 !low   # symmetric tutor/no-draw lock
+21207 4 4   # flying multi-blocker
+21208 7 7   # extra card and ping each turn
+21209 5 5   # -5/-5 or draw two
+21210 4 4   # 5-mana 3/3 flier
+21211 6 6   # cheap mana sink card engine
+21212 3 4 r:tribe-spirit   # flash with a Spirit
+21213 2 3 r:devotion-W   # persist only for white creatures
+21214 4 4   # trick or shrink plus cantrip
+21215 3 3   # 7-mana 7/5 or slow suspend
+21216 4 6   # exhaust sweeper wants artifacts in graveyard
+21217 3 3   # 4-mana 4/4 vanilla
+21218 4 4   # flash flier plus trick
+21219 3 3 -p:counters   # 3-mana rock
+21220 2 2   # 3-mana rock, costly to use
+21221 5 6 r:creatures   # value per creature
+21222 1 2 -card-advantage r:ramp   # 8-mana land ramp
+21223 4 4   # basilisk with morph
+21224 6 6   # 3-damage sweeper that flips
+21225 6 6   # 1-3 mana 3 damage
+21226 5 5   # looting planeswalker, delayed
+21227 3 3   # counterspell
+21228 4 4 -p:graveyard   # 5-mana 5/4
+21229 3 3   # 1-mana trick
+21230 1 1   # returns to library after combat
+21231 4 5 -p:sacrifice   # flashback casts make spirits
+21232 4 4   # growing pinger with cumulative upkeep
+21233 5 5   # Swamp-scaled sweeper
+21234 2 2 ?:mill   # would be 3 with ?mill = cards that mill the opponent
+21235 2 2   # weak Aura
+21236 2 2   # protection trick
+21237 4 4 -p:graveyard   # disturb is self-sufficient
+21238 3 4 r:sacrifice   # morbid

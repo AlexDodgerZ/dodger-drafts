@@ -1,0 +1,100 @@
+25039 1 1 -tutor # land search to hand
+25040 3 5 r:etb # flying copy of own creature
+25041 7 7 -p:graveyard # escape is self-sufficient
+25042 2 4 # skeleton tokens from yard creatures
+25043 2 4 r:creatures # team pump sorcery
+25044 3 3 # 6-mana 3/4 flier, disguise
+25045 4 5 r:ramp # */* lands, trample
+25046 2 3 -p:sacrifice # reanimation costing Swamps
+25047 3 5 r:vehicles # needs tapping outlets (crew/convoke)
+25048 8 8 # Bitterblossom on a flash flier
+25049 3 3
+25050 1 3 r:etb # copy triggers
+25051 3 3
+25052 4 4 # 2/3 flier scry
+25053 1 1 x # land-damage hoser
+25054 3 3 # two 1/1s
+25055 3 5 # flips with creature cards in yard
+25056 5 5 # 6/6 flier trample, upkeep
+25057 5 5 # grows exiling graveyard cards
+25058 4 4 # 1/3 flier grows late
+25059 2 4 r:tribe-goblin
+25060 3 3 # flying wall
+25061 4 4 # pinger wall
+25062 4 4 # 2/5 reach kills flier
+25063 1 1
+25064 3 5 r:artifacts # artifact creatures grow
+25065 2 3 # snow evasion aura
+25066 3 3 # vanilla 2/2 for 2
+25067 5 5 # land-sized attacker that draws
+25068 3 4 r:tribe-spider # 3/3 trample vehicle
+25069 2 2
+25070 1 1
+25071 2 2 # 0/5 wall
+25072 1 1 -p:graveyard
+25073 2 4 r:card-draw # grows on draws
+25074 5 5 -p:graveyard # unblockable alone, disturb
+25075 2 2 # 3-mana rock
+25076 3 3 ?:second-spell # 3/2 foretell; ps 4 with second-spell
+25077 7 7 # 3-color 4/4 flier haste, card selection
+25078 5 5 # 2/2 with symmetric extra card
+25079 2 2 # slow rock
+25080 4 4 -recursion # 2/1 first strike, may cast opposing spell
+25081 2 2
+25082 2 2 -p:graveyard # retrace cantrip
+25083 1 2 r:tribe-sliver
+25084 3 3 -evasion # 4/4 for 5
+25085 6 7 r:ramp # 7-mana exile on 4/7
+25086 2 2 -p:enchantments
+25087 7 7 # 5/6 vigilance tap-stun three
+25088 4 4 # counter trick or land
+25089 7 7 # repeatable tap and kill
+25090 2 2
+25091 1 1
+25092 2 2
+25093 3 3 # pump + lure
+25094 5 6 r:burn # flash flier, kills damaged creature
+25095 1 3 r:enchantments # needs Pacifism-style auras
+25096 3 3 -tutor -card-advantage -recursion # named search blank
+25097 2 3 r:legendary
+25098 4 4
+25099 2 2
+25100 4 4 # three bodies, scions
+25101 3 3
+25102 4 5 # 4/4, sac for 2 damage
+25103 4 4 # 4/4 trample echo
+25104 2 2
+25105 5 5 -tutor # 4/6, late mass stun; islandcycling
+25106 6 6 # card or three tokens per turn
+25107 5 5 # instant tuck any nonland
+25108 2 6 # enchantment payoff
+25109 3 3 # creature-only fixing
+25110 3 4 r:tribe-minotaur
+25111 2 3 -p:graveyard r:big-creatures # fear aura
+25112 6 6 # 2/4 loot two plus fractal spell
+25113 3 4 -p:graveyard r:burn # recurring 2/2 token
+25114 6 7 r:ramp # 7-mana growing 5/5
+25115 3 3 # 5-mana tuck, free vs Forest
+25116 6 6 # O-Ring aura on own creature
+25117 2 2 # artifact removal only
+25118 1 1
+25119 5 5 # bestow trample
+25120 4 4 # 3/2 trample, late equip
+25121 2 2
+25122 4 4
+25123 3 4 r:tribe-dinosaur
+25124 3 3
+25125 3 5 r:tribe-any # convoke one-sided wrath
+25126 5 5 -p:sacrifice # Treasures plus impulse
+25127 5 6 r:creatures # convoke flash flier
+25128 2 4 r:tribe-warrior
+25129 4 4 # 4/1 flash
+25130 4 5 -p:graveyard r:multicolor # flashback needs W
+25131 4 4
+25132 3 6 r:tribe-elf
+25133 6 7 r:ramp # free spells, repeats
+25134 2 3 r:multicolor # needs G for shatter
+25135 3 4 r:tribe-samurai|warrior
+25136 2 2
+25137 2 2
+25138 5 5 # 3/2 deathtouch

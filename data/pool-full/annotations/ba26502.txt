@@ -1,0 +1,33 @@
+26502 6 6   # 4-mana kill + aura on your creature
+26503 1 1   # mill on draw
+26504 6 6   # 3-mana 2/3 flier + tap-two adventure
+26505 5 5   # instant bounce any nonland, kicked draws
+26506 4 4   # 5-mana 3/3 horsemanship, near-unblockable
+26507 7 7   # 3-mana gold instant 3 damage, maybe two creatures
+26508 5 6 -p:sacrifice   # reanimate G/W creature, draw, life + Treasure; keep P:graveyard
+26509 4 4   # 7-mana 5/7 ward 3 or channel soft counter
+26510 2 5   # +1/+0 per artifact; keep P:artifacts
+26511 2 2 -removal   # 5-mana 3/3, LD on death
+26512 2 2   # their creatures skip untap
+26513 2 3 r:sacrifice   # 2-mana cantrip artifact, draws again when sacrificed
+26514 4 4   # 6-mana 3/3 + three Scions
+26515 3 3   # 4-mana bounce creature + own land
+26516 3 3   # 1-mana ping scry 1
+26517 6 6   # 3-mana Arrest
+26518 3 4   # 3-mana 3/3; seven-land landfall animation; keep P:landfall
+26519 3 4 r:multicolor   # 3-mana 2/2, B firebreathing
+26520 8 8   # 5-mana 4/3 flier, lockdown
+26521 2 6   # 10-mana minus spells 7/7 reach recaster; keep P:graveyard,spells
+26522 5 6 r:tribe-robot|construct   # 5-mana 4/4 flier lord
+26523 6 6   # 6-mana 4/4 flier, protection while untapped
+26524 7 7 -p:sacrifice   # 4-mana 5/5 trample, exile-fight via own Role
+26525 6 6   # 6-mana modal wrath; flips to 3/6 menace deathtouch draw
+26526 5 5 -p:graveyard   # 6-mana two 3/3s, flashback
+26527 2 4 r:artifacts   # 3-mana 3-color 2/2; animates artifacts
+26528 6 6   # modal value enchantment each combat
+26529 1 1 -tutor -card-advantage -recursion   # Ajani search near-blank; fog one creature
+26530 6 6   # 4-mana 3/3 repeatable 2 damage, -1/-1 cost
+26531 4 4   # -2/-2 sweeper
+26532 3 4 r:multicolor   # regrow one card per color; keep P:graveyard
+26533 3 3   # 3-mana 2/2, sac to kill enchantment
+26534 3 3   # 2-mana exile discard, Spirit on cheap hit

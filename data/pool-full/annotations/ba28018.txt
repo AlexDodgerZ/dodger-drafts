@@ -1,0 +1,100 @@
+28018 3 3 # two 1/1 goblins
+28019 3 3 # tempo counterspell
+28020 2 4 r:equipment # equipped attackers connive
+28021 1 1 # attack limiter
+28022 5 5 # 7-mana 5/5 that controls combat
+28023 3 3 # 1-mana +2/+2
+28024 4 5 -tutor -p:sacrifice # grows with lands in yard; fetches itself
+28025 3 4 # trick, bargain for flying/lifelink
+28026 3 3 # flash indestructible, cycles
+28027 5 5 # 3-mana 3/2 flier
+28028 6 7 r:ramp # 6/6 flier ward 3
+28029 2 2 # 2/2 forced-attack
+28030 4 4 # 6-mana punisher + cipher
+28031 5 5 # 1/1 flying lifelink, hand disruption
+28032 4 5 r:tribe-soldier|hero # 2/2 vigilance, death value
+28033 2 5 r:enchantments # aura payoff
+28034 3 4 r:multicolor # 7-mana vivid tokens
+28035 3 4 # 7-mana return as 5/5s
+28036 4 5 r:creatures # team double strike
+28037 4 4 -tutor # forest-count body, disguise ramp
+28038 3 5 r:creatures # convoke 5/5 ward, card selection
+28039 5 6 r:counters r:equipment # 3/5 flier, modified double strike
+28040 5 5 # 3-mana 2/1 + counter or flier
+28041 2 2 # land destruction + 1/1
+28042 2 4 -p:graveyard # copy next spell, flashback
+28043 2 2 # opp creatures enter tapped
+28044 3 3 # 3/4 megamorph
+28045 4 4 r:tribe-vampire # 1-mana -2/-2 or vampire pump
+28046 7 7 # X double strike hydra
+28047 4 4 # 4/4 + symmetric destruction
+28048 5 6 # 1-mana 2 dmg, 4 with artifact sac
+28049 1 3 r:tribe-shrine # shrine ramp
+28050 5 5 # 2-mana mana creature
+28051 5 5 r:tribe-pirate # instant 2-damage sweeper
+28052 2 5 -p:sacrifice # cost reduces with yard; reanimation engine
+28053 1 5 r:minus-counters # pumps by removing your -1/-1 counters
+28054 1 2 # life on deaths
+28055 4 6 r:multicolor r:tribe-dragon # 5-color 7/7 flier, dragon tutor
+28056 9 9 # 5/4 flier vigilance, death value
+28057 2 3 r:ramp # 7-mana 6/6 vanilla
+28058 2 2 # trap counter
+28059 4 4 # +2/+2 menace loot equipment
+28060 5 5 # evasive recursion
+28061 4 6 -p:graveyard r:artifacts # 2/4, sac for treasure; reanimate with artifacts
+28062 1 1 # needs planeswalkers
+28063 2 4 r:counters # counter mover draws
+28064 3 3 # 1-mana freeze, escape
+28065 4 4 # 2/4, WU draw sink
+28066 4 5 -p:artifacts r:etb # copies ETB creatures
+28067 7 7 # nighthawk
+28068 2 2 -p:graveyard # artifact/land destruction
+28069 3 3 # grows with opponent's dead creatures
+28070 3 4 r:multicolor # 2/2 with R pump and W tap
+28071 3 3 # 0/5 extra land, rummage/draw
+28072 2 2 # 1/1 pinger on hit
+28073 2 4 # spell rock, recasts cheap spells
+28074 3 3 -tutor +fixing # fetch land
+28075 2 2 # 1/1 sac for 3
+28076 4 4 # 2-mana 3/2 vehicle crew 1 scry 2
+28077 2 2 # 0/3 unblockable; commander bonus blank
+28078 5 5 # 3/5 flier, symmetric draw
+28079 4 4 # 5/4 afflict must attack
+28080 3 5 r:tribe-ally # grows with allies
+28081 3 3 # 1/2 vigilance, counter sink
+28082 2 5 r:legendary # legend anthem/selection
+28083 2 2 # 2/2 exalted for 4
+28084 5 5 # repeatable tapper, mass tap
+28085 7 7 # card advantage or damage engine
+28086 4 4 # 2/4 that gains flying
+28087 5 6 -p:sacrifice # 4/4 mentor, draws on countered deaths
+28088 3 3 -tutor -recursion -card-advantage # 4/4 for 5; named search blank
+28089 3 3 # morph goblin maker
+28090 1 4 r:tribe-human # draws when humans die
+28091 4 5 r:energy # -2/-2 sorcery, more with energy
+28092 3 5 r:tribe-rogue # flash 1/1 miller, rogues
+28093 3 3 # utility colorless gate
+28094 5 5 # draw 3 discard 1 battle
+28095 5 6 -p:graveyard # 2/3 menace lifelink, draw engine, sac outlet
+28096 2 4 r:tribe-spirit # counters on spirit spells
+28097 6 6 # 2/3 flier, tuck any nonland permanent
+28098 2 4 r:tribe-ally # grows with allies
+28099 3 3 # bouncing wall
+28100 3 3 # flash -3/-0 aura
+28101 2 3 r:ramp r:tokens # 8-mana rhino + populate
+28102 3 3 # 4-mana 3/3 werewolf
+28103 4 4 # 5-mana 4/4 sometimes flies
+28104 1 4 r:enchantments # gives auras totem armor
+28105 6 7 r:ramp # 7-mana 4/4 flier + two fliers
+28106 6 7 -p:graveyard r:tokens # 6/6 flier, recast with 2 sacrificed
+28107 2 4 # snow untapper
+28108 4 5 # sac for draw 3
+28109 2 3 -p:counters r:spells # storm ooze
+28110 1 4 r:legendary # draws on legendary spells
+28111 3 4 -p:graveyard r:spells # 7-mana 3/3 returns two spells
+28112 2 2 -p:sacrifice # damage prevention
+28113 5 6 r:tribe-dwarf # 5/5 for 5, free with dwarves
+28114 3 3 # ramp two lands
+28115 2 2 -removal # 2/2 graveyard hate
+28116 5 5 # mana creature, any color
+28117 4 5 # reanimation, cheap on small creatures

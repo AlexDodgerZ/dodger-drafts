@@ -1,0 +1,100 @@
+22613 1 1
+22614 1 1 -p:enchantments   # symmetric
+22615 2 4 -p:sacrifice r:minus-counters
+22616 5 6 r:tribe-mutant|ninja|turtle   # lands off the top; 3/3 ward 2
+22617 3 4
+22618 2 3 r:tribe-elemental|elf|faerie|giant|goblin|kithkin|merfolk|treefolk
+22619 2 2
+22620 2 2   # white or blue creatures only
+22621 3 3
+22622 1 1
+22623 3 5 -p:graveyard
+22624 2 3 -tutor r:tribe-warrior
+22625 3 4
+22626 6 6
+22627 3 3
+22628 2 2
+22629 2 5
+22630 3 3
+22631 1 1
+22632 4 4
+22633 3 4
+22634 3 3
+22635 1 1
+22636 6 6
+22637 3 4 r:legendary
+22638 2 2
+22639 4 4
+22640 1 1
+22641 8 8
+22642 2 2
+22643 3 3
+22644 4 4
+22645 1 3
+22646 3 3
+22647 5 5
+22648 4 4
+22649 6 6
+22650 5 5
+22651 3 3
+22652 5 6
+22653 3 4
+22654 1 1 -p:sacrifice
+22655 1 6   # affinity flier; nothing without artifacts
+22656 3 3
+22657 7 7   # 5/3 trampler that makes a wolf every upkeep
+22658 3 3
+22659 1 1
+22660 3 3
+22661 2 2
+22662 4 4
+22663 5 6 r:ramp   # 7/7 that bounces nearly everything
+22664 4 5 r:multicolor
+22665 6 6
+22666 5 5
+22667 1 1 -e:graveyard
+22668 5 5
+22669 5 5
+22670 4 5
+22671 2 4 r:tokens
+22672 3 3
+22673 4 4
+22674 4 4
+22675 3 4 r:artifacts
+22676 2 6 r:devotion-W
+22677 2 2
+22678 2 2
+22679 3 6
+22680 2 3 r:heroic
+22681 4 4
+22682 3 3
+22683 2 2 ?:monarch   # ps 4 with monarch sources
+22684 2 2
+22685 5 6 r:tribe-human
+22686 3 3
+22687 2 2
+22688 2 3 r:ramp
+22689 3 3
+22690 3 3
+22691 3 4 -p:sacrifice r:artifacts
+22692 3 5 -p:graveyard r:artifacts r:enchantments   # tapped Plains; adventure regrows two
+22693 4 4
+22694 2 2 -tutor +fixing
+22695 2 2
+22696 5 5
+22697 3 3
+22698 4 6 r:big-creatures
+22699 5 6 -p:graveyard r:tribe-zombie
+22700 4 5 r:creatures
+22701 1 1 -e:graveyard   # opponent discards
+22702 4 4 -p:sacrifice
+22703 5 5 -card-advantage !low   # swap text to hand opponent the life loss
+22704 1 1
+22705 2 2
+22706 2 2
+22707 2 3 -p:artifacts r:tribe-town
+22708 2 2
+22709 1 1
+22710 5 5
+22711 3 4 r:equipment r:tribe-dwarf
+22712 4 5 r:tribe-warrior

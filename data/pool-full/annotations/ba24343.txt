@@ -1,0 +1,100 @@
+24343 3 4 -p:enchantments r:etb   # instant flicker + draw
+24344 2 4   # death damage = lands in yard
+24345 2 3 r:artifacts   # colorless utility land
+24346 5 5   # 2/2, counter each attack (1 opponent)
+24347 2 2   # tap or hexproof cantrip-less
+24348 3 4 r:graveyard   # 1/3 vigilance, +2/+0 per full graveyard
+24349 2 2 -p:sacrifice   # 0/3 wall, sac defenders to draw
+24350 3 3   # 3/2 ingest, colorless lord
+24351 2 2   # 5-mana 3/5 slow attacker
+24352 6 7 r:creatures   # drain per attacker
+24353 4 4   # 3-mana 4/2 haste must be blocked
+24354 1 2 r:ramp   # 9-mana team +7/+7
+24355 4 4   # 4/3 pay-life flier
+24356 3 3   # 4/1 haste, counter on death
+24357 3 4 r:sacrifice   # emerge 4/4 + two insects
+24358 5 6 -p:graveyard r:ramp   # 7/6 reach trample +5 life
+24359 3 3   # 2/2 damages blocker
+24360 5 6 r:big-creatures   # instant -X/-X by revealed creature
+24361 3 5 r:counters   # 2/2 ward, flying when modified
+24362 2 2   # Forest-count aura
+24363 4 6 r:equipment   # 3/3, copies Equipment, haste
+24364 5 5   # 3/2 first strike, blocking restriction
+24365 8 8   # 6/6 flying trample cascade
+24366 5 5 -p:sacrifice   # fight, counters, life saga
+24367 3 3   # 1-mana sorcery bounce
+24368 6 6   # 4 dmg / two tokens / discard
+24369 4 4   # 2/2 unblockable
+24370 2 2   # 0/1 ritual ramp
+24371 2 5   # 8-mana delve 5/5 flier
+24372 1 4   # 1/1, counters on enchantment ETB
+24373 3 4   # 2/3 prowess
+24374 6 8 r:ramp   # 7-mana 6/6 flier, goblins per spell mv
+24375 2 2 -tutor   # two lands over two turns
+24376 3 4 r:tribe-room   # mana room / X/X flier room
+24377 1 1 x   # blue hoser
+24378 2 2   # 2/5 enrage untap
+24379 7 7   # 6-mana 5/5 flier, pile card advantage
+24380 3 3   # -2/-0 cantrip
+24381 7 7   # Mortify
+24382 5 5   # 2-mana 1/3 dork
+24383 5 7 r:multicolor   # 7-mana 4/4 flier; R repeatable shock
+24384 3 3   # discard all but one
+24385 6 7 r:etb   # PW bounce/flicker
+24386 1 1   # type change trick
+24387 2 2   # +3/+0 equip 3
+24388 7 7   # instant edict biggest
+24389 4 5   # 2/4 reach vigilance, draws with spells
+24390 4 4   # 2/4, symmetric draw or no attacks
+24391 1 1   # counters mv<=1
+24392 2 2 -p:sacrifice   # 2/2 sacs lands to pump
+24393 4 4   # +3/+3 trample counter instant
+24394 4 4   # 2/1 flier training
+24395 5 5   # X draw + copy a creature
+24396 1 1   # symmetric attack punisher
+24397 1 1   # untap all creatures
+24398 5 5   # 3/2 menace + discard, evoke
+24399 4 5 r:creatures   # two counters on each creature
+24400 3 3   # cheap +1/+1 equipment
+24401 1 2 r:artifacts   # steals artifact abilities from yards
+24402 6 7 r:enchantments   # 4/4 flier, Aura'd creatures become 4/4 fliers
+24403 4 7 r:tribe-human   # 5/6, Humans become pingers
+24404 2 4 r:sacrifice   # threaten
+24405 4 4   # crew 3 6/6, ping on attack
+24406 5 5   # loot-two or 3-dmg ground sweeper
+24407 5 6 r:tribe-hero   # 3/1 flying first strike, Hero pump
+24408 6 6   # 3 dmg to two creatures
+24409 2 2   # 3-mana 2/3 vanilla
+24410 7 7   # X-size, repeatable reanimation engine
+24411 3 4 r:multicolor   # 2/2 flier, red firebreathing
+24412 5 5   # 2/2 token + 3/3 vigilance
+24413 2 2   # 2/2 lure
+24414 2 2   # shrink trick
+24415 4 4   # scry/life saga into 2/2 first strike
+24416 1 1   # creatures can't block, symmetric
+24417 3 3   # 2-mana 3/1, symmetric draw
+24418 3 3   # scry engine enchantment
+24419 4 6 r:counters   # doubles counters, hexproof
+24420 5 5   # Scavenging Ooze
+24421 5 6   # 2/2 flier, tokens on spells
+24422 3 3   # draw two, mill two
+24423 6 7 r:ramp   # edict X + steal dying creatures
+24424 6 6 -p:graveyard   # kill attacker/blocker + aftermath loot
+24425 1 1   # 2/1 discard regenerate
+24426 3 3   # 3/2, named-card tokens blank
+24427 3 3   # 3/1 regenerate
+24428 1 1 x   # only hits opponent artifacts
+24429 4 4   # modal 1-mana charm
+24430 3 4 r:artifacts   # 3/3, recurs artifact creatures
+24431 4 5 r:tribe-human   # 3/3 vigilance, Human protection
+24432 5 6 r:creatures   # Gnome X/X; flips to token land
+24433 2 2   # 10-mana total exile
+24434 2 2   # graveyard shuffle cantrip
+24435 4 4 -tutor -p:sacrifice   # ramps a Mountain, sized by Mountains
+24436 1 3   # snow card draw
+24437 1 1   # random discard draw
+24438 1 1 -p:graveyard   # commander text; mill 3 sink
+24439 6 6   # 6/4 flier, self-bounce
+24440 5 5   # 4/4 ward, stun ETB
+24441 3 3   # 2/1 menace
+24442 3 5   # 2/3, lifegain cat tokens

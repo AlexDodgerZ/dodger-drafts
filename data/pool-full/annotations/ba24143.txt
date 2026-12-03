@@ -1,0 +1,100 @@
+24143 1 5 -p:enchantments r:big-creatures   # 5 dmg on power-5+ ETB
+24144 4 4   # 2/2, lifelink token when tapped
+24145 3 3   # 3/2 drain 2 on death
+24146 3 3   # 4-mana discard two + role
+24147 1 1   # slow mana battery
+24148 4 4 -tutor +fixing -p:graveyard   # two Forests, then reach X/X
+24149 3 3   # tapper for small creatures
+24150 4 4   # +2/+2 first strike trick
+24151 1 1   # land-denial cantrip
+24152 6 6 -p:sacrifice   # 3-mana 3/2 first strike menace; triggers on opp deaths
+24153 3 6   # power = instants/sorceries in yard/exile
+24154 4 4   # 1/1 or bestow drain 2 per attack
+24155 2 3 r:creatures   # drain per creature
+24156 2 2   # 4-mana 4/2 vanilla
+24157 3 4   # X draw, exile X from yard
+24158 4 4   # instant 2/1 menace + team +1/+0
+24159 5 5   # 4-mana 2/2 spreading counter
+24160 3 5 -p:sacrifice r:big-creatures   # sweeper sized by sacrificed power
+24161 3 3   # 0/3 + Mutagen
+24162 6 6   # 2-mana +3/-3 instant
+24163 4 4   # 2-drop attack pumper
+24164 1 1   # 1/1 pro Elves
+24165 4 4 -p:graveyard   # 4/1, self-exiling regrowth
+24166 3 5 r:equipment   # instant-speed equip
+24167 5 6   # Island-counting */*, spell discount
+24168 4 4   # 4/3 flier, disguise
+24169 2 4 -p:enchantments r:discard   # cycling flicker payoff
+24170 5 5   # 6-mana 6/5 reach trample
+24171 4 4 -p:graveyard   # 5-mana 3/3 flying haste
+24172 1 1 x   # meld-only, no mana cost
+24173 1 3 r:tribe-goblin   # Goblin pumper, morph
+24174 4 4   # 5-mana 3/3 hexproof + land creature
+24175 2 2 -p:sacrifice   # 3/2 shroud, costs a land
+24176 7 7   # 4/4 mobilize 2 deathtouch tokens
+24177 3 3   # flash equipment
+24178 6 6   # 1-mana 2 dmg, kicked 5
+24179 2 2   # narrow Naturalize
+24180 3 3   # 1/4 flash tapper
+24181 2 2   # hand disruption
+24182 4 5 r:tribe-samurai   # 2/1 bushido 2
+24183 4 5 -tutor r:tribe-dragon   # 2/2 double strike; partner absent
+24184 5 6 r:multicolor   # vivid draw flier
+24185 6 6   # kill toughness 4+, cycling
+24186 4 4 -recursion   # 6-mana 4/4 flier
+24187 6 7 r:discard   # 8/4 edict; madness
+24188 1 1   # needs exactly 10 life
+24189 6 6   # 1/4 O-ring mv<=3
+24190 1 1   # licid
+24191 3 3   # soft counter + life
+24192 4 4   # double strike trample, disguise
+24193 1 1   # colorless hoser land
+24194 5 5   # 3/3, free spell on death
+24195 1 1 -removal   # slow fuse aura
+24196 2 3 -p:graveyard r:tribe-zombie   # +3/+3 flying sorcery, Zombie rebuy
+24197 5 5   # 3 dmg instant wither
+24198 7 7   # 6-mana 5/5 flier draw 3
+24199 4 5 -p:sacrifice r:ramp   # 7-mana 4/5 + three 1/1s
+24200 2 3 r:enchantments   # Aura reanimator
+24201 6 6   # repeatable 2 dmg for random discard
+24202 3 3   # 3-mana 3/2 coven lifelink
+24203 2 2   # 2/2 grave hate
+24204 3 4 r:legendary   # +2/+1 equipment, legend bonus
+24205 5 5   # 6-mana PW card selection
+24206 3 4 r:poison   # poison on hits, draw on attacks
+24207 3 3   # 4/4 flier trick
+24208 6 7   # landfall 2/2s or counters
+24209 3 4 -removal r:ramp   # multikicker face damage
+24210 7 7   # 4/4 menace, clues on attack
+24211 4 4   # X Naturalize + 2X pests
+24212 2 2 -removal   # 2/2 exiles a land temporarily
+24213 2 2   # attack tax
+24214 6 6 -p:graveyard   # 2-mana any-color dork
+24215 4 5 r:etb   # 4/4, bounce own ETB creature
+24216 4 4   # indestructible trick + clue
+24217 4 5 r:counters   # double strike, draw with counter
+24218 1 1   # chroma lifegain
+24219 4 4   # +2/+2 rebound
+24220 2 2   # 1/4, monarch payoff only
+24221 6 6   # 4-mana 4/4 flier
+24222 2 3 r:creatures   # counters on team; opp declines
+24223 2 2 -p:sacrifice   # 3/4 costs a Forest
+24224 2 2   # 1/1 haste flip
+24225 6 6   # play lands/creatures off top
+24226 4 4   # 2/3 land or treasure
+24227 4 5   # 5-mana 3/4 flier lifelink on spells
+24228 1 1   # symmetric color lock
+24229 3 5 r:sacrifice   # 3/1 haste, kicked threaten
+24230 5 5   # edict or discard
+24231 1 1   # lifegain trinket
+24232 2 2   # extra lands on opp turn
+24233 2 2 ?:dice   # dice payoff; ?dice = cards that roll dice; ps would be 4
+24234 3 5 -removal r:tribe-sliver   # Sliver ETB pings
+24235 2 3 -removal r:tribe-wizard   # pinger equipment, face only
+24236 7 7   # 3/2 + Blood, removal sac
+24237 5 5   # 5/1 trample package
+24238 8 8 -burn   # 6/6 + two wolves, flip fights
+24239 1 1 x   # counters land destruction only
+24240 3 4 -p:graveyard r:counters   # 4/2 castable from yard; counter kinds bonus
+24241 3 3   # shrinking 3/3 flier
+24242 6 6 -p:graveyard   # lifelink team, reanimate

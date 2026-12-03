@@ -1,0 +1,100 @@
+30476 3 3   # vanilla 2/2 for 2
+30477 3 4   # Jace token; deaths add loyalty
+30478 3 3   # 2/2 haste, small unblockable grant
+30479 7 7   # 2-mana -4/-4
+30480 6 6   # ETB bounce
+30481 3 3   # 2/2 or kicked 4/4 first strike
+30482 5 5 -p:sacrifice   # self-fed Food engine, drains on leave
+30483 4 4   # 3/5 with slow alt win
+30484 1 5 r:legendary   # one-sided wipe with a legend
+30485 1 1   # fog
+30486 1 1   # storage land
+30487 5 6 r:tribe-elf   # GGG dork + elf lord
+30488 5 6 -ramp r:sacrifice   # grows + Treasure on leaves
+30489 3 5 r:tribe-dragon   # cast Dragons off the top
+30490 3 3   # 2/2 lifelink
+30491 6 6   # BBB wrath
+30492 6 6   # 4/5 that moves -1/-1 counters onto theirs
+30493 3 3   # rock that cycles
+30494 5 5   # mass bounce, 8/8 with surge
+30495 4 4   # +1/+1 haste untapping equipment
+30496 8 8   # two cats + vehicle that copies tokens
+30497 1 1   # tap/untap
+30498 2 2   # 1/1 prevention
+30499 6 6   # 4/3 flier that borrows from hand
+30500 5 5   # 4 damage, cheap with surge
+30501 3 3   # 3/2 flier for 5
+30502 5 6   # flying deathtouch, spells ping
+30503 3 3   # vanilla 3/3 in practice
+30504 1 1   # symmetric prevention
+30505 2 2   # artifact/enchantment removal
+30506 5 5 -tutor   # 3/4 flier loot, islandcycling
+30507 3 3   # 3/1 for 2
+30508 2 2   # sac for mana
+30509 2 2   # narrow discard
+30510 4 4   # 2/2 trample with mana sink
+30511 3 5 -p:artifacts r:equipment   # affinity for Equipment
+30512 6 7 -ramp +removal r:ramp   # 7-mana steal
+30513 3 3 -p:graveyard   # 2/1 lifelink + renew
+30514 8 8   # bounce/brainstorm walker
+30515 3 3   # land discard -> 2/2s
+30516 2 3 r:tribe-spirit   # Spirit/Arcane ramp
+30517 7 7   # flash flying deathtouch
+30518 6 7 r:ramp   # 7/7 trample + creature card flow
+30519 2 4 r:tribe-cleric|rogue|warrior|wizard   # party equipment
+30520 4 6 -p:graveyard r:tribe-hero   # crew 3 flier, Hero value
+30521 4 5   # 4 damage for 2 + sac
+30522 5 5   # two counters then 5/5 haste
+30523 3 4 r:tribe-warrior   # warrior equipment
+30524 2 4 r:ramp   # 9/9 for 8
+30525 4 4   # unblockable + ward equipment
+30526 6 6   # haste-granting werewolf
+30527 2 2   # 7 total mana -5/-5
+30528 3 3   # +2/+0 indestructible equipment
+30529 3 4 r:counters   # 3/3 menace defender, attacks with a counter
+30530 4 5   # fling MDFC with land side
+30531 6 6   # 3/4 that pings or flies on attack
+30532 4 5 r:artifacts   # 1/3 + Thopter, artifact haste
+30533 5 6 r:spells   # 2/3 flying lifelink, copies on second spell
+30534 2 2 -ramp   # restricted colorless mana
+30535 2 2   # 0/3 scry
+30536 1 2   # painful Forest with threshold pump
+30537 3 3   # 2/4 for 3
+30538 2 2   # 3/3 with land-drop drawback
+30539 6 6 -recursion   # instant 5 to any target
+30540 4 4   # 4/3 loot, cheap in Temur
+30541 6 6   # 6/6 drain engine
+30542 2 2 -tutor   # partner absent; slow draw
+30543 5 6   # 3/3 menace, threshold bounce
+30544 4 4   # 1/3 flying lifelink for 2
+30545 4 5 -p:graveyard r:artifacts   # historic recursion and growth
+30546 4 4   # instant -1/-1 cantrip
+30547 4 4 -p:spells   # MDFC: flash 1/4 or blue land
+30548 2 4 -tutor r:legendary   # legend-count payoff
+30549 2 3 r:card-draw   # 5-mana do-nothing doubler
+30550 5 5   # double edict
+30551 4 4   # +1/+1 indestructible, Treasure on attack
+30552 3 5   # 2/4 sac-outlet payoff
+30553 6 7 r:tokens   # 5/4 exploit edict
+30554 4 4   # 2/2 flying lifelink manifest
+30555 1 1   # hand-cycling enchantment
+30556 9 9 -p:sacrifice   # makes own Hamster fodder
+30557 3 5 r:etb   # alliance value
+30558 1 1 -p:artifacts   # opponent artifacts only
+30559 3 4 -removal   # 4/2 that pings players on deaths
+30560 4 7 -p:sacrifice r:artifacts   # 4 damage ETB with an artifact to sac
+30561 3 4 r:creatures   # 3/4 + go-wide pump
+30562 3 5 ?:high-toughness   # ?high-toughness = creatures with toughness > power (defenders, walls); ps 5
+30563 3 4   # draw two, sac creature or land
+30564 3 5 -p:graveyard   # spell mana, flips to 3/4 prowess
+30565 2 2   # 4/4 for 6
+30566 3 3   # artifact/enchantment removal, kicked damage
+30567 3 3   # 2/2 with pump sink
+30568 7 7   # kill + menace equipment
+30569 5 6 r:big-creatures   # creature mana, untaps on fatties
+30570 3 3   # 2/2 haste
+30571 7 7   # +3/+3, exiles blockers
+30572 1 1 x   # one-color hoser
+30573 5 7   # affinity vehicle with ETB kill
+30574 6 6   # 2-mana exile MV>=3
+30575 2 2   # 4-mana land-bouncing rock

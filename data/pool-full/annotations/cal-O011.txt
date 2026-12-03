@@ -1,0 +1,15 @@
+0 5 6 -p:counters r:creatures   # station needs creatures to tap; charge counters not +1/+1
+1 5 8 r:ramp   # 7-mana mass reanimation; huge with a stocked graveyard
+2 4 5   # 5/4 for 5; sac fodder turns it into card draw
+3 4 5   # tapper on each land drop; extra lands make it better
+4 5 6 r:ramp   # 6-mana engine, life costs bite in limited
+5 3 5 r:creatures   # random hits in singleton; needs many creatures
+6 6 6 +removal   # swap worst for their best
+7 2 3 r:tribe-goblin|shaman -e:graveyard   # kinship discard rarely triggers alone
+8 2 2   # mild tempo enchantment
+9 6 7 -ramp +removal r:ramp   # 7-mana steal anything
+10 5 5   # raid card draw on a 3-mana body
+11 4 4   # expensive but two-for-one tempo
+12 2 5 -card-advantage r:sacrifice   # threaten wants a sac outlet
+13 4 5   # 4 face + ping; flip side wants noncreature damage
+14 4 5 +removal r:tokens   # turn their bomb into a copy of a token

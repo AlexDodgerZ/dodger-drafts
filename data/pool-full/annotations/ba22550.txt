@@ -1,0 +1,62 @@
+22550 2 2
+22551 2 2
+22552 5 5
+22553 5 5   # 3/2 plus a free suspended card
+22554 1 1
+22555 3 3
+22556 4 4
+22557 2 2
+22558 2 3 r:sacrifice !low   # void upkeep needs permanents leaving
+22559 3 3
+22560 9 9   # wolf every turn plus repeatable removal
+22561 6 6
+22562 3 3
+22563 3 3
+22564 5 6 r:tribe-wizard
+22565 3 3
+22566 2 2 -removal
+22567 7 7   # 1v1: attacks every other turn
+22568 4 6
+22569 5 5
+22570 3 3
+22571 3 3
+22572 3 3
+22573 4 5 -p:sacrifice r:artifacts   # Food fuels -3/-3
+22574 1 4 r:tribe-minotaur
+22575 3 3 -p:graveyard
+22576 2 4 r:sacrifice
+22577 7 8 -p:sacrifice r:tribe-vampire
+22578 2 2
+22579 3 3
+22580 6 6
+22581 4 4
+22582 3 3
+22583 2 3 r:poison
+22584 5 5
+22585 3 3
+22586 1 1
+22587 7 7
+22588 2 3 r:ramp
+22589 1 2 r:creatures
+22590 3 3
+22591 4 5 -p:graveyard r:lifegain
+22592 2 2
+22593 7 7   # 3/3 plus amass 3 on ETB and each attack
+22594 3 5 -p:sacrifice r:tokens
+22595 3 3
+22596 2 2
+22597 5 6 -p:sacrifice r:ramp   # 7 mana for 3/3 + three Gnomes, more each attack
+22598 2 5 r:etb
+22599 2 2
+22600 1 1
+22601 3 4 r:sacrifice
+22602 2 2 -p:graveyard
+22603 2 2
+22604 4 4 -p:spells   # counters opponent's spells
+22605 3 3
+22606 2 2 -removal -sweeper -e:graveyard   # 1v1 vote ties to opponent discarding two
+22607 7 7
+22608 6 6
+22609 3 4
+22610 4 4
+22611 4 5 r:tribe-wizard

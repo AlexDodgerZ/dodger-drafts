@@ -1,0 +1,19 @@
+14681 1 1 ?:planeswalkers   # planeswalker tutor; ps ~4 with walkers (?planeswalkers = planeswalker cards)
+14682 7 7   # 3-color instant: exile 3+ power / draw two / counters
+14683 4 4   # 3-mana 1/1 repeatable shrink to 0/2
+14684 6 7 r:creatures   # 3/6 double strike indestructible; makes its own tokens
+14685 3 3 -e:graveyard   # 4-mana 2/4 death discard
+14686 6 6   # 2-mana 5 dmg sorcery
+14687 2 5 r:x-spells   # grows from X spells; trample to countered creatures
+14688 1 1   # 8-mana symmetric reset
+14689 6 6   # 5-mana instant two modes: token/burn/pump/draw
+14690 3 3   # 5-mana 3/3 flier
+14691 4 4 -tutor -p:sacrifice   # 6-mana 6/5 trample with mountaincycling
+14692 6 6   # 2-mana flash pacifism or umbra armor
+14693 6 6   # 3-mana 2/3 flier; coin-flip card draw on attack
+14694 1 1 x   # Island hoser
+14695 3 3   # 4-mana tap two for two turns
+14696 3 4 -p:sacrifice r:tribe-doctor   # saga: small tokens; horse evasion for Doctors
+14697 2 4 r:counters   # 3-mana 1/1 flier; proliferate on hit
+14698 2 2   # 4-mana 3/3 vanilla
+14699 3 4 r:tribe-spirit   # 2-mana 1/2 looter; grows on Spirit/disturb discards

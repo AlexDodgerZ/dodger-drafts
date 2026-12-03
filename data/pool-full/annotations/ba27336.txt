@@ -1,0 +1,100 @@
+27336 4 4 r:multicolor # 5-mana 3/3 flier; shroud ability needs G+U
+27337 2 4 r:multicolor # domain; 6 mana 4/6 in two colors
+27338 1 1 # land destruction artifact
+27339 3 3 # UU hard counter with land bounce
+27340 3 5 -p:sacrifice r:tribe-goblin # 5-mana 2/2 flier; flings Goblins only
+27341 4 4 # 2/2 tapper
+27342 3 3 # flexible 4-drop body
+27343 1 1 -card-advantage -p:spells # counter that gives them a free spell
+27344 1 4 # needs artifacts; energy into draw three
+27345 3 5 # 1-mana 3/3 needs a creature card in yard
+27346 3 5 # 1/4 vigilance, unblockable at threshold
+27347 3 4 -removal r:creatures # face/planeswalker damage only
+27348 7 7 # repeatable pinger sweeper
+27349 4 6 # 3/3 for 3, drones per artifact spell
+27350 4 4 # X counters on multiple creatures, instant
+27351 1 1 # needs a Wall
+27352 4 5 # 4/4 for 5, landfall tapper
+27353 8 9 # 6/6 flying trample, one-sided sweep with evidence
+27354 1 1 # 1/1 for 1 with weak death trigger
+27355 1 3 r:multicolor # domain drain
+27356 2 2 # tap/untap delayed cantrip
+27357 2 4 r:etb # mass flicker of own creatures
+27358 6 6 -p:sacrifice # 3/3 deathtouch for 3; steals opponents' dead creatures as Treasure
+27359 1 1 -p:enchantments # symmetric block punisher
+27360 2 3 r:artifacts # 2/4 for 4; flash for artifacts/Dragons
+27361 4 5 # 3/4 ward 2 for 4; repartee wants targeted spells
+27362 3 4 r:devotion-B !low # power = Swamps; proxy need is heavy black
+27363 4 6 r:tribe-any # 5-mana instant tuck any nonland; 3 mana with shared types
+27364 4 4 # Development: opponent picks three 3/1s or cards; Research half blank
+27365 2 4 r:creatures # one-shot unblocked damage
+27366 4 4 # 4/4 haste land that comes back
+27367 4 4 # 3/1 flier, megamorph
+27368 6 7 r:creatures # 3/4 that cheats a cheap creature into play each attack
+27369 4 4 # 3/3; kicked kills a noncreature permanent
+27370 4 5 # repeatable yard exile + Mutagen counters
+27371 7 7 r:tribe-orc|goblin # 4/3 menace that amasses 2 every turn
+27372 6 6 # 3/5 flier, hexproof on demand, scry 3
+27373 3 3 # X sorcery, modest returns in two colors
+27374 3 3 # +1/+0 flying equipment
+27375 2 2 -p:graveyard # Fog-style turn, suspendable
+27376 3 3 # 3/3 for 5 with pump sink
+27377 4 5 -p:graveyard r:artifacts # 5/1 trample crew 2; Treasures recur it
+27378 3 3 # vanilla 3/1 for 2
+27379 6 6 # instant exile attacker/blocker, convoke
+27380 5 6 r:graveyard # 3/3 flier for 4; draws when 3+ cards hit yard
+27381 2 3 r:multicolor # 1/1 for 1; deathtouch needs B
+27382 4 5 r:tribe-human # 3/3 for 3; Human protection and draw
+27383 2 2 # 1/3 vanilla for 2
+27384 5 5 # 6-mana 3/3 flying first strike vigilance lifelink
+27385 3 5 # 0/4 pinger; untaps on spells
+27386 8 9 r:ramp # 7-mana three-color walker; 7 damage then card advantage
+27387 4 4 # hybrid Aura: +1/+1 lifelink or unblockable on W/U creatures
+27388 4 4 # 1-mana +2/+2 trick
+27389 3 3 # 5/5 for 5 that dies to your own creature spells
+27390 3 5 r:creatures # team +2/+2 menace finisher
+27391 7 7 # 1/4 flier ward; connive engine on every attack
+27392 5 5 -p:enchantments # 4/4 flier once any creature dies
+27393 1 4 # needs other nontoken artifacts to animate
+27394 3 3 # 2/2 for 3, paid draw on death
+27395 3 3 -tutor # changeling 1/2 that fetches a basic
+27396 7 7 -p:sacrifice # X flier that brings its own Food for draws
+27397 4 4 # two 2/2s for 4
+27398 3 4 -p:graveyard r:spells # flash +1/+1 Aura that flashes back spells
+27399 3 4 r:counters # any-color rock; doubling sink
+27400 7 7 # 2/3 flying first strike that grows the team
+27401 5 5 # 4/4 flier on your turn for 5, lifegain
+27402 2 4 # 1/1 sac outlet shrinker
+27403 4 5 r:tribe-ally # 3/4 haste for 4; Ally card selection
+27404 7 7 # two-for-one burn cantrip
+27405 3 3 -p:graveyard # two 1/1s, retrace on extra lands
+27406 5 5 -p:graveyard # 4/2 that later makes two 1/1 fliers
+27407 3 6 r:spells # flier whose power counts noncreature spells in yard
+27408 3 4 # 2/1 trample, landfall pump
+27409 3 3 # 2/3 with combat pump
+27410 3 4 -p:graveyard ?:speed # 2/2 first strike on your turn; max-speed draw. ?speed = start-your-engines cards
+27411 4 5 # 4/3 for 4, landfall +2/+2
+27412 1 3 # shroud for enchantments/enchanted creatures
+27413 2 4 -p:sacrifice r:big-creatures # tapped mono land; station 12 for haste/pump
+27414 3 4 r:artifacts # 2/1 haste that digs for an artifact
+27415 4 5 r:creatures # three-color team double strike + flying finisher
+27416 4 4 # 2-mana dig-for-one, plot
+27417 2 4 r:creatures # needs a creature-dense deck to hit
+27418 2 4 r:creatures # 3/3 for 2 that dies unless creatures keep entering
+27419 2 2 # anchor
+27420 3 3 # 3/4 reach for 4, megamorph
+27421 3 4 r:tribe-mutant # 1/3 trample, Mutagen on Mutant ETB
+27422 6 6 # card per turn
+27423 6 6 # 3/3 flier with cascade
+27424 2 5 # 1/3 flier; power from artifact mana value
+27425 3 3 # 5-mana counter + draw
+27426 3 3 # hybrid 2/2 for 3 with spell-cast bonuses
+27427 3 4 r:tribe-soldier # +2/+0 equipment; cheap equip to Soldiers
+27428 4 4 # 1v1: vote death to edict + discard; 6 mana
+27429 4 4 # fixing rock that animates
+27430 4 4 # 2/2 for 2 or 3/3 scry for 4
+27431 3 4 r:graveyard # 2/1 for 2; self-mill makes it unblockable
+27432 1 4 # Borg tokens scale with artifact spells
+27433 2 2 # symmetrical tax counter
+27434 8 8 # 4-mana walker, card advantage + flying lifelink tokens
+27435 2 5 r:spells # 1/3 for 2; needs instants on opponent's turn

@@ -1,0 +1,100 @@
+29025 7 7   # 7-mana three-creature exile burn
+29026 2 2   # 1-mana 1/1, discard: can't attack
+29027 1 1 x   # red-only hoser
+29028 3 4 r:artifacts   # 3-mana 2/2 flash, pumps on colorless spells
+29029 2 2 -p:graveyard   # 5-mana 3/3, self-recursion by sacrificing lands
+29030 5 5   # colorless manland that grows
+29031 6 6   # 4-mana 3/4 flier, shuts off creature abilities
+29032 2 2   # 0/4 wall or mill four
+29033 3 3   # 1-mana 2/1 vanilla
+29034 3 3   # 4-mana 3/4; prepare mode rarely matters
+29035 3 4 r:tribe-dinosaur   # 4-mana 2/2 flier, gives Dinosaurs flying
+29036 3 3 -e:graveyard   # 2-mana 1/1 discard on hit or morph; opponent discards
+29037 5 5   # instant X tokens
+29038 3 4   # 2-mana W-activated 2/2 flier; keep P:artifacts
+29039 4 5   # 6-mana 6/6, delirium trample; keep P:graveyard
+29040 3 4 -tutor r:tribe-bird   # 2/2 token; four Birds flips into land search + Bird pump; keep P:landfall
+29041 6 7 r:artifacts   # 1-mana Shock, 4 with metalcraft
+29042 4 4   # 3-mana 2/2 immune to combat damage
+29043 3 4 r:artifacts r:legendary   # 4-mana 4/2, 2 to face per historic spell
+29044 4 4   # 2-mana 2/3 flying vehicle crew 1
+29045 3 3 -card-advantage -recursion   # 5-mana Aura makes land 6/4
+29046 2 4 r:legendary !low   # tutor legend, temporary haste cheat via introductions
+29047 6 6   # 5-mana 4/4 flier, shrinks blocker
+29048 3 4 r:graveyard   # 2-mana 2/1 first strike, Treasure when card leaves your yard
+29049 6 6   # hybrid 3/4 + two tokens + anthem/haste, or evoke
+29050 5 6 r:ramp   # 5-mana 3/3 ward, 3/3-ish Fractal per turn when casting 4+ mana spells
+29051 4 4 -tutor   # 2-mana 2/2 first strike, catch-up Plains
+29052 4 4   # 2-mana 3/3 haste, discard echo
+29053 2 2   # +2/+1 Aura
+29054 4 4   # 4-mana cascade + mass flying
+29055 2 2 -tutor   # 4-mana 3/3; same-name search blank in singleton
+29056 1 1 -removal   # kills Auras on lands only
+29057 5 6 r:tribe-any   # 6-mana 5/7, regrow a creature type
+29058 6 6   # 3-mana 1/1 flier pinger
+29059 2 2   # 2-mana 1/1 licid ping on tap
+29060 2 2 -tutor +fixing   # 1v1 usually one land
+29061 5 6 r:tribe-elf   # 4-mana 3/3 Elf, pumps itself by Forest count each combat
+29062 1 1   # UUU death recursion Aura
+29063 4 4   # 1-mana freeze Aura, breaks on damage
+29064 2 2   # 2-mana 1/1 flier
+29065 6 7 r:big-creatures   # double power as counters, draw two per turn if biggest
+29066 4 4   # 5-mana 2/4 kills anything it fights
+29067 8 8   # 4-mana 5/4 flier, mana rock on ETB and death
+29068 4 4 -e:graveyard -p:graveyard   # mill 13 opponent, recurring; real 40-card mill clock
+29069 2 2 -combat-trick   # commander-only text; 3-mana 2/2 flash
+29070 1 1   # sac a creature to prevent damage
+29071 2 2   # 1-mana 0/5
+29072 4 6 r:poison   # 3-mana 2/2 first strike pro R/W infect
+29073 2 2 -p:graveyard -card-advantage   # 2-mana 0/1 flier, soulshift 1
+29074 2 2   # 3-mana 1/4 vigilance
+29075 2 2   # 2-mana 1/1 flier
+29076 7 7 -p:graveyard   # Sword: +2/+2 protections, life and regrowth on hit
+29077 4 4   # tapped manland 2/1 flier
+29078 3 3   # 4-mana 2/4 firebreathing pro white
+29079 2 3 r:tribe-samurai|warrior   # +2/+1 equip 3, free attach for Samurai/Warrior
+29080 4 6 r:tribe-zombie   # 5-mana 4/5; can sac itself for an edict, more with Zombies
+29081 4 4   # 5-mana 3/3, 6/3 attacking, 3/6 blocking
+29082 5 5   # 5-mana kill + proliferate
+29083 4 4   # 2-mana flier that grows with fliers, forecast Birds
+29084 4 4   # 3-mana 2/3, 8-mana ping sink
+29085 3 5 r:card-draw   # flier per second draw, expensive looter
+29086 5 5   # 5-mana 4/4 first strike, exiles B/R permanent on hit
+29087 3 5 r:tribe-merfolk   # 4-mana 2/3, Merfolk hits draw
+29088 5 5 -p:graveyard   # 5-mana 5/4 haste, recastable from graveyard
+29089 4 4   # cantrip protection from creatures
+29090 5 5   # flexible spree trick, counters/trample/draw two
+29091 3 3 -ramp   # 4-mana counterspell
+29092 3 4 r:tribe-any   # 3-mana 2/2 changeling, grows with chosen type
+29093 6 6 +card-advantage   # 6-mana: free spell + hand full from 8 cards
+29094 3 5 r:tribe-ally   # 5-mana 2/1, rally team +2/+2
+29095 4 4 +card-advantage   # 5-mana strip and cast their best card
+29096 7 7   # 3-mana instant 5 to creature
+29097 5 5 -p:artifacts   # 5-mana 4/4 flier; mutate steals opponent's artifact
+29098 2 3 r:tribe-knight r:equipment   # 1-mana 1/1 first strike haste
+29099 3 3   # 1-mana Elf, sac to kill enchantment
+29100 7 7 -e:lifegain   # 3-mana 3/3 haste, redirects damage taken
+29101 1 1   # damage prevention enchantment
+29102 6 6   # attacking 2/2 token each attack + menace
+29103 4 4   # 5-mana 5/5 or disguise artifact/enchantment kill
+29104 7 7   # 4-mana 3/5, Citizen per creature spell, team pump
+29105 6 6   # 4-mana 3/3, haste +2/+0 to entering creatures, returns as enchantment
+29106 2 6 r:counters r:equipment   # 4-mana 2/3, repeatable 4 damage once power 4+
+29107 4 4   # 3-mana 2/2 scry 2, any-color dork
+29108 2 2   # 3-mana 2/2, toughness pump
+29109 3 4 r:counters   # 1-mana 1/2 training; Disenchant by removing counters
+29110 4 4   # 4-mana 7/6 for two turns
+29111 5 5 -p:snow -p:spells   # 3-mana 2/3 flying vigilance taxer; snow/spell clauses hit opponent
+29112 2 2   # 7-mana 4/4 morph; mass re-morph rarely matters
+29113 2 3 r:artifacts   # 1-mana 1/1 unblockable after artifact ETB, sac counter
+29114 8 8   # 6-mana 6/6 makes Zombies from life loss; tutor back side from graveyard; keep P:graveyard
+29115 4 4   # 2-mana 2/2 attack deathtouch or surveil
+29116 4 4   # 5-mana bounce nonland twice via rebound
+29117 3 3   # 6-mana 6/3 firebreathing trample
+29118 4 4 -e:graveyard   # 4-mana 4/2, spectacle discard hits opponent
+29119 2 2   # cantrip Aura, shrinks your other creatures
+29120 5 5   # 5-mana 3/3 persist, kills fliers twice
+29121 2 2 -e:graveyard   # death trigger makes opponent discard two
+29122 1 1   # 2-mana 1/1 regenerator, gives opponent cards
+29123 6 6   # 4-mana gold wrath
+29124 2 3 r:sacrifice   # 2-mana artifact: two 1/1 Constructs with sac outlet

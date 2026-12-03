@@ -1,0 +1,64 @@
+13436 7 7
+13437 1 1 -tutor   # needs opponent 2+ lands ahead
+13438 1 1 -removal
+13439 2 2
+13440 3 3
+13441 3 4 r:tribe-dinosaur
+13442 5 5 -p:sacrifice   # sacrifices its own Clue
+13443 4 4
+13444 6 6 r:legendary   # O-ring mv<=3; legend-discard loot is a bonus
+13445 1 1 x   # graveyard hoser
+13446 5 5
+13447 3 4 -removal -p:graveyard r:tribe-spirit
+13448 3 3
+13449 1 1 x   # Arcane only
+13450 3 3
+13451 2 4 r:heroic
+13452 3 4 r:creatures
+13453 4 4 -p:counters
+13454 5 6 r:creatures   # one mode in 1v1 without commander
+13455 1 1
+13456 1 1
+13457 2 4 r:multicolor   # U activation looter
+13458 1 6 r:tribe-vampire   # steal needs a Vampire to tap
+13459 3 4 r:minus-counters
+13460 4 4
+13461 3 3
+13462 3 3
+13463 4 4   # ps 6 with opponent-exile enablers (processors); no tag
+13464 3 3
+13465 3 3
+13466 3 4
+13467 4 5 r:etb
+13468 3 4
+13469 6 7 -p:graveyard r:tribe-any
+13470 2 4 r:creatures
+13471 2 5
+13472 6 6
+13473 3 6
+13474 5 6 r:creatures
+13475 1 1
+13476 6 6
+13477 3 5
+13478 3 3
+13479 4 4 -tutor +fixing
+13480 3 3
+13481 3 3
+13482 7 7
+13483 4 4
+13484 3 4
+13485 4 4 -recursion -p:graveyard   # memory counters need specific cards
+13486 4 4
+13487 4 4
+13488 5 5
+13489 2 5 r:discard
+13490 3 3
+13491 5 6 r:tribe-elf
+13492 2 4 r:tribe-merfolk|wizard
+13493 4 5 r:card-draw
+13494 3 4 r:artifacts
+13495 5 5
+13496 4 6 r:burn
+13497 5 5
+13498 3 3
+13499 5 6 r:etb

@@ -1,0 +1,100 @@
+24043 3 4 -removal r:creatures   # go-wide finisher: three can't block
+24044 3 5 -p:sacrifice r:tribe-room   # 2-mana 2/2 vigilance; sac Rooms to shock + draw
+24045 1 3   # copy next spell
+24046 2 2   # symmetric draw/mill X
+24047 1 1   # symmetric combat restriction
+24048 3 4 -p:counters   # 3-mana 4/1 escape needs other graveyard cards
+24049 8 8   # 4-mana PW: 3/3 each turn or loot two
+24050 3 3   # defensive 4-mana 2/5 deathtouch
+24051 3 3   # 5-mana 4/3 haste daybound
+24052 5 5   # 4-mana flying vehicle, crew 1, two counters
+24053 3 3 -p:graveyard   # tapped land, minor recursion
+24054 2 4 r:tribe-any   # rock for one creature type
+24055 5 5   # 5-mana 3/4 flier, lifegain on fliers
+24056 9 9 +removal   # free steal
+24057 4 5 r:etb   # 3-mana 4/3 haste, rebuy ETB crewers
+24058 3 4 r:multicolor   # vivid: double stun + draw
+24059 2 5 r:etb   # flicker engine on creature cast
+24060 2 4 r:tribe-ally   # Ally counters
+24061 5 6   # -2/-2, kicked -6/-6 with sac
+24062 2 4 -p:artifacts r:sacrifice   # copies sac-cost abilities
+24063 4 5 r:ramp   # 6-mana 7/6 vanilla
+24064 1 1 -tutor   # skip draw for a land
+24065 3 3   # rock that cycles
+24066 3 4 -p:graveyard r:tribe-bat|lizard|rat|squirrel   # utility land, tribal regrowth
+24067 4 4 r:tribe-dragon   # megamorph dragon
+24068 1 1 -burn x   # needs opponent enchantment
+24069 4 5 r:sacrifice   # 5-mana 4/5 morbid counters
+24070 2 2   # 1-mana 1/1, pumps on opp spells
+24071 1 1 -tutor   # symmetric land ramp
+24072 1 3   # artifact card-selection
+24073 4 4   # 3-mana 2/2 wither persist
+24074 4 4   # punishes big attacker
+24075 3 3   # 3/3 mentor can't attack alone
+24076 3 7 -p:graveyard r:tribe-pirate   # self-mills, reanimates Pirates
+24077 5 5   # flier + indestructible adventure
+24078 1 1 -removal   # land destruction
+24079 5 6 r:creatures   # damage = creatures + equipment
+24080 8 8   # X flier, X damage to any target
+24081 5 5   # 5-mana 4/3 flier, loot sink
+24082 2 3 r:artifacts   # 1/1 flier, artifact draw
+24083 3 5 r:discard   # cycling payoff tokens
+24084 7 7   # O-ring on 3/4 body
+24085 5 5 -p:counters   # 2 dmg + incubator
+24086 3 3   # 2/2 with colorless deathtouch
+24087 5 5   # stun room / draw-three room
+24088 4 4   # 2-mana kill a flier
+24089 1 3 r:big-creatures   # counters for power 5+
+24090 5 6 r:sacrifice   # 5/3, morbid -13/-13
+24091 4 4   # 3/3, kicker token, sac outlet
+24092 3 3   # karoo bounce land
+24093 5 5   # 4-mana 2/3 raid shock
+24094 3 3   # 2-mana attacks as 3/2
+24095 1 1 -removal   # kills islandwalkers only
+24096 6 6   # 5-mana 4/4 flying dragon
+24097 5 6 r:burn   # ETB kill; deny their draw with damage first
+24098 3 3   # 4-mana 1/4 flier, mill sink
+24099 5 5   # 7 hasty trample damage once, morph
+24100 5 5   # 2/2 flier, locks blockers
+24101 3 3   # 1/4 wall, treasure on death, grave hate
+24102 4 4   # 2/1 with Naturalize ETB
+24103 7 8 r:ramp   # 7 mana: 4/7 + four Myr
+24104 3 3   # 3-mana 3/2; Chandra bonus negligible
+24105 4 4   # three hasty menace lifelink 1/1s
+24106 3 3 -p:graveyard   # 2-mana regrowth any card
+24107 4 4 -p:graveyard   # 2/2 flier, self-contained recursion
+24108 3 3 -tutor -p:sacrifice   # 2/2 kills a blocker; named-card text blank
+24109 5 5   # 3-mana dork or 6-mana 3/6 big dork
+24110 2 2   # weak trick
+24111 3 5   # delirium 4/2 menace attacker
+24112 4 5 r:tribe-ally   # rally team indestructible
+24113 4 4   # 2/1 plus Jace token (draw or surveil)
+24114 2 2   # 2/2 that bounces after combat
+24115 2 2   # cost reducer
+24116 5 5   # cantrip aura pinger
+24117 5 6   # 3-mana flash menace, draws on deaths
+24118 6 6   # fight aura +1/+1 trample
+24119 2 5   # ETB damage = creature cards in yard
+24120 4 4   # 3/2, kicked bounce
+24121 1 5 r:tribe-zombie   # -X/-X for Zombies
+24122 6 6   # -2/-2 sweeper
+24123 4 5 r:tribe-merfolk   # 2/3 digs Merfolk or Plains/Island
+24124 3 3   # 2-mana 2/2 pro green
+24125 3 4 -p:artifacts r:ramp   # 7-mana 6/4
+24126 3 4 -p:graveyard r:burn   # impulse draw, rebuy on noncombat damage
+24127 5 5   # 2/2 flier + 1/1 token
+24128 3 6 -p:artifacts r:creatures   # affinity for creatures, 5/5 double strike
+24129 2 3 r:artifacts   # tapped artifact land
+24130 3 3   # attacks-alone pump aura
+24131 4 4   # 2/3, catch-up treasure, card sink
+24132 2 4 r:heroic   # 1/1 flier heroic
+24133 2 3   # damage preventer, threshold
+24134 2 2   # 1-mana backup 1
+24135 4 4   # 2/1 transforms to 3/2 edict-on-death
+24136 8 9 r:ramp   # 7-mana 7/7 flier, huge counters
+24137 5 6 r:etb   # 4/5 scry 3, rebuy ETBs for unblockable
+24138 7 7   # 4/4 flier + shock, drain, discard
+24139 3 3   # 2/2 flanking, menace
+24140 7 7   # 4-mana 4/4 flier, cycling U
+24141 5 5 -tutor   # 7/6 trample, landcycling
+24142 4 4   # 3-mana 4/3 flier, bounce two lands

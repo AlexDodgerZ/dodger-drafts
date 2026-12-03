@@ -1,0 +1,45 @@
+14925 4 4   # 3-mana 5/3 defender flier; forces attacks
+14926 1 1   # cost reduction for creature activations
+14927 2 4   # 4-mana 0/8 trample; spells pump power
+14928 4 5 r:ramp   # 8-mana 8/8 with tap-down
+14929 4 4   # 5-mana 2/2 flying shade
+14930 2 2   # 5-mana 8/8 needing three Forests sacrificed
+14931 3 4 -e:graveyard r:multicolor   # 3-mana 2/1 flier; discard if B spent
+14932 3 3   # 3-mana dig two creature/land
+14933 7 7   # team counters each turn or repeat edicts
+14934 3 5 r:sacrifice   # threaten
+14935 6 6   # 6-mana 5/5 flier; mutate steals cards
+14936 3 4   # 1-mana landfall equipment
+14937 2 2   # reveal-based face burn
+14938 7 7   # 6-mana 5/5 flier + grants indestructible
+14939 2 2   # 3-mana 2/2
+14940 3 6 -p:counters r:creatures   # counters per other R/G creature; ping/token engine
+14941 5 5 -e:graveyard   # 3-mana 3/3 ward-discard pinger
+14942 1 4 r:multicolor   # sacrificed unless U spent; 2/1 unblockable + 4 life
+14943 3 3   # 1-mana 3 dmg to flier
+14944 2 2   # enchantment removal + 2 life
+14945 5 6 r:ramp   # 7-mana 7/7 trample; adventure recasts dead creature free
+14946 5 5   # instant kill 4+ power or earthbend 3
+14947 2 2   # 3-mana 3/1 artifact
+14948 5 5   # 4-mana walker; 2-dmg pings
+14949 5 6 r:etb   # 3-mana 3/3 vigilance; rebuys ETB creatures
+14950 3 3   # 1-mana 1/1 death ping
+14951 3 5 r:artifacts   # pumps an artifact creature each combat
+14952 3 5   # 5-mana 4/4 3-color; grows on graveyard exile
+14953 6 7   # tuck removal + Jace engine on noncreature spells
+14954 2 2 -removal   # 4-mana 1/3, bounce land
+14955 3 3   # 4-mana lockdown aura with pay-out
+14956 3 5 -p:graveyard r:tribe-elf   # 3-mana 3/1; Elf regrowth on death
+14957 3 3   # 2-mana 2/1 inspired -3/-0
+14958 2 2   # creature counterspell
+14959 5 5   # repeatable pinger, symmetric ping
+14960 3 3 -removal   # 4-mana 3/3; mini sweep of green x/1s
+14961 1 1 -removal   # symmetric land bounce
+14962 4 6 r:card-draw   # 4-mana 4/3; Treasures on second draw
+14963 4 5 r:etb   # 6-mana; copies connecting nontoken creatures
+14964 4 4 -tutor   # 6-mana 5/6 with islandcycling
+14965 3 5 r:tribe-wizard r:counters   # Wizard counters; spends counters to draw
+14966 5 5   # 4-mana 3/3 deathtouch + deathtouch trick
+14967 3 5 r:spells   # 2/4; incubate 2 per targeting spell
+14968 1 3 -p:sacrifice r:tribe-snake   # must sacrifice a Snake each upkeep
+14969 3 3   # 4-mana 3/3 defensive untapper

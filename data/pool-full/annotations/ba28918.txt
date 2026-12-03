@@ -1,0 +1,100 @@
+28918 2 4 r:scry   # 1/1 that grows and goes unblockable on scry
+28919 5 5   # +2/+2 aura with a ping ability
+28920 3 3   # cycling; mass fear finisher
+28921 1 1 -p:sacrifice   # sac a creature for two discards
+28922 2 2   # 6-mana 3/3 trample regen
+28923 2 2   # 1/1 pro black/red lifegain
+28924 4 4   # ~1-2 Elephants plus symmetric draw
+28925 1 1   # bounce enchantments
+28926 3 3   # soulbond flying granter
+28927 3 3   # 2/3 that pumps an attacker
+28928 3 3   # 1/2 double strike
+28929 3 4 r:ramp   # 7-mana free-spell engine
+28930 2 2   # 0/4 reach wall
+28931 4 4   # 3/4 with dig sink
+28932 4 4   # +2/+2 trick plus Clue
+28933 3 4 -p:sacrifice   # draw 2 plus drain sink (seeded P:graveyard kept)
+28934 5 5   # 5-mana instant -6/-6
+28935 3 6   # exiles creatures from yard for counters (seeded P:graveyard kept)
+28936 3 3   # BBB draw four, lose half life
+28937 1 1   # graveyard hate
+28938 6 6   # 3/3 flier deathtouch looter
+28939 3 3   # 3-mana any-color rock plus tempt
+28940 1 1   # ritual
+28941 2 3 r:creatures   # 1/2 with team pump sink
+28942 4 4   # 3/5 with unblockable sink
+28943 1 3 -p:sacrifice r:artifacts   # sac artifact for powerstones
+28944 1 1   # colorless utility land, rarely works
+28945 3 3   # 2/4 trample alliance
+28946 3 4 r:multicolor   # 1/1 tapper with W, pinger with B
+28947 4 5 -p:graveyard r:sacrifice   # 3/2 menace, returns creature that died this turn
+28948 3 3   # 1-mana counter, haste, venture
+28949 5 5   # 5/5 haste alpha-strike enabler, echo
+28950 4 6 r:card-draw   # 2/2 flier; counters per card drawn
+28951 1 1   # 6-mana 2/5 banding
+28952 4 4   # 4/4 plus two 2/2s on death
+28953 3 3   # drain-2 aura
+28954 4 4   # 4/3 trample plus Treasure
+28955 1 1   # sac-a-creature ritual
+28956 2 2   # attacker -3/-0
+28957 4 4   # 2/1 shadow
+28958 1 1   # symmetric land-type changer
+28959 5 6 r:lessons   # 2/2 flier haste, recurs when you learn
+28960 1 1   # ritual
+28961 4 5 r:sacrifice   # instant polymorph-style removal; casualty copy (seeded P:sacrifice kept)
+28962 7 7   # 4-mana PW: Pridemates and life
+28963 3 3   # any-color rock (seeded P:spells kept)
+28964 3 3   # 2/2 drain-and-bounce
+28965 4 6 -p:spells r:burn   # 5/3; burn spells make two hasty 1/1s
+28966 3 6 r:ramp   # 7-mana mass reanimation (seeded P:graveyard kept)
+28967 2 2   # symmetric draw engine
+28968 5 5   # 3/3 that pumps several attackers +3/+3
+28969 7 7   # 1/4 deathtouch impulse draw each turn plus Treasure
+28970 4 5 r:ramp   # 7-mana soldier per creature on board
+28971 5 5   # scaling sweeper
+28972 3 5   # 3/3 draws per countered creature (seeded P:counters kept)
+28973 2 4 r:spells ?:second-spell   # tokens on second spell each turn. ?second-spell = cheap spells/cantrips that let you cast two per turn
+28974 4 4   # 2/2 flier with enchantment kill
+28975 3 6 r:tokens   # 4/3 flier eats a creature each upkeep; draws (seeded P:sacrifice kept)
+28976 4 4   # instant tuck any permanent; opponent may drop a card
+28977 5 5 -p:graveyard -p:spells   # 3-color charm: kill small, counter, reanimate
+28978 6 6   # 3/2 plus 4 damage to a creature
+28979 2 5 r:equipment r:heroic   # 1/1 trample +2/+2 per Aura/Equipment
+28980 3 3   # 3/2 trample daybound
+28981 5 6 r:etb   # 4/6 vigilance, blinks a creature and artifact each turn (seeded P:artifacts kept)
+28982 3 3   # 5/5 can't block
+28983 2 2   # 4-mana rock with graveyard hate
+28984 2 2   # graveyard-count aura
+28985 8 8 +removal   # flier that steals a creature
+28986 3 5 r:big-creatures   # draws on power-4 creatures; team trample
+28987 2 4 -removal r:tribe-beast   # provoke 3/3; amplify with Beasts
+28988 3 3   # recast a card that hit a yard this turn
+28989 5 6 r:tribe-bird   # 3/5 Bird; attacks dig and ramp (seeded P:landfall kept)
+28990 5 6 r:sacrifice   # indestructible shadow, grows on deaths
+28991 4 4   # flash evolve 2-drop
+28992 3 3   # 2/2 werewolf
+28993 5 5   # flying ward equipment, equip 1
+28994 8 8   # 4/4 trample plus four counters
+28995 2 4 r:tribe-cleric   # Cleric tax tapper
+28996 3 3   # 3/2 vigilance
+28997 4 5 r:discard   # 3/1 for 2, madness
+28998 4 4   # instant draw two plus
+28999 4 5 r:ramp   # 7-mana 7/7 ignores blockers
+29000 4 4   # 2/4 flier with ETB trick
+29001 4 4   # instant 3 damage; kicker double
+29002 6 6   # 6/1 protection from most mana values
+29003 3 3   # 2/2 can't-block sink
+29004 3 3   # 0/5 looter
+29005 2 2   # temporary lockdown lesson
+29006 4 4   # crew 1 3/3 makes Treasure
+29007 3 5 r:tribe-elf   # Elf vigilance-and-grow lord
+29008 7 8 -p:sacrifice r:ramp   # 7-mana 5/5 flier ETB kill
+29009 2 2   # random damage
+29010 3 3   # 6-mana steal a spell
+29011 4 4   # 3/1 flash haste
+29012 4 4   # 2/2 with counter sink
+29013 1 1   # artifact-only removal
+29014 3 3   # 5/1 for 4
+29015 5 5 -p:graveyard   # 2/1 loot two; eternalize draw four
+29016 2 2 -p:spells   # cantrip soft counter
+29017 3 3   # 3/2 token lesson

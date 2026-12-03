@@ -1,0 +1,29 @@
+15071 5 5   # 5-mana kill + BBB
+15072 2 2   # 4-mana 2/2 freeze-on-damage
+15073 3 4   # 3-mana 3/3; eerie lifelink
+15074 3 3 -p:graveyard   # instant post-combat/wrath mass return
+15075 1 4 r:tribe-giant   # Giant-only pump + impulse
+15076 4 4   # 3-mana 4/3
+15077 3 4   # 2-mana 2/1; threshold 3/3
+15078 4 4   # repeatable 2 dmg, slow
+15079 4 6   # 5-mana return two random creatures
+15080 6 6   # 3-color creature regrowth + damage
+15081 7 7   # 4-mana 3/4 flying vigilance; steals activated abilities
+15082 2 2   # bouncing Island
+15083 7 7   # 2-mana instant 3 dmg any target
+15084 5 6 r:tribe-desert   # X sweeper; Treasures from Deserts
+15085 2 2 +fixing   # basics tap for any color
+15086 5 6 -p:counters r:creatures   # counters per creature; leaves Citizen tokens
+15087 8 8   # 6-mana 5/5 flier; draws + tokens on ETB/attack
+15088 2 2   # 3-mana 1/4 mill
+15089 4 5 -p:graveyard r:etb   # 1-mana cantrip; graveyard recast rebuys an ETB creature
+15090 1 1   # needs your own Wall
+15091 6 6 -e:graveyard   # 5-mana 3/3; repeat two-card discard
+15092 1 5   # -1/-1 per artifact you control
+15093 2 2 -p:sacrifice   # sacs Forests to pump
+15094 4 4   # +3/+3 reach trick
+15095 5 5 +fixing   # 2-mana three-color mana elf
+15096 3 3   # 2-mana 1/2 + counter
+15097 3 5 r:reanimation   # draws when cards leave your graveyard
+15098 7 7   # X burn with exile
+15099 3 3   # artifact kill with cycling

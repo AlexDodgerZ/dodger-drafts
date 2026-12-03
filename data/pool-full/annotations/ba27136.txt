@@ -1,0 +1,100 @@
+27136 3 3
+27137 2 2   # pings only white creatures
+27138 1 1   # Equipment-only removal
+27139 4 4
+27140 3 4
+27141 2 2
+27142 3 5 r:ramp   # 9 to entwine
+27143 1 1   # name-a-card exile, near-blank in singleton
+27144 4 5 -p:graveyard r:spells
+27145 3 4 r:counters
+27146 2 6
+27147 3 3
+27148 6 6 -p:graveyard   # fills its own graveyard
+27149 6 7 r:tribe-dinosaur
+27150 6 7 r:tribe-vampire
+27151 4 5
+27152 3 5 r:tribe-rat   # rat offering
+27153 5 6
+27154 4 4
+27155 3 3
+27156 5 6 r:spells
+27157 3 4
+27158 4 4
+27159 3 5 r:spells
+27160 2 2
+27161 5 6 r:ramp
+27162 3 3
+27163 5 6 r:big-creatures
+27164 3 3 -p:snow   # drawback vs opponent's snow creatures
+27165 4 4
+27166 6 6
+27167 2 2
+27168 5 6   # bigger exploit fodder = bigger bounce
+27169 2 2
+27170 2 2   # Time Lord ability unlikely
+27171 3 3
+27172 2 2
+27173 5 5
+27174 3 3
+27175 4 5
+27176 3 4 r:spells
+27177 2 4 r:artifacts
+27178 3 3
+27179 3 4 r:lifegain
+27180 5 6 r:ramp
+27181 5 5 r:kicker
+27182 4 5 r:lifegain
+27183 1 1
+27184 6 7 r:devotion-R
+27185 5 6 -p:graveyard
+27186 4 4
+27187 2 2   # 1v1 vote: 6-mana 4/4 or 2/2 + life
+27188 5 6   # recurs small creatures each upkeep
+27189 6 7 r:connive
+27190 1 1
+27191 3 3
+27192 3 3
+27193 5 6 -p:graveyard r:enchantments   # self-mills; escape enchantments
+27194 1 5   # needs lands in graveyard
+27195 6 6 -p:sacrifice
+27196 5 5 -p:graveyard   # own blitz recursion
+27197 3 3
+27198 3 4 -tutor +fixing r:tribe-desert
+27199 4 5 -p:graveyard
+27200 3 3
+27201 4 4
+27202 2 4 r:etb
+27203 2 4 r:tribe-archer
+27204 5 6
+27205 6 7 r:ramp
+27206 4 4
+27207 6 6 r:tribe-dragon
+27208 4 5 ?:cast-from-exile   # ?cast-from-exile = plot, foretell, warp, impulse draw, adventure; ps 5
+27209 3 3
+27210 4 4
+27211 4 5 r:tokens
+27212 5 5   # planechase vote irrelevant
+27213 2 2 !low   # symmetric creature reshuffle
+27214 3 5 r:graveyard   # delve
+27215 2 3 r:sacrifice
+27216 4 4 -p:graveyard
+27217 2 6   # P/T = snow permanents
+27218 5 5
+27219 1 1 -p:graveyard
+27220 8 8
+27221 4 4
+27222 3 3
+27223 3 4 -p:graveyard r:artifacts r:enchantments
+27224 3 4 -p:artifacts r:sacrifice
+27225 3 3
+27226 3 3
+27227 2 2
+27228 7 7
+27229 3 5 r:card-draw
+27230 4 4 -tutor
+27231 4 4   # you get a 1/1 each turn, they get a 0/4 wall
+27232 5 5
+27233 1 3 r:tribe-ally r:equipment
+27234 1 4 r:artifacts
+27235 4 4 -p:vehicles   # saddle, not crew

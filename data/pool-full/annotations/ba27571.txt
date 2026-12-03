@@ -1,0 +1,100 @@
+27571 4 5 # 4/3 for 4; copies artifact abilities
+27572 1 1 # same-name search: blank in singleton
+27573 6 6 -p:graveyard # 3-mana exile creature/walker or regrowth
+27574 5 6 r:enchantments # 2/4 double strike; Auras grant exalted
+27575 3 3 # bounce land
+27576 3 4 r:tribe-sliver # 2/2 haste, Slivers get haste
+27577 3 3 # sorcery double bounce
+27578 3 3 # tapped any-color rock; late flip
+27579 5 5 # 1/1 + 3/3 Golem with regeneration
+27580 4 6 r:big-creatures # 3-mana walker, draws on 4+ power ETB
+27581 2 5 r:multicolor # 2/2 for 4; abilities need B or G
+27582 6 6 -p:graveyard # bounce, card, then 3/3 flier
+27583 1 1 # card disadvantage tutor
+27584 2 2 # tapped one-color land with scry
+27585 3 3 # 2/3 for 4; day/night draw
+27586 3 3 # haste + Monster Roles
+27587 5 5 # 2/2 mana creature that draws
+27588 5 6 # 3/3 menace for 3; sac for team counters
+27589 3 3 # 6-mana counter-and-steal
+27590 3 3 # vanilla 3/3 for 3
+27591 1 1 # flanking granter
+27592 2 3 # 2/3 sac outlet that mills opponent
+27593 7 7 -p:sacrifice -p:graveyard # 5-mana 7/7 reach trample saga
+27594 3 3 # 4/4 for 6 with bounce protection
+27595 5 5 # 2-mana mana creature
+27596 3 3 -p:graveyard # 4/6 for 6; puts a card on top
+27597 7 7 # 2-mana kill creature/walker or big Jace
+27598 3 3 # 2/1 symmetric wheel-loot
+27599 4 4 # slow Beast factory
+27600 4 5 ?:speed # 1/2 + 2/2 for 3; max-speed drain on deaths
+27601 6 8 r:big-creatures # ETB discover 5; station into 5/5 flier
+27602 2 3 r:creatures # 1/1 that grows with three creatures
+27603 1 1 # coin-flip helper
+27604 1 1 # symmetric land draw
+27605 2 5 r:sacrifice # mass threaten; better with sac outlets
+27606 3 5 r:spells # 1/1 that flips to 3/2 flier
+27607 3 4 -p:sacrifice r:artifacts # 2/2 for 2; eats Food
+27608 4 5 r:tribe-hero # 2/4 flier; Heroes get exalted
+27609 1 1 # name-based exile, blank in singleton
+27610 2 2 # vanilla 4/6 for 6
+27611 3 4 -p:sacrifice r:artifacts # 4/3 echo; sac artifacts for counters
+27612 4 6 -p:graveyard r:tribe-rat # 3/4 for 4; Rat pump and recursion
+27613 5 5 # 3/1 mana creature, self-mill
+27614 7 7 # repeatable 3 damage
+27615 6 7 r:big-creatures # power-based sweeper; flashback refill
+27616 3 5 r:sacrifice # threaten + support
+27617 2 2 # delayed kill of nonblack creature
+27618 3 4 -p:artifacts r:sacrifice # 3/2 for 3; oil from deaths
+27619 7 7 # BBBBBB 6/6 flier; decks opponent fast in 40 cards
+27620 8 8 # multi-mode destroy
+27621 4 4 # 3/4 flier for 5
+27622 6 6 # X burn to a ground creature; overload sweeper
+27623 3 4 # 2/2 for 2; descend lifelink 3/3
+27624 6 6 # 3-mana wrath of power 3+
+27625 2 4 +fixing r:multicolor # all colors/all land types
+27626 1 1 # fog
+27627 5 7 r:equipment # 4/4 for 5; equipped double strike indestructible
+27628 2 5 # 5/4 flier with affinity for artifacts
+27629 4 4 # 4/4 flash for 4, enters tapped
+27630 5 6 r:legendary # 2-mana fight; counter on legends
+27631 2 4 r:multicolor # 2/4 for 4; fear needs W+B
+27632 2 4 -p:graveyard -p:sacrifice r:enchantments # 2/3 for 3; needs Auras to trigger
+27633 3 3 # 3/4 trample for 4
+27634 3 4 r:sacrifice # 2/2 for 3; morbid two counters
+27635 4 6 # modal -1/-1 sweep, discard, drain; delirium all
+27636 2 2 # random discard sorcery
+27637 10 10 # Pack Rat
+27638 3 5 r:devotion-G # 2-mana 4/3 trample; needs another green spell first
+27639 2 3 -tutor r:creatures # land ramp scaling with tapped creatures
+27640 4 4 # 2-mana 4/4 for a few turns
+27641 4 4 # counters on ETB or blitz draw
+27642 3 3 # 1/2 flying lifelink; ETB lock is symmetric
+27643 9 10 -p:sacrifice r:ramp # 7-mana Serpent each upkeep
+27644 4 4 # 4/4 for 3 that must attack and shrinks
+27645 4 5 # rock with impulse; spell mana
+27646 3 3 # +4/-1 equipment
+27647 4 4 # unblockable shroud equipment
+27648 3 4 -p:enchantments -p:spells r:creatures # creature cost reducer; punishes opponent's spells
+27649 2 2 -removal -p:artifacts # 3/3 for 5; ability only vs opposing artifact blockers
+27650 5 5 # 2-mana 1/3 mana creature with sink
+27651 6 6 # 2-mana edict Aura on their creature
+27652 2 5 -p:sacrifice r:tribe-angel # 1/4 for 2; Angel payoff
+27653 2 4 r:tribe-spirit # 3/3 for 5; ki counters from Spirits
+27654 4 4 # 6/6 for 6 with lifegain
+27655 7 7 -fixing -ramp -tutor # instant destroy any nonland permanent
+27656 5 5 # 4/3 flier for 5 with flier tapper
+27657 3 5 r:tribe-human # 2/2 Human lord
+27658 2 6 r:multicolor # 2/2 for 4; pinger needs RR, protection WW
+27659 4 5 ?:speed # 3/2 for 2 sac outlet; max-speed Zombies
+27660 5 5 # 4/4 for 3
+27661 6 7 r:venture # 3/3 vigilance venturing each ETB/attack
+27662 2 2 # combat damage doubler
+27663 3 3 # 3/3 for 3 artifact
+27664 1 1 # colorless land, worse than basic
+27665 5 7 # 2/2 for 5 that doubles counters every upkeep
+27666 3 5 # 1/3 flier, +3/+0 per spell
+27667 3 3 # 3/3 for 4; goad weak in 1v1
+27668 2 2 # 2/2 for 3 with desertwalk
+27669 2 2 # vanilla 4/4 for 5
+27670 2 4 r:tribe-bird # 2/2 Bird lord

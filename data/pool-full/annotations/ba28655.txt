@@ -1,0 +1,100 @@
+28655 5 5   # 4/3 plus 1-3 Goblin tokens
+28656 2 5   # 2-mana 5/5 flier once four creatures died (seeded P:sacrifice kept)
+28657 3 3   # base 5/5 trick plus tempt
+28658 2 2   # 5-mana tutor, buyback by discarding two
+28659 3 3 -p:sacrifice   # 1/1 that grows off killing targeted creatures
+28660 4 4   # alternating draw and ramp
+28661 3 3   # 1/2 flier plus counter
+28662 3 4 r:discard   # double freeze; madness
+28663 3 3   # 1/1 with death -1/-1
+28664 2 3 -p:graveyard r:spells   # tutor an instant; flashback
+28665 2 2   # 6-mana 5/4
+28666 4 5 r:multicolor   # 6-mana 4/4 reanimator; domain (seeded P:graveyard kept)
+28667 4 4   # 3/1 graveyard hate MDFC land
+28668 3 3   # 5-mana double freeze, cycling 1
+28669 3 4 -p:graveyard r:tribe-spirit   # 4/4 for 5; soulshift returns Spirits
+28670 4 4   # repeatable loot-two
+28671 6 6   # upkeep team +1/+1 counters
+28672 2 3 r:devotion-R   # haste equipment; grows red creatures
+28673 1 1 -p:graveyard   # needs many activated-ability permanents
+28674 3 5 r:tribe-dinosaur   # 2/3 cost reducer; pings your own creatures
+28675 2 3 -counterspell r:spells   # in 1v1 you can always force a copy
+28676 6 6   # 5-mana 7/3 trample
+28677 7 7 -p:sacrifice   # 5-mana PW making 5/5 fliers
+28678 3 4 r:creatures   # team +2/+1, foretell
+28679 4 4 -tutor   # bounce two creatures; Mu Yanling search is blank
+28680 5 6 r:creatures   # first striker that gives team melee
+28681 3 3   # symmetric X bounce sweeper
+28682 3 3   # colorless land, late Treasures
+28683 2 2   # 4-mana 2/2 haste
+28684 2 3 -p:enchantments -tutor +fixing   # slow land ramp (seeded P:landfall kept)
+28685 4 4 -p:graveyard   # raise dead plus 1/1
+28686 4 5 r:etb   # 3/2 that draws per permanent entered this turn
+28687 7 7   # 4/4 that grants lifelink and casts free cards
+28688 5 5   # 2-mana bounce any nonland permanent
+28689 2 2   # haste/untap cantrip
+28690 2 3 -p:graveyard r:tribe-spirit   # 5-mana 2/3 flier, soulshift
+28691 4 4   # 6-mana 4/4 lifelink morph
+28692 1 1   # 1/4 for 3, weak
+28693 3 3   # 2/4 reach; no experience counters so mostly rummage plus 2 damage
+28694 3 4 r:explore   # 1-mana explore; flips to land late
+28695 1 1   # text-changing
+28696 3 3   # 1/1, one-shot draw two
+28697 4 5   # 2/3 modal ETB (seeded P:sacrifice kept)
+28698 3 3 -e:graveyard   # raid discard hits opponent
+28699 2 6 -p:sacrifice r:artifacts   # 2-mana 5 damage, costs an artifact
+28700 4 4   # 3/1 or bestow +3/+1
+28701 4 5   # 3/1 scry 2 (seeded P:vehicles kept)
+28702 2 4 r:tribe-demon   # Demon cost reducer
+28703 5 5   # 2-mana any-color dork
+28704 3 3   # 2/2 with blight-for-haste
+28705 3 3   # 1-mana escalate trick
+28706 1 3 -p:sacrifice r:tribe-goblin   # 1/1 that eats Goblins
+28707 3 4 r:tribe-human   # 2/2 that passes counters on death
+28708 2 2   # 2/1 artifact firebreather
+28709 3 3   # 3/2 or suspend for R
+28710 1 1 -tutor   # named-card search blank in singleton
+28711 3 4   # 2/3 spell copier (seeded P:spells kept)
+28712 4 4   # 2/2 flier-killer
+28713 3 3   # vanilla 5/5 for 5
+28714 3 3   # 5/5, rarely tramples
+28715 3 4   # self-milling 1-drop flips to 3/3 (seeded P:graveyard kept)
+28716 1 1   # reach aura
+28717 6 6   # 5/5 with three protections
+28718 2 4 r:artifacts   # 1/3 convoke for artifacts
+28719 3 4 r:tribe-merfolk   # 1/3 flier, pumps Merfolk
+28720 2 2   # 1/1 first strike granter
+28721 1 1   # colorless land
+28722 6 6   # 4/4 that fights on attack
+28723 1 1 x   # token Role, not a castable card
+28724 3 3   # two 1-damage pings
+28725 3 4 -p:sacrifice r:etb   # artifact/enchantment kill then double flicker
+28726 1 1   # bad aura
+28727 3 3   # signet
+28728 4 4   # firebreathing equipment, equip 1
+28729 2 3 -p:sacrifice r:artifacts   # 3/3 for 5; sac artifacts for can't-block
+28730 6 6   # 1/1 haste lifelink every turn or doubled attack triggers
+28731 3 3   # -1/-1 with scry 2
+28732 6 6   # 3/6 that exploits into two 2/2s (seeded P:sacrifice kept)
+28733 6 6   # 4/4 that pings on attack
+28734 4 4 -p:graveyard   # return two creature cards
+28735 2 2   # late 3/2
+28736 2 2   # 3/3 that may shrink
+28737 3 3   # 1/1 sac mini-sweeper
+28738 3 5 -p:sacrifice r:legendary   # 6-mana 3/5; edict engine eats legendary creatures
+28739 1 1 x   # one-color hoser
+28740 2 4 r:tribe-any   # tribal fixing land
+28741 6 6 -p:graveyard   # 2/1 menace lifelink or 6-mana reanimator
+28742 3 3   # +2/+2, equip 3
+28743 3 3   # talisman
+28744 5 5 -p:sacrifice   # aura edict every upkeep
+28745 1 1 x   # flashback graveyard hoser
+28746 2 2 -p:sacrifice   # 5-mana 3/3, sac land for flying
+28747 6 6 -p:spells   # nine power over three bodies
+28748 3 3   # 3/3; kills only green creatures
+28749 3 3   # 2/2 hexproof dethrone
+28750 2 3 r:poison   # 5-mana 3/3 infect on demand
+28751 5 5   # 2-drop that grows plus impulse-draw adventure
+28752 5 5   # repeatable 1/1 fliers from any graveyard
+28753 3 3   # soft counter MDFC land
+28754 2 2   # 1/3 for 2

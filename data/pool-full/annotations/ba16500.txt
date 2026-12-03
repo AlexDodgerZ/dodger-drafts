@@ -1,0 +1,100 @@
+16500 3 4
+16501 7 7
+16502 4 5 r:creatures
+16503 4 4
+16504 3 3
+16505 2 3 -p:graveyard r:discard # self-recursion; discard fodder
+16506 6 7 r:artifacts
+16507 4 4
+16508 2 2
+16509 4 5 r:etb
+16510 1 1 -p:graveyard # opponent's artifacts only
+16511 3 5 r:counters
+16512 2 2 # needs opponent discard
+16513 1 1
+16514 4 4
+16515 3 3
+16516 3 3
+16517 2 4 r:counters
+16518 3 3
+16519 1 1
+16520 2 2 -p:sacrifice
+16521 3 3
+16522 3 3 -tutor +fixing
+16523 1 1
+16524 4 4
+16525 3 3
+16526 3 3
+16527 3 3
+16528 2 4 r:big-creatures
+16529 1 1
+16530 6 6 r:tribe-soldier
+16531 1 6 r:tribe-goblin
+16532 3 3
+16533 1 3 r:multicolor
+16534 7 7
+16535 5 6
+16536 3 3
+16537 2 3 r:etb
+16538 3 4 r:graveyard
+16539 3 4
+16540 4 4
+16541 1 3 r:artifacts
+16542 1 3 -p:spells r:heroic
+16543 3 3
+16544 1 1
+16545 2 2
+16546 6 6
+16547 4 4 -p:spells
+16548 4 4
+16549 1 3 r:tribe-giant
+16550 2 3 r:tribe-wizard
+16551 5 6
+16552 2 5 -p:sacrifice
+16553 3 4 r:reanimation # discards a creature for reanimation
+16554 3 3
+16555 4 4
+16556 4 5 r:spells
+16557 2 4
+16558 2 2
+16559 2 2 -p:artifacts # symmetric draw in 1v1
+16560 2 2
+16561 4 5
+16562 1 1
+16563 2 2
+16564 1 1
+16565 3 3
+16566 4 4 -p:graveyard # encore self
+16567 3 3
+16568 2 2
+16569 3 3
+16570 1 1
+16571 2 2
+16572 3 4 r:counters
+16573 3 4 r:tribe-shrine
+16574 1 1
+16575 1 1
+16576 3 5 r:counters
+16577 7 7
+16578 4 4
+16579 4 5
+16580 3 4 r:multicolor # converge
+16581 2 4 r:tribe-beast
+16582 2 2 -p:enchantments
+16583 4 4
+16584 3 5 -p:enchantments r:scry
+16585 6 6
+16586 6 7 r:tokens # flip needs three other creatures
+16587 5 5
+16588 2 3
+16589 3 3
+16590 7 7
+16591 3 3
+16592 5 6 r:spells
+16593 5 6 r:sacrifice
+16594 3 3 -p:spells
+16595 1 1 x # white/blue hoser
+16596 4 4
+16597 3 3
+16598 1 1
+16599 3 4 r:artifacts
