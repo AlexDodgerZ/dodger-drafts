@@ -1,6 +1,6 @@
 # Tag health
 
-30073 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
+29608 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
 
 ## Needs with no source at all (the payoff can never be supported)
 
@@ -12,22 +12,22 @@
 - `tribe-rigger`: 2 sources for 1 payoffs (1 with a score gap): Steamflogger Boss
 - `tribe-rune`: 5 sources for 1 payoffs (1 with a score gap): Runeforge Champion
 - `tribe-spawn`: 1 sources for 1 payoffs (1 with a score gap): Brood Birthing
-- `tribe-dalek`: 4 sources for 1 payoffs (1 with a score gap): The Dalek Emperor
+- `tribe-dalek`: 3 sources for 1 payoffs (1 with a score gap): The Dalek Emperor
 - `tribe-bobblehead`: 7 sources for 1 payoffs (1 with a score gap): Charisma Bobblehead
 
 ## Is-tags and roles the engine has no use for yet (find them a use, or drop them)
 
-- `noncreature` (12444 cards): nothing needs it and the engine doesn't group or count it
-- `recursion` (1934 cards): nothing needs it and the engine doesn't group or count it
-- `combat-trick` (1302 cards): nothing needs it and the engine doesn't group or count it
-- `attack-trigger` (1247 cards): nothing needs it and the engine doesn't group or count it
-- `transform` (440 cards): nothing needs it and the engine doesn't group or count it
+- `noncreature` (12256 cards): nothing needs it and the engine doesn't group or count it
+- `recursion` (1900 cards): nothing needs it and the engine doesn't group or count it
+- `combat-trick` (1297 cards): nothing needs it and the engine doesn't group or count it
+- `attack-trigger` (1192 cards): nothing needs it and the engine doesn't group or count it
+- `transform` (439 cards): nothing needs it and the engine doesn't group or count it
 - `tutor` (323 cards): nothing needs it and the engine doesn't group or count it
 - `wincon` (1 cards): nothing needs it and the engine doesn't group or count it
 
 ## Very broad is-tags (over a quarter of the pool; fine as support, weak as a theme)
 
-- `noncreature`: 12444 cards (41% of the pool)
+- `noncreature`: 12256 cards (41% of the pool)
 
 ## Very small is-tags (under 10 cards)
 
@@ -85,7 +85,6 @@
 - `gold` × 1: Glass of the Guildpact
 - `processor` × 1: Wasteland Strangler
 - `steal` × 1: Don Andres, the Renegade
-- `monarch` × 1: Throne Warden
 - `haste` × 1: Pick Up the Pace
 - `expensive-spells` × 1: Tanufel Rimespeaker
 - `empty-hand` × 1: Lupine Prototype
@@ -112,50 +111,50 @@
 
 | Need | Payoffs | With a gap | Sources | Sources by color (W / U / B / R / G) |
 | --- | --- | --- | --- | --- |
-| `sacrifice` | 1194 | 1100 | 4313 | 1194 / 827 / 1081 / 1025 / 1122 |
-| `graveyard` | 1174 | 1035 | 2571 | 264 / 899 / 941 / 599 / 358 |
-| `spells` | 939 | 894 | 7008 | 1414 / 1768 / 1701 / 1733 / 1405 |
-| `artifacts` | 880 | 855 | 3492 | 428 / 459 / 399 / 373 / 230 |
-| `creatures` | 855 | 842 | 17629 | 4407 / 4093 / 4254 / 4276 / 4432 |
-| `counters` | 410 | 390 | 3095 | 810 / 521 / 679 / 550 / 1283 |
-| `multicolor` | 395 | 364 | 5885 | 2319 / 2352 / 2314 / 2415 / 2555 |
-| `ramp` | 333 | 331 | 1905 | 193 / 317 / 279 / 513 / 927 |
-| `tokens` | 317 | 311 | 3789 | 1110 / 755 / 875 / 932 / 1015 |
-| `enchantments` | 269 | 254 | 3364 | 900 / 816 / 698 / 677 / 730 |
-| `big-creatures` | 268 | 266 | 4238 | 756 / 835 / 1147 / 1344 / 1377 |
-| `etb` | 243 | 242 | 4134 | 1088 / 971 / 1002 / 807 / 970 |
-| `landfall` | 205 | 170 | 300 | 13 / 42 / 13 / 31 / 265 |
-| `equipment` | 202 | 202 | 626 | 82 / 34 / 55 / 81 / 33 |
-| `lifegain` | 194 | 187 | 2143 | 999 / 160 / 864 / 144 / 514 |
-| `discard` | 184 | 177 | 1459 | 181 / 512 / 359 / 490 / 164 |
-| `legendary` | 173 | 162 | 4268 | 1425 / 1372 / 1302 / 1388 / 1230 |
-| `card-draw` | 109 | 109 | 5622 | 967 / 2222 / 1319 / 1238 / 1268 |
-| `heroic` | 84 | 82 | 1794 | 428 / 356 / 290 / 333 / 522 |
+| `sacrifice` | 1180 | 1087 | 4189 | 1147 / 799 / 1051 / 979 / 1101 |
+| `graveyard` | 1163 | 1027 | 2543 | 259 / 890 / 933 / 591 / 353 |
+| `spells` | 924 | 879 | 6897 | 1391 / 1744 / 1681 / 1700 / 1384 |
+| `artifacts` | 869 | 845 | 3443 | 421 / 455 / 394 / 366 / 229 |
+| `creatures` | 843 | 830 | 17352 | 4315 / 4019 / 4193 / 4180 / 4374 |
+| `counters` | 405 | 385 | 3052 | 798 / 512 / 671 / 538 / 1264 |
+| `multicolor` | 391 | 361 | 5768 | 2267 / 2301 / 2265 / 2354 / 2516 |
+| `ramp` | 328 | 326 | 1861 | 184 / 308 / 277 / 497 / 911 |
+| `tokens` | 316 | 310 | 3667 | 1063 / 727 / 847 / 887 / 995 |
+| `enchantments` | 266 | 252 | 3313 | 883 / 808 / 683 / 662 / 724 |
+| `big-creatures` | 265 | 263 | 4140 | 727 / 814 / 1119 / 1296 / 1349 |
+| `etb` | 239 | 238 | 4025 | 1045 / 947 / 978 / 771 / 952 |
+| `landfall` | 205 | 170 | 295 | 13 / 42 / 13 / 31 / 260 |
+| `equipment` | 200 | 200 | 618 | 80 / 34 / 55 / 79 / 33 |
+| `lifegain` | 192 | 186 | 2119 | 988 / 157 / 852 / 140 / 510 |
+| `discard` | 184 | 177 | 1447 | 179 / 509 / 357 / 484 / 164 |
+| `legendary` | 170 | 159 | 4130 | 1376 / 1321 / 1256 / 1331 / 1194 |
+| `card-draw` | 108 | 108 | 5460 | 917 / 2168 / 1279 / 1192 / 1240 |
+| `heroic` | 84 | 82 | 1774 | 424 / 351 / 285 / 329 / 519 |
 | `poison` | 79 | 74 | 146 | 29 / 13 / 55 / 3 / 46 |
-| `burn` | 67 | 67 | 2669 | 279 / 204 / 337 / 2012 / 369 |
+| `burn` | 67 | 67 | 2643 | 276 / 200 / 337 / 1992 / 365 |
 | `snow` | 66 | 61 | 78 | 11 / 26 / 13 / 10 / 23 |
-| `vehicles` | 55 | 53 | 199 | 33 / 40 / 26 / 34 / 15 |
-| `morph` | 35 | 26 | 355 | 66 / 109 / 60 / 67 / 92 |
-| `interaction` | 27 | 9 | 7164 | 1405 / 1601 / 2023 / 2412 / 893 |
-| `scry` | 26 | 26 | 641 | 135 / 291 / 145 / 72 / 82 |
-| `reanimation` | 20 | 20 | 289 | 113 / 15 / 212 / 30 / 22 |
-| `venture` | 16 | 10 | 60 | 18 / 13 / 15 / 6 / 9 |
-| `minus-counters` | 16 | 16 | 191 | 32 / 20 / 101 / 37 / 38 |
+| `vehicles` | 55 | 53 | 197 | 33 / 40 / 25 / 33 / 15 |
+| `morph` | 35 | 26 | 354 | 66 / 109 / 60 / 67 / 92 |
+| `interaction` | 27 | 9 | 7074 | 1378 / 1581 / 1997 / 2385 / 885 |
+| `scry` | 26 | 26 | 631 | 133 / 286 / 145 / 71 / 81 |
+| `reanimation` | 20 | 20 | 281 | 110 / 12 / 206 / 29 / 21 |
+| `venture` | 16 | 10 | 59 | 18 / 13 / 15 / 5 / 9 |
+| `minus-counters` | 16 | 16 | 190 | 32 / 20 / 100 / 37 / 38 |
 | `energy` | 16 | 16 | 139 | 31 / 42 / 8 / 44 / 24 |
 | `lessons` | 13 | 13 | 76 | 12 / 18 / 11 / 16 / 17 |
-| `planeswalkers` | 11 | 8 | 317 | 91 / 104 / 89 / 97 / 83 |
-| `x-spells` | 11 | 10 | 514 | 80 / 132 / 102 / 145 / 151 |
-| `second-spell` | 11 | 11 | 2814 | 597 / 642 / 577 / 662 / 581 |
+| `planeswalkers` | 11 | 8 | 312 | 90 / 102 / 86 / 95 / 83 |
+| `x-spells` | 11 | 10 | 507 | 78 / 130 / 102 / 142 / 149 |
+| `second-spell` | 11 | 11 | 2797 | 594 / 638 / 576 / 655 / 577 |
 | `kicker` | 10 | 9 | 248 | 56 / 70 / 67 / 68 / 75 |
-| `adventure` | 9 | 9 | 134 | 32 / 38 / 28 / 28 / 37 |
-| `colorless-mana` | 7 | 6 | 265 | 17 / 59 / 28 / 35 / 62 |
-| `explore` | 7 | 7 | 55 | 9 / 14 / 11 / 2 / 23 |
-| `high-toughness` | 7 | 5 | 4764 | 1401 / 1525 / 974 / 869 / 1070 |
-| `lands` | 6 | 6 | 30073 | 6919 / 6867 / 6826 / 6902 / 6682 |
+| `adventure` | 9 | 9 | 133 | 32 / 37 / 28 / 28 / 37 |
+| `colorless-mana` | 7 | 6 | 262 | 16 / 58 / 28 / 35 / 61 |
+| `explore` | 7 | 7 | 54 | 9 / 13 / 11 / 2 / 22 |
+| `high-toughness` | 7 | 5 | 4685 | 1373 / 1491 / 953 / 849 / 1061 |
+| `lands` | 6 | 6 | 29608 | 6782 / 6759 / 6728 / 6754 / 6598 |
 | `oil` | 5 | 5 | 47 | 3 / 13 / 4 / 17 / 10 |
-| `mill` | 4 | 2 | 571 | 28 / 261 / 234 / 36 / 141 |
-| `fliers` | 4 | 4 | 3018 | 1043 / 1234 / 769 / 516 / 223 |
+| `mill` | 4 | 2 | 557 | 26 / 255 / 228 / 34 / 137 |
+| `fliers` | 4 | 4 | 2967 | 1021 / 1215 / 758 / 501 / 221 |
 | `connive` | 4 | 4 | 48 | 7 / 31 / 27 / 2 / 0 |
 | `crime` | 3 | 1 | 27 | 2 / 10 / 13 / 4 / 3 |
-| `tap-ability` | 1 | 1 | 1847 | 447 / 484 / 366 / 453 / 516 |
-| `bounce` | 1 | 1 | 373 | 26 / 358 / 27 / 16 / 15 |
+| `tap-ability` | 1 | 1 | 1829 | 444 / 476 / 362 / 447 / 514 |
+| `bounce` | 1 | 1 | 370 | 25 / 355 / 27 / 16 / 15 |
