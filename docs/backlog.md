@@ -36,3 +36,14 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 - **Cull candidates (need Alex's approval):** Enduring Renewal, Phyrexian Splicer.
 - Fixed already: landfall, bounce and morph text rules misfired (landcycling, exile-return effects, foretell/hideaway).
 
+## Tag candidates from the first discovery trial (trial-001, 3 Dec 2026; 30 cards, 3 taggers; data/discovery/trial-001/compare.md)
+All three taggers reached these independently. None is adopted yet: each still needs its text rule written and measured.
+- **untappers need `tap-ability`** (taggers called it `untap`): gives Alex's tap-ability tag its payoff side. Rule: "untap target creature / all creatures you control / it".
+- **`death-trigger`**: "when this dies" creatures as the best fodder for sacrifice needs (today any token counts the same).
+- **`steal`** (also `theft`): gain-control effects; child of interaction; threaten-style ones need a sacrifice outlet, which matches the critics' finding.
+- **`cost-reduction`**: makes your other spells cheaper or grants improvise/convoke.
+- **`graveyard-cast`** (also `self-recursion`): escape, flashback, unearth, disturb, embalm; needs graveyard filling; like with like.
+- **`ring`**: "the Ring tempts you"; like with like. **`empower`**: "Empower Jace" cards; like with like.
+Reached by two taggers: `library-empty`, `free-cast` (also `cheat`). One tagger each: `mana-sink`, `basic-type-matters`, `alt-win`, `leave-battlefield`, `gift`, `flash-enabler`.
+Also from the trial: `has:` cannot express colors or keywords yet (reach, red creature); two taggers called Kitnap and Flamespeaker's Will removal, and Jace, Reality Sculptor and Chromanticore wincons.
+

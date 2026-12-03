@@ -5,7 +5,7 @@ How the card data and the offer engine get better without Alex grading cards.
 ## The loop (one cycle)
 
 1. **Collect.** Pull Alex's site flags (`tools/feedback.py`), read new examples in `data/examples/`, read `docs/backlog.md`.
-2. **Teach.** Turn each new example into rules or targeted passes (skill: draft-teach-by-example).
+2. **Teach and discover.** Turn each new example into rules or targeted passes (skill: draft-teach-by-example). Then three agents tag a sample of cards from scratch the way Alex does, free to invent tags (`tools/discover.mjs`, `docs/tagger-brief.md`); ideas two of them reach independently become candidate tags.
 3. **Playtest.** Agents draft real seeds from card text alone, then compare with what the engine believed (skill: draft-playtest-critic).
 4. **Triage.** `tools/triage.py RUN` merges critic findings and Alex's flags into one worklist.
 5. **Fix.** Card-level fixes go to `data/fixes/cycle-NNN.txt`; rule fixes go to `engine/engine.js` `prepareCards`; offer-logic ideas become experiments.
@@ -37,9 +37,16 @@ How the card data and the offer engine get better without Alex grading cards.
 ## Measures (tracked in every cycle report)
 
 - **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
+- **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).
 - **Critic complaints per draft**: from `triage.json`. Should fall over cycles.
 - **Alex's flags per draft**: from site feedback. The number that matters most.
 - **Guardrails**: printed by `engine/sim.mjs`; a cycle that breaks one does not ship.
+
+## Where new tags come from
+
+1. Alex's examples (always adopted).
+2. Discovery: agents doing Alex's exercise on sample cards each cycle. A tag is adopted when two taggers reach the idea independently, the engine can use it (a need, like-with-like, a deck-building job, or a parent tag) and its cards can be found (text rule preferred). Adopted tags go live and are listed in the cycle report for Alex to veto. `origins` in `data/tags-v1.json` records where each came from.
+3. Critics' vocabulary findings and annotators' `?:` proposals, held to the same bar.
 
 ## Change budget
 

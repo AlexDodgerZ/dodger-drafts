@@ -96,6 +96,7 @@ Card data and images come from [Scryfall](https://scryfall.com). Per Scryfall's 
 | --- | --- |
 | `tools/check_examples.mjs` | Do Alex's examples hold, and how much would the pipeline have produced without them? |
 | `tools/playtest.mjs` | Draft a seed from card text alone (`start`, `pick`), then `reveal` the engine's view; `log` decodes a draft log from a site flag. |
+| `tools/discover.mjs` | Tag discovery: a blind tagging sheet for agents (`sheet`), then what they invented and where they disagree with the pipeline (`compare`). |
 | `tools/feedback.py` | Pull site flags from GitHub issues. |
 | `tools/triage.py RUN` | Merge critic findings and flags into one worklist. |
 | `tools/rescore_sheet.py` | Comparison sheet for re-scoring cards against reference cards. |

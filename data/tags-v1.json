@@ -38,7 +38,7 @@
   "bounce": "Returns opposing permanents or spells to hand (computed).",
   "tapper": "Taps a target permanent (computed).",
   "opp-discard": "Makes an opponent discard (computed).",
-  "tap-ability": "Creature with an activated ability that costs {T} (computed). Need: untap effects.",
+  "tap-ability": "Creature with an activated ability that costs {T} (computed). Cards that untap your creatures should need this tag.",
   "attack-trigger": "Creature with a 'whenever this attacks' trigger (computed).",
   "etb": "Permanent with an enters trigger (computed). Need: flicker, bounce-your-own and copy effects.",
   "transform": "Transforming or melding card (computed).",
@@ -108,7 +108,7 @@
   "fliers": "Creatures with flying (computed). Need: flier payoffs.",
   "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling.",
   "interaction": "Wants cards that are 'interaction' (see the is-tag).",
-  "tap-ability": "Wants cards that are 'tap-ability' (see the is-tag).",
+  "tap-ability": "Untap effects want creatures with tap abilities (see the is-tag).",
   "attack-trigger": "Wants cards that are 'attack-trigger' (see the is-tag).",
   "transform": "Wants cards that are 'transform' (see the is-tag).",
   "crime": "Wants cards that are 'crime' (see the is-tag).",
@@ -209,5 +209,14 @@
   "cheap-creature",
   "evasion",
   "fixing"
- ]
+ ],
+ "origins": {
+  "_note": "Where each tag added after v1 came from.",
+  "interaction": "Alex, example Unsummon (3 Dec 2026)",
+  "tap-ability": "Alex, example Elvish Mystic",
+  "crime": "Alex, example Hardbristle Bandit",
+  "wincon": "Alex, example Grave Titan",
+  "attack-trigger": "Alex, example Grave Titan",
+  "transform": "Alex, example Graf Rats"
+ }
 }

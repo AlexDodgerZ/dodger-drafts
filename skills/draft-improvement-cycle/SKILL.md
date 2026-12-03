@@ -37,9 +37,31 @@ SIM_JSON=/tmp/before.json node engine/sim.mjs data/cards.json 60    # baseline g
 
 For each draft log in the inbox, `node tools/playtest.mjs log "<log>"` shows what he was offered and took, with today's tags and scores, and which cards he moved to the sideboard.
 
-### 2. Teach
+### 2. Teach and discover
 
-If `data/examples/` has examples that no rule or pass has been written for yet (the check shows `from example` or `MISSING` on teach examples), follow `skills/draft-teach-by-example/SKILL.md` for them first. Examples are the highest-value input.
+**Teach.** If `data/examples/` has examples that no rule or pass has been written for yet (the check shows `from example` or `MISSING` on teach examples), follow `skills/draft-teach-by-example/SKILL.md` for them first. Examples are the highest-value input.
+
+**Discover.** Alex wants the process to come up with tags the way he does: by reading a card's facts and text and thinking about how decks are built, not only by filling in tags that already exist. So each cycle a few agents do his exercise on a sample of cards, and the cycle looks at what they came up with that the tag list has no word for.
+
+```
+node tools/discover.mjs sheet cycle-NNN 60 --add flagged.txt     # --add is optional: card names from Alex's flags and critics' vocabulary findings
+```
+
+The sheet shows each card without its current tags, opens with Alex's teach examples as the model, lists the existing tags so the same idea keeps one name, and includes his held-out examples unmarked so each tagger can be measured against him. Half the sample is wordy cards the pipeline says little about, where an unnamed idea is most likely hiding; the rest is random.
+
+Give the sheet to three tagger agents (Opus), each working alone, because agreement only means something if they could not see each other: `You are tagger T2. In /path/to/dodger-drafts read docs/tagger-brief.md, then tag every card on data/discovery/cycle-NNN/sheet.md exactly as the brief describes. Write your answers to data/discovery/cycle-NNN/T2.txt and write no other file. Do not open data/cards.json, engine/, or any other file in data/discovery/.` Then:
+
+```
+node tools/discover.mjs compare cycle-NNN       # -> data/discovery/cycle-NNN/compare.md
+```
+
+Read `compare.md`:
+- **Calibration** first. A tagger who misses most of Alex's held-out tags is not reading cards the way he does: weigh that tagger's inventions less. If all three miss the same thing, the brief explains it badly: improve `docs/tagger-brief.md`.
+- **Invented tags.** Taggers give the same idea different names, so merge synonyms by reading the definitions before counting agreement. An idea is a candidate when two or more taggers arrived at it independently, or when one did and it matches something Alex flagged or a critic reported.
+- **Existing tags the pipeline lacks** on cards where two or more taggers gave them: a text rule is missing cases, or a curated pass never reached the card. Handle these like rule and card findings in step 4.
+- **Needs the pipeline has that no tagger gave** are suspects for the re-score queue, not proof.
+
+Candidates are decided in step 4 together with the other vocabulary proposals.
 
 ### 3. Playtest
 
@@ -54,7 +76,12 @@ Read `data/playtests/cycle-NNN/triage.md` top to bottom.
 - **Single-critic card findings:** fix only if high confidence and the card text settles it. Otherwise add the card to the re-score queue (step 6) or the backlog.
 - **Rule findings:** fix the rule and measure it as the teach skill describes (count, read 30 matches and 30 near-misses).
 - **Offer findings:** look for a theme that several drafts share. Choose at most one as this cycle's experiment (step 7). The rest go to the backlog with their seeds.
-- **Vocabulary:** promote a proposed tag only if it has at least three payoff cards and enough sources to draft around (count them per color); define how its sources are found (rule preferred), add it to `data/tags-v1.json`, and backfill.
+- **Vocabulary** (candidates from discovery, critics and annotators): a tag earns its place when the engine can use it and its cards can be found.
+  - *Use* means at least one of: some cards need it; like wants like (add it to `likeWithLike`); decks want a certain number of them (a deck-building job, such as removal or a way to win); or it is a parent that groups existing tags. A descriptive tag with no payoff card yet is fine when one of the other uses holds; `tap-ability` and `wincon` started that way.
+  - *Found* means a text rule where possible, otherwise a curated pass with a definition two annotators apply the same way.
+  - Not a tag: a second name for an existing one (add an alias), a restatement of a Scryfall fact, or something only a handful of cards could carry (use `card:` or `has:`).
+  - Implement it as sections 2-4 of `skills/draft-teach-by-example/SKILL.md` describe, exactly as if Alex had given the example. Add it to `data/tags-v1.json` with its origin under `origins` (for example `"discovery cycle-004, T1+T3"`), and backfill.
+  - New tags go live within the budget without waiting for Alex; the report lists each one so he can veto it.
 
 Then take backlog items until the budget is used, oldest and cheapest first.
 
@@ -112,6 +139,7 @@ Write `docs/cycles/NNN.md` and give Alex the same content, short enough to read 
 | Measure | Before | After |
 | Agreement with Alex's examples (taught / held out) | | |
 | Critic complaints per draft | | |
+| Taggers' agreement with Alex's held-out examples | | |
 | Alex's flags handled this cycle | | |
 | Guardrails | | |
 
@@ -121,8 +149,11 @@ One line each: what he said, what was wrong, what changed. Say so plainly when n
 ## What changed
 Cards fixed (count, with the three most interesting), rules changed, tags added, scores moved by the panel (count, biggest moves), the experiment and its result.
 
+## New tags
+Each tag added this cycle: what it means, where the idea came from (Alex, discovery, critics), how many cards carry it, three sample cards. He can veto any of them with a word. Also list strong candidates that missed the bar and why.
+
 ## Decisions for Alex
-At most five, each answerable yes or no: promote this tag? cull this category (count, five samples)? keep this experiment?
+At most five, each answerable yes or no: cull this category (count, five samples)? keep this experiment? merge these two tags?
 
 ## Contested and deferred
 Cards the panel split on, findings sent to the backlog.

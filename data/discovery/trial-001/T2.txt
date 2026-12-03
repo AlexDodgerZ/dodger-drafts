@@ -1,0 +1,162 @@
+== Kitnap
+is: removal, steal, gift
+needs: -
+new: steal = takes control of an opponent's permanent (temporarily or permanently); sources: text "gain control of" / "you control enchanted"; use: child of removal/interaction, and pairs with sacrifice outlets (sac what you stole) and with threaten-style decks wanting several
+new: gift = has the gift mechanic (promise an opponent a gift for a bigger effect); sources: text "Gift a"; use: like with like, and gift payoffs ("if the gift was promised") need it
+why: Control Magic in Aura form; the stolen creature is stunned for three turns unless you hand the opponent a card. Strong removal in any blue deck.
+
+== Voracious Typhon
+is: graveyard-cast, counters
+needs: graveyard
+new: graveyard-cast = can be cast or put onto the battlefield from your graveyard by its own ability (escape, flashback, unearth, disturb, embalm); sources: keyword list/reminder text "from your graveyard"; use: needs graveyard fillers, like with like, and discard outlets turn these into card advantage
+why: Fair 4/4 for four early, a 7/7 recast late if the deck can feed four other cards to the graveyard.
+
+== Runed Crown
+is: tutor
+needs: has:enchantment+Rune
+why: Mediocre +1/+1 equipment on its own; it exists to fetch a Rune Aura and put it into play for free, so it only belongs next to Runes.
+
+== Jace, Reality Sculptor
+is: alt-win, jace-empower
+needs: basic-type-matters, jace-empower
+new: alt-win = a card that can win through a route other than damage (library exile/mill-out, poison not counted, "you win the game"); sources: judgment plus text "win the game" / "exile all but"; use: counts as wincon for "does this deck have a way to win", but wants a defensive shell rather than creatures
+new: jace-empower = adds loyalty to a Jace (Empower Jace); sources: text "Empower Jace"; use: like with like, Jace payoffs need it, and its 25-loyalty ultimate needs several
+new: basic-type-matters = scales with the number of lands of one basic type (Islands you control, Plains cards); sources: text "Islands you control", "Plains" etc.; use: steer the deck toward heavy one-color mana and away from splashes/nonbasic fixing
+why: Grows itself per Island and has a -3 that blunts attackers; reaching 25 loyalty is realistic only in a near-mono-blue deck with other Empower cards.
+
+== Automatic Librarian
+is: etb, scry
+needs: -
+why: Ordinary colorless filler body with a small enters trigger.
+
+== Toralf, God of Fury // Toralf's Hammer
+is: burn, removal, equipment
+needs: burn, legendary
+why: The creature side turns overkill from your burn into extra damage, so it wants plenty of burn; the Hammer side is repeatable removal and gets +3/+0 on legendary creatures.
+
+== Overwrite the Multiverse
+is: sweeper, removal, jace-empower, card-advantage
+needs: -
+why: Six-mana exile wrath that leaves you a Jace with loyalty equal to creatures exiled, which then draws or surveils. Works alone; better beside other Jace cards.
+
+== Shambleshark
+is: counters
+needs: creatures
+why: Evolve wants a stream of creatures that keep getting bigger; flash makes it an ambush blocker. Plain Simic two-drop.
+
+== Bouncing Beebles
+is: evasion
+needs: -
+why: Conditional unblockable that depends on the opponent's artifacts, not yours; nothing in your own deck improves it.
+
+== Hunting Moa
+is: counters, etb, death-trigger
+needs: -
+new: death-trigger = permanent with a "when this dies" trigger; sources: text "when this creature dies" / "enters or dies"; use: sacrifice-need cards look for these as ideal fodder, the same way etb is looked for by flicker
+why: Two counters for one card, and echo is free value because skipping the payment just triggers the death half.
+
+== Sinkhole Surveyor
+is: attack-trigger, counters, tokens
+needs: -
+why: Cheap flier that grows or makes a Spirit every attack at the cost of 1 life; good aggro two-drop that fits counters and go-wide decks.
+
+== Shard of Broken Glass
+is: mill, graveyard
+needs: -
+why: Cheap equipment whose real job is filling your own graveyard two cards per attack for delve/escape/threshold decks.
+
+== Shady Traveler // Stalking Predator
+is: transform
+needs: -
+why: Plain daybound menace body; nothing it specifically wants.
+
+== Tadeas, Juniper Ascendant
+is: card-advantage, evasion
+needs: has:creature+reach
+why: Reach creatures attack with vigilance-like untap and can't be blocked by bigger creatures, and any connecting hit draws; it wants several reach creatures to matter.
+
+== Chromanticore
+is: wincon, lifegain, heroic
+needs: multicolor, fixing
+why: Huge keyword-stacked threat or Aura that ends games, but it costs all five colors and only makes it into decks with real fixing.
+
+== Ironheart, Clever Champion
+is: cost-reduction
+needs: artifacts
+new: cost-reduction = makes your other spells cheaper or castable with alternate resources (improvise, convoke, affinity granted, "costs {1} less"); sources: text "cost {N} less", "have improvise/convoke"; use: like with like for spell-dense decks, and pairs with the resource it uses (artifacts for improvise, creatures for convoke)
+why: Grants improvise to all noncreature spells, so it only does anything in a deck with many artifacts and many noncreature spells.
+
+== Endless Horizons
+is: card-advantage
+needs: basic-type-matters
+why: Banks every Plains in the library and returns one per turn, guaranteeing land drops and thinning draws; only good with a high Plains count.
+
+== Gandalf, Friend of the Shire
+is: card-advantage, flash-enabler
+needs: ring
+new: ring = the Ring tempts you; sources: text "the Ring tempts you"; use: like with like, and ring payoffs (like this one) need it
+new: flash-enabler = lets you cast spells that normally aren't instant-speed at instant speed; sources: text "as though they had flash"; use: draws toward sorceries and creatures, and toward draw-go/control decks
+why: Flash body that lets sorceries be cast at instant speed; the draw only happens if the deck tempts with the Ring and has other creatures to be Ring-bearer.
+
+== Living Conundrum
+is: empty-library
+needs: mill
+new: empty-library = benefits from or survives your own library being empty; sources: text "no cards in your library"; use: needs heavy self-mill, like with like (Laboratory Maniac style)
+why: A 2/5 hexproof blocker that becomes a 10/10 flier and stops you decking out once your library is gone, so it is a build-around for mass self-mill.
+
+== Steeple Creeper
+is: evasion
+needs: -
+why: Ordinary 4/2 with a pricey flying activation for two-color Simic; filler.
+
+== The Eleventh Doctor
+is: evasion, free-cast
+needs: -
+new: free-cast = casts cards without paying their mana cost (cascade, suspend, discover, "without paying its mana cost"); sources: those keywords and text; use: like with like, pairs well with expensive cards (the engine can read mana value)
+why: Makes small creatures unblockable and turns hits into suspended copies of cards from hand, effectively free spells later.
+
+== Splinterfright
+is: mill, graveyard
+needs: graveyard
+why: Mills itself every upkeep and grows with creature cards in your graveyard; best in a graveyard deck with many creatures to mill.
+
+== Flamespeaker's Will
+is: heroic, removal
+needs: evasion
+why: Cheap Aura pump that trades itself for an artifact kill once the creature connects, so it wants evasive carriers.
+
+== Kabira Outrider
+is: etb
+needs: tribe-Cleric|Rogue|Warrior|Wizard
+why: A vanilla 3/3 without a party; each party member adds to the enters pump.
+
+== Quest for Renewal
+is: untap
+needs: creatures
+new: untap = untaps your creatures or permanents; sources: text "untap target/all creatures you control"; use: tap-ability cards need it (as the existing tag description says), and it gives attackers pseudo-vigilance
+why: Fills by tapping creatures (attacking, tap abilities, convoke), then untaps your team on every other turn so they attack and block.
+
+== Kashi-Tribe Reaver
+is: -
+needs: -
+why: Regenerating 3/2 that freezes what it fights; a solid but ordinary green body.
+
+== Mudbrawler Cohort
+is: -
+needs: has:creature+red
+why: Hasty 2/2 for two only with another red creature, so it belongs in creature-heavy red aggro.
+
+== Rat King, Verminister
+is: tokens, counters, reanimation
+needs: tribe-Rat, sacrifice
+why: Disappear wants permanents leaving your battlefield each turn (sacrifice, blink, bounce your own), and the Rats it makes feed a mass reanimation of a named creature.
+
+== Battlefly Swarm
+is: -
+needs: -
+why: One-mana flier with deathtouch on demand; ordinary filler.
+
+== Goldbug, Humanity's Ally // Goldbug, Scrappy Scout
+is: card-advantage, transform
+needs: tribe-Human, second-spell
+why: Both faces reward attacking with Humans, and flipping between faces needs two spells a turn, so it wants Humans and cheap spells.
