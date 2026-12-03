@@ -18,7 +18,8 @@ An offer engine builds each pick from annotated card data. AI does its work offl
 | `data/tags-v1.json` | Tag vocabulary v1: allowed "is" tags, roles and needs, plus the rules for computed tags. |
 | `docs/scoring-guide.md` | How to give a card its two power scores. Annotators (people and agents) follow it. |
 | `data/test-pool/` | The 500-card test pool: raw picks, seeded tags, the hand-review annotation files, and its card database. |
-| `data/pool-3k/` | The all-eras pool (2,293 cards from 1993-2024 + 120 multicolor lands): seeded cards, agent annotation files, calibration set and key, consistency report. |
+| `data/pool-full/` | The full pool: every playable paper card (seeded cards, annotation files `b*.txt` from Opus/Sonnet agents, rule cull `bz_rules.txt`, agent maps, calibration set and key, `report.md`). Multicolor lands in `lands.json`. |
+| `data/pool-3k/` | (Earlier pass) The all-eras pool (2,293 cards from 1993-2024 + 120 multicolor lands): seeded cards, agent annotation files, calibration set and key, consistency report. |
 | `data/overrides/` | Human score overrides (`Card name | pu ps | needs`), applied after every merge so annotation passes never overwrite them. |
 | `data/sims/` | Saved simulation results. |
 | `tools/` | Data pipeline (Python 3, no dependencies beyond the standard library). |
@@ -35,8 +36,8 @@ npm run serve     # build site/ and serve it at http://localhost:8000
 Rebuild `data/cards.json` (test pool + all-eras pool) after annotations change:
 
 ```sh
-sh tools/assemble_pool.sh
-python3 tools/check_pool.py data/cards.json data/pool-3k/annotations data/pool-3k/calibration_key.json data/pool-3k/agent_map.json data/pool-3k/report.md
+sh tools/assemble_full.sh
+python3 tools/check_pool.py /tmp/full_new.json data/pool-full/annotations data/pool-full/calibration_key.json data/pool-full/agent_map_all.json data/pool-full/report.md
 ```
 
 Check one annotation file: `python3 tools/check_batch.py FILE SEEDED.json START END`.
