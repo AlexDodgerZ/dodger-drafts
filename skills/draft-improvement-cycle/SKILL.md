@@ -13,11 +13,11 @@ Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if this session doesn't have
 
 If nobody is watching (a scheduled run), never stop to ask: take the most reasonable reading, and put anything that needs Alex into "Decisions for Alex" in the report.
 
-Sub-agents for playtesting, annotation and re-scoring run on Opus. Keep at most 20 running at once.
+Sub-agents for playtesting, annotation and re-scoring run on Opus. Keep at most 20 running at once. If one stops with an error, note it in the report and carry on with the others; a cycle does not need every critic to finish.
 
 ## Rules that hold in every cycle
 
-- **Alex's word wins.** Cards in `data/overrides/` and `data/examples/` are never changed by a cycle. If the evidence says he is wrong about one, say so in the report and leave the card alone.
+- **Alex's word wins.** Scores he set in `data/overrides/` and tags he set in `data/examples/` are never changed by a cycle (where an example gives tags but no scores, the scores may still be refined). If the evidence says he is wrong about one, say so in the report and leave the card alone.
 - **Computed tags are fixed in the rule**, in `prepareCards`, never by hand-tagging a card.
 - **Nothing is removed from the pool without his approval** of the category. Propose culls in the report with a count and five sample cards.
 - **Budget per cycle:** at most 300 cards changed through `data/fixes/`, 5 new tags, 1 change to offer logic. The limits keep a bad cycle easy to spot and undo; if the evidence calls for more, do the budgeted part and put the rest in the report.
