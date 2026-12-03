@@ -71,6 +71,29 @@ aside h2{margin-bottom:8px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-bottom:22px}
 .grid .card{min-height:200px;cursor:pointer}
 .grid .card.out{opacity:.45}
+.tracker{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
+.trk-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center}
+.trk-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-height:40px;padding:0 12px;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.zone{margin-top:14px}
+.zone h3{font:700 15px/1.2 Cinzel,Georgia,serif;margin:0 0 8px}
+.zone h3 span{font:600 13px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-left:6px}
+.piles{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 8px}
+.pile{flex:0 0 118px}
+.pile-h{font-size:13px;color:var(--mute);margin-bottom:4px}
+.stack{display:flex;flex-direction:column}
+.stack .mini+.mini{margin-top:-138px}
+.flow{display:flex;flex-wrap:wrap;gap:8px}
+.mini{position:relative;display:block;width:118px;aspect-ratio:488/680;border:0;padding:0;margin:0;background:var(--line);border-radius:6px;cursor:pointer;min-height:0}
+.mini img{display:block;width:100%;height:100%;border-radius:6px}
+.mini .mf{display:none;position:absolute;inset:0;background:var(--f);border:2px solid color-mix(in srgb,var(--f) 70%,#000);border-radius:6px;padding:4px 6px;font-size:11.5px;line-height:1.25;text-align:left;color:var(--ink);overflow:hidden}
+.mini .mf b{display:block;font-size:12px}
+.mini.noimg img{display:none}.mini.noimg .mf{display:block}
+.mini:hover,.mini:focus-visible{z-index:5}
+@media(prefers-reduced-motion:no-preference){.mini{transition:transform .12s}.mini:hover{transform:translateY(-6px)}}
+.empty{font-size:13px;color:var(--mute);padding:8px 0}
 label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);min-height:44px}
 @media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static}}
 @media(max-width:600px){.bundle{grid-template-columns:minmax(0,1fr)}.cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.cards .card{scroll-snap-align:start}.take{width:100%}}
@@ -94,7 +117,9 @@ import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepare
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-let CARDS = [], st = null, deck = null, inDeck = new Set(), TEXT = null, textLoading = false;
+let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false;
+let sortMode = "mv";
+try { sortMode = localStorage.getItem("bd-sort") || "mv"; } catch {}
 const imgUrl = (c) => c.img ? "https://cards.scryfall.io/normal/" + c.img : (c.image || "");
 const cardText = (c) => (TEXT ? TEXT[c.id] : c.text) || "";
 // Rules text is only needed when card images can't load; fetch it then and redraw.
@@ -103,7 +128,7 @@ function needText() {
   textLoading = true;
   fetch("./cards-text.json").then((r) => r.json()).then((t) => { TEXT = t; rerender(); }).catch(() => {});
 }
-function rerender() { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); }
+function rerender() { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); renderPool(); }
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 function frame(c) { return c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]; }
@@ -127,24 +152,66 @@ function card(c, extra = "") {
 }
 // Card images load on hosts that allow them (GitHub Pages); elsewhere fall back to the text frame.
 document.addEventListener("error", (e) => {
-  if (e.target.classList && e.target.classList.contains("art")) { e.target.closest(".card").classList.add("noimg"); needText(); }
+  if (e.target.classList && e.target.classList.contains("art")) { const host = e.target.closest(".card, .mini"); if (host) host.classList.add("noimg"); needText(); }
 }, true);
 
+// ---------- pool tracker: drafted cards as images, main deck vs sideboard ----------
+const PILES = [["0–1", (c) => !c.land && c.cmc <= 1], ["2", (c) => !c.land && c.cmc === 2], ["3", (c) => !c.land && c.cmc === 3], ["4", (c) => !c.land && c.cmc === 4],
+  ["5", (c) => !c.land && c.cmc === 5], ["6+", (c) => !c.land && c.cmc >= 6], ["Lands", (c) => c.land]];
+const colorOrder = (c) => "WUBRGMCL".indexOf(frame(c));
+function mini(c, inSide) {
+  const src = imgUrl(c);
+  return `<button class="mini" data-move="${esc(c.id)}" style="--f:var(--${frame(c)})" title="${esc(c.name)}: click to move to ${inSide ? "the main deck" : "the sideboard"}">` +
+    (src ? `<img class="art" src="${esc(src)}" alt="${esc(c.name)}" loading="lazy">` : "") +
+    `<span class="mf"><b>${esc(c.name)}</b>${esc((c.cost || "").split(" // ")[0])}<br>${esc(c.type)}</span></button>`;
+}
+function zone(title, cards, inSide) {
+  let body;
+  if (!cards.length) body = `<div class="empty">${inSide ? "Click a card in your main deck to move it here." : "Your picks land here."}</div>`;
+  else if (sortMode === "mv") {
+    body = `<div class="piles">${PILES.map(([label, test]) => {
+      const pile = cards.filter(test).sort((a, b) => colorOrder(a) - colorOrder(b) || a.name.localeCompare(b.name));
+      return pile.length ? `<div class="pile"><div class="pile-h">${label} · ${pile.length}</div><div class="stack">${pile.map((c) => mini(c, inSide)).join("")}</div></div>` : "";
+    }).join("")}</div>`;
+  } else body = `<div class="flow">${cards.map((c) => mini(c, inSide)).join("")}</div>`;
+  return `<div class="zone"><h3>${title}<span>${cards.length} cards</span></h3>${body}</div>`;
+}
+function deckCounts() {
+  const main = st.pool.filter((c) => !side.has(c.id));
+  const spells = main.filter((c) => !c.land).length, lands = main.filter((c) => c.land).length;
+  return { main, spells, lands, basics: Math.max(0, 40 - spells - lands) };
+}
+function renderTracker() {
+  const el = $("tracker");
+  if (!el || !st) return;
+  const { main, spells, lands, basics } = deckCounts();
+  el.innerHTML = `<div class="trk-head"><div><h2>Your pool · ${st.pool.length}</h2>
+      <div class="note">${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}. Click a card to move it between main deck and sideboard.</div></div>
+      <div class="trk-ctl"><span class="seg" role="group" aria-label="Sort"><button data-sort="mv" aria-pressed="${sortMode === "mv"}">Mana value</button><button data-sort="pick" aria-pressed="${sortMode === "pick"}">Pick order</button></span>
+      <button id="suggest">Suggest a build</button></div></div>
+    ${zone("Main deck", main, false)}${zone("Sideboard", st.pool.filter((c) => side.has(c.id)), true)}`;
+  const dc = $("deckcount");
+  if (dc) dc.textContent = `${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}`;
+}
+function applySuggestion() {
+  deck = buildDeck(st.pool);
+  const keep = new Set([...deck.cards, ...deck.lands].map((c) => c.id));
+  side = new Set(st.pool.filter((c) => !keep.has(c.id)).map((c) => c.id));
+}
+
 function renderPool() {
-  const pool = st ? st.pool : [];
+  const pool = st ? st.pool.filter((c) => !side.has(c.id)) : [];
   const p = profile(pool);
   const max = Math.max(1, ...Object.values(p.color));
   const curve = [0, 0, 0, 0, 0, 0, 0];
   for (const c of pool) if (!c.land) curve[Math.min(6, Math.floor(c.cmc))]++;
   const cmax = Math.max(1, ...curve);
-  const byColor = [...pool].sort((a, b) => frame(a).localeCompare(frame(b)) || a.cmc - b.cmc);
-  $("pool").innerHTML = `<h2>Your pool · ${pool.length}</h2>
+  $("pool").innerHTML = `<h2>Main deck · ${pool.length}</h2>
     <div class="facts"><div><b>${p.removal}</b>removal</div><div><b>${p.cheap}</b>two-drops</div><div><b>${p.fixing}</b>fixing</div></div>
     <div class="note">Color weight</div>
     <div class="bars">${["W", "U", "B", "R", "G"].map((k) => `<div class="bar"><span>${k}</span><i class="${k}" style="width:${(100 * p.color[k]) / max}%"></i><span>${pool.filter((c) => c.colors.includes(k)).length}</span></div>`).join("")}</div>
     <div class="note">Mana curve (nonland)</div>
-    <div class="bars">${curve.map((n, i) => `<div class="bar"><span>${i === 6 ? "6+" : i}</span><i style="width:${(100 * n) / cmax}%"></i><span>${n}</span></div>`).join("")}</div>
-    <ul class="plist">${byColor.map((c) => `<li>${esc(c.name)}</li>`).join("") || '<li class="note">Nothing yet</li>'}</ul>`;
+    <div class="bars">${curve.map((n, i) => `<div class="bar"><span>${i === 6 ? "6+" : i}</span><i style="width:${(100 * n) / cmax}%"></i><span>${n}</span></div>`).join("")}</div>`;
 }
 
 function renderOffer() {
@@ -154,25 +221,22 @@ function renderOffer() {
       <div><div class="cards">${b.cards.map((c) => card(c)).join("")}</div>
       ${$("scores").checked ? `<div class="note dbg">${esc(b.style)}${b.theme ? " · " + esc(b.theme) : ""}${b.splash ? " · off-color " + esc(b.splash) : ""} · value ${b.value.toFixed(0)}</div>` : ""}</div>
       <button class="take" data-take="${i}">Take these 3</button></section>`).join("") +
-    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built.</p>`;
+    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built.</p>` +
+    `<section class="tracker" id="tracker"></section>`;
+  renderTracker();
 }
 
 function renderDeck() {
-  const spells = st.pool.filter((c) => !c.land);
-  const lands = st.pool.filter((c) => c.land);
-  const chosen = spells.filter((c) => inDeck.has(c.id));
-  const landsIn = lands.filter((c) => inDeck.has(c.id));
-  const basics = Math.max(0, 40 - chosen.length - landsIn.length);
   $("status").textContent = `Draft complete · seed ${st.seed}`;
-  const sortIn = (a, b) => (inDeck.has(b.id) - inDeck.has(a.id)) || a.cmc - b.cmc;
   $("main").innerHTML = `<div class="deckhead"><div><h2>Your deck</h2>
-      <div class="note">Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares · click a card to move it in or out.</div></div>
-      <div class="ctl"><b>${chosen.length} spells + ${landsIn.length} lands + ${basics} basics = 40</b> <button id="copy">Copy list</button></div></div>
-    <div class="grid">${[...spells].sort(sortIn).map((c) => card(c, inDeck.has(c.id) ? "pick" : "pick out")).join("")}</div>
-    ${lands.length ? `<h2 style="margin-bottom:8px">Drafted lands</h2><div class="grid">${lands.map((c) => card(c, inDeck.has(c.id) ? "pick" : "pick out")).join("")}</div>` : ""}
-    <p class="note" id="copied"></p>`;
+      <div class="note">Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares.</div></div>
+      <div class="ctl"><b id="deckcount"></b> <button id="copy">Copy list</button></div></div>
+    <p class="note" id="copied"></p>
+    <section class="tracker" id="tracker"></section>`;
+  renderTracker();
   $("copy").onclick = async () => {
-    const list = [...chosen, ...landsIn].map((c) => "1 " + c.name).join("\n") + `\n${basics} basic lands (${deck.colors.join("/")})`;
+    const { main, basics } = deckCounts();
+    const list = main.map((c) => "1 " + c.name).join("\n") + `\n${basics} basic lands (${deck.colors.join("/")})`;
     try { await navigator.clipboard.writeText(list); $("copied").textContent = "Decklist copied."; } catch { $("copied").textContent = list; }
   };
 }
@@ -180,7 +244,7 @@ function renderDeck() {
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
-  deck = null; inDeck = new Set();
+  deck = null; side = new Set(); touched = false;
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
   nextOffer(st); renderOffer(); renderPool();
@@ -189,8 +253,7 @@ function start(seed) {
 
 function finish() {
   const r = store.get("bd-recent", []); r.push([...st.seen]); store.set("bd-recent", r.slice(-3));
-  deck = buildDeck(st.pool);
-  inDeck = new Set([...deck.cards, ...deck.lands].map((c) => c.id));
+  const mine = side; applySuggestion(); for (const id of mine) side.add(id); // keep anything you sideboarded yourself
   renderDeck(); renderPool();
 }
 
@@ -202,8 +265,11 @@ $("main").addEventListener("click", (e) => {
     scrollTo({ top: 0 });
     return;
   }
-  const pc = e.target.closest(".pick");
-  if (pc && deck) { const id = pc.dataset.id; inDeck.has(id) ? inDeck.delete(id) : inDeck.add(id); renderDeck(); }
+  const mv = e.target.closest("[data-move]");
+  if (mv && st) { const id = mv.dataset.move; side.has(id) ? side.delete(id) : side.add(id); touched = true; renderTracker(); renderPool(); return; }
+  const so = e.target.closest("[data-sort]");
+  if (so) { sortMode = so.dataset.sort; try { localStorage.setItem("bd-sort", sortMode); } catch {} renderTracker(); return; }
+  if (e.target.closest("#suggest") && st) { applySuggestion(); touched = true; renderTracker(); renderPool(); }
 });
 $("go").onclick = () => { const v = parseInt($("seed").value, 10); start(Number.isFinite(v) && v !== (st && st.seed) ? v : Math.floor(Math.random() * 1e6)); };
 $("seed").addEventListener("keydown", (e) => { if (e.key === "Enter") { const v = parseInt($("seed").value, 10); if (Number.isFinite(v)) start(v); } });
