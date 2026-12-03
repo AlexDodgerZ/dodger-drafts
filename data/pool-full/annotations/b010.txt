@@ -1,0 +1,100 @@
+1000 1 1   # trades your cards for theirs one-for-one at sorcery speed
+1001 5 5   # 5/4 trample that replaces itself
+1002 4 4   # 3/1 for 2; kicker needs colorless mana
+1003 2 2 -p:sacrifice   # protection fog; alt cost is optional
+1004 3 6   # 2/3 lord for artifact creatures
+1005 5 6 r:ramp   # 6/7 hexproof
+1006 3 3   # 2/1 for 1
+1007 4 4   # one-sided counter-all + Faerie per spell
+1008 4 5 r:sacrifice   # 3-mana 4/4 but your removal exiles it
+1009 1 1   # chaotic symmetric combat
+1010 4 4   # 5/5 menace, usually 5 mana
+1011 5 5   # 4-mana draw three, plot flexibility
+1012 3 4 r:counters   # 2/1 + counter; draw engine with modified creatures
+1013 3 6 -p:artifacts r:multicolor   # 3/1; each multicolor spell makes a 4/4
+1014 3 5 r:graveyard   # draw per creature card in graveyard
+1015 3 3   # cheap artifact, slow mana sinks
+1016 5 7 r:tribe-dinosaur   # 1-mana 2 damage; huge with Dinosaurs
+1017 4 4   # 2/2 flier, pricey soft counter
+1018 2 2   # 1 damage or Shatter
+1019 3 3   # 7-mana 4/4 tapper
+1020 6 7 r:ramp   # steals a permanent each turn, becomes 9/9
+1021 1 1 x   # Background: commander-only
+1022 2 5 r:tribe-elf   # 2/2; animates a Forest scaled by Elves
+1023 2 2 -p:enchantments   # 8 mana; cycling counter at 6
+1024 4 5   # counter per land drop, late 7/7
+1025 2 2   # 1/1 for 2 artifact
+1026 6 6 -p:landfall   # 2-mana instant exile; most bombs have non-keyword abilities
+1027 2 2   # 2/3 for 4
+1028 2 2 -removal   # symmetric reset; rarely good in limited
+1029 3 3   # discard spell; may steal a card at a gift cost
+1030 1 1   # 1/1 for 1, situational counter
+1031 6 7   # 4/4 making two 1/1s per land
+1032 2 2   # 0/5 wall the opponent can steal for cards
+1033 3 5 r:graveyard   # +6/+6 trick, cheap with delve
+1034 3 3   # cantrip mill 2
+1035 5 5 -p:artifacts   # shock + Treasure
+1036 4 4   # flash artifact; 3 damage later
+1037 1 1 ?:colorless-mana   # needs {C}; uncastable in normal two-color deck; ps 4 with colorless sources
+1038 4 5 r:graveyard   # repeatable ping-sweeper fueled by graveyard
+1039 2 2   # 2/1 first strike for 3
+1040 7 8 r:lifegain   # 3-mana 3/3 flier; lifelink pump makes Angels
+1041 3 3   # 1/3 utility with cycling
+1042 4 4 -p:graveyard   # 2-mana one-shot 5/5 trample; renew late
+1043 1 1   # kills only artifact creatures
+1044 4 4 -recursion   # 1/1 per Forest
+1045 4 5 -p:sacrifice r:counters   # 2/2 evasive, grows via dethrone; proliferate
+1046 1 4 r:enchantments   # 6-mana tutor two enchantments
+1047 4 5 r:ramp   # 7-mana 6/6 or 9/9 trample
+1048 3 3 -p:counters   # 1-drop that protects a bigger creature
+1049 4 4 -p:graveyard   # return two creature cards to hand
+1050 3 4 -p:graveyard   # 2/2 for 2 with spell discount; encore is self-sufficient
+1051 2 2   # vanilla 4/2 for 4
+1052 2 4 r:devotion-B   # 1/3 for 4; discard scales with devotion
+1053 2 5 r:artifacts   # 1/3; metalcraft team pump
+1054 5 6 -p:graveyard r:big-creatures   # 3/5; ETB turns a big attacker into cards
+1055 6 6   # 3/3 landfall pumps, or a land
+1056 4 4   # 5-mana instant draw three
+1057 3 4 -p:graveyard r:ramp   # creature tutor to battlefield at X
+1058 8 9 r:ramp   # 8-mana walker; one-sided wipes
+1059 6 6 -p:graveyard   # 4/2 flier that rebuys itself
+1060 2 2   # +2/+2 can't block, equip 3
+1061 2 2   # 0/5 flash defender
+1062 3 4 r:landfall   # 1-mana 2/2 trample haste; bounces lands for replays
+1063 1 1   # 1/1 for 2, minor tempo
+1064 4 7 r:devotion-G   # GGGGGG, at least 6/6 trample
+1065 8 8   # 3/3 every turn or divided damage
+1066 2 3 -p:sacrifice r:tribe-goblin   # 2/1 for 2; regenerates with Goblins
+1067 4 5 r:spells   # +4/+0 Equipment; free RW instants
+1068 2 2   # cantrip Aura
+1069 3 3   # 2/2 that attacks bigger with Forests
+1070 5 5   # instant tuck any nonland permanent
+1071 3 5 -p:sacrifice r:artifacts   # 2/2; artifacts turn into drains or free cards
+1072 4 4   # +3/+3 trample trick
+1073 3 5 r:sacrifice   # repeatable threaten with a discard cost
+1074 2 2   # 2/2 for 4 with minor abilities
+1075 6 6   # cantrip burn equal to hand size
+1076 1 1   # your lands phase out every upkeep
+1077 5 5   # 4/4 flier that blanks the first targeted removal
+1078 4 4   # 2/1 flier for 3
+1079 5 7 r:tribe-dwarf   # 4/4 + Treasure; Dwarves make Treasures and grow
+1080 6 7 r:creatures   # O-ring on a body; convoke
+1081 4 4   # 2/2 flier with bounce or 3/3 flier
+1082 4 4   # 2-mana +4/+0 trample trick
+1083 2 2   # 3/3 for 4 artifact; Dovin bonus unrealistic
+1084 2 2   # vanilla 2/1 for 1
+1085 3 3   # 2/3 that drains 1 a turn
+1086 4 4   # coin-flip pinger
+1087 2 6 r:tribe-goblin   # 1/2 alone; huge in a Goblin swarm
+1088 4 5 -removal r:etb   # 5/3 for 4; must bounce own creature
+1089 3 3   # 2/3 for 2, minor lifegain
+1090 7 7   # draw two a turn or make big Dog
+1091 4 4   # discard + two counters
+1092 2 6 r:tokens   # 2/4; turns tokens into 4/4s
+1093 3 3 ?:heroic   # 2/3; becomes a pinger when you target it; ps 5 with self-targeting spells
+1094 3 3   # 1/3 immune to creature damage
+1095 5 5   # 1-mana deathtouch, morph ambush
+1096 4 4   # stun-tap ETB, +3/+0
+1097 1 1   # 1 life per attacker
+1098 3 3   # vanilla 4/4 trample for 5
+1099 3 3   # 4/5 for 5; abilities irrelevant

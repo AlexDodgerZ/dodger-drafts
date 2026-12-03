@@ -1,0 +1,100 @@
+3600 5 5   # shock; ripple rarely hits
+3601 3 5 r:ramp   # draws off 5+ MV spells; wants a ramp/top-heavy deck
+3602 3 3
+3603 4 4 -p:graveyard   # self-mill only
+3604 2 2
+3605 8 8
+3606 4 4
+3607 4 6 r:spells   # wants removal spells in the yard
+3608 1 4 r:tribe-merfolk
+3609 3 5 r:multicolor   # converge
+3610 2 5 r:artifacts
+3611 4 7 r:tribe-cat
+3612 4 6 -p:graveyard r:artifacts
+3613 2 2
+3614 5 5 -p:sacrifice   # makes its own Saprolings
+3615 5 5
+3616 5 5
+3617 2 3 +fixing r:multicolor
+3618 2 5
+3619 3 4
+3620 7 8 r:creatures
+3621 5 5
+3622 2 2
+3623 7 7
+3624 2 2
+3625 4 5
+3626 1 4
+3627 4 4 -p:landfall   # its own lifegain trigger
+3628 4 6 r:multicolor   # transform needs GWU
+3629 3 5 r:tribe-ally
+3630 8 9 r:ramp
+3631 3 3
+3632 1 1 -p:sacrifice
+3633 5 5 r:tribe-dragon
+3634 3 3
+3635 3 3 -p:graveyard   # flashback is self-sufficient
+3636 5 6
+3637 3 5
+3638 1 2 r:artifacts
+3639 4 4
+3640 1 1
+3641 2 2
+3642 3 3
+3643 4 4
+3644 3 5
+3645 1 4
+3646 7 8   # steal + sac outlet keeps value
+3647 5 5
+3648 4 4
+3649 6 7 r:ramp
+3650 2 5
+3651 7 7
+3652 3 3
+3653 3 3
+3654 2 2
+3655 4 4
+3656 1 4
+3657 2 4
+3658 4 6 r:big-creatures   # crew 4
+3659 3 4 r:tribe-assassin
+3660 6 7 r:devotion-R   # wants mostly-red spells
+3661 4 4
+3662 4 5
+3663 5 6 r:sacrifice   # threaten
+3664 2 4 r:enchantments   # wants Auras
+3665 3 3
+3666 4 5 -p:sacrifice   # opponent chooses; delirium is the need
+3667 3 3
+3668 4 5 r:sacrifice
+3669 3 4 r:tokens
+3670 2 2
+3671 3 4 r:enchantments
+3672 4 5 r:ramp
+3673 2 3 -p:artifacts r:devotion-B   # black spells add counters
+3674 3 3
+3675 3 4 r:creatures
+3676 1 1
+3677 3 4
+3678 3 4 r:multicolor !low   # dilemma mechanic unknown in format; 5c ability
+3679 4 4
+3680 2 4 r:tribe-elemental
+3681 3 3
+3682 4 4
+3683 2 2
+3684 3 3
+3685 3 3
+3686 2 2
+3687 3 3
+3688 2 3 r:creatures
+3689 3 3
+3690 3 5 -p:sacrifice r:equipment
+3691 2 3 -p:graveyard r:creatures
+3692 6 7
+3693 1 1
+3694 4 5 r:spells   # second spell each turn
+3695 4 5 r:etb
+3696 6 6
+3697 2 2
+3698 7 7
+3699 3 3

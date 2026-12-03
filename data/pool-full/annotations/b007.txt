@@ -1,0 +1,100 @@
+700 3 3   # 2/2 with an expensive ability
+701 2 2   # 4-mana 3/3 can't block
+702 1 1 x   # name-an-artifact hoser, sideboard only
+703 6 6   # evasive lifelinker; ETB strips a bomb's abilities
+704 7 7   # exile any nonland plus drain 3
+705 3 3   # 1/3 that draws on damage
+706 2 4 r:tribe-sliver   # Sliver exalted lord
+707 6 6   # Clues on ETB/attack plus one-shot removal
+708 2 2   # tapped storage land
+709 4 4 -e:graveyard   # discard plus fragile-kill Aura
+710 1 1   # life gain only
+711 2 2 -removal   # 2/2 with nonbasic land destruction
+712 2 4   # snow tapper (seeded P:snow)
+713 3 3   # 1-drop toxic that leaves a Mite
+714 4 5   # shrinking 5/5 (seeded P:spells)
+715 2 2   # two narrow sorceries
+716 2 2   # 4-mana rock
+717 5 5   # 2/2 flier that sacs for -2/-2
+718 3 4 r:equipment   # double strike 1/1 that grows
+719 1 1   # hand-swap engine with no limited use
+720 3 4 -e:graveyard r:tribe-spirit   # 3/3 ETB discard; Spirit rebuys
+721 2 2   # 4-mana counter
+722 4 6 r:tokens   # 7-mana wrath of nontokens; one-sided with tokens
+723 1 1 x   # casts from sideboard, outside the game
+724 4 6 r:tribe-sliver   # double strike Sliver lord
+725 5 6   # 3/4 flier, sac pump (seeded P:sacrifice)
+726 1 1   # energy payoff with no energy
+727 4 6   # 2/2 flier, threshold 5/5 (seeded P:graveyard)
+728 4 5   # 2/4 reach with mana sink (seeded P:graveyard)
+729 3 4 r:etb   # save a creature; rebuys ETB
+730 5 6 r:ramp   # 7-mana 7/4 hexproof, team ignores blocks
+731 4 4 -removal   # +2/+0 reach Equipment, damage to player
+732 1 1   # life gain only
+733 3 5 r:tribe-wizard   # 5-mana draw engine, more Wizards more cards
+734 1 5 r:tribe-gate   # sweeper scaled by Gates
+735 4 5   # instant draw two (seeded P:graveyard)
+736 6 7 r:ramp   # 4/4 that pings three times
+737 7 8   # 5/5 deathtouch, draws on deaths (seeded P:sacrifice)
+738 3 3 -p:graveyard   # raise dead
+739 4 6 r:counters   # 3/4 ward, multiplies pumps on attack
+740 1 1 x   # Conspiracy draft-matters; a vanilla 4/4 for 5 without it
+741 2 2   # tapped mana rock
+742 4 4   # 1/1 that blocks into tokens
+743 7 7   # shadow 3/6 that mills and steals creatures
+744 4 4 ?:poison   # 5-mana 4/4 vigilance; ETB kill needs 3 poison, ps would be 7
+745 2 2 ?:flyers   # flier anthem; ps would be 4 with many fliers
+746 5 5   # kill flier/artifact/enchantment plus surveil
+747 4 4   # flexible -1/-1 or counter
+748 6 6   # 3/2 first strike trample lifelink, damage doubling
+749 4 5   # land-to-graveyard grower (seeded P:graveyard)
+750 3 4 -removal r:ramp   # 8-mana 5/6, temporary land exile
+751 3 4 r:tribe-human   # 3/3 trample, pumps a Human
+752 3 3   # 6-mana 6/5 vanilla
+753 3 3   # filter land
+754 2 2   # 4-mana 1/3 flier
+755 3 3   # 5-mana counter with discover
+756 5 6 -p:graveyard r:card-draw   # 1-mana flier making Clues; flips on third draw
+757 1 1 x   # lifegain hoser, sideboard only
+758 3 3   # copy trick
+759 6 6   # multi-target removal at X=2
+760 5 5   # 2/2 first strike mentor
+761 2 2   # creature-spell lock on one creature's controller, cumulative upkeep
+762 1 2   # suspend graveyard-recast combo card (seeded P:graveyard)
+763 3 3   # 2/4 lifegain
+764 5 6   # 1/3 prowess that makes Drakes (seeded P:spells)
+765 6 6   # flash Pacifism-plus
+766 7 7   # each-turn card/token/Treasure engine
+767 3 3 -p:graveyard   # 2/1 rummage with unearth
+768 6 7 r:sacrifice   # 7-mana evasive 7/5 haste; cheaper with sacrifices
+769 4 4   # 1-drop connive sink
+770 3 4 r:tribe-wolf|werewolf   # 3/3 that can't block without a Wolf
+771 6 7 r:creatures   # 6/6 trample that draws on creature ETB
+772 4 4   # 4-mana 4/4 trample
+773 1 1   # 2-mana 1/1; commander clause dead
+774 2 2   # random kill Aura that often pumps them
+775 1 1   # name-a-card exile, no board effect
+776 1 1 x   # Mountain hoser
+777 2 2   # 3/3 can't block
+778 3 3   # 4/1 with can't-block ETB
+779 5 5 ?:heroic   # 3/2 vigilance haste valiant; ps would be 6 with cheap targeting spells
+780 2 2   # 1/1 narrow counter
+781 5 5 -p:sacrifice   # 3/5 that steals what it kills
+782 4 4   # 2/1 that pings on attack
+783 5 5   # 1-mana bite on attack plus hexproof
+784 4 4 -card-advantage -recursion -tutor   # 1/1 reach deathtouch; Command Tower search dead
+785 3 3   # lure plus counter, fight-ish
+786 4 5 r:spells   # 2/2 first strike that grows from targeted spells
+787 3 3   # 4-mana counters trick
+788 3 4 r:tokens ?:vanilla   # mana and evasion for ability-less creatures; ps 5 with vanillas
+789 3 5 r:tribe-elf   # Elf spells make tokens
+790 4 4   # blockers go to library top
+791 7 8 r:ramp   # 7-mana 7/7 flying haste
+792 3 3   # vanilla 2/2
+793 3 3 -p:enchantments   # needs a sequential spell curve
+794 4 4 -p:sacrifice   # rummage-two with plot
+795 5 6 r:big-creatures   # mill-five regrowth, then cheats creatures
+796 3 5 r:tokens   # 5/3 menace that sacs a permanent after attacking (seeded P:sacrifice)
+797 2 4   # 1/3 sac-outlet drain (seeded P:sacrifice)
+798 3 6   # 2/3 haste, damage = artifacts (seeded P:artifacts)
+799 5 5   # draw two Room plus deathtouch door

@@ -1,0 +1,100 @@
+4100 3 3   # instant flier kill, narrow
+4101 5 7   # 1/4 flier; animates and protects enchantments
+4102 4 5 r:ramp   # 7-mana 6/6 flier
+4103 4 4   # symmetric -0/-2 sweeper
+4104 3 3 -removal   # pump aura, can't-attack-you clause minor
+4105 3 3   # tutor a green creature, costs next turn's mana
+4106 4 4   # creature counterspell
+4107 3 3   # 3/1 flier; goaded token attacks you in 1v1
+4108 4 4   # aura lets you tap enchanted creature repeatedly
+4109 6 6   # 5/4 deathtouch, recurring attacker kill
+4110 2 2   # 3/3 that hurts own creatures
+4111 4 4   # mana rock / 5/3 trampler
+4112 3 3   # 3/3, sac-two tutor rarely worth it
+4113 2 6 r:big-creatures   # free haste attacks with fatties
+4114 3 5 -ramp r:tribe-druid   # druid draw engine on 5-mana 3/3
+4115 4 5 r:spells   # 5-mana 3/3 flier, surge for 3
+4116 5 5   # 3/5 that adds a counter each turn
+4117 3 3   # 1/2 flying vigilance
+4118 3 3 -e:graveyard   # attack aura, discard two
+4119 4 5 -p:counters r:tribe-assassin|mercenary|pirate|rogue|warlock   # returns outlaws; escape
+4120 5 5   # 6-mana 4/4 flier
+4121 5 6 r:sacrifice   # temporary thopter each turn
+4122 8 8 r:ramp   # 7-mana walker: 8 damage divided or card/mana
+4123 5 5   # 6/5 + two counters adventure
+4124 3 4 r:creatures   # replaces draws, needs creature-dense deck
+4125 4 4   # 4-color 2/2 card engine
+4126 2 2   # heavy upkeep flier
+4127 1 2 r:artifacts   # recurs cheap artifacts
+4128 4 4   # 2/2 with drain sinks
+4129 4 4   # 2/2 with -1/-1 ping
+4130 5 5   # 2-mana 2/3 flying vigilance crew 1
+4131 3 3   # 5-mana 3/3 swampwalk
+4132 4 4 -tutor   # 2-mana 2/1 flier
+4133 4 4   # repeatable ping-each-creature land aura
+4134 4 4 -card-advantage   # 1/2 reach + land
+4135 5 5   # 3/1 flash with artifact/enchantment kill
+4136 3 3 -removal   # 3/2 with minor block ping
+4137 4 4   # deathtouch equipment
+4138 4 4   # flash 2/1 flier
+4139 3 5 r:creatures   # team pump alpha
+4140 2 2   # 1-mana 2/1 vanilla
+4141 6 7 r:creatures   # battle cry + mite tokens
+4142 7 7   # 5-mana 6/5 reach trample
+4143 4 4   # 4/1 + one 2/2, gives opponent a 1/1
+4144 4 4   # 2/1 flier, attack-only
+4145 1 3 r:graveyard   # draw on casting from graveyard
+4146 5 5   # fixing mana creature
+4147 7 7   # walker spreading counters, reanimates 2-drops
+4148 1 1   # symmetric power drain
+4149 5 5   # 3-damage exile sweeper
+4150 3 4 r:tokens   # 3/3 that grows by tapping two others
+4151 4 4   # double strike trick or cycle
+4152 4 4 -removal   # tempo: two lands on top
+4153 3 3   # 3-mana any-color rock
+4154 6 7 r:creatures   # pump each turn; -2 counters on team
+4155 6 6   # 2-mana 2/1 card advantage
+4156 3 3   # 1/3 reflects attacker damage
+4157 5 5   # clone or land MDFC
+4158 8 8   # 2/3 flier ward that neuters a creature
+4159 3 4 r:etb   # 4/4 with bounce-own and symmetric discard
+4160 5 7   # 4/3 reach; vehicle lord + extra combat
+4161 4 4   # surveil 2 cantrip
+4162 2 2   # 4-mana counter
+4163 5 5   # 6-mana flash 4/5 reach with team pump
+4164 1 1   # tutor for one named card
+4165 1 1   # graveyard hate only
+4166 1 3 r:tribe-sliver   # sliver haste lord
+4167 2 6 r:artifacts   # 0/8 wall; artifact draw engine
+4168 5 6 r:counters   # 3/3 that passes counters on death
+4169 2 5   # counters-matter token engine
+4170 3 3 -tutor   # soft counter, Lander if paid
+4171 5 5   # 3-mana 3/3 adapt
+4172 3 5 r:lifegain   # drain + bats with lifegain
+4173 3 4 r:tribe-hero   # 2/5 lifelink; walls with Hero counters
+4174 4 5   # reanimate + haste pump
+4175 8 8   # monarch works 1v1; doubles counters
+4176 2 2   # 3-mana 1/2 flier
+4177 2 2   # colorless utility land
+4178 5 5 -p:counters   # steals a random creature from their deck
+4179 2 2   # 7-mana rock
+4180 1 3 r:artifacts   # artifact reanimation
+4181 1 1   # very narrow counter
+4182 3 3   # drain 2 + two Blood
+4183 4 4   # 4/4 with alpha-strike ETB
+4184 5 5   # 2/2 flier token + flying equipment
+4185 6 6 -p:sacrifice   # 4/2 makes Treasure, pings with it
+4186 3 3   # 2/3 flier with morph
+4187 2 4 -p:graveyard r:tribe-zombie   # 2/1 can't block; recurs with Zombie
+4188 4 4   # +3/+3 equipment
+4189 4 4   # 2/1 first strike on your turn
+4190 2 6 r:artifacts   # indestructible */* artifact count
+4191 5 6   # fixing mana creature, 3/3 with yard
+4192 7 7   # 3 damage divided
+4193 3 3   # 6-mana 4/6 megamorph
+4194 3 3   # symmetric flier sweeper/burn
+4195 5 5   # 2/1 backup double strike, dash
+4196 5 6 r:tribe-hero   # 3/3 flier + wall or enchantment kill
+4197 6 7 r:etb   # 4/4 vigilance trample, repeatable flicker
+4198 5 5   # 2/3 flier lifegain
+4199 3 3   # symmetric flier wipe

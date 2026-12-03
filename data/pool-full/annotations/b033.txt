@@ -1,0 +1,100 @@
+3300 2 6 r:discard   # discard engine: draw/treasure/drain per discard
+3301 3 5 r:counters   # doubles +1/+1 counters; cost reduction for green
+3302 3 3   # rock that becomes 2/2 flier first strike
+3303 2 2   # weak mana-sink equipment
+3304 5 7 -p:graveyard -p:sacrifice r:tribe-dragon   # 3/3 menace for 3; dragon ramp and recasting
+3305 4 4 r:tribe-merfolk   # flash 3/3; hexproof only for Merfolk
+3306 3 3 +ramp +fixing   # 3/3 defender with once-per-turn mana
+3307 2 4 r:equipment   # 2/1 for 1; cheap equips
+3308 1 1 x   # meld result, no mana cost, can't be cast
+3309 4 6 -p:artifacts r:tokens   # 1/1 flier plus draw per token-making turn
+3310 5 5   # 2/3 mentor with pump sink
+3311 2 5 r:tribe-hero   # 1/4 wall that draws on Hero spells
+3312 6 6   # pinger
+3313 4 4 ?:combat-keywords   # 1-dmg sweep; transform needs attacking with 2 first strike/vigilance/haste creatures; ps would be 6
+3314 6 6   # 2/4 deathtouch, surveil 2, plays 4+ drops off top
+3315 5 7   # flash edict engine; seeded P:sacrifice kept
+3316 3 7 -p:graveyard   # -3 exile needs an enchantment to hold it; seeded P:enchantments kept
+3317 6 6   # unconditional kill + surveil
+3318 6 6   # 2/5 wolf maker; night side 5/5 trample anthem
+3319 4 5 r:sacrifice   # 2/1 with hidden card on leaving
+3320 5 6 -e:spells r:ramp   # MDFC: untapped land or 7-mana creature dig
+3321 1 1   # graveyard shuffle, no value
+3322 5 5   # pinger with drain
+3323 4 5 r:tokens   # */5 counts creatures; loot + token
+3324 5 5   # 2-mana instant edict
+3325 3 3   # 2/1 reach
+3326 7 7   # 2/2 token, counters on attack, late card advantage
+3327 6 7   # team prowess, recasts spells; seeded P:spells kept
+3328 1 4 -e:spells r:equipment   # tutors Aura/Equipment only
+3329 3 3   # tempo counter, cantrip
+3330 4 5 r:spells   # 2/2 menace grows on second spell each turn
+3331 4 5 -p:counters r:creatures   # scales with creature count
+3332 2 2   # 2/2 can't block well
+3333 4 5 r:counters   # pump scales with Picard's power
+3334 1 7 -e:tokens r:tokens   # token makers become 4/4 fliers
+3335 3 5 r:tribe-faerie   # 5-color 5/5; Faerie free casts
+3336 1 1 x   # no rules text, not a real card
+3337 4 4 -p:graveyard   # 4/2 trample haste vehicle, self-recursion
+3338 4 4   # 3/3 + bounce
+3339 2 4   # artifact-count counterspell; seeded P:artifacts kept
+3340 5 5   # 1/2 flier + later 2/2 token and surveil
+3341 4 5 r:tribe-goblin|orc   # 3/4 menace
+3342 2 2   # tapped mono land with scry
+3343 8 9 -p:graveyard   # 5/5 flier, regrows a spell, pings on noncreature spells; P:spells kept
+3344 7 7   # premium pacifism, moves to new creatures
+3345 5 6 r:creatures   # team first strike + deathtouch on attack
+3346 3 3   # 4/3 for 5, narrow ETB
+3347 2 2 -p:graveyard ?:poison   # infect 2/2; ps 4 with poison
+3348 2 2 -tutor   # two counters, sorcery; Basri search irrelevant
+3349 5 6 r:burn   # 4/5 trample, +1 to red damage
+3350 2 3   # 2/3 for 3; landfall vigilance minor
+3351 4 4   # flash two 1/1s for 2
+3352 1 4 r:ramp   # 9-mana 7/7 annihilator; Spawn/ramp alt cost
+3353 4 4   # 4/5 reach haste for 5
+3354 2 2 -p:spells ?:party   # soft counter; ps 3 with party
+3355 3 5 r:tribe-warrior   # grows with Warriors
+3356 1 1   # pay-life regeneration aura
+3357 4 4   # 2/2 flier with ETB pump
+3358 3 3   # two slow card-selection casts
+3359 4 6 r:sacrifice   # drain 2 when your creatures die
+3360 2 2   # mono-color land, sometimes tapped
+3361 1 1   # no effect in limited
+3362 1 1   # 1/1 for 1, myriad irrelevant 1v1
+3363 3 3 !low   # symmetrical upkeep pinger on smallest creature
+3364 4 5 -p:counters   # counts creatures/artifacts; P:artifacts kept
+3365 5 5   # 5/2 trample + monarch for card flow
+3366 3 4 r:multicolor   # 3/2 with a Swamp; black regeneration
+3367 1 2 r:artifacts   # noncreature artifacts become equipment
+3368 4 4 -e:spells   # modal trick / Shatter
+3369 3 3 -e:graveyard   # two-card discard, sorcery
+3370 3 3   # opponent picks the creature
+3371 4 4 -p:graveyard   # 4/5 for 5, returns a land
+3372 4 4   # protection trick that can return
+3373 3 4 r:counters   # 2/2; dies into token if pumped to 3 power
+3374 5 5 -p:graveyard   # impulse two, retrace by discarding lands
+3375 2 3 r:multicolor   # 4/1; green lure activation
+3376 5 5 r:tribe-bat   # 2-mana 4 damage to tapped/combat creature
+3377 5 5   # 2/2 with token mana sinks
+3378 5 5   # 3/3 menace, later 4/5 + reanimate small permanent
+3379 4 6 -p:sacrifice   # ramp 1/1; grows by tapping artifacts (P:artifacts kept)
+3380 3 3   # 2/1 or morph tapper
+3381 5 5   # 1-mana protective pump
+3382 1 1   # lightning-rod aura
+3383 7 8 r:ramp   # 7/7 with every keyword
+3384 3 4 r:ramp !low   # free casts of cheap-enough spells, two per turn
+3385 5 5 -p:sacrifice   # token, two counters, +3/+3 trample
+3386 3 3 -tutor +fixing   # tapped land fetching Forest/Plains
+3387 2 2   # vanilla 3/2 for 3
+3388 2 3 r:tribe-beast   # 6-mana 4/4, amplify
+3389 1 2   # artifact bounce with affinity; P:artifacts kept
+3390 2 3 r:artifacts   # discard artifacts to pump
+3391 2 2   # rarely draws in limited
+3392 1 1 x   # snow-land hoser
+3393 6 6   # 2-mana instant bite
+3394 2 3 r:tribe-human   # pumps attacking Humans
+3395 3 3   # 2/2 unblockable when attacking alone
+3396 5 6 r:counters   # 3/3, trample for counters, token mana sink
+3397 4 4   # 1/3 skulk enabler, punishes big attackers
+3398 6 6   # 4/3 flier makes Treasure
+3399 5 6   # flier, threshold; P:graveyard kept

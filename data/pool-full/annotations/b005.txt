@@ -1,0 +1,25 @@
+500 3 4 r:big-creatures   # 2/3 defender that attacks with a 4-power ally
+501 6 6 -p:graveyard   # instant raise dead + damage equal to MV
+502 6 6 -p:spells   # flexible 2-damage charm
+503 1 1   # 12+ mana in two colors, huge upkeep
+504 2 5   # grows with artifacts (P:artifacts,counters)
+505 6 6   # six 1/1s for 5
+506 5 5   # tap-down aura
+507 3 4 r:lifegain   # raid Food maker, drain finisher
+508 6 7 r:tribe-angel|demon|dragon   # 3/3 flier vigilance for 3; digs for tribes
+509 6 7 r:tribe-elf   # 4/4; landfall Elf mana tokens (P:landfall)
+510 3 6   # delve flier, graveyard-fueled removal (P:graveyard)
+511 2 2   # BBBB extra turn, opponent can counter with life
+512 4 4   # 5-mana 3/3 flier pro black
+513 1 2 r:multicolor   # 1/1 with off-color abilities
+514 2 2   # 2/5 for 5, defensive
+515 3 3 -p:artifacts   # any-color rock
+516 2 6   # affinity flier draws two (P:artifacts)
+517 6 7   # 4/3 mentor; draws when counters land (P:counters)
+518 4 4 -p:counters   # 4/2 evasive undying
+519 4 4   # 2/2 + counter-and-gain copy
+520 3 6 -p:graveyard r:tribe-vampire|wizard   # 3/2 lifelink; reanimates Vampire/Wizard
+521 3 3   # 3/2 flash
+522 3 4   # two cards back, opponent chooses (P:graveyard)
+523 3 3 -p:graveyard   # X dig instant; flashback minor
+524 1 5 r:tribe-zombie   # exile only creatures that fought a Zombie

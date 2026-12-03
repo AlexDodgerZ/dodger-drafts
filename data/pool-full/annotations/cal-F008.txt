@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # charge counters, not +1/+1; station faster with big tappers
+1 4 7 r:ramp   # 7-mana mass reanimation; keep P:graveyard
+2 4 5   # 5/4 for 5; sac fodder makes it a card engine
+3 4 5   # tap blocker each land drop; extra lands help
+4 6 6   # card advantage engine for life
+5 3 5 r:creatures   # needs creature cast + matching stats
+6 7 7 +removal   # swap junk for their best creature
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # kinship discard
+8 2 2   # minor tempo enchantment
+9 6 7 -ramp +removal r:ramp   # 7-mana Control Magic, split second
+10 5 5   # raid card advantage on a 3-drop
+11 4 4   # expensive double tempo
+12 2 5 -card-advantage r:sacrifice   # threaten + rummage
+13 4 5   # 4 face + 1 ping; flip side wants spells
+14 4 4 +removal   # copy effect, 6 mana instant

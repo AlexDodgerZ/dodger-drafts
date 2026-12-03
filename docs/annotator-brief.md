@@ -38,3 +38,6 @@ Keep it short: files written and check results; counts of `x` and `!low`; each `
 - Charge, oil, verse and other counters are not `counters` (+1/+1). Use `?:minus-counters` for -1/-1 payoffs.
 - Known proposed tags you may reuse with `?:`: poison, scry, explore, morph (face-down), kicker, speed, reanimation, minus-counters, party, venture, heroic, second-spell, level-up.
 - Some ranges you get are shorter than 100 cards. Annotate exactly the index range you are given.
+- Op syntax: role ops use the actual role name, e.g. `-removal`, `-tutor`, `+fixing` (not `-role:x`). Removing a seeded payoff with `-p:X` also removes that need; if the card still has ps > pu, give it a need with `r:X`.
+- If ps > pu would rest only on a proposed `?:` tag, keep ps = pu and note the would-be ps in the comment.
+- Cards that are blank in one-on-one games (e.g. a one-color hoser, or an effect that needs several opponents) get `x`; bad but playable cards get low scores instead.

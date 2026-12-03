@@ -1,0 +1,100 @@
+8700 4 4
+8701 3 3 -e:spells -p:graveyard
+8702 4 5 -p:graveyard -e:artifacts -e:graveyard r:creatures !low
+8703 4 4
+8704 6 7 r:graveyard
+8705 3 3 !low
+8706 4 4 -e:spells -combat-trick
+8707 1 1 -e:enchantments !low # reacts to opponent spells targeting; 1v1 still weak
+8708 3 4 r:sacrifice -e:tokens e:artifacts
+8709 2 5 r:creatures -e:enchantments # needs Allies; pump a one-shot
+8710 3 6 r:tribe-goblin -p:sacrifice
+8711 4 4 -e:spells
+8712 4 5 r:discard -e:graveyard
+8713 5 5 -e:graveyard
+8714 3 3
+8715 3 6 r:counters r:creatures !low
+8716 6 6
+8717 3 5 r:graveyard
+8718 3 3 -p:sacrifice -e:enchantments !low
+8719 2 6 r:spells -p:graveyard
+8720 3 3 -tutor +fixing
+8721 3 3 -ramp # mono-swamp-ish mana; weak
+8722 6 8 r:lifegain
+8723 3 3
+8724 3 3 -e:artifacts
+8725 3 3 -e:spells
+8726 2 2
+8727 2 2 !low
+8728 6 6
+8729 2 2
+8730 5 7 r:counters
+8731 2 4 -p:spells r:spells
+8732 2 5 r:creatures -p:enchantments -e:enchantments !low
+8733 4 4
+8734 5 5
+8735 5 5 +removal r:sacrifice
+8736 1 1 -tutor -e:artifacts
+8737 4 4 !low
+8738 2 2 -e:graveyard
+8739 7 7 -e:enchantments
+8740 3 3 -tutor +fixing -e:artifacts
+8741 4 4 -e:counters
+8742 1 1 -p:sacrifice -e:artifacts -e:lifegain
+8743 2 4 r:equipment -e:artifacts
+8744 2 3 r:tribe-vampire !low
+8745 5 6 r:burn
+8746 6 8 r:graveyard
+8747 1 1 x -e:spells # hidden-information minigame
+8748 3 3
+8749 3 3
+8750 1 3 r:artifacts -ramp !low
+8751 2 2 -tutor -p:graveyard -e:spells
+8752 2 2 !low
+8753 3 3 -e:graveyard
+8754 3 3 -e:artifacts
+8755 3 4 r:graveyard !low
+8756 3 3
+8757 2 2 ?:heroic !low # ps would be 4
+8758 4 4
+8759 2 2 -e:counters -e:graveyard
+8760 3 3 -p:sacrifice !low # risky; sacrifices own lands
+8761 2 2 -e:artifacts
+8762 5 7 r:equipment !low
+8763 5 8 r:sacrifice
+8764 3 3
+8765 7 7 -e:tokens
+8766 2 2
+8767 4 6 r:sacrifice
+8768 3 5 r:counters
+8769 5 6 r:sacrifice -ramp -e:lifegain !low
+8770 4 5 r:lands -p:landfall # light landfall
+8771 3 3
+8772 4 6 r:tribe-rat -e:tokens
+8773 4 4 -p:artifacts -e:spells
+8774 1 1
+8775 2 2
+8776 2 2 -fixing
+8777 4 4 -e:counters
+8778 3 3
+8779 4 4
+8780 5 5 -e:counters
+8781 4 5 r:creatures -p:sacrifice -e:lifegain
+8782 5 5 -p:graveyard -e:counters -e:spells -combat-trick
+8783 2 2 -evasion
+8784 3 3 -p:graveyard
+8785 3 3 -p:graveyard -p:sacrifice -e:spells
+8786 3 6 r:tribe-any
+8787 3 3
+8788 4 4 -e:counters
+8789 2 2 !low
+8790 8 8 -e:counters
+8791 7 7 -e:spells
+8792 3 4 r:multicolor
+8793 3 3 ?:party !low # ps would be 4
+8794 4 5 r:ramp
+8795 2 2 -e:enchantments !low # symmetric edict
+8796 3 3
+8797 4 4
+8798 3 6 r:artifacts -e:graveyard !low
+8799 3 3 -e:graveyard

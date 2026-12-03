@@ -1,0 +1,100 @@
+9000 1 1 -e:enchantments !low
+9001 3 3 -e:enchantments -e:lifegain
+9002 2 2
+9003 5 5
+9004 5 6 -e:spells r:ramp
+9005 4 4 -e:spells
+9006 2 3 r:ramp -fixing -e:spells -e:tokens
+9007 2 5 r:enchantments !low
+9008 2 5 r:graveyard -p:counters
+9009 4 4 -tutor -p:graveyard -p:landfall -e:spells
+9010 2 4 r:tribe-sliver
+9011 4 6 r:ramp -e:spells !low # burst mana; wants big spells
+9012 5 5 -e:artifacts
+9013 3 3 -p:counters -p:graveyard -recursion
+9014 6 6 -e:graveyard
+9015 4 4 -e:spells
+9016 6 6 -e:graveyard -e:spells
+9017 3 3 -e:graveyard
+9018 4 5 r:graveyard -e:spells
+9019 3 3
+9020 5 5
+9021 3 3 ?:venture !low # evasion vs legendary; ps would be 4
+9022 5 5 -e:counters -e:spells
+9023 6 6 -e:artifacts
+9024 8 8
+9025 2 5 r:tribe-human -e:spells
+9026 2 2
+9027 4 4 -e:spells
+9028 3 3 -p:graveyard -p:sacrifice !low
+9029 1 1
+9030 1 1 -e:enchantments !low
+9031 1 1 x -e:spells -e:tokens # artifact/enchantment hoser
+9032 4 4 -e:spells
+9033 4 4 -combat-trick
+9034 3 3 -e:counters
+9035 2 2
+9036 6 6 -e:spells
+9037 3 3 -tutor +fixing
+9038 6 6 -e:spells -combat-trick
+9039 6 6 -e:spells
+9040 1 1 -e:enchantments
+9041 2 2 -p:artifacts !low
+9042 4 4 -p:sacrifice -p:graveyard
+9043 1 1 -e:enchantments -combat-trick
+9044 4 5 r:sacrifice -e:graveyard -e:spells !low
+9045 5 5 -e:spells
+9046 4 6 -p:spells r:spells
+9047 3 3 -recursion
+9048 3 3 -tutor -p:graveyard -e:spells
+9049 3 3 -e:artifacts
+9050 3 3
+9051 4 4 -e:lifegain
+9052 3 3
+9053 2 2 -ramp !low
+9054 8 8 -p:graveyard
+9055 4 4 -p:graveyard -recursion -e:graveyard
+9056 1 1 -e:artifacts
+9057 3 3 -e:spells
+9058 3 3
+9059 4 4 -e:artifacts
+9060 2 2 -e:spells
+9061 1 1 -p:graveyard -e:spells !low
+9062 2 2
+9063 2 2 -e:artifacts
+9064 1 1 -e:artifacts
+9065 5 5 -e:graveyard
+9066 5 5 -e:spells
+9067 5 6 r:ramp -removal +removal
+9068 3 3
+9069 3 3 -e:enchantments -e:graveyard
+9070 2 2 -e:artifacts -e:lifegain -e:tokens
+9071 2 2 -e:artifacts
+9072 6 6 -burn -removal
+9073 5 5 -tutor -e:graveyard +fixing
+9074 4 5 r:vehicles -e:artifacts -e:counters
+9075 2 2 -e:enchantments
+9076 2 2
+9077 3 4 r:ramp -e:counters
+9078 4 4 -e:spells
+9079 2 5 r:devotion-G -e:spells
+9080 3 6 r:tribe-skeleton -e:enchantments
+9081 3 3 -removal -e:spells
+9082 7 7
+9083 2 2 -e:spells
+9084 3 6 r:ramp -p:graveyard !low
+9085 4 4
+9086 3 3 -p:counters
+9087 5 5 -e:counters -e:spells
+9088 3 3 -p:artifacts -e:counters
+9089 2 2 !low
+9090 2 2 -e:enchantments
+9091 5 5 -e:spells
+9092 3 3 -e:spells -recursion
+9093 3 3
+9094 3 4 r:creatures
+9095 1 1
+9096 3 3 -tutor
+9097 4 6 r:spells -e:enchantments !low
+9098 4 4
+9099 3 4 r:tribe-human -p:sacrifice

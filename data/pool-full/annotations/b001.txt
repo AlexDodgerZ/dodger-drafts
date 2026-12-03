@@ -1,0 +1,100 @@
+100 1 3 r:big-creatures   # protective counter, free only with power-7 creatures
+101 2 4 r:creatures   # slow creature cheat on a 1/2
+102 4 5 -p:sacrifice r:creatures   # pay W per nontoken creature for a flier; sacs its own Spirits
+103 1 1 -removal   # land destruction on Plains/Island plus 3 to face; narrow
+104 5 5   # 5-mana 4/4 reach with impulse draw
+105 6 6   # 1-mana 2-damage instant
+106 2 3 r:ramp   # 10 mana total to control one turn
+107 4 4   # 3/3 reach that eats fliers
+108 1 1   # flash for everything, no board impact
+109 2 4 r:tribe-demon   # Demon tutor; any card with delirium; keep P:graveyard
+110 3 3   # 1-mana unblockable 1/1 or morph
+111 4 5 r:vehicles   # 2-mana 2/1 looter on tap; crewing taps it
+112 2 3 r:graveyard   # symmetric Elephant sized by creature cards in your yard
+113 5 6 r:ramp   # X radiance sweeper with lifegain
+114 3 5 r:tribe-zombie|mutant   # 2/3 sac outlet; keep P:sacrifice
+115 4 4   # 3-mana 2/2 flier
+116 2 4 r:artifacts   # any-color land only with artifacts
+117 3 3 -tutor   # land to hand that later returns as a big creature
+118 4 6 r:ramp   # 8-mana 7/7 haste team pump
+119 5 6 r:ramp   # 7-mana one-sided-ish board wipe
+120 2 2   # 3-mana 2/2 vanilla
+121 4 4 -tutor -p:graveyard   # ramp with self-harmonize
+122 3 3 -p:sacrifice   # Food factory that turns its Food into Treasure
+123 8 8   # 5-mana 5/5 token engine
+124 7 7 -p:landfall   # 6-mana 5/7 that draws off the opponent's land drops
+125 4 4   # 1-mana +2/+1 with discard equip
+126 5 5   # 5-mana 3/3 horsemanship
+127 5 5 -p:graveyard   # two counters plus flashback in white
+128 2 2   # 0/4 defender with scry
+129 7 7 -p:graveyard   # 6-mana land-count reach body, refills lands
+130 5 5 -p:artifacts   # 4-mana 3/3 flier; copies the opponent's artifacts
+131 3 3   # 5-mana 3/2 flier gain 4
+132 4 4   # 1/3 reach, kicked kills a flier
+133 2 2   # defensive; damage scales with attackers
+134 2 4 r:tribe-myr   # Myr lord
+135 2 2   # returning firebreathing aura
+136 2 2 -p:graveyard   # polymorph your own permanent; retrace is self-sufficient
+137 1 1 -card-advantage -recursion -tutor   # 4 mana: opponent loses 4
+138 4 4   # 6-mana 4/4 shrugging small damage
+139 5 6   # reanimate a 3-drop and suit it up; keep P:graveyard
+140 1 1 x   # taxes red and green creatures: color hoser
+141 4 4   # 3/1 can't block; squad copies late
+142 5 5   # 2-mana 2/2 flying menace
+143 8 8 r:tribe-bear   # anchor; makes its own Bears
+144 5 6 r:creatures   # leaves-the-battlefield team counters
+145 5 5 -tutor   # 3/3 flier lifegain or early land search
+146 3 3 ?:poison   # 1/5 toxic; poison payoff; ps would be 5
+147 6 6   # 4-damage instant to any target
+148 3 3   # 1-mana deathtouch 1/1; keep P:graveyard light
+149 2 4 -p:graveyard r:sacrifice   # returns creatures that died this turn
+150 1 1   # narrow counterspell
+151 3 5   # 2/3 sac-to-draw; keep P:sacrifice
+152 2 2   # 1/2 pro-black
+153 2 4 -p:graveyard r:artifacts   # 1/1 flier that rebuys an artifact
+154 3 3   # life-for-power trick
+155 5 5   # symmetric edict with Demon token
+156 4 4   # deathtouch 1/1 plus trick
+157 4 5 r:ramp   # 8-mana 7/7 or evoke for a 4/4
+158 3 4 r:creatures   # 5-mana team power double
+159 1 2 r:sacrifice   # draw three only if the enchantment dies
+160 4 5 r:tribe-kithkin   # 5-mana 4/3 draw; cheaper with Kithkin
+161 1 3 r:burn   # +2 to red burn; keep P:spells
+162 6 6 -p:vehicles   # 3-mana Arrest for any permanent
+163 3 3   # 2/2 discard pinger that kills X/1s
+164 5 6   # 5-mana flash 4/4, combat blowout; keep P:sacrifice
+165 4 6 r:big-creatures   # draw by greatest power plus a free spell
+166 6 6 -p:enchantments   # 4-mana flying deathtouch; Contracts tax their attacks
+167 4 6 r:discard   # */4 with madness and symmetric discard
+168 1 1   # niche exile aura
+169 4 4   # 2-mana 3/3 vanilla
+170 3 3   # 3-mana any-color rock
+171 1 7 r:multicolor !low   # 1-mana exile but needs a Mountain: only in red-white
+172 5 5   # 3-mana exile of power 4+
+173 3 3   # expensive random -X/-X engine
+174 1 1   # steals Equipment only
+175 2 3 -p:graveyard r:tribe-spirit   # 2/3 reach with soulshift
+176 2 2   # 5/5 that rarely attacks
+177 3 4 -p:graveyard   # 3/1 trample; recursion with enchantments; keep P:enchantments
+178 4 5 r:ramp   # 8-mana 6/6 that becomes a sweeper
+179 7 7   # 2-mana 2/3 deathtouch lifelink
+180 5 5   # 5-mana 4/5 ward 3
+181 3 3   # 6-mana 4/5; tuck only green creatures
+182 2 2   # green regrowth
+183 3 3   # 2-mana 2/1 haste
+184 3 6 r:tribe-zombie   # Zombie recasting engine; keep P:graveyard
+185 3 4 r:tribe-gate   # 2/4; -2/-2 with Gates
+186 2 2 -removal   # narrow, cycling
+187 6 6 -p:graveyard   # 4 damage any target; self-recursion
+188 3 3   # team -2/-0 plus cantrip
+189 7 7   # repeatable kill of tapped nonblack creatures
+190 3 3   # 2/2 vigilance token on an aura
+191 2 2 -p:graveyard   # discard with dredge
+192 3 3   # 1/3 trample that grows with big spells
+193 2 2   # 1/3 firebreather
+194 6 7   # 3/3 flier that reanimates two 2-drops; keep P:graveyard
+195 6 6 -p:sacrifice   # 6-mana 5/5 that sacs Mountains to shoot
+196 4 4   # P/T switch kills high-toughness or saves; cantrip
+197 1 4 r:tokens   # vanilla/token anthem
+198 3 4 -p:graveyard   # 3/3 trample that recasts artifacts; keep P:artifacts
+199 5 6 r:etb   # 4-mana 3/3 flier that flickers on hit

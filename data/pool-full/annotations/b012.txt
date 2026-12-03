@@ -1,0 +1,100 @@
+1200 5 6 r:big-creatures   # usually a 3/3-4/4 for 2 or free via plot; scales with big creatures
+1201 1 3 r:ramp r:tribe-spirit -p:graveyard   # 12 mana; spirit tutor/recursion needs Spirits
+1202 3 3   # R cantrip pump with trample
+1203 3 3   # weak giant growth, delayed cantrip
+1204 8 8   # 6/6 for 5, nearly unblockable
+1205 5 7 r:counters   # wrath; one-sided with +1/+1 counter deck
+1206 3 5 r:tribe-any   # 2/1 for 2; counters to chosen tribe
+1207 1 1   # symmetric 1-card mill
+1208 3 6 -p:sacrifice -p:graveyard r:artifacts   # 3/3 for 3; artifact recursion engine
+1209 2 2   # 2/3 for 4, expensive flying
+1210 2 2   # vanilla 2/1 for 2
+1211 2 3 r:enchantments   # flash aura; anthem for enchanted creatures
+1212 1 1   # 1 life for 2 mana
+1213 5 7 r:tokens   # grows with each creature, makes team unblockable-ish
+1214 1 1 -p:graveyard   # 5-mana drain 1; self-recursion
+1215 3 3   # 1/1 flier pro-black for 2
+1216 6 6   # +3/+0 trample lifelink
+1217 2 2   # anchor
+1218 1 1   # 7-mana copy activation; no copy engines in draft
+1219 5 6 r:tribe-spirit   # 2/1 flash flier
+1220 3 4 r:vehicles   # raise dead plus Mount/Vehicle
+1221 3 3   # defensive 0/2
+1222 2 3 r:multicolor   # 2/1; flying needs W
+1223 2 2   # symmetric draw/mill
+1224 3 3   # pinger only vs fliers, then freezes
+1225 3 3   # usually one creature for 4, opponent takes the best
+1226 3 3   # 1/3 for 2, treasure on hit
+1227 7 7   # 4/4 double strike vigilance; affinity a bonus with artifacts
+1228 6 7   # 4/4 for 4; late-game free-card mana sink; sac fodder for mana
+1229 4 4   # draw 2 for 3, lose 2
+1230 4 6 r:equipment   # 2/2 first striker; draws with Equipment/auras/tricks
+1231 6 6 -p:graveyard   # 6/6 trample, self-sufficient recursion
+1232 8 8   # 3/3 + 2/2, team flies on your turn; late transform with removal
+1233 5 6 -p:graveyard r:creatures   # 4/3 haste for 4; recursion needs two creature spells in a turn
+1234 2 4 r:multicolor r:ramp !low   # 10 mana, five-color pips; near-uncastable in 2 colors
+1235 3 3   # 1-mana clue with surveil
+1236 2 2   # 3/6 for 5
+1237 3 4 r:creatures   # team +2/+0 and menace; go-wide finisher
+1238 2 2   # forest-dependent fog-ish; unreliable
+1239 6 6   # deathtouch lifelink mana dork
+1240 3 3 ?:party   # 3/2 for 3 adds R; party (ps 4)
+1241 6 6   # pacifism plus abilities
+1242 3 3   # hand disruption with cycling
+1243 2 2 -removal   # discard for 2 to face only
+1244 5 7 -p:sacrifice -p:graveyard r:legendary   # gold 6/6 for 6; legend recursion and indestructible with historic
+1245 3 5   # 2/2 grows with sacrifices
+1246 4 5 r:artifacts   # 2/2 for 3 with late-game card engine; historic recast
+1247 4 4   # three bodies for 5
+1248 7 7 -ramp   # monarch draws in 1v1 plus recurring cheap permanents
+1249 6 7 r:ramp   # 7-mana 5/5 plus hasty tokens
+1250 4 4   # +1 counter and flying, can be rebought
+1251 3 3 -p:graveyard   # 1/1 lifelink, then self-exile for incubate 2
+1252 4 4   # 3/3 reach with counter sink
+1253 2 3 -evasion -p:sacrifice r:tribe-human   # +1/+0 vigilance; spirit on human death
+1254 7 7   # 3/4 for 3 that makes escalating tokens on attack
+1255 3 3   # colorless land with late card draw/treasure-ish
+1256 2 2 -tutor   # basic fetch for 2 plus 2 life
+1257 4 4   # 6-mana 3/3 with death 3 damage split
+1258 3 3 -tutor -p:graveyard   # mill 3 then regrow creature/land
+1259 1 1 x   # myriad does nothing in 1v1
+1260 4 4   # +2/+2 flying aura; or neuter an opposing attacker
+1261 2 2   # cost reducer, no card
+1262 6 6   # instant X 2/2s, reshuffles
+1263 2 3 +fixing r:multicolor   # all lands tap for all colors
+1264 4 5   # slow token-copy engine from graveyard
+1265 2 2   # 1-mana +2/+1 aura
+1266 5 7 r:big-creatures   # draws by biggest creature's power
+1267 2 4 r:tribe-merfolk|wizard   # 1/1 islandwalk; cost reducer for tribe
+1268 4 4   # 2/2 flier for 3
+1269 5 5   # bounce, draw in main phase
+1270 5 5   # 2/2 flier for WW
+1271 2 2   # 2/3 for 4
+1272 6 7 r:big-creatures   # double bite at instant speed
+1273 4 4 -p:graveyard   # 1/3 blocker with self-mill selection; late worm sink
+1274 3 4 r:creatures   # 2/2; coven flying with varied powers
+1275 5 6 r:creatures   # usually 4-5 mana 3/3 double strike; cheaper with varied types
+1276 5 5   # 2+2 damage split, two-for-one
+1277 2 5 r:artifacts   # 1/4 flier alone; big flier with artifacts
+1278 5 7 r:equipment   # 5/4 for 6 that tutors Equipment and taps blockers
+1279 7 7   # detains best creature every turn
+1280 1 3 r:card-draw   # 1/1 for 1; grows on second draw
+1281 2 2 -removal   # vampire hoser otherwise +1/+0
+1282 4 4   # 1/4 attacker; reveal = card or creature
+1283 3 4 r:ramp   # 8-mana 4/9 flier; rarely cheap
+1284 4 4   # flexible saga then 2/3
+1285 2 3 r:big-creatures   # slow sac-to-dig artifact
+1286 4 4   # 2/2 with death -2/-2
+1287 2 2   # symmetric pinging
+1288 5 5   # 4/4 for 5 with a free card or treasure
+1289 5 6 r:counters   # 2/2 grows team; taxes countered attackers
+1290 3 5 r:spells   # 1/4 scry; tokens off 5+ MV spells
+1291 5 5 -p:counters   # deathtouch 2-drop, self-unleash
+1292 4 5 r:counters   # 3/6 mana producer; counter doubler
+1293 4 5 r:counters   # 3-color mana fixer, counter engine
+1294 4 5 -p:graveyard   # 4/4 for 5; artifact recursion
+1295 2 2   # wheel own hand for 5
+1296 3 3   # +3/+0 first strike trick
+1297 3 3   # 2/3 for 4, grants flying
+1298 5 5   # 4/4 for 4 hybrid; draws off big spells
+1299 3 4 r:graveyard   # 2/3 for 3, grows with 3+ creatures in yard

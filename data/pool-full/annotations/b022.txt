@@ -1,0 +1,100 @@
+2200 4 4   # 2/3 + Food + pump
+2201 4 5 r:spells   # draw four, discard less with spells
+2202 6 6   # 3-mana 2/2 flier deathtouch lifelink
+2203 5 6 -e:graveyard r:sacrifice   # discard/drain walker with threaten
+2204 3 5   # tokens per +1/+1 counter
+2205 4 4   # 2/3 + 3/2 for 3
+2206 2 2   # damage prevention for your team
+2207 7 7 -tutor   # 6/6 trample land ramp
+2208 1 1   # slow aura draw
+2209 3 4 r:artifacts   # 2/2 graveyard hate, Treasure draw
+2210 3 3   # 1/3 flier for 2
+2211 6 6   # instant exile-kill
+2212 6 6   # 4/4 deathtouch lifelink, end-step doubling
+2213 8 8   # 6/6 flier plus its own crew tokens
+2214 7 7   # instant exile creature/walker
+2215 4 4   # 1/4 flash flier
+2216 4 5 -p:sacrifice r:tokens   # two tokens then copies
+2217 4 4 -p:graveyard   # 3/2 + later spirit
+2218 2 2   # -2/-0 fog-ish
+2219 4 6 -p:graveyard r:spells   # flashback a spell
+2220 1 1   # weak bounce 1/1
+2221 3 4 r:multicolor   # +2/+2 aura; flying needs R or W
+2222 5 6   # recursion engine each end step
+2223 3 4 r:creatures   # 1-drop that grows
+2224 2 2   # tap two
+2225 6 6 r:tribe-dragon   # 2-mana instant -3/-3, cheaper with a Dragon
+2226 3 3   # 2/3 for 3, minor discount
+2227 5 5   # 5 damage instant at 5
+2228 3 5 -p:counters   # undergrowth counters
+2229 2 2   # 1/1 land-drop helper
+2230 5 5   # 6/5 removal that costs life; echo means it leaves
+2231 8 9 -p:sacrifice -p:graveyard r:ramp   # 8-mana 9/9 + army + reanimate
+2232 5 5   # 4/5 trample with pump
+2233 5 6   # 4/3 that comes back; drains with lifegain
+2234 1 1   # symmetric damage prevention
+2235 3 3   # haste/+2 trick
+2236 4 4   # combat removal with scry 3
+2237 3 3   # 1/2 pro-white cycler
+2238 3 4 r:ramp   # 7-mana 5/7 hexproof
+2239 5 7 r:ramp   # 7-mana reanimate that repeats each turn
+2240 7 7 -p:graveyard   # flier with edict, unearth again
+2241 1 2 r:artifacts   # colorless indestructible artifact land
+2242 3 3 -tutor   # fetch basic
+2243 2 3 r:ramp   # 7-mana 3/3 one-sided Vandal sweep
+2244 5 6 r:sacrifice   # 1-mana 2 dmg, 4 after a death
+2245 3 3   # 4/3 can't attack alone
+2246 2 3   # toughness trick, threshold protection
+2247 5 6   # mana creature, 4/4 with threshold
+2248 3 6 -e:counters r:counters   # repeatable pings with +1/+1 counters
+2249 6 6   # instant nonblack kill
+2250 4 5   # 3/3 trample, landfall pings
+2251 6 6   # convoke 4 damage instant
+2252 3 3   # first strike trick
+2253 4 4   # 1 dmg + -1/-1 counter instant
+2254 3 4 r:creatures   # tap-all finisher
+2255 3 4   # 3/2 flash, sac for indestructible
+2256 4 5 r:ramp   # 7-mana hexproof */* lands
+2257 5 5   # 1-mana shock
+2258 1 1 x   # green/white punisher hoser
+2259 4 4   # first strike looter
+2260 5 6 r:counters   # 4/2 menace, counters ping face
+2261 5 6 r:creatures   # ETB damage = creatures
+2262 4 4   # 5/5 for 4, random discard
+2263 4 5 r:spells   # 2/2 flier pings on noncreature spells
+2264 4 4   # bounce two
+2265 1 2 r:spells   # 1/1 vigilance, second-spell counter
+2266 6 7 r:creatures   # 4/4 ETB damage = creatures
+2267 5 5   # 2/3 pinging all their creatures
+2268 4 4   # 2/2 cantrip
+2269 6 6   # 4/3 trample for 3, punishes targeting
+2270 3 4 -p:graveyard   # raise dead, casualty copy
+2271 2 5 -p:sacrifice   # grows with permanent cards in graveyard
+2272 4 4   # 3/3 gold, survival counters
+2273 3 3   # 3/2 enrage lifegain
+2274 3 3   # +2/+2 first strike aura
+2275 6 8 -ramp r:ramp   # 8/8 trample removal on cast and attack
+2276 3 3 -p:graveyard   # cantrip pump that returns itself
+2277 4 4   # tapped land / 3/3 trample manland
+2278 2 5 r:graveyard   # symmetric mass reanimation; better with a full yard
+2279 7 8 r:ramp   # 8-mana 8/8 flying trample
+2280 6 6   # 3-mana 2/2 flier deathtouch hexproof
+2281 5 7 r:lifegain   # 7/6 trample for 4; sac tax without lifegain
+2282 5 6 r:multicolor   # unblockable 2/2 that draws; W flip
+2283 3 4 r:equipment   # +2/+2 trick, attaches Equipment
+2284 4 6 r:legendary   # 4/3 copying legends
+2285 4 6   # spell recursion each upkeep + pings
+2286 4 6 r:ramp   # 9-mana flier + 4 dmg
+2287 3 3   # cheap +1/+1 equipment
+2288 2 2 -recursion   # 4/4 that may reanimate for opponent
+2289 2 5 r:tribe-any   # damage doubling for a type
+2290 2 5 r:tribe-ally   # cohort needs Allies
+2291 6 6   # 4/4 flier card flow
+2292 5 6 r:tribe-knight   # near-unblockable 3/3, Knight lord
+2293 7 7   # modal instant command
+2294 2 2   # colorless rock
+2295 2 2   # deathtouch on demand
+2296 4 4   # 2/2 vigilance recruit
+2297 3 5   # lockdown aura, needs 5 in graveyard to tap
+2298 5 6 r:vehicles   # 4 dmg instant, 2 mana with a Vehicle
+2299 4 4   # conditional 2-mana kill

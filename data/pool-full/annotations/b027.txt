@@ -1,0 +1,60 @@
+2700 1 6 -e:tokens r:tokens   # does nothing without token makers; turns each token batch into copies
+2701 1 1 ?:clash   # clash: cares about clash effects; does nothing without them, ps ~4 with clash cards
+2702 4 5 r:creatures   # green cost reduction + pump per creature cast
+2703 2 2   # soft counter
+2704 2 2   # 3-mana 2/2, ability almost never matters
+2705 7 7 +removal   # 4/4 vigilance with repeatable fight-style removal
+2706 4 4   # +3/+3 instant for 2; energy unused
+2707 6 6   # 6-mana 4/4 flier, pings their board on hit
+2708 1 1   # no effect in limited
+2709 4 4   # 3-mana 2/2 flier
+2710 2 2   # minor prevention and slow team pump
+2711 2 2 -removal -tutor   # colorless utility land; land destruction rarely matters
+2712 5 7 r:ramp   # 7-mana one-sided-ish wrath; enchantments make it a 6/6 (seeded)
+2713 3 3   # 3-mana 3/3 vigilance
+2714 2 2   # opponent chooses mode
+2715 4 4   # exert to draw
+2716 6 6 -p:sacrifice -combat-trick   # instant -3/-3 plus punisher
+2717 5 5 ?:scry   # scry: cares about scrying; taps a blocker per attack, ps 6 with scry cards
+2718 3 7 r:equipment   # draws per Aura/Equipment attached
+2719 3 5 r:sacrifice   # threaten with cycling
+2720 6 6   # 5/5 with 2-to-creature-and-face ETB
+2721 3 5   # artifact cost reduction (seeded artifacts)
+2722 1 1   # land destruction that discards your own lands
+2723 5 6 r:creatures ?:base-2-2   # base-2-2: creatures with base 2/2; ps 7 with many
+2724 3 5 r:legendary   # lands per legendary creature; ring-bearer counts as one
+2725 3 6 r:ramp   # 8-mana Aura: a 5/5 trampler every turn
+2726 6 6   # lone attacker gets unblockable or double strike, draws
+2727 3 3   # 5-mana 2/4 flying haste
+2728 3 4   # scry 2 for 1; crafts into a 1/4 flier (seeded artifacts)
+2729 2 2 -tutor   # cycles into a basic land
+2730 3 4 r:big-creatures   # 2/2 with formidable pump
+2731 2 5   # clue per instant/sorcery (seeded spells)
+2732 1 1   # symmetric lock, rarely useful
+2733 1 5 r:counters   # proliferate X times; nothing without counters
+2734 2 2   # makes one creature an unkillable blocker
+2735 2 2   # narrow artifact removal
+2736 2 2   # mana reduction only
+2737 3 3   # coin-flip counter/steal
+2738 5 5   # draw three
+2739 7 7   # 4/5 flier for 5 with dash
+2740 4 6   # landfall tokens/pump (seeded)
+2741 1 4 r:equipment   # 1/1 that becomes a 2/2 flier when equipped
+2742 7 8 r:ramp   # X 2/1 fliers; X=6 adds a noncreature wipe
+2743 1 3 r:artifacts   # 1/2 artifact regenerator
+2744 4 5 r:creatures   # scaling Aura or two Pilots (seeded vehicles)
+2745 2 2   # 4-mana 4/2 vanilla
+2746 4 4   # slow repeatable free spell from their deck
+2747 6 7   # Abzan: counter + menace every attack (seeded counters)
+2748 3 4   # 4/1 with delirium recursion (seeded graveyard)
+2749 3 3   # 2/3 reach with small pump
+2750 5 5 -p:graveyard   # anchor; renew exiles itself
+2751 4 6 r:spells   # instants on opponent's turn shrink creatures
+2752 3 3   # lone attacker pump and tap
+2753 4 4 -tutor   # ramp half plus late 6-mana body
+2754 8 8   # exile a 3+ MV permanent, symmetric draw 3, then a 4/5 flier
+2755 2 5 r:artifacts   # animates noncreature artifacts; wish half unusable
+2756 2 2   # small lifegain per creature
+2757 3 3   # 2/2 first strike with a drawback
+2758 2 2 +fixing   # 5-mana rock for three of one color
+2759 3 4 r:big-creatures   # 3/2 granting team trample

@@ -1,0 +1,100 @@
+7100 1 1 -fixing # needs a commander
+7101 3 3
+7102 5 5
+7103 1 1
+7104 4 4
+7105 6 6
+7106 4 4 !low
+7107 6 6 -tutor
+7108 4 5 r:spells r:multicolor -p:graveyard
+7109 4 4
+7110 4 4
+7111 6 6
+7112 5 7 r:tokens
+7113 4 6 r:artifacts r:enchantments
+7114 3 5 r:card-draw
+7115 6 7
+7116 2 2
+7117 2 2
+7118 4 4
+7119 5 5
+7120 3 3
+7121 4 4
+7122 8 8
+7123 3 3
+7124 5 6 r:tribe-elf -tutor
+7125 8 8
+7126 6 6
+7127 1 1
+7128 3 3
+7129 2 2 # opponent gains control
+7130 4 5 r:artifacts
+7131 5 5
+7132 1 1
+7133 2 2
+7134 3 3
+7135 5 5
+7136 4 6 r:tribe-knight
+7137 5 5 ?:poison # ps 6 with deathtouch creatures
+7138 6 6
+7139 5 7 r:spells -p:graveyard
+7140 5 6 r:creatures
+7141 7 7 -tutor
+7142 4 4 +fixing -tutor
+7143 7 8 r:tribe-merfolk
+7144 4 5 r:tribe-treefolk
+7145 5 6 r:counters
+7146 3 6 r:spells
+7147 6 6
+7148 4 4
+7149 2 4 r:counters
+7150 5 5
+7151 4 4
+7152 5 5
+7153 2 2 -removal
+7154 4 5 -p:graveyard r:spells
+7155 5 7
+7156 3 3
+7157 5 5
+7158 5 5
+7159 8 8
+7160 5 5
+7161 4 4
+7162 2 3 r:lifegain
+7163 6 6
+7164 4 6 r:creatures
+7165 6 6
+7166 6 6
+7167 7 7
+7168 3 4
+7169 2 3 r:artifacts
+7170 5 5
+7171 4 4
+7172 2 2 !low
+7173 2 6 r:devotion-B
+7174 7 7
+7175 2 2
+7176 4 4
+7177 3 3
+7178 4 4
+7179 4 4
+7180 4 4
+7181 2 2
+7182 5 6 r:creatures
+7183 4 6 -p:enchantments r:creatures
+7184 3 7 r:multicolor r:ramp -p:graveyard !low
+7185 4 5 -p:graveyard r:spells
+7186 3 3
+7187 7 7
+7188 1 1 -p:spells -e:enchantments ?:x-spells # needs X spells; ps would be 6
+7189 4 4
+7190 4 4 -p:enchantments
+7191 5 6 r:graveyard
+7192 5 5
+7193 3 4 r:card-draw
+7194 6 6
+7195 4 4
+7196 4 5 -p:graveyard r:landfall
+7197 3 3 -p:graveyard
+7198 3 5 -tutor r:enchantments
+7199 7 7

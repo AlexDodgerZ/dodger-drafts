@@ -1,0 +1,100 @@
+1900 3 3   # 2/3 first strike for 4
+1901 2 2   # 1/1 with slow discard
+1902 3 4   # 2/2 with sac-for-protection
+1903 3 4   # raise dead plus enchantment
+1904 3 3   # 4/4 artifact for 5
+1905 6 6   # repeatable fight, kills small creatures
+1906 3 5 r:creatures   # draw three, cheaper after attacks
+1907 5 7 r:tribe-elf   # 4/4 that blights per Elf
+1908 7 7   # menace 3/2; attacks force sac or 5 damage
+1909 4 4 -p:graveyard   # 3/1 for 2 with Jace afterlife
+1910 5 5   # 4/4 flier vigilance; myriad dead in 1v1
+1911 4 4   # exile attacker + draw
+1912 3 5 r:tribe-cleric|rogue|warrior|wizard   # party cost reduction
+1913 3 3   # vanilla 2/2
+1914 3 7 r:tribe-merfolk   # Merfolk engine
+1915 4 5 -p:graveyard   # 4/4 token for 5; craft into factory
+1916 5 5   # flexible card selection
+1917 2 3 r:ramp   # 7-mana 4/4 first strike
+1918 4 6 r:creatures   # indestructible; draws per connecting creature
+1919 3 3   # 2/3 vigilance with lifegain
+1920 5 5   # repeatable sorcery-speed exile-ish
+1921 6 6   # divided burn
+1922 3 3   # mini sweep + surveil
+1923 4 4 -tutor -p:sacrifice   # 3/3 that ramps a Mountain
+1924 2 2   # 2/5 vanilla
+1925 3 3 -p:graveyard   # dredge 2/3
+1926 4 4 -p:graveyard -recursion   # 4/3 for 4
+1927 3 3   # draw then tap
+1928 4 4   # 6-mana lockdown cantrip
+1929 3 3   # 2/2 haste enabler
+1930 3 3   # indestructible equip 4
+1931 5 6 -p:graveyard r:ramp   # 7-mana four modes
+1932 2 2   # 1/1 flier
+1933 3 5 r:legendary r:artifacts   # mass bounce sparing historic
+1934 3 3 -p:graveyard   # 4-mana regrowth
+1935 3 4 r:ramp   # 8/8 vanilla for 7
+1936 5 5   # 4 damage instant
+1937 8 8   # repeatable 2 damage planeswalker
+1938 3 4 r:ramp   # 7-mana Doran effect
+1939 5 5   # damage = biggest permanent MV
+1940 2 2   # discard
+1941 4 5   # 2/2 flier tapper; stun with evidence
+1942 2 5   # lifegain into counters
+1943 4 4   # +1/+1 pro creatures
+1944 8 8   # repeatable kill tapped creatures
+1945 4 4   # 2/3 flier for 4
+1946 4 6   # 4/4 flier; flying for countered creatures
+1947 3 5 -p:sacrifice r:tribe-vampire r:artifacts   # Treasures on Vampire deaths; impulse with artifacts
+1948 1 6 r:tribe-goblin   # sac a Goblin: -5/-5 + 5 face
+1949 1 1   # 2-mana single discard
+1950 2 2   # 1/1 instant token; Arcane splice rarely matters
+1951 6 6   # scalable growing Hydra
+1952 4 4   # 3/3 that adapts to 5/5
+1953 4 4   # 5/4 reach for 5
+1954 2 2   # 2/5 vanilla for 4
+1955 2 2 -p:graveyard   # 3/3 for 6; needs own copies
+1956 2 2   # 0/5 wall
+1957 3 5 r:enchantments   # finds Sagas/Shrines/Lessons; counters on casting them
+1958 5 5 -p:graveyard   # 5/4 for 5 + Elf token afterlife
+1959 2 4 r:big-creatures   # 4/4 for 2 that needs a bigger buddy
+1960 1 1   # weak lifegain 1-drop
+1961 3 6 r:ramp   # 9-mana flier with repeatable burn
+1962 6 7 r:big-creatures   # 5/5 trample; 5 damage per big creature cast
+1963 1 5 r:tribe-dragon   # free mana only with a Dragon
+1964 5 5   # 3-mana lockdown aura
+1965 2 2   # defender
+1966 3 5   # counter-doubling trick
+1967 2 2 -p:graveyard   # random regrowth
+1968 5 6 r:creatures   # two tokens then a team pump
+1969 8 8   # permanent steal with +2/+2
+1970 3 3   # draw three discard two
+1971 1 1   # negligible
+1972 4 5 r:ramp   # 7-mana 5/5 flier, symmetric wheel
+1973 4 4   # cheap tap-down aura
+1974 3 3   # 4/4 for 4
+1975 8 8   # 1-mana exile
+1976 2 2   # two 1/1s for 4
+1977 3 5 r:tribe-dinosaur   # 3/3 flier with a Dinosaur
+1978 6 8 r:big-creatures r:tribe-beast   # 5/5 that fights when big creatures enter
+1979 6 6   # 3/3 flying trample for 4
+1980 3 4   # exploit drain
+1981 1 1   # minor lifegain
+1982 5 5 -p:spells   # flash 2/2 with two modes
+1983 3 4 r:spells r:legendary   # mills for spells; legends untap it
+1984 2 2   # haste aura
+1985 2 4 r:counters   # proliferate cantrip
+1986 4 4   # 3/2 that fetches 1-drops
+1987 3 5   # 1/3 becomes 4/3 with descend
+1988 3 5 r:card-draw   # 3/3; tap or flying on second draw
+1989 2 2 ?:poison   # infect 2/3; ps 4 with poison support
+1990 1 1   # 1/1 infect enabler
+1991 6 6 r:tribe-vampire   # instant -3/-3; Vampire bonus
+1992 6 6   # flash 3/2 for 2, flying and protection
+1993 3 4   # 2/2 first strike on your turn, sac pump
+1994 4 5   # 2/2 + counters engine
+1995 1 1   # land-type changer
+1996 2 2   # damage prevention
+1997 3 3   # 1/1 menace + counter
+1998 6 6   # 3-damage exile or artifact removal
+1999 2 5 -removal   # free cheap creatures from yard

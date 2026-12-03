@@ -1,0 +1,15 @@
+0 5 7 -p:counters r:big-creatures   # charge counters not +1/+1; station wants high-power tappers
+1 4 7 r:ramp   # 7-mana mass reanimation; needs a stocked yard plus ramp
+2 4 5
+3 4 5
+4 6 6   # life-for-cards engine; strong in limited
+5 2 4 r:creatures   # needs matching P+T totals; slow 6-drop
+6 6 6 +removal   # swap worst creature for their best
+7 3 4 -e:graveyard r:tribe-goblin|shaman   # kinship
+8 2 2
+9 5 6 -ramp +removal r:ramp   # 7-mana steal anything
+10 5 5
+11 4 4
+12 3 5 r:sacrifice   # threaten plus rummage
+13 4 5
+14 4 4 +removal !low

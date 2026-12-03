@@ -1,0 +1,65 @@
+235 4 4 -ramp # 3/5 gold for 4
+236 3 3 -removal # defensive flier
+237 3 3 -fixing -p:graveyard # colorless land w/ scry
+238 5 5 
+239 1 1 
+240 3 5 r:creatures # 2-mana flash phase-out trick; station needs creatures
+241 2 2 
+242 4 5 r:tribe-knight
+243 5 6 r:creatures
+244 6 6 
+245 7 8 r:ramp -p:graveyard
+246 3 4 r:sacrifice
+247 6 7 r:big-creatures
+248 5 6 r:sacrifice
+249 2 2 
+250 2 4 r:multicolor !low
+251 6 7 r:spells
+252 6 6 
+253 4 4 
+254 2 3 r:lifegain
+255 1 1 
+256 3 3 
+257 7 7 
+258 5 5 
+259 2 3 r:sacrifice
+260 1 1 -p:sacrifice
+261 6 6 
+262 5 6 r:devotion-B
+263 1 1 
+264 7 7 
+265 5 5 
+266 3 3 
+267 1 1 
+268 2 5 r:multicolor
+269 4 4 
+270 4 4 
+271 8 8 
+272 2 2 
+273 1 1 
+274 3 3 -p:graveyard -recursion
+275 3 3 
+276 4 4 -e:graveyard
+277 6 6 
+278 1 2 r:tribe-merfolk
+279 7 7 -p:counters
+280 2 4 r:enchantments
+281 3 3 
+282 5 6 r:spells
+283 1 1 -p:graveyard
+284 4 6 r:artifacts
+285 2 2 
+286 4 4 
+287 5 6 r:creatures
+288 4 4 
+289 4 4 
+290 3 4 r:creatures
+291 2 2 
+292 4 4 
+293 2 2 -fixing
+294 3 3 -tutor +fixing -e:graveyard
+295 3 4 r:spells
+296 5 5 
+297 4 4 
+298 2 4 r:ramp
+299 3 5 r:ramp

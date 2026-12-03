@@ -1,0 +1,15 @@
+0 5 6 -p:counters r:big-creatures   # station with charge counters (not +1/+1); 4/5 flier at 7, card per turn; big creatures station faster
+1 5 8 r:ramp   # 7-mana mass reanimation; late game returns 2-4 creatures; great with full yard and ramp
+2 4 5   # 5/4 for 5; sac fodder turns it into card + counter engine
+3 4 5   # 3/2 tapper on landfall; extra land drops make it better
+4 6 6   # card advantage engine paying life; BBB
+5 3 5 r:creatures   # needs many creatures with matching totals; random in draft
+6 6 7 +removal r:tokens   # swap your worst creature for their best; tokens make cheap swap fodder
+7 2 4 r:tribe-goblin|shaman -e:graveyard   # overcosted 3/2; kinship discard needs Goblins/Shamans
+8 2 2   # opponents' permanents enter tapped; minor tempo only
+9 6 7 -ramp +removal r:sacrifice   # 7-mana steal anything with split second; sac after for value
+10 5 5   # 3/2 raid card advantage each attack turn
+11 4 4   # 6-mana double bounce/tuck; expensive tempo
+12 3 5 r:sacrifice   # threaten + rummage; sac outlet turns it into removal
+13 4 5   # 4 to face + ping x/1; flips into 4/4 prowess; spells payoff
+14 3 3 +removal   # 6-mana instant; turn their bomb into a copy of your worst creature

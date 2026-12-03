@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures # charge counters not +1/+1; stations faster with big creatures
+1 3 7 r:ramp # 7-mana mass reanimation; graveyard full of creatures
+2 4 5 # 5/4 for 5; sac fodder for draw+counter
+3 4 5 # 3/2 tapper/untapper each land drop
+4 6 6 # card-advantage engine at 6; last ability irrelevant
+5 3 5 r:creatures # slow 6-mana enchantment; creature-dense deck gets two-for-ones
+6 7 7 +removal r:tokens # swap a token/weak creature for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman # kinship; overcosted 3/2
+8 2 2 # weak tempo enchantment
+9 5 6 -ramp +removal r:ramp # 7-mana steal anything
+10 6 6 # card per turn on a 3-drop attacker
+11 4 4 +removal # expensive two-for-one tempo
+12 3 6 +removal r:sacrifice # threaten + rummage; real removal with sac outlet
+13 4 5 r:burn # 4 face + ping; flip side boosts noncreature damage
+14 5 5 +removal # flexible 6-mana copy/neutralize

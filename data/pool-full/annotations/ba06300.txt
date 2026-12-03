@@ -1,0 +1,100 @@
+6300 3 5 r:tribe-wizard # 2/3 for 4, draw 1+ per tap
+6301 3 3 -e:lifegain # shadow 1/3
+6302 5 5 -e:graveyard
+6303 4 4
+6304 3 3
+6305 5 6
+6306 3 3
+6307 6 6 # 1-mana fight
+6308 5 5
+6309 2 2
+6310 3 6 r:devotion-B -tutor +fixing # */* Swamps
+6311 7 7
+6312 3 3
+6313 5 5 +removal # damage-prevention pacifism
+6314 5 5
+6315 3 4 r:counters
+6316 8 8
+6317 3 3
+6318 3 3
+6319 1 1
+6320 1 1 x # hoser
+6321 4 6 r:ramp # 7-mana flier
+6322 3 3
+6323 4 4 -e:lifegain
+6324 2 2
+6325 5 5 # MDFC land/creature
+6326 5 5
+6327 7 8 r:counters
+6328 5 6 -p:graveyard r:enchantments
+6329 4 4
+6330 3 3 -e:graveyard
+6331 3 4 r:tribe-ally -e:counters
+6332 6 6
+6333 6 6 !low # wrath
+6334 1 1
+6335 8 8
+6336 3 4 r:tokens
+6337 4 6 r:artifacts
+6338 5 5 +removal
+6339 4 4 -e:counters
+6340 2 3 r:tribe-ally -e:counters
+6341 6 8 r:big-creatures
+6342 3 3
+6343 1 1
+6344 2 2
+6345 2 2
+6346 5 5
+6347 4 4
+6348 2 2 -evasion
+6349 4 4
+6350 5 5
+6351 4 4
+6352 5 5
+6353 3 3
+6354 4 4
+6355 3 6 r:multicolor !low # needs W/B activations
+6356 8 8 -card-advantage
+6357 3 3
+6358 1 1 x # lose the game
+6359 4 6 r:spells -p:counters
+6360 1 1 -p:sacrifice
+6361 7 8
+6362 4 6 r:tribe-any
+6363 2 2
+6364 4 4
+6365 4 6 r:creatures
+6366 3 4 r:ramp -p:graveyard -p:sacrifice
+6367 6 6
+6368 3 4
+6369 4 4
+6370 6 6
+6371 4 4
+6372 2 2
+6373 4 4
+6374 1 1 x # needs 200-card library
+6375 7 7
+6376 8 8
+6377 8 8 -tutor # initiative
+6378 2 2
+6379 3 4 r:vehicles
+6380 4 4
+6381 5 6 r:graveyard
+6382 2 2
+6383 5 6 r:enchantments -p:graveyard
+6384 2 2
+6385 1 1 ?:level-up # ps would be ~5 with level-up creatures
+6386 3 4 r:artifacts
+6387 3 4 r:etb
+6388 3 3
+6389 1 1
+6390 3 3
+6391 3 7 r:graveyard # cost reduction
+6392 6 6
+6393 8 8
+6394 2 2 ?:speed # ps would be ~5 with speed enablers
+6395 4 4
+6396 6 6
+6397 3 3
+6398 3 3
+6399 6 8 r:sacrifice

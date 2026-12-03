@@ -1,0 +1,100 @@
+4000 2 2   # morph 1/1 regen
+4001 3 3   # cheap +1/+1 equipment
+4002 3 3 -p:sacrifice   # 2/4 defender, sacs own lands to draw
+4003 8 8 -ramp   # 6-mana 5/5 lifelink flier + reanimates permanent
+4004 1 1 x   # Background, commander-only
+4005 2 2   # 4-mana 2/4 filter
+4006 4 4   # 3-mana 2/3 flier
+4007 1 1   # radiance haste, no card
+4008 7 8 r:ramp   # 7-mana army maker
+4009 5 6 -e:graveyard r:discard   # -2/-2 sweeper; madness cheaper
+4010 6 7 -p:enchantments r:creatures   # anthem + ETB pings
+4011 4 4 -removal   # 2/2 with late face burn
+4012 3 4 r:big-creatures   # creature damage doubler
+4013 4 4   # fixing rock + loot on day/night
+4014 4 5 r:creatures   # evolve copies itself with bigger creatures
+4015 3 3   # 1/4 reach or +1/+4 equip
+4016 4 4   # two-creature pump trick
+4017 5 7   # 6-mana 5/5; unearths whole yard
+4018 1 1   # tiny lifegain
+4019 5 5   # 4-mana instant 4 dmg
+4020 4 4 -e:graveyard   # 6-mana draw 2 + opp discard 2
+4021 2 2   # single-creature fog
+4022 6 7 -p:sacrifice r:ramp   # 7-mana 5/4, edict + discard + drain
+4023 4 6 -p:graveyard r:tribe-phyrexian   # Phyrexian lord, self-recurs
+4024 3 3   # modal cheap trick
+4025 8 8 -p:graveyard   # 7/5 for 5, turns another creature 7/5
+4026 4 6 -p:sacrifice r:tribe-samurai   # bushido 3/3; samurai double strike
+4027 1 1   # 3-mana life ticker
+4028 6 6   # 4-mana 4/3 flier immune to damage
+4029 7 8   # 5/5 flier, recasts yard spells free
+4030 5 5   # 5-mana instant kill power 4+, clue
+4031 4 4   # rummage-draw + role
+4032 7 7   # GW anthem + repeatable 3/3 legendary token
+4033 3 3 -removal -p:artifacts   # 6-mana 5/4, minor artifact hate
+4034 4 5 r:sacrifice   # 1/1 with 3 dmg on death
+4035 2 2 -evasion   # 2/2 for 3, irrelevant protection
+4036 5 5   # counters equal to board size, makes fliers
+4037 1 1   # 5-mana 3/3 vanilla
+4038 4 5 -p:graveyard r:tribe-spirit   # 2/2 flier; commander clause dead
+4039 4 4   # 6-mana 4/3 flier or cheap cycle
+4040 4 4   # 3/2 with artifact kill
+4041 5 5   # aura sweeper + +2/+2 flying
+4042 6 7 r:ramp   # 7-mana 6/5 reach trample cascade
+4043 7 7   # 6/6 with 4-dmg sweeper
+4044 4 4   # regrowth + 6 life
+4045 4 4 -tutor   # land + token/Food
+4046 1 6 r:tribe-zombie   # mass zombie reanimation + human wipe
+4047 1 1   # minor fog-like
+4048 3 3   # 2/4 with one-shot team pump
+4049 5 5   # 7/7 haste land; 2-for-1 risk
+4050 1 2 r:artifacts   # copies artifacts, slow
+4051 5 5 -p:sacrifice   # 4/3 trample; pings on opponent creature deaths
+4052 3 4   # reanimate a 2-drop + pump
+4053 2 6 r:counters   # 1-mana fight needs +1/+1 counter
+4054 2 3 r:creatures   # sac for team pump
+4055 3 3   # 1/2 that kills a flier
+4056 3 3   # tapped land with gy hate
+4057 5 5   # 3/2 that flings itself at a creature
+4058 4 4   # aura +1/+1 with attack tapper
+4059 6 7 r:multicolor   # 6-mana 4/4 flier grows with colored spells
+4060 6 6 -p:graveyard   # copies off-type creature spells
+4061 2 3 r:enchantments   # 2/2 cheats in an Aura
+4062 3 3   # soft counter
+4063 3 4 r:sacrifice   # 2/1 drain on death
+4064 4 5   # aura + pilot token, crews Vehicles
+4065 4 6   # sac edict + draw; better with tokens
+4066 1 1   # mill five, no board
+4067 4 5 r:sacrifice   # two 2/1 bodies
+4068 2 6 r:tokens   # populate every upkeep
+4069 1 1 x   # blue/black hoser
+4070 4 6   # self-milling */* trample
+4071 2 2   # +1/+0 equip 0
+4072 6 6   # 2-mana exile MV 3 or less
+4073 4 4 -p:graveyard   # instant cantrip with flashback
+4074 2 3 r:artifacts   # copy an artifact; commander copies dead
+4075 2 2   # 1-mana 1/1 fear
+4076 2 4   # sac outlet pump
+4077 3 3   # 2/4, minor big-spell bonus
+4078 3 3 -e:graveyard   # discard two
+4079 3 3   # 1/1 ping + Blood
+4080 6 6   # cascade + ETB damage (at least 2)
+4081 3 3   # 2/4 echo
+4082 4 5 r:big-creatures   # 4/5 with attack bonus at 8 total power
+4083 5 5   # 2/2 or +2/+2 equipment with wheel
+4084 2 2   # 1/4 reach
+4085 3 3   # 1/3 flier, symmetric spell tax
+4086 4 5 r:ramp   # 7-mana 5/5 flying first strike
+4087 7 9 r:discard   # 5/4 flier; discard/cycle shrinks their board
+4088 4 4   # fixing rock + dragon manland
+4089 4 4   # colorless land that becomes 3/4 flier
+4090 1 5   # animates noncreature artifacts
+4091 1 1 x   # outside-the-game
+4092 4 6 r:tribe-dwarf   # dwarf lord + Treasure engine
+4093 4 5 -p:artifacts -p:enchantments r:creatures   # team +2/+2 alpha
+4094 2 2   # 3-mana 2/2 rampage
+4095 2 2 -removal   # land tempo
+4096 3 3   # 5-mana 3/4 tapper
+4097 3 5 r:tribe-sliver   # sliver lord
+4098 3 3 -e:graveyard   # symmetric permanent wipe
+4099 6 6   # 3/4 ward + 3/3 flier copy

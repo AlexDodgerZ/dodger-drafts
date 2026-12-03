@@ -1,0 +1,100 @@
+5400 3 4 -p:graveyard r:etb # flicker or small reanimate; better with ETB creatures
+5401 5 5 # 4-mana 3/3 flier
+5402 3 4 r:multicolor # +2/+2 aura; flying needs blue
+5403 3 5 r:equipment # 1/1 double strike; great with pumps/equipment
+5404 2 2 ?:colorless # needs {C} sources; ps would be 4
+5405 5 6 r:creatures # two 2/2s for 3, or team counters when wide
+5406 5 6 r:tribe-faerie # 2/2 flier that grows; drain on death
+5407 5 5 -p:counters # 2/2 haste that returns once
+5408 5 5 # 3/4 menace, occasional pings
+5409 4 5 r:tokens # 3/4 for 4 or cheap via web-slinging; draws when two enter
+5410 7 7 # 3/5 flier for 4 with random free spells
+5411 4 4 # 5-mana 3/4 flier
+5412 4 5 # 6-mana 4/4 flier, grows with counters
+5413 2 2 # 1/1 flier for 2
+5414 6 6 ?:face-down # 4/4 trample that becomes 8/8 when unmasked; disguise payoff light
+5415 3 3 -p:enchantments ?:attack-triggers # 2/2 token for 2; copies attack triggers; ps would be 5
+5416 6 6 # 3/4 vigilance haste that doubles combat damage
+5417 8 8 -p:graveyard # 6/6 flier for 5 with sac outlet
+5418 4 5 -p:graveyard r:ramp # 7-mana removal on a body
+5419 4 5 r:spells # 2/1 flash, grows with instant-speed spells
+5420 1 1 x # one-color hoser
+5421 2 2 # slow creature cheat
+5422 5 5 # evasive 2/3 with mill-and-cast value
+5423 2 4 -removal -p:enchantments r:creatures # pings with small attackers
+5424 7 8 r:ramp # 6/6 attacker that casts free spells
+5425 1 5 r:tribe-zombie # 0/0 without Zombies in hand
+5426 5 5 # 1-mana fixer dork
+5427 6 6 # 2-mana 3/1 dork that kills a flier
+5428 2 4 r:graveyard # 4/4 for 2 if creature cards in yard
+5429 3 6 r:enchantments # free Aura from top eight; grows per Aura
+5430 1 1 -p:counters # 1/1 for 1
+5431 5 5 # wrath
+5432 4 4 ?:surveil # 2/1 flier; copies itself on surveil; ps would be 6
+5433 6 6 # 6-mana walker: draw two, untap
+5434 1 1 # near useless
+5435 3 3 # 4/2 reach for 3
+5436 2 2 -tutor +fixing # conditional Plains search
+5437 3 5 # 5/5 deathtouch, cheaper with creature cards in yard
+5438 4 4 -p:counters # 1-mana save that returns the creature
+5439 3 3 # team regeneration trick
+5440 3 4 r:etb # 2/2 that rebuys an ETB permanent
+5441 4 5 r:ramp # 7-mana 6/8
+5442 4 5 -removal # 2/2 haste; sac for face damage
+5443 4 5 -ramp # 6-mana 3-color reanimate any permanent, protected
+5444 3 5 -p:graveyard r:sacrifice # shadow attacker that recurs on deaths
+5445 4 4 # 2/1 flier for 2
+5446 5 6 r:big-creatures # 2-mana fight, ferocious pump
+5447 1 1 # useless
+5448 2 2 # 1/3 for 2
+5449 3 3 # 3/3 for 4, symmetric protection
+5450 2 2 # 1/1 flier scry
+5451 3 4 -tutor -p:graveyard r:tribe-treefolk # 3/5 that ramps with Treefolk in yard
+5452 2 4 -p:graveyard r:artifacts # 2/3 that rebuys an artifact creature
+5453 2 2 # 1/1 flier
+5454 4 4 # three 1/1s plus a trick
+5455 3 3 # temporary 4/1 haste, cycling
+5456 6 6 # Pacifism that later exiles
+5457 3 6 # 1/5 bird engine with spells
+5458 4 4 # 5/4 for 5
+5459 2 2 # 2/2 for 3, swampwalk
+5460 2 2 # colored mana only from colors of your permanents
+5461 3 3 # 2/2 flier for 3, cycling drawback
+5462 5 5 # punishes every spell
+5463 2 5 # 2/3; turns an artifact into a draw engine
+5464 3 3 # 1/2 for 2; treasures depend on opponent
+5465 4 5 # food + 1/1 + equipment for 3
+5466 7 8 r:devotion-R # 4/4 first strike, pings per red permanent
+5467 1 2 r:multicolor # treasure per multicolored spell; hideaway uncastable
+5468 3 3 # one stun; tapper payoff
+5469 3 3 # 1/1 flier with deathtouch
+5470 1 1 # useless
+5471 4 5 r:ramp # 7-mana 3-color: two free spells
+5472 4 4 -p:sacrifice # team haste; sac land for golems
+5473 6 6 # repeatable combat removal on a 6-drop
+5474 2 2 # 1/3 haste granter
+5475 2 2 # 6-mana mana doubler, no board impact
+5476 5 5 # 2/4 that grants an extra combat
+5477 1 1 # 9-mana gain 20
+5478 3 5 r:enchantments # finds an Aura, tokens per Aura attach
+5479 3 3 # gain 4, draw
+5480 1 1 ?:mutate # 1/1; -2/-2 only on mutate; ps would be 4
+5481 5 5 # 3-mana any-color dork, late Dragon
+5482 5 5 # 5-mana exile creature or enchantment
+5483 4 4 # 4/3 for 3; gives opponent the monarch
+5484 7 7 # instant exile, scales with mana
+5485 3 3 # small two-way trick
+5486 3 3 # random free spell
+5487 3 3 # 6-mana flying aura
+5488 4 4 # 3/3 flying first strike; opponent can shrink it
+5489 3 3 # echo 3/2 flier
+5490 6 7 r:big-creatures # firebreathing flier; formidable Dragons
+5491 3 3 # 2-mana single bounce
+5492 2 3 r:multicolor # 1/1 first strike; reduces black and green spells
+5493 2 6 # snow lockdown aura
+5494 8 8 # 4/4 trample that grows and draws each turn
+5495 4 4 # first strike/trample/haste equipment
+5496 2 2 # cycle artifact
+5497 4 4 # 2/2 that becomes a 1/1 flier
+5498 3 3 -p:graveyard # 3/3 reach, scavenge
+5499 2 3 r:tribe-dwarf # 2/2 that stacks Dwarves

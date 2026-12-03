@@ -1,0 +1,100 @@
+5700 5 5 -tutor   # 5/4 menace with swampcycling; land search not tutor
+5701 4 5 r:ramp   # 7-mana 5/5 flier with tempo ETB
+5702 3 3
+5703 4 4   # 2/3 flier, blocks only fliers
+5704 2 5 r:big-creatures   # needs power 5+ to do anything
+5705 4 6 r:big-creatures !low   # copies your best creature onto the team
+5706 3 3   # 3-mana any-color rock
+5707 5 5   # 3/3 deathtouch with disguise
+5708 5 6 r:counters   # 2/2 flier for 2 effectively; proliferate sink
+5709 1 4   # copies an enchantment (seeded P:enchantments)
+5710 7 7 +removal   # Control Magic
+5711 4 5 -tutor r:ramp   # landcycler fatty
+5712 4 4
+5713 2 5 r:ramp   # 9 mana
+5714 1 1   # 1/1 fog
+5715 4 4
+5716 3 6 r:legendary   # legend payoff; MDFC rock back face
+5717 4 5 r:tokens   # wants cheap fodder (seeded P:sacrifice)
+5718 2 7 -e:graveyard r:discard   # cycling/discard payoff
+5719 5 5   # flash +2/+2 and two 1/1 fliers
+5720 3 3 !low   # 5/5 for 2 but opponent dumps permanents
+5721 4 5 r:ramp   # 7-mana 6/4 flier
+5722 4 4 -p:artifacts   # affinity for Islands, not artifacts; scored in a blue deck
+5723 1 1 ?:kicker   # kicker payoff; ps would be 3
+5724 2 2
+5725 2 4 r:graveyard   # 7-mana draw X
+5726 5 5
+5727 1 1 x -p:sacrifice   # goad-only saga
+5728 6 6 r:tribe-assassin   # 4/4 deathtouch for 4; assassin lord light
+5729 6 6   # shadow with firebreathing
+5730 2 3 r:ramp
+5731 3 3 !low   # gives opponent a goaded Baneslayer it can't fight through
+5732 4 4   # punisher; opponent picks
+5733 6 7 -p:artifacts r:landfall   # each land = a 2-damage Rock
+5734 3 3 -p:graveyard   # disturb is self-recursion
+5735 4 4
+5736 1 4 -p:artifacts r:tribe-any   # chosen type + spells (seeded P:spells)
+5737 3 5   # exile two creature cards (seeded P:graveyard)
+5738 3 6 r:sacrifice   # edict per creature of yours that died this turn
+5739 1 1 x   # Conspiracy
+5740 4 4
+5741 2 4 -p:graveyard r:artifacts r:legendary   # recurs itself on historic spells
+5742 4 4   # counterspell with mana refund
+5743 4 4
+5744 4 4   # 4/4 + 1/1; targeting payoff minor
+5745 5 5
+5746 3 3
+5747 2 2
+5748 6 6   # X sweeper
+5749 5 5
+5750 3 6 r:sacrifice   # threaten, strive
+5751 5 6 r:creatures   # overrun mana sink
+5752 3 5 -p:enchantments   # needs deaths (seeded P:sacrifice)
+5753 4 5 r:artifacts   # crew 3 flier; historic dig
+5754 2 2   # 7-mana 4/4
+5755 4 5 r:counters   # lifelink to modified creatures
+5756 3 4 r:tribe-wizard   # counterspell with Wizard refund
+5757 3 3
+5758 4 5 r:ramp   # 7-mana finisher, makes blockers Cowards
+5759 2 2
+5760 3 3 -p:graveyard   # utility land, random creature back
+5761 1 1
+5762 2 2
+5763 3 6 r:creatures   # team becomes X/X
+5764 3 4 r:big-creatures   # makes a creature unblockable
+5765 1 2 r:big-creatures
+5766 5 5 -removal   # 4/5 for 4; symmetric land sac
+5767 2 7   # 5/6 flier for 3 with graveyard (seeded P:graveyard)
+5768 7 7   # exile + copy
+5769 2 2
+5770 2 2
+5771 4 4
+5772 1 1
+5773 5 6   # kicked -5/-5 with sac fodder (seeded P:sacrifice)
+5774 6 6
+5775 1 1
+5776 6 6   # 4/4 trample for 3
+5777 1 1
+5778 3 5 r:sacrifice   # threaten any permanent; fused Release at 9
+5779 1 1 -ramp -removal -sweeper   # random symmetric effect
+5780 7 8   # card-advantage walker; constructs want artifacts (seeded P:artifacts)
+5781 7 7   # token maker every turn + drain
+5782 1 1
+5783 3 3 -removal   # cantrip fixer aura
+5784 2 2
+5785 2 2
+5786 4 5 r:multicolor r:legendary   # needs G to make cats
+5787 1 1
+5788 4 5 r:big-creatures   # double strike + extra combat, equip 3
+5789 4 4
+5790 4 4   # level-up looter
+5791 1 1
+5792 5 5   # 4 extra flying damage per attack
+5793 4 6 -p:artifacts   # spells charge it (seeded P:spells)
+5794 5 5
+5795 3 3
+5796 3 3
+5797 2 2
+5798 3 3 -recursion   # rock + graveyard hate
+5799 4 7 r:tokens   # 1-mana kill with sac fodder (seeded P:sacrifice)

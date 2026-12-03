@@ -1,0 +1,100 @@
+1800 4 6 r:discard   # 2/4 haste; pings per discard
+1801 9 9   # 5/4 flier that edicts every turn
+1802 2 4 r:sacrifice   # recurring fodder
+1803 4 6 -e:counters r:multicolor   # converge: 4/4 in two colors, 6/6 in three
+1804 2 3 -p:graveyard r:ramp   # 7-mana 6/6 opponent can counter
+1805 2 2   # narrow redirect
+1806 3 5 r:ramp   # 8-mana team hexproof
+1807 3 6 -p:counters -e:counters   # needs creature cards in yard
+1808 4 4   # cheap trick with late-game kicker
+1809 8 8   # 5/3 flier, punishes attacks, indestructible on demand
+1810 1 1   # library exile does nothing
+1811 4 5 -p:sacrifice r:artifacts   # two Treasures or two tokens; more Treasures more tokens
+1812 4 6 -p:graveyard r:tribe-dragon   # 7-mana 4/4 flier; reanimates a Dragon
+1813 4 5 -p:graveyard   # 6-mana 5/5 that comes back with fodder
+1814 3 3 -p:graveyard   # 2/2 pro-black; threshold only vs black
+1815 3 5 r:tribe-goblin   # two Goblins plus drain on Goblin deaths
+1816 3 6   # zombies from creature cards in yard
+1817 2 4 -removal r:tribe-vampire   # cantrip face burn per Vampire
+1818 4 4   # slow repeatable draw
+1819 6 6   # kills big creatures
+1820 7 7 -card-advantage   # flash O-Ring with cycling
+1821 2 2   # protection aura
+1822 1 1   # dies to any creature spell
+1823 3 3 -removal   # 2/1 flier; Kavu clause irrelevant
+1824 5 5   # flash 3/3 flier
+1825 3 4 r:spells   # double strike after a targeted spell
+1826 3 3 -tutor   # 3/1 for 3; singleton
+1827 4 4   # 4/5 trample for 5
+1828 3 3 -burn   # 4/3 for 4; Chandra clause irrelevant
+1829 2 5   # sac outlet draw engine
+1830 4 4 -tutor   # 2/2 that fetches a basic
+1831 2 2   # 0/3 pump
+1832 5 6 r:big-creatures   # 2-drop + three counters adventure
+1833 1 1   # needs copies of itself
+1834 7 7   # 4/4 pro-black with huge pump
+1835 3 6 -p:artifacts r:legendary   # copies attacking legends
+1836 2 2   # snow-gated ability
+1837 5 6 r:tribe-ally   # 3/5 vigilance; cast Allies from top
+1838 3 4   # grows with sacrifices
+1839 4 5 r:spells   # tutors cheap removal/trick
+1840 1 1   # needs duplicate names
+1841 5 5 -tutor +fixing   # big body or islandcycling
+1842 4 4   # repeatable fight vs attackers
+1843 4 4   # 6-mana 5/5 trample or morph
+1844 5 5   # 4/4 draw two
+1845 3 3   # treasure that can be a 3/3
+1846 4 4   # 2/1 flier gain 2
+1847 3 5   # copies spells repeatedly
+1848 4 4   # 2/1 bushido, grants bushido
+1849 1 1   # land type aura
+1850 4 5 r:counters   # 4/4 for 4 with proliferate
+1851 3 5 r:devotion-B   # anthem for black creatures
+1852 3 4   # -X/-0 aura, scales with permanents in yard
+1853 4 4 -card-advantage   # 4/3 rummager
+1854 3 3   # cantrip flying
+1855 2 2   # voting: one vote each in 1v1; 5-mana 2/1 flier
+1856 4 4   # flash 2/2 that copies milled creatures
+1857 5 6 r:etb   # flash 2/3 flier vigilance + blink spell
+1858 5 7 -e:tokens e:equipment r:tribe-mouse   # 3/3 lord + Equipment token
+1859 3 3   # cheap defensive trick
+1860 2 2   # 1/1 utility needing other colors
+1861 3 5 r:tribe-human   # Humans grant double strike
+1862 3 3   # two small bodies
+1863 3 3   # 3/4 for 4, forestwalk rarely matters
+1864 6 6 -p:artifacts -p:enchantments   # 5/5 for 4, hard to block; hits opponent's permanents
+1865 2 5   # affinity team pump
+1866 5 5 +fixing   # 2/1 deathtouch + mana
+1867 4 5 r:ramp   # 7-mana double bounce draw two
+1868 2 2   # must-attack 1/1 bushido
+1869 5 5   # scalable skulk card engine
+1870 2 2 ?:mill   # 1/1 flier; 5/5 if opponent milled. ps 4 with mill-opponent tag
+1871 3 4 r:etb   # 2/1 flier, rebuys ETB creatures
+1872 4 6 -p:graveyard r:spells   # double striker recasts spells from yard
+1873 5 5   # 3-drop with edict or mini-sweep
+1874 4 4   # 3/3 haste; warp
+1875 9 9   # 5/4 flier hexproof, card advantage
+1876 3 3   # cantrip mana aura
+1877 6 6 -p:graveyard -recursion   # 3/3 flying haste for 4; commander clause dead
+1878 3 5   # 3/3 haste grows with noncreature spells
+1879 2 5 r:equipment r:tribe-dwarf   # draws on Equipment/Dwarves
+1880 4 4 +fixing   # ramp aura + counter
+1881 3 3   # ordeal aura
+1882 4 4   # cheap equip
+1883 4 4   # 0/6 wall + 3/3 haste land
+1884 1 1 -removal   # symmetric, pointless
+1885 7 7   # one-sided X sweeper
+1886 4 4 -tutor   # ramp + Clue
+1887 2 2   # mana aura
+1888 6 8 r:ramp   # 8-mana 8/8 flier, protection from opponent
+1889 4 4   # 2/2 bounce ETB
+1890 3 6 r:devotion-U r:etb   # needs devotion; blinks ETB creatures
+1891 3 3   # symmetric off-turn draw
+1892 5 5 -card-advantage   # 4/4 trample vehicle crew 2
+1893 3 3   # 2/2 flier; hellbent unreliable
+1894 6 7 r:big-creatures   # repeatable exile via training
+1895 1 1   # weak block enchantment
+1896 3 4   # 2/5 vigilance; returns artifacts/enchantments
+1897 2 2 -p:spells   # counter noncreature; no commander
+1898 2 2   # enchantment removal only
+1899 3 4 r:multicolor   # 2/2 flier; red activation

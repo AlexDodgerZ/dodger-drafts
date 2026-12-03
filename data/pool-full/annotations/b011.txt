@@ -1,0 +1,25 @@
+1100 1 5 r:tribe-minotaur   # 2/3 for 5; Minotaur lord
+1101 4 4   # cheap flying Equipment
+1102 6 7 r:creatures   # 2/2; card per creature that connects
+1103 3 3   # discard two + regenerate Aura
+1104 3 3   # 1/2 for 1 with firebreathing
+1105 3 3   # soft X counter
+1106 5 5   # instant tuck a creature
+1107 3 4 -p:sacrifice r:artifacts   # slow card advantage; flips to a land
+1108 2 3 -p:spells r:big-creatures   # soft counter; hard with ferocious
+1109 6 6   # 2/2 flier, drain 1 each upkeep
+1110 3 5 r:counters   # 1/1 + Mutagen; extra counter each time
+1111 2 3 -p:counters r:multicolor   # 2/2 artifact for 3 in two colors
+1112 2 2   # skulk loot Equipment
+1113 6 6 -p:sacrifice   # 8/8 trample haste; goats tax it into cards
+1114 4 7 r:spells   # 3/6; draws on each instant/sorcery
+1115 4 4   # tapped any-color land with cycling
+1116 3 5 r:etb   # 1/4 vigilance; copies ETB/activated abilities
+1117 4 5 r:tribe-any   # 2/5 drain by shared creature type
+1118 7 7   # 6/6 flash, team trample
+1119 3 3 -p:graveyard   # 1-mana raise dead
+1120 1 1 -removal   # symmetric bounce tax
+1121 3 3   # 3/4 for 3 with echo
+1122 2 2   # 1/1 prevent-1
+1123 2 2   # combat deterrent Aura
+1124 3 4 r:tokens   # 1-drop dork needing another untapped creature or artifact

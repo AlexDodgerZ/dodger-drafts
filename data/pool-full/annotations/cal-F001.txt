@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # charge counters not +1/+1; stations fast with big bodies, then 4/5 flier + impulse draw
+1 4 7 r:ramp   # 7-mana mass reanimation; keep P:graveyard; great with full yard + ramp
+2 4 5   # 5/4 for 5; keep P:artifacts,sacrifice: fodder turns attacks into draws
+3 4 5   # 3/2 with tap/untap each land drop; keep P:landfall for extra triggers
+4 5 6 r:ramp   # 6-mana engine; card flow paying life
+5 3 6 r:creatures   # needs many creatures with matching stat totals
+6 7 7 +removal   # swap your worst creature for their best
+7 2 4 -e:graveyard r:tribe-goblin|shaman   # kinship discard needs Goblins/Shamans
+8 2 2   # symmetric-ish tempo enchantment, weak
+9 6 7 -ramp +removal r:ramp   # 7-mana Mind Control on any permanent, split second
+10 5 5   # 3/2 raid card advantage
+11 5 5 +removal   # 6-mana instant two-for-one tempo
+12 3 6 r:sacrifice   # threaten + rummage; strong with sac outlets
+13 5 6   # 4 to face + ping; flips to damage doubler; keep P:spells
+14 5 5 +removal   # instant copy swap: neutralize a bomb or copy it

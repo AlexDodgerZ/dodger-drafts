@@ -1,0 +1,100 @@
+3500 6 7 r:ramp   # 7-mana 7/7 trample lifelink-ish
+3501 5 6   # 3/2 surveil engine; threshold shrink (P:graveyard kept)
+3502 3 3   # 2/1 mill 2
+3503 3 3   # +4/+4 trick
+3504 5 5   # X damage to two targets; surge discount
+3505 2 2   # odd redirection aura
+3506 7 7   # 3/4; attacks for 3 damage or impulse two
+3507 8 8   # big-token planeswalker with Naturalize
+3508 3 3   # 2/2; +1/+1 team pump on attack 1v1
+3509 4 4   # 1/1 flier grows on opponent's spells
+3510 2 2   # 1/1 haste
+3511 3 3   # 6/3 haste for 6
+3512 3 6 -p:graveyard   # 3/2; -X/-X by artifact count (P:artifacts kept)
+3513 3 3   # 2/2 with pump sink
+3514 6 6 -p:graveyard   # tokens/pump walker, self-escape
+3515 6 6   # free spells each turn
+3516 2 2   # 7/6 that eats lands
+3517 3 5 r:enchantments !low   # Bard attack pumps by Saga lore counters
+3518 7 8 r:ramp   # 7/7, monstrosity makes Hydras
+3519 3 3 -p:sacrifice   # tapped B land; station sac-draw late
+3520 1 4 r:tribe-merfolk   # 1/2 that draws Merfolk
+3521 1 1 -p:graveyard   # land regrowth
+3522 5 5 -e:graveyard   # draw two / discard two / Disenchant
+3523 3 3   # vanilla 3/3
+3524 3 3   # reusable bounce aura
+3525 1 1 ?:defenders   # toughness-as-damage; ps 4 with defenders/high-toughness creatures
+3526 3 3 -p:graveyard   # 5/5 for 6, costly self-recursion
+3527 5 5   # two Rats then 2/1 first strike
+3528 3 5 -p:graveyard r:tribe-sliver   # WUBRG 6/6; Sliver encore
+3529 3 3   # 3/3 flier for 6
+3530 2 2   # tempo tap
+3531 2 2   # 2/2 with useless ability
+3532 5 5   # 3 damage sorcery
+3533 4 5 r:counters   # 1/3 reach ramp; scales with power
+3534 7 7   # cheap instant kill
+3535 8 8   # flying haste reanimator; P:graveyard kept as light preference
+3536 2 6 r:legendary   # draws by highest historic MV
+3537 4 5 r:tokens   # 2/3 flier, celebration lifelink
+3538 2 2 -p:counters   # 7-mana 4/3
+3539 4 4   # flexible 6-drop
+3540 6 6   # 2/2 flier with ETB bounce
+3541 3 4 r:big-creatures   # double strike trick
+3542 2 3 r:artifacts   # artifact tutor + random discard
+3543 6 7   # 3/3 flier + sweeper from GY creatures (P:graveyard kept)
+3544 3 3   # 3/3 scry 2
+3545 5 5 -p:artifacts   # 2/2 flier that becomes 3/3 flier; sac pump minor
+3546 4 4   # draw two or channel cantrip
+3547 1 4 r:etb   # doubles ETB triggers
+3548 5 5   # hand-size flier that draws
+3549 5 5   # 3 damage sorcery
+3550 7 7   # instant: draw by greatest power or -3/-3 sweep
+3551 2 2   # tapped rock; P:graveyard kept
+3552 3 3 -tutor   # 1/1 flier, conditional Plains ramp
+3553 1 1 x   # one-color protection hoser
+3554 3 6 r:card-draw   # counters on three creatures per second draw
+3555 1 3   # Golems from artifact casts; P:artifacts kept
+3556 3 3   # cantrip protection aura
+3557 6 6   # 1-mana kill, costs cards
+3558 7 7   # Explosion X damage + draw X; P:spells kept
+3559 7 7 r:tribe-human   # 5/5 vigilance trample haste + adventure
+3560 3 3   # grows with G/U spells
+3561 2 5 r:tribe-phyrexian   # 2/4; Phyrexian menace/lifelink
+3562 3 4 -tutor r:tribe-desert   # 2/2; Desert fetch and land-to-GY tokens
+3563 8 8   # 3-mana -5/-5, castable for life
+3564 4 4   # 1/2 deathtouch
+3565 1 1   # opponent mill
+3566 5 5   # 4/3; two temporary lands each turn
+3567 2 2   # small lifelink trick
+3568 4 4   # 2/2 + tap and stun
+3569 5 6 r:sacrifice   # mass threaten finisher
+3570 2 4 -p:graveyard r:enchantments   # 1/4 flier regrows an enchantment
+3571 1 1   # symmetrical token shrink
+3572 2 3 -p:graveyard r:multicolor   # 2/2 ritual, returns on gold spells
+3573 3 3   # 2/2 dash
+3574 1 1   # symmetrical discard
+3575 9 9 -p:artifacts -p:lifegain   # 6/6 flying vigilance lifelink ward
+3576 2 2 ?:poison   # 1/1 flier toxic; ps 4 with poison
+3577 3 3   # 4/4 land creature if target dies this turn
+3578 5 5   # 3/2 that leaves a 2/1 haste
+3579 4 6 r:multicolor   # 4-color 5/5 with per-color triggers
+3580 5 5   # draw four
+3581 2 2   # temporary hand strip
+3582 9 9 -p:sacrifice   # one-sided -2/-2 sweep on 6/5
+3583 6 6   # 2/2 flier, sac to exile attacker
+3584 5 5   # clone for 6
+3585 2 2 -removal   # colorless land with 1 ping
+3586 5 5   # 5/5 gain 2, warp
+3587 6 6   # 1/3 making a 2/1 trample haste each turn
+3588 2 3 r:multicolor   # tapped rock, gold-only fixing
+3589 3 3   # 2/5 enlist
+3590 3 5 r:card-draw   # 2/3 grows on second draw
+3591 4 4   # two tokens for 3
+3592 1 1   # name-exile, no limited use
+3593 5 5   # -2/-2 sweeper, kicker counter
+3594 3 5   # 1/2 sac-draw outlet; P:sacrifice kept
+3595 5 5 -p:graveyard   # pump + keywords, flashback
+3596 3 4 r:creatures   # 3/5 battalion
+3597 5 5   # 2/3 self-mill, late transform; P:graveyard kept
+3598 4 5   # 3/3 outlast, reach for counters; P:counters kept
+3599 3 4   # 1/3; energy draw-three with landfall (P:landfall kept)

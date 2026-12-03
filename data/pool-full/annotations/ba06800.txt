@@ -1,0 +1,100 @@
+6800 3 5 r:spells
+6801 1 1
+6802 6 6 -removal -burn
+6803 1 1
+6804 4 4
+6805 5 5 -p:counters
+6806 4 5 r:equipment
+6807 4 4 -recursion
+6808 4 6 r:ramp
+6809 4 4 -p:graveyard
+6810 3 4 r:ramp
+6811 5 5
+6812 4 5 r:graveyard
+6813 3 3 -counterspell -e:graveyard
+6814 4 4
+6815 3 3 -removal
+6816 6 6
+6817 2 2
+6818 5 5 -tutor +fixing
+6819 2 2 -card-advantage -recursion
+6820 2 2 -card-advantage -recursion -p:graveyard
+6821 4 4
+6822 6 6 -p:sacrifice
+6823 1 1
+6824 2 4 r:tribe-any
+6825 2 4 r:equipment
+6826 3 3
+6827 2 2
+6828 5 6 r:sacrifice
+6829 1 3 r:etb -p:sacrifice -counterspell
+6830 2 2
+6831 2 6 r:spells
+6832 3 3
+6833 9 9
+6834 5 6 r:ramp
+6835 2 3
+6836 3 3
+6837 3 3
+6838 2 4 r:artifacts -p:graveyard
+6839 4 4
+6840 2 2
+6841 3 3 -burn
+6842 5 5
+6843 3 4 r:artifacts -p:graveyard
+6844 1 1
+6845 1 1 -card-advantage -e:graveyard
+6846 4 4
+6847 4 4
+6848 2 2 ?:poison # ps would be ~4 with poison support
+6849 6 6
+6850 1 1
+6851 2 4 r:artifacts
+6852 1 4 r:artifacts -card-advantage -recursion
+6853 2 2 -ramp -recursion -p:graveyard
+6854 1 1 x # Conspiracy
+6855 2 2 -card-advantage -ramp
+6856 3 3 -p:sacrifice
+6857 4 5 r:spells
+6858 6 7 r:sacrifice
+6859 3 4 r:ramp
+6860 5 5
+6861 3 3 -sweeper -removal !low
+6862 1 1
+6863 9 9
+6864 1 1 x # Spirit hoser
+6865 5 5
+6866 5 6 r:sacrifice
+6867 4 4
+6868 1 1
+6869 3 5 r:spells
+6870 4 5 r:creatures -p:sacrifice
+6871 2 2
+6872 3 3
+6873 4 5 r:tribe-elf|berserker -p:sacrifice
+6874 6 6 -p:graveyard
+6875 2 2 -burn
+6876 3 3 -sweeper
+6877 4 5 -p:vehicles
+6878 5 5
+6879 2 2
+6880 4 4
+6881 3 5 r:discard
+6882 3 3
+6883 5 5
+6884 2 6 r:tribe-elf
+6885 4 4
+6886 1 1
+6887 3 3 -recursion
+6888 8 8
+6889 2 2
+6890 2 3 r:tribe-sliver
+6891 7 7
+6892 2 2 -p:graveyard
+6893 3 5 r:devotion-B # triggers on white or black spells cast
+6894 4 4
+6895 5 6 r:burn
+6896 3 4 r:ramp !low
+6897 1 1 -recursion -p:graveyard
+6898 3 3
+6899 1 1

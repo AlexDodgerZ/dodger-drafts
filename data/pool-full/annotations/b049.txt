@@ -1,0 +1,100 @@
+4900 3 3   # 4-mana sorcery 2 damage
+4901 2 2 ?:oil   # 3-mana 2/3; oil-counter lord; ps 4 with oil
+4902 5 5   # 5-mana six +1/+1 counters over three creatures
+4903 3 3 -ramp ?:explore   # 2-mana 2/3; explore payoff; ps 5 with explore
+4904 4 4   # 3-mana 2/3 vigilance that finds a creature
+4905 3 4 -p:enchantments r:creatures   # 1-mana plan: scry per creature, then draw and team counter
+4906 3 3   # 3-mana 1/3 reach, evolve
+4907 6 6   # 3 mana 4 damage to a creature; late ping door
+4908 5 5 -tutor   # 6-mana 5/6 ward, basic landcycling
+4909 2 2 -tutor   # draws Plains each upkeep
+4910 5 5   # 3-mana 2/4 that makes a 2/2 when attacking
+4911 6 6   # 6-mana 5/7 flying haste Vehicle, crew 3, card advantage
+4912 2 4   # 2-mana 1/1; artifacts grow your team
+4913 3 3   # 3-mana 2/2 kills an artifact
+4914 1 5 -p:graveyard r:tribe-spirit   # P/T = Spirits you control
+4915 4 4   # 1-mana indestructible trick
+4916 8 8   # 5-mana 4/5 flying lifelink, recursion
+4917 2 2   # 1-mana 1/1 renown menace
+4918 3 4 r:tokens   # cheap equip on tokens
+4919 4 4   # 6-mana counts all creatures
+4920 4 7 r:devotion-R   # 2 per creature entering; 6/5 indestructible with devotion
+4921 1 1   # land destruction needing Goblins
+4922 2 2   # 5-mana 3/4
+4923 3 3   # 1-mana growing aura
+4924 5 5   # 2-mana 1/3 reach any-color mana creature
+4925 3 3   # 6-mana alpha-strike enabler
+4926 3 5   # 2-mana 2/2 magecraft team pump
+4927 3 3   # 6-mana draw about three
+4928 5 5   # 3-mana 2/2 double strike, team pump sink
+4929 2 3   # 6-mana death counters
+4930 7 7   # 5-mana 5/5 drain, dodges sorcery removal
+4931 6 6   # X Soldiers, then team-size equipment
+4932 3 6 -p:sacrifice r:tribe-human   # 5-mana 4/4; 9/9 flier needs Humans every upkeep
+4933 4 5   # MDFC: land or regrowth prowess body
+4934 6 6   # 4-mana instant creature tuck
+4935 3 5 -e:graveyard   # 6-mana 4/4 devour 2 with discard
+4936 4 4   # 2-mana 2/2 flier with another blue creature
+4937 3 3   # 2-mana 2/2, unblockable sink
+4938 9 9   # Questing Beast
+4939 3 4 r:sacrifice   # 1-mana 1/1 with -1/-1 on death
+4940 3 3   # 5-mana 5/3 regenerator
+4941 5 5   # 6-mana sweeper, miracle 1
+4942 2 2 -e:graveyard   # 1-mana discard
+4943 6 6   # 6-mana 3-color 3/7 reach vigilance recursion
+4944 4 4 -p:graveyard   # 6-mana 4/4 flier, self-recursion
+4945 7 7   # 5-mana 4/3 flier, pings on attack
+4946 4 4   # 2-mana 2/2 flier, taxes blue spells
+4947 3 3 -removal   # 3-mana 4 to face, rebuys
+4948 8 8 -p:counters   # WW instant exile nontoken creature
+4949 2 2   # X auras; minor punishment
+4950 1 1 x   # one-color (blue) damage hoser
+4951 2 2   # 4-mana 5/4 flier the opponent can take for 2 life
+4952 1 4 r:tribe-hero|villain   # regrow a Hero and/or Villain
+4953 1 1   # 6-mana 4/1 can't block
+4954 2 2 -burn   # prevent damage from one source
+4955 2 2 -e:graveyard   # X discard
+4956 3 4 r:counters   # 3-mana 3/4 defender; lets modified creatures attack
+4957 4 4 -counterspell   # 3-mana 3/3 vigilance; free-spell clause rarely matters
+4958 4 5 r:tribe-goblin   # 6-mana 5/5 team +2/+0; Goblin offering
+4959 5 5   # 6-mana 4/4 flier, draws on death
+4960 3 3   # instant team pump / enemy shrink
+4961 1 1   # 1-mana 1/1 vanilla
+4962 3 3   # 4-mana 1/4, X-cost lockdown
+4963 5 5   # 3-mana 3/4 exiling a noncreature permanent; needs {C}
+4964 3 4 r:creatures   # riot for all creatures
+4965 3 3   # cheap flying equipment
+4966 2 2   # repeatable fog on one attacker
+4967 6 7 r:etb   # 5-mana 4/5 flier, mass blink
+4968 6 7 -p:counters   # 3-mana hydra doubling on landfall
+4969 3 7   # sac outlet ping
+4970 3 3 ?:heroic   # 2-mana 1/1 double strike; connives when targeted; ps 5 with targeting spells
+4971 5 5   # 6 mana for 1/1 lifelink plus two 3/3s
+4972 5 6 r:tribe-any   # 6-mana 6/6 loots per creature sharing its type
+4973 2 2 -tutor   # finds two Forests
+4974 4 4 -e:graveyard   # 6-mana kills one creature type
+4975 4 5   # 5-mana 2/3 reanimator
+4976 3 4 r:creatures   # instant attacker pump
+4977 5 5   # WWW becomes 3/4 flier on their first creature
+4978 8 8 -p:graveyard   # 3-mana 3/3 flying deathtouch lifelink; renew self-sufficient
+4979 2 4 r:tribe-merfolk   # 4-mana 2/2 Merfolk tutor
+4980 1 1   # symmetric discard or damage
+4981 3 3   # 2-mana artifact, two Servos over time
+4982 4 5 -p:vehicles r:tribe-mount   # 3-mana 1/4 flying lifelink; Mount count; saddle is not crew
+4983 2 2   # team shroud
+4984 5 6   # 4-mana 3/4 plus 1/1 Pest; re-prepares from graveyard
+4985 4 4   # living weapon, halves life on damage
+4986 2 2   # symmetric card draw and life loss
+4987 3 3 ?:party   # 6-mana 5/4 haste; party cost reducer; ps 5 with party
+4988 3 3 -e:graveyard   # 2-mana delayed cantrip
+4989 4 4   # 3-mana 4/4, discard a land
+4990 2 2 !low   # exile opponent artifacts; narrow
+4991 4 4   # 5-mana 5/3 with cycling
+4992 4 4   # flexible artifact/enchantment removal or protection
+4993 4 5   # 4-mana 3/3 first strike; threshold bonus
+4994 1 1   # symmetric land destruction
+4995 7 8 r:ramp   # 7-mana 7/7 flying trample with edict
+4996 2 5 -p:enchantments   # four noncreature spells into 7 damage; Treasures
+4997 3 4   # 2-mana 1/3, unblockable with spells
+4998 1 1   # symmetric 4-a-turn damage hot potato
+4999 5 5   # 5-mana 4/3 with team +2/+1

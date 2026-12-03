@@ -1,0 +1,15 @@
+0 5 7 r:creatures -card-advantage # Station spacecraft 4/5 flier flying vigilance; needs creatures to tap
+1 3 7 r:graveyard !low # 7-mana mass reanimation
+2 5 6 r:sacrifice -p:artifacts -e:counters # 5/4 for 5 with optional sac
+3 4 4 -p:landfall # 3/2 for 3 with landfall tap/untap
+4 2 6 r:devotion-B -card-advantage # BBB-heavy, needs black permanents; card advantage engine
+5 1 3 r:creatures -tutor !low # 6 mana do-nothing alone
+6 3 5 r:artifacts -e:spells # exchange; needs artifacts to swap bad for good
+7 3 3 -e:graveyard # 3/2 for 4 kinship minor
+8 3 3 -e:enchantments # tempo enchantment, weak
+9 3 6 r:ramp -ramp -e:enchantments # 7-mana steal anything
+10 5 5 # 3/2 card draw engine
+11 4 4 -e:spells # 6 mana tempo
+12 3 6 r:sacrifice -e:graveyard -card-advantage # threaten; needs sac outlets
+13 6 7 r:spells # 3 mana 4 damage + ping
+14 3 5 r:ramp -e:spells # 6 mana instant clone/swap

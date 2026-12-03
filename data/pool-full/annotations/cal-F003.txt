@@ -1,0 +1,15 @@
+0 5 7 -p:counters r:big-creatures   # charge counters, not +1/+1; stations fast with big bodies, then flying impulse-draw engine
+1 3 7 r:ramp   # 7-mana mass reanimation; seeded P:graveyard kept
+2 4 5   # 5/4 for 5; sac fodder makes it a card engine (seeded P:artifacts,sacrifice)
+3 4 5   # 3/2 for 3; extra land drops give repeat tap/untap (seeded P:landfall)
+4 6 6   # card-advantage engine; sac-ten clause irrelevant
+5 4 5 r:creatures   # 6-mana creature-doubling engine
+6 7 7 r:tokens   # swap a token/weak creature for their best; light preference
+7 3 4 -e:graveyard r:tribe-goblin|shaman   # opponent discards, not self-mill
+8 2 2   # symmetric-ish tempo enchantment, weak
+9 5 6 -ramp r:ramp   # 7-mana steal anything, split second
+10 5 5   # 3/2 raid card advantage
+11 4 5 r:ramp   # 6-mana double removal tempo
+12 3 6 r:sacrifice   # threaten plus rummage
+13 4 5   # 4 face + 1 ping; back side wants noncreature spells (seeded P:spells)
+14 5 5 +removal   # turn their bomb into a token copy, or yours into their bomb

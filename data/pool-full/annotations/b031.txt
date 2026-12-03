@@ -1,0 +1,100 @@
+3100 2 2
+3101 4 4
+3102 1 1
+3103 3 5
+3104 3 3
+3105 6 7   # blink with sac fodder dodges removal and drains
+3106 6 7 -p:graveyard r:ramp   # scions every turn; recursion only for Eldrazi
+3107 2 6 r:ramp
+3108 3 3
+3109 3 3
+3110 3 3
+3111 5 5   # indestructible rock; late reanimation engine
+3112 2 2
+3113 4 5
+3114 3 5 r:tokens
+3115 5 5   # two bodies plus late removal
+3116 3 3
+3117 7 7 -tutor -p:sacrifice   # can't-block, ramp, then 6/6 flying haste
+3118 2 2 -tutor
+3119 2 4
+3120 4 6 r:spells
+3121 3 3
+3122 4 4   # owner will choose second from top: tempo, not removal
+3123 3 3
+3124 1 1
+3125 3 4 r:artifacts
+3126 3 3
+3127 4 4
+3128 6 6
+3129 3 5
+3130 4 5 r:equipment
+3131 4 4
+3132 4 4
+3133 2 2
+3134 1 4   # needs ten snow permanents
+3135 2 2
+3136 1 1 x   # 1v1: gives your creatures to the opponent and they must attack you
+3137 5 5 -card-advantage   # monarch needs a commander; counters sink
+3138 5 6 r:big-creatures   # damage equals revealed power
+3139 3 3
+3140 4 4   # usually a plain edict
+3141 4 4
+3142 3 3
+3143 1 1
+3144 4 5 r:ramp   # 7-mana draw four
+3145 4 4 -p:sacrifice   # self-sacrificing saga
+3146 5 6 r:etb   # airbend rebuys ETBs
+3147 5 5
+3148 5 6 r:tribe-wurm   # late wurm sink
+3149 3 5
+3150 3 5 r:equipment
+3151 4 5
+3152 2 4 r:devotion-W   # chroma counts white pips
+3153 1 1 x   # one-color hoser
+3154 2 2
+3155 7 8 r:ramp
+3156 7 7   # X burn to any target plus a body
+3157 1 1
+3158 2 2
+3159 5 5
+3160 6 6 -tutor   # initiative is strong 1v1
+3161 4 6 r:discard
+3162 2 5
+3163 2 2
+3164 3 3
+3165 2 2
+3166 4 4
+3167 3 3   # Oko clause irrelevant
+3168 3 5 r:tribe-ninja
+3169 7 7 -recursion -p:graveyard   # +2 pings their whole board each turn
+3170 6 6   # 5/4 plus a Demonic Tutor copy
+3171 6 6
+3172 6 6
+3173 4 6 r:ramp
+3174 3 5 r:creatures
+3175 5 5
+3176 1 4 r:spells !low   # needs several spells in one turn to be castable
+3177 3 3
+3178 2 2
+3179 4 4
+3180 1 1
+3181 3 3
+3182 3 3
+3183 3 3
+3184 2 5 r:tribe-goblin
+3185 4 4   # one token in 1v1
+3186 4 4 -tutor -p:graveyard   # 2/3 deathtouch; returns its own Enroot land
+3187 2 3 -p:sacrifice -p:spells r:legendary
+3188 3 3
+3189 4 5 r:creatures   # draws more after wide attacks
+3190 5 5
+3191 2 2
+3192 5 6 -p:sacrifice r:artifacts   # extra Food fuels draw and counters
+3193 2 2
+3194 1 3 -p:artifacts r:graveyard   # needs recursion of creature/artifact cards
+3195 2 2
+3196 1 1
+3197 3 4 -p:sacrifice r:artifacts
+3198 3 3 !low   # opponent picks; often a free bomb for them or a card for you
+3199 3 4 -p:graveyard r:artifacts   # counters from noncreature permanents entering

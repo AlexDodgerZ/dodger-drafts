@@ -1,0 +1,50 @@
+4750 3 7 r:enchantments # anthem scales
+4751 4 4 # repeatable -1/-1 pinger on aura
+4752 4 4 # 3-mana 2/2 intimidate
+4753 4 4 -p:graveyard # value body
+4754 1 1 -p:spells
+4755 5 5 # 7-mana 7/7
+4756 1 1
+4757 2 3 r:artifacts
+4758 4 4 # sweeper 3 damage
+4759 5 7 r:spells
+4760 3 3 # 1-mana flier
+4761 2 5 r:multicolor !low
+4762 3 4 r:creatures
+4763 3 3 # pseudo-removal aura
+4764 1 1
+4765 4 4 -e:artifacts # 6-mana 6/6 trampler
+4766 2 2 !low
+4767 3 5 r:sacrifice
+4768 3 4 r:graveyard
+4769 5 5 # 6-mana 6/4 flier gold WWUU
+4770 4 4 -e:tokens
+4771 4 4
+4772 5 5 !low
+4773 6 6 # suspend removal
+4774 6 6 !low # flicker removal; temp unless pay B
+4775 3 3 # 3-mana 2/2
+4776 6 6 -e:counters # 5-mana 4/4 trample ward grows
+4777 3 3 # 9 mana
+4778 7 7 -tutor -recursion -card-advantage # gold removal plus 3
+4779 3 3
+4780 7 7 # 4-mana 3/3 flier vigilance gold
+4781 1 1 # symmetrical LD sweeper
+4782 4 5 r:landfall -p:counters # 2-drop grows
+4783 5 5 # 4-mana 3/3 trample hybrid
+4784 5 5 # aura pseudo-removal
+4785 3 3
+4786 8 8 # 7-mana dragon bomb
+4787 3 3
+4788 3 3 -e:snow
+4789 3 3
+4790 3 5 r:artifacts -p:graveyard
+4791 4 6 r:equipment !low
+4792 3 3 !low
+4793 2 4 r:spells
+4794 3 3
+4795 2 2
+4796 4 4 # talisman
+4797 2 3 r:ramp -e:enchantments !low
+4798 3 4 r:sacrifice
+4799 8 8 # planeswalker bomb

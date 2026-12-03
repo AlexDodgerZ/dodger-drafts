@@ -1,0 +1,100 @@
+5900 6 6   # X burn on a stick
+5901 3 3
+5902 3 4 r:tribe-giant
+5903 2 5 r:ramp   # 10 mana
+5904 4 4   # tap: draw each turn
+5905 3 3
+5906 3 3 -tutor   # land search, not tutor
+5907 6 7   # copies a creature each combat (seeded P:spells)
+5908 4 6 r:tokens   # needs white fodder (seeded P:sacrifice)
+5909 4 5 -tutor r:big-creatures   # ramp on ETB; crew 4
+5910 3 3
+5911 3 3 -tutor
+5912 3 3 !low   # 7/7 for 2 gives opponent two 3/3 pro-black
+5913 5 6 -e:graveyard r:discard
+5914 4 4 -p:graveyard   # self-recursion
+5915 4 4
+5916 4 4
+5917 4 5   # edict with sac fodder (seeded P:sacrifice,graveyard)
+5918 4 4
+5919 4 4
+5920 9 9
+5921 5 5
+5922 1 1   # triggers almost never in 1v1
+5923 5 5
+5924 5 6 r:tokens   # symmetric sacrifice each upkeep
+5925 2 4   # (seeded P:spells)
+5926 3 3
+5927 2 2
+5928 4 5 -p:graveyard -recursion r:discard
+5929 3 3 -removal   # 3 damage to face only
+5930 2 2
+5931 2 3 r:artifacts
+5932 5 5   # shadow
+5933 3 3
+5934 1 1
+5935 4 4
+5936 3 4   # (seeded P:graveyard)
+5937 1 1
+5938 3 3 r:creatures
+5939 3 3 -tutor
+5940 1 5 r:tribe-zombie
+5941 3 3
+5942 3 3
+5943 6 6
+5944 1 2 r:multicolor
+5945 4 4
+5946 3 3
+5947 7 7
+5948 3 3
+5949 5 5
+5950 2 4 r:card-draw   # defender unless you draw two
+5951 6 6
+5952 5 5   # 3/2 + 1/1 token; mana side
+5953 7 8 r:tokens   # token tripler
+5954 1 1
+5955 4 5 r:artifacts
+5956 4 4
+5957 4 4
+5958 4 4
+5959 6 6
+5960 3 3 -p:graveyard   # escape is self-sufficient
+5961 3 4 r:etb
+5962 4 4 !low
+5963 2 5   # (seeded P:artifacts)
+5964 2 2 -p:enchantments   # symmetric pinger
+5965 3 3
+5966 5 5   # level up into deathtouch
+5967 1 4 -ramp r:ramp   # 12 mana
+5968 4 5 r:tribe-kithkin
+5969 4 4
+5970 5 6 -tutor r:lifegain
+5971 5 5   # temporary 5/5 for 4
+5972 3 6
+5973 7 7
+5974 7 7 -p:graveyard r:spells   # flash flier; flashback for your spells
+5975 1 1   # five-color win-con, never live
+5976 5 5 -p:graveyard   # self-mill
+5977 3 3
+5978 4 4 -p:graveyard   # flashback is self-sufficient
+5979 5 5
+5980 5 5
+5981 3 5   # (seeded P:counters)
+5982 4 4
+5983 1 3 r:equipment
+5984 5 6 r:ramp
+5985 5 6 r:ramp
+5986 5 7   # (seeded P:spells)
+5987 4 5 -tutor   # (seeded P:landfall)
+5988 1 1
+5989 3 3
+5990 2 4 -p:graveyard r:spells   # finds instants/sorceries
+5991 1 5   # constellation (seeded P:enchantments)
+5992 1 1
+5993 3 3
+5994 5 6   # lands become 2/2 first strikers (seeded P:enchantments)
+5995 5 5   # amass adventure + 6-mana menace granter
+5996 7 7   # 4/5 drain engine (seeded P:sacrifice)
+5997 6 6
+5998 2 2
+5999 4 4   # on your own creature: 4/2 flying deathtouch, returns to hand

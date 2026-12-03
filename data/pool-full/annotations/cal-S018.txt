@@ -1,0 +1,15 @@
+0 4 6 r:counters r:creatures -p:counters  # station needs creatures
+1 2 6 r:graveyard  # needs creature gy
+2 4 5 r:sacrifice -p:artifacts
+3 4 4 -p:landfall
+4 3 6 r:ramp -e:artifacts
+5 2 2 -e:enchantments
+6 4 5 r:artifacts -e:spells
+7 3 3 -e:graveyard
+8 2 2 -e:enchantments
+9 4 7 r:sacrifice -e:enchantments  # steal permanent
+10 5 5
+11 5 5
+12 3 5 r:sacrifice -e:graveyard -e:spells
+13 6 7 r:spells
+14 3 5 r:artifacts !low

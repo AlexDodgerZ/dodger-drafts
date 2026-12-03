@@ -1,0 +1,100 @@
+7200 3 3
+7201 2 4 -p:graveyard r:creatures
+7202 2 2
+7203 2 2 -p:graveyard
+7204 2 2
+7205 6 6
+7206 6 6 -p:graveyard
+7207 5 5
+7208 8 8
+7209 1 1
+7210 6 7 r:ramp
+7211 7 7
+7212 4 5 r:creatures
+7213 2 2
+7214 7 7
+7215 3 3 !low
+7216 6 6
+7217 3 3
+7218 5 5
+7219 7 7
+7220 6 6 ?:poison # ps 7 with proliferate/poison
+7221 5 5
+7222 3 4 r:creatures
+7223 2 5 r:artifacts
+7224 5 5
+7225 1 3 r:artifacts
+7226 3 3
+7227 4 4
+7228 3 6 r:tokens
+7229 3 3
+7230 3 3 !low
+7231 6 6
+7232 4 4
+7233 7 7
+7234 2 2
+7235 4 4
+7236 3 3
+7237 3 5 r:tokens
+7238 3 3
+7239 5 5 ?:island-count !low # needs Islands (power limit); ps would be 8
+7240 4 4
+7241 7 7 -tutor
+7242 4 4
+7243 2 2
+7244 4 4
+7245 4 4
+7246 2 3 r:sacrifice
+7247 3 5 r:artifacts
+7248 3 5 r:creatures r:multicolor
+7249 3 4 r:spells
+7250 3 6 -p:counters r:ramp
+7251 6 6
+7252 6 6
+7253 4 4
+7254 1 1
+7255 1 1
+7256 7 7 -p:graveyard
+7257 4 4
+7258 5 5
+7259 4 4
+7260 6 6
+7261 4 4
+7262 6 6
+7263 4 4
+7264 2 2
+7265 8 8 -p:graveyard
+7266 5 6 r:creatures
+7267 3 5 r:tribe-zombie
+7268 7 7
+7269 3 5
+7270 5 6 r:creatures
+7271 5 5
+7272 4 4
+7273 6 6
+7274 5 5
+7275 4 4 -tutor +fixing
+7276 7 7
+7277 4 5 r:tokens
+7278 4 8 r:spells
+7279 1 1
+7280 3 3
+7281 2 4 r:sacrifice
+7282 3 4 r:creatures
+7283 4 4
+7284 6 7 r:equipment
+7285 5 5
+7286 5 5
+7287 1 1
+7288 5 5 -p:graveyard
+7289 1 1
+7290 2 3 r:tribe-spirit -counterspell
+7291 3 3
+7292 2 2
+7293 3 3
+7294 4 5 r:sacrifice
+7295 2 2
+7296 4 4
+7297 3 5 r:counters
+7298 2 2
+7299 7 8 r:spells

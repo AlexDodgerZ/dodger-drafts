@@ -1,0 +1,100 @@
+5200 1 1 # cumulative upkeep 2/2
+5201 4 4 # instant reanimation, fragile
+5202 4 5 r:spells # 3/2 regrowing an instant or sorcery
+5203 4 5 r:artifacts # 2/2 first strike modular
+5204 6 6 -p:spells # 4-mana instant kill nonblack or counter
+5205 6 6 # 3-mana 3 damage, later a card
+5206 3 3 # 1-mana +2/+2 trample
+5207 4 5 -p:counters r:multicolor # converge mana creature
+5208 3 4 r:ramp # 7-mana 7/4 haste
+5209 8 8 # 4-mana 3/4 flying lifelink, kicker shocks
+5210 2 2 # 2/2 pro-blue cycler
+5211 4 4 # 4/3 menace
+5212 4 4 # 2/3 vigilance with one loot
+5213 5 6 -p:counters r:creatures r:multicolor # three-color cost reducer
+5214 1 1 # weak aura
+5215 6 6 # 1-mana dork
+5216 7 7 # instant kill anything plus surveil
+5217 2 4 r:tokens # +3/+3 aura that eats a creature each turn
+5218 7 7 # 3-mana instant kill non-Spirit
+5219 6 6 -p:counters # 5/4 making 2/2s each attack
+5220 5 5 # 2/3 flier, attack tax
+5221 6 6 # O-ring vehicle with cycling
+5222 4 4 # +1/+0 and flying on your turn
+5223 2 4 r:artifacts # affinity 3/4
+5224 3 3 # 5/2 for 4
+5225 2 2 # shrinking 3/3
+5226 5 6 r:creatures # cast creatures off the top, mana dorks everywhere
+5227 4 4 # +2/+2 protection from colors
+5228 4 5 r:ramp # 7-mana 4/4 first strike haste team pump
+5229 5 5 # cheap 2/2 cantrip after attacking
+5230 2 4 r:creatures # 1/1 making lifelink tokens when attacking wide
+5231 3 4 -p:graveyard r:spells # tap two; spell mastery locks
+5232 1 1 # life-loss shield, weak
+5233 2 4 r:tribe-sliver # Sliver drain
+5234 4 5 -p:sacrifice r:artifacts # +3/+1 auto-attach; equip by sacrificing an artifact
+5235 3 4 r:ramp # 7-mana 8/8
+5236 1 1 # name-guessing burn
+5237 4 5 r:creatures # convoke 4 damage plus 4 life
+5238 4 4 ?:madness # hasty rummager; ps would be 6 with madness cards
+5239 4 4 # 1/1 token wearing +2/+1 ward
+5240 2 3 r:creatures # convoke fog
+5241 2 2 # 5-mana lifegain enchantment
+5242 5 6 r:tribe-villain # kill spell, cheaper with a Villain
+5243 1 1 # tapped mono-color land
+5244 3 4 r:ramp # 6-mana 4/5 mana sink
+5245 3 6 r:artifacts # 5/4 flier that can't attack without four artifacts
+5246 5 5 # 3/2 flier freezing a creature
+5247 2 2 # 2/1 for 2
+5248 4 5 r:tokens # sac for 5 damage
+5249 2 5 # lifegain payoff 2-drop
+5250 3 3 -removal # 4/4 for 5
+5251 6 6 -p:artifacts -p:enchantments -p:graveyard # 4/4 regrowing each attack
+5252 8 8 # WWWW 5/5 flier that redirects damage
+5253 7 7 # 5 damage, later a 5/5 flier
+5254 2 2 # 1/1 regenerator
+5255 3 3 # 5/6 trample that grows their team
+5256 3 5 r:tribe-rune # 2/3 fetching and discounting Runes
+5257 2 2 # scry equipment
+5258 2 2 # regenerate trick
+5259 2 5 r:tribe-any # draw per creature of a type
+5260 4 4 -p:artifacts # 4-mana 3/3 flier
+5261 5 5 # 2/4 enabling flash creatures and draws
+5262 8 8 # counters or card every turn
+5263 2 4 -p:sacrifice r:artifacts # sac artifacts for black mana
+5264 4 4 -p:graveyard # 3/2 with escape
+5265 2 2 # drain 3
+5266 2 4 r:tribe-kraken|leviathan|octopus|serpent # 1/3 scry boost; sea-monster cheat
+5267 4 5 r:creatures # anthem plus attacking token
+5268 6 6 # repeatable creature tutor into play
+5269 3 3 ?:venture # 2/3; double strike after a dungeon, ps would be 4
+5270 2 2 # 1/1 that drains on attack
+5271 5 5 # 2/2 that sacs for a shock
+5272 1 1 -p:enchantments # symmetric mana doubler
+5273 6 6 -p:sacrifice r:multicolor # self-contained counter/token engine
+5274 2 2 # 2/1 symmetric drain
+5275 3 3 # 3/3 with symmetric draw
+5276 2 2 # colorless land, slow filter
+5277 2 5 r:enchantments # Aura payoff
+5278 3 3 ?:poison # 2/2 flier toxic; ps would be 4
+5279 5 5 # bounce plus draw, cheap with a flier
+5280 4 4 # 5-mana instant draw three
+5281 2 3 r:tribe-kithkin|elf # draws on Kithkin/Elf deaths
+5282 2 3 r:tribe-sliver # 2/2 shroud Sliver
+5283 1 2 -e:graveyard r:tribe-goblin # Goblin discard
+5284 4 4 -tutor # instant ramp with counter
+5285 8 8 r:multicolor # 5/7 flier drawing most turns
+5286 4 5 # 2/2 flier, spell pump
+5287 3 3 # 1/1 menace with late double shock
+5288 2 2 # weak debuff
+5289 4 4 -tutor # two lands plus initiative
+5290 6 7 r:burn # unblocked sets life to 1
+5291 3 5 -p:graveyard r:legendary # legend reducer and recursion
+5292 6 8 r:spells # 5/5 granting flashback to all spells
+5293 4 4 # fragile 4/3 flier
+5294 1 1 # graveyard hate
+5295 4 4 -p:graveyard # 3/3 boast regrowth
+5296 6 6 # 5/5 flier making Spirits
+5297 5 5 # 4/6 afflict with mana
+5298 2 4 r:sacrifice # grows when your creatures leave
+5299 2 4 -p:graveyard r:tribe-villain # Villain recursion and discount

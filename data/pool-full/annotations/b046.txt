@@ -1,0 +1,100 @@
+4600 4 6   # repeatable hasty copies of creature cards in graveyard
+4601 2 2
+4602 4 6 r:tribe-ally   # 2/3 fixer; Allies become mana creatures
+4603 2 4 r:tribe-faerie
+4604 3 4 -p:graveyard r:sacrifice   # self-recurring; sac fodder
+4605 1 1
+4606 4 5 r:tribe-zombie   # freeze cantrip, cheaper with a Zombie
+4607 7 7   # 4/5 with repeatable 2 damage
+4608 4 6 -p:sacrifice r:creatures   # turns your board into 5/5 fliers
+4609 5 5   # shock or 3/3; both halves useful
+4610 4 4
+4611 2 2 !low   # symmetric escalating exile
+4612 4 5 r:creatures   # lifelink 2-drop that grows the team
+4613 6 6
+4614 2 4 r:etb
+4615 1 1
+4616 1 6   # tapper only with snow mana
+4617 4 4
+4618 5 5
+4619 3 5 r:big-creatures   # cost drops by your biggest power
+4620 8 9 r:ramp   # 7-mana recursive 7/7 flier haste
+4621 2 2
+4622 6 6 -p:sacrifice -e:graveyard   # 3/3 flier; lifegain incidental
+4623 5 5 -p:graveyard
+4624 3 3
+4625 1 1   # name-a-card in a singleton-ish format
+4626 4 4 r:legendary   # +3/+2 trick; trample on legends
+4627 4 4   # 1-mana wall that becomes 3/3 plus impulse draw
+4628 3 6 r:devotion-U   # makes blue creatures unblockable
+4629 3 3
+4630 5 5
+4631 7 8 r:etb   # 3/4 + two Shard draws; copies ETB creatures
+4632 3 3
+4633 4 4 -p:counters   # counter is self-applied
+4634 5 5
+4635 4 5 r:tokens   # 5/5 for 4 that needs company
+4636 6 6   # repeatable 3 damage to combatants
+4637 2 2
+4638 2 6 r:tribe-fungus|saproling   # P/T counts Fungi/Saprolings; descend makes more
+4639 3 4   # sac fodder makes it 5/5 + scry
+4640 3 5   # 1/4 spell cost reducer; Braingeyser when prepared
+4641 2 2
+4642 5 5 !low   # repeatable one-sided-timing wrath
+4643 2 2   # artifact sweeper, narrow
+4644 3 3
+4645 6 7   # 7-mana 6/5 flying trample + double edict; needs fodder
+4646 3 3
+4647 2 2
+4648 2 3 r:artifacts
+4649 4 4
+4650 4 4
+4651 3 3 -p:sacrifice !low   # pinger that hands opponent three 2/2s each upkeep
+4652 4 5 r:tribe-wolf|werewolf   # flash 3/3; toughness trick for Wolves
+4653 3 3 -recursion   # graveyard hate, not recursion
+4654 3 5 r:devotion-R   # abilities tap/untap two red or blue creatures
+4655 2 3 -e:graveyard   # sac fodder for discard
+4656 3 3
+4657 4 4   # changeling flier; tribe enabler
+4658 2 4 -e:graveyard r:tribe-ally   # discard scales with Allies
+4659 4 4   # 1-drop that grows from bigger spells
+4660 1 1
+4661 3 4
+4662 2 2   # temporary phase-out; exile only black
+4663 6 6
+4664 1 1
+4665 2 3 r:enchantments   # pumps enchanted creatures
+4666 1 1
+4667 4 4 -e:graveyard
+4668 7 7
+4669 5 5
+4670 5 5
+4671 2 2
+4672 5 6 r:tribe-hero   # shields Heroes
+4673 6 7 r:ramp   # 8-mana lockdown of opponent's board
+4674 7 7 -p:spells
+4675 3 4 -p:graveyard r:creatures   # attack pump with self-flashback
+4676 4 4
+4677 4 4
+4678 2 3 r:tribe-bird   # soft counter; harder with a Bird
+4679 1 1 -removal -sweeper   # destroys only Goblins, including itself
+4680 2 4 -p:graveyard   # copies your spells; flashback is self-sufficient
+4681 3 5 r:spells   # 2/4 cost reducer; meld irrelevant
+4682 6 6
+4683 4 4
+4684 4 5 -p:graveyard r:legendary   # 3/4 + counter/indestructible, or regrow a legend
+4685 2 3 r:creatures
+4686 2 2
+4687 4 4
+4688 4 4
+4689 4 4
+4690 6 7   # anthem + death pings
+4691 2 2
+4692 6 6   # cantrip or edict on biggest creature
+4693 4 6 r:tribe-villain   # lifelink grows each Villain
+4694 3 3
+4695 2 2
+4696 4 4   # hasty 4/1 vehicle plus incubator
+4697 2 2
+4698 4 4 -p:graveyard   # embalm is self-sufficient
+4699 8 9 r:ramp   # 7-mana walker; exile on cast, draws

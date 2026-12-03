@@ -1,0 +1,15 @@
+0 4 6 -p:counters r:creatures # station needs creatures
+1 2 6 r:graveyard -e:spells # reanimate six, needs full yard
+2 5 6 r:sacrifice -p:artifacts
+3 4 4 -p:landfall r:landfall
+4 3 6 !low r:devotion-B
+5 2 2 -tutor e:enchantments
+6 3 4 r:artifacts -e:spells +removal
+7 3 3 -e:graveyard
+8 3 3
+9 5 7 -ramp r:sacrifice # steal permanent
+10 5 5
+11 4 4
+12 3 5 r:sacrifice -card-advantage -e:graveyard
+13 6 8 r:spells
+14 3 3

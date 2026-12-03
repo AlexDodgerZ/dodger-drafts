@@ -1,0 +1,100 @@
+1300 3 4   # 3/3 for 4; landfall counters mana sink
+1301 9 9   # planeswalker bomb: card + drain, removal
+1302 3 5 r:tokens   # sac for draw 2 + Map
+1303 2 3 -tutor +fixing r:multicolor   # 4-mana land fetch enchantment
+1304 1 1   # lose the game after five damage events
+1305 1 1 x   # one-color hoser
+1306 5 7   # 4/6; -1/-1 sweeps on each enchantment
+1307 4 4   # draw 3 for 5
+1308 7 7   # 4/3 menace lifelink, makes menace tokens (triggers on itself)
+1309 3 3   # +3/+2 vigilance aura
+1310 3 3   # 4/5 for 5 enters tapped
+1311 4 4 !low   # 2/2 banding; band attacks give +2/+2 or more
+1312 5 5   # clone of the best creature
+1313 1 1   # nonbasic land hoser; does nothing in draft
+1314 3 3   # 1/5 flier wall-ish
+1315 2 2   # 1/5 flier for 4
+1316 3 5   # 2/3 for 3, spells pump; night side 3/4
+1317 3 4 r:multicolor   # 3/5 flier for 6; flying for gold creatures
+1318 2 2   # vanilla 2/3 for 3
+1319 2 2   # cost reducer
+1320 1 3 r:tribe-sliver   # colorless land; Sliver mana and tokens
+1321 3 3   # 3/3 for 3, abilities mostly irrelevant
+1322 5 5   # repeatable 2/2 fliers late
+1323 4 4   # 2/3 flier for 4
+1324 2 2   # symmetric zombie tokens with growing upkeep
+1325 9 9   # anthem flier with fabricate
+1326 2 2   # defensive 1/4 reach
+1327 3 3 -p:sacrifice   # 2/3 discard outlet; pings on opposing deaths
+1328 3 4 -removal r:tribe-sliver   # 2/2; hellbent pings for Slivers
+1329 6 7 r:ramp   # three 2/2 haste tramplers for 5; three 4/4s at 9
+1330 4 4   # 1/3 deathtouch for 3
+1331 3 3   # +2/+2 untap trick
+1332 3 3 -p:artifacts   # mill 4, take one
+1333 2 5   # 0/3 token maker on noncreature spells
+1334 4 4   # two 2/2 vigilance for 4
+1335 8 8 -p:artifacts -p:enchantments   # 3/3 flying haste for 4, recurs dead creatures each attack
+1336 3 3   # 2/3 for 3; opponent exile rarely available
+1337 4 4   # discard two or regrowth; fused at 7
+1338 7 7   # 3/3 that locks opponent and steals their hand each turn
+1339 3 5   # 3/1; flying with spells
+1340 3 4   # 3/1 for 2; Vehicle crew bonus
+1341 6 6   # level up into repeatable 3/3 elephants
+1342 2 3 r:tribe-samurai   # untap all; Samurai pump
+1343 7 8 r:ramp   # 8/8 monarch, hexproof team
+1344 1 2 r:tribe-any   # 1/1 changeling enabler
+1345 3 3   # 2/2 for 3 or free mana
+1346 2 2   # 0/2 firebreather for 1
+1347 4 4   # 3/1 for 2, often 3/3
+1348 5 5   # draw 3 for 3 with life tax
+1349 5 5   # 2/2 + Food for 2, pumps
+1350 3 3 +fixing   # land aura ramp and fixing
+1351 5 5   # 4/4 haste for 4 in three colors
+1352 3 3 ?:gift   # 2/3 for 2; draws when giving a gift (ps 4)
+1353 3 4 r:ramp   # 6/6 for 6 that doesn't untap; 9/9 at 9
+1354 3 4 -p:graveyard r:spells   # 2/2 that regrows an instant/sorcery
+1355 5 5 -p:graveyard   # 1/1 double striker, self-eternalize 4/4
+1356 2 2 -p:sacrifice ?:planeswalkers   # scry 4 saga; planeswalker payoff (ps 3)
+1357 7 7   # 3-mana O-ring for any nonland permanent
+1358 4 6 -p:graveyard r:tribe-zombie   # 3/4 vigilance for 5; draws per Zombie
+1359 2 2   # vanilla 2/4 for 3
+1360 5 5   # draw 3 for 3 (gives treasures) or draw X
+1361 1 4 r:tokens   # populate per spell; needs creature tokens
+1362 4 5 r:graveyard   # 4/3 reach; delirium pings opposing team
+1363 5 5   # instant edict, or enchantment
+1364 4 4   # 2/1 with Disenchant ETB; symmetric draw
+1365 5 5 !low   # 5-mana walker, -3 fog-like defense; empower scales with Islands
+1366 4 4   # 4/2 for 3 with surveil
+1367 3 4   # 1/1 for 1 that pings combatants
+1368 3 3   # 4-mana draw 1 with cipher
+1369 2 2   # 2/2 for 4; needs two copies to matter
+1370 3 4 r:creatures   # dig for creatures
+1371 2 2   # tapped Forest, minor lifegain
+1372 5 5   # two clues plus thopter engine
+1373 1 1 x   # swamp hoser
+1374 3 4 -p:graveyard r:ramp   # 7-mana 5/5 with scavenge
+1375 2 5   # 1/3; grows and ramps on artifact sacrifice
+1376 3 3   # 4-mana counter with selection
+1377 2 5 r:etb   # 2/2 for 4; blinks on noncreature spells
+1378 6 6   # 3/1 flash flier with disruption
+1379 2 2   # 3 mana once, three turns later
+1380 1 1   # 1/1 with skip-draw text
+1381 7 7   # 2-mana exile creature (clue drawback)
+1382 3 3   # untap/prevent trick with cycling
+1383 6 6 -tutor   # 5/3 menace + initiative (strong in 1v1)
+1384 3 5 r:equipment   # 3/2 for 3, free equip
+1385 6 7 r:tribe-dragon   # 4/4 flier for 6, Dragon lord; storm copies
+1386 2 2 !low   # 8/8 flier but gives away all your other permanents
+1387 2 4 r:creatures   # team intimidate finisher
+1388 3 5 r:legendary r:creatures   # deathtouch counters on team; legend draws
+1389 4 4   # 3/4 for 3 with discard drawback
+1390 6 7 r:ramp   # 7-mana 5/6 flier with tax
+1391 4 5 r:ramp   # 7-mana equip 1; transforms into 13/13 on hit
+1392 3 3   # backup 1 then cash in for a card
+1393 4 4   # 4/2 for 3, hexproof on your turn
+1394 3 5 r:tokens   # 7/7 flier needs sac fodder each upkeep; morph
+1395 7 7   # 4/5 flier for 4; doubles new creatures' damage
+1396 2 2   # 5-mana flying aura + 3 life
+1397 2 5 -p:counters r:multicolor   # 1/1 for 2; kickers need R and G
+1398 1 2 r:multicolor   # land destruction; -1/-1 sweep with B
+1399 3 3   # 2/2 wheel engine

@@ -1,0 +1,50 @@
+1700 7 8 r:devotion-R r:devotion-G   # indestructible; doubles an attacker each turn
+1701 3 3
+1702 4 4
+1703 2 2
+1704 4 5 r:ramp
+1705 3 3
+1706 4 4 -p:sacrifice   # forced attack, RRR, 5 to face
+1707 5 5
+1708 4 4
+1709 6 7 -p:sacrifice r:big-creatures   # one-creature sweep; better with a fat creature
+1710 5 5
+1711 6 6
+1712 2 2
+1713 1 1
+1714 4 4 -p:spells   # two 1/1 tramplers now
+1715 7 8   # instant-speed X/X flier via cycling; engine with spells
+1716 3 5 -p:graveyard r:spells   # needs instants/sorceries in yard
+1717 1 1
+1718 2 3 -p:sacrifice r:artifacts
+1719 2 2
+1720 3 3
+1721 2 2
+1722 5 6 r:creatures   # convoke X body
+1723 3 5
+1724 1 3 r:tribe-spirit
+1725 4 5 -p:graveyard r:burn   # recursion needs noncombat damage
+1726 3 3
+1727 2 2   # gold-only answer
+1728 4 5 r:etb   # 3/4 flier for 3; flickers own ETB creature
+1729 3 3 ?:venture   # venture on death; ps 4 with venture support
+1730 7 8   # 2/4 + flying vehicle; draws
+1731 2 2
+1732 8 8   # morph into 4/5 lifelink flier
+1733 4 5 r:multicolor   # R/G activations
+1734 5 5 -e:lifegain   # 3/3 flier for 4
+1735 2 4 r:tribe-vampire
+1736 5 5 -combat-trick
+1737 7 7   # 4-mana 4/4 flier
+1738 3 4 r:multicolor   # B kicker
+1739 4 4
+1740 5 5
+1741 1 1 x   # Plains/white hoser
+1742 2 2
+1743 3 3
+1744 2 4 -p:sacrifice r:legendary   # Food on legendaries; own Food
+1745 1 1 -p:snow
+1746 8 8   # 6-mana 4/4 that exiles and steals casting
+1747 3 3
+1748 6 6   # goad then exile for 1W
+1749 3 4   # self-feeding sac outlet

@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # station by tapping creatures; charge counters aren't +1/+1; big creatures station faster
+1 6 8 r:ramp   # 7-mana mass reanimation; graveyard naturally fills in limited
+2 4 5   # 5-mana 5/4; sac fodder turns attacks into cards
+3 4 5   # 3/2 with tap/untap on each land drop
+4 5 5 !low   # card advantage engine paying life; slow and costly
+5 3 5 r:creatures   # slow value engine; needs many creatures with shared stat totals
+6 6 7 +removal r:tokens   # swap worst creature for their best; tokens make it a free steal
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # overcosted 3/2; kinship discard
+8 2 2   # minor tempo, no board impact
+9 6 7 -ramp +removal r:ramp   # 7-mana permanent steal of anything
+10 5 5   # 3/2 that draws when it attacks
+11 5 5   # expensive but two-for-one bounce/tuck
+12 3 6 -card-advantage r:sacrifice   # threaten; strong with sac outlets
+13 4 5   # 4 face + 1 ping; flip is a strong prowess body
+14 4 4 +removal   # turn their bomb into your worst creature or copy theirs

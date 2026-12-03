@@ -1,0 +1,100 @@
+2100 3 3   # 2/1 with graveyard hate
+2101 5 5 -removal -e:graveyard -p:sacrifice   # 4/3 punisher ETB, offspring at 7
+2102 4 4 -e:tokens   # 5/3 haste; myriad does nothing 1v1
+2103 3 5   # creatures gain land abilities; needs lands in graveyard
+2104 6 7   # Thopters + loot with artifacts
+2105 3 3   # flash raise dead
+2106 4 4   # 2/2 with death ping
+2107 3 3   # 1/2 flier extort
+2108 4 4 -p:graveyard   # dredge is self-sufficient
+2109 3 4 r:creatures   # overload mass pump
+2110 2 4   # needs sac fodder
+2111 2 2 -e:graveyard   # weak in limited
+2112 4 4 -e:graveyard   # draw two, kicker discard
+2113 5 6 -e:tokens e:artifacts e:lifegain r:lifegain   # extort 4/4, clues with lifegain
+2114 4 4   # lockdown aura
+2115 4 4   # rummage two + later 2/2
+2116 4 4   # instant draw two of three
+2117 4 4   # 2/1 detain
+2118 4 5 r:legendary r:enchantments   # menace 2-drop, mill-draw legends/enchantments
+2119 2 2   # 1/1 flier, artifact kill
+2120 6 7 r:creatures   # anthem + token every land drop
+2121 1 1   # name-a-card, no limited use
+2122 3 3   # tapped dual
+2123 4 4   # -2/-2 aura removal
+2124 3 4   # 6-mana 5/4, sac engine
+2125 5 5 !low   # Alchemy: cantrip seeding Fblthps, solves into Future Sight
+2126 2 2   # 1/1 gain 3
+2127 3 5 -e:graveyard r:multicolor   # kickers need B or G
+2128 3 4   # regrowth permanent(s)
+2129 6 8 r:ramp r:creatures   # 8-mana flying overrun finisher
+2130 4 4   # 4-mana tapper
+2131 2 2 -removal -sweeper -card-advantage   # symmetric chaos at 8
+2132 1 1   # 6-mana do-little artifact
+2133 5 5   # 5-mana instant kill
+2134 7 7   # 5/5 with repeatable removal via discard
+2135 3 3 -tutor   # ramp + bolster 1
+2136 2 2   # colorless land
+2137 4 4 -p:sacrifice ?:planeswalkers   # 3/5 that digs for walkers; ps 5 with planeswalkers
+2138 3 3 -p:artifacts   # 2/2 with minor punisher
+2139 1 4 -p:sacrifice r:artifacts   # needs artifacts to sac and fetch
+2140 2 2   # spellbomb cantrip
+2141 6 7 r:enchantments   # 4/4 lifelink; Aura steals
+2142 3 5 r:tokens   # grows with creatures entering
+2143 1 1 x   # green-spell lifegain hoser
+2144 4 4   # 2/3 looter
+2145 4 5 r:big-creatures   # team trample, RG manland
+2146 4 5 r:creatures   # mass connive + phase-out protection
+2147 2 3 -e:graveyard r:tribe-rogue   # prowl discard two
+2148 4 5 -tutor r:landfall   # ramp ETB, land bounce for counters
+2149 6 7 r:big-creatures   # 4/4 sneak, cheats creatures in
+2150 4 4   # 3/3 skulk, optional hand wheel
+2151 3 3   # 3/4 with fling-flier finisher
+2152 2 3   # repeatable sac-to-regrowth engine
+2153 3 3   # 4 face damage + impulse draw
+2154 2 2 -tutor   # 1/2 artifact, land to top
+2155 2 4 r:creatures   # tapped mono land; hideaway needs three attackers
+2156 4 4   # 1/1 cantrip body
+2157 3 4   # 2/1 reach, landfall face pings
+2158 8 9 r:ramp   # five deathtouch fliers
+2159 2 2   # 5-mana 3/6 vanilla
+2160 2 2 -p:artifacts -tutor ?:cascade   # TARDIS not in pool; ps 3 with cascade spells
+2161 6 6 -fixing   # ramp + dig two creatures
+2162 4 5 -p:graveyard r:artifacts   # 3/3 flier for 5, returns artifacts
+2163 5 7   # amass on noncreature spells
+2164 3 3 -burn   # RR rock, symmetric slow sweeper
+2165 3 5 r:tribe-sliver   # 1/1 deathtouch; lord for Slivers
+2166 4 5   # 1/1 flier that grows with graveyard variety
+2167 6 6   # two attacking tokens every swing
+2168 5 5   # pumpable shade with fling removal
+2169 4 4   # 5/7 reach, sometimes cheaper
+2170 5 6 r:big-creatures   # one-sided with big creatures
+2171 3 3   # block-only trick
+2172 3 4 r:artifacts   # 4/3; Treasure gives haste
+2173 3 3   # one-shot pinger
+2174 3 3   # small trick with death draw
+2175 5 5   # 8/8 base with tapper and umbra armor
+2176 2 2   # 2/2 artifact-killer
+2177 2 2   # 4-mana 3/3, minor evasion
+2178 3 4 r:enchantments   # 1/2 flier, Aura discount
+2179 5 5 -p:artifacts   # 2/2 flier copying opposing creatures
+2180 2 2 ?:poison   # infect; ps 4 with poison support
+2181 7 7   # flash O-ring on a body
+2182 1 1   # do-nothing library manipulation
+2183 4 4 -tutor -p:sacrifice   # partner tutor irrelevant; lure value
+2184 4 6 r:ramp   # 8/8 haste at 8
+2185 3 3   # protection trick with scry
+2186 3 3   # 2-mana fixing rock
+2187 2 5 -p:sacrifice r:equipment   # equipment anthem + draw
+2188 1 1   # symmetric land burn
+2189 3 3   # 2/1 with minor upside
+2190 4 4 -tutor   # 5/5 haste or Mountaincycling
+2191 1 1   # Wall-only removal
+2192 8 9   # big body + 3/3 per land drop
+2193 1 1 x   # goad-only; does nothing 1v1
+2194 1 1 -tutor -p:sacrifice   # land swap
+2195 4 4   # 1-mana deathtouch
+2196 4 4 -p:spells   # 5/5 with noncreature lock
+2197 4 4   # 4/3 menace
+2198 3 3   # 6-mana 5/4 / morph
+2199 2 2 -removal   # 1 dmg per upkeep

@@ -1,0 +1,15 @@
+0 4 6 -p:counters r:ramp # needs crew-ish bodies to station; strong with ramp/big creatures
+1 3 6 r:graveyard -e:spells # 7 mana, needs filled yard
+2 4 5 r:sacrifice -p:artifacts
+3 3 4 r:landfall
+4 2 6 r:devotion-B r:ramp -e:artifacts # 6cmc BBB engine
+5 2 4 r:ramp !low
+6 3 3 -e:spells
+7 3 3 -e:graveyard
+8 2 2 -e:enchantments
+9 5 7 r:sacrifice -ramp # steal, 7 mana, split second
+10 5 5
+11 4 4
+12 3 5 r:sacrifice -e:graveyard # threaten
+13 6 7 r:spells
+14 3 3 !low -e:spells

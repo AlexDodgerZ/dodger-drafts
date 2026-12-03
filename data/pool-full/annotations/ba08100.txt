@@ -1,0 +1,100 @@
+8100 1 1 -p:graveyard
+8101 2 2
+8102 2 2 !low
+8103 3 3
+8104 1 1 -p:sacrifice
+8105 3 7 r:sacrifice
+8106 4 5 r:tribe-human -p:sacrifice -tutor
+8107 5 5
+8108 1 1
+8109 2 2 ?:poison # ps 5 with poison/infect
+8110 5 5
+8111 2 5 r:enchantments -tutor
+8112 3 3
+8113 4 5 r:spells -p:graveyard
+8114 3 6 r:ramp
+8115 8 8
+8116 2 2
+8117 6 6
+8118 6 6
+8119 8 8
+8120 3 3
+8121 3 3
+8122 4 4
+8123 4 4
+8124 1 1
+8125 4 4
+8126 2 2
+8127 3 5 r:graveyard !low
+8128 4 4 -p:counters -p:graveyard
+8129 2 2
+8130 2 2
+8131 2 2
+8132 3 5 r:spells -p:graveyard
+8133 5 5
+8134 3 3
+8135 3 3
+8136 4 8 r:multicolor
+8137 5 6 r:counters
+8138 3 4 r:discard
+8139 3 3
+8140 2 2
+8141 3 4 r:enchantments
+8142 2 2
+8143 5 6 r:spells
+8144 3 3
+8145 3 3
+8146 2 3 r:tribe-sliver
+8147 5 6 r:tokens -p:sacrifice
+8148 6 6 -p:spells
+8149 3 3 -e:artifacts
+8150 6 6
+8151 2 2
+8152 4 4 -tutor
+8153 4 4
+8154 1 1
+8155 1 1
+8156 4 4
+8157 5 5 -p:sacrifice
+8158 5 5
+8159 1 1
+8160 6 6
+8161 1 1
+8162 3 3
+8163 5 5
+8164 3 3
+8165 1 1
+8166 3 3 -p:graveyard
+8167 2 2
+8168 3 5 r:creatures -tutor -recursion
+8169 6 7 r:tribe-warrior
+8170 4 4
+8171 3 3
+8172 3 5 r:creatures
+8173 4 4
+8174 3 3
+8175 5 5
+8176 3 4 r:multicolor
+8177 5 5 -p:graveyard
+8178 3 3
+8179 5 5
+8180 3 3
+8181 5 5
+8182 3 3 -e:artifacts
+8183 3 6 r:enchantments
+8184 7 7
+8185 3 3
+8186 1 1
+8187 2 2
+8188 2 2
+8189 3 5 r:multicolor
+8190 3 4 r:multicolor
+8191 1 1
+8192 3 7 r:creatures
+8193 3 4 r:ramp -p:graveyard
+8194 5 5 -tutor +fixing
+8195 5 5
+8196 6 6
+8197 3 5 r:graveyard
+8198 3 3
+8199 6 6 -p:graveyard

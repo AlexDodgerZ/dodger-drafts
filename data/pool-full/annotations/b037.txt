@@ -1,0 +1,100 @@
+3700 4 6 r:spells r:sacrifice   # targeted spells steal; sac outlets keep them
+3701 3 5 r:ramp
+3702 4 4 -p:graveyard   # creatures reach the yard naturally
+3703 5 6 r:ramp
+3704 6 6
+3705 2 4 r:creatures
+3706 2 4 -p:graveyard r:artifacts r:enchantments
+3707 3 4
+3708 1 1
+3709 3 4 -p:graveyard r:sacrifice   # self-recursion; wants other creatures dying
+3710 3 3   # wants embalm/eternalize cards; no tag
+3711 6 6
+3712 1 3 -p:enchantments
+3713 9 9
+3714 6 6
+3715 5 5
+3716 5 5
+3717 3 3
+3718 1 1   # needs battles; five colors
+3719 4 4
+3720 3 3
+3721 4 4
+3722 2 2
+3723 2 4
+3724 3 3
+3725 3 4
+3726 3 3
+3727 3 3
+3728 9 10 r:ramp
+3729 5 5   # monarch fine in 1v1
+3730 3 4 r:tribe-rogue|pirate|assassin|mercenary|warlock   # outlaws
+3731 6 7 -p:landfall   # own landfall lifegain only
+3732 4 4
+3733 5 5 -p:graveyard   # scavenge is self-sufficient
+3734 7 8
+3735 3 3
+3736 3 3
+3737 4 5 r:devotion-W   # white spells untap
+3738 4 4
+3739 5 5
+3740 2 4 r:creatures
+3741 1 4 r:equipment
+3742 3 3
+3743 4 4
+3744 3 3
+3745 4 4 -p:counters ?:planeswalkers   # loyalty counters; ps would be 6
+3746 3 3
+3747 2 4
+3748 4 4 -p:graveyard
+3749 2 3 r:multicolor   # R activation on a black card
+3750 3 3
+3751 4 4
+3752 5 5
+3753 2 3 r:tribe-spirit
+3754 3 3
+3755 5 5
+3756 2 2 -tutor +fixing   # land search
+3757 7 8 r:creatures
+3758 2 4 r:tribe-dinosaur
+3759 3 3
+3760 6 6
+3761 4 4
+3762 3 3 -p:artifacts
+3763 6 6
+3764 1 1
+3765 2 2
+3766 1 1 -p:artifacts
+3767 3 4 r:tokens   # Cursed Role wants a token target
+3768 4 4
+3769 5 6 r:ramp
+3770 3 3
+3771 4 5 r:ramp
+3772 3 3 -p:graveyard   # dredge is self-sufficient
+3773 1 3
+3774 5 5
+3775 7 7
+3776 1 1
+3777 8 8
+3778 4 5 r:graveyard
+3779 2 2
+3780 1 1
+3781 4 4
+3782 6 6
+3783 2 2 !low
+3784 3 4 r:card-draw
+3785 6 6
+3786 1 3 r:tokens
+3787 3 3
+3788 3 4 r:tribe-dragon
+3789 2 5 r:tribe-rat
+3790 4 4
+3791 1 1
+3792 2 4 r:sacrifice
+3793 3 6 r:tokens
+3794 5 5
+3795 6 6
+3796 4 4
+3797 6 6
+3798 3 4 r:tribe-vampire
+3799 3 3

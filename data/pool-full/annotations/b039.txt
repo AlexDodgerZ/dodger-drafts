@@ -1,0 +1,100 @@
+3900 2 2   # 1/3 redirect, defensive
+3901 6 7 -p:sacrifice r:tribe-faerie   # 3-mana flying deathtouch faerie lord
+3902 1 1 x   # hoses white/blue creatures only
+3903 3 3 -e:graveyard   # opponent discard + 2/2 army, slow
+3904 2 4   # 8/8 for 3 needs sac fodder each upkeep
+3905 1 1   # 1-mana vanilla 1/1
+3906 4 4 -tutor   # 2/3 with conditional Lander; land search is fixing
+3907 4 4   # 3-mana 2/2 flier, flying-granting channel
+3908 2 2   # narrow ability counter cantrip
+3909 4 4   # 4-mana 4/4, minor lifegain
+3910 1 1   # ritual, no card
+3911 3 3   # 2/2 with lure aura mode
+3912 2 2 -p:graveyard   # slow self-sufficient regrowth
+3913 4 4   # 1/4 that makes attacker unblockable
+3914 7 7 -p:graveyard   # 5-mana 6/6 trample, self-recurs via mutate
+3915 1 4 r:tribe-soldier   # needs soldiers to exile anything
+3916 7 7   # 3-mana instant kill
+3917 5 6 -p:graveyard r:ramp   # 7-mana 8/8 haste trample or cycle
+3918 5 5 r:lifegain   # 2-mana first striker with pump
+3919 9 9   # cheap -3/-3 then reanimation engine
+3920 7 7   # 4-mana walker, tokens or card flow every turn
+3921 3 6   # 3/3 for 5 alone, 7/7 with threshold
+3922 4 4   # 6-mana 4/5 cantrip
+3923 3 5 r:tokens   # needs a wide board to grow and fly
+3924 4 4   # trick that returns creature + Treasure
+3925 6 6 -p:graveyard ?:morph   # face-down matters; ps 7 with morph support
+3926 5 5 r:ramp   # 6-mana 6/5 with menace alpha or enchantment edict
+3927 4 6 r:counters   # 2/3 menace; draws with countered creatures
+3928 7 7   # 4/4 that makes counters each creature spell
+3929 2 2   # artifact-only removal
+3930 2 2   # 4-mana 2/2 flash, narrow ETB
+3931 4 4   # repeatable pinger, expensive
+3932 1 1 x   # one-color hoser
+3933 3 4   # 0/1 becomes 2/3 attacker on land drop
+3934 3 3   # 3/2 with minor cost reduction
+3935 7 7 -tutor   # 6-mana walker: neuters two creatures or draws two
+3936 3 3   # 4-mana 3/3, islandwalk situational
+3937 3 4   # 2/2 vigilance, flips to 5/4 trample on death
+3938 1 3 -p:graveyard r:artifacts   # returns artifact cards
+3939 1 1 x   # dexterity card, can't be played digitally
+3940 4 4   # 3/4 with energy indestructible
+3941 4 4   # 3/1 with late-game drain sink
+3942 2 2   # one-shot 4/4 flier
+3943 3 3   # narrow flier removal, main-deckable
+3944 5 5 -p:graveyard   # wheel + 5 face damage, flashback self
+3945 3 4 r:burn   # symmetric damage doubler
+3946 2 3 r:etb   # flicker trick
+3947 5 5   # 5-mana 4/4 trample, energy pump
+3948 4 5 -p:sacrifice r:big-creatures   # fling + draw, wants big power
+3949 3 3   # 2/2 with optional artifact kill
+3950 3 3   # 1/4 with symmetric-ish draw
+3951 2 2   # 5-mana 3/3, sac for mana
+3952 2 2 -e:graveyard ?:heroic   # heroic discard; ps 3 with targeting spells
+3953 3 3   # damage prevention trick
+3954 3 3   # 2-mana 1/1 attacks as 3/1
+3955 5 5 -tutor +fixing   # 5/4 reach trample or landcycling
+3956 3 5   # plain reanimation, wants good targets
+3957 3 3   # vanilla 2/2
+3958 2 2   # suspended mana rock
+3959 4 6 r:tribe-mouse   # double strike/trample engine for Mice
+3960 4 6 -p:graveyard -p:sacrifice r:ramp   # 7-mana reach body with cast-trigger removal
+3961 3 3   # 3/3 with situational pump
+3962 1 1   # symmetric chaos enchantment
+3963 2 2   # tapped storage land
+3964 4 5 r:devotion-G   # lord for green creatures
+3965 4 5   # 3/6 returns two creature cards over time
+3966 6 6   # 1-mana fight with counter
+3967 2 2   # slow pump enchantment
+3968 3 3   # aura, flying on blue
+3969 4 4   # cheap pseudo-removal vs fliers/attackers
+3970 5 5   # flexible draw X
+3971 2 5   # wants instants/sorceries in yard
+3972 2 5 r:multicolor   # 1/1 for 1; pinger needs red
+3973 4 4   # 3/1 with sac artifact/enchantment kill
+3974 3 5 r:tribe-vampire   # vampire lord on 4-mana 3/3
+3975 3 4 r:multicolor   # mana via creatures, 5-color dragon payoff
+3976 2 2   # tapped mono land with trick
+3977 5 5 -p:graveyard   # each-keeps-one sweeper with flashback
+3978 4 4   # mana rock that becomes 4/4 blocker
+3979 4 4   # utility fixing land
+3980 2 3 r:etb   # random token copies
+3981 4 4   # 2/3 haste, unblockable enabler
+3982 6 6 -p:graveyard   # instant draw 2 of 4, flashback self
+3983 4 4   # flash trick creature
+3984 2 2   # 6-mana rock
+3985 3 4 r:tribe-ally   # 6-mana 5/5 rally
+3986 3 4 r:multicolor   # 2/3 with red sac ping
+3987 3 4 r:creatures   # team pump
+3988 6 6   # repeatable tapper, card draw
+3989 3 4   # 5-mana reanimation
+3990 8 8   # 5-mana 5/5 flier with bolster
+3991 7 7   # 5 mana for 2/2 + 5/5 flier
+3992 5 5   # draw three plus land
+3993 4 4 -ramp   # 3/2 menace; no initiative source
+3994 2 4 r:artifacts   # needs artifact/enchantment cards in yard
+3995 7 7   # 4/4 trample with Treasure every turn
+3996 6 7 -p:graveyard r:multicolor   # 3 dmg + life; RW flashback
+3997 3 6   # 0/4 needs noncreature spells
+3998 4 4 ?:morph   # 3/2 for 2; disguise payoff ps 6 with morph/disguise
+3999 3 3 -tutor   # land ramp

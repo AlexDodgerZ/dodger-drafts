@@ -1,0 +1,35 @@
+800 4 4   # 1/3 flier with surveil 2
+801 3 3   # morph soft counter
+802 2 5 r:tribe-elf   # 4-mana walker; +1 lifegain scales with Elves, Nissa's Chosen absent
+803 8 8   # one-sided sweeper, 5 damage foretold
+804 2 2   # 1/2 lifegain
+805 3 4 -p:graveyard r:lifegain   # 4/2 enters tapped; recursion after lifegain
+806 3 3   # 1-drop or 5-mana 3/3 fear
+807 5 5   # cantrip surveil plus 5-mana bounce-and-discard
+808 3 3   # 5/5 with coin-flip backfire
+809 7 7   # one-sided-capable sweeper
+810 2 2   # exile MV-1 permanent
+811 6 6   # 3/3 reach lifelink with attack removal
+812 4 6 r:tribe-warrior|klingon   # +2/+2 Equipment that cheats Warriors
+813 6 6 -p:spells   # 4-mana 6/6 hexproof; no noncreature spells
+814 6 7 r:lifegain   # 3/3 lifelink card engine
+815 2 2   # 1/1 that attacks as 3/1
+816 1 1   # land destruction
+817 6 6   # repeatable slow removal Equipment
+818 2 2   # discard-pump Aura
+819 4 4   # 3/5 flier that can attack for W
+820 8 8   # counters plus bite walker
+821 7 7   # instant kill or a land
+822 6 7 r:ramp   # 3/2 flier that draws; squad scales with mana
+823 4 4   # three 1/1 lifelinkers
+824 3 5 r:discard   # 5-mana 4/3 haste; madness for 3
+825 2 2   # 0/6 flying wall
+826 3 5 r:etb   # mass flicker
+827 6 6   # edict walker, symmetric discard
+828 2 2   # 4-mana 2/4 vanilla
+829 4 5 r:big-creatures   # 5/4 that tutors a big creature on death
+830 3 3 -p:graveyard   # discard-to-Food outlet plus raise dead
+831 2 3 r:burn   # 2/2 that attacks only after damage
+832 5 6   # landfall draw (seeded P:landfall)
+833 3 4   # pile regrowth (seeded P:graveyard)
+834 1 1   # weak combat enchantment

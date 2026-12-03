@@ -1,0 +1,15 @@
+0 7 7 -p:counters   # station counters are charge counters; impulse draw each turn you station
+1 5 8 r:ramp   # 7-mana mass reanimation; graveyard payoff seeded
+2 4 5   # 5/4 for 5; attack-sac draw wants fodder (seeded sacrifice/artifacts)
+3 4 5   # 3/2 tapper/untapper on landfall (seeded)
+4 6 6   # life-as-mana card advantage engine
+5 4 6 r:creatures   # slow 6-mana engine; extra creature per creature cast
+6 7 7 +removal   # swap your worst creature for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # 4-mana 3/2, kinship discard
+8 2 2   # symmetric tempo-ish, weak in limited
+9 6 7 -ramp +removal r:ramp   # 7-mana Control Magic for any permanent
+10 5 6 r:creatures   # raid card advantage wants attackers
+11 4 4 +removal   # 6-mana tempo two-for-one
+12 3 6 r:sacrifice   # threaten + rummage; sac outlet makes it removal
+13 4 5 r:spells   # 4 face + 1 ping; flips into a prowess damage booster
+14 4 4 +removal   # copy effect: turn their bomb into your worst creature

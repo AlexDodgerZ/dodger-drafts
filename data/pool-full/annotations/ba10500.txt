@@ -1,0 +1,100 @@
+10500 4 4
+10501 3 3 x # five-color commander walker, Lotus, but castable only in 5c
+10502 4 4
+10503 4 4 r:multicolor
+10504 1 1
+10505 1 1 x
+10506 6 6
+10507 3 3 !low
+10508 3 4 r:discard -p:graveyard !low
+10509 5 5
+10510 5 5
+10511 5 6 r:spells r:multicolor
+10512 6 6
+10513 6 6 -p:graveyard
+10514 5 5
+10515 1 1
+10516 4 4
+10517 3 3
+10518 3 4 r:multicolor
+10519 4 4
+10520 1 1
+10521 6 7 r:lifegain !low # needs life loss; self-damage/burn
+10522 1 1
+10523 4 5 r:multicolor
+10524 5 5 r:multicolor
+10525 4 4
+10526 7 7 r:multicolor
+10527 4 4
+10528 3 3
+10529 3 3 r:multicolor
+10530 3 6 r:spells
+10531 5 5 -p:sacrifice
+10532 2 6 r:spells -p:graveyard
+10533 3 5 r:counters
+10534 3 3 r:discard -e:graveyard
+10535 5 5
+10536 7 7
+10537 4 4
+10538 2 2
+10539 1 1
+10540 3 5 r:tribe-any !low
+10541 5 5
+10542 3 4 r:sacrifice
+10543 4 4
+10544 3 4 r:multicolor !low
+10545 5 5
+10546 1 1 -tutor
+10547 5 5
+10548 3 6 r:ramp
+10549 2 2 -p:enchantments
+10550 1 1 x
+10551 4 4 -e:artifacts
+10552 3 4 r:creatures
+10553 5 6 r:creatures
+10554 3 3
+10555 1 3 r:spells -p:artifacts !low
+10556 3 3 -p:counters
+10557 3 4 r:counters -e:counters
+10558 3 3
+10559 4 4
+10560 1 1 x
+10561 3 7 r:counters !low
+10562 3 3
+10563 2 2 ?:kicker !low # ps would be 5 with kicker spells
+10564 3 3
+10565 4 4
+10566 6 6
+10567 5 6 r:artifacts r:multicolor
+10568 3 3
+10569 2 2 x -e:artifacts # commander-identity only
+10570 3 5 r:artifacts r:multicolor !low
+10571 5 6 r:multicolor
+10572 3 3
+10573 2 2 -tutor
+10574 6 6
+10575 7 7 r:multicolor
+10576 4 4
+10577 6 7 r:multicolor
+10578 4 6 r:equipment
+10579 2 5 r:big-creatures !low
+10580 3 3 -e:graveyard
+10581 1 1
+10582 3 3 !low
+10583 3 3 ?:morph !low
+10584 2 2
+10585 3 3
+10586 3 5 r:multicolor
+10587 4 4
+10588 3 3 -p:graveyard !low
+10589 6 6 r:multicolor
+10590 4 6 r:tribe-treefolk
+10591 2 2 -p:landfall
+10592 3 3
+10593 5 5
+10594 5 7 r:sacrifice r:creatures !low
+10595 3 3
+10596 4 4 # singleton tutor, card selection
+10597 4 4
+10598 2 2
+10599 4 5 r:tribe-snake|warrior !low

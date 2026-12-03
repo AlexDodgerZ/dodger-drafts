@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:creatures # 3-mana 4/5 flier needs crew via station
+1 3 7 r:graveyard !low # 7 mana reanimate up to six
+2 5 6 r:sacrifice -p:artifacts # 5/4 body
+3 4 5 # landfall 3/2 tapper
+4 3 6 r:ramp !low # BBB 6 mana, powerful engine
+5 2 4 r:creatures -tutor -e:enchantments # 6 mana enchantment
+6 2 4 r:artifacts -e:spells # swap
+7 3 3 -e:graveyard # 4 mana 3/2
+8 3 3 -e:enchantments # tempo enchantment
+9 5 6 r:ramp -ramp -e:enchantments # 7 mana steal permanent
+10 5 5 # card advantage 3/2
+11 4 4 # 6 mana instant
+12 3 6 r:sacrifice -card-advantage -e:graveyard -e:spells # threaten
+13 6 7 r:spells # 4 dmg + 1 dmg, flips
+14 2 4 r:ramp -e:spells # 6-mana clone swap

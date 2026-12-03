@@ -1,0 +1,100 @@
+3800 2 4 r:big-creatures   # station 8; mana ability is commander-only
+3801 1 1
+3802 3 4 r:etb
+3803 3 5
+3804 2 2
+3805 3 3
+3806 4 5 -p:graveyard   # bargain fodder is the need
+3807 5 6 r:creatures
+3808 1 1
+3809 3 3
+3810 4 4
+3811 6 6
+3812 5 5
+3813 3 4
+3814 3 3
+3815 3 3
+3816 4 7 r:artifacts   # metalcraft
+3817 2 3
+3818 2 2 ?:swamps   # needs many Swamps; ps would be 4 in heavy black
+3819 5 5
+3820 4 4
+3821 2 3 r:vehicles
+3822 4 4
+3823 4 5 r:ramp
+3824 2 2
+3825 8 8 -p:sacrifice
+3826 2 3
+3827 1 6 r:tribe-faerie   # champion a Faerie
+3828 4 4
+3829 3 3
+3830 3 3
+3831 3 3
+3832 7 8 r:ramp
+3833 7 7 -p:sacrifice
+3834 3 3
+3835 2 5 -p:sacrifice
+3836 3 3
+3837 4 4
+3838 1 1
+3839 4 5 r:tribe-vampire
+3840 5 5 !low   # 1v1 player choices split value with opponent
+3841 3 3   # needs a flier; no tag
+3842 2 2
+3843 2 6 r:tribe-goblin   # anchor
+3844 2 7
+3845 4 4
+3846 3 5 r:tribe-elf
+3847 1 1
+3848 3 3 -p:graveyard   # flashback
+3849 1 4 r:tribe-kithkin
+3850 4 4
+3851 2 2
+3852 4 6
+3853 3 5 r:burn
+3854 4 6 r:artifacts r:legendary   # historic
+3855 4 5 r:creatures
+3856 2 5 r:ramp
+3857 2 2
+3858 4 5 -p:graveyard r:burn   # self-recursion; burn spells trigger it
+3859 3 3
+3860 4 4 !low   # gives opponent a matching 5/5 indestructible flier
+3861 3 3
+3862 3 4 r:tribe-pirate
+3863 3 3 -p:sacrifice
+3864 6 6
+3865 4 4
+3866 2 2 -p:sacrifice   # sacrifices itself
+3867 4 4
+3868 4 4
+3869 3 4
+3870 5 6 r:ramp
+3871 5 6 r:creatures r:devotion-W r:devotion-U
+3872 3 3 -e:graveyard   # discard is the opponent's
+3873 2 4 r:creatures
+3874 1 1
+3875 2 3 r:big-creatures
+3876 3 3
+3877 1 1
+3878 2 4 r:spells   # second spell each turn
+3879 7 7
+3880 5 5
+3881 1 1 -p:graveyard   # it is a mill enabler, not a payoff
+3882 4 4
+3883 5 5
+3884 8 8
+3885 6 6 ?:scry   # scry/surveil sources; ps would be 7
+3886 2 3 r:tribe-fish|octopus|otter|seal|serpent|whale
+3887 7 7
+3888 3 4 r:creatures
+3889 4 5 r:big-creatures
+3890 1 7 r:tribe-elf   # champion an Elf
+3891 7 7
+3892 3 3
+3893 3 6 r:creatures
+3894 1 1
+3895 3 5 r:ramp
+3896 3 3
+3897 3 3 -tutor   # basic landcycling is fixing
+3898 4 4
+3899 2 4 r:multicolor

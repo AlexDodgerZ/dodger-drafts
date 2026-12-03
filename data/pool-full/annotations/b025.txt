@@ -1,0 +1,100 @@
+2500 1 1
+2501 4 4 # card advantage but hands itself over
+2502 5 5
+2503 3 4 r:tribe-wizard
+2504 3 6 # needs a creature dying each turn
+2505 3 3
+2506 1 1 -p:graveyard # needs nonbasic land types
+2507 2 5 r:equipment
+2508 3 4 r:tribe-assassin
+2509 5 6 # party clause ignored
+2510 2 2 -tutor # singleton draft: no other Hawks
+2511 4 4
+2512 2 4 r:etb -p:counters
+2513 7 7 -tutor
+2514 4 4
+2515 8 8
+2516 2 2
+2517 2 2 # colorless land with surveil; restricted mana rarely used
+2518 4 6 r:enchantments # aura tutor on solo attack
+2519 1 1 -removal
+2520 3 3
+2521 4 6 r:ramp -e:graveyard # 8-mana three-color bomb with upkeep
+2522 2 3 r:creatures
+2523 6 6
+2524 3 3 -p:graveyard # scavenge is self-recursion
+2525 4 4 # vote irrelevant
+2526 2 2
+2527 3 3
+2528 3 3 -p:sacrifice
+2529 2 2
+2530 5 5
+2531 2 4 r:tokens
+2532 4 5 r:multicolor
+2533 8 8
+2534 6 6
+2535 4 4
+2536 3 3
+2537 2 2
+2538 3 3 -ramp
+2539 4 5 r:tribe-rogue|snake
+2540 5 5
+2541 7 7
+2542 2 5
+2543 2 2
+2544 5 5 -p:graveyard # dredges itself
+2545 1 4 r:tribe-any
+2546 6 7
+2547 6 6 -p:graveyard -p:sacrifice r:tribe-dragon # returns when a Dragon dies
+2548 2 2
+2549 2 2
+2550 1 1
+2551 3 3 -p:sacrifice # sacrifices itself
+2552 6 6
+2553 4 4
+2554 3 3
+2555 2 4 r:artifacts
+2556 5 6
+2557 4 5 r:creatures
+2558 3 3
+2559 4 4
+2560 2 2 -p:graveyard
+2561 5 5
+2562 4 4
+2563 5 6 r:creatures
+2564 1 4
+2565 3 3
+2566 4 4
+2567 4 4
+2568 2 2
+2569 3 3
+2570 4 4
+2571 4 5 r:graveyard # flips at 8 graveyard cards
+2572 6 6
+2573 6 7 r:ramp # overload one-sided bounce
+2574 2 5 r:tribe-elf
+2575 2 2
+2576 3 5 r:equipment
+2577 2 2
+2578 4 5 r:tribe-vampire
+2579 2 3 r:equipment
+2580 6 6
+2581 1 3 r:vehicles r:equipment
+2582 2 2 -tutor +fixing
+2583 4 5
+2584 2 3 r:tribe-elemental
+2585 3 3
+2586 2 5
+2587 1 2 r:multicolor
+2588 4 4 !low # Ring-tempt win clause is slow but real
+2589 3 3
+2590 3 3
+2591 5 6 r:tribe-treefolk
+2592 1 1
+2593 5 5
+2594 3 5 r:spells
+2595 1 1
+2596 4 5
+2597 6 6
+2598 1 3 r:ramp
+2599 1 1 e:graveyard ?:reanimation # self-entomb; ps 4 with reanimation effects

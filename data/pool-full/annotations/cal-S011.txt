@@ -1,0 +1,15 @@
+0 3 5 r:creatures -p:counters # station wants creatures
+1 2 5 r:graveyard -e:spells !low
+2 5 6 r:sacrifice -p:artifacts
+3 4 4 -p:landfall
+4 4 6 r:ramp !low
+5 2 4 -tutor r:creatures -e:enchantments
+6 3 3 -e:spells
+7 3 3 -e:graveyard
+8 3 3 -e:enchantments
+9 4 6 r:sacrifice -e:enchantments -ramp +removal # steal; wants sac outlets
+10 5 5
+11 4 4 -e:spells
+12 2 4 r:sacrifice -e:graveyard -e:spells -card-advantage # threaten
+13 6 7 
+14 3 3 -e:spells

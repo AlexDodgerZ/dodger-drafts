@@ -1,0 +1,100 @@
+400 3 5   # 2/2 magecraft grower (P:spells)
+401 3 3 -removal   # 2/2 that wraths on death, symmetric
+402 2 2   # mass tap, situational
+403 4 4 -p:graveyard   # flexible charm; small reanimate is self-sufficient
+404 3 3   # 5-mana draw 3, opponent chooses
+405 2 2   # 1-mana minor modal
+406 3 3   # slow 2-damage artifact
+407 5 6 r:creatures   # 4/5 haste; investigates going wide
+408 5 5 ?:heroic   # 3/2 first strike vigilance; heroic team pump, ps 6 with cheap targeting spells
+409 2 2   # 3-mana 3/2 vanilla
+410 4 4 -p:graveyard   # raise dead + edict
+411 6 6 r:sacrifice   # anthem, tokens when permanents leave
+412 3 3 -removal   # utility aura on your creature
+413 2 2   # +2/+0 regenerate aura
+414 2 4 r:etb   # double blink
+415 2 3 r:ramp r:card-draw   # slow alt-win
+416 4 4   # 1-mana protection trick + scry
+417 2 6 -p:enchantments r:big-creatures   # triggers off power 4+ creature spells
+418 6 6 r:ramp   # 4/5 unblockable ward for 6
+419 2 2 ?:poison   # 1/1 infect lifelink; ps 4 with poison support
+420 3 3   # two 1/1s for 2
+421 5 5 -p:sacrifice -removal   # sacs lands; damage hits players only
+422 5 5 r:creatures   # four counters + trample alpha
+423 2 2 ?:heroic   # 1/1 heroic grower; ps 4 with cheap targeting spells
+424 3 3 r:ramp   # 6-mana 6/7 vanilla
+425 2 2   # 4-mana 2/2 flash
+426 2 3   # 3/2 that needs artifacts to untap (P:artifacts)
+427 1 1   # 1-mana 0/2 flier
+428 4 4 r:ramp   # 7-mana 5/6 + disenchant adventure
+429 1 1 -p:graveyard   # mana only for flashback spells
+430 4 4   # land untapper, pseudo mana dork
+431 2 2   # 3-mana 1/1, temporary pumps
+432 5 5   # 2/1 flier + discard
+433 1 1   # cumulative upkeep library manipulation
+434 2 2 -tutor   # 2/1, land to top
+435 2 5 r:lifegain   # draw needs 3+ life gained per turn
+436 5 7 r:tribe-insect|rat|spider|squirrel   # one-sided-ish -X/-X scaling with tribe count
+437 4 5 r:ramp   # 8-mana 8/8 trample hexproof
+438 2 2 -p:sacrifice ?:land-sacrifice   # needs land sac outlets; ps 4 with them
+439 3 3 -p:graveyard   # +3/+3 aura with self-dredge
+440 3 3   # 4/4 for 4, commander text blank
+441 2 2   # +3/+3 aura
+442 1 1 -removal   # land destruction cantrip
+443 6 6   # 5 damage divided among combatants, instant
+444 2 2   # 1/4 reach
+445 4 6   # lifegain grows it and pumps attackers (P:lifegain)
+446 7 8 r:ramp   # 6/6 double strike for 6; +1 power per red card in graveyard (P:graveyard)
+447 5 5 -p:graveyard   # 3/3 deathtouch for 3; land return rarely live
+448 4 4 -p:graveyard   # 2/3 vigilance with eternalize
+449 4 4   # post-combat steal of an attacker
+450 7 7   # 6-mana walker, +2 counters each turn
+451 1 2 r:spells   # restricted mana; morbid growth
+452 4 5 -p:sacrifice   # evasive 2/2; clues from dying artifact creatures (P:artifacts)
+453 2 4 r:spells   # +2/+2 per spell cast
+454 2 6 -p:sacrifice   # affinity + artifact-fueled pinger (P:artifacts)
+455 2 2   # +3/+3 aura
+456 9 9   # impending: two 2/1 fliers now, 6/6 later
+457 1 1   # cycling only
+458 5 5   # 5/5 for 4
+459 3 3 -tutor   # manifest dread + land on face-down entries
+460 7 8 r:equipment   # 3/6 flier double strike; collects Auras/Equipment
+461 1 7 r:tribe-vampire   # -X/-X per Vampire
+462 3 4   # 2/2 landfall pump (P:landfall)
+463 6 6 r:tribe-sliver   # 3/3 that makes you monarch (works 1v1)
+464 3 3   # 1/2 with team pump sink
+465 2 2   # 5-mana slow draw
+466 5 5   # 7-mana instant 5 damage + dig, or Treasure
+467 4 4 -p:graveyard   # 3/2 for 2; land recursion rarely relevant
+468 3 3   # two small bodies for 2
+469 3 3 -p:graveyard   # shrink-their-team alpha enabler, flashback
+470 4 4   # 1/2 that makes 2/2s when behind on board
+471 5 6 +removal r:sacrifice   # steal with decay; sac before it dies
+472 3 4 r:graveyard   # 2/2 menace grows with descend
+473 3 4 r:sacrifice   # two temporary 3/1 haste tramplers
+474 2 2   # symmetric combat-death enchantment
+475 3 3 -p:graveyard   # self-returning +1/+1 menace aura
+476 3 3   # 5-mana 4/5
+477 3 3   # 3/2 with costly regeneration
+478 4 4   # 2/4 flier for 4; multiplayer clause blank
+479 2 2   # narrow first-strike trick
+480 2 2   # 5-mana 4/3, opponent can remove trample
+481 8 8 r:ramp   # 6/6 flier trample + makes another creature huge
+482 4 7 r:tribe-merfolk   # repeatable combat damage = Merfolk count
+483 2 4 -p:enchantments   # 2 damage per instant/sorcery (P:spells)
+484 3 4   # 2/1 token on a stick; pings per noncreature spell (P:spells)
+485 5 5 ?:heroic   # 4/4 trample for 4; draws when targeted, ps 6 with targeting spells
+486 6 6   # 2-mana instant exile MV <=3
+487 2 2   # 1/1, blocked tax
+488 4 5   # 2/2 lifelink-granting drain guildmage (P:lifegain)
+489 1 1   # no effect in limited
+490 3 5   # protects countered creatures (P:counters)
+491 2 2   # regeneration trick
+492 6 7   # 5/4 flier; sac tokens/artifacts to draw (P:sacrifice)
+493 6 6 -p:graveyard   # self-mill land ramp each ETB/attack
+494 5 6 r:legendary   # 2-mana anthem, more for legends
+495 3 3   # 7/7 that rarely untaps
+496 4 4   # 3/3 + two Spawn
+497 5 5 r:tokens   # 3/1 symmetric edict; tokens make it one-sided
+498 2 3 -removal   # fling to the face (P:sacrifice)
+499 4 4   # 2/2 flash, powerstones after trades

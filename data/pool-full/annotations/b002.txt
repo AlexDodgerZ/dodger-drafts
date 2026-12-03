@@ -1,0 +1,35 @@
+200 6 6   # 4-mana 4/4 vigilance leaving two 2/2s; GGWW pips
+201 3 5 r:tribe-squirrel   # Squirrel lord
+202 4 4   # 3-mana 2/5; rare draws from opposing activations
+203 2 4 -p:spells r:tribe-spirit   # 1/1 flier; grows with Spirits; counters opposing spells
+204 5 5   # 4-mana flash flying trample 3/2
+205 1 1 x   # Conspiracy draft-matters
+206 7 7   # 2-mana flash stun, then shuffles the target away
+207 4 6 r:legendary   # 3/4 legend lord; Adventure makes a legend and fixes
+208 3 4 r:card-draw   # 2-mana 2/1 that grows on second draw
+209 4 4 !low   # 1/3 mill engine; end-step plot hits both players in 1v1
+210 2 3 -p:graveyard r:spells   # 2/5 processor; regrowth needs an exiled card and a spell
+211 8 8   # 5-mana 5/5 reach trample; doubles each new creature
+212 2 2   # 0/4 defender scry
+213 5 7 r:ramp r:sacrifice   # 7-mana haste annihilator with threaten; sac the stolen creature
+214 1 1   # near-useless aura
+215 5 5 -tutor   # 6-mana 6/5 impulse or landcycling
+216 7 7   # 6-mana 5/5 intimidate that reanimates their stuff
+217 5 5   # two-attacker first strike and draw engine
+218 6 7 r:tokens   # makes a Kithkin each turn; anthem by entries
+219 2 2   # 5-mana Fling-ish punisher
+220 3 3   # 3/1 with 8-mana -3/-3
+221 4 4   # 2-mana mana creature
+222 4 4 -p:graveyard   # Mountain becomes a 6/1 repeatedly; self-returning
+223 4 5 r:creatures   # token per creature spell
+224 2 2   # 1/3 first-strike wall with cycling
+225 6 6   # instant double bite
+226 7 7   # 4-mana 6/3 vehicle with ETB kill of power 4 or less
+227 2 2   # steal-on-death aura, clunky
+228 3 3   # 2-mana flash two 1/1s
+229 6 6 -p:graveyard   # X burn; flashback needs planeswalkers
+230 3 4 r:tribe-treefolk   # 1/3 that pumps on Forests and Treefolk
+231 6 7   # 4/4 or bestow +4/+4 with draw on attack; keep P:enchantments
+232 3 3   # 4-mana 5/4 with cumulative upkeep
+233 2 3 r:tribe-rogue   # drain 3; prowl draws
+234 2 2   # 0/2 defender copier

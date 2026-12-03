@@ -1,0 +1,100 @@
+4800 3 3   # 3-mana 1/2 flier, minor pump
+4801 5 5   # cheap exile on tapped creature; forecast sets it up
+4802 2 2   # 3-mana 1/1 unblockable
+4803 4 4   # colorless land, late three-card impulse
+4804 8 8 -p:graveyard   # 5-mana 3/5 flying lifelink grows team; recursion self-fed
+4805 2 3 r:multicolor   # 5-mana card draw, cheaper with more basic types
+4806 1 3   # slow free-spell engine; needs a spread of spells
+4807 5 6 r:sacrifice   # 2-drop leaving a 3/3
+4808 3 3   # counter creature/enchantment, exiles
+4809 3 5   # 3-mana 3/2 regrowth with descend 4
+4810 3 3 ?:poison   # 2-mana 2/2 toxic; toxic lord, ps 5 with toxic creatures
+4811 5 6 r:ramp   # 7-mana 5/5 flier, sets life to 10
+4812 3 3   # free 4/4 now, 5 mana next turn
+4813 4 5 r:ramp   # 7 mana; both modes with teamwork
+4814 9 9 -p:sacrifice   # about six 2/2 Zombies that become 4/4s
+4815 2 2   # 5-mana 5/3 vanilla
+4816 3 4   # copy a spell
+4817 5 5   # 4-mana 5/5
+4818 2 4 r:tribe-beast   # Beast cost reducer and regenerator
+4819 1 1   # discard X to stack library
+4820 3 4 r:tribe-cleric   # 5-mana 3/4, prevention per Cleric
+4821 3 3   # 4-mana instant draw two
+4822 2 2 -burn   # moving land destruction; opponent picks the land
+4823 3 3   # 1-mana +3/+3 aura that shrinks
+4824 2 2   # 1-mana 1/1 bestow +1/+1
+4825 5 5 +fixing   # 2-mana three-color mana creature
+4826 4 4 -tutor -p:sacrifice +fixing   # instant ramp and fixing; land search
+4827 7 7   # one-sided -2/-2 sweep
+4828 5 5 -counterspell   # 3-mana 3/1 flash, tap and stun
+4829 4 4   # 5-mana 2/2 flying double strike
+4830 4 4   # 3-mana 2/3 reach or mutate for counters
+4831 6 6   # 5-mana 4/4 with ETB and attack value
+4832 1 4 r:artifacts   # reanimate an artifact or Vehicle
+4833 1 4 r:tribe-dinosaur   # Dinosaur cost reducer
+4834 5 5 -p:sacrifice   # 5-mana 3/3 flier steals cards; regen needs Humans
+4835 5 7 r:ramp   # 7-mana 5/5 flier plus free spell from graveyard
+4836 2 2   # 1-mana 1/1 grants unblockable to small creatures
+4837 3 3   # defensive trick
+4838 4 4   # 2-mana 2/1 first strike, makes a Servo
+4839 7 7   # three -3/-3 modes or regrowth
+4840 5 5   # 2-mana 3/3 echo regenerator
+4841 5 6   # 3-mana haste grower, sac for indestructible
+4842 4 4 !low   # 6-mana, +2/+0 per Mountain; extra combat rarely
+4843 3 3 -e:graveyard   # discard two or awaken 3
+4844 1 1   # donate; no bad permanents to give
+4845 7 7   # 3-mana 4/4 flying haste; d20 blocks attack half the time
+4846 3 3   # 2-mana 1/3 vigilance, unblockable by tapping another
+4847 2 2   # 3-mana 2/2, land-type change
+4848 4 5 -tutor r:ramp   # 7-mana 7/5 regen by sacrifice
+4849 2 4 r:etb   # repeatable flicker on your own creature
+4850 1 1   # combat-manipulation instant, 5 mana
+4851 3 3   # tapped mono land, cycles late
+4852 4 4   # flash +3/+3 aura, assigns past blockers
+4853 2 2   # 1/2 damage preventer
+4854 8 8 r:tribe-dragon   # 6-mana 6/6 flier ward 2
+4855 5 5 -burn   # double then fight; 3-6 mana
+4856 3 4   # 2-mana 2/1, landfall intimidate
+4857 5 5   # 6-mana exile all creatures
+4858 3 5 r:legendary   # 4-mana 3/3; legend ETBs return artifacts
+4859 5 5   # aura that draws two and grants flying
+4860 2 2   # 5-mana slow draw artifact
+4861 7 7   # Thragtusk
+4862 5 5 ?:x-spells   # 3-color 1/1 that grows a creature each turn; X copy; ps 6 with X spells
+4863 5 5   # 4-mana instant -4/-4
+4864 3 3 -e:graveyard   # 2-mana 1/2, opponent discards on death
+4865 4 5 r:tribe-hero   # 6-mana 5/5 trample, Hero support
+4866 2 2   # 1-mana 1/1 flier
+4867 2 3 -tutor r:tribe-spacecraft   # 2-mana land fetch; stations Spacecraft
+4868 4 5   # 3-mana 3/3; copies artifact tokens
+4869 2 2   # 5-mana 3/3
+4870 4 4   # 2-mana 3/2 can't block, Rats on death
+4871 3 3   # 2-mana 2/1 first strike on your turn
+4872 3 4 r:etb   # 4-mana 3/2 unblockable, returns own creature
+4873 2 2 -p:enchantments ?:heroic   # 4-mana 2/4; heroic enchantment bounce; ps 4 with targeting spells
+4874 2 4   # sac outlet ping
+4875 2 2   # 3-mana 1/3 flier
+4876 5 5   # 2-mana instant 2 damage
+4877 2 4 -card-advantage   # creature recursion loop; card-neutral
+4878 5 5   # 4-mana 4/3 flier
+4879 2 4   # 1-mana 1/1; delirium 3/3 flier
+4880 2 4   # sac outlet, draws later
+4881 4 4   # repeatable -2 toughness each turn on an enemy creature
+4882 1 1   # 4-mana 2/2 hand-size reducer
+4883 4 4   # WW 2/2 bushido, graveyard hate
+4884 4 4 ?:heroic   # 5-mana 4/5; heroic animates lands; ps 5 with targeting spells
+4885 5 5   # untapped green land with earthbend sink
+4886 3 4 r:ramp   # 7-mana 6/6, constellation pump
+4887 2 2 ?:speed   # 2-mana 0/4; max speed doubles draws; ps 5 with speed/aggro support
+4888 3 4 r:creatures   # 5-mana 4/4, team pump sink
+4889 1 1   # damage redirection to you
+4890 3 3   # 3-mana 1/1 flier plus 1/1
+4891 2 2 ?:heroic   # 2-mana 1/1 heroic clone; ps 4 with targeting spells
+4892 5 6 r:graveyard   # 4-mana 3/3, graveyard-leave tokens
+4893 5 5 -p:sacrifice   # 3-mana 1/4 deathtouch haste, makes Devils
+4894 4 4   # cheap reanimation with flashback
+4895 5 6 r:creatures   # 4-mana 2/2 flier, flier tokens when creatures enter
+4896 1 1 x   # commander-dependent sweeper; X is 0 in this format
+4897 3 3   # slow Fish token maker
+4898 5 5   # 5-mana 6/5, symmetric draw two
+4899 2 2   # 3-mana 2/2, red hoser sac

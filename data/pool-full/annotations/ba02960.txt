@@ -1,0 +1,40 @@
+2960 3 4 r:equipment !low
+2961 3 4 r:tribe-warrior
+2962 2 2
+2963 3 3
+2964 5 7 r:creatures # counter engine
+2965 3 4 r:enchantments !low # tapped land with late ability
+2966 6 7 r:ramp -e:enchantments # strong gold engine; Fisher
+2967 5 5 # 3-mana 2/2 flier plus counter
+2968 3 4 r:creatures -e:artifacts
+2969 4 4 # 4-mana flier + body
+2970 4 6 r:sacrifice # exploit draw two
+2971 2 2 !low
+2972 3 5 r:sacrifice # threaten
+2973 3 6 r:counters
+2974 5 5 ?:speed -e:graveyard # edict 2-mana
+2975 5 5 # 5/4 trample gain 5
+2976 3 4 r:creatures -p:sacrifice
+2977 4 7 r:lifegain # lifelink engine
+2978 3 5 r:spells -p:graveyard # emerge
+2979 1 1 -p:artifacts
+2980 7 7 # 6/6 flier vigilance persist
+2981 6 6 # cheap exile removal
+2982 4 4
+2983 3 3 !low
+2984 1 1 !low
+2985 3 4 r:ramp -e:artifacts
+2986 5 5 -e:spells # fuse: removal with trick; needs two colors U/R
+2987 1 1 x
+2988 4 4 # 2/3 reach deathtouch
+2989 3 3 -e:graveyard # bounce
+2990 3 5 r:sacrifice -tutor
+2991 2 2
+2992 4 4 # 4-mana 3/4 vigilance
+2993 6 7 r:spells # 4-mana 3/3 flier
+2994 4 4
+2995 7 7 -p:tokens # monarch plus token engine
+2996 5 5 -tutor # 5/4 first strike? 4/4 first strike body
+2997 3 3 -p:counters
+2998 5 5 # 4 dmg for 3 in red else 6
+2999 5 5 # 7-mana 9/5 trampler

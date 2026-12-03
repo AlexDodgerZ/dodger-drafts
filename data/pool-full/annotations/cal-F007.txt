@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # 4/5 flier for 3 once stationed; impulse draw each turn; bigger crew = faster station
+1 4 8 r:ramp   # mass reanimation; huge with a full yard
+2 4 5 -e:counters   # 5/4 for 5; sac fodder turns attacks into cards
+3 4 5   # 3/2 tapper on landfall
+4 5 6 r:ramp   # life-for-cards engine, BBB
+5 3 6 r:creatures   # value only with a creature-heavy deck
+6 6 6 +removal   # swap your worst creature for their best
+7 2 4 -e:graveyard r:tribe-goblin|shaman   # kinship needs Goblins/Shamans
+8 2 2   # mild tempo, durdle
+9 6 7 -ramp +removal r:ramp   # 7-mana steal anything
+10 5 5   # 3/2 for 3 with card advantage on attack
+11 4 4   # 6-mana double bounce/tuck
+12 3 5 -card-advantage r:sacrifice   # threaten plus rummage
+13 4 5   # 4 face + 1 ping, flips to 4/4 prowess
+14 4 4 +removal   # turn their bomb into your worst creature

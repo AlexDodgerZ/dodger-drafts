@@ -1,0 +1,100 @@
+4200 2 4 r:multicolor   # 1-mana 1/1; tapper/first strike need W and R
+4201 3 3 ?:dice   # 4-mana 3/3; dice-roll payoff, ps ~5 with dice cards
+4202 2 2 -removal   # land-creature exile is near-dead; 4 to face
+4203 7 7   # four 2/2 Squirrels for 5, stay as 1/1s
+4204 2 2   # commander/monarch text dead in 1v1; 3-mana 2/3
+4205 5 5 -p:artifacts   # evasive 2-drop that blanks a blocker or threat each attack
+4206 3 4 r:vehicles   # 3-mana 3/3; mana sink for Vehicles/Mounts
+4207 6 7   # grows with land drops; earthbend each attack
+4208 1 1 -recursion -p:graveyard   # graveyard hate
+4209 4 5 -e:counters   # 2-mana 2/1 flier; grants flying to countered creatures
+4210 4 5 -p:graveyard r:spells   # Done is a good tempo spell; Said regrows a spell
+4211 1 1   # equipment hoser, mostly sideboard
+4212 2 6 +removal   # swap junk artifact (Treasure/Clue) for their best creature
+4213 1 1 x   # one-color hoser
+4214 1 1   # 9-mana reset
+4215 3 3   # symmetric flier sweeper
+4216 5 5   # cantrip 2-drop
+4217 4 6 -p:sacrifice r:artifacts   # sac outlet itself; needs artifacts to convert
+4218 4 4 +combat-trick   # mass persist trick
+4219 5 6   # 5-mana 3/5 flier; bargain drain with fodder
+4220 5 6 r:tokens   # 4/3 that pumps the team; go-wide
+4221 4 4   # 3-mana 3/2 flash
+4222 3 5   # cast from graveyard engine; better with self-mill
+4223 5 5   # first strike Treasure maker, offspring for two bodies
+4224 2 2   # destroy enchanted permanent; narrow
+4225 5 5   # deathtouch + afterlife
+4226 3 6 r:tribe-knight   # Knight lord
+4227 2 2   # 4-mana 1/4
+4228 4 5 r:big-creatures   # opponent usually gets to 3 creatures; free two creatures
+4229 4 4 e:graveyard -p:graveyard   # pick 1 of 4 + flashback; flashback self-sufficient
+4230 4 4   # dig 5, take one
+4231 2 2 -p:sacrifice   # regenerate by sacrificing Forests
+4232 5 5   # tap-down cantrip
+4233 4 4 -p:graveyard   # crew 2 3/4, regrows small creatures
+4234 3 3   # 2/2 with mana sinks
+4235 4 6 r:ramp   # 8-mana 8/5 that kills creatures
+4236 8 9 r:ramp   # 7-mana bomb
+4237 4 4   # hard-to-kill 2/2 flanker
+4238 3 6 -tutor r:artifacts   # partner dead; Soldier per artifact turn
+4239 2 2   # cipher discard
+4240 4 5 r:legendary   # 3/2 ETB draw keeps card with a legend
+4241 3 6 r:artifacts   # animates 4+ MV artifacts/enchantments
+4242 6 7 r:ramp !low   # 5 dmg each upkeep; life 5 risky vs fliers/burn
+4243 3 4 r:creatures   # counts all creatures, doesn't untap
+4244 4 4   # 2/1 with flying sink, sac to draw
+4245 3 3   # cheap WU mana rock
+4246 5 5 -p:graveyard   # 3/2 flier discard + unearth
+4247 3 3   # 1-mana counter + untap
+4248 4 4   # 2/3 flier cycling
+4249 5 6 r:sacrifice   # dies into a 5/5
+4250 7 7   # grows on every spell from either player
+4251 3 4 r:multicolor   # 2-mana 3/1; loot needs a U or R permanent
+4252 4 6 r:tribe-knight   # 3/4 Knight lord
+4253 1 4 r:discard   # cycling payoff, does nothing alone
+4254 6 6   # 2-mana instant 3 damage
+4255 4 4 -p:sacrifice   # repeatable draw for life; flip side rarely matters
+4256 6 6   # 5/4 trample + one-sided ping sweep
+4257 2 2   # shroud aura that returns
+4258 4 5   # 2/1 flier discard; affinity
+4259 4 4   # 5-mana 4/4 flier
+4260 1 1   # mill trigger, weak
+4261 3 3   # 5-mana 4/5, morbid lifegain
+4262 7 7   # 5/4 flier with team pump triggers
+4263 3 3   # 1/4 blocker, artifact hate
+4264 5 5   # 2/5 wall with Powerstones and late card draw
+4265 6 7 r:etb   # 3/1 flier tempo; blinks own ETB creatures
+4266 4 4 -p:graveyard   # regrow two creatures or exile best card
+4267 3 3   # cantrip first strike
+4268 4 4   # 1/4 flier copier
+4269 5 5   # ramp for creatures
+4270 3 3   # 2/2 artifact kill
+4271 2 2   # weak ping equipment
+4272 2 3 r:artifacts   # 2/3; historic convoke
+4273 4 4   # 2-drop with late mana sink
+4274 2 4 r:etb   # rebuy own ETB permanents
+4275 3 4   # 3/1; sac for unblockable
+4276 3 3   # 3/1 artifact
+4277 5 5   # 6-mana 5/5 trample, protections
+4278 4 4 ?:venture   # 5-mana 3/3 flier; venture ps ~5 with venture/dungeon support
+4279 1 1   # useless
+4280 4 4 -p:artifacts   # bounce walker; ultimate rarely reached
+4281 4 5 r:sacrifice   # 4-mana 3/3 trample, morbid 5/5
+4282 4 4 -p:counters   # 2/2 first strike, bloodthirst self-contained
+4283 3 5 r:card-draw   # team pump by cards drawn this turn
+4284 4 5 -p:graveyard r:enchantments   # reanimates artifact/enchantment + impulse two
+4285 5 6 -p:graveyard r:artifacts   # 4/6 deathtouch; artifact abilities in yard
+4286 2 2   # 1-mana 1/2 firebreather
+4287 2 3 r:sacrifice   # colorless land; Zombie when sacrificed
+4288 1 1   # weak
+4289 5 5   # double bounce
+4290 3 5 r:counters   # suspend spreads counters; payoff for counters
+4291 3 3   # 2/1 first strike on your turn
+4292 1 1   # useless
+4293 3 3   # 1/2 flier, crime drain
+4294 3 5 -p:graveyard   # self-mill on landfall; token burst
+4295 4 6 -p:graveyard r:multicolor   # converge regrowth
+4296 2 3 r:etb   # 1/3 flier; rebuy ETB permanents
+4297 6 6   # 4-mana instant kill
+4298 1 1   # useless
+4299 5 7 -p:graveyard r:ramp   # 7-mana 5/3 menace killer, unearth

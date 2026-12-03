@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:big-creatures   # charge counters not +1/+1; station likes big power
+1 5 8   # 7-mana mass reanimation; huge with a stocked yard
+2 4 5   # 5/4 for 5; sac fodder makes it a card engine
+3 4 5   # 3/2 tapper on landfall
+4 5 6 r:ramp   # life-as-mana engine; risky vs aggro
+5 5 7 r:creatures   # every creature cast becomes two
+6 6 7 +removal r:tokens   # swap your worst (token) for their best
+7 2 3 -e:graveyard r:tribe-goblin|shaman   # weak kinship; opponent discards
+8 2 2   # mild tempo enchantment
+9 6 7 -ramp r:ramp   # 7-mana steal anything
+10 6 6   # recurring card advantage on a 3-drop attacker
+11 5 5   # expensive double bounce/tuck
+12 3 6 -card-advantage r:sacrifice   # threaten + loot; great with sac outlet
+13 5 6 r:burn   # 4 face + ping; flip side boosts noncreature damage
+14 4 5 +removal r:tokens !low   # turn their bomb into a copy of a token

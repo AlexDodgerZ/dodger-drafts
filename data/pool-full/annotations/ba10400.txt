@@ -1,0 +1,100 @@
+10400 4 4 !low
+10401 7 7 -p:graveyard
+10402 3 3
+10403 5 6 r:creatures
+10404 4 5 r:multicolor -p:sacrifice
+10405 3 5 r:creatures
+10406 3 5 r:multicolor !low
+10407 6 6
+10408 3 3
+10409 3 3
+10410 2 2 -tutor
+10411 3 3
+10412 5 7 r:spells r:multicolor
+10413 4 4
+10414 2 2 !low
+10415 4 4
+10416 3 6 r:multicolor r:tribe-human !low
+10417 3 3
+10418 5 5 -e:counters
+10419 4 7 r:equipment
+10420 2 2
+10421 5 5
+10422 4 4 -p:graveyard
+10423 4 4
+10424 3 5 r:creatures -p:graveyard
+10425 2 4 r:lifegain !low # pay life for big token
+10426 4 4 -p:graveyard
+10427 4 4
+10428 4 4 -p:graveyard
+10429 3 5 r:landfall !low -p:graveyard
+10430 1 1 x
+10431 1 1 x
+10432 3 3
+10433 2 2
+10434 3 6 r:tokens
+10435 2 6 r:graveyard !low # mills self, fuels graveyard/reanimation; 7/7 for 7
+10436 1 1 x # symmetric combo piece
+10437 4 4 r:discard -e:graveyard
+10438 3 3
+10439 5 5
+10440 3 6 r:graveyard
+10441 2 2
+10442 3 3
+10443 3 3
+10444 4 4 -e:graveyard
+10445 3 3
+10446 3 6 r:tribe-rat r:graveyard
+10447 2 2
+10448 4 4
+10449 5 5 !low
+10450 3 3 -tutor +fixing
+10451 1 1
+10452 6 6
+10453 3 3
+10454 3 3 -e:counters # self-mill land flip is random
+10455 1 1 x -e:artifacts
+10456 5 7 r:creatures r:multicolor !low
+10457 3 5 r:artifacts !low
+10458 1 1
+10459 3 3
+10460 3 3
+10461 3 3
+10462 3 3 !low
+10463 1 1
+10464 3 3
+10465 1 1 x -p:enchantments
+10466 3 3
+10467 2 2 -e:artifacts -p:artifacts # defender 3/3 for 2
+10468 5 5
+10469 1 1 x
+10470 3 3
+10471 4 4
+10472 6 6 -e:graveyard
+10473 1 3 r:tribe-goblin -p:sacrifice
+10474 3 3 -e:counters
+10475 5 5
+10476 4 4
+10477 6 6 r:multicolor
+10478 4 6 r:creatures -p:sacrifice -e:lifegain # Food from deaths
+10479 3 4 r:creatures
+10480 4 4
+10481 3 3
+10482 2 4 r:tribe-cleric -p:sacrifice
+10483 6 8 r:creatures
+10484 2 5 r:tribe-human|cleric|rogue|warrior|wizard !low # party
+10485 1 1 ?:explore !low # explore payoff; ps would be 3
+10486 3 3
+10487 2 2 -p:graveyard
+10488 3 6 r:spells !low # targets: auras, pump
+10489 2 2 -e:graveyard
+10490 5 7 r:creatures -p:graveyard
+10491 3 4 r:graveyard
+10492 2 2
+10493 4 4
+10494 2 7 r:snow
+10495 3 3
+10496 1 1
+10497 3 3 r:discard
+10498 3 3
+10499 3 4 r:creatures

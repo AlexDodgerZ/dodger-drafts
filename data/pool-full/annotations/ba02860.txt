@@ -1,0 +1,100 @@
+2860 1 1 -e:artifacts
+2861 2 2 -e:spells
+2862 4 4 -e:enchantments # 5-mana 3/3 flier
+2863 4 5 r:spells -ramp -e:tokens # two 2/2 bodies, more on opp turn
+2864 6 6 -e:counters -e:tokens # flexible X removal instant
+2865 3 5 r:sacrifice -e:lifegain -e:tokens # clue each turn; payoff with sac
+2866 5 6 r:counters # 3-mana 3/3 with damage reflect
+2867 3 3 # random discard hurts
+2868 2 5 r:artifacts ?:poison # poison payoff
+2869 3 4 r:burn !low
+2870 3 5 r:big-creatures # doubles power; slow
+2871 3 3 -p:enchantments # 3-mana gold cantrip 2 life
+2872 4 4 ?:oil -e:artifacts # ETB X by oil; mostly 4/2; ps 5 with oil
+2873 5 5 # good 2-drop with firebreathing
+2874 3 3 -e:artifacts # tapper at life cost
+2875 3 5 r:tribe-plains !low
+2876 7 8 r:enchantments # 5-mana 6/6 trampler
+2877 2 3 # mostly marginal
+2878 1 1
+2879 3 3 -e:graveyard -e:spells # discard
+2880 5 5 -e:spells # cheap bounce
+2881 3 6 r:spells # coin flip
+2882 4 4 -tutor # tutor for power<=2
+2883 4 4 # 2/4 flier gold
+2884 6 7 r:ramp -e:lifegain # needs colors; 5/5s
+2885 2 2 -e:spells # narrow
+2886 5 5 # 3/3 flier for 4 gold
+2887 3 5 r:creatures -e:enchantments # anthem +1/+0
+2888 3 3 -p:graveyard # aura recursion self
+2889 3 3 -e:graveyard # rebound loot
+2890 1 1
+2891 5 6 r:graveyard # 6-mana 4/5 raise two
+2892 1 1 x # multiplayer-ish; 8 mana
+2893 3 3 # vanishing 5/5 shroud for 4
+2894 3 5 r:sacrifice # sac outlet
+2895 5 5 # explore first strike
+2896 1 1
+2897 3 3 ?:faerie !low # 2-mana flash flier; counter needs faeries
+2898 3 5 r:legendary -e:artifacts # +3/+2 equipment
+2899 1 1 !low # life swap
+2900 3 3 # 3/2 body
+2901 2 2
+2902 3 3 # evasion equipment
+2903 4 4 ?:mutate -burn !low # 3/4 for 4; mutate pings
+2904 1 1
+2905 5 5 # extra turn, 5 mana
+2906 2 2
+2907 6 6 # 8-mana wrath on a body
+2908 4 4 !low # 2/2 menace
+2909 5 5 -e:tokens # two bodies first strike
+2910 5 5 -p:sacrifice # 4/3 body plus tokens
+2911 5 5 # 8-mana wrath on 7/7
+2912 7 7 -e:tokens # 5-mana flier that snowballs
+2913 4 6 r:creatures -e:tokens # token engine; 1-mana
+2914 5 7 r:ramp # 5/4 draws many
+2915 2 3 r:multicolor !low # three-color
+2916 2 2 
+2917 4 6 r:artifacts # token each upkeep
+2918 3 3
+2919 5 7 r:lifegain -e:lifegain ?:ascend !low # 2/4 flier; city's blessing
+2920 4 4 -p:sacrifice -e:spells # -2/-2 sweep
+2921 2 2 !low
+2922 3 5 r:artifacts !low
+2923 5 5
+2924 4 5 r:tribe-ally
+2925 3 4 r:counters -p:sacrifice !low
+2926 5 6 r:creatures -ramp -e:enchantments # premium 1-drop token
+2927 1 3 r:enchantments !low
+2928 3 6 r:spells
+2929 2 2
+2930 4 4 # utility land token maker
+2931 3 5 r:artifacts
+2932 1 1 x
+2933 4 5 r:sacrifice # 4/3 reach plus treasure
+2934 4 5 r:sacrifice # edict body
+2935 5 5 -e:tokens -fixing -ramp # slow removal, needs untap
+2936 2 2
+2937 1 1
+2938 1 1
+2939 7 7 # premium instant removal
+2940 3 3
+2941 2 3 r:ramp !low
+2942 6 6 -p:graveyard # 4/4 stun body
+2943 1 1
+2944 1 1
+2945 1 1
+2946 2 2
+2947 2 2
+2948 3 6 r:spells # 2-mana wall into bounce-all 7/8
+2949 1 1 !low -removal -p:artifacts -p:sacrifice
+2950 1 1 -removal -p:sacrifice
+2951 8 8 # 4-mana 2/5 flier bomb
+2952 5 5 # detain two
+2953 2 2 -tutor
+2954 4 5 r:creatures # 2-drop with growth each attack
+2955 1 3 r:tribe-cleric
+2956 3 3
+2957 7 7 # 6/6 trampler card advantage
+2958 3 3
+2959 3 4 r:creatures -removal

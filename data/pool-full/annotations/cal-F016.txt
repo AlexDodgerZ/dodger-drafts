@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:creatures   # 4/5 flier at 7 charge; tap creatures to station; charge counters are not +1/+1
+1 4 7 r:ramp   # 7-mana mass reanimate; great with full graveyard and ramp
+2 4 5   # 5-mana 5/4; sac fodder turns attacks into draws
+3 4 5   # 3/2 with tapper/untap on each land drop; extra landfall better
+4 6 7 r:ramp   # card-advantage engine; life cost real
+5 2 4 r:creatures !low   # random tutor needs matched P+T creature counts
+6 6 7 r:tokens   # swap your worst creature for their best
+7 2 4 -e:graveyard r:tribe-goblin|shaman   # kinship discard needs Goblins/Shamans
+8 2 2   # opposing permanents enter tapped; minor tempo
+9 5 7 -ramp r:ramp   # 7-mana steal anything; seeded ramp role wrong
+10 6 6   # raid card advantage on a 3-drop
+11 5 5   # 6-mana two-for-one tempo
+12 2 5 r:sacrifice   # threaten with rummage; needs sac outlet
+13 4 5 r:burn   # 4 to face + 1 ping; flipped side amplifies noncreature damage
+14 4 5 r:tokens   # turn a bomb into a token copy or vice versa

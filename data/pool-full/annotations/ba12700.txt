@@ -1,0 +1,100 @@
+12700 2 2 # 0/5 defender flier, morph
+12701 4 5 r:creatures # convoke, gain 4
+12702 5 5 # cheap exile, limited to power<=2
+12703 1 1
+12704 2 3 r:spells !low # 7 mana
+12705 3 3 -removal # 2/1 shock face
+12706 2 2 -e:tokens # needs aura
+12707 3 3 # discard 2 foretell
+12708 5 5
+12709 2 2 -e:artifacts # 1/3 for 3
+12710 5 5 # mana dork creature-only
+12711 1 1
+12712 4 4 -p:sacrifice # land plus draw adventure
+12713 8 8
+12714 5 5 # 6/5 cycles for land
+12715 5 5
+12716 4 4 # 2/2 flier 4 mana pro-black
+12717 2 4 r:spells # copies their creatures temporarily
+12718 2 2 -removal # 2/1 plainswalk
+12719 3 4 r:spells
+12720 3 3 -p:enchantments -e:lifegain # 1/4 reach
+12721 6 6 +removal -e:graveyard # 6/6 plus reanimate-ish for 6
+12722 3 3 -e:artifacts # 2/1 changeling
+12723 2 4 r:vehicles -p:graveyard # tutor vehicle
+12724 5 5 -p:graveyard # RW X removal
+12725 2 2 -e:artifacts
+12726 2 2 -e:graveyard
+12727 1 1 -e:artifacts -p:spells !low # needs Adventures; no tag
+12728 3 3
+12729 6 7 -e:counters r:sacrifice # 3 to each creature sweeper body
+12730 4 4
+12731 7 7 -removal ?:venture # 5/5 for 3 after bounce; token engine
+12732 4 4 -e:counters
+12733 3 3 -e:artifacts
+12734 4 4 -e:artifacts
+12735 2 2 -e:spells
+12736 3 6 -p:graveyard r:artifacts r:enchantments # power from noncreature permanents
+12737 6 6
+12738 3 3
+12739 3 4 # exploit
+12740 3 3 -p:sacrifice
+12741 6 6 -p:sacrifice
+12742 7 8
+12743 1 1
+12744 4 5 -p:graveyard r:lifegain
+12745 4 6 r:graveyard
+12746 3 3
+12747 4 6 r:spells
+12748 2 2 -e:lifegain
+12749 1 1 -p:spells
+12750 3 3 -e:graveyard
+12751 5 5
+12752 3 5 r:burn
+12753 3 6 r:creatures !low # 5/5 flier for 3 once stationed
+12754 2 2
+12755 2 2
+12756 3 3
+12757 1 1
+12758 3 3
+12759 3 3
+12760 4 4
+12761 6 6
+12762 4 5 r:equipment
+12763 4 5 r:burn
+12764 1 1 x # commander-only background
+12765 2 2
+12766 4 5 r:sacrifice # descend trigger
+12767 3 4 -e:artifacts r:graveyard !low
+12768 2 2
+12769 4 4 -tutor
+12770 5 5
+12771 3 3 # draft-matters ignored
+12772 3 3
+12773 3 3 -p:vehicles -e:counters
+12774 4 4 -e:artifacts
+12775 2 2 # artifact/enchantment removal only
+12776 6 6
+12777 5 7 -p:graveyard r:tokens # tokens get +1/+1, adventure makes a token
+12778 4 4
+12779 2 3 r:tribe-ally
+12780 3 3 -e:lifegain
+12781 7 7
+12782 7 8 r:creatures
+12783 3 6 r:tokens !low # destroy own tokens, get 4/4 flyers
+12784 5 5 -e:lifegain
+12785 2 2
+12786 4 6 r:big-creatures # blitz 4+ MV creatures draw cards
+12787 2 2
+12788 2 2
+12789 3 3
+12790 3 3
+12791 5 6 r:artifacts
+12792 4 4 -e:counters
+12793 4 4 -e:graveyard
+12794 2 2
+12795 5 5
+12796 6 6
+12797 5 5
+12798 8 8 -e:lifegain
+12799 5 5 -p:graveyard

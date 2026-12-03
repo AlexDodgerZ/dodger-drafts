@@ -1,0 +1,100 @@
+5800 3 5   # constellation drain (seeded P:enchantments)
+5801 3 5 r:equipment
+5802 8 8   # 5/3 trample, 3 life, 4/4 on death
+5803 5 5   # 6/6 for 6
+5804 4 4
+5805 5 5 -p:graveyard   # self-recursion
+5806 2 2
+5807 4 4
+5808 5 6 r:tribe-vampire   # BBB; vampire lord when top is black
+5809 3 3
+5810 3 5 -p:graveyard r:enchantments   # wants Auras; self-recursion
+5811 5 6 r:ramp   # 7-mana refill engine
+5812 2 2
+5813 6 6
+5814 4 4
+5815 1 1   # needs opponent ahead on lands
+5816 2 4 -p:graveyard -p:counters r:etb   # flicker; flashback is self-sufficient
+5817 6 6
+5818 1 1   # graveyard hate
+5819 2 2
+5820 3 4   # sac outlet wants fodder (seeded P:sacrifice)
+5821 1 1
+5822 3 4 r:ramp !low   # control opponent's combat; waterbend 10 for a full turn
+5823 4 4
+5824 1 5 -tutor r:counters   # counter doubler; partner tutor irrelevant
+5825 1 1   # mono-type land, no better than a basic
+5826 5 6   # menace + sac ping (seeded P:sacrifice)
+5827 5 5
+5828 6 7 r:creatures   # convoke gives flying counters
+5829 2 2
+5830 4 4
+5831 5 5
+5832 5 5
+5833 2 2
+5834 3 6   # delirium (seeded P:graveyard)
+5835 3 3
+5836 5 5   # mana creature with late transform
+5837 1 1
+5838 3 5 -tutor r:multicolor   # land search; five-color payoff
+5839 4 4
+5840 3 6   # expensive noncreature spells (seeded P:spells,graveyard)
+5841 7 7
+5842 5 6 r:ramp
+5843 3 5   # repeatable bounce with fodder (seeded P:sacrifice)
+5844 4 5 r:card-draw
+5845 3 4 -e:graveyard r:discard
+5846 2 2
+5847 4 4
+5848 5 5
+5849 4 4
+5850 3 3
+5851 1 5 -p:counters r:artifacts   # needs artifacts to eat
+5852 3 4 r:tribe-goblin
+5853 1 1
+5854 3 6 -p:counters r:tribe-elf   # multikicker elf lord
+5855 5 6 r:tribe-human   # human lord; flips to wolf factory
+5856 4 4
+5857 3 5 r:ramp   # 7-mana destroy any permanent, recurs
+5858 1 1
+5859 7 7   # cantrip removal aura
+5860 5 5   # MDFC: 3/2 or dig
+5861 2 2
+5862 1 1
+5863 4 4
+5864 2 2
+5865 5 5
+5866 3 6 r:devotion-R   # counts red permanents
+5867 3 4 r:counters
+5868 4 4
+5869 4 5   # grows on targeting spells (seeded P:spells)
+5870 3 3
+5871 2 2
+5872 4 4
+5873 4 4
+5874 7 7
+5875 3 3
+5876 3 3
+5877 2 2
+5878 3 3
+5879 2 2 -removal   # face/planeswalker only
+5880 5 5
+5881 5 6 r:etb   # clone your best creature; 7-mana trigger doubler
+5882 1 5 -p:enchantments -removal   # spells payoff (seeded P:spells), player/walker only
+5883 5 6   # reanimates a creature (seeded P:graveyard)
+5884 2 2
+5885 3 3
+5886 8 8   # 4/4 flier with two -1/-1 sweeps
+5887 3 3 -p:graveyard   # flashback is self-sufficient
+5888 5 6 -p:artifacts r:enchantments   # Aura payoff
+5889 1 3 r:ramp   # 10 mana
+5890 3 6 -removal -sweeper   # lifegain explore (seeded P:lifegain); wipe at 20 unrealistic
+5891 1 1
+5892 1 1   # 2/2 in a basics deck
+5893 3 4 r:artifacts
+5894 3 3
+5895 1 5 r:tribe-any
+5896 3 3
+5897 1 4 r:tribe-wolf|werewolf
+5898 3 3
+5899 2 2

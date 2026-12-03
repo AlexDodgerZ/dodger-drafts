@@ -1,0 +1,100 @@
+1600 2 2
+1601 7 8 r:ramp   # 8/8 trampler that doubles green mana
+1602 3 3
+1603 5 6   # pings on every death
+1604 3 3   # slow burn
+1605 2 3 r:tokens   # 1v1 swap; better if your only creature is a token
+1606 4 4
+1607 2 2
+1608 5 5   # lands-count body with ward
+1609 2 3 r:tribe-cleric
+1610 9 9 -p:graveyard   # self-mills; zombie every turn
+1611 4 6   # cost cut by creature cards in yard
+1612 3 3 -tutor   # land ramp; kicker optional
+1613 3 3   # symmetric upkeep edict on a 4/3
+1614 3 3
+1615 5 5 -p:graveyard   # Blood + two-card raise dead
+1616 5 5   # flexible spree
+1617 3 4 r:creatures
+1618 3 3
+1619 3 5 r:counters
+1620 6 7 r:sacrifice   # 3/3 + three tokens on death
+1621 3 3
+1622 4 5 -p:sacrifice r:etb   # temporary removal; flicker own ETB
+1623 3 3
+1624 3 3
+1625 6 6 -p:sacrifice   # 4/5 that stuns twice then draws
+1626 2 2
+1627 2 2 -p:enchantments
+1628 2 4   # snow pump
+1629 3 3
+1630 5 5
+1631 3 3
+1632 7 7   # O-ring on a 4/3
+1633 6 6
+1634 3 6 r:tribe-any   # 7-mana changeling lord
+1635 4 6   # delirium token each attack
+1636 6 6
+1637 2 2
+1638 3 4 r:sacrifice   # kills X/1 or draws two off own death
+1639 1 1 x   # opponent-color life hoser
+1640 1 1
+1641 3 3
+1642 2 2 -p:sacrifice   # painful B land; ultimate too costly
+1643 6 7 r:ramp
+1644 7 7 -p:artifacts   # counters every combat + doubling
+1645 3 3
+1646 2 2
+1647 7 7
+1648 3 3
+1649 2 2
+1650 3 6 r:tokens   # grows/unblockable from non-cast creatures
+1651 4 4
+1652 2 5 -p:artifacts r:tribe-cat   # affinity for Cats
+1653 4 6 r:tribe-spider|boar|bat|bear|bird|cat|dog|frog|jackal|lizard|mouse|otter|rabbit|raccoon|rat|squirrel|turtle|wolf   # broad animal lord + Food
+1654 1 1
+1655 4 4
+1656 3 3
+1657 8 9 r:ramp   # X flier trample that draws
+1658 6 6   # 6/6 drain 3, refills on death
+1659 3 4 r:creatures   # free hasty attacker on creature reveals
+1660 4 6   # landfall tokens; station to flier
+1661 2 3
+1662 1 1
+1663 4 5 r:creatures   # modal Naturalize + team counters
+1664 1 6 -p:sacrifice r:artifacts   # needs ~3 artifacts sacrificed to function
+1665 4 7 r:card-draw   # second draw: team double strike + flying
+1666 3 4 r:tribe-gate
+1667 4 5 r:creatures
+1668 7 8 r:ramp   # 7-mana 6/6 flying trample shroud
+1669 2 3 -removal -sweeper r:etb   # mass flicker; fog-like trick
+1670 5 5 -p:graveyard   # self-mills; later reanimates
+1671 2 2
+1672 1 5 r:tribe-beast   # does nothing without Beasts
+1673 3 3
+1674 1 1
+1675 4 4 e:artifacts   # Treasure maker
+1676 7 7
+1677 4 5 -p:vehicles r:counters   # saddle not crew
+1678 4 6 r:big-creatures   # cheats big creatures from hand
+1679 3 3 -p:graveyard   # flashback is self-sufficient
+1680 4 5   # craft into 7/7 from a creature in yard
+1681 2 2 ?:poison   # poison clock; ps 3 with poison support
+1682 7 7
+1683 4 4
+1684 2 3 r:ramp   # 6-mana vanilla 6/4
+1685 4 4
+1686 3 5 r:tokens   # pings on each creature/artifact entering
+1687 3 3
+1688 3 3
+1689 2 2
+1690 2 4 r:artifacts   # metalcraft flier
+1691 1 5 r:tokens   # token anthem
+1692 5 5   # 4/4 reach crew 2, Clue on death
+1693 4 4 -p:graveyard   # encore is self-sufficient
+1694 6 6
+1695 2 2
+1696 4 4
+1697 2 5 r:big-creatures   # symmetric draw on power 4+
+1698 2 3
+1699 3 4   # sac outlet growing itself

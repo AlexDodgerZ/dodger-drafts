@@ -1,0 +1,100 @@
+3400 2 6 r:lifegain   # team +2/+2 once 7 above starting life
+3401 3 5 r:tokens   # two team pumps; go-wide finisher
+3402 6 6   # 5/7 vigilance, exiles blockers
+3403 2 3 r:ramp   # 7-mana vanilla 6/7
+3404 5 5   # 2-drop mana creature, Treasure sink
+3405 5 5   # 1-mana neutralizing aura, coven exile
+3406 1 1   # vanilla 2/2 for 3
+3407 3 3   # free +2/+2
+3408 6 6   # 3/3 flier, Mutagen, counter-to-card sink
+3409 4 4 -e:graveyard   # two-card discard; flips to 2/2 flier
+3410 1 1   # no effect
+3411 4 4   # 2/1 cantrip, sometimes loot
+3412 3 3   # soft counter + 2/2 Army
+3413 2 4   # 4/5 for 4 must sac a colored permanent; tokens soften it (P:sacrifice kept)
+3414 4 4   # 3/3 with pump
+3415 2 2   # combat aura
+3416 8 8   # O-Ring on equipment, then copy it
+3417 5 5 +removal   # instant cantrip, neutralizes a creature in combat
+3418 3 3   # X spell, combat finisher at 6 mana
+3419 6 7 r:legendary   # one-sided double-power bite; cheap with legends
+3420 4 6 -p:graveyard -p:sacrifice r:tribe-insect   # 5/5; Insect recursion
+3421 2 3 r:sacrifice   # 1/1 death ping
+3422 6 6 -p:sacrifice   # 5/5 flying deathtouch, crew 3
+3423 3 3   # two free flash small creatures
+3424 5 6   # two-card reanimation with flashback; P:graveyard kept
+3425 2 4 r:tokens   # counters+haste on creatures entering this turn; learn = rummage
+3426 5 5   # 4/4 + Treasure
+3427 5 5   # 2-mana exile edict
+3428 2 2   # weak equipment
+3429 2 2   # 2/2 untapper
+3430 4 4   # repeatable card from opponent's library
+3431 4 4   # 2/2 any-color mana
+3432 5 6 r:ramp   # 12/8 vanilla for 6
+3433 8 8 -p:graveyard -p:sacrifice -p:spells   # exile + tax + reanimate
+3434 2 2   # 0/5 lifegain wall
+3435 1 1   # symmetrical
+3436 6 6   # premium equipment
+3437 1 1 x   # plainswalk only vs Plains
+3438 2 2   # symmetrical hand refill
+3439 1 1   # symmetrical counters
+3440 3 3   # 2/2 that taps four times
+3441 2 2   # draw three, then gives it away
+3442 5 5   # GGGGG 4/4 trample that grows
+3443 3 4   # 3/4 landfall ping; P:landfall kept
+3444 3 4 r:tribe-wolf|werewolf   # 2/2 trample; P:spells kept
+3445 4 6   # cost drops with creature cards in GY; P:graveyard kept
+3446 6 7 -p:sacrifice   # clues on landfall; P:landfall kept
+3447 4 5 r:spells   # 1/4 + 2/2, bigger with multiple spells
+3448 1 1   # coin-flip extra turn
+3449 6 6   # 2/3 reach, counter + lifelink each combat
+3450 3 6 -p:sacrifice r:artifacts   # 6-mana 4/4; artifact sac gives 4 divided damage
+3451 1 1   # 1/1 with weak prevention
+3452 2 3 r:tribe-frog|rabbit|raccoon|squirrel   # colorless/creature-green land
+3453 3 4 r:enchantments   # 4/4 for 5; Auras make Saprolings
+3454 5 5   # 3/3 flier + two Mites
+3455 6 6   # MDFC: card-flow 2/2 or 3/3 flier with sink
+3456 8 8   # 3/3 + Swords to Plowshares copy
+3457 6 6   # 4/4 that explores each combat
+3458 5 5   # instant dig for land or card
+3459 7 8 -p:graveyard r:lifegain   # 3/4 flying lifelink; reanimates by life gained
+3460 4 5 -p:graveyard r:etb   # copy token, jump-start
+3461 4 4   # 1/1 flier, regrows small creature or grows
+3462 4 4   # 4/6 with tap/untap on draws
+3463 4 6 r:equipment   # 3/3; Equipment make Ally tokens
+3464 3 3   # defensive trick
+3465 5 6 r:ramp   # 3/3 + Disenchant; squad copies with mana
+3466 4 5   # instant draw ~3-4; P:graveyard kept
+3467 2 2   # 2/2 with drawback
+3468 3 4 r:tribe-assassin   # extra combat; cheap with Assassins
+3469 3 3   # domain attack tax
+3470 2 2   # conditional counter
+3471 4 4 -p:graveyard   # raise dead with flashback
+3472 5 7 -p:sacrifice r:multicolor   # 4/4; red-mana impulse-burn engine
+3473 5 6 r:big-creatures   # 5/5 attacker; extra combat with power 7+
+3474 2 2   # weak shrinker
+3475 4 5 r:etb   # 3/3 flier tapping on creature ETB
+3476 1 1 x   # Conspiracy
+3477 3 3   # 7/3 trample that shuffles away
+3478 1 3 -p:graveyard r:discard   # returns cycling cards only
+3479 4 4 -p:artifacts   # 5/5 trample crew 3; Treasure counts opponent's artifacts
+3480 5 5   # 2/2 lifelink that grows
+3481 5 5   # instant kill attacker
+3482 5 5   # 5/4 flier, surveil on death
+3483 3 3   # 3/1 haste-granter
+3484 4 6 r:counters   # copies modified attackers
+3485 2 2   # 2/4 for 4, irrelevant ability
+3486 1 1 ?:colorless-mana   # needs {C}{C}; ps 6 with colorless sources
+3487 6 6   # flash lockdown aura
+3488 3 4 -p:graveyard r:tribe-spirit   # 4/2, sac shrink, soulshift
+3489 2 4 r:tribe-zombie   # BBB 2/2; Zombie swampwalk
+3490 5 7 r:tribe-wolf|werewolf   # draws on Wolf/Werewolf damage
+3491 2 5 r:tribe-shrine   # Monks per Shrine; P:spells kept
+3492 2 2   # fog
+3493 7 8 r:tribe-wizard   # modal: 5 damage / draw two / Shatter
+3494 4 4   # 3/3 for 3, mild upside
+3495 2 3 r:creatures   # 2/4 convoke
+3496 3 3   # vanilla 2/2 for 2
+3497 5 5   # 1-mana -2/-2
+3498 2 2 -tutor   # team 3/3 trick; Oko search irrelevant
+3499 4 4   # kills when it taps

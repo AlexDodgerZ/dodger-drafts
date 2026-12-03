@@ -1,0 +1,15 @@
+0 6 7 -p:counters r:creatures   # station via tapping creatures; charge counters not +1/+1; impulse engine
+1 4 7 r:ramp   # 7-mana mass reanimation; better with full yard and ramp
+2 4 5   # 5/4 for 5; attack-sac value with fodder
+3 4 5   # 3/2 tapper on landfall
+4 5 5 !low   # 6-mana BBB card-advantage engine, life cost
+5 3 5 r:creatures   # slow 6-mana value enchantment, needs many creatures
+6 6 6 +removal   # swap worst for their best
+7 2 4 -e:graveyard r:tribe-goblin|shaman   # kinship discard needs Goblins/Shamans
+8 2 2   # weak tempo enchantment
+9 6 7 -ramp +removal r:ramp   # 7-mana steal anything, split second
+10 6 6   # raid card advantage on a 3-drop
+11 4 4   # expensive double bounce/tuck
+12 3 5 r:sacrifice   # threaten + rummage; wants a sac outlet
+13 5 6   # 4 face + 1 ping; flip side is a prowess payoff
+14 4 4 +removal   # expensive polymorph removal

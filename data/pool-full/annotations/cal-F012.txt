@@ -1,0 +1,15 @@
+0 5 6 -p:counters r:big-creatures   # charge counters, not +1/+1; station faster with big creatures, impulse draw each station
+1 5 7   # late-game mass reanimation; seeded P:graveyard kept
+2 4 5   # 5/4 for 5, sac fodder (artifacts/sacrifice) turns attacks into cards
+3 4 5   # 3/2 tapper on landfall
+4 6 6   # card-advantage engine; life cost real but strong
+5 4 6 r:creatures   # each cast creature tutors another onto battlefield; slow 6-drop
+6 6 6 +removal   # swap worst creature for their best
+7 2 3 r:tribe-goblin|shaman -e:graveyard   # kinship discard is opponent's
+8 2 2   # mild tempo, durdly
+9 6 7 -ramp +removal r:ramp   # steal anything, 7 mana
+10 5 5   # card advantage on a 3-drop attacker
+11 4 4 +removal   # 6-mana two-for-one tempo
+12 3 5 -e:spells r:sacrifice   # threaten + rummage; sac outlet makes it removal
+13 4 5 r:burn   # 4 face + 1 ping; back side boosts noncreature damage
+14 4 4 -e:spells +removal   # copy effect, situational swing at 6 mana
