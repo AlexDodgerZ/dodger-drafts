@@ -9,7 +9,7 @@ Card data can be right and the offers still wrong: a package built around a them
 
 ## Setup
 
-Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/improvement-process.md` (what Alex wants from offers is under "Principles") and the offer findings in `docs/backlog.md`. The engine is `engine/engine.js`: `DEFAULT_CONFIG` holds every dial; `needWeight` decides which cards a pool attracts; `buildBundle` builds one bundle of a given style (spike, package, toolkit, flex, splash); `nextOffer` builds candidates per slot and picks a balanced set. `engine/sim.mjs` runs simulated drafters and prints the guardrails.
+Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/improvement-process.md` (what Alex wants from offers is under "Principles") and the offer findings in `docs/backlog.md`. The engine is `engine/engine.js`: `DEFAULT_CONFIG` holds every dial; `needWeight` decides which cards a pool attracts; `buildBundle` builds one bundle of a given style (spike, package, toolkit, flex, splash); `nextOffer` builds candidates per slot and picks a balanced set. `engine/sim.mjs` runs simulated drafters and prints the guardrails. Earlier experiments are written up in `data/experiments/`; read the ones that touch the same area first.
 
 ## 1. Choose one hypothesis
 
@@ -34,7 +34,7 @@ Save the overrides that turn it on as `data/experiments/NNN-short-name/overrides
 node tools/ab.mjs sim data/experiments/NNN-short-name/overrides.json 80
 ```
 
-It runs the simulator twice on the same seeds and prints every measure before and after, marked better or worse, plus the guardrails for both. Differences of a point or two at this size are noise; if the decision hangs on one, rerun with 150.
+It runs the simulator twice on the same seeds and prints every measure before and after, marked better or worse, plus the guardrails for both. Differences of a few points at this size are noise (the first experiment's 80-draft and 150-draft runs disagreed on most of them); if the decision hangs on one, rerun with 150. Don't change the engine or rebuild the card data while it runs, or the two halves won't be comparable.
 
 Then look at real offers where the problem was seen:
 
