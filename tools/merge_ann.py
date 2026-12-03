@@ -32,7 +32,9 @@ def main():
     ann = load_ann(ann_dir)
     errors, warnings = [], []
     missing = [i for i in range(len(cards)) if i not in ann]
-    if missing: errors.append(f"missing annotations for indexes {missing[:20]}")
+    if missing:
+        msg = f"missing annotations for {len(missing)} indexes, e.g. {missing[:20]}"
+        (warnings if os.environ.get("PARTIAL") else errors).append(msg)
     out = []
     for i, c in enumerate(cards):
         if i not in ann: continue
