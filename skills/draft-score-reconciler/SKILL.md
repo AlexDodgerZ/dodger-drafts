@@ -49,8 +49,9 @@ python3 tools/rescore_apply.py /tmp/rescore-key.json data/rescore/cycle-NNN/P1.t
 The rule, and why it is conservative: a score moves when the panel's median differs from the current score by 2 or more, or by 1 when all three gave the same number. A one-point difference of opinion is noise, and churning scores by a point each cycle would hide real movement. Needs are kept when two panelists named them; a gap nobody can name a reason for is closed. Cards the panel splits on by 3 or more are reported as contested and left alone.
 
 Read the output before moving on:
-- **Changes**: skim them. A move of 3 or more deserves a look at the card text; if the panel is plainly wrong (misread the card, scored it for multiplayer), delete that line and note it.
+- **Changes**: skim them. A move of 3 or more deserves a look at the card text; if the panel is plainly wrong (misread the card, scored it for multiplayer, used a near-miss tag as the need), delete that line and note it.
 - **Contested**: a wide split usually means the card is unusual, not that someone is careless. These go into the report for Alex; they are good candidates for him to settle with an example.
+- **Gaps waiting on a missing tag**: panelists who found no tag for what a card wants write it after a question mark, and the tool lists those. Pass them to the tag steward.
 - **Patterns**: if many cards of one kind moved the same way (all mana creatures up, all vanilla bodies down), that is a lesson for the scoring guide and the panel brief, and a reason to queue the rest of that kind next cycle. Add it to `docs/backlog.md`.
 
 ## 5. Check and report
