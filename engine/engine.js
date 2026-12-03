@@ -115,7 +115,8 @@ export function prepareCards(raw) {
     if ((c.keywords || []).some((k) => EVASION_KEYWORDS.has(k))) roles.add("evasion");
     if ((c.produced || []).filter((m) => "WUBRG".includes(m)).length >= 2) roles.add("fixing");
     // Landfall sources put extra lands onto the battlefield; a mana creature does not.
-    if (/search your library for [^.]*land|put [^.]*land cards? [^.]*onto the battlefield|additional land/i.test(text)) is.add("landfall");
+    // (Landcycling and tutors that put the land into your hand don't count.)
+    if (/search your library for [^.]*land[^.]*onto the battlefield|put [^.]*land cards? [^.]*onto the battlefield|additional land/i.test(text.replace(/\([^)]*\)/g, ""))) is.add("landfall");
     // Discard outlets (for madness and similar): your own discards and cycling, not making an opponent discard.
     if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || (c.keywords || []).includes("Cycling")) is.add("discard");
     // Mechanic enablers read from Scryfall text/keywords (never hand-tagged).
@@ -123,7 +124,8 @@ export function prepareCards(raw) {
     const has = (...k) => k.some((x) => kw.has(x));
     if (has("Infect", "Toxic", "Poisonous") || /poison counter/i.test(text)) is.add("poison");
     if (/venture into the dungeon|take the initiative/i.test(text)) is.add("venture");
-    if (has("Morph", "Megamorph", "Disguise", "Manifest", "Cloak", "Manifest dread") || /\bface[- ]down\b/i.test(text)) is.add("morph");
+    // Face-down creatures on the battlefield (not foretell or hideaway, which only exile cards face down).
+    if (has("Morph", "Megamorph", "Disguise", "Manifest", "Cloak", "Manifest dread") || /face-down (creature|permanent|spell)|turned face up|turn [^.]*face up|\bmanifests?\b/i.test(text)) is.add("morph");
     if (has("Scry", "Surveil") || /\b(scry|surveil) (\d|X)/i.test(text)) is.add("scry");
     if (has("Kicker", "Multikicker")) is.add("kicker");
     if (has("Explore") || /\bexplores?\b/i.test(text)) is.add("explore");
@@ -145,7 +147,7 @@ export function prepareCards(raw) {
     if (/\bmills?\b/i.test(text)) is.add("mill");
     // Interaction and its kinds (roles removal / burn / counterspell / sweeper come from the data).
     const own = text.replace(/"[^"]*"/g, ""); // without abilities this card grants to other things
-    if (text.split(/[.\n]/).some((s) => /to (its|their) owners?'s? hands?/i.test(s) && /\b(target|each|all)\b/i.test(s) && !/you control|you own/i.test(s))) is.add("bounce");
+    if (text.split(/[.\n]/).some((s) => /\breturn\b[^.]*\bto (its|their) owners?'s? hands?/i.test(s) && /\b(target|each|all)\b/i.test(s) && !/you control|you own|exiled|graveyard/i.test(s))) is.add("bounce");
     if (/(?:^|[\s(])tap (?:up to \w+ )?target (?!creature you control|permanent you control|land you control|artifact you control)/im.test(text)) is.add("tapper");
     if (/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) is.add("opp-discard");
     // Bounce is its own kind of interaction, not removal.

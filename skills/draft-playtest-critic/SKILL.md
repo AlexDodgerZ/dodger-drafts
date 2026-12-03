@@ -33,20 +33,24 @@ node tools/playtest.mjs start SEED --run RUN          # prints pick 1: three bun
 node tools/playtest.mjs pick SEED B --run RUN --why "one line"
 ```
 
-For each pick, before choosing, jot down (in your own scratch notes) what a person at the table would think:
+The state files are `data/playtests/RUN/<seed>.json`, one per seed; yours are the ones for your seeds. Keep scratch notes outside the repo (for example `/tmp/<your id>.md`).
+
+For each pick, before choosing, jot down in those notes what a person at the table would think:
 - Is each bundle a coherent thing to take, or three unrelated cards?
 - Does a card obviously need other cards to be worth playing, and are those cards in the bundle or already in your pool?
 - Is there a real choice, or is one bundle plainly best or all three plainly wrong for this pool?
 - From pick 7 on: do the bundles serve the deck you are building, with at most a splash or one flexible card, or are they pulling you into new colors?
 - What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?
 
-Then pick as your persona would. Don't peek: `reveal` before the draft is done spoils the blind judgment that makes this worth doing.
+Then pick as your persona would. Finish all your seeds blind before revealing any of them: once you have seen the engine's scores for one draft, you can't unsee how it rates cards.
 
 ### Reveal phase: compare with the engine
 
 ```
 node tools/playtest.mjs reveal SEED --run RUN
 ```
+
+Tag definitions are in `data/tags-v1.json` (for example, the `sacrifice` need means fodder to sacrifice, and token makers count as its sources). Read it before judging a tag wrong.
 
 This shows every offer with the bundle kinds, each card's scores (`unsupported→supported`), its is-tags, roles and needs, how well your pool supported it, which bundle the engine's own drafters would take, and the deck the engine would build from your pool. Go through it against your blind notes and look for:
 
@@ -78,7 +82,7 @@ One JSON object per line in `data/playtests/RUN/<your id>.findings.jsonl`:
 - `type`: tag, score, offer, cull, vocab, rule or praise.
 - `cards`: exact names as printed by the tool (triage rejects anything else). Empty for offer-level findings.
 - `claim`: one or two sentences that someone can verify from the card text or the pick. Quote the text that proves it.
-- `fix` (card-level findings only): ops in the `data/fixes` format, e.g. `ps=6 needs=tribe-goblin`, `needs-=graveyard`, `is+=wincon`. Never propose hand-adding a computed tag.
+- `fix`: for tag, score and cull findings, ops in the `data/fixes` format, e.g. `ps=6 needs=tribe-goblin`, `needs-=graveyard`, `is+=wincon` (never hand-add a computed tag). For rule findings, say in words how the text rule should change and name two or three other cards it gets wrong, so the fix can be tested.
 - `confidence`: high only when the card text settles it.
 
 Aim for the dozen findings per draft you would defend, not every thought you had. Finish with a three-line reply: drafts done, number of findings by type, and the single most important one.

@@ -41,7 +41,7 @@ for f in findings:
         for c in f["cards"]: by_card[(c, f["type"])].append(f)
 agreed = {k: v for k, v in by_card.items() if len({f["critic"] for f in v}) >= 2}
 single = {k: v for k, v in by_card.items() if k not in agreed}
-drafts = len(glob.glob(os.path.join(rdir, "[0-9]*.json")))
+drafts = len({f.get("seed") for f in findings if f.get("seed") is not None})  # drafts that produced findings
 complaints = [f for f in findings if f["type"] != "praise"]
 
 L = [f"# Triage: {run}", "",

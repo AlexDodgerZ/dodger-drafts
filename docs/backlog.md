@@ -25,3 +25,14 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 ## Engine
 - Color balance: synergy decks lean white, red, black (Alex's dial).
 - Culling: `cullAtOrBelow` exists and is off; culls need Alex's approval by category.
+
+## From the first playtest trial (trial-001, 3 Dec 2026; 4 drafts, 23 complaints, full list in data/playtests/trial-001/triage.md)
+- **Offer logic (candidate for the first experiment):** late package bundles (pick 7+) were built around themes the pool doesn't have: artifact packages at picks 9 and 11 for an artifact-free pool, a Doctor tribal package for a pool with no Doctors. After the pivot window a package should use a theme that is live in the pool or be self-contained.
+- **Offer logic:** the suggested deck splashed a third color with no fixing in the pool (two seeds).
+- **Support counted too generously:** lifegain payoffs showed as 75% supported with one weak source; threaten effects count token makers as support although they need a sacrifice outlet (vocabulary gap: `sac-outlet` as distinct from fodder); "leaves the graveyard" payoffs are satisfied by self-mill (vocabulary gap).
+- **Needs too broad (use `has:`):** Angelic Aberration (creatures with power or toughness 1 or less), United Battlefront and Kami of Industry (mana value 3 or less).
+- **Vocabulary:** count of a basic land type (Corrupt is tagged devotion-B).
+- **Scores:** Scoria Cat (2, critic says 4), Grim Wanderer (missing gap on sacrifice), Gutwrencher Oni (4 ignores its drawback).
+- **Cull candidates (need Alex's approval):** Enduring Renewal, Phyrexian Splicer.
+- Fixed already: landfall, bounce and morph text rules misfired (landcycling, exile-return effects, foretell/hideaway).
+
