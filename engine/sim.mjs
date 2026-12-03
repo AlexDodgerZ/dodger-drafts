@@ -1,0 +1,128 @@
+// Headless simulation harness for the bucket draft engine.
+// Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
+import fs from "node:fs";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue } from "./engine.js";
+
+const cards = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
+const N = +(process.argv[3] || 500);
+const overrides = process.argv[4] ? JSON.parse(fs.readFileSync(process.argv[4], "utf8")) : {};
+const cfg = { ...DEFAULT_CONFIG, ...overrides };
+
+// ---------- drafter personalities ----------
+// Each returns a score per bundle; the bot takes the highest.
+// Power and synergy drafters use the same player model as the engine (power ignores synergy);
+// loyal commits hard to its first two colors; random clicks.
+const BOTS = {
+  power: (b, pool, pick) => bundleValue(b, pool, pick, cfg, true),
+  synergy: (b, pool, pick) => bundleValue(b, pool, pick, cfg),
+  loyal: (b, pool, pick) => { const p = profile(pool.concat(b.cards)); const plan = pick >= 2 ? profile(pool).top : [];
+    return b.cards.reduce((s, c) => s + Math.pow(effValue(c, p), 1.5) * (plan.length < 2 || fits(c, plan) ? 1 : 0.05), 0); },
+  random: () => 0,
+};
+
+// Reference "typical player" used for choice balance: synergy-aware, soft pick.
+function choiceProbs(offer, pool, pick) {
+  const vals = offer.bundles.map((b) => BOTS.synergy(b, pool, pick));
+  const tau = 4; // value units; ~ one solid card's worth of difference
+  const mx = Math.max(...vals);
+  const e = vals.map((v) => Math.exp((v - mx) / tau));
+  const s = e.reduce((a, b) => a + b, 0);
+  return e.map((x) => x / s);
+}
+
+const results = {};
+const offerCount = new Map();
+const deckCount = new Map();
+let draftTotal = 0;
+for (const bot of Object.keys(BOTS)) {
+  const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
+    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
+  const memory = []; // seen-card sets from this simulated player's last 3 drafts
+  for (let d = 0; d < N; d++) {
+    const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
+    const st = createDraft(cards, seed, overrides, new Set(memory.flatMap((s) => [...s])));
+    const pr = rng(seed ^ 0x5eed);
+    try {
+      while (!isDone(st)) {
+        const offer = nextOffer(st);
+        for (const b of offer.bundles) for (const c of b.cards) offerCount.set(c.id, (offerCount.get(c.id) || 0) + 1);
+        const plan = profile(st.pool).top;
+        for (const b of offer.bundles) {
+          R.bundles++;
+          R.needyBad += needyUnsupported(b.cards, st.pool).length;
+          R.fixingOffered += b.cards.filter((c) => c.roles.includes("fixing")).length;
+          if (st.pick >= 6 && plan.length === 2) {
+            const off = b.cards.filter((c) => !c.land && !fits(c, plan)).length;
+            R.lateBundles++; if (off >= 2) R.latePivot++; if (off === 1) R.lateOneOff++;
+          }
+        }
+        const probs = choiceProbs(offer, st.pool, st.pick);
+        const ms = Math.max(...probs);
+        R.maxShare.push(ms); if (ms > 0.6) R.lopsided++; R.offers++; R.spread += offer.spread;
+        const pw = offer.bundles.map((b) => BOTS.power(b, st.pool, st.pick));
+        const sy = offer.bundles.map((b) => BOTS.synergy(b, st.pool, st.pick));
+        if (pw.indexOf(Math.max(...pw)) !== sy.indexOf(Math.max(...sy))) R.disagree++;
+        const scores = offer.bundles.map((b) => BOTS[bot](b, st.pool, st.pick));
+        const idx = bot === "random" ? Math.floor(pr() * 3) : scores.indexOf(Math.max(...scores));
+        pickBundle(st, idx);
+      }
+    } catch (e) { R.failed++; continue; }
+    draftTotal++;
+    memory.push(st.seen); if (memory.length > 3) memory.shift();
+    const deck = buildDeck(st.pool, cfg);
+    if (deck.viable) R.viable++;
+    if (deck.values.filter((v) => v >= 5).length >= 18) R.strong++;
+    R.playables += deck.playables;
+    R.rares += deck.rares; if (deck.rares >= 2 && deck.rares <= 5) R.rareOk++;
+    R.twoDrops += deck.cards.filter((c) => c.creature && c.cmc <= 2).length;
+    R.creatures += deck.creatures; if (deck.splash) R.splash++; R.deckLands += deck.lands.length;
+    R.score += deck.score;
+    const key = deck.colors.join("");
+    R.colors[key] = (R.colors[key] || 0) + 1;
+    const dp = profile(deck.cards);
+    deck.cards.forEach((c, i) => {
+      R.deckCards++;
+      if (c.pu <= 3) R.weakInDeck++;
+      if (deck.values[i] >= c.pu + 1.5) R.synergyRealized++;
+      deckCount.set(c.id, (deckCount.get(c.id) || 0) + 1);
+    });
+    for (const c of st.pool) { R.picks++; if (!c.land && !fits(c, deck.colors)) R.offColorPicks++; }
+  }
+  results[bot] = R;
+}
+
+const pct = (a, b) => (100 * a / Math.max(1, b)).toFixed(1) + "%";
+console.log(`Cards in pool: ${cards.length}   drafts per bot: ${N}`);
+console.log("bot      viable  deck-score  strong(18+@5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed");
+for (const [bot, R] of Object.entries(results)) {
+  const n = N - R.failed;
+  console.log(bot.padEnd(8),
+    pct(R.viable, n).padStart(6),
+    (R.score / n).toFixed(1).padStart(11),
+    pct(R.strong, n).padStart(14),
+    (R.playables / n).toFixed(1).padStart(14),
+    pct(R.weakInDeck, R.deckCards).padStart(20),
+    pct(R.synergyRealized, R.deckCards).padStart(17),
+    pct(R.lopsided, R.offers).padStart(16),
+    (R.maxShare.reduce((a, b) => a + b, 0) / R.maxShare.length).toFixed(2).padStart(15),
+    pct(R.disagree, R.offers).padStart(19),
+    pct(R.offColorPicks, R.picks).padStart(16),
+    String(R.failed).padStart(7));
+}
+console.log("\nbot      late-bundles:pivot(2+ off)  flex(1 off)  unsupported-synergy  rares/deck  rares-in-2-5  2-drop-creatures  creatures  splash  drafted-lands-played  fixing-offered/draft");
+for (const [bot, R] of Object.entries(results)) {
+  const n = N - R.failed;
+  console.log(bot.padEnd(8), pct(R.latePivot, R.lateBundles).padStart(26), pct(R.lateOneOff, R.lateBundles).padStart(12), String(R.needyBad).padStart(20),
+    (R.rares / n).toFixed(1).padStart(11), pct(R.rareOk, n).padStart(13), (R.twoDrops / n).toFixed(1).padStart(17), (R.creatures / n).toFixed(1).padStart(10),
+    pct(R.splash, n).padStart(7), (R.deckLands / n).toFixed(1).padStart(21), (R.fixingOffered / n).toFixed(1).padStart(21));
+}
+const offered = [...offerCount.values()];
+console.log(`\nVariety: ${offerCount.size}/${cards.length} cards offered at least once; ${deckCount.size}/${cards.length} made at least one deck.`);
+const perDraft = offered.map((v) => v / draftTotal).sort((a, b) => b - a);
+console.log(`Most-offered card appears in ${(100 * perDraft[0]).toFixed(1)}% of drafts; median card ${(100 * perDraft[Math.floor(perDraft.length / 2)]).toFixed(1)}%. Expected if uniform: ${(100 * 108 / cards.length).toFixed(1)}%.`);
+const top = [...offerCount.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5).map(([id, v]) => `${cards.find((c) => c.id === id).name} (${(100 * v / draftTotal).toFixed(0)}%)`);
+console.log("Most offered:", top.join(", "));
+const byPu = {};
+for (const c of cards) { const k = c.pu; byPu[k] ??= { n: 0, deck: 0 }; byPu[k].n++; byPu[k].deck += deckCount.get(c.id) || 0; }
+console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map(([k, v]) => `${k}:${(v.deck / v.n / draftTotal * 100).toFixed(1)}%`).join("  "));
+console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));

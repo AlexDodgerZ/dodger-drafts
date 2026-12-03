@@ -1,0 +1,11 @@
+{
+  "name": "dodger-drafts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sim": "node engine/sim.mjs data/cards.json 300",
+    "diag": "node engine/diag.mjs data/cards.json",
+    "build": "node tools/build_site.mjs",
+    "serve": "npm run build && python3 -m http.server 8000 -d site"
+  }
+}

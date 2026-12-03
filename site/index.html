@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bucket Draft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a game table, calm and readable; the cards are the show.
+   IDEA: a draft table — three bundles dealt in rows, your pile on the side.
+   PICTURE: the nine card frames themselves, coloured by their mana.
+   COLOUR and TYPE: deep slate table, the five mana colours as frame fields, brass accent; Cinzel titles, Source Sans body.
+   LAYOUT: bundles left as stacked rows with a Take button each; pool panel right, sticky; stacks under 900px. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#e9e6df,#15171c);--panel:light-dark(#fbfaf7,#1e2128);--ink:light-dark(#1d1c1a,#ece8df);--mute:light-dark(#5f5a52,#a8a296);
+  --line:light-dark(#d6d0c4,#30343d);--accent:light-dark(#8a5a12,#e0b25c);--accent-ink:light-dark(#fff,#1a1406);
+  --W:light-dark(#f3ecd6,#e9e0c4);--U:light-dark(#cfe0f3,#2b5a8f);--B:light-dark(#d6d0d8,#3b3540);--R:light-dark(#f4d2c6,#8f3424);--G:light-dark(#cfe5d4,#2d6142);
+  --M:light-dark(#efe0b0,#7a6424);--C:light-dark(#e2e3e5,#4b4f57);--L:light-dark(#e7dccb,#5a4a36)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(28px,4vw,40px)}h2{font-size:20px}
+button,input{font:inherit;font-size:16px}
+button{min-height:44px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer;font-weight:600}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+button.take{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+button.take:hover{filter:brightness(1.08)}
+input{min-height:44px;width:9em;padding:0 10px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--ink)}
+.top{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:20px max(4vw,16px) 8px}
+.top .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.status{color:var(--mute)}
+.wrap{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;padding:12px max(4vw,16px) 40px;max-width:1500px;margin:0 auto}
+.dbg{margin-top:8px}
+.bundle{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,250px));gap:12px}
+.card{display:flex;flex-direction:column;background:var(--f);border-radius:12px;padding:10px 12px;min-height:236px;border:2px solid color-mix(in srgb,var(--f) 70%,#000);color:var(--ink);text-decoration:none}
+.card:hover{transform:translateY(-2px)}
+.card .txt{display:flex;flex-direction:column;flex:1}
+.card.hasimg{padding:0;background:none;border:0;min-height:0;position:relative}
+.card.hasimg .txt{display:none}
+.card.hasimg.noimg{padding:10px 12px;background:var(--f);border:2px solid color-mix(in srgb,var(--f) 70%,#000);min-height:236px}
+.card.hasimg.noimg .txt{display:flex}
+.card.noimg .art,.card.noimg .badge{display:none}
+.art{display:block;width:100%;aspect-ratio:488/680;border-radius:4.75%/3.5%;background:var(--line)}
+.badge{position:absolute;top:8px;right:8px;background:#000c;color:#fff;font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px}
+@media(prefers-reduced-motion:no-preference){.card{transition:transform .15s}}
+.card header{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.card .name{font-weight:700;font-size:15px;line-height:1.2}
+.card .type{font-size:13px;font-weight:600;border-top:1px solid color-mix(in srgb,var(--ink) 25%,transparent);border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);margin:6px 0;padding:2px 0}
+.card .text{font-size:13px;line-height:1.35;white-space:pre-line;flex:1;overflow:auto;max-height:150px}
+.card footer{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-top:6px}
+.card .sc{color:var(--mute);font-weight:600}
+.cost{display:flex;gap:2px;flex:none}
+.pip{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;font-size:11px;font-weight:700;background:#cfcac0;color:#222;border:1px solid #0004}
+.pip.W{background:#f8f2d8}.pip.U{background:#a9cdef}.pip.B{background:#a69ea8}.pip.R{background:#f0a487}.pip.G{background:#9fd2ab}
+aside{position:sticky;top:12px;align-self:start;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+aside h2{margin-bottom:8px}
+.bars{display:grid;gap:4px;margin:8px 0 14px}
+.bar{display:grid;grid-template-columns:2.2em minmax(0,1fr) 2em;gap:8px;align-items:center;font-size:13px}
+.bar i{display:block;height:12px;border-radius:6px;background:var(--accent)}
+.bar i.W{background:#d8c98f}.bar i.U{background:#4d8ad1}.bar i.B{background:#6d6371}.bar i.R{background:#d4603f}.bar i.G{background:#4a9a63}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:12px;text-align:center}
+.facts div{border:1px solid var(--line);border-radius:10px;padding:6px 2px;font-size:13px;color:var(--mute)}
+.facts b{display:block;font-size:20px;color:var(--ink)}
+.plist{font-size:13px;columns:2;column-gap:12px;margin:0;padding:0;list-style:none}
+.plist li{break-inside:avoid;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.note{font-size:13px;color:var(--mute)}
+.deckhead{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px;margin-bottom:22px}
+.grid .card{min-height:200px;cursor:pointer}
+.grid .card.out{opacity:.45}
+label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);min-height:44px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static}}
+@media(max-width:600px){.bundle{grid-template-columns:minmax(0,1fr)}.cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.cards .card{scroll-snap-align:start}.take{width:100%}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div><h1>Bucket Draft</h1><div class="status" id="status">Loading cards…</div></div>
+  <div class="ctl">
+    <label class="tog"><input type="checkbox" id="scores" style="width:auto;min-height:0"> Show engine scores</label>
+    <input id="seed" inputmode="numeric" aria-label="Seed">
+    <button id="go">New draft</button>
+  </div>
+</div>
+<div class="wrap">
+  <main id="main"></main>
+  <aside id="pool"></aside>
+</div>
+<script type="module">
+import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck } from "./engine.js";
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+let CARDS = [], st = null, deck = null, inDeck = new Set();
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+
+function frame(c) { return c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]; }
+function pips(cost) {
+  return (cost.match(/\{[^}]+\}/g) || []).map((t) => { const s = t.slice(1, -1); const k = s.length === 1 && "WUBRG".includes(s) ? s : ""; return `<span class="pip ${k}">${esc(s.replace("/", ""))}</span>`; }).join("");
+}
+function card(c, extra = "") {
+  const pt = c.pt && c.pt[0] != null ? `${esc(c.pt[0])}/${esc(c.pt[1])}` : "";
+  const showSc = $("scores").checked;
+  const scTxt = `${c.pu}${c.ps > c.pu ? "→" + c.ps : ""}`;
+  const url = "https://scryfall.com/search?q=" + encodeURIComponent('!"' + c.name.split(" // ")[0] + '"');
+  const tag = extra ? "div" : "a";
+  const href = extra ? "" : `href="${url}" target="_blank" rel="noopener"`;
+  const img = c.image ? `<img class="art" src="${esc(c.image)}" alt="${esc(c.name)}" loading="lazy">` : "";
+  return `<${tag} class="card ${c.image ? "hasimg" : ""} ${extra}" ${href} data-id="${esc(c.id)}" style="--f:var(--${frame(c)})">${img}
+    ${showSc ? `<span class="badge">${scTxt}</span>` : ""}
+    <div class="txt"><header><span class="name">${esc(c.name)}</span><span class="cost">${pips((c.cost || "").split(" // ")[0])}</span></header>
+    <div class="type">${esc(c.type)}</div><div class="text">${esc(c.text)}</div>
+    <footer>${showSc ? `<span class="sc">${scTxt}</span>` : "<span></span>"}<span>${pt}</span></footer></div></${tag}>`;
+}
+// Card images load on hosts that allow them (GitHub Pages); elsewhere fall back to the text frame.
+document.addEventListener("error", (e) => { if (e.target.classList && e.target.classList.contains("art")) e.target.closest(".card").classList.add("noimg"); }, true);
+
+function renderPool() {
+  const pool = st ? st.pool : [];
+  const p = profile(pool);
+  const max = Math.max(1, ...Object.values(p.color));
+  const curve = [0, 0, 0, 0, 0, 0, 0];
+  for (const c of pool) if (!c.land) curve[Math.min(6, Math.floor(c.cmc))]++;
+  const cmax = Math.max(1, ...curve);
+  const byColor = [...pool].sort((a, b) => frame(a).localeCompare(frame(b)) || a.cmc - b.cmc);
+  $("pool").innerHTML = `<h2>Your pool · ${pool.length}</h2>
+    <div class="facts"><div><b>${p.removal}</b>removal</div><div><b>${p.cheap}</b>two-drops</div><div><b>${p.fixing}</b>fixing</div></div>
+    <div class="note">Color weight</div>
+    <div class="bars">${["W", "U", "B", "R", "G"].map((k) => `<div class="bar"><span>${k}</span><i class="${k}" style="width:${(100 * p.color[k]) / max}%"></i><span>${pool.filter((c) => c.colors.includes(k)).length}</span></div>`).join("")}</div>
+    <div class="note">Mana curve (nonland)</div>
+    <div class="bars">${curve.map((n, i) => `<div class="bar"><span>${i === 6 ? "6+" : i}</span><i style="width:${(100 * n) / cmax}%"></i><span>${n}</span></div>`).join("")}</div>
+    <ul class="plist">${byColor.map((c) => `<li>${esc(c.name)}</li>`).join("") || '<li class="note">Nothing yet</li>'}</ul>`;
+}
+
+function renderOffer() {
+  const offer = st.offers[st.offers.length - 1];
+  $("status").textContent = `Pick ${st.pick + 1} of ${st.cfg.picks} · seed ${st.seed}`;
+  $("main").innerHTML = offer.bundles.map((b, i) => `<section class="bundle" aria-label="Bundle ${i + 1}">
+      <div><div class="cards">${b.cards.map((c) => card(c)).join("")}</div>
+      ${$("scores").checked ? `<div class="note dbg">${esc(b.style)}${b.theme ? " · " + esc(b.theme) : ""}${b.splash ? " · off-color " + esc(b.splash) : ""} · value ${b.value.toFixed(0)}</div>` : ""}</div>
+      <button class="take" data-take="${i}">Take these 3</button></section>`).join("") +
+    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built.</p>`;
+}
+
+function renderDeck() {
+  const spells = st.pool.filter((c) => !c.land);
+  const lands = st.pool.filter((c) => c.land);
+  const chosen = spells.filter((c) => inDeck.has(c.id));
+  const landsIn = lands.filter((c) => inDeck.has(c.id));
+  const basics = Math.max(0, 40 - chosen.length - landsIn.length);
+  $("status").textContent = `Draft complete · seed ${st.seed}`;
+  const sortIn = (a, b) => (inDeck.has(b.id) - inDeck.has(a.id)) || a.cmc - b.cmc;
+  $("main").innerHTML = `<div class="deckhead"><div><h2>Your deck</h2>
+      <div class="note">Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares · click a card to move it in or out.</div></div>
+      <div class="ctl"><b>${chosen.length} spells + ${landsIn.length} lands + ${basics} basics = 40</b> <button id="copy">Copy list</button></div></div>
+    <div class="grid">${[...spells].sort(sortIn).map((c) => card(c, inDeck.has(c.id) ? "pick" : "pick out")).join("")}</div>
+    ${lands.length ? `<h2 style="margin-bottom:8px">Drafted lands</h2><div class="grid">${lands.map((c) => card(c, inDeck.has(c.id) ? "pick" : "pick out")).join("")}</div>` : ""}
+    <p class="note" id="copied"></p>`;
+  $("copy").onclick = async () => {
+    const list = [...chosen, ...landsIn].map((c) => "1 " + c.name).join("\n") + `\n${basics} basic lands (${deck.colors.join("/")})`;
+    try { await navigator.clipboard.writeText(list); $("copied").textContent = "Decklist copied."; } catch { $("copied").textContent = list; }
+  };
+}
+
+function start(seed) {
+  const recent = new Set(store.get("bd-recent", []).flat());
+  st = createDraft(CARDS, seed, {}, recent);
+  deck = null; inDeck = new Set();
+  $("seed").value = seed;
+  try { history.replaceState(null, "", "#seed-" + seed); } catch {}
+  nextOffer(st); renderOffer(); renderPool();
+  scrollTo({ top: 0 });
+}
+
+function finish() {
+  const r = store.get("bd-recent", []); r.push([...st.seen]); store.set("bd-recent", r.slice(-3));
+  deck = buildDeck(st.pool);
+  inDeck = new Set([...deck.cards, ...deck.lands].map((c) => c.id));
+  renderDeck(); renderPool();
+}
+
+$("main").addEventListener("click", (e) => {
+  const t = e.target.closest("[data-take]");
+  if (t && st && !isDone(st)) {
+    pickBundle(st, +t.dataset.take);
+    if (isDone(st)) finish(); else { nextOffer(st); renderOffer(); renderPool(); }
+    scrollTo({ top: 0 });
+    return;
+  }
+  const pc = e.target.closest(".pick");
+  if (pc && deck) { const id = pc.dataset.id; inDeck.has(id) ? inDeck.delete(id) : inDeck.add(id); renderDeck(); }
+});
+$("go").onclick = () => { const v = parseInt($("seed").value, 10); start(Number.isFinite(v) && v !== (st && st.seed) ? v : Math.floor(Math.random() * 1e6)); };
+$("seed").addEventListener("keydown", (e) => { if (e.key === "Enter") { const v = parseInt($("seed").value, 10); if (Number.isFinite(v)) start(v); } });
+$("scores").onchange = () => { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); };
+
+fetch("./cards.json").then((r) => r.json()).then((data) => {
+  CARDS = data;
+  const m = location.hash.match(/^#seed-(\d+)$/);
+  start(m ? +m[1] : Math.floor(Math.random() * 1e6));
+}).catch(() => { $("status").textContent = "Couldn't load the card list. Reload to try again."; });
+}
+</script>
+</body>
+</html>
