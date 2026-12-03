@@ -11,6 +11,8 @@ Cards removed from the pool, always by Alex's decision. Nothing is culled automa
 - `keep.txt`: cards Alex spared. Never suggested or culled again.
 
 Standing rule from Alex: cards built around several opponents, voting, goad or monarch are culled even when strong.
+Wording that only scales with the number of opponents counts just for cards first printed in a multiplayer product
+(`data/multiplayer-origin.json`, built by `tools/first_print.py`).
 Score-based suggestions are allowed but never applied without his review.
 
 `python3 tools/cull_report.py` shows what each category catches.

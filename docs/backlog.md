@@ -51,7 +51,7 @@ Also from the trial: `has:` cannot express colors or keywords yet (reach, red cr
 - Pattern: plain bodies came down (Savannah Lions 4 to 3, Mesa Unicorn 5 to 3) and build-arounds gained gaps (Lattice Library 3 to 3/6, Sedge Sliver 3 to 3/5), matching Alex's spot-check. 1,131 more Sonnet-annotated cards have build-around wording with equal scores.
 
 ## Culls
-- Batch 001 (multiplayer, 639 cards) is with Alex for review: https://claude.ai/artifact/8ZVBcbP7q1wMT2RQ8bs7k2. Apply with `cull_batch.py apply 001-multiplayer EDITED.csv` when he is done.
+- Batch 001 (multiplayer, 513 cards) is with Alex for review: https://claude.ai/artifact/8ZVBcbP7q1wMT2RQ8bs7k2. Apply with `cull_batch.py apply 001-multiplayer EDITED.csv` when he is done.
 - Score-based batches not yet made (suggest only, he reviews): color-hoser 17, low-confidence-weak 114, vanilla-below-rate 154, score-1-no-upside 2,066. Hold the large one until scores are refined further.
 
 ## From the tag health report (data/tag-health.md)

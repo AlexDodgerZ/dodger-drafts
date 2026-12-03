@@ -20,13 +20,17 @@ def color_hoser(c):
 MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense with several opponents
     ("goad", r"\bgoad(s|ed)?\b"), ("voting", r"\bvotes?\b|council's dilemma|will of the council|secret council"), ("monarch", r"\bmonarch\b"),
     ("myriad", r"\bmyriad\b"), ("melee", r"\bmelee\b"), ("undaunted", r"\bundaunted\b"), ("tempting offer", r"tempting offer"), ("join forces", r"join forces"),
-    ("scales with the number of opponents", r"for each opponent|number of opponents|each opponent who|for each player|each other player|an opponent other than|a player other than"),
     ("commander", r"\bcommanders?\b|command zone|lieutenant"),
 ]
+# Wording that scales with the number of opponents is fine one-on-one in ordinary sets (Alex: tentpole sets print plenty of it).
+# It only counts for cards first printed in a multiplayer product: c["mpset"], from tools/first_print.py.
+SCALES = r"for each opponent|number of opponents|each opponent who|for each player|each other player|an opponent other than|a player other than"
 def multiplayer(c):
     """Cards built around several opponents, voting, goad, the monarch or a commander, whatever their score."""
     t = re.sub(r"can be your commander|partner with [^\n]*", "", body(c), flags=re.I)   # legal-as-commander text is not a multiplayer mechanic
-    return next((name for name, pat in MULTI if re.search(pat, t, re.I)), None)
+    hit = next((name for name, pat in MULTI if re.search(pat, t, re.I)), None)
+    if not hit and c.get("mpset") and re.search(SCALES, t, re.I): hit = f"scales with the number of opponents, from a multiplayer product ({c['mpset'].upper()})"
+    return hit
 
 # id: (title, test, score_based). test returns a truthy reason (or True) when the card belongs.
 # Every category only suggests. Alex reviews each batch in a spreadsheet; nothing is culled automatically, score-based or not.

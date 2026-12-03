@@ -48,7 +48,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - A card that needs one specific card or property says exactly that: `card:Midnight_Scavengers`, `has:artifact+mv<=1`.
 - Gaps between the two scores are common (devotion, tribal, build-arounds). Agents compress them; watch for it.
 - Mana creatures and premium cantrips are good (6). On-curve vanilla bodies are filler (3).
-- Cards built around several opponents, voting, goad or monarch are culled even when strong. Nothing is culled automatically: every cull, score-based ones included, is a suggestion Alex reviews in a batch.
+- Cards built around several opponents, voting, goad or monarch are culled even when strong. "Scales with the number of opponents" wording counts only on cards first printed in a Commander or other multiplayer product; tentpole-set cards with it play fine one-on-one. Nothing is culled automatically: every cull, score-based ones included, is a suggestion Alex reviews in a batch.
 - Synergy cards must come with support. Late picks flex or splash, they don't pivot. 2-5 rares per deck. Weak cards still make decks.
 
 ## Measures (tracked in every cycle report)
