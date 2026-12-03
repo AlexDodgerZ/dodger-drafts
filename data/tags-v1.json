@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": "1+mech",
  "notes": "Tag vocabulary v1. 'is' and 'roles' are judgment tags written by annotators; 'computed' tags are derived by the engine (engine/engine.js prepareCards) and must never be hand-tagged. 'needs' may also use tribe-<type> or tribe-<a>|<b>|... for creature types. Propose new tags with ?:name in annotation files. tribe- needs match any subtype on the type line (creature types, Shrine, Gate...); tribe-any counts the most common subtype. Added 2 Dec 2026 after Alex's spot-check: discard, ramp, legendary, devotion-<color>.",
  "is": {
   "tokens": "Creates tokens.",
@@ -12,7 +12,22 @@
   "equipment": "Makes or fetches Equipment. Equipment cards are computed.",
   "vehicles": "Makes or fetches Vehicles. Vehicle cards are computed.",
   "snow": "Is a snow permanent or makes snow mana (snow type line is not computed yet).",
-  "discard": "Your own discard outlets: rummaging, looting, discard costs, cycling (computed; tag only unusual ones)."
+  "discard": "Your own discard outlets: rummaging, looting, discard costs, cycling (computed; tag only unusual ones).",
+  "poison": "Infect/toxic/poison-counter cards (computed from text). Need: corrupted and poison payoffs.",
+  "venture": "Venture into the dungeon / initiative (computed). Need: dungeon-completion payoffs.",
+  "morph": "Face-down cards: morph, megamorph, disguise, manifest, cloak (computed). Need: face-down/turned-face-up payoffs.",
+  "scry": "Scry/surveil sources (computed). Need: payoffs that trigger on scry or surveil.",
+  "kicker": "Kicker cards (computed). Need: kicked-spell payoffs.",
+  "explore": "Explore cards (computed). Need: explore payoffs.",
+  "adventure": "Adventure cards (computed). Need: adventure payoffs.",
+  "reanimation": "Effects that put creature cards from a graveyard onto the battlefield (computed). Need: self-entomb/discard-a-fatty payoffs that want reanimation.",
+  "minus-counters": "Cards that put -1/-1 counters (computed). Need: -1/-1 counter payoffs (not +1/+1 counters).",
+  "heroic": "Noncreature spells/Auras that target or enchant your own creature (computed). Need: heroic / 'becomes the target' payoffs.",
+  "energy": "Energy producers (computed). Need: energy spenders.",
+  "lessons": "Lesson cards (computed). Need: learn payoffs.",
+  "x-spells": "Spells with {X} in their cost (computed). Need: X-spell payoffs.",
+  "oil": "Oil-counter cards (computed). Need: oil payoffs.",
+  "connive": "Connive cards (computed). Need: connive payoffs."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -54,7 +69,22 @@
   "devotion-U": "Permanents of that color (devotion).",
   "devotion-R": "Permanents of that color (devotion).",
   "devotion-G": "Permanents of that color (devotion).",
-  "devotion-B": "Black permanents (devotion). Same for devotion-U, devotion-B, devotion-R, devotion-G."
+  "devotion-B": "Black permanents (devotion). Same for devotion-U, devotion-B, devotion-R, devotion-G.",
+  "poison": "Infect/toxic/poison-counter cards (computed from text). Need: corrupted and poison payoffs.",
+  "venture": "Venture into the dungeon / initiative (computed). Need: dungeon-completion payoffs.",
+  "morph": "Face-down cards: morph, megamorph, disguise, manifest, cloak (computed). Need: face-down/turned-face-up payoffs.",
+  "scry": "Scry/surveil sources (computed). Need: payoffs that trigger on scry or surveil.",
+  "kicker": "Kicker cards (computed). Need: kicked-spell payoffs.",
+  "explore": "Explore cards (computed). Need: explore payoffs.",
+  "adventure": "Adventure cards (computed). Need: adventure payoffs.",
+  "reanimation": "Effects that put creature cards from a graveyard onto the battlefield (computed). Need: self-entomb/discard-a-fatty payoffs that want reanimation.",
+  "minus-counters": "Cards that put -1/-1 counters (computed). Need: -1/-1 counter payoffs (not +1/+1 counters).",
+  "heroic": "Noncreature spells/Auras that target or enchant your own creature (computed). Need: heroic / 'becomes the target' payoffs.",
+  "energy": "Energy producers (computed). Need: energy spenders.",
+  "lessons": "Lesson cards (computed). Need: learn payoffs.",
+  "x-spells": "Spells with {X} in their cost (computed). Need: X-spell payoffs.",
+  "oil": "Oil-counter cards (computed). Need: oil payoffs.",
+  "connive": "Connive cards (computed). Need: connive payoffs."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -68,6 +98,23 @@
   "cheap-creature (role)": "Creature with mana value 2 or less.",
   "evasion (role)": "Keywords include Flying, Menace, Shadow, Fear, Intimidate, Horsemanship or Skulk.",
   "fixing (role)": "A land that produces two or more colors.",
-  "discard (is)": "Text discards your own card as a cost or effect, or has cycling."
+  "discard (is)": "Text discards your own card as a cost or effect, or has cycling.",
+  "mechanics": [
+   "adventure",
+   "connive",
+   "energy",
+   "explore",
+   "heroic",
+   "kicker",
+   "lessons",
+   "minus-counters",
+   "morph",
+   "oil",
+   "poison",
+   "reanimation",
+   "scry",
+   "venture",
+   "x-spells"
+  ]
  }
 }

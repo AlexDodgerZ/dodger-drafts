@@ -45,7 +45,13 @@ def main():
         req, proposed, low = set(), [], False
         for o in ops:
             if o == "!low": low = True
-            elif o.startswith("?:"): proposed.append(o[2:])
+            elif o.startswith("?:"):
+                t = {"face-down": "morph", "party": "tribe-cleric|rogue|warrior|wizard", "dungeon": "venture", "infect": "poison", "surveil": "scry"}.get(o[2:], o[2:])
+                if t in allowed_needs or t.startswith("tribe-"):  # proposal since promoted to the master list: use it, and the would-be ps from the comment
+                    req.add(t)
+                    m = re.search(r"ps (?:would be |~|about |≈)?(\d+)", comment)
+                    if m and ps == pu: ps = max(ps, min(10, int(m.group(1))))
+                else: proposed.append(t)
             elif o.startswith("+"): roles.add(o[1:])
             elif o.startswith("-e:"): en.discard(o[3:])
             elif o.startswith("-p:"): pay.discard(o[3:])
@@ -55,6 +61,9 @@ def main():
             elif o.startswith("r:"): req.add(o[2:])
             else: errors.append(f"{where}: unknown op {o}")
         needs = req | pay
+        ps_proposed = None
+        if proposed and not needs and ps > pu:  # gap rests on a tag not yet in the master list: park it until promoted
+            ps_proposed, ps = ps, pu
         ty = c["type_line"]
         # Drop is-tags the engine computes from the type line; keep judgment ones (e.g. Treasure makers -> artifacts).
         is_tags = {t for t in en if not (t in COMPUTED_IS and re.search(COMPUTED_IS[t], ty))}
@@ -82,6 +91,7 @@ def main():
         if c.get("era"): card["era"] = c["era"]
         card["src"] = src
         if proposed: card["proposed"] = proposed
+        if ps_proposed: card["psProposed"] = ps_proposed
         if low: card["low"] = True
         if comment: card["note"] = comment
         out.append(card)

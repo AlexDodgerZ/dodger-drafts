@@ -67,6 +67,24 @@ export function prepareCards(raw) {
     if (roles.has("ramp") || /search your library for [^.]*land/i.test(text)) is.add("landfall");
     // Discard outlets (for madness and similar): your own discards and cycling, not making an opponent discard.
     if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || (c.keywords || []).includes("Cycling")) is.add("discard");
+    // Mechanic enablers read from Scryfall text/keywords (never hand-tagged).
+    const kw = new Set(c.keywords || []);
+    const has = (...k) => k.some((x) => kw.has(x));
+    if (has("Infect", "Toxic", "Poisonous") || /poison counter/i.test(text)) is.add("poison");
+    if (/venture into the dungeon|take the initiative/i.test(text)) is.add("venture");
+    if (has("Morph", "Megamorph", "Disguise", "Manifest", "Cloak", "Manifest dread") || /\bface[- ]down\b/i.test(text)) is.add("morph");
+    if (has("Scry", "Surveil") || /\b(scry|surveil) (\d|X)/i.test(text)) is.add("scry");
+    if (has("Kicker", "Multikicker")) is.add("kicker");
+    if (has("Explore") || /\bexplores?\b/i.test(text)) is.add("explore");
+    if (/Adventure/.test(ty)) is.add("adventure");
+    if (/return [^.]*creature cards? [^.]*from (a|your|any|target player's) graveyards? to the battlefield|put [^.]*creature card [^.]*from (a|your) graveyard onto the battlefield/i.test(text)) is.add("reanimation");
+    if (/\b(put|with|distribute) [^.]*-1\/-1 counters?/i.test(text)) is.add("minus-counters");
+    if (!c.creature && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(text)) is.add("heroic");
+    if (/\{E\}/.test(text)) is.add("energy");
+    if (/Lesson/.test(ty)) is.add("lessons");
+    if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
+    if (/oil counter/i.test(text)) is.add("oil");
+    if (has("Connive") || /\bconnives?\b/i.test(text)) is.add("connive");
     const needs = c.needs || [];
     const fixAny = /any color|any one color|basic land/i.test(text);
     return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs, fixAny };

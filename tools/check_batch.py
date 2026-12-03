@@ -2,7 +2,7 @@
 """Check one annotation file before handing it in.
 Usage: python3 tools/check_batch.py ANN.txt SEEDED.json START END
 Checks: every index START..END-1 present once, scores 1-10, ps >= pu, a needs tag when ps > pu,
-known ops, tags in data/tags-v1.json (proposals with ?: are fine)."""
+known ops, tags in data/tags-v1.json (proposals with ?: are fine; a ?: tag that is already in the master list counts as a need)."""
 import json, sys, os, re
 ann_path, seeded_path, start, end = sys.argv[1], sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
 vocab = json.load(open(os.path.join(os.path.dirname(__file__), "..", "data", "tags-v1.json")))
@@ -29,7 +29,7 @@ for n, raw in enumerate(open(ann_path), 1):
         if kind in ("+", "-") and t not in ROLES: problems.append(f"{i}: role '{t}' not in tag list (use ?:{t} to propose)")
         if kind == "e:" and t not in IS: problems.append(f"{i}: is-tag '{t}' not in tag list (use ?:{t} to propose)")
         if kind in ("r:", "p:") and not (t in NEEDS or t.startswith("tribe-") or t.startswith("devotion-")): problems.append(f"{i}: need '{t}' not in tag list (use ?:{t} to propose)")
-        if kind in ("r:", "p:"): needs.add(t)
+        if kind in ("r:", "p:", "?:"): needs.add(t)
         if kind == "-p:": needs.discard(t)
     if ps > pu and not needs and "x" not in p[3:]: problems.append(f"{i}: supported > unsupported needs an r: tag")
 missing = [i for i in range(start, end) if i not in seen]

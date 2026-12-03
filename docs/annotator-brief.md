@@ -41,3 +41,9 @@ Keep it short: files written and check results; counts of `x` and `!low`; each `
 - Op syntax: role ops use the actual role name, e.g. `-removal`, `-tutor`, `+fixing` (not `-role:x`). Removing a seeded payoff with `-p:X` also removes that need; if the card still has ps > pu, give it a need with `r:X`.
 - If ps > pu would rest only on a proposed `?:` tag, keep ps = pu and note the would-be ps in the comment.
 - Cards that are blank in one-on-one games (e.g. a one-color hoser, or an effect that needs several opponents) get `x`; bad but playable cards get low scores instead.
+
+## New mechanic tags (master list, Dec 3)
+These are now real `needs` tags. The engine computes which cards enable them from Scryfall text, so only tag the **payoff** side with `r:`:
+`poison`, `venture`, `morph` (face-down), `scry` (scry/surveil), `kicker`, `explore`, `adventure`, `reanimation`, `minus-counters` (-1/-1), `heroic` (spells/Auras that target your creature), `energy`, `lessons`, `x-spells`, `oil`, `connive`. Party payoffs: `r:tribe-cleric|rogue|warrior|wizard`.
+
+**Creating a tag.** If a card really needs something no tag covers, give it the real supported score anyway and write `?:newtag`, plus a short definition in the comment: `# ?newtag = what the enablers are`. Keep the name short and lowercase with hyphens. Proposed tags get added to the master list after review.
