@@ -1,0 +1,100 @@
+500 2 2   # 1/1 that fogs one creature
+501 6 6   # 2/3 that brings two attacking tokens
+502 4 4   # symmetric -2/-2 sweeper
+503 3 4   # 2-mana looter; delirium draw
+504 1 1   # random creature swap
+505 5 5 -p:graveyard   # 3-mana instant bounce any nonland
+506 4 4   # +3/+3 trample trick
+507 1 1 -p:enchantments   # punishes targeting only
+508 1 1   # gives opponent cards
+509 3 3   # 2/1 artifact that filters mana
+510 2 2 -p:sacrifice   # 3/2 for 5
+511 4 4   # 1/3 deathtouch for 2
+512 2 2   # 0/3 scryer for 1
+513 5 6 r:tokens   # */* equal to creatures you control
+514 7 7 e:artifacts   # 2/4 flying vigilance for 3 that makes Clues
+515 2 2   # 1/2 for 2
+516 6 7 r:tribe-angel|cleric   # 2/4 flier for 3; lifegain anthem
+517 3 3   # 2/1 for 2 with attack shrink
+518 4 4 -p:counters   # 2/2 or 3/3 flier for 4
+519 5 5   # 2/2 that sacs to deal X
+520 5 6 -p:graveyard   # exile any nonland twice; needs sac fodder
+521 2 2   # +2/+0 each turn
+522 3 3 ?:party   # 2/1 drain by party size
+523 3 3   # 2/1 for 2, sometimes 3/2
+524 6 6   # 3-mana 3 damage to any target
+525 2 5   # 2/1 that pings when you cast artifacts
+526 7 7   # X steal, copy at X 5+
+527 4 4 -p:sacrifice e:artifacts   # 2 mana for a 3/3 Incubator over two turns
+528 5 5   # 5/5 flier for 7
+529 2 2   # discard two, can be copied back
+530 3 3   # two 1/1 lifelinkers
+531 3 5 r:tribe-elf   # 3/3 for 4; Elf token per Elf spell
+532 3 3   # tapped land with limited any-color fixing
+533 5 5   # instant draw two + 1/1
+534 3 5 r:tribe-spirit   # 3/6 flier for 7; Spirit tokens per Spirit/Arcane spell
+535 3 4   # 3/4 for 5; counter creatures hard to double-block
+536 3 3   # 2/6 for 5, situational landwalk
+537 4 4   # 5/6 for 6
+538 7 7 -p:sacrifice   # edict, discard, reanimate best creature
+539 4 4 -p:sacrifice e:artifacts   # 1/4 for 3 + Blood token
+540 1 1   # needs colorless mana to draw
+541 3 5 r:tribe-sliver   # 2/2 for 3, Slivers gain first strike
+542 1 1   # tapped storage land
+543 1 2 r:tribe-insect|rat|spider|squirrel   # colorless land, regenerates some types
+544 1 1   # sorcery-speed pump
+545 2 2   # 3-mana 2/2 artifact
+546 4 4   # sorcery tuck creature to top
+547 3 4 r:tribe-pirate   # +1/+1 looting equipment
+548 5 5   # 6/6 for 7, mills half library each attack
+549 1 1 ?:cycling   # needs cycling cards
+550 2 3 r:artifacts   # 1/1 for 1, 2/2 with another artifact
+551 2 4 r:creatures ?:tribal   # 2/2 lord for a chosen type; r:creatures stands in
+552 6 6   # 6/8 reach for 7 that destroys a noncreature permanent
+553 4 4   # 1-mana lockdown aura, random-discard escape
+554 3 3   # 2/2 flier for 4 that filters, bounces own creature
+555 3 3   # cantrip deathtouch aura
+556 1 1   # 1/1 for 3 in a singleton pool
+557 2 2   # 2/1 vigilance for 3, damage prevention
+558 4 5 r:tribe-human   # +2/+2 trick, better on Humans
+559 1 1   # colorless land with 1 life
+560 2 2   # 2/3 first strike for 4
+561 4 4   # 2/2 deathtouch for 3
+562 4 4   # 3/1 for 2 or symmetric edict
+563 2 5 r:tribe-barbarian|warrior|berserker   # 3/3 for 5; lord for Warriors etc.
+564 1 1   # land destruction
+565 2 2   # 2/1 enters tapped, raid discard
+566 2 4 r:equipment   # +1/+1 per Dwarf/Equipment/Vehicle
+567 4 4   # 3/2 menace for 3
+568 3 3   # 2/1 for 2
+569 2 3 -p:enchantments   # landfall charges a one-shot 7/1
+570 4 4 -p:sacrifice   # W land that makes tokens; costs a Plains
+571 4 4   # 3/1 for 2 with coven evasion
+572 2 2 -recursion   # 11 mana
+573 2 2   # 4-mana repeatable tap
+574 3 4 r:tribe-sliver   # 2/2 rummager for 3
+575 4 4 e:artifacts   # 2/3 vigilance for 4 + one Servo
+576 4 4   # +3/+3 reach aura or channel trick
+577 2 2   # colorless land, late pings
+578 3 3   # fixing rock that later draws two
+579 6 7   # 4/4 flier with a free random spell from graveyard
+580 4 4 -p:graveyard   # 3/3 trample for 4 with scavenge
+581 3 5 -p:sacrifice r:tribe-cleric   # 2/2 Cleric lord for 2
+582 2 2 -p:counters   # 1/1 undying for 1
+583 5 5   # 2/2 flier that kills a damaged creature
+584 4 4 -p:graveyard   # 2/2 flier for 3
+585 3 3   # 1/1 that ramps a land
+586 4 4   # 6 mana for two 3/3 toxic
+587 3 3   # W rock that becomes 2/2 flying first strike
+588 5 5   # bounce any nonland + 2/2
+589 3 4   # impulse draw two, doubled with casualty
+590 1 1   # tempo-negative mana denial
+591 4 4   # leveling unblockable
+592 1 3   # artifact-entry pump
+593 5 5 -p:sacrifice e:artifacts   # 4/3 reach + Treasure adventure
+594 1 1   # coin-flip artifact hate
+595 5 5   # 4/4 for 5 that can fly
+596 3 3   # 1/2 repeatable -2/-0
+597 4 4   # 1-mana mana elf
+598 4 4 -p:spells   # 4 face damage + ping, flips to 4/4
+599 5 5   # 3-color */* = lands

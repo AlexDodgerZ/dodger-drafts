@@ -1,0 +1,101 @@
+# annotator A7 - batch 1900-1999
+1900 4 4   # usually a 2/2 flier in a blue deck
+1901 2 2
+1902 5 5   # worst case draw three for 4
+1903 2 2 -p:sacrifice
+1904 3 3
+1905 5 5   # symmetric -2/-2 sweep
+1906 1 1
+1907 2 2
+1908 3 3
+1909 3 3
+1910 3 3
+1911 3 3
+1912 6 6
+1913 2 2
+1914 2 2
+1915 4 4
+1916 4 4
+1917 3 3
+1918 5 5 -p:graveyard   # recurs itself
+1919 2 2
+1920 4 4
+1921 5 5   # cheap answer to big threats
+1922 1 1 -removal
+1923 3 3
+1924 4 4
+1925 4 4
+1926 2 2
+1927 2 2
+1928 3 3
+1929 3 3
+1930 2 2
+1931 2 2
+1932 2 2
+1933 2 3 -p:enchantments r:etb   # blink cantrip
+1934 3 3
+1935 3 3
+1936 2 2
+1937 5 6 -p:graveyard r:tokens   # embalm is self-contained; lord for tokens
+1938 3 3
+1939 3 3
+1940 3 3
+1941 4 4
+1942 5 5
+1943 4 4
+1944 2 2
+1945 4 4
+1946 4 4   # symmetric 2-damage sweep
+1947 4 5
+1948 2 2
+1949 2 4 r:counters   # needs power 4 to activate
+1950 3 3
+1951 2 2
+1952 1 1
+1953 3 3
+1954 3 3
+1955 2 2
+1956 4 4
+1957 2 2
+1958 3 3
+1959 3 4
+1960 3 3
+1961 4 4
+1962 3 3
+1963 4 6   # exploit tuck needs fodder
+1964 6 6
+1965 3 3
+1966 3 3 -p:spells
+1967 4 4 -p:vehicles   # saddle taps own creatures; not Vehicles
+1968 1 4   # fight only with a +1/+1 counter
+1969 1 3   # copy instant/sorcery
+1970 3 3
+1971 2 2
+1972 3 3
+1973 4 5 r:tribe-cleric|rogue|warrior|wizard ?:party
+1974 1 1
+1975 7 7   # repeatable -2/-2 with its own Scion
+1976 2 2
+1977 3 3
+1978 5 5
+1979 2 4 r:tribe-elf
+1980 4 4
+1981 3 3
+1982 4 6 r:tribe-elf   # one-sided with Elves
+1983 3 3
+1984 5 8 r:multicolor   # 4/4 flier; repeatable kill with W and B
+1985 3 3
+1986 6 6
+1987 3 3
+1988 4 4
+1989 4 4
+1990 1 1 -p:graveyard
+1991 3 3
+1992 2 2
+1993 6 6
+1994 3 3
+1995 4 4
+1996 6 6 -p:sacrifice   # symmetric 4-damage sweep then card flow
+1997 2 2
+1998 3 3
+1999 3 3

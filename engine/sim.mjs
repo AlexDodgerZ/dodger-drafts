@@ -71,7 +71,7 @@ for (const bot of Object.keys(BOTS)) {
     memory.push(st.seen); if (memory.length > 3) memory.shift();
     const deck = buildDeck(st.pool, cfg);
     if (deck.viable) R.viable++;
-    if (deck.values.filter((v) => v >= 5).length >= 18) R.strong++;
+    if (deck.values.filter((v) => v >= 4.5).length >= 18) R.strong++;
     R.playables += deck.playables;
     R.rares += deck.rares; if (deck.rares >= 2 && deck.rares <= 5) R.rareOk++;
     R.twoDrops += deck.cards.filter((c) => c.creature && c.cmc <= 2).length;
@@ -93,7 +93,7 @@ for (const bot of Object.keys(BOTS)) {
 
 const pct = (a, b) => (100 * a / Math.max(1, b)).toFixed(1) + "%";
 console.log(`Cards in pool: ${cards.length}   drafts per bot: ${N}`);
-console.log("bot      viable  deck-score  strong(18+@5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed");
+console.log("bot      viable  deck-score  strong(18+@4.5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed");
 for (const [bot, R] of Object.entries(results)) {
   const n = N - R.failed;
   console.log(bot.padEnd(8),

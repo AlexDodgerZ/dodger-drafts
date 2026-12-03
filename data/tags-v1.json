@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "notes": "Tag vocabulary v1. 'is' and 'roles' are judgment tags written by annotators; 'computed' tags are derived by the engine (engine/engine.js prepareCards) and must never be hand-tagged. 'needs' may also use tribe-<type> or tribe-<a>|<b>|... for creature types. Propose new tags with ?:name in annotation files.",
+  "notes": "Tag vocabulary v1. 'is' and 'roles' are judgment tags written by annotators; 'computed' tags are derived by the engine (engine/engine.js prepareCards) and must never be hand-tagged. 'needs' may also use tribe-<type> or tribe-<a>|<b>|... for creature types. Propose new tags with ?:name in annotation files. tribe- needs match any subtype on the type line (creature types, Shrine, Gate...); tribe-any counts the most common subtype.",
   "is": {
     "tokens": "Creates tokens.",
     "counters": "Puts +1/+1 counters on creatures.",
@@ -10,7 +10,8 @@
     "lifegain": "Gains life (including lifelink and Food).",
     "spells": "Copies or casts extra instants/sorceries. Instant and sorcery cards are computed.",
     "equipment": "Makes or fetches Equipment. Equipment cards are computed.",
-    "vehicles": "Makes or fetches Vehicles. Vehicle cards are computed."
+    "vehicles": "Makes or fetches Vehicles. Vehicle cards are computed.",
+    "snow": "Is a snow permanent or makes snow mana (snow type line is not computed yet)."
   },
   "roles": {
     "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -43,7 +44,8 @@
     "card-draw": "Drawing extra cards.",
     "burn": "Direct damage sources.",
     "multicolor": "Three or more colors in the deck.",
-    "lands": "Lands (always satisfied)."
+    "lands": "Lands (always satisfied).",
+    "snow": "Snow permanents or snow mana."
   },
   "computed": {
     "spells (is)": "Type line contains Instant or Sorcery.",

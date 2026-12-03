@@ -1,0 +1,100 @@
+1100 3 3   # 3/6 for 5, mill 3, unblockable sink
+1101 3 3   # 2/2 hybrid for 3, pumps on spells
+1102 3 3   # 3/5 for 5
+1103 5 5   # 2/3 vigilance + creature card for 3
+1104 2 4   # 2/1 for 2, loots on artifact casts
+1105 2 3 r:tribe-elemental|warrior   # 1/1 for 2 cost reducer; reinforce
+1106 4 4 -e:enchantments   # 2/2 flier hexproof for 3
+1107 3 4 -removal -e:enchantments r:tribe-shrine   # 2/2 first strike; end-step pings scale with Shrines
+1108 6 6 -e:artifacts   # 2-mana exile MV<=3
+1109 1 1 -e:spells   # narrow protection counter
+1110 3 4   # 2/3 for 3, sac to draw
+1111 2 2   # 4/1 defender for 2
+1112 3 5   # 4/3 for 3, attacks only after a spell
+1113 4 4   # 2/2 gold 2-drop with freeze and surveil sinks
+1114 2 3 -p:graveyard r:lifegain   # 2/2 tapped for 2, recast from yard after lifegain
+1115 4 5   # 4/3 for 5, landfall -1/-1
+1116 6 6 -ramp +removal -e:enchantments   # 6-mana Control Magic
+1117 1 1 -e:spells   # damage redirect to you
+1118 2 2 -e:enchantments   # +1/+1 flying aura
+1119 2 2 -e:graveyard   # P/T = opp hand, small in Limited
+1120 3 3   # mana dork (W)
+1121 4 4   # flash 2/1 flier for 2
+1122 3 5 -e:artifacts r:graveyard   # slow mass reanimation
+1123 3 3   # 2/3 for 3 / megamorph soft counter
+1124 3 3 -tutor   # basic-land fetch land
+1125 1 1   # 5/5 for 6 that can't attack in practice
+1126 5 5 -e:spells   # 3 dmg divided among combatants, instant
+1127 4 4   # 3/3 vigilance for 2, gold
+1128 2 2 -e:artifacts   # 6/2 for 5
+1129 3 6   # 1/1 flier haste for 2 that grows on noncreature spells
+1130 1 1 -p:graveyard   # 4/1 can't block for 5
+1131 5 5 -e:enchantments   # 2 now + 4 next upkeep
+1132 2 2 -e:spells   # cantrip tap/untap
+1133 1 1 -e:spells -removal   # weak modal charm
+1134 3 3   # 3/3 defender for 2, U to attack
+1135 2 2 -e:spells   # 3 to face + pings X/1s
+1136 1 1 -p:sacrifice   # 1/1 for 1, sac to mess with opp library
+1137 2 2   # 3/3 haste for 5
+1138 1 1 x -e:spells   # sideboard vs U/B
+1139 1 3 r:tribe-faerie   # 1/2 for 2 alone; 2/3 flier with a Faerie
+1140 2 2 -e:artifacts -e:equipment   # +1/+0 haste equipment
+1141 2 5 -e:spells r:big-creatures   # mass lure; one-sided wipe with a 4-power creature
+1142 2 2 -e:spells   # sorcery Disenchant + life
+1143 2 2 e:lifegain   # 3/4 for 6 with lifelink-like trigger
+1144 7 7   # 8-mana 6/6 flier with repeatable sweeps
+1145 5 5 -p:graveyard   # 2-mana looter that flips to a walker
+1146 3 3   # 4/4 for 5, counter mover
+1147 4 4 +fixing   # all lands tap for B
+1148 3 3 -tutor   # basic-fetch land for three colors
+1149 4 4 -e:enchantments   # 2/2 team first strike for 3
+1150 2 2   # 3/3 for 4; Rigger/Contraption text dead
+1151 1 1   # 1/1 for 3, makes small creatures unblockable
+1152 1 1   # 1/1 for 2, dead text
+1153 3 3   # 1/1 deathtouch for 2 + optional mill
+1154 3 5   # flier sized by creatures in your yard
+1155 3 4 r:burn   # 1/3 flier for 3, pumps on noncombat damage
+1156 2 2 -e:spells   # sorcery artifact/enchantment exile
+1157 6 6 -e:spells   # 2-mana instant 3 dmg to combatant or land
+1158 5 5 -cheap-creature   # X tutor-to-battlefield; flips to 8/8
+1159 5 6 -e:enchantments -p:enchantments r:creatures   # anthem + ping per creature entering
+1160 5 5   # 2-mana tapper
+1161 5 5   # 1/1 for 3, kicked Murder on a body
+1162 4 6   # 3/3 for 3 gold; grows with descend
+1163 6 6 -e:artifacts -e:equipment   # 2-mana 3 dmg + growing equipment
+1164 4 4 -e:spells -combat-trick   # instant two -1/-1 counters
+1165 2 2   # 2/2 for 3, sac for BB
+1166 5 5 -e:enchantments -p:vehicles   # 3-mana Pacifism
+1167 2 3 r:tribe-sliver   # 4/4 for 6; trample to Slivers
+1168 3 3   # 2/1 for WW pro-black with pumps
+1169 5 5   # 4/5 for 5, transforms to 7/5 menace
+1170 1 1   # 1/2 for 1, face-down discount
+1171 2 2 -e:spells   # -1/-1 to one creature type
+1172 3 4 -e:spells   # sac to deal X divided
+1173 8 8 -e:spells   # one-sided wrath + 7/7 vigilance
+1174 1 1 -e:enchantments   # +2/+0 aura
+1175 1 1   # 1/2 for 1, mill
+1176 1 1 -e:spells e:lifegain   # gain 7
+1177 3 3 !low   # 4/2 for 4; converts Zombie damage to mill, tokens from milled creatures
+1178 4 4 -e:enchantments   # 2-mana damage-prevention aura
+1179 2 2 -e:enchantments -p:enchantments   # 2/6 for 5 that mills
+1180 3 3 -e:enchantments   # needs the creature already tapped
+1181 1 1 -e:spells -removal   # land destruction
+1182 3 3   # 1/1 for 2 + hand exile, pump sink
+1183 1 1 -e:spells   # 8-mana life swap
+1184 2 2 -e:spells   # cantrip proliferate
+1185 3 3   # 2/1 for 2, first strike on your turn
+1186 3 5 e:artifacts   # 2/2 for 4, Treasure per spell, bigger with artifacts
+1187 5 5 -e:spells   # 5-mana instant exile
+1188 4 4   # 5/3 for 5 three colors; cycling
+1189 4 5 r:tribe-vampire   # 4/3 lifelink for 5; haste with Vampires
+1190 1 4 -e:artifacts -p:artifacts   # spell cost reducer that flips
+1191 3 3   # 1/3 defender for 1 that becomes 3/3 + impulse draw
+1192 2 3 r:tribe-mouse   # 1/2 for 1, offspring; Mice pump
+1193 1 2 -e:spells   # random regrowth
+1194 2 2 -e:spells   # instant dig five, take one
+1195 2 2 -e:artifacts   # 1/4 vigilance for 3
+1196 1 1 x -e:enchantments   # color hoser
+1197 4 4 -e:artifacts   # 5/7 ward 3 for 7, or channel soft counter
+1198 5 5   # 4/5 for 4; symmetric black-can't-block
+1199 2 3 r:multicolor   # 1/1 for 1; W tapper / B drain activations

@@ -1,0 +1,100 @@
+800 3 3 -evasion   # 4/4 flier for 4 but bounces an Island every upkeep
+801 5 5 -evasion   # 3/2 flier for 3 (heavy hybrid)
+802 4 5 -evasion   # 2/2 flier that grows on any death
+803 6 6   # 4/4 with ETB fight
+804 7 8 r:tokens   # 6/6 vigilance for 6 that returns; triples tokens
+805 1 1   # reanimation-insurance aura
+806 4 4 -evasion   # 2/3 flier for 3, blocks only fliers
+807 2 2   # 6-mana 3/3 trample regen
+808 2 3 -p:graveyard r:tribe-spirit -evasion   # 7-mana 4/4 menace; soulshift Spirits
+809 5 5   # indestructible, 8/8 in combat; 7 mana
+810 2 2   # 1/1 that draws when targeted
+811 2 3 r:tribe-spirit   # 1/3; Spirit/Arcane casts tutor Auras
+812 2 2   # ramp/fixing land aura
+813 3 3   # mass flying swing at instant speed
+814 3 3 -tutor   # fetches a basic, tapped
+815 2 2   # morph 2/3
+816 1 1 -p:graveyard   # haste aura with escape
+817 4 4 ?:fliers   # 2/3 tapper; needs a flier (most white decks have one)
+818 3 4   # 3-mana battle that tutors; flips to enchantment draw god
+819 2 2   # damage prevention trick
+820 3 3   # 4/3 vanilla for 4
+821 3 3   # 3/3 with sac-for-discard
+822 6 6   # flash Arrest that also stops activations
+823 2 2   # tap X permanents for X life
+824 2 2   # 7-mana slow drain enchantment
+825 4 4   # 4/4 vanilla for 4
+826 7 8 r:creatures   # steals a creature every turn if it lives
+827 5 5   # creatures that damage you die
+828 3 3   # flash 1/2 with -2/-0
+829 2 3   # landfall drain or deathtouch
+830 2 2   # 1-damage ground sweeper, symmetric
+831 3 3   # painful any-color land
+832 3 3 e:artifacts   # 3/4 plus two Treasures
+833 4 4 -evasion   # 1/2 flier for 2 with pump sink
+834 1 1   # fog
+835 2 2 -tutor   # flash land ramp plus scry
+836 1 1 -p:artifacts -evasion   # wall; tokens off opponent's artifacts
+837 3 5 r:creatures ?:tribe-any   # draw per permanent of a chosen type
+838 4 4   # 2/2 for 2 with big GW pump
+839 4 4   # slow escalating draw engine
+840 2 2   # 6-mana 4/3 trample; copies rarely present
+841 3 3   # wolves per Forest, ~4 in two colors
+842 3 3 ?:colorless-mana !low   # 8/4 annihilator but needs CC colorless mana
+843 3 3   # 3/3 for 5; haste/wither in RG
+844 3 3   # flash aura +1/+1 vigilance untap
+845 2 2 -evasion   # 1/5 flier for 5 or morph
+846 4 4 -evasion   # 3/4 flier with lifegain
+847 3 3   # 3/1 for 2 changeling
+848 4 4 -p:graveyard   # 2/2 rummager that recasts discards
+849 4 4   # 1-mana aura; dies when dealt damage
+850 3 3   # 2/1 for 2 that small creatures can't block
+851 3 4   # 4/1 for 3 with delirium return
+852 4 4 -evasion   # flash 2/2 flier with soft counter
+853 3 3   # 2/2 for 2 cost reducer
+854 2 2 -evasion   # 2/1 infect flier; poison alone rarely wins
+855 3 3   # 6/3 for 6 with firebreathing
+856 3 4 r:spells   # MDFC: dig for instant/sorcery or tapped Island
+857 1 1   # tap-a-flier enchantment
+858 4 4 -evasion   # RR 2/2 first strike
+859 4 4   # instant bounce any nonland permanent, foretell
+860 2 3 r:tribe-spirit   # 6-mana 4/4; pumps on Spirit/Arcane casts
+861 6 6 -evasion -p:graveyard   # 3/3 flier; death sweep for 3; recursive
+862 2 2   # symmetric ramp on a 1/3
+863 3 3   # 4/2 trample for 3
+864 9 9 -evasion   # 6/6 flying haste with firebreathing
+865 1 1 -p:graveyard   # mill/shuffle artifact
+866 1 4 -evasion   # 2/2 flier for 1 that needs an artifact to bounce
+867 2 2   # forced attack / first strike
+868 5 5   # flash 4/3 plus 2/2 for a spare land
+869 3 4 r:creatures   # counter on each creature
+870 3 3   # 1/3 reach exalted
+871 1 4 r:counters -p:enchantments -e:counters   # draws off +1/+1 counter placement
+872 6 7   # 4/6 with -1/-1 sweep; repeats with enchantments
+873 1 1   # cantrip
+874 1 1 -removal -sweeper   # symmetric land limit
+875 5 5   # persist 2/2 with +3/+3 pump
+876 5 5 e:artifacts   # instant kill MV 3 or less plus Food
+877 3 3 -p:graveyard   # mass rummage, token late
+878 4 4   # 4/3 for 5 that can fly
+879 2 4 r:sacrifice   # threaten; good with a sac outlet
+880 3 3   # two-turn tap plus cipher
+881 5 5 -evasion -p:graveyard   # 4/2 flier for 4 that recurs
+882 2 3   # 2/1 for 2; sac for flying
+883 4 4   # 4/4 that leaves two 2/2s
+884 5 5   # Pacifism plus 2 life
+885 3 3   # return two creatures, convoke
+886 4 4   # 5/4 trample; tapping two permanents
+887 1 1   # small aura
+888 3 3 -evasion   # 2/2 flier for 4
+889 1 1   # only hits face-down creatures
+890 2 2   # 2/1 for 3 with activations
+891 2 3 -p:graveyard r:spells   # regrow an instant/sorcery
+892 1 1   # 9-mana 7/7; spawn alt cost rarely available
+893 2 2   # 1/1 first strike haste
+894 1 1 -p:sacrifice   # 5-mana +3/+0 trick
+895 2 2   # 2/1 untapper
+896 2 2   # wall with life pump
+897 2 3   # repeatable sac-for-regrowth
+898 3 3   # +2/+2 equip by discard
+899 3 4 -evasion   # 2/2 flier; threshold 3/3 first strike

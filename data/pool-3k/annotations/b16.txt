@@ -1,0 +1,100 @@
+1600 4 4 -p:graveyard   # 4/4 trample for 5; wants an EMPTY graveyard
+1601 5 5   # 4/4 trample + draw for 5
+1602 3 3   # 2-mana rock
+1603 1 3   # copies spells; does nothing alone
+1604 8 8   # 3/4 flier for 4 that brings back every nonflier
+1605 2 2   # soft counter
+1606 3 5 -recursion   # 6/8 for 5 that eats two graveyard cards per turn
+1607 2 2 -tutor   # library manipulation only
+1608 1 1   # can't attack or block without soulbond
+1609 2 2   # tapped colorless land; Gate fetch
+1610 3 4   # 2/3 trample for 4; grows with noncreature spells
+1611 3 3   # 2/4 for 4
+1612 3 3   # filter land
+1613 7 7   # 6/6 flier for 7, often 12/12
+1614 4 4   # flash aura +3/+2 that replaces itself
+1615 2 2   # aura for enchanted creatures
+1616 3 3 -removal   # 1/1 colorless mana dork; face pings with a big creature
+1617 3 3   # 5-mana 3 damage instant
+1618 4 4   # 3/3 flier for 5
+1619 2 2   # 1/3 for 3
+1620 3 3   # 1/3 for 2, land ramp
+1621 2 2   # artifact tuck
+1622 1 1   # costs 3 life for little
+1623 2 2   # ramp sorcery
+1624 5 5   # 3/2 trample for 2 or plotted pump
+1625 2 2   # 1/1 for 1 with gold-mana activations
+1626 4 4   # 2/3 haste for 3; unblockable-granter
+1627 4 4 -burn   # sorcery fight + 3 life
+1628 3 3   # 1/1 for 2; slow token maker
+1629 4 5 r:tribe-elf   # 3/3 for 4 that taps for GGG; Elf lord
+1630 3 3   # 2/1 trample for 2, exert
+1631 2 2   # 1/1 hexproof for 1
+1632 5 5   # 4/4 flier or 2/2 flier + edict for 5
+1633 3 3   # 2/2 for 4 that grows when tapped
+1634 2 2   # land/enchantment selection
+1635 5 5   # instant kill everything that entered this turn
+1636 3 3   # 4/4 for 5
+1637 7 7   # 5/5 flier for 7 that destroys any permanent; WWBB
+1638 3 3   # 2/2 for 2
+1639 4 4   # two 1/1 artifact creatures + 3 life
+1640 2 2   # 4/4 for 6
+1641 3 4 r:spells   # 2/3 for 3; copies instants/sorceries
+1642 3 3   # 3-mana rock that later draws two
+1643 2 2 -p:graveyard   # double fog
+1644 2 2 -p:enchantments   # slow counter quest
+1645 3 3   # discard 1, draw 2
+1646 3 5 r:artifacts   # 2/2 flier for 4; metalcraft bounce
+1647 4 4 -p:graveyard   # instant kill power 2 or less, recover
+1648 7 7   # 5/5 intimidate for 6; steals from their graveyard
+1649 4 4   # 2/2 for 2 or 4/4 trample for 5
+1650 3 4 r:tribe-sliver   # effectively 2/2 for 2; Sliver lord
+1651 3 4   # 2/1 trample for 2 with sac outlet
+1652 1 1 -p:graveyard   # ritual
+1653 3 3   # 1/1 pro-creatures for 2
+1654 4 4   # 2/2 flier for 3 that grants flying
+1655 4 4   # aura that doubles counters every upkeep
+1656 3 5   # 3/3 for 4; sac outlet + draw engine
+1657 5 5   # instant exile power 4+ or enchantment
+1658 4 4   # threaten; kicked it is a 7-mana steal-and-sac
+1659 3 4 r:enchantments   # 3/3 for 4; flies with constellation
+1660 5 5   # instant 3 damage any target, cycling ping
+1661 2 2   # vanilla 2/3 for 3
+1662 7 7   # 3/4 flier for 4; shuts off creature activations
+1663 2 2   # card-costly counter
+1664 7 7 e:enchantments   # 3/4 for 4 + two draw Shards + copy engine
+1665 5 5   # 3-color 3/3 for 3 with card selection
+1666 2 2   # symmetric damage enchantment
+1667 2 2   # 2/3 for 3
+1668 2 2   # fog or drain
+1669 2 2   # 2/2 for 4, drain 2
+1670 4 4 e:artifacts   # 1/1 for 1 with removal-or-Treasure death trigger
+1671 1 4 r:creatures ?:tribe-any   # anthem for one chosen creature type
+1672 3 3   # 1/1 lifelink for 1, late mana sink
+1673 3 3   # -1/-1 cantrip instant
+1674 3 3 -tutor   # 1/1 for 2 + basic land
+1675 3 4 r:spells   # 6 mana to recast a spell from graveyard; needs good instants/sorceries
+1676 2 2   # 3/3 for 2 that shrinks with every creature
+1677 4 4   # tap + stun two creatures
+1678 4 4   # +3/+3 instant with trample counter
+1679 6 6   # 2-mana instant kill on big creatures
+1680 2 2   # slow sac-to-dig artifact
+1681 5 5   # 4-mana 5 damage sorcery
+1682 4 7   # 5/5 flier for 3 once six cards are in graveyard; dread engine
+1683 4 4 -p:graveyard   # 3/3 for 4, cycling, unearth
+1684 2 4 r:counters r:equipment   # 1/3 for 3; pumps modified creatures
+1685 4 4   # 3/1 for 2 with one-shot indestructible
+1686 3 3   # 3/3 for 4, grows when untapped
+1687 3 3 -removal   # tempo land destruction
+1688 1 1 -p:sacrifice   # needs duplicate names
+1689 4 4   # regrowth MDFC / tapped land
+1690 3 4   # room: graveyard lands or flashback turn
+1691 5 6 r:burn   # flash 3/1 flier; kills damaged creature
+1692 2 2   # +3/+1 aura
+1693 8 8   # 5/5 deathtouch for 6, draws on deaths
+1694 2 2   # two counters sorcery
+1695 3 3   # 2/2 flier for 4, pings
+1696 3 3   # 2/1 for 2 that pings in combat
+1697 3 3 -p:snow   # 3/2 for 3; snow lands unlikely
+1698 5 5   # 8-mana 8/8 that makes 8/8s
+1699 2 3 r:tribe-gate   # 2/4 for 4; threaten with two Gates

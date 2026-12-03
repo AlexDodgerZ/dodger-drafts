@@ -1,0 +1,101 @@
+# annotator A7 - batch 2000-2099
+2000 3 3
+2001 8 8   # 7-mana 6/6 flier that multiplies
+2002 3 3
+2003 3 3   # nonblack 1-damage sweep
+2004 2 2
+2005 1 1 -p:graveyard
+2006 4 4
+2007 4 4
+2008 1 2 -p:sacrifice r:tribe-goblin
+2009 2 2
+2010 2 2 !low   # opponent picks the better of two creatures
+2011 1 1
+2012 4 4
+2013 1 1 -p:enchantments
+2014 3 3
+2015 5 5
+2016 3 4
+2017 2 2
+2018 5 5 -p:graveyard   # exiles itself from the yard for life
+2019 3 5 r:counters   # 3/3 defender until two counters
+2020 5 6
+2021 6 7   # 5/5; gives creature cards unearth
+2022 5 5
+2023 1 1
+2024 1 1 -p:enchantments
+2025 3 4
+2026 3 3
+2027 4 6
+2028 4 4
+2029 3 3 -removal   # Dragon-only
+2030 2 2
+2031 6 6   # 2-mana repeatable can't attack or block
+2032 5 5
+2033 7 7
+2034 6 6   # growing Army every turn for 2
+2035 3 3 -p:graveyard
+2036 3 3
+2037 5 6 -removal   # damage goes to players only
+2038 2 2
+2039 3 3 +fixing   # every land taps for G
+2040 2 2
+2041 3 3
+2042 3 3
+2043 7 7
+2044 2 2
+2045 2 2
+2046 3 4 r:tribe-sliver
+2047 4 4
+2048 4 4   # steal at X+3 mana
+2049 2 2
+2050 3 3
+2051 5 5 -p:sacrifice   # sacrifices a land
+2052 4 4
+2053 1 3 r:tribe-elf
+2054 4 4 -p:spells
+2055 5 5
+2056 3 3
+2057 2 2
+2058 3 3
+2059 3 5 r:etb   # rarely a creature; end-step flicker + tapper
+2060 2 2
+2061 3 3
+2062 2 2
+2063 7 7
+2064 5 5
+2065 2 2 -p:counters
+2066 4 4
+2067 3 3 -removal
+2068 6 6
+2069 1 1 -p:sacrifice -tutor   # fetches one named card
+2070 1 3 r:sacrifice   # Threaten; only good with a sac outlet
+2071 2 3
+2072 1 1
+2073 3 3
+2074 7 7
+2075 2 2
+2076 3 3
+2077 5 7 -p:graveyard   # needs instants/sorceries to return and to pump
+2078 5 5
+2079 4 4
+2080 1 1
+2081 2 2
+2082 6 6
+2083 3 3
+2084 2 2
+2085 3 3
+2086 1 1 -tutor
+2087 2 2
+2088 3 3 e:artifacts
+2089 3 3
+2090 6 6
+2091 2 2
+2092 2 2
+2093 3 3
+2094 3 3
+2095 3 3
+2096 4 4
+2097 2 2
+2098 2 2
+2099 2 2 -p:graveyard

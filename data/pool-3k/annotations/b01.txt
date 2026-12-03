@@ -1,0 +1,100 @@
+100 3 3   # tapped mono land with cycling
+101 6 6 -p:counters   # support makes its own counters; one-sided bite
+102 4 4   # 4-mana 4/2, optional draw
+103 2 2 -p:spells   # counter instant/sorcery; transmute for a 2-drop
+104 6 6   # 5-mana 5/5 trample haste
+105 3 3   # 1-mana pump + regenerate
+106 2 2   # protection from artifacts cantrip
+107 8 8   # 6-mana walker, +2 drain-bolt every turn
+108 3 3   # 7-mana 6/7 reach or 3-mana morph
+109 3 3   # 3-mana 1/4 flier
+110 2 2   # slow land ramp
+111 2 4 -p:graveyard r:tribe-merfolk   # two 1/1s; recurs with Merfolk
+112 3 3   # 3-mana 1/3 flier, soft counter
+113 3 3   # soft counter, kicker draws
+114 5 5   # 3-mana 2/2; kicked shock or Shatter in G/R or G/W
+115 2 2   # tapped mono land with tiny trick
+116 2 2   # 1/1 haste giver
+117 3 3   # 5-mana 4/3, sometimes 7/6
+118 3 4   # 4-mana 8/8 fear eats your creatures; tokens help
+119 2 2   # modal artifact/enchantment removal
+120 2 2 -tutor +fixing   # fetches basics, one to hand
+121 5 6   # team lifelink, temporary reanimation
+122 5 5 !low   # card advantage paid with life; heavy BBB
+123 3 6 r:tribe-sliver   # 4/4 for 5 alone; Sliver lord
+124 2 2   # 4-mana flying granter
+125 4 4   # 4-mana 3/3, adapts to 5/5
+126 4 4   # 2-mana artifact, slow 3-for-1 destroy at 6
+127 4 4   # instant two 1/1 fliers
+128 5 5   # 2/2 first strike that kills what it damages
+129 3 3   # 5-mana 3/4 with ETB tap
+130 4 4   # 6-mana sorcery kill
+131 6 6 -p:sacrifice   # 2-mana instant kill; 5 life is an option
+132 3 3   # 4-mana 4/3, rider rarely matters
+133 3 3   # +2/+2 first strike aura
+134 4 5 -p:graveyard   # MDFC: land or 5-mana 2/2 prowess regrowing a spell
+135 4 4   # 2-mana 2/2 flash
+136 3 4 r:tribe-elf   # 2/2 for 2 with cycling; Elf pump
+137 3 3 -p:sacrifice   # 2-mana 2/1, pumps when their creature dies
+138 3 4   # 5-mana sac-outlet shock engine
+139 1 1   # lose-the-game insurance
+140 3 3   # 3-mana 3/2 gain 2
+141 2 2 -tutor   # land ramp per tapped creature
+142 7 7   # 6-mana walker: +1 draw, -3 tuck
+143 3 3   # soft counter
+144 2 2   # sorcery Shatter
+145 4 4   # 2/2 for 2, flips to 3/3 intimidate
+146 1 1   # symmetric cumulative upkeep hoser
+147 4 4   # 3-mana 3/3, cheats creatures in attacking
+148 6 6   # 3-mana 5/4 in its colors
+149 5 5   # 6-mana 4/6; mutate for 5 adds an edict
+150 6 6   # 1-mana 2 damage split, often a 2-for-1
+151 4 4   # instant three counters distributed
+152 6 6   # repeatable 1-damage sweeper
+153 4 4 +removal   # 2-mana flash aura, -X/-0 neutralizes an attacker
+154 6 6   # 4-mana 4/4 flier
+155 3 3   # 1/1 first strike, or 5-mana 3/3 first strike haste
+156 3 3   # 2-mana 3/1, dash
+157 3 5 r:card-draw   # 3/3 Army for 3; more with third-card draws
+158 2 3 r:equipment   # 1-mana 1/1 first strike haste; cheap equip
+159 2 4 r:equipment   # 1/1 for 1; double strike when equipped
+160 4 4   # 2/2 that attacks as a 3/3 flier
+161 2 3 r:tribe-kithkin|soldier   # 3-mana 2/2; kinship
+162 2 2   # tapped mono land, graveyard hate
+163 3 4 -p:graveyard r:tribe-spirit   # 6-mana 4/1 flier, soulshift
+164 2 2   # 1-mana 1/1 regenerator
+165 6 6 -p:vehicles   # counter every combat; saddle doubles
+166 2 2   # 1-mana 0/3 defender
+167 4 4   # two 2/2 vigilance for 4
+168 2 2   # 2-mana 1/1 / ping aura
+169 3 3   # 6-mana sorcery draw ~2-3
+170 7 7   # 2-mana O-Ring on an aura with lifelink and ward
+171 2 2   # firebreathing enchantment
+172 3 3 -p:graveyard   # 4-mana 3/3, land tuck tempo
+173 2 3 r:spells ?:second-spell   # 1/2 grows on second spell each turn
+174 2 2   # conditional Naturalize cantrip
+175 6 6   # 7-mana 7/7 trample, casts creatures off the top
+176 3 4 r:vehicles   # 2/2 for 2; Vehicle support
+177 3 3   # 3-mana sorcery draw two
+178 4 4   # 6-mana 5/4 trample, spawns on hit
+179 3 3   # 2-mana 2/1, pump for U/R creatures
+180 3 3   # 3-mana 2/1 bushido
+181 3 3   # 1-mana 1/2, late draw three
+182 6 6 -p:graveyard   # 3-mana 4/3 reach trample, recurs itself
+183 2 2   # 2/4 flier present half the time
+184 2 3   # sac permanents to draw; wants fodder
+185 3 4 r:tribe-zombie   # 3-mana 3/3 that can't block alone
+186 3 4   # 1/1 with repeatable flier kill; wants fodder
+187 1 4 r:counters   # pings by spending +1/+1 counters
+188 2 3 r:tribe-rogue|goblin   # 4-mana 2/1; prowl and Rogue pump
+189 4 4   # 1-mana modal edict (flier/artifact/enchantment)
+190 2 2   # colorless land, remove-from-combat sink
+191 2 2   # 1-mana 1/1 lifelink
+192 3 3   # 3-mana 2/2 haste flanking
+193 2 2   # artifact-only removal
+194 2 2   # counters their next spell, whatever it is
+195 3 3   # 1-mana 2/2 defender, 6 to flip to 4/2 flier
+196 1 1   # symmetric hand/graveyard reset
+197 4 4 -p:sacrifice   # 5-mana 5/4 gold; sac-drain is minor
+198 6 6   # 2-mana instant 3 damage
+199 3 3   # modal: artifact kill, redirect, or can't block

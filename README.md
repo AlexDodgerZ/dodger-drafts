@@ -17,7 +17,8 @@ An offer engine builds each pick from annotated card data. AI does its work offl
 | `data/cards.json` | The card database: Scryfall facts plus judgment data (two power scores, roles, "is" and "needs" tags). Computed tags are derived by `prepareCards()` in the engine. |
 | `data/tags-v1.json` | Tag vocabulary v1: allowed "is" tags, roles and needs, plus the rules for computed tags. |
 | `docs/scoring-guide.md` | How to give a card its two power scores. Annotators (people and agents) follow it. |
-| `data/test-pool/` | The 500-card test pool: raw picks, seeded tags, and the hand-review annotation files. |
+| `data/test-pool/` | The 500-card test pool: raw picks, seeded tags, the hand-review annotation files, and its card database. |
+| `data/pool-3k/` | The all-eras pool (2,293 cards from 1993-2024 + 120 multicolor lands): seeded cards, agent annotation files, calibration set and key, consistency report. |
 | `data/sims/` | Saved simulation results. |
 | `tools/` | Data pipeline (Python 3, no dependencies beyond the standard library). |
 | `.github/workflows/pages.yml` | Builds `site/` and deploys it to GitHub Pages on every push to `main`. |
@@ -29,6 +30,15 @@ npm run sim       # 300 simulated drafts per drafter type against data/cards.jso
 npm run diag      # bundle-type win rates and lopsided offers by phase
 npm run serve     # build site/ and serve it at http://localhost:8000
 ```
+
+Rebuild `data/cards.json` (test pool + all-eras pool) after annotations change:
+
+```sh
+sh tools/assemble_pool.sh
+python3 tools/check_pool.py data/cards.json data/pool-3k/annotations data/pool-3k/calibration_key.json data/pool-3k/agent_map.json data/pool-3k/report.md
+```
+
+Check one annotation file: `python3 tools/check_batch.py FILE SEEDED.json START END`.
 
 Rebuild the test-pool card database from scratch:
 

@@ -1,0 +1,23 @@
+0 6 6 e:artifacts   # 4/4 for 4 that makes Mutagen (artifact) tokens on ETB/attack
+1 6 6   # lockdown aura that strips abilities; answers bombs
+2 6 7 -recursion r:graveyard   # 4/4 for 4 floor; copies best creature in any graveyard
+3 5 6   # self-growing lifelinker; better with extra lifegain
+4 4 5   # 5/4 for 5; sac fodder turns attacks into cards
+5 6 8   # mass reanimation late game
+6 4 4 -p:landfall   # natural land drops already tap a blocker each turn
+7 5 6 r:burn   # 3/3 for 3; post-combat ETB kill on damaged creature
+8 3 6 r:creatures ?:tribe-any   # chosen-type anthem; needs many creatures sharing a type (any type)
+9 5 5 +removal   # swap worst permanent for their best; cycling
+10 6 6 -p:counters   # station with own creatures; impulse draw engine, 4/5 flier
+11 6 6   # 1-mana neutralizing aura
+12 7 7   # common O-ring, same as Stormplain Detainment
+13 8 8 -p:sacrifice -evasion e:artifacts   # tokens, one-sided small sweeper + drain, Treasure
+14 9 9   # exile MV3+ permanent, card draw, then 4/5 flier
+15 4 5   # utility land: spell fixing + late manland
+16 4 4   # cantrip artifact, later draws two
+17 1 4 r:sacrifice   # does nothing without nontoken artifacts; shocks when tokens leave
+18 1 3 r:tribe-shrine   # Shrine payoff; drain 1 alone
+19 4 5 r:tribe-hero   # 4/4 for 4; Hero triggers
+20 5 5   # 4-mana 5-damage instant with exile
+21 3 4   # 2/2 haste for 3; grows with noncreature spells
+22 7 8 r:multicolor   # 7/7 trample that puts ~2 permanents in free; more with more colors

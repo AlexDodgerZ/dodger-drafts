@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Merge seeded cards with reviewed annotations into the engine card DB (schema v1).
-Usage: python3 merge_ann.py SEEDED.json ANN_DIR OUT.json [TAGS.json]
+Usage: python3 merge_ann.py SEEDED.json ANN_DIR_OR_GLOB OUT.json [TAGS.json]
 
 Annotation lines: <index> <pu> <ps> [ops]   (see docs/scoring-guide.md, section 7)
 Output keeps only judgment data plus Scryfall facts; computed tags are derived by the engine.
@@ -13,7 +13,8 @@ COMPUTED_ROLES = {"cheap-creature"}
 
 def load_ann(d):
     ann = {}
-    for f in sorted(glob.glob(os.path.join(d, "*.txt"))):
+    files = sorted(glob.glob(d)) if "*" in d else sorted(glob.glob(os.path.join(d, "*.txt")))
+    for f in files:
         for raw in open(f):
             line, _, comment = raw.partition("#")
             line = line.strip()
@@ -76,6 +77,8 @@ def main():
             "land": "Land" in ty.split(" // ")[0] and "Creature" not in ty, "creature": "Creature" in ty.split(" // ")[0],
             "pu": pu, "ps": ps, "roles": sorted(roles), "is": sorted(is_tags), "needs": sorted(needs), "tagv": vocab["version"],
         }
+        if c.get("era"): card["era"] = c["era"]
+        card["src"] = src
         if proposed: card["proposed"] = proposed
         if low: card["low"] = True
         if comment: card["note"] = comment

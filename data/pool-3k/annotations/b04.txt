@@ -1,0 +1,100 @@
+400 2 2   # 2/2 regenerator for 4
+401 3 3   # 2-mana colorless rock
+402 3 4 r:enchantments   # 7-mana 4/4 that tutors an Aura
+403 4 4   # one-sided combat fog
+404 5 5   # 5/4 for 5 with late monstrosity
+405 3 4   # 1/3 prowess for 2
+406 5 5   # 2/2 vigilance trample or 5/5 for 5
+407 1 1   # tapped mono-color land
+408 3 3   # 1/4 devotion mana creature
+409 4 4 -p:counters   # free instant +3 counters temporarily
+410 2 2   # 1/1 renown for 1
+411 2 2 ?:scry   # payoff for scry; ~4 with scry sources
+412 2 2   # 1/1 unblockable for 1
+413 3 5 r:tribe-faerie   # flash flier Faerie lord
+414 2 2   # conditional counterspell
+415 2 2   # colorless land that pings
+416 5 5   # 5-mana instant 5 damage
+417 2 2   # 1/1 regenerator
+418 1 1   # symmetric attack restriction
+419 3 3   # 2/2 for 2, grows when blocked
+420 6 6   # 2/4 flier that adds counters to small creatures
+421 3 3   # team +1/+1 instant
+422 5 5   # 7/6 trample for 7, kills something when it dies
+423 5 5   # 2-mana -2/-2 aura
+424 2 2   # 1/5 reach for 3
+425 3 3 -removal   # three Saprolings or fog-a-source
+426 3 5 r:artifacts   # 3/3 for 4; stun with an artifact
+427 6 6   # 5/4 indestructible haste for 4, hellbent restriction
+428 3 3   # symmetric permanent wipe
+429 5 5   # X sweeper for ground creatures
+430 4 4   # repeatable pay-life card draw
+431 2 3 r:artifacts   # artifact removal; tokens from own artifact
+432 5 5   # 6/4 haste with Threaten
+433 4 4   # 2/2 intimidate that grows
+434 2 3 -p:graveyard r:artifacts   # instant cantrip; restacks artifacts
+435 7 7   # 3/3 flying lifelink for 3
+436 1 1   # weak sacrifice engine
+437 4 4   # */3 trample, dash
+438 6 6 -p:enchantments   # 2-mana exile MV 3 or less
+439 3 3   # 5-mana 4/4 token sorcery
+440 6 6   # 7/7 for 6 with scry and evasion
+441 3 4   # 2/3 trample, grows with spells
+442 5 5   # 3/3 + 3/3 hasty land for 4
+443 3 4 r:lifegain   # conditional anthem
+444 1 1   # artifact regeneration
+445 1 1   # 1/1 pinger on black spells
+446 3 3   # 1/5 infect with lure
+447 1 1   # 1/1 sac for 1 life
+448 5 5 -p:counters   # 3/2 or 4/3 flier for 4
+449 2 2 -p:graveyard   # retraceable discard
+450 2 2   # 1/1 or morph fog for non-Soldiers
+451 6 6 e:artifacts   # three Servos + free spell
+452 1 1   # colorless land, taps noncreature artifacts
+453 3 3   # 2-mana mana creature
+454 3 4 -p:graveyard r:spells   # surveil 2 + recast an instant/sorcery
+455 1 5 -p:sacrifice   # artifact digging saga
+456 1 1   # incidental lifegain artifact
+457 4 4 ?:discard   # 6-mana instant kill; B with discard outlets
+458 5 5   # ~3/3 cantrip that can flip big
+459 3 4 r:tribe-goblin   # 2/2 for RR; cast Goblins from top
+460 5 5   # 2/1 afterlife 2 for 3
+461 3 3   # 5-mana tutor or cycling
+462 3 3   # 3/3 for 4 with team pump
+463 1 1   # 1/1 lifegain on deaths
+464 3 3   # 1/4 lifelink for 3
+465 4 5 r:tribe-human   # Humans tap for mana; late team counters
+466 2 2 ?:infect   # needs poison counters on opponent
+467 3 3   # 3 taps of a creature
+468 2 2   # 1/2 flier for 3, needs green cards in opponent's graveyard
+469 4 4   # 1/3 flash flier with -X/-0
+470 6 6   # 5/4 for 4, deathtouch when attacking
+471 4 4 -p:graveyard   # 3/1 + optional 2/2 for a discard
+472 2 2   # defensive attack tax
+473 3 4 -p:graveyard r:lifegain   # 3/1, sac to draw, returns with lifegain
+474 4 4   # 2-mana aura makes a creature a defender
+475 5 5   # 2-mana exile, but buffs their other creature
+476 5 5   # 2-mana Shock instant
+477 3 3   # 2/2 for 3 that finds a land
+478 1 1   # niche damage prevention
+479 5 5   # 4/4 flier for 6 with bounce
+480 3 3   # discard + 1/1 Army
+481 5 5   # 3/2 flier + draw for 5
+482 2 2   # 3-mana green mana rock
+483 3 4   # instant draw two, three with landfall
+484 4 4   # draw two, kicker discard
+485 5 5   # 2/4 flier pro creatures
+486 4 4   # 2/2 vigilance with Naturalize
+487 2 2   # cumulative-upkeep damage prevention
+488 2 2   # conditional ping cantrip
+489 3 3   # devotion card draw
+490 3 3   # 2/1 wither for 2
+491 2 2 -tutor +fixing   # land search to hand
+492 2 2   # tapped mono-color land with cycling
+493 2 2   # cantrip fixing artifact
+494 4 4   # 2/3 flash flier for 4
+495 5 5   # 4/4 for BBB, makes Zombies, fragile
+496 5 5   # cantrip surveil or 5-mana bounce + discard
+497 1 5 r:artifacts   # turns an artifact into a 5/5
+498 7 7   # 3-mana 4 damage instant with foretell
+499 6 6   # 2/3 flier for 3, opposing creatures enter tapped

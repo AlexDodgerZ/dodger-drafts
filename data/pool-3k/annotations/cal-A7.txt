@@ -1,0 +1,24 @@
+# annotator A7 - calibration
+0 6 6 e:artifacts   # 4/4 for 4 plus a Mutagen each ETB/attack
+1 6 6   # 3-mana lockdown aura that also strips abilities
+2 5 6 r:graveyard   # 4/4 for 4 floor; copies best creature in any yard
+3 4 6   # lifelink 2/2 grows itself; strong with lifegain
+4 4 5   # 5/4 for 5; attack trigger wants fodder
+5 6 8   # mass reanimation at 7; depends on yard size
+6 4 5   # 3/2 tapper on every land drop
+7 5 6 r:burn   # 3/3 + 5 dmg after combat or with pings
+8 3 6 r:tribe-any   # 6-mana lord for one chosen type
+9 6 6   # Switcheroo with cycling
+10 6 6 -p:counters   # charge counters, not +1/+1; 4/5 flier after 2-3 station turns
+11 6 6   # 1-mana neutralize + destroy
+12 7 7   # Oblivion Ring at common, like Stormplain Detainment
+13 7 7 -p:sacrifice e:artifacts   # one-sided -2 sweep + bodies + Treasure
+14 9 9   # double exile, cards, then 4/5 flier
+15 3 4   # colorless utility land, spells-only filter
+16 4 4
+17 2 5 e:artifacts   # needs nontoken artifacts
+18 2 4 r:tribe-shrine   # drain scales with Shrines
+19 5 6 r:tribe-hero
+20 6 6
+21 3 5   # prowess-like counters on noncreature spells
+22 7 8 r:multicolor   # 7/7 trample + X free permanents

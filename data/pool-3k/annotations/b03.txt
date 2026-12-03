@@ -1,0 +1,100 @@
+300 4 4   # flexible 2-damage sweeper, one or both sides
+301 4 4   # 5-mana 4/4 vigilance or Plains fetch
+302 3 3 -tutor   # 3-mana Forest ramp + rummage
+303 6 6   # 3-mana instant, kills toughness 4 or less
+304 6 6 -p:graveyard -recursion   # instant damage = lands; Survive half irrelevant
+305 4 5 r:sacrifice   # 4/4 trample for 5, 6/6 with revolt
+306 1 3 r:artifacts   # artifact tutor
+307 5 6 r:creatures   # lifelink token now; flips into token factory going wide
+308 3 3   # 2/2 for 3, soulbond first strike
+309 8 8   # level-up repeatable -2/-2 then -4/-4
+310 5 5   # symmetric 2-damage sweeper with buyback
+311 2 2   # colorless land, fixes by tapping a creature
+312 2 2   # 1/4 defender, extort
+313 6 6   # one-sided Threaten-all finisher
+314 4 4   # 2/2 flying lifelink for 4
+315 3 3   # 0/2 that adds a counter
+316 8 8   # 5-color 6/6 flier for 5, hexproof from gold
+317 5 6 r:sacrifice   # 3/1 + edict; better with fodder to sac
+318 3 3   # cantrip flying aura
+319 2 4 r:tribe-angel   # 2/2 for 3, Angel cost reducer
+320 7 7   # 2-mana instant 3 damage exile
+321 5 5   # 2-mana 4 damage to attacker or blocker
+322 4 4   # 6-mana instant kill anything
+323 3 3   # GG 2/3 vanilla
+324 3 3   # 3/4 for 5 or morph
+325 2 2   # mostly a colorless land in Limited
+326 3 3   # 5-mana +3/+3 umbra aura
+327 1 1 x   # sideboard color hoser
+328 6 6   # 3/4 flier for 5, pings on attack
+329 3 3   # 9-mana 8/8 indestructible
+330 2 2   # 3-mana 2/3 vanilla
+331 3 3   # 2/1 regenerator for 3
+332 1 1   # weak aura
+333 4 4   # morph with bounce
+334 2 3 r:creatures   # drain per creature
+335 2 3 r:creatures   # keyword sharing needs evasive creatures
+336 8 8   # +3 counters per turn or creature card draw
+337 3 3 -p:counters   # 2/2 (3/3) for 4 with lure tricks
+338 3 4 r:tribe-pirate   # +2/+1 equip 2
+339 9 9   # card advantage + tuck removal planeswalker
+340 7 7   # land becomes big hasty flier and draws
+341 3 3   # 4/3 for 4
+342 2 5   # zombies per instant/sorcery in graveyard
+343 7 7   # 4/4 trample haste for 4 with firebreathing
+344 7 7   # 4/3 trample for 3 that scales late
+345 6 6 -p:sacrifice   # 2-mana fight + counters + life
+346 4 4 -p:graveyard   # 3/1 plus disturb shrink aura
+347 6 6   # 2/2 + edict for 3
+348 4 4 -p:counters   # 3/3 reach menace, sometimes 4/4
+349 3 3   # 2/2 pro-white for 2
+350 2 2   # 2/2 for 4 with lure activation
+351 5 5   # 4/2 flier for 4 or warded disguise
+352 4 4 -p:graveyard   # raise dead + cantrip
+353 3 3   # 3/3 for 4, raid mana
+354 3 3   # convoke 2/4 with life gain
+355 1 3 r:tribe-dragon   # Dragon tutor
+356 3 5   # zombies from creature cards in graveyard
+357 1 1   # land destruction
+358 2 2   # 4/2 for 5 with drawback
+359 2 2   # 2/2 swampwalk for 4
+360 5 5   # 1-drop deathtouch or morph ambush
+361 9 9   # tokens every turn or +3/+3 flying
+362 1 1 x   # ante
+363 2 2   # 0/3 defender, ramp or block-kill
+364 4 4   # 6-mana kill nonblack (+land)
+365 7 7   # 6-mana walker: 4 damage removal then burn
+366 1 1   # land destruction
+367 3 3   # 2/3 for 5 bushido firebreather
+368 2 2   # conditional team pump on blockers
+369 8 8   # Helix + lockdown planeswalker
+370 5 5   # untapped blue land with channel bounce
+371 2 2   # temporary flying trick
+372 4 4   # 3/4 flier for 6 with lifegain
+373 2 2   # random spell steal
+374 2 2   # +3/+0 aura
+375 2 2 ?:discard   # madness; better with discard outlets; +2/+2 aura with madness
+376 2 3 r:tribe-sliver   # 3/3 for 5, absorb lord
+377 2 5 r:tribe-soldier   # Soldier lord and cost reducer
+378 2 2   # 3-mana 3/1 artifact
+379 7 7 -p:graveyard   # 5/5 flier for 6, artifact recursion bonus
+380 1 1   # trample aura
+381 8 8   # 6/6 flier, drains or gains 3 each turn
+382 7 7   # 2-mana 3 damage instant any target
+383 4 4   # crew 4 Vehicle that taps creatures with energy
+384 2 2   # niche anti-flier enchantment
+385 2 2   # 1-mana 1/3
+386 4 4   # 2/2 + draw for 4
+387 1 4   # unplayable without snow lands
+388 4 4   # 2/1 menace for 2
+389 3 3 -removal   # 2/1 for 2, artifact tax
+390 4 5 r:tribe-lizard   # 4/2 trample + Threaten small creature
+391 3 3   # unblockable equipment, high equip
+392 4 4   # 2/1 for BB with pumps
+393 1 1   # tempo-negative hand disruption
+394 4 4   # 2/4 vigilance attack tax
+395 3 3   # discard two + regeneration aura
+396 4 5 r:tribe-wizard   # 3/2 flier for 4; draws on death with Wizards
+397 3 3   # 8 mana for two 4/4 tramplers
+398 1 1 x   # sideboard hoser
+399 4 4 -p:spells   # utility fixing land

@@ -1,0 +1,100 @@
+0 5 5   # stun tempo, flips to 2/3 flying looter-drawer
+1 8 8   # 4-mana ETB unconditional kill
+2 3 3   # 6-mana 4/5 with pricey sink
+3 5 6   # 3/3 prowess for 3; plot needs multicolored spells
+4 2 2   # 4-mana 1/1 first strike banding
+5 6 6 -e:graveyard   # 4/3 deathtouch, hits make discard + zombie
+6 5 5   # 2/2 with removal and token sinks
+7 4 4   # crew 1 3/2 vigilance, mana fixer
+8 4 5   # repeatable -1/-1 pinger; threshold sink
+9 5 5   # 5-mana 3/4 flier scry 2
+10 3 3   # 4-mana 3/3 with +2/-2 pump
+11 3 3   # 4-mana 2/2 flier vigilance
+12 4 4   # 4-mana 2/4 flier; colorless rider rarely matters
+13 2 2 -p:graveyard -recursion ?:venture   # 1-mana 2/1 tapped; dungeon return rarely live
+14 3 3   # convoke instant Naturalize
+15 3 3   # 4-mana 3/1, situational artifact kill
+16 6 6 -p:sacrifice   # reach deathtouch wall-killer, drains naturally
+17 3 3   # 3-mana 2/2 menace; second-spell growth rare
+18 2 2   # 1-mana lure cantrip
+19 4 4 +removal   # 6-mana instant: turn their bomb into a copy of your worst creature
+20 5 5   # 3-mana 2/2 flier extort
+21 1 1   # text-change, no real effect
+22 4 4   # 4-mana 6/6 crew 3
+23 2 2 -removal -p:artifacts   # 5-mana 3/3, rider rarely matters
+24 1 1 x   # color hoser, sideboard only
+25 1 1 x   # color hoser vs W/U, sideboard only
+26 2 2   # 1-mana trample cantrip
+27 3 3   # UU counter creature spell
+28 2 4 -p:graveyard r:spells   # returns random instants twice; needs instants
+29 3 3   # 1v1 tax-or-draw, opponent pays easily
+30 3 3   # 5-mana 4/4 must attack
+31 3 3   # 2-mana 1/1 grows if you lost life
+32 3 3   # tapped mono land, late discover 4
+33 6 6   # 3-mana instant destroy any permanent, gives 3/3
+34 1 1   # mill, no board impact
+35 4 5   # 3/4 crew 2, returns 2-drops on attack
+36 8 8   # X flier/trampler that draws and gains
+37 3 5 -p:spells r:burn   # 5-mana 4/3; doubles red burn
+38 1 1   # land-type change only
+39 2 2   # tapped mono land with tiny trick
+40 2 4 r:equipment   # 5-mana 2/2 haste, steals all equipment
+41 2 2 -removal   # 5-mana 2/2, coin-flip edicts are symmetric
+42 5 5   # 4-mana instant 3 to any target, 5 if hellbent
+43 3 3   # slow arrow aura, kills over time
+44 5 5   # 7-mana 4/5 flier, effectively cheaper
+45 3 3   # 2/1 ward 2; reconfigure 4
+46 2 2   # +0/+3 reach aura
+47 4 4   # 3-mana 3/2 draws on hit
+48 4 4   # 5-mana 3/3 flier
+49 2 2   # 6-mana 5/5 trample; needs a Mountain to attack
+50 2 3 r:artifacts   # 4-mana 2/2; artifact kill needs two artifacts to sac
+51 6 6 -p:sacrifice   # 5-mana 4/4 flier that grows
+52 7 7   # 2-mana bite, later trample and card draw
+53 2 2   # +2/-1 aura; occasionally kills an X/1
+54 1 1 -card-advantage   # symmetric random discard
+55 4 4   # 0/4 wall with repeatable stun tapper
+56 1 1   # grants banding
+57 3 3   # 2-mana 2/1 that freezes blockers
+58 2 2   # 7-mana 5/7 defender
+59 4 5 r:creatures   # 3-mana draw per flier; cleave counts all creatures
+60 1 4 r:tribe-spirit   # draw per Spirit
+61 4 4   # 2/4 vigilance with 7-mana monstrosity
+62 3 3   # 4-mana 3/2 first strike
+63 3 3   # slow draw-then-tap artifact
+64 4 4   # 3-mana 2/3 looter
+65 4 4 -p:graveyard   # 2/1 that sacs to regrow a creature
+66 6 6   # 3-mana instant 3 to any target
+67 2 2   # 7-mana 4/6 vigilance
+68 4 4   # 2/1 intimidate, makes zombies with mana
+69 3 3   # 5-mana 1/4 with ETB bounce
+70 3 3   # 4-mana 4/2, sometimes a 1/1 flier
+71 6 6   # 4-mana instant tuck + 2/2
+72 3 6 r:tribe-knight   # 2/2 first strike; Knight lord with indestructible
+73 3 3   # 5-mana 3/3 with team pump, or slow suspend
+74 3 3   # 3-mana hard counter
+75 2 4 r:spells ?:heroic   # heroic 1/1; needs tricks/auras that target your own creatures
+76 4 5   # 1/4 reach, pings on instants/sorceries
+77 2 2   # card-disadvantage trick
+78 2 2   # 2-mana 1/2 flier that must attack
+79 3 3 ?:poison   # 2-mana 1/3 flier; corrupted needs poison counters
+80 4 5 r:big-creatures   # hasty mana dork; attacks as 3/4 with a power-4 creature
+81 1 1   # five-color alt-win
+82 3 3   # 4-mana 3/3 with untap
+83 6 6   # 3-color instant: edict their biggest, or impulse 3
+84 4 4   # UUU counter or draw two
+85 4 4   # 3-mana 2/3 menace with pump
+86 3 3 -p:graveyard   # 3-mana 2/2, recurs only if alone in yard
+87 1 1 x   # destroy target Spirit, sideboard hoser
+88 2 2 -p:spells   # 4-mana counter instant/sorcery only
+89 4 4   # deathtouch + regenerate trick
+90 2 2 -removal   # face/planeswalker burn only
+91 4 5 r:artifacts   # 1-mana +2/+2, +4/+4 with metalcraft
+92 4 4   # 2-mana 3/1 toxic 2
+93 2 3 r:multicolor   # draws 2 then discards 2 in two colors
+94 7 7   # 3-mana instant 4 damage, or artifact kill
+95 6 6   # 2-mana instant 3 damage, or rummage
+96 4 4   # 3/3 for 4, draws on leaving; evoke option
+97 3 3   # 1/4 soul warden
+98 3 3   # 3-mana deathtouch trick
+99 2 2   # 3-mana 2/2 damage preventer

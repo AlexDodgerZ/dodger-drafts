@@ -1,0 +1,23 @@
+0 6 6 e:artifacts   # 4/4 for 4 plus Mutagen each ETB/attack
+1 6 6   # lockdown aura that also removes counters
+2 6 6 -recursion   # 4/4 floor; copies best creature in any graveyard (not a return)
+3 4 6   # grows with lifelink alone; payoff with lifegain
+4 4 5   # 5/4 body; attack trigger wants fodder
+5 5 6   # 7-mana mass reanimation; strong late
+6 4 5   # 3/2 tapper each land drop
+7 5 6 r:burn   # 3/3; ETB kill after combat or with pings
+8 3 6 ?:tribe-any r:creatures !low   # chosen-type anthem; needs many creatures sharing a type
+9 5 5 +removal   # exchange control, cycling fallback
+10 6 6 -p:counters -evasion   # station uses charge counters, not +1/+1; 4/5 flier plus impulse draw
+11 6 6   # 1-mana neutralizer; dies when tapped or damaged
+12 7 7   # 3-mana O-Ring for any nonland permanent
+13 7 7 -p:sacrifice e:artifacts   # 2 menace bodies, one-sided 2-damage sweep, Treasures
+14 8 8 -evasion   # exile best MV3+ permanent, then 4/5 flier
+15 3 4   # colorless land, spell-only fixing, late 2/4 sink
+16 3 3   # cantrip artifact, slow draw-two later
+17 2 5 e:artifacts   # needs nontoken artifacts entering
+18 2 4 r:tribe-shrine ?:shrine   # Shrine payoff; drain grows with Shrines (subtype)
+19 5 6 r:tribe-hero   # 4/4 for 4; Hero ETB triggers
+20 6 6   # 4-mana instant 5 damage, exile
+21 3 5   # 2/2 haste for 3; grows with noncreature spells
+22 8 8   # 7/7 trample plus ~2 free permanents

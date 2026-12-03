@@ -1,0 +1,100 @@
+1200 4 4
+1201 7 7   # 7-mana 5/5 flier with repeatable ping
+1202 4 4
+1203 5 5 -p:graveyard   # clone + disturb copy engine; disturb is self-contained
+1204 4 4
+1205 2 2 -tutor
+1206 2 2
+1207 2 2   # opponent simply never blocks it
+1208 2 2
+1209 3 3
+1210 4 4
+1211 1 1   # symmetric, cumulative upkeep
+1212 4 4
+1213 3 3
+1214 3 4   # slow; tokens when marked creatures die
+1215 4 4
+1216 3 4 r:tokens   # ascend wants a wide board
+1217 2 2 -p:graveyard
+1218 4 4
+1219 3 3
+1220 3 4
+1221 2 2
+1222 3 3 +removal   # neutralizes an attacker, still chump-blocks forever
+1223 5 5 -p:graveyard   # self-exile from graveyard
+1224 3 3
+1225 5 5
+1226 3 3 -p:graveyard   # unearth is self-recursion
+1227 4 4 -tutor e:artifacts
+1228 3 3
+1229 3 3 e:artifacts
+1230 2 2
+1231 3 3
+1232 4 4
+1233 4 4 +evasion
+1234 5 5 -p:graveyard
+1235 5 5
+1236 5 5
+1237 4 4
+1238 4 4
+1239 4 4
+1240 2 4 r:tribe-ally
+1241 2 2
+1242 3 3
+1243 4 4
+1244 3 4 r:creatures   # convoke
+1245 5 5 -p:graveyard   # recurring 4/4 manland for a green deck
+1246 6 6   # 7/7 trample for 5; returns a creature, can reuse an ETB
+1247 2 2
+1248 2 2
+1249 7 7   # free spells every upkeep
+1250 3 3
+1251 1 2 -burn   # land destruction; threshold ping sweep
+1252 2 3
+1253 2 3 r:etb   # 6-mana coin-flip copies; durdly
+1254 2 3 r:tribe-kithkin
+1255 1 1   # mill win-con, too slow
+1256 7 7 -p:graveyard   # X burn with self-flashback
+1257 4 4 !low   # 6-mana do-nothing that cheats creatures every cast
+1258 7 7
+1259 7 7 -p:graveyard   # self-mills; impending 2-mana value
+1260 3 3
+1261 4 4
+1262 3 3
+1263 3 3
+1264 2 2
+1265 2 3 r:spells   # storm
+1266 3 3
+1267 4 4
+1268 3 3
+1269 5 6
+1270 2 3 -p:sacrifice r:artifacts
+1271 5 5
+1272 3 3 -tutor e:artifacts
+1273 7 7 -p:graveyard   # self-mills; big body + land ramp
+1274 2 2
+1275 5 6 r:big-creatures
+1276 3 5
+1277 4 4
+1278 4 4
+1279 4 4
+1280 3 3
+1281 3 3
+1282 4 4
+1283 4 4 -p:graveyard   # modal; works with normal deaths
+1284 3 4 -p:sacrifice r:artifacts
+1285 2 2
+1286 3 3
+1287 4 4 -p:counters
+1288 1 1 x   # anti-red hoser
+1289 2 2
+1290 6 6
+1291 3 3
+1292 3 3
+1293 2 2
+1294 3 3 -tutor
+1295 6 6
+1296 1 1 -p:sacrifice
+1297 2 3 r:artifacts   # colorless creatures
+1298 4 4 -p:graveyard
+1299 4 4

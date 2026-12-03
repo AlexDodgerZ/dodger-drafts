@@ -12,6 +12,9 @@ export const DEFAULT_CONFIG = {
   outlierPu: 9,             // cards at or above this raw power are "outliers"
   outlierWeight: 0.15,
   recentWeight: 0.35,       // cards this player saw in recent drafts
+  // How often a card is sampled by its quality (raw score, or supported score when the pool supports it).
+  // Weak cards still appear, but junk rarely does.
+  qualityWeight: { 1: 0.12, 2: 0.45, 3: 0.8, 4: 1 },
   valueExp: 1.5,            // power is non-linear: one 9 > two 5s
   candidatesPerSlot: 10,
   maxAttemptsPerSlot: 40,
@@ -260,6 +263,7 @@ function needWeight(c, p, pick, cfg) {
 function weight(state, c, p) {
   const cfg = state.cfg;
   let w = (cfg.rarityWeight[c.rarity] ?? 1) * (c.land ? cfg.landWeight : (cfg.colorBreadthWeight[Math.min(3, c.colors.length)] ?? 1));
+  if (!c.land) w *= cfg.qualityWeight[clamp(Math.round(effValue(c, p)), 1, 4)];
   if (c.pu >= cfg.outlierPu) w *= cfg.outlierWeight;
   if (state.recent.has(c.id)) w *= cfg.recentWeight;
   return w * needWeight(c, p, state.pick, cfg);
@@ -271,7 +275,7 @@ function buildBundle(state, kind, p) {
   const { r, cfg } = state;
   const pick = state.pick;
   const plan = p.top.length === 2 ? p.top : null;
-  const avail = state.cards.filter((c) => !state.seen.has(c.id));
+  const avail = state.avail;
   const wcache = state.wcache;
   const nw = (c) => { let v = wcache.get(c.id); if (v === undefined) { v = weight(state, c, p); wcache.set(c.id, v); } return v; };
   const chosen = [];
@@ -283,7 +287,7 @@ function buildBundle(state, kind, p) {
     if (c) chosen.push(c);
     return c;
   };
-  const inColors = (cols) => avail.filter((c) => fits(c, cols));
+  const inColors = (cols) => { const k = cols.join(""); let v = state.colorCache.get(k); if (!v) { v = avail.filter((c) => fits(c, cols)); state.colorCache.set(k, v); } return v; };
 
   let colors, style = kind, splash = null, theme = null;
   if (kind === "open") colors = weightedPick(r, pairs, () => 1);
@@ -321,7 +325,7 @@ function buildBundle(state, kind, p) {
     if (!anchor) return null;
     const anchorCols = fits(anchor, colors) ? anchor.colors : [];
     for (let i = 0; i < 2; i++) {
-      add(inColors(colors).filter((c) => c.pu <= 4 && (c.colors.length === 0 || anchorCols.length === 0 || c.colors.some((x) => anchorCols.includes(x)))),
+      add(inColors(colors).filter((c) => c.pu >= 2 && c.pu <= 4 && (c.colors.length === 0 || anchorCols.length === 0 || c.colors.some((x) => anchorCols.includes(x)))),
         (c) => nw(c) * (1 + (c.ps - c.pu) * 0.3));
     }
   } else if (style === "package") {
@@ -380,6 +384,8 @@ export function nextOffer(state) {
   const template = shuffle(r, phase.templates[Math.floor(r() * phase.templates.length)]);
   const p = profile(state.pool);
   state.wcache = new Map();
+  state.avail = state.cards.filter((c) => !state.seen.has(c.id));
+  state.colorCache = new Map();
   const fallback = { open: "open", pivot: "open", spike: "plan", plan: "toolkit", toolkit: "plan", flex: "plan", splash: "flex" };
   const slots = template.map((kind) => {
     let k = kind;

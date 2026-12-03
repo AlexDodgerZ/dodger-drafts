@@ -1,0 +1,100 @@
+600 4 4   # 3/2 for 3 with artifact kill
+601 4 4 !low   # WWW; ~6 mana for two or three cheap permanents
+602 3 5   # 7-drop 5/6; affinity makes it castable
+603 3 3 e:artifacts   # creature counter plus Blood
+604 3 3   # colorless land; filtered fixing and late counters
+605 2 2   # cumulative upkeep evasion enabler
+606 4 6 r:tribe-sliver   # 4-mana tapper; grants tapping to every Sliver
+607 2 3   # suspend-only graveyard turn; little in Limited
+608 2 3 r:creatures   # one-shot ground evasion finisher
+609 2 2   # 0/5 wall
+610 2 3 r:creatures ?:tribe-any   # colorless land, fixes only one creature type
+611 2 2 e:graveyard   # opponent picks the worst creature
+612 6 7 r:creatures   # tap N creatures for N 4/4 fliers
+613 4 4   # 1-mana 0/3 tapper (U activation)
+614 2 2 -p:enchantments -tutor   # slow land ramp
+615 2 2   # tapped mono land with minor ETB pump
+616 3 3   # 5-mana 3/4 gain 3; oil-counter draw rarely live outside ONE
+617 3 3   # mana rock with late draw two
+618 5 5   # 2/3 that taps a blocker every attack
+619 2 6 r:tribe-zombie -p:graveyard   # all three abilities need Zombies
+620 2 2   # symmetric 7-mana swap
+621 3 3   # 1-mana 2/1 plus minor graveyard hate
+622 4 4   # 3-mana 2/2 any-color dork
+623 1 1   # useless defensive pump
+624 5 5 -burn   # 2-mana fight with +1/+2
+625 4 5 r:creatures   # one-turn overrun
+626 4 4   # flash 3/2 surveil
+627 3 3   # 2/1 that slows opposing blockers
+628 3 3   # defensive blowout trick
+629 5 5 -evasion   # 2-mana 2/1 flier; late kicker steal
+630 4 4   # auto-attaching +2/+1
+631 7 7   # free hasty Goblin every turn
+632 6 6   # 5/5 plus exile three and cast one free
+633 3 3   # 1-mana deathtouch in green decks
+634 3 3   # 2/2 for 3 with B pump
+635 2 2 -removal   # +1/+0 equip; Vampire clause is rarely live
+636 3 3   # cantrip ramp
+637 3 3 !low   # copies a graveyard creature; tapping two creatures is costly
+638 4 4   # counter or 6-mana counter plus 3/3 haste land
+639 2 4 r:sacrifice   # RRR threaten; good with a sac outlet
+640 1 1 x   # ante
+641 3 3   # slow X counters
+642 3 3   # defensive protection trick
+643 5 5 -evasion   # 2/2 plus -1/-1 sweep to opponent's team
+644 3 3 -evasion   # 1-mana 1/1 flier with expensive tap
+645 6 6   # 4/4 flying haste for 5 plus leftover equipment
+646 3 3   # 4-mana regenerating shade
+647 3 3 !low   # tokens per card type in opponent's hand
+648 7 7 -evasion   # 5/3 flier with punisher draw every upkeep
+649 3 3   # 1-mana 1/1 that grows on hits
+650 4 4   # pinger equipment, equip 5 is steep
+651 1 1   # scry 1 plus graveyard hate
+652 2 2   # 1/1 for 1 that drains 1
+653 3 3   # mana rock with late draw two
+654 5 6   # steal their best by sacrificing your worst
+655 3 3 -evasion   # 2/2 for 2, protection from green
+656 4 4   # 3/4 for 3; dies to targeting
+657 5 5   # 5/4 for 5, needs three blockers
+658 3 3   # 3/3 scry 2 for 4
+659 3 3   # 2/2 for 2 with minor drawback
+660 3 4 r:multicolor   # 3/2 first strike with another gold permanent
+661 6 6   # 4/4 haste that makes a token every attack
+662 3 3   # 7-mana 6/6 trample
+663 2 3 r:equipment   # 1/1 hexproof; wants Auras/Equipment
+664 4 5 r:burn   # repeatable kill on damaged creatures
+665 2 2 -tutor   # colorless land; nonbasic LD rarely relevant
+666 3 3   # 7/7 for 6 but echo and must attack
+667 2 2   # 2-mana 1/1 haste
+668 7 7   # 5/5 for 3 that brings its own 1/1
+669 5 5   # 2-mana kill tapped creature
+670 4 5   # symmetric sweep sized by exiled creature
+671 1 1 x   # blue-only hoser
+672 2 2 -p:artifacts   # needs opponent's artifacts, not ours
+673 2 2   # fog on a 1/1
+674 3 4   # 3/3 defender for 2; attacks with enchantments
+675 4 4 -evasion   # 2/3 flier for 3
+676 3 3   # split 2/2 for 2
+677 4 4   # 7/6 vanilla for 6
+678 7 7 -evasion   # draw each turn or convert a creature into a 5/5 Dragon
+679 2 2   # artifact counter plus draw
+680 4 5 r:sacrifice -evasion   # morbid 5/5 flier factory
+681 2 4 r:tribe-merfolk -p:sacrifice -p:spells -combat-trick   # Merfolk lord with sac-counter
+682 2 4 r:sacrifice   # threaten; good with a sac outlet
+683 2 2   # 3/1 for 4, protection from artifacts
+684 3 4   # 3/3 trample; snow lure activation
+685 3 3   # tapped land with limited any-color
+686 6 6   # 13 damage; suspend for 3
+687 4 4   # 1/4 vigilant any-color dork
+688 1 1   # weak sac-for-team-pump
+689 2 6   # artifact tutor planeswalker; nothing without artifacts
+690 4 6 -evasion   # 1/4 flier tutoring enchantments each attack
+691 1 1 x   # anti-white sideboard aura
+692 2 2   # living weapon 1/1
+693 4 4 -evasion   # 4/4 vigilance menace for 5
+694 1 1   # 4 damage to a player over two turns
+695 3 3 -evasion   # 2/3 flier for 4
+696 2 3 r:creatures   # one-turn unblocked-damage finisher
+697 3 3   # 2/1 for 1 that can grow to 5/4 hexproof
+698 2 3   # sac outlet with pump or creature counter
+699 1 2 r:tribe-sliver   # tiny Sliver lord

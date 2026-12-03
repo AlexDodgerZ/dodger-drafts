@@ -1,0 +1,100 @@
+1300 2 2
+1301 1 1
+1302 4 4
+1303 3 3
+1304 1 1
+1305 1 1
+1306 3 3
+1307 2 2
+1308 2 2 -p:sacrifice !low   # 12 mana or madness for six colorless; rarely castable
+1309 3 4
+1310 3 3
+1311 2 2 ?:legendary   # needs legendary creatures to fetch; would be ~4 supported
+1312 2 3 r:multicolor   # domain
+1313 4 4 !low   # one-type sweeper; may hit own creatures
+1314 1 1
+1315 3 3
+1316 3 4
+1317 4 4
+1318 1 1
+1319 2 2   # learn usually just rummages here
+1320 5 5
+1321 1 4 r:tokens
+1322 2 2
+1323 1 1 -recursion
+1324 2 3 -p:counters r:tribe-beast   # amplify
+1325 2 2
+1326 7 7   # 6/6 regenerator for 5
+1327 3 3 -p:graveyard   # combat/sweeper blowout, situational
+1328 3 3
+1329 7 7 -p:graveyard -p:sacrifice   # 6/6 flying trample for 6; extras optional
+1330 3 3
+1331 6 6 -p:spells   # repeatable pinger
+1332 3 4 r:tribe-knight
+1333 5 5
+1334 3 3
+1335 1 1
+1336 7 7 -p:enchantments   # O-Ring with ward
+1337 4 4
+1338 2 4 r:tribe-elf
+1339 2 2 -recursion   # graveyard hate, not recursion
+1340 4 4 -p:spells
+1341 4 4
+1342 4 4
+1343 2 2
+1344 4 4
+1345 3 3
+1346 1 1
+1347 2 2
+1348 3 3
+1349 3 3 -p:graveyard
+1350 2 2
+1351 1 1 -p:counters ?:minus-counters   # wants -1/-1 counters being placed, not +1/+1
+1352 3 3
+1353 3 3
+1354 3 3 -p:enchantments -p:landfall
+1355 2 2
+1356 6 6
+1357 1 1 -p:artifacts
+1358 5 6 r:tribe-giant
+1359 3 5 r:equipment
+1360 1 1 ?:planeswalkers   # needs planeswalker cards in deck; near blank here
+1361 4 4
+1362 2 2
+1363 7 7
+1364 4 4
+1365 3 4 r:tribe-human
+1366 3 3
+1367 2 3 r:lifegain
+1368 2 4
+1369 4 4
+1370 6 7 r:tribe-goblin
+1371 3 4 r:tribe-wolf|werewolf
+1372 2 4 r:tribe-shrine
+1373 4 4 +removal
+1374 3 3
+1375 3 4 r:tokens
+1376 2 2
+1377 2 2
+1378 7 7   # threaten/anthem walker, dragons ultimate in 2 turns
+1379 2 2
+1380 3 3
+1381 2 4 r:sacrifice   # threaten
+1382 3 3 e:artifacts
+1383 4 4
+1384 2 2
+1385 4 5 -p:graveyard r:spells
+1386 2 4 r:spells   # needs cheap sorceries
+1387 2 2
+1388 4 4
+1389 4 4
+1390 4 4
+1391 4 4
+1392 4 4
+1393 3 3
+1394 3 3 ?:venture   # dungeon/venture cards; a 2/3 for 3 otherwise
+1395 1 1   # gives the opponent a 3/3
+1396 3 3
+1397 3 3 -p:sacrifice e:artifacts
+1398 3 3
+1399 3 3   # copies unlikely in this format
