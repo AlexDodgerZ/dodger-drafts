@@ -1,0 +1,15 @@
+0 5 7 -p:counters r:creatures   # station engine, 4/5 flier vigilance
+1 3 8 -e:spells   # reanimate up to six
+2 5 6 -e:counters -p:artifacts r:sacrifice
+3 4 5
+4 4 7 -e:artifacts r:lifegain !low   # pay life for spells
+5 2 4 r:creatures !low
+6 5 5 +removal -e:spells
+7 2 2 -e:graveyard
+8 2 2 -e:enchantments
+9 4 6 -ramp +removal r:ramp   # 7 mana steal
+10 5 5
+11 3 4 r:ramp
+12 2 5 -e:graveyard r:sacrifice
+13 3 4 -removal
+14 3 4 r:big-creatures

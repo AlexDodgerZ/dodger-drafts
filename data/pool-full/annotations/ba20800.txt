@@ -1,0 +1,100 @@
+20800 3 3 # shroud 2/1 for 3
+20801 2 2 -e:tokens -p:sacrifice
+20802 3 3 -cheap-creature # returns if you hold cards
+20803 4 4 # 4/3 trample for 4
+20804 2 4 r:sacrifice -e:artifacts -e:counters # monarch
+20805 1 1 -e:enchantments
+20806 4 5 r:spells -p:graveyard -e:counters # 1-drop flier
+20807 4 4 # 5 mana 3/3 that attacks as 6/6
+20808 1 1 
+20809 3 3 -e:enchantments # aura cantrip
+20810 4 5 r:graveyard -e:tokens # 3/4 menace
+20811 3 3 -cheap-creature # colored mana creature, rock
+20812 4 5 r:spells -p:graveyard !low
+20813 3 4 r:spells -p:graveyard -p:vehicles
+20814 6 7 r:creatures # tokens + drain
+20815 4 5 r:sacrifice -combat-trick # -2/-2 instant, -6/-6 kicker
+20816 2 2 
+20817 2 4 r:tokens r:creatures -e:spells # one-shot -1/-1
+20818 3 3 # upkeep BB, 7 mana
+20819 1 1 -e:counters
+20820 3 8 r:vehicles r:creatures -e:graveyard -e:lifegain !low # 7/7 bomb at cost; cycling flexible
+20821 2 3 r:sacrifice -e:artifacts
+20822 3 3 r:legendary -e:artifacts -p:graveyard
+20823 2 2 -e:graveyard -card-advantage
+20824 4 5 r:tokens -e:spells
+20825 3 3 -e:lifegain # 4/2 body
+20826 2 3 r:equipment r:sacrifice
+20827 3 3 -e:graveyard -e:enchantments # rummage 2-mana
+20828 3 5 r:ramp -fixing -tutor -e:graveyard # 7 mana three 3/3 w/ domain; cycle-land
+20829 3 3 # 6/1 shroud
+20830 6 6 # 5 mana removal + counter, gold
+20831 2 4 r:spells !low
+20832 4 4 # 3/3 menace
+20833 4 6 r:counters r:multicolor # 3 colors flier
+20834 3 3 # conditional two-for-one
+20835 2 3 r:artifacts -tutor -e:artifacts
+20836 4 6 r:spells
+20837 4 5 r:card-draw -e:artifacts !low
+20838 3 3 -p:vehicles # 2/4 scry
+20839 4 4 # flexible bestow
+20840 5 5 r:tribe-elf # 4/4 for 4 evasion-ish
+20841 4 4 # 5/4 for 4 downside
+20842 5 6 r:sacrifice # steal engine 2/7 flier; 6 mana
+20843 6 6 -burn # removal w/ cycling
+20844 3 3 # flash 1/6 wall
+20845 4 4 # two bodies
+20846 1 1 -tutor -e:artifacts # defender
+20847 4 5 r:creatures -e:spells # CoCo
+20848 3 3 # 2/6 for 5
+20849 4 4 -e:counters
+20850 4 4 # gold 2-drop with utility
+20851 1 1 
+20852 4 4 -card-advantage -e:tokens -e:lifegain # utility land w/ fixing
+20853 3 4 r:sacrifice # pump by sac
+20854 5 7 r:tokens r:counters r:creatures r:legendary
+20855 4 5 r:spells # cost reducer 2-drop
+20856 1 2 r:artifacts -p:graveyard -recursion
+20857 2 4 r:creatures r:devotion-B -e:lifegain # drain on creature cast
+20858 4 4 -p:graveyard ?:speed # 3/3 for 3 + loot-ish
+20859 3 4 r:ramp -p:graveyard # X card advantage
+20860 3 5 r:equipment -ramp -p:sacrifice
+20861 6 6 -recursion # flexible sweeper
+20862 5 6 r:counters
+20863 3 4 r:spells -p:graveyard # wall w/ value
+20864 2 2 
+20865 1 1 x # red hoser
+20866 3 6 r:enchantments
+20867 1 1 
+20868 6 6 -e:counters # 6 mana lots of bodies
+20869 4 4 # flash 1/3 plus counter
+20870 5 6 r:creatures # lord 4/4 for 5 hybrid
+20871 6 6 # sweeper flier cycling
+20872 5 5 # 3/2 flier + edict-ish
+20873 3 5 r:sacrifice
+20874 3 3 # vanilla 3/3 trample for 4
+20875 2 2 -e:lifegain
+20876 2 2 # hexproof 1/1
+20877 4 4 # 2 mana trick/pseudo-removal
+20878 3 3 
+20879 3 5 r:tribe-elemental -burn # needs elemental to behold
+20880 6 6 # mana creature
+20881 4 5 r:counters -e:counters
+20882 3 3 # BB aggressive
+20883 9 9 -p:graveyard # 5/5 flier ward plus Ancestral Recall
+20884 3 3 # suspend 3/3 fear
+20885 2 2 -e:artifacts # 5 mana 3/3
+20886 1 1 x # destroys all lands symmetric
+20887 3 6 r:enchantments -tutor !low # aura tutor, 6 mana
+20888 3 3 -e:spells # conditional removal, gold
+20889 2 3 r:sacrifice -e:spells # threaten
+20890 5 5 # 3/3 vigilance for 3 gold
+20891 5 5 -combat-trick # 3/4 flash vigilance
+20892 4 5 r:discard -e:graveyard # card advantage engine
+20893 7 7 r:multicolor # three colors bomb-ish 
+20894 3 4 r:graveyard
+20895 5 5 # 3/2 flier + bounce
+20896 3 3 -e:graveyard # discard 1 mana
+20897 3 4 r:sacrifice -burn # 6 mana threaten
+20898 4 5 r:tribe-soldier # 5 mana 3/3 flash
+20899 6 6 -burn -sweeper # symmetrical pinger

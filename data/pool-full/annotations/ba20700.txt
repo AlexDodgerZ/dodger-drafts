@@ -1,0 +1,100 @@
+20700 2 2 -removal # tribe hoser
+20701 5 5 -e:counters # 3/3 for 3 first strike own turn
+20702 6 6 r:tokens -e:tokens # good gold 2-drop
+20703 2 3 r:sacrifice r:equipment -e:spells # threaten
+20704 6 7 r:artifacts r:multicolor -e:artifacts -p:graveyard # 3 colors 5/5 flier
+20705 4 4 -e:spells # bounce+draw
+20706 4 4 -e:spells # symmetric-ish sweeper -2/-2
+20707 3 5 r:ramp r:sacrifice -e:artifacts # emerge
+20708 5 5 -p:spells -e:graveyard # 3/4 plus army
+20709 2 2 
+20710 1 2 r:creatures # symmetric
+20711 1 1 x # five colors; cascade each turn but needs WUBRG
+20712 4 4 -p:graveyard # flier 1/3 with value
+20713 3 4 r:ramp -recursion -p:graveyard -e:spells # 7 mana exile
+20714 7 7 -ramp -tutor -p:sacrifice -e:enchantments +fixing # removal saga
+20715 2 2 ?:heroic # heroic would be 5
+20716 3 4 r:spells -p:graveyard # dig creature
+20717 3 3 -p:snow -e:artifacts # 6 mana 6/5 must attack
+20718 3 4 r:discard -p:graveyard -e:spells # mill+reanimate
+20719 2 3 r:enchantments -e:enchantments # flicker aura
+20720 4 4 ?:morph
+20721 2 2 -e:spells # strive
+20722 3 3 -burn -e:spells # pingers sweeper
+20723 4 4 -p:artifacts -e:spells # 4 dmg with sac cost
+20724 4 4 
+20725 5 5 # 6/5 menace for 6
+20726 3 6 r:discard r:legendary -tutor -e:graveyard !low # discard payoff; partner tutor blank
+20727 2 5 r:tribe-elemental -e:tokens -p:sacrifice !low
+20728 4 6 r:landfall r:ramp # 7/7
+20729 1 2 r:ramp -e:artifacts # bad rock
+20730 2 2 -recursion -p:graveyard
+20731 3 3 
+20732 4 4 -e:enchantments # 5 mana draw a card/turn, slow
+20733 3 5 r:graveyard -ramp -p:sacrifice -e:enchantments
+20734 5 5 # tempo removal
+20735 1 1 
+20736 1 1 -e:enchantments
+20737 3 4 -p:sacrifice r:creatures -e:enchantments # one-sided if fliers
+20738 2 2 # 1/1 for 2
+20739 6 6 r:multicolor # 3 colors 4/4 for 3
+20740 3 6 r:artifacts -e:artifacts -e:graveyard !low # crew 3
+20741 3 3 -e:counters # 3/3 for 4 
+20742 3 3 -p:artifacts
+20743 1 1 x # needs snow land opponent
+20744 3 3 x !low # opponent controls it; weak/political
+20745 1 1 x # commander cast count
+20746 1 1 
+20747 4 4 # tapper 1/3
+20748 3 4 r:creatures r:enchantments -p:graveyard # flashback
+20749 1 1 
+20750 5 5 # flash aura, pseudo-removal on their creature or trick
+20751 2 2 -p:graveyard
+20752 4 7 r:multicolor r:ramp -e:lifegain # 9 mana 9/9 three colors
+20753 2 4 r:spells -p:graveyard -recursion # 7 mana
+20754 2 3 r:ramp -e:spells # 6 mana dig creature
+20755 5 5 -combat-trick -e:spells # 2 mana kill attacker
+20756 1 2 r:card-draw -ramp
+20757 3 3 -p:graveyard # flexible
+20758 5 5 r:legendary -e:enchantments # looter-ish
+20759 2 3 r:discard -e:graveyard -card-advantage
+20760 3 3 
+20761 3 4 r:tribe-wizard
+20762 1 1 -p:graveyard
+20763 2 2 
+20764 4 4 -e:graveyard
+20765 1 1 x # land swap, blank
+20766 2 2 # artifact/enchantment hoser
+20767 2 3 r:counters -e:counters
+20768 2 2 -e:enchantments
+20769 3 3 -evasion -e:graveyard
+20770 3 3 
+20771 3 5 r:tokens r:legendary !low
+20772 5 5 r:ramp -cheap-creature # flexible X
+20773 3 4 r:sacrifice # threaten X
+20774 2 2 -e:enchantments # BBB cumulative upkeep
+20775 1 1 x # enchantment hoser w/ cycling; cycling makes it blank-ish
+20776 5 7 r:ramp -e:lifegain # scalable anthem
+20777 3 4 r:sacrifice -p:artifacts r:creatures -e:lifegain
+20778 3 6 r:creatures r:ramp -e:artifacts -p:landfall r:landfall !low # 6 mana artifact
+20779 1 1 x # text change
+20780 5 5 -sweeper -removal # 3/4 flier for 5
+20781 3 5 r:sacrifice r:graveyard -p:graveyard # 4/4 for 6
+20782 4 4 r:multicolor -recursion -tutor !low # 4 mana 3/4 vigilance, three colors
+20783 4 4 -e:spells # bounce any permanent UU
+20784 3 5 r:spells
+20785 5 5 -e:counters -p:graveyard # 6 mana 4/4 four keywords
+20786 3 3 # delayed 3 dmg
+20787 3 3 # color-restricted removal, 2 mana
+20788 3 7 r:tribe-spirit r:multicolor -p:artifacts -p:sacrifice !low
+20789 2 2 
+20790 4 4 -e:spells # 5 mana steal if MV<=4
+20791 4 4 # repeatable bite once
+20792 4 4 -e:counters # 4/4 for 5
+20793 2 2 -e:spells
+20794 1 1 
+20795 1 1 x # needs white, symmetrical-ish
+20796 4 4 r:sacrifice -p:sacrifice # cheap unconditional removal w/ cost
+20797 2 4 r:ramp # 9 mana
+20798 1 1 
+20799 3 4 r:ramp -p:counters -e:counters # multikicker scales

@@ -1,0 +1,15 @@
+0 4 5 -p:counters r:creatures
+1 4 7 -e:spells r:graveyard
+2 4 5 r:sacrifice
+3 4 5
+4 3 5 -e:artifacts r:lifegain # life as mana
+5 2 4 -tutor -e:enchantments r:creatures
+6 4 4 +removal -e:spells !low
+7 2 3 -e:graveyard r:tribe-goblin
+8 2 2 -e:enchantments
+9 4 7 -ramp +removal r:sacrifice
+10 5 5
+11 4 4 -e:spells
+12 3 5 -e:graveyard -e:spells r:sacrifice
+13 6 6 -p:spells
+14 3 3 -e:spells

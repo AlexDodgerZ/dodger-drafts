@@ -1,0 +1,100 @@
+16100 4 4 -tutor +fixing # 2-for-1ish 2/1, recursion expensive
+16101 2 3 r:creatures
+16102 3 3 # 4/2 for 4
+16103 3 3
+16104 5 5 # +3/+3 equip 3
+16105 1 1 x -p:sacrifice # mill, no win con
+16106 3 3
+16107 3 4 r:creatures
+16108 4 5 r:artifacts
+16109 4 4
+16110 3 3 -ramp # 8 mana 2-for-1 burn
+16111 1 1
+16112 4 4 # 0/5 pinger
+16113 4 6 r:spells !low
+16114 3 3 # 3/3 for 4
+16115 4 4 # 2 bodies for 3
+16116 6 6 -p:graveyard # gold burn flashback
+16117 4 6 r:landfall -p:graveyard !low
+16118 5 5 # 2/3 flier for 3 with mana sink
+16119 3 6 r:spells !low
+16120 4 6 r:equipment
+16121 3 3 # slow draw
+16122 3 3
+16123 1 1 !low
+16124 6 6 # 4/4 flier for 6 pump
+16125 6 6 # exile 5 mana instant
+16126 4 4 -removal # 2/2 flier + enchant removal
+16127 3 7 r:graveyard !low
+16128 4 5 r:creatures
+16129 4 4 -tutor # ramp flash
+16130 7 7 # flying 5/5 undying
+16131 4 6 r:spells
+16132 5 5 !low
+16133 5 5 -e:graveyard # mana creature big
+16134 4 4 -p:graveyard # 2-for-1 vehicle
+16135 1 1 !low
+16136 2 4 r:tribe-fungus|saproling
+16137 7 7 -recursion # 5/5 flier for 6
+16138 2 2 -fixing # food each turn mild
+16139 3 3
+16140 4 4
+16141 5 5 # reanimate theirs
+16142 3 3 # aura
+16143 6 7 r:sacrifice -p:vehicles # 6/5 trample haste
+16144 1 1
+16145 4 4 # trick/removal small
+16146 3 4 r:spells
+16147 2 2 -e:graveyard
+16148 2 2 -tutor # 6 mana rebels
+16149 6 6 # flexible removal gold
+16150 5 5 # equipment auto-attach tapper
+16151 6 6 -tutor +fixing # 6/4 menace, landcycling
+16152 1 1 x -removal # LD
+16153 4 5 r:discard !low # 7/7 for 3 shrinks with their hand
+16154 4 4 -removal # 5/4 for 4 random discard
+16155 3 3 !low
+16156 4 4 -tutor # fear 4/3
+16157 1 1 x
+16158 3 4 r:graveyard
+16159 4 4 # pacifism-ish, only vs you
+16160 6 7 r:sacrifice !low
+16161 1 1
+16162 3 3
+16163 3 6 r:artifacts
+16164 3 3 !low
+16165 3 3 # bounce all
+16166 3 4 r:spells
+16167 2 2 # goad
+16168 2 3 r:creatures
+16169 3 3
+16170 2 4 r:sacrifice !low
+16171 6 6
+16172 6 7 r:graveyard # modal X
+16173 6 6 # planeswalker 6 mana draw
+16174 2 2
+16175 3 4
+16176 2 3 r:sacrifice
+16177 2 4 r:sacrifice -removal !low
+16178 5 5 -p:graveyard # 4/4 for 5 w/ recursion
+16179 6 6 # sweeper
+16180 6 6 # 6/6 trample vehicle for 4
+16181 6 8 r:creatures # sweeper X, legendary
+16182 3 3
+16183 1 1
+16184 6 6 -p:graveyard # 4 damage 3 mana
+16185 2 2 -ramp
+16186 3 3
+16187 7 7 # premium removal
+16188 6 6
+16189 6 6 # 5/5 token maker
+16190 4 4 -fixing # rock lord
+16191 5 5 !low # sweeper 6 mana exile
+16192 2 2
+16193 3 3
+16194 5 5 # clone
+16195 5 6 r:sacrifice
+16196 6 6
+16197 3 3 -p:graveyard !low
+16198 4 7 -tutor r:graveyard !low # tutor engine
+16199 3 3

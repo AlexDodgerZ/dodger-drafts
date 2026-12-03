@@ -1,0 +1,100 @@
+20400 8 9
+20401 3 5 r:creatures
+20402 2 2
+20403 1 1
+20404 2 4 r:landfall
+20405 6 6
+20406 3 3
+20407 6 6
+20408 2 2
+20409 2 3 r:tribe-zombie
+20410 5 5
+20411 3 5 r:artifacts
+20412 4 4
+20413 1 1 -e:lifegain
+20414 4 5 -recursion r:tribe-sliver
+20415 7 8
+20416 5 5
+20417 7 7 -p:sacrifice
+20418 1 1 -e:lifegain
+20419 3 3 -e:graveyard
+20420 5 5 -e:graveyard
+20421 2 2 -e:graveyard
+20422 5 5 -p:graveyard
+20423 2 2
+20424 4 5
+20425 6 6
+20426 2 2
+20427 7 7
+20428 4 6 r:sacrifice
+20429 1 1
+20430 2 4
+20431 4 4
+20432 3 3 -p:graveyard -recursion
+20433 6 6
+20434 4 4
+20435 4 4
+20436 7 8 r:creatures
+20437 5 5 -e:graveyard
+20438 4 4 -burn
+20439 1 1
+20440 2 2
+20441 3 5 r:discard
+20442 1 1 -e:lifegain
+20443 4 4
+20444 3 6 r:legendary
+20445 7 7 -p:graveyard
+20446 6 6 -p:graveyard -recursion
+20447 4 4 -removal
+20448 5 5
+20449 3 3
+20450 3 4 r:tribe-merfolk
+20451 3 3
+20452 5 5 -p:sacrifice
+20453 2 2
+20454 2 2
+20455 2 2 -p:graveyard -recursion
+20456 2 2
+20457 8 8
+20458 1 5 r:snow
+20459 3 3 -p:graveyard
+20460 6 6
+20461 3 5
+20462 7 7
+20463 3 4 -p:graveyard -e:graveyard r:tribe-assassin
+20464 5 5
+20465 7 7
+20466 2 2 -removal
+20467 4 4
+20468 2 2
+20469 6 6
+20470 7 7
+20471 5 5 -e:graveyard
+20472 2 4
+20473 3 3
+20474 4 6 r:spells !low
+20475 5 5 -e:graveyard
+20476 2 2
+20477 8 8
+20478 4 4
+20479 4 4
+20480 3 4 r:artifacts
+20481 5 5
+20482 1 1
+20483 6 6
+20484 2 2
+20485 1 3 r:tribe-elf
+20486 3 3
+20487 1 1
+20488 2 5
+20489 8 8
+20490 5 5
+20491 2 2
+20492 5 5
+20493 4 4
+20494 1 1
+20495 2 2
+20496 7 7
+20497 2 2 -removal -tutor
+20498 3 3
+20499 2 2 -p:lifegain

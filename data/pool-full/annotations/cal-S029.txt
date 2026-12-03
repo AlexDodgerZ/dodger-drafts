@@ -1,0 +1,15 @@
+0 5 7 -p:counters r:creatures # 3-mana 4/5 needs crew-ish creatures to station
+1 3 7 -e:spells r:graveyard !low # 7 mana reanimate up to six
+2 5 5 -e:counters -p:artifacts r:sacrifice
+3 4 5 r:landfall
+4 3 7 -e:artifacts r:ramp !low # BBB 6-drop, card advantage engine
+5 2 5 -tutor r:ramp !low # 6 mana do-nothing alone
+6 2 4 -e:spells r:artifacts # swap creature with a worse one ok
+7 3 3 -e:graveyard # 3/2 for 4 kinship rare
+8 3 3 # tempo enchant
+9 6 6 -ramp # 7-mana steal, split second
+10 5 5
+11 4 4 # 6-mana bounce
+12 3 5 r:sacrifice -e:graveyard -e:spells # threaten
+13 6 7 r:spells
+14 3 3 -e:spells

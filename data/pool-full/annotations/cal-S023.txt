@@ -1,0 +1,15 @@
+0 4 6 -p:counters r:creatures -e:artifacts # spacecraft needs creatures to station
+1 2 6 r:graveyard -e:spells # six different names
+2 5 6 r:sacrifice -p:artifacts
+3 4 5 r:landfall
+4 3 6 -e:artifacts r:devotion-B
+5 1 4 -e:enchantments -tutor r:creatures !low
+6 3 4 -e:spells r:artifacts !low
+7 3 3 -e:graveyard
+8 3 3 -e:enchantments
+9 5 7 -ramp -e:enchantments r:sacrifice
+10 5 5
+11 4 4 -removal
+12 3 5 r:sacrifice -e:graveyard -e:spells -card-advantage
+13 6 7 -e:spells
+14 3 3 -e:spells !low

@@ -1,0 +1,75 @@
+20900 2 5 r:tribe-any r:creatures # anthem for chosen type
+20901 5 5 -counterspell # 7 mana 5/6 flier w/ adventure counter
+20902 1 1 x # fifty energy
+20903 6 6 r:devotion-U # 4/3 flier for 5
+20904 2 2 # niche counter
+20905 4 5 r:creatures # random sweeper + tokens
+20906 1 2 r:equipment -e:artifacts
+20907 2 2 -removal # trick bounce
+20908 2 2 # combat sweeper trick gold
+20909 1 1 x # white source damage prevention
+20910 5 7 r:counters r:creatures -card-advantage # planeswalker, poison emblem
+20911 3 3 # slow removal
+20912 4 4 -e:tokens # 3 mana walker
+20913 3 3 # 3/1 for 2
+20914 3 4 r:graveyard
+20915 2 2 -e:enchantments
+20916 3 3 -e:enchantments # aura
+20917 3 3 -e:artifacts # tapper-ish
+20918 2 3 r:counters
+20919 5 5 +ramp -tutor # 5 mana ramp three lands
+20920 2 2 
+20921 6 6 r:multicolor # 7 mana one-sided wrath
+20922 5 5 # manland
+20923 2 2 -p:enchantments -e:enchantments
+20924 4 5 r:creatures -card-advantage # 3/3 for 3 draw engine
+20925 2 2 -e:enchantments # weak aura
+20926 4 4 -e:lifegain -e:tokens # 5 mana 5/5 eventually + 5 life
+20927 3 3 # gold 2/2 for 2
+20928 4 5 r:graveyard -recursion !low # 3/6 gold
+20929 1 1 -removal # nonbasic land destruction
+20930 6 6 -burn # bite plus counter
+20931 4 4 -burn -e:lifegain # 3 mana 2 dmg instant
+20932 4 4 
+20933 6 6 +ramp # Mana Crypt: powerful but damage; strong
+20934 4 4 # deathtouch 1-drop
+20935 3 3 
+20936 5 5 !low # double strike trample 1/3
+20937 1 1 -tutor
+20938 4 5 r:ramp -recursion -p:graveyard # 8 mana reset
+20939 3 3 
+20940 2 2 
+20941 6 6 r:artifacts -e:counters -e:vehicles -e:artifacts !low
+20942 2 3 r:creatures -e:enchantments
+20943 3 3 
+20944 6 6 -e:graveyard r:discard # flexible removal/body 
+20945 2 2 
+20946 3 3 # 2/1 flier for 3
+20947 3 3 # gold 4/2 attacker
+20948 3 3 r:tribe-knight
+20949 3 3
+20950 5 5 # 2/2 flier + adventure
+20951 5 5 # 3/3 for 3
+20952 1 1 x # conspiracy
+20953 5 6 r:graveyard -p:graveyard # 4/2 + discard-exile gold
+20954 3 5 r:artifacts -p:graveyard -p:artifacts -e:graveyard
+20955 3 6 r:sacrifice r:multicolor -e:lifegain
+20956 1 1 -counterspell -p:spells
+20957 1 1 -removal
+20958 2 2 -removal # mostly blank unless red; freeze-ish aura
+20959 2 2 -removal # coin flip
+20960 2 3 r:creatures -ramp # needs lands in hand
+20961 3 3 # 3/2 for 3
+20962 3 3 # symmetrical
+20963 4 4 # tempo
+20964 4 5 r:artifacts # 4/4 trample haste 6
+20965 1 2 r:sacrifice -p:sacrifice
+20966 4 5 r:lifegain -e:counters
+20967 3 3 r:creatures
+20968 5 6 r:ramp -sweeper -removal # 8 mana wrath on a stick
+20969 5 5 # 4 mana kill
+20970 4 6 r:creatures -card-advantage # gold 4/5
+20971 4 4 +ramp -e:enchantments
+20972 4 4 # 2/1 ramp value
+20973 4 5 r:counters !low # 4/4 for 5 + token
+20974 4 4 -e:lifegain # 5/4 + 3 life

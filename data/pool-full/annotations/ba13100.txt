@@ -1,0 +1,200 @@
+13100 4 4 ?:poison # infect pinger
+13101 2 2
+13102 1 1 -p:graveyard
+13103 4 5 r:tribe-dog
+13104 4 6 -p:graveyard r:ramp
+13105 3 3 -e:artifacts
+13106 1 1
+13107 5 5
+13108 4 4 -p:spells
+13109 1 1 ?:poison !low # ps would be 4 with poison
+13110 1 1 x
+13111 3 3
+13112 3 3
+13113 5 5
+13114 4 6 r:etb
+13115 4 6 -e:graveyard
+13116 6 6
+13117 2 2
+13118 7 7
+13119 3 3
+13120 5 5
+13121 4 7 r:sacrifice
+13122 1 1
+13123 5 5
+13124 2 2
+13125 3 6 r:ramp
+13126 3 5 r:graveyard
+13127 3 3 -tutor -ramp
+13128 4 5 r:counters
+13129 4 4 -card-advantage
+13130 3 3
+13131 2 4 r:creatures
+13132 1 1 -e:artifacts
+13133 3 6 -e:counters r:graveyard
+13134 1 1 -e:artifacts
+13135 3 5 r:ramp
+13136 2 7 r:tribe-hero !low
+13137 5 5
+13138 4 5 r:artifacts
+13139 4 5 r:tribe-samurai
+13140 7 7
+13141 3 3
+13142 7 7
+13143 3 3
+13144 1 1 -tutor -p:sacrifice
+13145 2 2
+13146 3 5 r:enchantments
+13147 4 4
+13148 3 4 r:equipment
+13149 5 5
+13150 3 6 r:creatures
+13151 5 5
+13152 3 6 -ramp r:graveyard
+13153 6 6
+13154 2 4 -p:counters r:sacrifice
+13155 7 7 -p:artifacts
+13156 3 5 -p:sacrifice
+13157 3 3
+13158 3 3
+13159 4 5 -p:graveyard -p:sacrifice
+13160 3 8 r:multicolor
+13161 1 1
+13162 3 3
+13163 3 3
+13164 5 5
+13165 4 4
+13166 2 2 -removal
+13167 2 4 -p:sacrifice r:tokens
+13168 4 5
+13169 3 3 -removal
+13170 4 4
+13171 2 2 -removal
+13172 4 4
+13173 5 5 -p:counters
+13174 4 7 r:spells
+13175 3 5 r:lifegain
+13176 4 4 -tutor -p:sacrifice
+13177 6 6
+13178 5 7
+13179 1 4 r:enchantments # only Aura-enchanted creatures
+13180 4 5 r:tokens
+13181 3 3
+13182 4 4
+13183 4 5 r:artifacts
+13184 2 2 ?:heroic # ps would be 6 with heroic
+13185 5 5
+13186 5 5 -p:sacrifice
+13187 2 4 r:lifegain !low
+13188 3 3
+13189 5 5
+13190 7 7 -p:graveyard
+13191 4 4
+13192 1 1
+13193 1 1 x
+13194 2 2
+13195 5 5
+13196 3 3
+13197 4 4
+13198 3 5 r:creatures
+13199 4 6 r:sacrifice
+13200 5 5
+13201 4 6 -p:counters r:multicolor
+13202 6 6
+13203 3 3
+13204 5 5 -tutor
+13205 4 6 r:ramp
+13206 4 6 r:devotion-R
+13207 4 5 r:artifacts
+13208 7 7
+13209 3 3 -p:artifacts
+13210 4 4
+13211 2 2
+13212 3 3
+13213 3 3
+13214 2 2
+13215 4 5 r:graveyard
+13216 3 3
+13217 2 2
+13218 4 5 -p:enchantments r:creatures
+13219 4 5 r:ramp
+13220 2 2
+13221 3 4 r:card-draw
+13222 4 6 r:sacrifice
+13223 4 4
+13224 5 5
+13225 4 4
+13226 3 3 -p:graveyard
+13227 3 5 -p:graveyard r:artifacts
+13228 2 3 r:vehicles
+13229 5 5 !low
+13230 6 6
+13231 4 4
+13232 3 6 r:devotion-W
+13233 2 3 r:tribe-angel
+13234 4 4
+13235 5 5 -removal
+13236 3 7 r:ramp
+13237 3 5 r:lifegain
+13238 1 3 r:spells !low
+13239 5 5
+13240 3 3
+13241 1 1
+13242 1 1
+13243 1 1
+13244 2 2
+13245 4 4
+13246 7 8 -tutor r:creatures
+13247 6 6
+13248 4 6 r:graveyard
+13249 4 4
+13250 3 3
+13251 4 6 r:creatures
+13252 1 1
+13253 7 7
+13254 1 1 -p:graveyard
+13255 4 4
+13256 4 4 -removal
+13257 3 3
+13258 4 4
+13259 4 7
+13260 5 6
+13261 5 5
+13262 1 1 x
+13263 3 3 -p:graveyard
+13264 1 3 r:tribe-ooze
+13265 1 2 r:spells
+13266 3 4 r:tribe-human
+13267 2 2
+13268 2 2
+13269 4 5 r:creatures
+13270 3 3
+13271 4 4
+13272 1 1
+13273 5 6
+13274 3 3 -p:graveyard
+13275 3 5 r:etb
+13276 1 1 -p:sacrifice
+13277 2 2 -ramp -recursion -p:landfall
+13278 4 6
+13279 4 4
+13280 6 7 r:ramp
+13281 2 5 r:tribe-any !low
+13282 3 4 r:creatures
+13283 3 3 +fixing
+13284 5 6 -e:graveyard r:sacrifice
+13285 4 7 r:creatures
+13286 3 3 -p:sacrifice
+13287 3 3
+13288 6 6
+13289 4 4
+13290 4 4
+13291 6 6
+13292 4 4
+13293 1 1 -p:sacrifice
+13294 1 1
+13295 4 4
+13296 4 4
+13297 4 4 -p:sacrifice
+13298 4 6 r:lifegain
+13299 3 3

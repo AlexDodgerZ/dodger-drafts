@@ -1,0 +1,15 @@
+0 5 7 r:counters r:creatures # station spacecraft 4/5 flier; needs crew fodder
+1 3 6 r:creatures r:discard -e:spells -p:graveyard # 7 mana reanimate; wants graveyard
+2 4 5 r:sacrifice -p:artifacts -e:counters
+3 4 4 -p:landfall # 3/2 for 3 with tap/untap
+4 3 6 -e:artifacts r:devotion-B # BBB six mana
+5 2 5 r:creatures -e:enchantments !low
+6 3 4 r:artifacts -e:spells
+7 3 3 -e:graveyard
+8 3 3 -e:enchantments # tempo, symmetrical-lite
+9 6 7 r:ramp -ramp +removal # steal anything, 7 mana
+10 5 5 
+11 4 4 -e:spells # 6 mana instant tuck/bounce
+12 3 5 r:sacrifice -e:graveyard -e:spells -card-advantage # threaten
+13 6 6 -p:spells
+14 3 4 r:ramp -e:spells

@@ -1,0 +1,15 @@
+0 4 6 -p:counters r:creatures
+1 3 7 r:graveyard
+2 4 5 -p:artifacts r:sacrifice
+3 4 5 r:landfall
+4 5 5 -e:artifacts !low
+5 3 3
+6 5 5
+7 3 3 -e:graveyard
+8 2 2 -e:enchantments
+9 5 7 r:ramp -ramp
+10 5 5
+11 3 3
+12 2 5 r:sacrifice -e:graveyard
+13 7 7 -p:spells
+14 3 3

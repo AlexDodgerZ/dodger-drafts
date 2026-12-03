@@ -1,0 +1,200 @@
+16300 2 2 -counterspell
+16301 5 5 -e:counters
+16302 7 7
+16303 2 2 -removal
+16304 7 8 -ramp -p:graveyard r:tribe-dragon # dragons
+16305 4 4 -p:graveyard
+16306 7 7
+16307 5 5
+16308 2 2 -e:enchantments
+16309 5 5 -p:sacrifice
+16310 6 6 -counterspell +removal
+16311 8 9 r:ramp
+16312 3 4 r:creatures
+16313 4 4
+16314 5 5 -e:graveyard
+16315 3 3
+16316 6 6 -ramp -card-advantage
+16317 1 1
+16318 7 7
+16319 4 5 r:graveyard
+16320 2 2
+16321 1 1
+16322 4 4
+16323 2 6 r:multicolor
+16324 5 5
+16325 3 3
+16326 5 7 r:spells
+16327 1 1 -e:enchantments
+16328 5 5
+16329 5 5
+16330 4 4
+16331 2 2 -p:graveyard
+16332 5 5
+16333 2 3 -p:graveyard r:artifacts
+16334 6 6
+16335 5 5 -p:counters -e:counters
+16336 4 4
+16337 4 4
+16338 3 6 -p:graveyard r:ramp
+16339 3 3 -p:counters -e:counters
+16340 2 2 !low
+16341 3 3
+16342 2 2 -tutor -e:graveyard
+16343 4 4
+16344 7 7
+16345 7 7 -p:counters -e:counters
+16346 6 6
+16347 2 2
+16348 1 1 -ramp
+16349 3 6 r:equipment
+16350 5 7 -e:graveyard r:sacrifice
+16351 6 8 -p:sacrifice r:multicolor
+16352 3 3
+16353 8 8
+16354 2 2
+16355 4 4 ?:venture # ps would be 5
+16356 1 1
+16357 5 7 r:ramp
+16358 2 3 r:artifacts
+16359 3 3
+16360 7 7
+16361 2 2
+16362 3 3 -p:spells
+16363 4 5
+16364 6 6
+16365 8 8 -e:graveyard
+16366 3 3
+16367 3 3
+16368 5 6 r:spells
+16369 5 5
+16370 3 3
+16371 1 1
+16372 7 7
+16373 5 5 -e:graveyard
+16374 4 4
+16375 5 5
+16376 3 3 -e:graveyard
+16377 3 5 r:multicolor
+16378 5 7 r:etb
+16379 2 2
+16380 2 3 r:burn
+16381 7 7
+16382 7 7
+16383 2 2
+16384 5 5
+16385 3 5
+16386 4 4
+16387 1 1 -burn -sweeper -p:graveyard !low
+16388 4 4
+16389 1 1 -removal -sweeper x # hoser
+16390 4 4
+16391 4 5 r:artifacts
+16392 3 3 -tutor -recursion -card-advantage
+16393 3 3
+16394 1 1 -burn
+16395 3 4 r:artifacts
+16396 6 6
+16397 1 1
+16398 1 1 -removal
+16399 4 7 r:artifacts
+16400 5 5
+16401 4 4 -e:counters
+16402 3 5 r:devotion-U
+16403 3 3
+16404 3 3
+16405 1 1 -e:graveyard
+16406 3 3
+16407 6 6
+16408 5 6 r:creatures
+16409 4 4 -p:graveyard
+16410 6 6
+16411 4 4
+16412 3 3
+16413 3 4 r:tribe-rogue|goblin
+16414 3 3
+16415 4 4
+16416 3 4 r:creatures
+16417 3 4
+16418 1 1
+16419 5 5
+16420 4 4
+16421 2 2
+16422 3 4 r:spells
+16423 1 1
+16424 2 2
+16425 3 3
+16426 3 3 -recursion
+16427 7 7
+16428 5 7 r:spells
+16429 2 2
+16430 3 3 -e:graveyard
+16431 9 9
+16432 7 7
+16433 6 6
+16434 4 6 r:devotion-B
+16435 5 5
+16436 7 7
+16437 1 1 -p:sacrifice
+16438 1 1 !low
+16439 4 4
+16440 3 3
+16441 3 6 r:ramp
+16442 3 3 -p:artifacts
+16443 3 5 -tutor r:creatures
+16444 7 7
+16445 5 5
+16446 3 3
+16447 3 4 r:creatures
+16448 3 3 -e:graveyard
+16449 5 5 -tutor +fixing -e:graveyard
+16450 2 2 -evasion
+16451 6 6
+16452 3 5 r:creatures
+16453 5 5 -e:graveyard
+16454 6 6
+16455 5 5
+16456 5 5
+16457 3 3
+16458 2 2
+16459 3 3
+16460 6 6 -p:artifacts
+16461 5 5
+16462 5 5
+16463 4 4
+16464 2 4 r:ramp
+16465 9 9 -p:sacrifice
+16466 5 5
+16467 2 3 r:tribe-beast
+16468 5 5 -counterspell -p:sacrifice
+16469 1 1 x # commander-only
+16470 5 5 -e:graveyard
+16471 3 4 r:graveyard
+16472 6 6
+16473 4 4
+16474 4 4
+16475 2 2 -e:enchantments
+16476 5 5
+16477 3 4 r:graveyard
+16478 4 8 r:ramp
+16479 2 2
+16480 4 5 r:lifegain
+16481 4 7 r:artifacts
+16482 3 3
+16483 6 6
+16484 4 5 r:tribe-dragon
+16485 3 5 r:spells
+16486 6 6
+16487 2 2
+16488 2 2
+16489 8 8
+16490 3 4 -e:counters r:tribe-vampire
+16491 5 5
+16492 2 2
+16493 3 3
+16494 4 4
+16495 1 1 -e:enchantments
+16496 2 2 -p:spells
+16497 3 3 -tutor +fixing
+16498 2 2
+16499 4 4

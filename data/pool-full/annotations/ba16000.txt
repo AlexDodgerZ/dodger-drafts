@@ -1,0 +1,100 @@
+16000 8 8 -tutor +fixing # 5/5 flier for 5 plus eternalize
+16001 4 4 # 7-mana gold 4/4 flier, 3-color
+16002 6 7 -e:graveyard r:discard # 6-mana 5/4 flier with sweep
+16003 4 4 # removal rock
+16004 3 5 r:tribe-goblin|creatures
+16005 4 4 # gold 4-mana 3/4 2-for-1
+16006 2 2 -e:graveyard
+16007 2 2 # defender
+16008 4 5 r:spells -p:graveyard # flying haste cost reduction
+16009 1 1 x -e:graveyard -e:spells # artifact-only discard
+16010 4 5 r:spells -p:graveyard
+16011 4 4 -e:counters # flash 3/1
+16012 8 8 # premium 2-drop
+16013 3 4 r:multicolor
+16014 5 5 # 3-mana 3/1 flier
+16015 2 4 r:legendary # 7/7 unblockable-ish equip legendary
+16016 6 7 r:tribe-soldier # 6-mana 4 bodies
+16017 3 5 r:discard # engine
+16018 4 4 # 5/4 dash
+16019 1 1 x
+16020 5 5 -tutor # 6-mana 4/4 + counters, landcycling
+16021 3 5 r:tribe-elf
+16022 3 3 -p:artifacts -fixing -ramp -removal # symmetrical bananas
+16023 2 4 r:spells # mana for noncreature
+16024 4 4 # 2/2 + treasure
+16025 2 2
+16026 4 5 r:big-creatures # reach, power scales
+16027 7 8 # planeswalker removal + card
+16028 4 4 # morph threaten
+16029 3 6 !low
+16030 2 2
+16031 3 3 # 4/3 for 5
+16032 3 3 # conditional removal
+16033 4 5 r:graveyard # 4/4 for 5
+16034 5 6 r:artifacts r:sacrifice # 2 bodies
+16035 1 1 x -removal -sweeper
+16036 2 4
+16037 5 7 r:multicolor # three-color flier mana sink
+16038 3 3 # can't attack alone
+16039 5 6 r:artifacts
+16040 5 5 # first strike pro-color
+16041 3 4
+16042 2 2 -ramp -recursion # needs land in graveyard
+16043 4 4 # two bodies
+16044 4 4 -tutor +fixing -e:graveyard # 4/4 vigilance
+16045 3 3
+16046 5 5 # 3/3 vigilance for 3
+16047 1 1 x # hoser-ish
+16048 3 3
+16049 4 4 !low # tutor-ish draw three
+16050 3 3 -removal # needs U/R
+16051 7 7 # 4/4 haste menace pinger
+16052 4 4 -e:graveyard -tutor
+16053 1 1 x
+16054 2 2
+16055 5 5 # 5/5 for 5 gold
+16056 6 7 r:spells !low
+16057 3 3 # narrow counter
+16058 7 8 r:creatures # extra combat bomb
+16059 3 5 r:multicolor !low
+16060 4 5 r:counters
+16061 4 6 # 4-color
+16062 4 6 r:discard # madness 3 mana 4/4 trample
+16063 2 2 # swampwalk
+16064 2 4 !low
+16065 3 3
+16066 6 6 # 5/5 lifelink for 5
+16067 3 5 r:ramp !low # 9 mana copy their creatures
+16068 4 4 # spectacle 2-for-1
+16069 6 6 # instant 1v1 exile-ish any permanent
+16070 4 5 r:creatures # convoke 5/6
+16071 3 5 r:creatures -e:counters
+16072 4 6 r:creatures # 5-mana gold counters engine
+16073 1 1 x
+16074 2 2 # enchantment hoser cantrip
+16075 2 3 r:creatures
+16076 3 4 -p:graveyard r:sacrifice # two 1/1s
+16077 2 2 -e:spells
+16078 3 5 r:ramp # 5-mana rock gives 3
+16079 4 4 !low # poison counters real cost
+16080 3 5
+16081 2 2
+16082 3 3 -e:graveyard
+16083 1 1 x
+16084 2 2
+16085 6 6 !low
+16086 5 5 -removal -burn # 7-mana 4 flyers worth
+16087 3 4 r:sacrifice
+16088 5 5 # 5/4 vigil trample
+16089 4 4
+16090 3 5 r:snow !low
+16091 5 5 # draw two + counter
+16092 6 6 # sweeper-ish edict
+16093 3 3
+16094 4 5 r:sacrifice !low
+16095 3 3 -e:graveyard
+16096 3 5 r:spells !low
+16097 3 3 # suspend
+16098 5 5 -ramp # cheap fight
+16099 2 2 # rebound evasion
