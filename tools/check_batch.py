@@ -23,7 +23,7 @@ for n, raw in enumerate(open(ann_path), 1):
     needs = set(cards[i]["tags"]["payoffs"])
     for o in p[3:]:
         if o in ("x", "!low"): continue
-        m = re.match(r"^(\+|-|e:|-e:|p:|-p:|r:|\?:)(.+)$", o)
+        m = re.match(r"^(-e:|-p:|\+|-|e:|p:|r:|\?:)(.+)$", o)
         if not m: problems.append(f"{i}: unknown op '{o}'"); continue
         kind, t = m.groups()
         if kind in ("+", "-") and t not in ROLES: problems.append(f"{i}: role '{t}' not in tag list (use ?:{t} to propose)")
