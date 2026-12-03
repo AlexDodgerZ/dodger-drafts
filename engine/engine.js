@@ -34,6 +34,8 @@ export const DEFAULT_CONFIG = {
   needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
   // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
   likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4 },
+  // Experiments: offer-logic changes live behind a setting until an A/B run (tools/ab.mjs) earns them a default.
+  latePackageLive: true,    // after the pivot window, build package bundles only around themes the pool already has (experiment 001, kept)
   maxNeedBoost: 6,          // cap on stacked need boosts for one card
   topEndMv: 6,              // "expensive" is read from mana value, never tagged
   rampTopEnd: 1,            // what ramp in the pool adds to an expensive card's value (at 3+ ramp cards)
@@ -322,6 +324,11 @@ export function contributes(c, t) {
   }
 }
 
+// Is this theme already part of the pool: a payoff or demand for it, or at least half the support it needs?
+export function liveTheme(t, p) {
+  return p.themes.has(t) || (p.demand[t] || 0) > 0 || (p.payoffs[t] || 0) >= 1 || supportFor(t, p) >= threshold(t) * 0.5;
+}
+
 export function supportFraction(card, p) {
   if (card.ps <= card.pu || card.requires.length === 0) return 1;
   let s = 0;
@@ -441,9 +448,10 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
   for (const pr of pairs) ix.pair[pr.join("")] = weightedEntry(cards.filter((c) => fits(c, pr)), cfg);
   for (const k of COLORS) ix.mono[k] = weightedEntry(cards.filter((c) => !c.land && c.colors.length === 1 && c.colors[0] === k), cfg);
   for (const c of cards) {
+    // Lands are indexed by subtype too (Gates, Deserts, Caves are what some payoffs look for), but not as theme cards.
+    for (const s of c.subtypes) (ix.sub[s.toLowerCase()] ||= []).push(c);
     if (c.land) continue;
     for (const t of new Set([...c.requires, ...c.enables])) (ix.theme[t] ||= []).push(c);
-    for (const s of c.subtypes) (ix.sub[s.toLowerCase()] ||= []).push(c);
   }
   // Structured needs: index the cards that satisfy each one, so bundles can pair them.
   const structured = new Set(cards.flatMap((c) => c.requires.filter(isStructured)));
@@ -575,6 +583,7 @@ function buildBundle(state, kind, p) {
     for (const t of p.themes) if (themes[t]) themes[t] += 2;
     // Emergent themes: the pool has the enablers but no payoffs yet.
     for (const [t, n] of Object.entries(p.enablers)) if (n >= 3 && !p.payoffs[t] && themes[t]) themes[t] += 3;
+    if (cfg.latePackageLive && plan && pick >= cfg.pivotUntil) for (const t of Object.keys(themes)) if (!liveTheme(t, p)) delete themes[t];
     theme = weightedPick(r, Object.keys(themes), (t) => themes[t]);
     if (!theme) return null;
     const isPayoff = (c) => c.requires.includes(theme) || c.payoffs.includes(theme);

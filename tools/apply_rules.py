@@ -54,6 +54,15 @@ for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt
 cards = [c for c in cards if not c.get("cull")]
 print(f"cycle fixes: {fixed} applied, {culled} culled, {skipped} skipped (card reviewed by Alex)")
 
+# 2b. Culls Alex approved (data/culls/): whole categories and single cards.
+import cull_rules
+gone = cull_rules.culled(cards)
+if gone:
+    names = {c["name"] for c, _ in gone}
+    cards = [c for c in cards if c["name"] not in names]
+    json.dump(sorted([c["name"], why] for c, why in gone), open(os.path.join(examples.ROOT, "data", "culls", "last-culled.json"), "w"), ensure_ascii=False, indent=0)
+print(f"approved culls: {len(gone)} cards removed")
+
 by = {c["name"]: c for c in cards}
 applied = 0
 for ex in examples.parse():

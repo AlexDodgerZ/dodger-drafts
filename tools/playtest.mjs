@@ -9,6 +9,7 @@
 // State lives in data/playtests/<run>/<seed>.json (just the list of picks; the engine is deterministic for a seed).
 import fs from "node:fs";
 import path from "node:path";
+import { execSync } from "node:child_process";
 import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, supportFraction, buildDeck, bundleValue, prepareCards } from "../engine/engine.js";
 
 const root = new URL("..", import.meta.url).pathname;
@@ -48,7 +49,9 @@ if (cmd === "log") {
 const seed = +a1;
 const dir = path.join(root, "data/playtests", run);
 const file = path.join(dir, seed + ".json");
-let state = { seed, picks: [], why: [] };
+let version = "dev";
+try { version = execSync("git rev-parse --short HEAD", { cwd: root, encoding: "utf8" }).trim(); } catch {}
+let state = { seed, version, picks: [], why: [], offered: [] };
 if (cmd === "start") { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify(state)); }
 else if (fs.existsSync(file)) state = JSON.parse(fs.readFileSync(file, "utf8"));
 else { console.error(`no playtest for seed ${seed} in run "${run}": use start first`); process.exit(2); }
@@ -58,13 +61,23 @@ if (cmd === "pick") {
   if (i < 0) { console.error("pick needs A, B or C"); process.exit(2); }
   if (state.picks.length >= 12) { console.error("draft is already complete: use reveal"); process.exit(2); }
   state.picks.push(i); state.why.push(why);
-  fs.writeFileSync(file, JSON.stringify(state));
 }
 
-// Replay the draft up to the current pick.
+// Replay the draft up to the current pick. The engine is deterministic for a seed, but only for one version of the engine
+// and card data, so each pick also records the card names that were actually offered; a mismatch means the version changed.
 const st = createDraft(cards, seed);
 const seen = [];
-for (const i of state.picks) { const offer = nextOffer(st); seen.push({ offer, chosen: i, pool: st.pool.slice() }); pickBundle(st, i); }
+let drift = false;
+state.offered ||= [];
+state.picks.forEach((i, n) => {
+  const offer = nextOffer(st);
+  const names = offer.bundles.map((b) => b.cards.map((c) => c.name));
+  if (state.offered[n]) { if (JSON.stringify(state.offered[n]) !== JSON.stringify(names)) drift = true; }
+  else state.offered[n] = names;
+  seen.push({ offer, chosen: i, pool: st.pool.slice() }); pickBundle(st, i);
+});
+if (cmd === "pick") fs.writeFileSync(file, JSON.stringify(state));
+if (drift) console.log(`NOTE: the engine or card data changed since this draft was made (drafted on ${state.version || "an earlier version"}, now ${version}). What follows is a replay under the current version and differs from what the critic saw; the cards actually offered are in ${path.relative(root, file)} ("offered").\n`);
 
 function printPool() {
   if (!st.pool.length) return;

@@ -50,7 +50,7 @@ Text rules fail in predictable ways, so measure before trusting one:
 
 1. Write the pattern. Strip reminder text `(...)` and abilities granted to other things `"..."` when the tag is about what the card itself does.
 2. Count the matches. A number far from what you expected means the pattern is wrong.
-3. Read 30 random matches and 30 near-misses (cards containing the key words that did not match). Fix what you find. Aim for nine in ten correct on both sides and write down the known misses in a comment.
+3. Read 30 random matches and 30 near-misses (cards containing the key words that did not match): `node tools/rule_sample.mjs <tag> "<key words as a regex>" 30` prints both. Fix what you find. Aim for nine in ten correct on both sides and write down the known misses in a comment.
 4. Check that the example card gets the tag from the rule (`pipeline` in the check).
 
 The engine file is also shipped to browsers, so avoid regex features older Safari lacks (lookbehind).

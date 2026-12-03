@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""Build the queue of cards whose scores deserve a second look, strongest evidence first.
+Usage: python3 tools/rescore_queue.py [N=120] [--run PLAYTEST_RUN] [--out queue.txt]
+
+Sources, in order (each card is listed once, with its reason):
+  1. Alex's site flags about a card's strength or score, and cards he sideboarded that the engine rated 6+   (data/feedback/inbox.json)
+  2. score findings from playtest critics, and needs no discovery tagger gave                                (--run; data/playtests/RUN, data/discovery/RUN)
+  3. cards whose score gap is parked on a tag that doesn't exist yet (psProposed)
+  4. plain creatures (no rules text, or keywords only) scored 2+ apart from identical bodies
+  5. build-around-shaped cards with equal scores from the annotators that compressed gaps most (Sonnet files)
+  6. low-confidence annotations (!low)
+Never queued: cards Alex scored himself, and cards a panel already re-scored (any data/fixes line whose reason starts with "panel")."""
+import collections, glob, json, os, re, subprocess, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+args = sys.argv[1:]
+def opt(name, d=None):
+    if name in args:
+        i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
+    return d
+run, out = opt("--run"), opt("--out", "queue.txt")
+N = int(args[0]) if args else 120
+cards = json.load(open(os.path.join(ROOT, "data", "cards.json")))
+by = {c["name"]: c for c in cards}
+done = set()
+for path in glob.glob(os.path.join(ROOT, "data", "fixes", "*.txt")):
+    for raw in open(path, encoding="utf-8"):
+        p = [x.strip() for x in raw.split("#")[0].split("|")]
+        if len(p) >= 3 and p[2].startswith("panel"): done.add(p[0])
+queue = collections.OrderedDict()
+def add(name, why):
+    c = by.get(name)
+    if c and not c.get("reviewed") and not c.get("land") and name not in done and name not in queue: queue[name] = why
+
+# 1. Alex
+inbox = os.path.join(ROOT, "data", "feedback", "inbox.json")
+if os.path.exists(inbox):
+    for issue in json.load(open(inbox)):
+        if issue["from"] != "alex": continue
+        for n in issue["notes"]:
+            if set(n.get("reasons", [])) & {"Too weak", "Too strong", "Wrong tags or score"}:
+                for name in n.get("about") or n.get("cards", []): add(name, f"Alex flagged (#{issue['issue']}): {', '.join(n['reasons'])}")
+        for log in issue.get("logs", []):
+            side = log.split("~S")[-1].split(".")[1:] if "~S" in log else []
+            for sid in side:
+                c = next((x for x in cards if x["id"].startswith(sid)), None)
+                if c and c["pu"] >= 6: add(c["name"], f"Alex sideboarded it (#{issue['issue']}) though it is scored {c['pu']}")
+# 2. critics and taggers
+if run:
+    for path in glob.glob(os.path.join(ROOT, "data", "playtests", run, "*.findings.jsonl")):
+        for raw in open(path, encoding="utf-8"):
+            try: f = json.loads(raw)
+            except ValueError: continue
+            if f.get("type") == "score":
+                for name in f.get("cards", []): add(name, f"critic {f.get('critic')}: {f.get('claim', '')[:120]}")
+    cmp_path = os.path.join(ROOT, "data", "discovery", run, "compare.json")
+    if os.path.exists(cmp_path):
+        d = json.load(open(cmp_path))
+        for t, names in list(d.get("extraNeed", {}).items()) + list(d.get("missNeed", {}).items()):
+            for name in names: add(name, f"discovery taggers disagree with the pipeline about the need '{t}'")
+# 3. parked gaps
+for c in cards:
+    if c.get("psProposed"): add(c["name"], f"gap {c['pu']}->{c['psProposed']} waits on proposed tag {c.get('proposed')}")
+# 4. identical plain creatures with different scores
+groups = collections.defaultdict(list)
+for c in cards:
+    if c.get("creature") and c.get("pt") and len(re.sub(r"\([^)]*\)", "", c.get("text") or "").replace(",", " ").split()) <= len(c.get("keywords") or []) * 2:
+        groups[(c["cmc"], tuple(c["pt"]), tuple(sorted(c.get("keywords") or [])), len(c.get("colors", [])))].append(c)
+for g in groups.values():
+    if len(g) >= 3:
+        med = sorted(x["pu"] for x in g)[len(g) // 2]
+        for c in g:
+            if abs(c["pu"] - med) >= 2: add(c["name"], f"scored {c['pu']}; {len(g) - 1} identical bodies have a median of {med}")
+# 5. compressed gaps
+sonnet = {os.path.basename(f) for rs in json.load(open(os.path.join(ROOT, "data", "pool-full", "agent_map_sonnet.json"))).values() for _, _, f in rs}
+shape = re.compile(r"for each|whenever you cast|whenever another|as long as you control|number of|devotion|other [a-z]+s? you control", re.I)
+compressed = [c for c in cards if c.get("src") in sonnet and c["pu"] == c["ps"] and not c.get("needs") and shape.search(c.get("text") or "") and c["pu"] >= 2]
+compressed.sort(key=lambda c: c["id"])       # stable, effectively random order
+budget = max(0, N - len(queue))
+for c in compressed[: budget * 2 // 3]: add(c["name"], "build-around wording but equal scores (annotator known to compress gaps)")
+# 6. low confidence
+for c in sorted((c for c in cards if c.get("low")), key=lambda c: c["id"]):
+    if len(queue) >= N: break
+    add(c["name"], "annotator marked low confidence")
+names = list(queue)[:N]
+open(out, "w", encoding="utf-8").write("".join(f"{n}\n" for n in names))
+json.dump({n: queue[n] for n in names}, open(os.path.splitext(out)[0] + ".why.json", "w"), ensure_ascii=False, indent=1)
+kinds = collections.Counter(re.split(r"[ (:]", queue[n])[0] for n in names)
+print(f"{len(names)} cards -> {out} (reasons in {os.path.splitext(out)[0]}.why.json); by source: {dict(kinds)}; {len(compressed)} compressed-gap suspects in the pool")

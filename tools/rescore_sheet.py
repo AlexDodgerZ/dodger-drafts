@@ -23,18 +23,18 @@ for n in names:
     peers = [x for x in cards if x is not c and kind(x) == kind(c) and abs(x.get("cmc", 0) - c.get("cmc", 0)) <= 1 and not x.get("land")]
     trusted = [x for x in peers if x.get("reviewed")]
     rnd.shuffle(trusted)
-    refs = trusted[:4]
+    refs = trusted[:3]
     # a spread of agent-scored peers: one per score level where possible, same colors preferred
     rest = [x for x in peers if not x.get("reviewed")]
     rnd.shuffle(rest)
     rest.sort(key=lambda x: 0 if set(x.get("colors", [])) & set(c.get("colors", [])) else 1)
     seen = {x["pu"] for x in refs}
     for x in rest:
-        if len(refs) >= 9: break
+        if len(refs) >= 7: break
         if x["pu"] not in seen and 2 <= x["pu"] <= 9: refs.append(x); seen.add(x["pu"])
     L += [f"## {line(c)}", "", text(c), "", "Reference cards:"]
     for x in sorted(refs, key=lambda x: -x["pu"]):
-        L.append(f"- **{x['pu']}{'→' + str(x['ps']) if x['ps'] > x['pu'] else ''}** {'(Alex) ' if x.get('reviewed') else ''}{line(x)}: {text(x)[:220]}")
+        L.append(f"- **{x['pu']}{'→' + str(x['ps']) if x['ps'] > x['pu'] else ''}** {'(Alex) ' if x.get('reviewed') else ''}{line(x)}: {text(x)[:150]}")
     L.append("")
 open(out, "w", encoding="utf-8").write("\n".join(L))
 json.dump(key, open(os.path.splitext(out)[0] + ".key.json", "w"), ensure_ascii=False, indent=1)

@@ -1,0 +1,67 @@
+---
+name: draft-score-reconciler
+description: Refine card scores in the Dodger Drafts bucket drafter without Alex grading cards - build a queue of suspect cards from evidence, have a three-agent panel place each one among reference cards with its current score hidden, and apply only what the panel agrees on. Use when Alex says scores are off, asks to re-score, fix or tighten ratings, mentions a card that is over- or under-rated, or as the score step of an improvement cycle.
+---
+
+# Score reconciler
+
+Every card has two 1-10 scores: unsupported and supported. The first pass was done by agents scoring cards one at a time, which gets most cards within a point and makes the same mistakes everywhere (see "Habits" in `docs/panel-brief.md`). Asking an agent to score a card again in isolation reproduces those mistakes. Two things do better: evidence that a particular card is off, and comparison against cards whose scores are trusted. This skill uses both.
+
+## Setup
+
+Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/improvement-process.md`. Alex's own scores (`data/overrides/`, and examples that state scores) are never changed here; they are the fixed points the comparisons hang on.
+
+## 1. Build the queue
+
+```
+python3 tools/feedback.py                                         # Alex's site flags, if not pulled yet
+python3 tools/rescore_queue.py 120 --run cycle-NNN --out data/rescore/cycle-NNN/queue.txt
+```
+
+The queue is ordered by strength of evidence: cards Alex flagged or sideboarded despite a high score; score findings from playtest critics and needs the discovery taggers disputed (`--run` names the playtest and discovery run); cards whose gap waits on a tag that doesn't exist; plain creatures scored differently from identical bodies; build-around wording with equal scores from the annotators that compressed gaps most; low-confidence annotations. `queue.why.json` records why each card is there.
+
+Add cards by hand when you have a reason the tool can't see (Alex named a card in conversation; a cycle changed a rule and the cards that gained a need now deserve a gap). Keep a queue to about 120 cards: three panelists read it carefully at that size.
+
+## 2. Make the sheet
+
+```
+python3 tools/rescore_sheet.py data/rescore/cycle-NNN/queue.txt data/rescore/cycle-NNN/sheet.md
+mv data/rescore/cycle-NNN/sheet.key.json /tmp/rescore-key.json      # current scores: keep them out of the panel's folder
+```
+
+Each card appears with its rules text above six or seven reference cards of the same kind and similar mana value, Alex's own scores first. Current scores are not shown, because a panelist who sees the old number adjusts it instead of judging the card.
+
+## 3. Run the panel
+
+Three agents on Opus, in the background, each alone:
+
+`You are panelist P2. In /path/to/dodger-drafts read docs/panel-brief.md and follow it: score every card on data/rescore/cycle-NNN/sheet.md and write your answers to data/rescore/cycle-NNN/P2.txt. Write no other file. Do not open data/cards.json, any .key.json file, or any other file in data/rescore/.`
+
+Three is the smallest panel where one odd opinion gets outvoted. If one fails, rerun that one; two votes are not applied.
+
+## 4. Apply what the panel agrees on
+
+```
+python3 tools/rescore_apply.py /tmp/rescore-key.json data/rescore/cycle-NNN/P1.txt data/rescore/cycle-NNN/P2.txt data/rescore/cycle-NNN/P3.txt \
+    --why data/rescore/cycle-NNN/queue.why.json --out data/fixes/cycle-NNN.txt
+```
+
+The rule, and why it is conservative: a score moves when the panel's median differs from the current score by 2 or more, or by 1 when all three gave the same number. A one-point difference of opinion is noise, and churning scores by a point each cycle would hide real movement. Needs are kept when two panelists named them; a gap nobody can name a reason for is closed. Cards the panel splits on by 3 or more are reported as contested and left alone.
+
+Read the output before moving on:
+- **Changes**: skim them. A move of 3 or more deserves a look at the card text; if the panel is plainly wrong (misread the card, scored it for multiplayer), delete that line and note it.
+- **Contested**: a wide split usually means the card is unusual, not that someone is careless. These go into the report for Alex; they are good candidates for him to settle with an example.
+- **Patterns**: if many cards of one kind moved the same way (all mana creatures up, all vanilla bodies down), that is a lesson for the scoring guide and the panel brief, and a reason to queue the rest of that kind next cycle. Add it to `docs/backlog.md`.
+
+## 5. Check and report
+
+```
+sh tools/assemble_full.sh                 # examples must hold
+node engine/sim.mjs data/cards.json 60    # guardrails must hold
+```
+
+Commit `data/rescore/cycle-NNN/` and the fix file, push. Report: cards queued and why (by source), how many moved, how many were confirmed as they were, the five biggest moves with the panel's votes, the contested cards, and any pattern found. If Alex's flagged cards were in the queue, say what happened to each one by name.
+
+## What this can and can't do
+
+It removes inconsistency and corrects known habits, and it follows evidence from drafts. It cannot discover that all three panelists share a wrong belief. The check on that is Alex's examples and flags: when the panel disagrees with a score he set, his score stands and the disagreement is reported, and when he corrects a card, cards like it go into the next queue.

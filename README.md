@@ -90,7 +90,7 @@ Card data and images come from [Scryfall](https://scryfall.com). Per Scryfall's 
 
 ## Improving it
 
-`docs/improvement-process.md` describes the loop that refines card data and offer logic: Alex's examples (`data/examples/`) and site flags (GitHub issues titled `[flag]`), blind agent playtests (`tools/playtest.mjs`), triage, cycle fixes (`data/fixes/`), checks and a report per cycle (`docs/cycles/`). The three skills that run it are in `skills/`: `draft-teach-by-example`, `draft-playtest-critic`, `draft-improvement-cycle`.
+`docs/improvement-process.md` describes the loop that refines card data and offer logic: Alex's examples (`data/examples/`) and site flags (GitHub issues titled `[flag]`), blind agent playtests (`tools/playtest.mjs`), triage, cycle fixes (`data/fixes/`), checks and a report per cycle (`docs/cycles/`). The skills that run it are in `skills/` (cycle, teach-by-example, playtest-critic, tag-steward, score-reconciler, pool-culler, offer-experiment).
 
 | Tool | What it does |
 | --- | --- |
@@ -99,6 +99,9 @@ Card data and images come from [Scryfall](https://scryfall.com). Per Scryfall's 
 | `tools/discover.mjs` | Tag discovery: a blind tagging sheet for agents (`sheet`), then what they invented and where they disagree with the pipeline (`compare`). |
 | `tools/feedback.py` | Pull site flags from GitHub issues. |
 | `tools/triage.py RUN` | Merge critic findings and flags into one worklist. |
-| `tools/rescore_sheet.py` | Comparison sheet for re-scoring cards against reference cards. |
+| `tools/rescore_queue.py`, `rescore_sheet.py`, `rescore_apply.py` | Re-scoring: queue suspect cards by evidence, build a comparison sheet with scores hidden, apply what a three-agent panel agrees on. |
+| `tools/tag_health.mjs`, `rule_sample.mjs` | Vocabulary health report; random matches and near-misses for checking a text rule. |
+| `tools/cull_report.py`, `cull_rules.py` | Cull categories and what each would remove (applied only when approved in `data/culls/`). |
+| `tools/ab.mjs` | A/B an offer-logic change: the simulator on the same seeds, and fresh offers for a playtest pool. |
 | `tools/apply_rules.py` | Data rules, cycle fixes and examples, applied on every rebuild. |
 | `engine/sim.mjs` | Simulated drafts; prints the guardrails every change must stay inside. |

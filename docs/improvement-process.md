@@ -12,6 +12,20 @@ How the card data and the offer engine get better without Alex grading cards.
 6. **Check.** `sh tools/assemble_full.sh` (rebuild + example check), `node engine/sim.mjs data/cards.json 60` (guardrails), browser smoke test.
 7. **Ship and report.** Commit, push, verify the deploy, write `docs/cycles/NNN.md` with the numbers and the decisions Alex needs to make.
 
+## Skills
+
+| Skill | What it does | Alex's part |
+| --- | --- | --- |
+| `draft-improvement-cycle` | Runs one whole cycle and writes the report. Calls the others. | Reads the report, answers up to five yes/no questions. |
+| `draft-teach-by-example` | Turns his example cards into rules across the pool. | Gives examples with reasoning. |
+| `draft-playtest-critic` | Agents draft blind, then audit what the engine believed. | None. |
+| `draft-tag-steward` | Adopts, merges, aliases or rejects tags; writes and measures their rules; repairs the vocabulary. | Can veto any tag. |
+| `draft-score-reconciler` | Re-scores suspect cards by a three-agent comparison panel. | None; contested cards are good material for an example. |
+| `draft-pool-culler` | Prepares cull categories and applies approved ones. | Approves each category. |
+| `draft-offer-experiment` | Tests one offer-logic change as an A/B experiment. | Says how offers feel; can switch any change off. |
+
+Copies of all of them are in `skills/`. Agents working inside a cycle read those copies.
+
 ## Who can change what
 
 | Layer | File | Who writes it | Wins over |
@@ -20,6 +34,8 @@ How the card data and the offer engine get better without Alex grading cards.
 | Score overrides | `data/overrides/*.txt` | Alex | annotations |
 | Data rules | `tools/apply_rules.py` | from Alex's stated principles | annotations |
 | Cycle fixes | `data/fixes/cycle-NNN.txt` | the improvement cycle | annotations, never Alex's cards |
+| Culls | `data/culls/` | Alex approves; the culler applies | removes cards from the pool; never Alex's cards |
+| Experiments | `data/experiments/NNN-name/` | the offer-experiment skill | a setting in `DEFAULT_CONFIG`, off until it earns its default |
 | Examples | `data/examples/*.txt` | Alex (the skill files them) | everything |
 | Computed tags | `engine/engine.js` `prepareCards` | rules read from Scryfall text | never hand-tagged |
 

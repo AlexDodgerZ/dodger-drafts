@@ -27,12 +27,10 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 - Culling: `cullAtOrBelow` exists and is off; culls need Alex's approval by category.
 
 ## From the first playtest trial (trial-001, 3 Dec 2026; 4 drafts, 23 complaints, full list in data/playtests/trial-001/triage.md)
-- **Offer logic (candidate for the first experiment):** late package bundles (pick 7+) were built around themes the pool doesn't have: artifact packages at picks 9 and 11 for an artifact-free pool, a Doctor tribal package for a pool with no Doctors. After the pivot window a package should use a theme that is live in the pool or be self-contained.
 - **Offer logic:** the suggested deck splashed a third color with no fixing in the pool (two seeds).
 - **Support counted too generously:** lifegain payoffs showed as 75% supported with one weak source; threaten effects count token makers as support although they need a sacrifice outlet (vocabulary gap: `sac-outlet` as distinct from fodder); "leaves the graveyard" payoffs are satisfied by self-mill (vocabulary gap).
 - **Needs too broad (use `has:`):** Angelic Aberration (creatures with power or toughness 1 or less), United Battlefront and Kami of Industry (mana value 3 or less).
 - **Vocabulary:** count of a basic land type (Corrupt is tagged devotion-B).
-- **Scores:** Scoria Cat (2, critic says 4), Grim Wanderer (missing gap on sacrifice), Gutwrencher Oni (4 ignores its drawback).
 - **Cull candidates (need Alex's approval):** Enduring Renewal, Phyrexian Splicer.
 - Fixed already: landfall, bounce and morph text rules misfired (landcycling, exile-return effects, foretell/hideaway).
 
@@ -46,4 +44,17 @@ All three taggers reached these independently. None is adopted yet: each still n
 - **`ring`**: "the Ring tempts you"; like with like. **`empower`**: "Empower Jace" cards; like with like.
 Reached by two taggers: `library-empty`, `free-cast` (also `cheat`). One tagger each: `mana-sink`, `basic-type-matters`, `alt-win`, `leave-battlefield`, `gift`, `flash-enabler`.
 Also from the trial: `has:` cannot express colors or keywords yet (reach, red creature); two taggers called Kitnap and Flamespeaker's Will removal, and Jace, Reality Sculptor and Chromanticore wincons.
+
+## From the first re-score panel (rescore trial-001, 3 Dec 2026; 60 cards, 25 changed, 27 confirmed, 7 contested)
+- **Contested (good candidates for an example from Alex):** Chromanticore, Cruel Ultimatum, Warden of the First Tree (how to score cards that need three or more colors, or off-color mana), Blight Pile, Vent Sentinel (defender payoffs), Cauldron Familiar (Food), Memory Worm.
+- **Gaps waiting on missing tags** (panelists wanted a gap and had no tag): speed, food, modal spells, opponent's cards in exile, defender, sagas, exhaust, power-up, menace, reach. `has:` cannot express keywords or colors.
+- Pattern: plain bodies came down (Savannah Lions 4 to 3, Mesa Unicorn 5 to 3) and build-arounds gained gaps (Lattice Library 3 to 3/6, Sedge Sliver 3 to 3/5), matching Alex's spot-check. 1,131 more Sonnet-annotated cards have build-around wording with equal scores.
+
+## Cull categories awaiting Alex (docs/cull-proposals.md)
+score-1-no-upside (2,066), multiplayer-leftover (183), vanilla-below-rate (154), low-confidence-weak (114), color-hoser (17). None approved.
+
+## From the tag health report (data/tag-health.md)
+- Is-tags with no use yet: recursion, tap-ability (until untappers need it), combat-trick, attack-trigger, transform, tutor, wincon.
+- `sacrifice` and `tokens` are 88% the same cards: sacrifice fodder is computed from tokens; `death-trigger` would separate good fodder from any token.
+- Starved creature-type needs: saproling, rigger, rune, spawn, dalek, bobblehead.
 
