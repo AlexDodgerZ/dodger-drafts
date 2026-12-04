@@ -11,6 +11,8 @@ What he has said:
 
 - Cards built around several opponents, voting, goad or monarch are culled **even when they are strong**. Score does not protect them.
 - Wording that merely scales with the number of opponents ("for each opponent", "each other player") does **not** count by itself: ordinary sets print plenty of it and it plays fine one-on-one. It counts only on cards first printed in a multiplayer product (Commander decks, Conspiracy, Commander Legends, Battlebond and the like). `tools/first_print.py` records those as `mpset`; rerun it when new sets come out.
+- "Partner with X" cards stay; the engine offers the two together. Every other Partner, Friends forever, Background or Doctor's companion card, and generally anything with "commander" in its reminder text, is suggested (category `commander-only`).
+- Cards whose text counts or fetches other copies of themselves (Accumulated Knowledge, Relentless Rats) are never suggested. He finds them fun, and the engine offers them as sets of copies.
 - Score-based suggestions (very weak cards, below-rate vanilla bodies) are allowed, but only as suggestions he reviews in a batch. Never remove a card because of its score alone without his review. Weak cards are still meant to show up and make decks, so these batches should be offered sparingly while scores are still being refined.
 - He reviews culls as a spreadsheet of the whole batch and marks the ones to spare. Don't ask him to approve a category blind, and don't walk him through cards one at a time.
 

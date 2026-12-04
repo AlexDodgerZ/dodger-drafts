@@ -53,3 +53,15 @@ is: ramp, fixing
 needs: heavy-multicolor
 split: teach
 why: Unsure if the payoff makes sense here. But basically the engine should be able to recognize that Chromatic Lantern's strength is that it completely fixes your colors and lets you do whatever you want with your mana, making it great for five color decks paying lots of greedy costs. Maybe the engine can be capable of drawing that conclusion for Chromatic Lantern without having heavy-multicolor as a tag per se, you tell me what makes the most sense there.
+
+== Abiding Grace
+is: lifegain, reanimate
+needs: 1-drop
+split: test
+why: (no reasoning given; held out to measure the taggers and the pipeline against Alex)
+
+== Luxknight Breacher
+is: counters
+needs: artifacts, tokens
+split: test
+why: (no reasoning given; held out to measure the taggers and the pipeline against Alex)

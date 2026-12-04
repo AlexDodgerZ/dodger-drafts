@@ -7,10 +7,12 @@ const src = process.argv[2] || "data/cards.json";
 const cards = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
 // Short ids: the first 10 characters of the Scryfall oracle id, lengthened if two collide.
 let len = 10;
-while (new Set(cards.map((c) => c.id.slice(0, len))).size < cards.length) len += 2;
-const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes"];
+const originals = cards.filter((c) => !c.copyOf);
+while (new Set(originals.map((c) => c.id.slice(0, len))).size < originals.length) len += 2;
+const shortId = (c) => { const [base, copy] = c.id.split("_"); return base.slice(0, len) + (copy ? "_" + copy : ""); }; // copies of self-named cards keep their _2, _3 suffix
+const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "copies", "copyOf", "pairWith"];
 const slim = cards.map((c) => {
-  const o = { id: c.id.slice(0, len) };
+  const o = { id: shortId(c) };
   for (const k of keep) if (c[k] !== undefined && c[k] !== null && !(Array.isArray(c[k]) && c[k].length === 0) && c[k] !== false) o[k] = c[k];
   for (const k of ["subtypes", "roles", "enables", "requires", "colors"]) o[k] ??= [];
   o.land ??= false; o.creature ??= false;
@@ -18,7 +20,7 @@ const slim = cards.map((c) => {
   if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
   return o;
 });
-const text = Object.fromEntries(cards.map((c) => [c.id.slice(0, len), c.text || ""]));
+const text = Object.fromEntries(originals.map((c) => [shortId(c), c.text || ""]));
 fs.copyFileSync("engine/engine.js", "site/engine.js");
 fs.writeFileSync("site/cards.json", "[\n" + slim.map((c) => JSON.stringify(c)).join(",\n") + "\n]\n");
 fs.writeFileSync("site/cards-text.json", JSON.stringify(text));

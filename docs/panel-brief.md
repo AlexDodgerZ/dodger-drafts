@@ -29,6 +29,8 @@ Alex's spot-check of agent scores found three:
 
 **Cards that count one basic land type** ("for each Mountain you control") want a deck heavy in that color: give the gap and write the need as the matching `devotion-` tag. **A {C} in the cost** is a real need: use `colorless-mana`.
 
+**Self-named cards** ("cards named Accumulated Knowledge") can be drafted in several copies in this format. Score one copy as the unsupported score and the card with its copies as the supported score, and write the need as `card:Its_Name`.
+
 ## Output
 
 One line per card, in sheet order, to the file you were given:

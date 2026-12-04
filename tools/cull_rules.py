@@ -36,14 +36,22 @@ def multiplayer(c):
 
 # id: (title, test, score_based). test returns a truthy reason (or True) when the card belongs.
 # Every category only suggests. Alex reviews each batch in a spreadsheet; nothing is culled automatically, score-based or not.
-def self_named(c):
-    """Cards whose text counts or fetches other copies of themselves: dead text when every card appears once."""
-    n = re.escape(c["name"].split(" // ")[0])
-    return bool(re.search(r"(cards?|creatures?|permanents?|spells?) named " + n + r"\b", body(c), re.I)) and c["ps"] <= 3
+def commander_only(c):
+    """Alex, 3 Dec 2026: cut Partner (unless it names its partner), Friends forever, Choose a Background, Doctor's companion,
+    and generally anything with "commander" in its reminder text. "Partner with X" cards stay: they are offered with X."""
+    t = c.get("text") or ""; kw = {k.lower() for k in (c.get("keywords") or [])}
+    if "partner with" in kw: return None
+    if "partner" in kw: return "Partner"
+    if "friends" in kw or re.search(r"friends forever", t, re.I): return "Friends forever"
+    if "choose a background" in kw or "Background" in (c.get("type") or ""): return "Background"
+    if "doctor's companion" in kw: return "Doctor's companion"
+    if re.search(r"\([^)]*\bcommander", t, re.I): return "commander in reminder text"
+    if re.search(r"can be your commander", t, re.I): return "can be your commander"
+    return None
 
 CATEGORIES = {
     "multiplayer": ("Built around several opponents, voting, goad, the monarch or a commander (any score)", multiplayer, False),
-    "self-named": ("Weak cards whose text only counts or fetches other copies of themselves", self_named, True),
+    "commander-only": ("Partner, Friends forever, Background, Doctor's companion, or commander in the reminder text (any score)", commander_only, False),
     "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser, True),
     "score-1-no-upside": ("Scored 1 with no supported score above it", lambda c: c["pu"] == 1 and c["ps"] == 1 and not c.get("land"), True),
     "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower", lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2, True),

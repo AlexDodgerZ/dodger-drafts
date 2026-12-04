@@ -198,7 +198,10 @@
   "evasion-granter": "evasion-granting",
   "dies-trigger": "death-trigger",
   "graveyard-hate": "opp-exile",
-  "self-bounce": "etb"
+  "self-bounce": "etb",
+  "reanimate": "reanimation",
+  "1-drop": "has:creature+mv<=1",
+  "one-drop": "has:creature+mv<=1"
  },
  "computedIs": [
   "spells",

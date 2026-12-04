@@ -141,7 +141,7 @@ let VER = "dev", flagOpen = null, fbMsg = "";
 const REPO = "AlexDodgerZ/dodger-drafts";
 try { sortMode = localStorage.getItem("bd-sort") || "mv"; } catch {}
 const imgUrl = (c) => c.img ? "https://cards.scryfall.io/normal/" + c.img : (c.image || "");
-const cardText = (c) => (TEXT ? TEXT[c.id] : c.text) || "";
+const cardText = (c) => (TEXT ? TEXT[c.id] || TEXT[c.id.split("_")[0]] : c.text) || ""; // a copy (id ending _2, _3) shares its original's text
 // Rules text is only needed when card images can't load; fetch it then and redraw.
 function needText() {
   if (TEXT || textLoading) return;

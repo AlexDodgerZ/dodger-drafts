@@ -102,7 +102,7 @@ const EVASION_KEYWORDS = new Set(["Flying", "Menace", "Shadow", "Fear", "Intimid
 // (see data/tags-v1.json "computed"). Call once after loading cards.json.
 export function prepareCards(raw) {
   let names = null;
-  return raw.map((c) => {
+  const prepared = raw.map((c) => {
     if (c.enables) return c.payoffs ? c : { ...c, payoffs: c.requires }; // already prepared (site build)
     const ty = c.type || "";
     const text = c.text || "";
@@ -269,6 +269,16 @@ export function prepareCards(raw) {
       needs.push(t);
     }
     const fixAny = /any color|any one color|basic land/i.test(text);
+    // Self-named cards (Alex, 3 Dec 2026): a card whose text counts or fetches other copies of itself wants several copies in
+    // the pool, so the draft carries that many copies of it. How many: three when it says "two other cards named", six when a
+    // deck may have any number, otherwise four.
+    let copies = 0;
+    if (!c.land && new RegExp(`(?:cards?|creatures?|permanents?|spells?) named ${front.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w-])`, "i").test(noRem)) {
+      copies = /two other (cards|creatures) named/i.test(noRem) ? 3 : /a deck can have (any number of|up to \w+) cards named/i.test(noRem) ? 6 : 4;
+      want("card:" + front.replace(/ /g, "_"));
+    }
+    // "Partner with X": the two are only worth having together, so they are only offered together.
+    const pw = /Partner with ([^\n(]+)/.exec(text);
     const hard = needs.filter((t) => !wants.has(t));
     // Tribes are not only printed subtypes: a changeling is every type, and a card that makes Merfolk tokens brings Merfolk (cycle 002).
     const changeling = has("Changeling") || /is every creature type/i.test(noRem);
@@ -281,10 +291,16 @@ export function prepareCards(raw) {
       if (found.length && found.length < 5) colors = COLORS.filter((x) => found.includes(x));
     }
     const out = { ...c, colors, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, gapNeeds: hard.length ? hard : needs, payoffs: needs, fixAny };
+    if (copies) out.copies = copies;
+    if (pw) out.pairWith = "card:" + pw[1].trim().replace(/ /g, "_");
     if (changeling) out.changeling = true;
     if (makes.length) out.makes = makes;
     return out;
   });
+  // The extra copies of self-named cards are cards of their own (ids end _2, _3, ...), so the pool, the sideboard and the
+  // draft log treat each copy separately. They are offered only next to another copy, never drawn on their own (buildIndex).
+  if (raw.length && !raw[0].enables) for (const c of prepared.slice()) for (let n = 2; n <= (c.copies || 0); n++) prepared.push({ ...c, id: c.id + "_" + n, copyOf: c.id });
+  return prepared;
 }
 const GENERIC = new Set(["tribe-any", "creatures", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
@@ -456,19 +472,27 @@ export function effValue(card, p, cfg = DEFAULT_CONFIG) {
 // --- Alex's two offer principles (3 Dec 2026), as things that can be counted ---
 // Threads: the specific things the pool's build-arounds ask for. An offer should let you keep pulling a thread you started
 // (Multiclass Baldric: more of the party; Bellowing Tanglewurm: green creatures).
-export function threads(pool) {
+export function threads(pool, withCopies = false) {
   const s = new Set();
   for (const c of pool) if (c.ps > c.pu) for (const t of c.gapNeeds || c.requires) if (!GENERIC.has(t)) s.add(t);
+  // A self-named card is a thread until the pool holds all the copies it wants (the engine follows these; the guardrail
+  // measure leaves them out, because a copy the player passed on cannot be offered again).
+  if (withCopies) for (const c of pool) if (c.copies && pool.filter((x) => x.name === c.name).length < c.copies) s.add("card:" + nameKey(c));
   return s;
 }
-// A bundle continues a thread when most of it (two of three cards) feeds it or asks for it.
-export function continuesThread(cards, t) { return cards.filter((c) => contributes(c, t) || c.requires.includes(t)).length >= 2; }
-// Build-arounds the pool has nothing for yet. `alone` are the ones whose bundle has nothing for them either
+// A bundle continues a thread when most of it (two of three cards) feeds it or asks for it; one more copy is enough for a self-named card.
+export function continuesThread(cards, t) { return cards.filter((c) => contributes(c, t) || c.requires.includes(t)).length >= (t.startsWith("card:") ? 1 : 2); }
+// What a card must not be offered without: its partner, another copy of itself, or (for a build-around) what its gap rests on.
+export function mustHave(c) {
+  if (c.pairWith) return [c.pairWith];
+  if (c.copies) return c.requires.filter((t) => t.startsWith("card:"));
+  return c.ps > c.pu ? (c.gapNeeds || c.requires).filter((t) => !GENERIC.has(t)) : [];
+}
+// Cards the pool has nothing for yet. `alone` are the ones whose bundle has nothing for them either
 // (Perimeter Enforcer without another Detective): cards nobody wants to take.
 export function lonelyNeedy(cards, pp) {
-  const specific = (c) => (c.gapNeeds || c.requires).filter((t) => !GENERIC.has(t));
-  const fresh = cards.filter((c) => c.ps > c.pu && specific(c).length && specific(c).every((t) => supportFor(t, pp) === 0));
-  return { fresh, alone: fresh.filter((c) => !cards.some((m) => m !== c && specific(c).some((t) => contributes(m, t)))) };
+  const fresh = cards.filter((c) => mustHave(c).length && mustHave(c).every((t) => supportFor(t, pp) === 0));
+  return { fresh, alone: fresh.filter((c) => !cards.some((m) => m !== c && mustHave(c).some((t) => contributes(m, t)))) };
 }
 export function needyUnsupported(cards, pool, cfg = DEFAULT_CONFIG, pp = profile(pool)) {
   return cards.filter((c) => c.ps - c.pu >= cfg.needyGap && supportFraction(c, pp) < 0.5
@@ -569,6 +593,8 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
   let ix = byCfg.get(sig);
   if (ix) return ix;
   if (cfg.cullAtOrBelow > 0) cards = cards.filter((c) => c.land || c.ps > cfg.cullAtOrBelow);
+  const everyCopy = cards;
+  cards = cards.filter((c) => !c.copyOf);
   ix = { pair: {}, mono: {}, strong: cards.filter((c) => !c.land && c.pu >= 5), fixers: cards.filter((c) => c.roles.includes("fixing")), theme: {}, sub: {}, changelings: [] };
   for (const pr of pairs) ix.pair[pr.join("")] = weightedEntry(cards.filter((c) => fits(c, pr)), cfg);
   for (const k of COLORS) ix.mono[k] = weightedEntry(cards.filter((c) => !c.land && c.colors.length === 1 && c.colors[0] === k), cfg);
@@ -582,9 +608,10 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
   // Structured needs: index the cards that satisfy each one, so bundles can pair them.
   const structured = new Set(cards.flatMap((c) => c.requires.filter(isStructured)));
   if (structured.size) {
-    const byName = new Map(cards.map((c) => [nameKey(c), c]));
+    const byKey = new Map(); // every copy of a named card
+    for (const c of everyCopy) { const k = nameKey(c); if (!byKey.has(k)) byKey.set(k, []); byKey.get(k).push(c); }
     for (const t of structured) {
-      const hits = t.startsWith("card:") ? [byName.get(t.slice(5))].filter(Boolean) : cards.filter((c) => contributes(c, t));
+      const hits = t.startsWith("card:") ? byKey.get(t.slice(5)) || [] : cards.filter((c) => contributes(c, t));
       (ix.theme[t] ||= []).push(...hits);
     }
   }
@@ -648,7 +675,7 @@ function buildBundle(state, kind, p, opts = {}) {
   // Favor cards that support synergy cards already in the bundle.
   const add = (list, wf) => {
     const u = needyUnsupported(chosen, null, cfg, p).flatMap((c) => c.requires);
-    if (cfg.needyAlways) for (const c of lonelyNeedy(chosen, p).alone) u.push(...(c.gapNeeds || c.requires).filter((t) => !GENERIC.has(t)));
+    if (cfg.needyAlways) for (const c of lonelyNeedy(chosen, p).alone) u.push(...mustHave(c));
     const supportW = (c) => (!u.length ? 1 : u.some((t) => contributes(c, t)) ? 6 : 0.5);
     const c = weightedPick(r, list.filter((x) => !chosen.includes(x)), (x) => wf(x) * supportW(x));
     if (c) chosen.push(c);
@@ -732,7 +759,8 @@ function buildBundle(state, kind, p, opts = {}) {
     for (let i = 0; i < nPay; i++) add(lists.payoffs, nw);
     // Cards that feed many themes would otherwise be picked by every theme's bundles.
     const spread = (c) => 1 / Math.sqrt(Math.max(1, c.enables.filter((t) => !BROAD_SOURCES.has(t) && !COMPUTED_TYPE_TAGS.has(t)).length));
-    while (chosen.length < 3 && add(lists.enablers, (c) => nw(c) * spread(c)));
+    if (theme.startsWith("card:")) add(lists.enablers, nw); // one more copy (or the card it names); the rest of the bundle is ordinary
+    else while (chosen.length < 3 && add(lists.enablers, (c) => nw(c) * spread(c)));
   } else if (style === "toolkit") {
     for (let i = 0; i < 3; i++) add(inColors(colors), (c) => nw(c) * nw(c) * (0.5 + c.pu / 10));
   }
@@ -744,18 +772,25 @@ function buildBundle(state, kind, p, opts = {}) {
     for (const c of lonelyNeedy(chosen, p).alone) {
       if (!lonelyNeedy(chosen, p).alone.includes(c)) continue; // an earlier swap may have helped this one too
       const cols = [...new Set([...colors, ...c.colors])];
-      const needs = (c.gapNeeds || c.requires).filter((t) => !GENERIC.has(t));
+      const needs = mustHave(c);
+      // A named card (a partner, another copy) comes whatever its colors; other support has to fit the bundle.
       const sup = cached("sup:" + needs.join() + ":" + key(cols), () => {
         let l = needs.flatMap((t) => (t.startsWith("devotion-") ? (colors.includes(t.slice(9)) ? inColors(colors) : draw(state, ix.mono[t.slice(9)], 60)) : unseen(themeCards(ix, t)))
-          .filter((x) => !x.land && contributes(x, t) && fits(x, cols)));
+          .filter((x) => !x.land && contributes(x, t) && (t.startsWith("card:") || fits(x, cols))));
         if (l.length > 150) l = shuffle(r, l).slice(0, 150);
         return l;
       });
       const ci = chosen.indexOf(c);
-      const swappable = [2, 1].filter((i) => i !== ci && !(style === "splash" && i === 1) && !(chosen[i].ps > chosen[i].pu && chosen[i].requires.some((t) => !GENERIC.has(t))));
-      const s = swappable.length ? weightedPick(r, sup.filter((x) => !chosen.includes(x)), (x) => nw(x) * (0.4 + x.pu / 5)) : null;
-      if (!s) return null;
-      chosen[swappable[0]] = s;
+      const swappable = [2, 1].filter((i) => i !== ci && !(style === "splash" && i === 1) && !mustHave(chosen[i]).length);
+      // A self-named card arrives as a set: up to three copies in the bundle.
+      let done = 0;
+      for (const i of swappable) {
+        if (done >= (c.copies ? 2 : 1)) break;
+        const sw = weightedPick(r, sup.filter((x) => x !== c && !chosen.includes(x)), (x) => nw(x) * (0.4 + x.pu / 5));
+        if (!sw) break;
+        chosen[i] = sw; done++;
+      }
+      if (!done) return null;
     }
     if (lonelyNeedy(chosen, p).alone.length) return null;
   }
@@ -803,9 +838,9 @@ export function nextOffer(state) {
   const threadPlan = [];
   if (cfg.threadSlot) {
     const plan = p.top.length === 2 ? p.top : null;
-    const owners = (t) => state.pool.filter((c) => c.ps > c.pu && (c.gapNeeds || c.requires).includes(t));
+    const owners = (t) => state.pool.filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t));
     // After the pivot window a thread whose cards are outside the player's two colors has been left behind.
-    const th = [...threads(state.pool)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
+    const th = [...threads(state.pool, true)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
     const fresh = th.filter((t) => !(state.threadsSeen || new Set()).has(t));
     state.threadsSeen = new Set(th);
     if (th.length) {

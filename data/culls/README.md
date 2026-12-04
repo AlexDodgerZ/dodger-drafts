@@ -16,3 +16,8 @@ Wording that only scales with the number of opponents counts just for cards firs
 Score-based suggestions are allowed but never applied without his review.
 
 `python3 tools/cull_report.py` shows what each category catches.
+
+More standing rules from Alex (3 Dec 2026): "Partner with X" cards stay and are offered with X; every other Partner, Friends
+forever, Background and Doctor's companion card, and generally anything with "commander" in its reminder text, is suggested
+(category `commander-only`). Self-named cards (Accumulated Knowledge, Relentless Rats) are never suggested: the engine offers
+them in copies.
