@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+"""The needs reading pass on a card list: data/needs/read.txt -> each card's `rneeds` and `rwants`.
+
+What a reader, going by the rules text alone, says a card looks for (tools/needs_pass.mjs, docs/needs-brief.md).
+`rneeds`: the card is clearly worse without it (it should not be offered alone). `rwants`: fine alone, but the text points at it.
+Neither touches the card's scores or the needs its gap rests on. Tags the engine cannot match are dropped here and listed in
+data/needs/ideas.json by the merge step. Alex's own examples are never touched.
+
+Called by tools/apply_rules.py on every rebuild; also runs alone:  needs_apply.py IN.json OUT.json"""
+import json, os, re, sys
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+HAS = re.compile(r"^has:[a-z]+(\+[a-z]+)*(\+(mv|pow|tou)(<=|>=|=)\d+)*$")
+NOT_WANTS = {"lands", "noncreature", "cheap-creature", "evasion", "fixing"}   # facts about a card, not things a card looks for
+
+def read_lines(path):
+    out = {}
+    if not os.path.exists(path): return out
+    for l in open(path, encoding="utf-8"):
+        if not l.strip() or l.startswith("#"): continue
+        p = [x.strip() for x in l.rstrip("\n").split(" | ")]
+        if len(p) < 3 or not p[1].lower().startswith("need:") or not p[2].lower().startswith("want:"): continue
+        def lst(s):
+            out = []
+            for t in s.split(":", 1)[1].split(","):
+                t = t.strip()
+                if not t or t == "-": continue
+                if t.startswith("_") and out and out[-1].startswith("card:"): out[-1] += "," + t   # a card name with a comma in it
+                else: out.append(t)
+            return out
+        out[p[0]] = (lst(p[1]), lst(p[2]))
+    return out
+
+# Ideas readers wrote after a question mark that a tag now covers (the tag steward adds a line when it adopts one).
+IDEAS = [(r"\baura", "auras"), (r"\barcane\b", "tribe-arcane"), (r"cycl", "cycling"), (r"treasure", "treasure"), (r"defender", "defender"),
+         (r"multicolou?red|\bgold\b", "gold"), (r"shar(e|ing) a (creature )?type|of one type|same (creature )?type|creature-type payoff", "tribe-any")]
+def idea(t):
+    if not t.startswith("?"): return t
+    for pat, tag in IDEAS:
+        if re.search(pat, t, re.I): return tag
+    return t
+
+def apply(cards, root=ROOT):
+    V = json.load(open(os.path.join(root, "data", "tags-v1.json")))
+    known = set(V["needs"]) | set(V["is"]) | set(V["roles"]) | set(V.get("computedIs", []))
+    alias = V.get("aliases", {})
+    names = {c["name"].split(" // ")[0].replace(" ", "_") for c in cards}
+    subtypes = {s.lower() for c in cards for s in c.get("subtypes") or []}
+    def ok(t):
+        if t in NOT_WANTS or t.startswith("?"): return False
+        if t.startswith("tribe-"): return all(k in subtypes or k == "any" for k in t[6:].split("|"))
+        if t.startswith("card:"): return t[5:] in names
+        if t.startswith("has:"): return bool(HAS.match(t))
+        if re.match(r"^devotion-[WUBRG]$", t): return True
+        return t in known
+    read = read_lines(os.path.join(root, "data", "needs", "read.txt"))
+    n = tags = dropped = 0
+    for c in cards:
+        c.pop("rneeds", None); c.pop("rwants", None)
+        if c["name"] not in read or c.get("example"): continue
+        need, want = ([alias.get(idea(t), idea(t)) for t in l] for l in read[c["name"]])
+        own = "card:" + c["name"].split(" // ")[0].replace(" ", "_")
+        good = lambda l: [t for t in dict.fromkeys(l) if ok(t) and t != own]
+        gn, gw = good(need), [t for t in good(want) if t not in need]
+        dropped += len(need) + len(want) - len(gn) - len(gw)
+        if gn: c["rneeds"] = gn
+        if gw: c["rwants"] = gw
+        if gn or gw: n += 1; tags += len(gn) + len(gw)
+    print(f"needs reading pass: {len(read)} cards read, {n} carry a need or want from it ({tags} tags; {dropped} dropped as not matchable)")
+    return cards
+
+if __name__ == "__main__":
+    cards = json.load(open(sys.argv[1]))
+    json.dump(apply(cards), open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))

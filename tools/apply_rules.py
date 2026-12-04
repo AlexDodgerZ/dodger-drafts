@@ -52,7 +52,7 @@ for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt
     for raw in open(path, encoding="utf-8"):
         line = raw.split("#")[0].strip()
         if not line: continue
-        parts = [x.strip() for x in line.split("|")]
+        parts = [x.strip() for x in line.split(" | ")]   # " | " with spaces: a tag such as tribe-rogue|pirate keeps its bar
         c = by.get(parts[0])
         if not c or len(parts) < 2: print(f"FIX {os.path.basename(path)}: can't apply '{line[:60]}'"); continue
         if c.get("reviewed"): skipped += 1; continue
@@ -84,12 +84,17 @@ if gone:
     json.dump(sorted([c["name"], why] for c, why in gone), open(os.path.join(examples.ROOT, "data", "culls", "last-culled.json"), "w"), ensure_ascii=False, indent=0)
 print(f"approved culls: {len(gone)} cards removed")
 
+# 2c. The needs reading pass (data/needs/read.txt): what a reader says each card looks for, from its text alone.
+#     Runs before the examples, and skips cards Alex tagged himself on the next rebuild (they carry "example").
+import needs_apply
+needs_apply.apply(cards)
+
 by = {c["name"]: c for c in cards}
 applied = 0
 for ex in examples.parse():
     c = by.get(ex["name"])
     if not c: print("EXAMPLE: no card named", ex["name"]); continue
-    c["exPrev"] = {"is": list(c.get("is", [])), "roles": list(c.get("roles", [])), "needs": list(c.get("needs", [])), "pu": c["pu"], "ps": c["ps"]}
+    c["exPrev"] = {"is": list(c.get("is", [])), "roles": list(c.get("roles", [])), "needs": list(dict.fromkeys(list(c.get("needs", [])) + c.get("rneeds", []) + c.get("rwants", []))), "pu": c["pu"], "ps": c["ps"]}
     for t in ex["is"] or []:
         if t in COMPUTED: continue                # a rule has to produce it; check_examples reports if none does
         key = "roles" if t in ROLES else "is"
@@ -100,6 +105,7 @@ for ex in examples.parse():
     if not c["needs"] and c["ps"] > c["pu"]: c["ps"] = c["pu"]
     c["ps"] = max(c["ps"], c["pu"])
     c["example"] = ex["file"]                      # tags are Alex's
+    c.pop("rneeds", None); c.pop("rwants", None)   # ... so a reader's opinion is not added to them
     if "pu" in ex or "ps" in ex: c["reviewed"] = "example:" + ex["file"]   # scores are Alex's too
     applied += 1
 print(f"{applied} examples applied")

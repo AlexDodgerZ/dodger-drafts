@@ -21,6 +21,7 @@ How the card data and the offer engine get better without Alex grading cards.
 | `draft-playtest-critic` | Agents draft blind, then audit what the engine believed. | None. |
 | `draft-tag-steward` | Adopts, merges, aliases or rejects tags; writes and measures their rules; repairs the vocabulary. | Can veto any tag. |
 | `draft-score-reconciler` | Re-scores suspect cards by a three-agent comparison panel. | None; contested cards are good material for an example. |
+| `draft-needs-reader` | Agents read every card's text and write down what it makes a player look for; the answers become wants the offers follow. | None; his examples are the model in the brief. |
 | `draft-pool-culler` | Suggests culls in batches and applies the ones not spared. | Marks cards to spare in each batch's spreadsheet. |
 | `draft-offer-experiment` | Tests one offer-logic change as an A/B experiment. | Says how offers feel; can switch any change off. |
 
@@ -33,6 +34,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 | Agent annotations | `data/pool-full/annotations/` | annotation passes | - |
 | Score overrides | `data/overrides/*.txt` | Alex | annotations |
 | Data rules | `tools/apply_rules.py` | from Alex's stated principles | annotations |
+| Needs reading pass | `data/needs/read.txt` (applied by `tools/needs_apply.py`) | reader agents, one per card, from the text alone | adds wants (`rneeds`, `rwants`); never changes scores or the needs a gap rests on; never Alex's cards |
 | Cycle fixes | `data/fixes/cycle-NNN.txt` | the improvement cycle | annotations, never Alex's cards |
 | Culls | `data/culls/` | the culler suggests batches; Alex spares cards; the rest are applied | removes cards from the pool; never Alex's cards |
 | Experiments | `data/experiments/NNN-name/` | the offer-experiment skill | a setting in `DEFAULT_CONFIG`, off until it earns its default |

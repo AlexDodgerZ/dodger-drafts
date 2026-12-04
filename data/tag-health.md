@@ -1,6 +1,6 @@
 # Tag health
 
-29741 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
+29696 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
 
 ## Needs with no source at all (the payoff can never be supported)
 
@@ -12,19 +12,15 @@
 
 ## Is-tags and roles the engine has no use for yet (find them a use, or drop them)
 
-- `noncreature` (12314 cards): nothing needs it and the engine doesn't group or count it
-- `buff` (2799 cards): nothing needs it and the engine doesn't group or count it
-- `recursion` (1904 cards): nothing needs it and the engine doesn't group or count it
+- `noncreature` (12299 cards): nothing needs it and the engine doesn't group or count it
+- `recursion` (1898 cards): nothing needs it and the engine doesn't group or count it
 - `combat-trick` (1305 cards): nothing needs it and the engine doesn't group or count it
-- `attack-trigger` (1179 cards): nothing needs it and the engine doesn't group or count it
-- `mana-sink` (634 cards): nothing needs it and the engine doesn't group or count it
-- `transform` (439 cards): nothing needs it and the engine doesn't group or count it
 - `tutor` (330 cards): nothing needs it and the engine doesn't group or count it
 - `wincon` (1 cards): nothing needs it and the engine doesn't group or count it
 
 ## Very broad is-tags (over a quarter of the pool; fine as support, weak as a theme)
 
-- `noncreature`: 12314 cards (41% of the pool)
+- `noncreature`: 12299 cards (41% of the pool)
 
 ## Very small is-tags (under 10 cards)
 
@@ -40,7 +36,6 @@
 - `prepare` × 3: Skycoach Waypoint; Codie, Ravenous Codex; Hexhaven Dueling Arena
 - `level-up` × 3: Champion's Drake; Time of Heroes; Lord of Shatterskull Pass
 - `modal` × 3 (2 with a score gap waiting on it): The Caretaker; Elim Garak, Simple Tailor; Riku of Many Paths
-- `defender` × 3 (2 with a score gap waiting on it): Wingmantle Chaplain; Blight Pile; Vent Sentinel
 - `vanilla` × 2: Jasmine Boreal of the Seven; Ruxa, Patient Professor
 - `clash` × 2: Rebellion of the Flamekin; Entangling Trap
 - `mutate` × 2: Porcuparrot; Zagoth Mamba
@@ -75,7 +70,6 @@
 - `lesson` × 1: Gran-Gran
 - `tapper` × 1: Hylda of the Icy Crown
 - `soulbond` × 1: Flowering Lumberknot
-- `gold` × 1: Glass of the Guildpact
 - `processor` × 1: Wasteland Strangler
 - `time-counters` × 1: Kate Stewart
 - `haste` × 1: Pick Up the Pace
@@ -103,60 +97,74 @@
 
 | Need | Payoffs | With a gap | Sources | Sources by color (W / U / B / R / G) |
 | --- | --- | --- | --- | --- |
-| `sacrifice` | 1176 | 1027 | 4088 | 1109 / 771 / 1039 / 951 / 1077 |
-| `graveyard` | 1157 | 1021 | 2555 | 261 / 896 / 933 / 589 / 355 |
-| `discard` | 907 | 359 | 1470 | 185 / 516 / 358 / 489 / 166 |
-| `spells` | 883 | 839 | 6962 | 1399 / 1761 / 1684 / 1723 / 1397 |
-| `artifacts` | 852 | 827 | 3455 | 427 / 452 / 395 / 366 / 229 |
-| `sac-outlet` | 840 | 287 | 535 | 71 / 38 / 315 / 140 / 66 |
-| `creatures` | 837 | 824 | 17427 | 4346 / 4016 / 4209 / 4180 / 4378 |
-| `mill` | 735 | 193 | 489 | 22 / 203 / 207 / 31 / 136 |
-| `saboteur` | 578 | 136 | 469 | 70 / 186 / 177 / 120 / 104 |
-| `counters` | 457 | 394 | 3044 | 792 / 508 / 666 / 533 / 1263 |
-| `death-trigger` | 387 | 311 | 707 | 151 / 111 / 247 / 132 / 134 |
-| `ramp` | 325 | 322 | 1848 | 178 / 298 / 275 / 495 / 898 |
-| `tokens` | 312 | 306 | 3553 | 1019 / 695 / 832 / 858 / 970 |
-| `etb` | 269 | 235 | 4082 | 1073 / 950 / 984 / 775 / 965 |
-| `enchantments` | 265 | 251 | 3324 | 880 / 813 / 683 / 668 / 727 |
-| `big-creatures` | 264 | 262 | 4152 | 732 / 817 / 1121 / 1300 / 1350 |
-| `evasion-granting` | 262 | 56 | 580 | 145 / 244 / 94 / 85 / 39 |
-| `card-draw` | 224 | 132 | 5453 | 905 / 2171 / 1262 / 1182 / 1236 |
-| `landfall` | 205 | 170 | 295 | 13 / 42 / 13 / 31 / 260 |
-| `lifegain` | 195 | 189 | 2118 | 992 / 156 / 845 / 137 / 508 |
-| `equipment` | 191 | 191 | 618 | 80 / 34 / 55 / 79 / 33 |
-| `legendary` | 165 | 154 | 4028 | 1341 / 1285 / 1231 / 1303 / 1159 |
-| `multicolor` | 126 | 121 | 5746 | 2255 / 2288 / 2254 / 2334 / 2501 |
-| `poison` | 87 | 76 | 123 | 23 / 11 / 46 / 3 / 41 |
-| `heroic` | 85 | 83 | 1545 | 366 / 231 / 233 / 322 / 512 |
-| `tap-ability` | 80 | 13 | 1831 | 442 / 473 / 359 / 449 / 513 |
-| `burn` | 67 | 67 | 2662 | 275 / 198 / 338 / 2011 / 361 |
-| `snow` | 66 | 61 | 78 | 11 / 26 / 13 / 10 / 23 |
-| `second-spell` | 55 | 46 | 2847 | 600 / 653 / 582 / 670 / 585 |
-| `vehicles` | 54 | 52 | 200 | 33 / 40 / 28 / 33 / 15 |
-| `colorless-mana` | 50 | 15 | 261 | 15 / 54 / 28 / 35 / 60 |
-| `morph` | 35 | 26 | 354 | 66 / 109 / 60 / 67 / 92 |
-| `cast-from-exile` | 30 | 11 | 377 | 50 / 81 / 62 / 251 / 43 |
-| `interaction` | 27 | 8 | 7020 | 1370 / 1655 / 2077 / 2177 / 873 |
-| `scry` | 25 | 25 | 631 | 132 / 286 / 145 / 71 / 80 |
-| `reanimation` | 21 | 21 | 280 | 110 / 12 / 205 / 29 / 21 |
-| `speed` | 18 | 11 | 38 | 11 / 5 / 13 / 12 / 3 |
-| `energy` | 18 | 18 | 139 | 31 / 42 / 8 / 44 / 24 |
-| `venture` | 17 | 11 | 59 | 18 / 13 / 15 / 5 / 9 |
-| `minus-counters` | 17 | 16 | 190 | 32 / 20 / 100 / 37 / 38 |
-| `food` | 16 | 10 | 140 | 37 / 9 / 37 / 4 / 76 |
-| `opp-discard` | 15 | 4 | 445 | 18 / 60 / 415 / 36 / 10 |
-| `opp-exile` | 15 | 4 | 589 | 269 / 77 / 221 / 51 / 66 |
-| `lessons` | 13 | 13 | 76 | 12 / 18 / 11 / 16 / 17 |
-| `adventure` | 11 | 11 | 133 | 32 / 37 / 28 / 28 / 37 |
-| `planeswalkers` | 11 | 8 | 290 | 79 / 91 / 78 / 86 / 76 |
-| `kicker` | 11 | 10 | 251 | 56 / 70 / 67 / 68 / 78 |
-| `x-spells` | 11 | 10 | 507 | 78 / 130 / 102 / 142 / 149 |
-| `explore` | 7 | 7 | 53 | 9 / 13 / 10 / 2 / 22 |
-| `high-toughness` | 7 | 5 | 4660 | 1366 / 1480 / 947 / 840 / 1057 |
-| `lands` | 6 | 6 | 29741 | 6807 / 6767 / 6742 / 6774 / 6611 |
-| `fliers` | 6 | 6 | 2991 | 1032 / 1219 / 764 / 507 / 220 |
-| `oil` | 5 | 5 | 47 | 3 / 13 / 4 / 17 / 10 |
+| `mill` | 2226 | 1205 | 489 | 22 / 203 / 207 / 31 / 136 |
+| `discard` | 1863 | 1008 | 1468 | 184 / 516 / 357 / 489 / 166 |
+| `creatures` | 1641 | 1094 | 17397 | 4340 / 4008 / 4196 / 4175 / 4371 |
+| `sacrifice` | 1342 | 1083 | 4080 | 1107 / 770 / 1038 / 949 / 1077 |
+| `graveyard-ability` | 1295 | 304 | 841 | 154 / 185 / 292 / 213 / 173 |
+| `sac-outlet` | 1219 | 544 | 534 | 71 / 38 / 314 / 140 / 66 |
+| `graveyard` | 1176 | 1017 | 2555 | 261 / 896 / 933 / 589 / 355 |
+| `artifacts` | 1049 | 891 | 3450 | 427 / 452 / 395 / 366 / 229 |
+| `spells` | 1021 | 876 | 6958 | 1398 / 1761 / 1682 / 1723 / 1396 |
+| `tokens` | 831 | 637 | 3545 | 1017 / 694 / 831 / 856 / 970 |
+| `ramp` | 713 | 386 | 1836 | 177 / 295 / 271 / 493 / 893 |
+| `etb` | 646 | 341 | 4055 | 1067 / 944 / 974 / 772 / 961 |
+| `death-trigger` | 639 | 507 | 705 | 146 / 107 / 248 / 131 / 143 |
+| `saboteur` | 627 | 145 | 467 | 70 / 185 / 176 / 120 / 103 |
+| `big-creatures` | 581 | 379 | 4145 | 732 / 816 / 1117 / 1299 / 1348 |
+| `counters` | 579 | 429 | 3040 | 790 / 508 / 665 / 533 / 1262 |
+| `evasion-granting` | 381 | 85 | 579 | 145 / 244 / 94 / 84 / 39 |
+| `enchantments` | 317 | 274 | 3318 | 878 / 812 / 682 / 666 / 727 |
+| `card-draw` | 304 | 147 | 5443 | 905 / 2168 / 1259 / 1180 / 1235 |
+| `landfall` | 303 | 183 | 294 | 13 / 42 / 13 / 31 / 259 |
+| `multicolor` | 277 | 142 | 5736 | 2253 / 2284 / 2248 / 2332 / 2497 |
+| `equipment` | 267 | 221 | 617 | 80 / 34 / 55 / 79 / 33 |
+| `lifegain` | 260 | 196 | 2126 | 1000 / 155 / 851 / 136 / 508 |
+| `tap-ability` | 249 | 47 | 1829 | 442 / 473 / 359 / 448 / 512 |
+| `legendary` | 230 | 181 | 4023 | 1341 / 1283 / 1227 / 1303 / 1156 |
+| `fliers` | 158 | 25 | 2988 | 1032 / 1217 / 763 / 507 / 220 |
+| `burn` | 158 | 90 | 2659 | 275 / 198 / 338 / 2010 / 361 |
+| `heroic` | 144 | 114 | 1544 | 365 / 231 / 233 / 322 / 512 |
+| `second-spell` | 129 | 95 | 2846 | 600 / 653 / 581 / 670 / 585 |
+| `poison` | 125 | 84 | 123 | 23 / 11 / 46 / 3 / 41 |
+| `food` | 115 | 71 | 139 | 37 / 9 / 37 / 3 / 76 |
+| `vehicles` | 112 | 73 | 200 | 33 / 40 / 28 / 33 / 15 |
+| `auras` | 99 | 76 | 1155 | 286 / 338 / 216 / 173 / 221 |
+| `high-toughness` | 92 | 30 | 4648 | 1364 / 1475 / 943 / 839 / 1055 |
+| `snow` | 76 | 62 | 78 | 11 / 26 / 13 / 10 / 23 |
+| `morph` | 73 | 35 | 354 | 66 / 109 / 60 / 67 / 92 |
+| `planeswalkers` | 72 | 30 | 290 | 79 / 91 / 78 / 86 / 76 |
+| `colorless-mana` | 71 | 26 | 260 | 15 / 54 / 28 / 35 / 60 |
+| `energy` | 68 | 28 | 139 | 31 / 42 / 8 / 44 / 24 |
+| `mana-sink` | 65 | 11 | 633 | 171 / 164 / 132 / 151 / 218 |
+| `tapper` | 65 | 5 | 425 | 180 / 225 / 22 / 19 / 21 |
+| `proliferate` | 59 | 20 | 93 | 16 / 38 / 19 / 5 / 35 |
+| `ring` | 58 | 28 | 58 | 11 / 16 / 24 / 9 / 10 |
+| `interaction` | 56 | 24 | 7011 | 1369 / 1654 / 2073 / 2176 / 872 |
+| `reanimation` | 51 | 36 | 278 | 110 / 12 / 203 / 29 / 20 |
+| `opp-discard` | 50 | 8 | 445 | 18 / 60 / 415 / 36 / 10 |
+| `x-spells` | 50 | 19 | 507 | 78 / 130 / 102 / 142 / 149 |
+| `lessons` | 48 | 25 | 76 | 12 / 18 / 11 / 16 / 17 |
+| `cast-from-exile` | 47 | 18 | 375 | 50 / 81 / 62 / 250 / 43 |
+| `gold` | 46 | 33 | 4944 | 2226 / 2257 / 2190 / 2236 / 2152 |
+| `buff` | 45 | 25 | 2797 | 985 / 264 / 356 / 579 / 848 |
+| `speed` | 45 | 13 | 38 | 11 / 5 / 13 / 12 / 3 |
+| `scry` | 44 | 31 | 630 | 132 / 285 / 145 / 71 / 80 |
+| `cycling` | 40 | 30 | 345 | 80 / 96 / 68 / 79 / 70 |
+| `plot` | 32 | 11 | 41 | 5 / 14 / 7 / 10 / 11 |
+| `attack-trigger` | 31 | 17 | 1175 | 342 / 221 / 280 / 409 / 266 |
+| `venture` | 29 | 14 | 37 | 14 / 9 / 9 / 2 / 6 |
+| `minus-counters` | 27 | 17 | 190 | 32 / 20 / 100 / 37 / 38 |
+| `treasure` | 26 | 15 | 311 | 26 / 41 / 82 / 169 / 49 |
+| `defender` | 22 | 8 | 290 | 64 / 87 / 32 / 40 / 49 |
+| `opp-exile` | 21 | 8 | 589 | 269 / 77 / 221 / 51 / 66 |
+| `crime` | 20 | 6 | 27 | 2 / 10 / 13 / 4 / 3 |
+| `adventure` | 19 | 15 | 133 | 32 / 37 / 28 / 28 / 37 |
+| `kicker` | 15 | 11 | 251 | 56 / 70 / 67 / 68 / 78 |
+| `oil` | 11 | 5 | 47 | 3 / 13 / 4 / 17 / 10 |
+| `steal` | 10 | 7 | 240 | 15 / 110 / 35 / 123 / 11 |
+| `transform` | 10 | 3 | 439 | 113 / 102 / 118 / 115 / 116 |
+| `explore` | 7 | 7 | 52 | 8 / 13 / 10 / 2 / 22 |
+| `bounce` | 7 | 3 | 370 | 25 / 355 / 27 / 16 / 15 |
+| `lands` | 6 | 6 | 29696 | 6798 / 6758 / 6726 / 6767 / 6603 |
 | `connive` | 4 | 4 | 48 | 7 / 31 / 27 / 2 / 0 |
-| `crime` | 3 | 1 | 27 | 2 / 10 / 13 / 4 / 3 |
-| `steal` | 2 | 2 | 240 | 15 / 110 / 35 / 123 / 11 |
-| `bounce` | 1 | 1 | 370 | 25 / 355 / 27 / 16 / 15 |

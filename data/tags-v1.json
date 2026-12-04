@@ -58,7 +58,12 @@
   "plot": "Has Plot or cares about plotted cards. Plot cards want each other.",
   "food": "Creates Food tokens.",
   "ring": "\"The Ring tempts you\" cards and Ring-bearer payoffs. They want each other.",
-  "cast-from-exile": "Lets you play cards from exile: impulse draw, foretell, plot."
+  "cast-from-exile": "Lets you play cards from exile: impulse draw, foretell, plot.",
+  "auras": "Aura cards. (computed)",
+  "cycling": "Cards with cycling of any kind. (computed)",
+  "treasure": "Makes Treasure tokens. (computed)",
+  "defender": "Creatures with defender. (computed)",
+  "gold": "Multicolored nonland cards. (computed)"
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -138,7 +143,12 @@
   "opp-exile": "Cards that exile the opponent's cards (processors spend them).",
   "food": "Food makers (cards that sacrifice or count Foods).",
   "steal": "Effects that take the opponent's permanents (cards that count permanents you don't own).",
-  "cast-from-exile": "Ways to play cards from exile (payoffs for casting from exile or from outside your hand)."
+  "cast-from-exile": "Ways to play cards from exile (payoffs for casting from exile or from outside your hand).",
+  "auras": "Auras: cards that count, fetch or reward Auras (computed from the type line).",
+  "cycling": "Cycling cards (payoffs for cycling or discarding them).",
+  "treasure": "Treasure makers (cards that count or spend Treasures).",
+  "defender": "Creatures with defender (payoffs that count them or let them attack).",
+  "gold": "Multicolored cards (payoffs for casting or controlling them)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -213,7 +223,11 @@
   "tribal": "tribe-any",
   "same-name": "card:self",
   "wants-copies": "card:self",
-  "named-copies": "card:self"
+  "named-copies": "card:self",
+  "aura": "auras",
+  "treasures": "treasure",
+  "multicolored": "gold",
+  "defenders": "defender"
  },
  "computedIs": [
   "spells",
@@ -269,7 +283,12 @@
   "plot",
   "food",
   "ring",
-  "cast-from-exile"
+  "cast-from-exile",
+  "auras",
+  "cycling",
+  "treasure",
+  "defender",
+  "gold"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -298,6 +317,11 @@
   "plot": "cycle 002: all three discovery taggers",
   "food": "cycle 002: critic C01 (four cards tagged as needing artifacts); the cycle-001 panel asked for it",
   "ring": "cycle 003: three discovery taggers (ring, ring-tempts); one in trial-001",
-  "cast-from-exile": "cycle 003: three discovery taggers (impulse, cast-from-exile); the cycle-002 panel wanted \"casting from outside the hand\""
+  "cast-from-exile": "cycle 003: three discovery taggers (impulse, cast-from-exile); the cycle-002 panel wanted \"casting from outside the hand\"",
+  "auras": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
+  "cycling": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
+  "treasure": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
+  "defender": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
+  "gold": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards"
  }
 }

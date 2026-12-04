@@ -10,7 +10,7 @@ let len = 10;
 const originals = cards.filter((c) => !c.copyOf);
 while (new Set(originals.map((c) => c.id.slice(0, len))).size < originals.length) len += 2;
 const shortId = (c) => { const [base, copy] = c.id.split("_"); return base.slice(0, len) + (copy ? "_" + copy : ""); }; // copies of self-named cards keep their _2, _3 suffix
-const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "copies", "copyOf", "pairWith", "hybrid"];
+const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "copies", "copyOf", "pairWith", "hybrid", "strong"];
 const slim = cards.map((c) => {
   const o = { id: shortId(c) };
   for (const k of keep) if (c[k] !== undefined && c[k] !== null && !(Array.isArray(c[k]) && c[k].length === 0) && c[k] !== false) o[k] = c[k];

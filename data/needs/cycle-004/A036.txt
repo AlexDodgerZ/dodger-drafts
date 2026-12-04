@@ -1,0 +1,300 @@
+Kynaios and Tiro of Meletis | need: - | want: - | why: draws and drops lands by itself; nothing external counted
+Faith's Shield | need: - | want: - | why: plain protection trick
+Hotheaded Giant | need: - | want: ?cheap red spells | why: shrinks unless another red spell was cast this turn
+Mayael's Aria | need: has:creature+pow>=5 | want: big-creatures | why: every upkeep step checks for power 5, 10, 20 creatures
+Take Up Arms | need: - | want: - | why: makes its own tokens
+Corrupted Shapeshifter | need: - | want: - | why: standalone modal body
+Jace's Mindseeker | need: - | want: - | why: mills the opponent's spells, nothing of yours
+Dynacharge | need: - | want: creatures | why: overload pumps each creature you control
+Savage Ventmaw | need: - | want: mana-sink | why: attacking adds six mana that needs something to spend it on
+Sporocyst | need: - | want: - | why: X creature that ramps itself
+Clear a Path | need: - | want: - | why: removal for the opponent's defenders
+Omnath, Locus of All | need: - | want: multicolor, ?cards with three or more colored mana symbols | why: reveals cards with three colored symbols for mana
+Deadly Derision | need: - | want: - | why: plain removal
+Meloku the Clouded Mirror | need: - | want: - | why: returns lands you already have for flier tokens
+Hawkeye, Avenging Archer | need: - | want: - | why: pings and draws on its own
+Discover the Impossible | need: - | want: second-spell | why: free cast if the exiled card is an instant of mana value 2 or less
+Coveted Falcon | need: - | want: - | why: donates and retakes its own permanents
+Wanderwine Distracter | need: - | want: - | why: triggers when it attacks
+Shalai's Acolyte | need: - | want: - | why: plain kicker flier
+Giant's Skewer | need: - | want: - | why: equipment that makes its own Food
+Pressure Point | need: - | want: - | why: cantrip tapper
+Electrostatic Infantry | need: spells | want: - | why: grows whenever you cast an instant or sorcery
+Golbez, Crystal Collector | need: artifacts | want: - | why: triggers on artifacts entering, counts four and eight artifacts
+Mnemonic Sphere | need: - | want: - | why: card draw on its own
+Saint Traft and Rem Karolus | need: - | want: ?convoke spells | why: untaps whenever you cast a convoke spell, for more tapped triggers
+Dream Thrush | need: - | want: - | why: land type changer, nothing to count
+Sheltering Word | need: - | want: high-toughness | why: gain life equal to the creature's toughness
+Burning Inquiry | need: - | want: graveyard-ability | why: discards three at random into your graveyard
+Leitmotif Composer | need: - | want: ?instants or sorceries with mana value 5 or more | why: copies itself on big instant or sorcery casts
+Master Symmetrist | need: - | want: ?creatures with equal power and toughness | why: grants trample to attackers with power equal to toughness
+Squad Rallier | need: - | want: has:creature+pow<=2 | why: digs for creature cards with power 2 or less
+Twinning Staff | need: spells | want: ?spell copy effects | why: copies your instants or sorceries, adds copies to copy effects
+War Historian | need: - | want: ?battles | why: indestructible only after attacking a battle
+Dragonrage | need: - | want: creatures | why: mana and pump scale with attacking creatures
+Warden of the Chained | need: big-creatures | want: - | why: can't attack without another creature with power 4 or greater
+Trepanation Blade | need: - | want: - | why: equipment works on any creature
+Plague Spores | need: - | want: - | why: plain removal
+Fell Shepherd | need: - | want: sacrifice, death-trigger | why: sacrifice another creature; returns creatures that died this turn
+Shadowmage Infiltrator | need: - | want: - | why: evasive card drawer on its own
+Ulamog's Nullifier | need: opp-exile | want: - | why: needs two opponent-owned cards in exile to counter
+Loyal Gryff | need: - | want: etb | why: returns another creature you control to hand
+Skullcap Snail | need: - | want: - | why: makes the opponent exile from hand itself
+Rapacious One | need: - | want: - | why: makes its own Spawn on damage
+Skybind | need: enchantments | want: etb | why: constellation triggers on enchantments entering; can flicker your own permanent
+Vendilion Clique | need: - | want: - | why: flash flier, nothing to count
+Baithook Angler // Hook-Haunt Drifter | need: - | want: discard, mill | why: disturb casts it from the graveyard
+Strength of Unity | need: multicolor | want: - | why: domain counts basic land types
+Winter Soldier, Icy Assassin | need: - | want: equipment, discard, mill | why: grows per Equipment; returns itself from the graveyard
+Rancor | need: - | want: - | why: aura that returns itself
+Call the Scions | need: - | want: - | why: makes its own tokens
+Mangara's Tome | need: - | want: - | why: self-contained card selection
+Haze of Rage | need: - | want: creatures, second-spell | why: pumps all your creatures; storm counts spells cast before it
+Dispeller's Capsule | need: - | want: - | why: removal for opponent's artifacts or enchantments
+Titan Forge | need: - | want: - | why: mana sink that makes its own Golem
+Briarbridge Patrol | need: - | want: ?Clue makers | why: end step payoff needs three Clues sacrificed in a turn
+Feasting Troll King | need: - | want: discard, mill, food | why: returns from the graveyard by sacrificing three Foods
+Searing Rays | need: - | want: - | why: symmetrical damage by color
+Skyrider Elf | need: - | want: multicolor | why: converge counts colors of mana spent
+Primal Forcemage | need: - | want: creatures | why: pumps each other creature that enters
+Sawblade Slinger | need: - | want: - | why: removal against opponent's artifacts or Zombies
+Ondu Giant | need: - | want: - | why: ramps by itself
+True Polymorph | need: - | want: - | why: flexible copy trick
+Omnipresent Impostor | need: - | want: - | why: plain body that can be tutored
+Suit Up | need: - | want: - | why: cantrip pump trick
+Arcbound Slith | need: - | want: has:artifact+creature | why: modular moves counters to an artifact creature
+The Wise Mothman | need: mill | want: - | why: counters only when nonland cards are milled
+Oyobi, Who Split the Heavens | need: tribe-spirit|arcane | want: - | why: tokens whenever you cast a Spirit or Arcane spell
+Howlpack Wolf | need: - | want: tribe-wolf|werewolf | why: can't block unless you control another Wolf or Werewolf
+Amateur Hero | need: - | want: - | why: plain body
+Azimaet Drake | need: - | want: - | why: plain flier
+Corrupted Conviction | need: - | want: sacrifice, death-trigger | why: sacrifice a creature as an additional cost
+Treasury Thrull | need: - | want: discard, mill | why: returns artifact, creature or enchantment cards from your graveyard
+Valentin, Dean of the Vein // Lisette, Dean of the Root | need: - | want: lifegain | why: Lisette pays off whenever you gain life
+Triumph of Gerrard | need: - | want: - | why: buffs your best creature on its own
+Froghemoth | need: - | want: - | why: eats the opponent's graveyard
+Aven Wind Mage | need: - | want: spells | why: pumped whenever you cast an instant or sorcery
+Cabaretti Charm | need: - | want: creatures | why: damage equals creatures you control; pumps all
+Mizzium Transreliquat | need: - | want: artifacts | why: becomes a copy of target artifact
+Whirlpool Whelm | need: - | want: - | why: bounce on its own
+Deputy of Detention | need: - | want: - | why: removal on its own
+Knight Watch | need: - | want: - | why: makes its own tokens
+Selesnya Evangel | need: - | want: - | why: taps another creature but makes its own Saprolings
+I.K.S. Negh'Var, Imperial Flagship | need: - | want: big-creatures, tribe-klingon|warrior | why: station charges by tapped creature power; Klingons and Warriors get vigilance
+Minwu, White Mage | need: - | want: tribe-cleric, lifegain | why: counters on each Cleric whenever you gain life
+Goblin Fire Fiend | need: - | want: - | why: firebreathing body
+Stockman, Mad Fly-entist | need: - | want: graveyard-ability | why: loots on entering
+Truck Toss | need: - | want: vehicles | why: costs two less if you control a Vehicle
+Book Burning | need: - | want: - | why: punisher, nothing of yours
+Orbweaver Kumo | need: - | want: tribe-spirit|arcane | why: forestwalk whenever you cast a Spirit or Arcane spell
+Relentless Rats | need: - | want: card:Relentless_Rats | why: +1/+1 for each other Relentless Rats
+Bhaal's Invoker | need: - | want: - | why: has its own mana sink
+Gonti, Lord of Luxury | need: - | want: - | why: steals a card on its own
+Elvish Bard | need: - | want: - | why: lure body
+Rakshasa Gravecaller | need: - | want: sacrifice, death-trigger | why: exploit sacrifices a creature for two Zombies
+Tempered Veteran | need: - | want: counters | why: adds counters to creatures that already have +1/+1 counters
+Put Away | need: - | want: - | why: counterspell
+Sunder from Within | need: - | want: - | why: removal for opponent's artifact or land
+Assault Suit | need: - | want: - | why: equipment on any creature
+Retribution of the Meek | need: - | want: - | why: sweeper
+Duelist of Deep Faith | need: - | want: - | why: supplies toxic itself
+Call the Cavalry | need: - | want: - | why: makes its own tokens
+Skarrgan Skybreaker | need: - | want: burn | why: bloodthirst needs an opponent damaged this turn
+Conjurer's Mantle | need: - | want: ?creatures sharing a creature type | why: finds cards sharing a creature type with the attacker
+Force Away | need: - | want: big-creatures | why: ferocious loot if you control power 4 or greater
+Ballista Squad | need: - | want: - | why: removal on a body
+Yorvo, Lord of Garenbrig | need: - | want: ?green creatures, big-creatures | why: grows when another green creature enters, more if bigger
+Roshan, Hidden Magister | need: - | want: morph | why: face-down menace and draws when permanents turn face up
+Ravenous Bloodseeker | need: - | want: graveyard-ability | why: discard a card as a cost
+Righteous Aura | need: - | want: - | why: damage prevention
+Swirling Sandstorm | need: graveyard | want: mill | why: threshold, seven cards in your graveyard
+Phlage, Titan of Fire's Fury | need: - | want: discard, mill | why: escape casts it from the graveyard
+Obsidian Charmaw | need: - | want: - | why: checks opponent's lands
+Backup Agent | need: - | want: - | why: counter on any creature
+Doom's Servo-Guards | need: - | want: graveyard-ability | why: mills two of your cards
+Weed Strangle | need: - | want: - | why: removal
+Death Charmer | need: - | want: - | why: plain body
+Rejoin the Fight | need: - | want: mill, discard | why: returns creature cards from your graveyard
+Reave Soul | need: - | want: - | why: removal
+Chlorophant | need: - | want: graveyard | why: threshold doubles its growth
+Territorial Maro | need: multicolor | want: - | why: domain sets its size
+Persistent Specimen | need: - | want: discard, mill | why: returns itself from the graveyard
+Loxodon Punisher | need: equipment | want: - | why: +2/+2 for each Equipment attached
+Shape the Sands | need: - | want: - | why: combat trick
+Zack Fair | need: - | want: equipment | why: moves an attached Equipment when sacrificed
+Death-Rattle Oni | need: - | want: - | why: cost reduction on deaths, incidental
+Phantom Wings | need: - | want: saboteur, etb | why: grants flying; returns enchanted creature to hand
+Pyric Salamander | need: - | want: - | why: self-contained
+Impact Resonance | need: - | want: - | why: removal scaling on damage dealt
+Lightning Reaver | need: - | want: - | why: evasive self-growing clock
+Unifying Theory | need: - | want: - | why: symmetric draw engine
+Adventure Awaits | need: - | want: - | why: card selection
+Necropolis Fiend | need: - | want: graveyard, mill | why: delve and exiles X graveyard cards for -X/-X
+Cackling Imp | need: - | want: - | why: self-contained
+Xander's Pact | need: - | want: - | why: casualty optional
+Secret Door | need: - | want: - | why: ventures by itself
+Mire's Toll | need: - | want: devotion-B | why: counts Swamps you control
+Path of Bravery | need: - | want: creatures | why: anthem and life per attacking creature
+Curse of the Swine | need: - | want: - | why: removal
+Masked Gorgon | need: - | want: graveyard | why: threshold protection
+Spider-Slayer, Hatred Honed | need: - | want: discard, mill | why: exiles itself from the graveyard for tokens
+Turn the Tables | need: - | want: - | why: combat trick
+Aphetto Runecaster | need: morph | want: - | why: draws whenever a permanent is turned face up
+Gnawing Zombie | need: - | want: sacrifice, death-trigger | why: sacrifice a creature as a cost
+Mother of Runes | need: - | want: - | why: protection on its own
+Bloodbond Vampire | need: lifegain | want: - | why: grows only when you gain life
+Bucky Barnes, Eager Ally | need: - | want: equipment, tribe-hero|soldier | why: dies and finds Equipment, Hero or Soldier cards
+Hawkeye's Shot | need: - | want: tapper | why: costs two less if it targets a tapped creature
+Stoic Rebuttal | need: - | want: artifacts | why: metalcraft discount with three artifacts
+Sage of the Maze | need: - | want: tribe-gate | why: land creature size counts Gates; untaps by tapping a Gate
+Tahngarth's Glare | need: - | want: - | why: library manipulation, nothing to count
+On the Trail | need: card-draw | want: - | why: triggers only when you draw your second card each turn
+Serra's Liturgy | need: - | want: - | why: removal for opponent's artifacts and enchantments
+Wrathful Red Dragon | need: - | want: tribe-dragon | why: triggers when a Dragon you control is dealt damage
+Basking Rootwalla | need: - | want: discard | why: madness wants a discard outlet
+Simic Cluestone | need: - | want: - | why: mana rock
+Aether Barrier | need: - | want: - | why: symmetric tax
+Streetwise Negotiator | need: - | want: high-toughness | why: backup grants damage equal to toughness
+Planar Disruption | need: - | want: - | why: removal aura
+Ruins Recluse | need: - | want: - | why: self-contained body
+Rhystic Shield | need: - | want: - | why: defensive trick
+Elf Replica | need: - | want: - | why: removal on a body
+Firebird, Blazing Ranger | need: - | want: creatures | why: pumps other attacking creatures
+Liliana the Faultless | need: - | want: creatures, graveyard-ability | why: life when creatures enter; discard a card as a cost
+Greenbelt Guardian | need: - | want: - | why: self-contained
+Toxic Abomination | need: - | want: - | why: plain body
+Knight of the Skyward Eye | need: - | want: - | why: firebreathing body
+Sootstoke Kindler | need: - | want: - | why: grants haste to its own colors
+Imskir Iron-Eater | need: artifacts | want: - | why: affinity, draws per artifact, sacrifices artifacts
+Wandering Troubadour | need: - | want: landfall | why: ventures on turns a land entered
+Ward Sliver | need: - | want: tribe-sliver | why: grants protection to all Slivers
+Pestilent Wolf | need: - | want: - | why: plain body
+The Wondrous Wasp | need: - | want: - | why: tempo flier
+Ebony Owl Netsuke | need: ?opponent with seven or more cards in hand | want: - | why: only deals damage if the opponent holds seven cards
+Falcon, Winged Wonder | need: - | want: - | why: makes its own token
+Cephalid Scout | need: - | want: - | why: sacrifices lands you already have
+Widespread Thieving | need: ?multicolored spells | want: - | why: triggers whenever you cast a multicolored spell
+Eidolon of Rhetoric | need: - | want: - | why: symmetric lock
+Galvanic Relay | need: - | want: second-spell | why: storm copies per spell cast before it
+Undead Warchief | need: tribe-zombie | want: - | why: Zombie spells cost less, Zombies get +2/+1
+Ignite Memories | need: - | want: second-spell | why: storm copies per spell cast before it
+Spore Crawler | need: - | want: - | why: dies and draws on its own
+Treetop Sentries | need: - | want: graveyard, food | why: forage exiles three graveyard cards or sacrifices a Food
+Tower Winder | need: - | want: card:Command_Tower | why: searches for a card named Command Tower
+Improvised Weaponry | need: - | want: - | why: burn
+The Kenriths' Royal Funeral | need: legendary | want: discard, mill | why: exiles legendary creature cards from your graveyard
+Revival // Revenge | need: - | want: discard, mill, has:creature+mv<=3 | why: returns creature card with mana value 3 or less from graveyard
+Unruly Catapult | need: - | want: spells | why: untaps whenever you cast an instant or sorcery
+There // They're // Their | need: - | want: etb | why: flickers a creature you control
+Teapot Slinger | need: - | want: - | why: expend 4 happens naturally
+Gollum, Riddle Master | need: - | want: - | why: triggers on opponent's spells
+Incendiary Oracle | need: - | want: - | why: self-contained
+Seasons Past | need: graveyard | want: mill | why: returns cards from your graveyard to hand
+Yasova Dragonclaw | need: - | want: sac-outlet | why: temporary steal of an opponent's creature
+Will Kenrith | need: - | want: spells | why: makes instant and sorcery spells cost less
+Selfless Squire | need: - | want: - | why: self-contained
+Cruel Deceiver | need: - | want: - | why: self-contained
+Daru Cavalier | need: - | want: card:Daru_Cavalier | why: searches for a card named Daru Cavalier
+Harvest Season | need: creatures | want: - | why: X is the number of tapped creatures you control
+Sabertooth Cobra | need: - | want: - | why: supplies poison itself
+Aether Herder | need: - | want: - | why: makes and spends its own energy
+Homicidal Seclusion | need: - | want: - | why: wants a single creature, no tag
+Oblivion Strike | need: - | want: - | why: removal
+Smokespew Invoker | need: - | want: - | why: has its own mana sink
+Infernal Grasp | need: - | want: - | why: removal
+Terminal Criticism | need: - | want: - | why: removal
+Stone Kavu | need: - | want: - | why: pump body
+Dazzling Ramparts | need: - | want: - | why: tapper wall
+Kroxa and Kunoros | need: - | want: graveyard, mill | why: exiles five graveyard cards to reanimate a creature card
+Simian Simulacrum | need: - | want: discard, mill | why: unearth returns it from the graveyard
+Taii Wakeen, Perfect Shot | need: burn | want: - | why: draws on noncombat damage; amplifies your noncombat damage
+Behind the Scenes | need: - | want: creatures | why: skulk and pump for all your creatures
+Invasion of Belenon // Belenon War Anthem | need: - | want: creatures | why: back face anthems your creatures
+Canyon Crawler | need: - | want: - | why: self-contained
+Reiterate | need: spells | want: - | why: copies target instant or sorcery spell
+Eumidian Wastewaker | need: - | want: discard, mill | why: encore exiles it from your graveyard
+Phyrexian Infiltrator | need: - | want: - | why: exchanges itself
+Fangorn, Tree Shepherd | need: - | want: tribe-treefolk, mana-sink | why: mana per attacking Treefolk; Treefolk get vigilance
+Merfolk Pupil | need: - | want: graveyard-ability | why: loots on entering and from the graveyard
+Divining Witch | need: - | want: - | why: tutor engine
+The Legend of Roku // Avatar Roku | need: - | want: - | why: self-contained, own mana sink
+Tetsuko Umezawa, Pursuer | need: - | want: spells | why: prowess on noncreature spells
+Harnesser of Storms | need: - | want: spells, tribe-otter | why: triggers on noncreature or Otter spells
+Leori, Sparktouched Hunter | need: planeswalkers | want: - | why: copies planeswalker abilities
+Underworld Fires | need: - | want: - | why: sweeper
+Brightcap Badger // Fungus Frolic | need: - | want: tribe-fungus|saproling | why: Fungi and Saprolings tap for mana; makes its own Saprolings
+Aeronaut Cavalry | need: - | want: tribe-soldier | why: counter on another Soldier you control
+Giant Spectacle | need: - | want: saboteur | why: grants menace
+Ray of Revelation | need: - | want: discard, mill | why: flashback from the graveyard
+Zurgo and Ojutai | need: - | want: tribe-dragon | why: triggers when Dragons you control deal combat damage
+Kytheon, Hero of Akros // Gideon, Battle-Forged | need: - | want: creatures | why: transforms if two other creatures attacked with him
+Prison Term | need: - | want: - | why: removal aura
+Wing It | need: - | want: - | why: combat trick
+Valiant Veteran | need: tribe-soldier | want: - | why: other Soldiers get +1/+1; graveyard ability counts Soldiers
+Michiko Konda, Truth Seeker | need: - | want: - | why: punishes opponent's damage
+Skittering Invasion | need: - | want: - | why: makes its own tokens
+Spara's Adjudicators | need: - | want: - | why: self-contained
+Cyclops Superconductor | need: - | want: spells | why: prowess on noncreature spells
+Dromoka's Command | need: - | want: - | why: modal removal
+Sold Out | need: - | want: - | why: removal
+Gustcloak Cavalier | need: - | want: - | why: self-contained
+White Dragon | need: - | want: - | why: self-contained
+Borderland Behemoth | need: - | want: tribe-giant | why: +4/+4 for each other Giant you control
+Miner's Guidewing | need: - | want: - | why: dies and explores on its own
+Transmogrant Altar | need: - | want: sacrifice, death-trigger | why: sacrifice a creature as a cost
+Beast Hunt | need: - | want: graveyard-ability | why: puts noncreature cards into your graveyard
+Pelakka Wurm | need: - | want: - | why: self-contained
+Sunken Hope | need: - | want: etb | why: you return a creature to hand each upkeep
+Sylvan Scavenging | need: - | want: big-creatures | why: Raccoon only if you control power 4 or greater
+Territory Culler | need: - | want: landfall | why: landfall digs for creatures
+Dragon Trainer | need: - | want: - | why: makes its own Dragon
+Migratory Greathorn | need: - | want: - | why: mutate onto any non-Human
+Gas Guzzler | need: - | want: speed, sacrifice | why: max speed draw sacrifices another creature or Vehicle
+Jilt | need: - | want: - | why: bounce and kicker removal
+Ahn-Crop Crasher | need: - | want: - | why: self-contained
+Fynn, the Fangbearer | need: - | want: ?creatures with deathtouch | why: poison when your deathtouch creatures hit a player
+Spin Engine | need: - | want: - | why: self-contained
+Geralf, the Fleshwright | need: - | want: second-spell, tribe-zombie | why: token on later spells each turn; counters on entering Zombies
+Mossdog | need: - | want: - | why: triggers on opponent's targeting
+Vexing Scuttler | need: - | want: spells, sacrifice | why: returns instant or sorcery card; emerge sacrifices a creature
+Augur of Autumn | need: - | want: creatures | why: coven counts creatures with different powers
+Groundshaker Sliver | need: - | want: tribe-sliver | why: Slivers you control have trample
+Diplomatic Escort | need: - | want: graveyard-ability | why: discard a card as a cost
+Phalanx Leader | need: heroic | want: creatures | why: heroic counters on each creature you control
+Exploding Borders | need: - | want: multicolor | why: domain sets the damage
+Hive Stirrings | need: - | want: tribe-sliver | why: makes Sliver tokens
+Rot Shambler | need: - | want: sac-outlet, sacrifice | why: grows when another creature you control dies
+School of Piranha | need: - | want: - | why: upkeep cost, nothing to count
+Chromium, the Mutable | need: - | want: graveyard-ability | why: discard a card as a cost
+Striding Shotcaller // Run the Play | need: - | want: - | why: prepared by any creature's combat damage
+Lesser Gargadon | need: - | want: - | why: sacrifices lands, nothing to supply
+Winds of Rath | need: - | want: ?Auras on your creatures | why: spares enchanted creatures
+Ms. Marvel, Elastic Ally | need: - | want: buff | why: draws when a creature with power above base deals damage
+Wings of Hubris | need: - | want: saboteur | why: grants flying and unblockability
+Winter's Intervention | need: - | want: - | why: removal
+Prince Imrahil the Fair | need: card-draw | want: - | why: token whenever you draw your second card each turn
+Ravenous Squirrel | need: - | want: sacrifice, death-trigger | why: sacrifice an artifact or creature; grows when you sacrifice
+Spectacular Spider-Man | need: - | want: - | why: self-contained
+Commune with Evil | need: - | want: graveyard-ability | why: puts three cards into your graveyard
+Acid-Spewer Dragon | need: - | want: tribe-dragon | why: counters on each other Dragon when turned face up
+Beatrix, Loyal General | need: equipment | want: - | why: attaches Equipment you control each combat
+Sifter Wurm | need: - | want: - | why: self-contained
+Hydra Omnivore | need: - | want: - | why: multiplayer text only
+Timberwatch Elf | need: - | want: tribe-elf | why: pump counts Elves on the battlefield
+Merfolk Mesmerist | need: - | want: - | why: mills the opponent
+Patriarch's Bidding | need: - | want: discard, mill, ?creatures sharing a creature type | why: returns creature cards of a chosen type from your graveyard
+Tinybones Joins Up | need: legendary | want: - | why: triggers when a legendary creature you control enters
+Combine Chrysalis | need: tokens | want: - | why: creature tokens get flying; sacrifices a token
+Magnetic Theft | need: equipment | want: - | why: attaches target Equipment
+Spinner of Souls | need: - | want: sacrifice, sac-outlet | why: digs when another nontoken creature you control dies
+Wilt in the Heat | need: - | want: graveyard-ability | why: cheaper if cards left your graveyard this turn
+Moogles' Valor | need: - | want: creatures | why: token for each creature you control
+Vedalken Engineer | need: artifacts | want: - | why: mana only for artifact spells and abilities
+Reluctant Role Model | need: - | want: counters | why: moves counters from dying creatures
+Miscast | need: - | want: - | why: counterspell
+Afterthought Sentry | need: - | want: - | why: self-contained
+Bloodsky Berserker | need: second-spell | want: - | why: grows whenever you cast your second spell each turn
+Writhing Necromass | need: - | want: mill, discard | why: costs less per creature card in your graveyard
+Zamriel, Seraph of Steel | need: - | want: equipment | why: equipped creatures get indestructible
+Hamletback Goliath | need: - | want: big-creatures | why: counters equal to the power of entering creatures
+Hull Breach | need: - | want: - | why: removal

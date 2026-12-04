@@ -1,0 +1,86 @@
+# Cycle 004 card fixes. Format in README.md. Critic findings are in data/playtests/cycle-004/.
+Flaring Flame-Kin | needs-=enchantments needs+=auras | C01: "as long as this creature is enchanted" asks for Auras, not any enchantment
+Broodwarden | needs-=tokens needs+=tribe-spawn | C04: pumps Eldrazi Spawn only; a token pool showed it as fully supported
+Baloth Prime | needs-=sacrifice | C04: triggers on sacrificing a land, creature fodder does nothing for it
+Captain Marvel, Apex Avenger | needs+=counters | C04: counts counters among your creatures
+Glyph Keeper | roles-=counterspell | C05: counters only the first spell that targets it; it is not a counterspell for the deck
+Thud | needs-=sacrifice needs+=big-creatures | C05: damage equals the sacrificed creature's power, so it wants a big body, not fodder
+Helm of Kaldra | is-=tokens | C06: makes Kaldra only with the Sword and Shield; it is not a token maker
+Starlit Sanctum | needs+=tribe-cleric | C06: both abilities sacrifice a Cleric
+Vanguard Seraph | needs+=lifegain | C07: surveils whenever you gain life for the first time each turn
+Crossbones, Malicious Mercenary | needs+=tribe-villain | C03: pays off other Villains
+DOT-7 Repair Squad | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 7/7); queued because: critic C04: Scored 7 flat. It is a 4-mana 3/3 flier with a sorcery-speed untap, which is w
+Captain Marvel, Apex Avenger | pu=6 ps=8 needs=counters | panel: 8/9 7/8 7/8 (was 6/6); queued because: critic C04: Scored 6 flat. A 7-mana 4/4 with flying, double strike and indestructible hits
+Crossbones, Malicious Mercenary | pu=4 ps=6 needs=tribe-villain | panel: 4/6 4/6 3/6 (was 6/6); queued because: critic C03: Scored 6 flat, but its main ability only works with Villains: 'Whenever anothe
+Blind Obedience | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: critic C07: Scored 3, below Mire in Misery (4) and level with Vizkopa Vampire. A 2-mana en
+The Witch's Vanity | pu=6 ps=6 | panel: 6/6 6/6 5/5 (was 3/3); queued because: critic C07: Scored 3, below Mire in Misery (4) and level with Clinging Darkness. For 2 man
+Blight Pile | pu=4 ps=6 needs=defender | panel: 3/6 3/6 4/7 (was 4/4); queued because: gap 4->5 waits on proposed tag ['defender']
+Vent Sentinel | pu=3 ps=6 needs=defender | panel: 3/6 3/6 3/6 (was 3/3); queued because: gap 3->4 waits on proposed tag ['defender']
+Anya, Merciless Angel | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Cavalier of Gales | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 9/9); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Pinnacle Starcage | pu=4 ps=6 needs=big-creatures | panel: 4/6 4/6 4/4 (was 4/4); queued because: annotator marked low confidence
+Humble Defector | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Axis of Mortality | pu=1 ps=5 needs=lifegain | panel: 2/4 2/5 3/5 (was 1/1); queued because: annotator marked low confidence
+Balance | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: annotator marked low confidence
+Heaven Sent | pu=5 ps=5 | panel: 5/5 6/6 5/5 (was 3/3); queued because: annotator marked low confidence
+Demonic Pact | pu=2 ps=2 | panel: 2/4 2/4 2/5 (was 3/3); queued because: annotator marked low confidence
+Thrasta, Tempest's Roar | pu=1 ps=4 needs=second-spell | panel: 1/4 2/4 2/4 (was 1/4); queued because: annotator marked low confidence
+Tahngarth, First Mate | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: annotator marked low confidence
+Sekki, Seasons' Guide | pu=5 ps=6 needs=ramp | panel: 5/5 6/6 5/5 (was 3/6); queued because: annotator marked low confidence
+Old Stickfingers | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 3/7); queued because: annotator marked low confidence
+Lashwrithe | pu=4 ps=6 needs=devotion-B | panel: 4/6 3/6 4/7 (was 4/4); queued because: critic finding in cycle-004 (score or need)
+Baloth Prime | pu=2 ps=6 needs=sacrifice | panel: 2/6 2/5 2/6 (was 3/6); queued because: critic finding in cycle-004 (score or need)
+Starlit Sanctum | pu=1 ps=4 needs=tribe-cleric | panel: 1/4 1/4 1/4 (was 4/4); queued because: critic finding in cycle-004 (score or need)
+Vanguard Seraph | pu=5 ps=5 | panel: 5/5 5/5 5/6 (was 6/6); queued because: critic finding in cycle-004 (score or need)
+Dispelling Exhale | pu=4 ps=5 needs=tribe-dragon | panel: 3/4 4/5 4/5 (was 2/2); queued because: critic finding in cycle-004 (score or need)
+Eiganjo Uprising | pu=4 ps=4 | panel: 4/4 3/3 4/4 (was 4/6); queued because: critic finding in cycle-004 (score or need)
+Slaughter Drone | pu=3 ps=5 needs=colorless-mana | panel: 3/5 3/5 3/5 (was 3/3); queued because: a reader says it needs colorless-mana and its two scores are equal
+Acererak the Archlich | pu=2 ps=5 needs=venture | panel: 2/5 2/4 3/5 (was 7/7); queued because: a reader says it needs venture and its two scores are equal
+You Are Already Dead | pu=4 ps=5 needs=burn | panel: 4/4 4/5 4/5 (was 5/5); queued because: a reader says it needs burn and its two scores are equal
+Crystalline Resonance | pu=1 ps=5 needs=cycling | panel: 2/5 1/5 1/4 (was 1/1); queued because: a reader says it needs cycling and its two scores are equal
+Cunning Bandit // Azamuki, Treachery Incarnate | pu=2 ps=5 needs=tribe-spirit | panel: 2/5 2/4 2/5 (was 2/2); queued because: a reader says it needs tribe-spirit and its two scores are equal
+Elder Spawn | pu=1 ps=1 | panel: 1/1 2/2 1/1 (was 3/3); queued because: a reader says it needs devotion-U and its two scores are equal
+Serpent's Soul-Jar | pu=1 ps=5 needs=tribe-elf | panel: 1/5 1/5 1/5 (was 1/1); queued because: a reader says it needs tribe-elf and its two scores are equal
+Ulamog's Despoiler | pu=3 ps=6 needs=opp-exile | panel: 3/6 3/6 3/5 (was 4/4); queued because: a reader says it needs opp-exile and its two scores are equal
+Cryptic Cruiser | pu=3 ps=5 needs=opp-exile | panel: 3/5 3/6 3/5 (was 3/3); queued because: a reader says it needs opp-exile and its two scores are equal
+Airborne Aid | pu=1 ps=5 needs=tribe-bird | panel: 1/5 1/5 1/5 (was 1/1); queued because: a reader says it needs tribe-bird and its two scores are equal
+Gatewatch Beacon | pu=3 ps=4 needs=planeswalkers | panel: 3/4 3/4 3/4 (was 3/3); queued because: a reader says it needs planeswalkers and its two scores are equal
+Geth's Grimoire | pu=1 ps=4 needs=opp-discard | panel: 1/4 2/5 1/4 (was 1/1); queued because: a reader says it needs opp-discard and its two scores are equal
+Elspeth's Talent | pu=1 ps=6 needs=planeswalkers | panel: 1/6 1/6 1/7 (was 1/1); queued because: a reader says it needs planeswalkers and its two scores are equal
+Wasteland Strangler | pu=3 ps=7 needs=opp-exile | panel: 3/7 3/7 3/6 (was 3/3); queued because: a reader says it needs opp-exile and its two scores are equal
+Edgewall Inn | pu=3 ps=5 needs=adventure | panel: 3/4 3/5 3/5 (was 3/3); queued because: a reader says it needs adventure and its two scores are equal
+Meeting of the Five | pu=1 ps=3 needs=multicolor | panel: 1/3 1/3 1/4 (was 1/1); queued because: a reader says it needs multicolor and its two scores are equal
+Slobad, Goblin Tinkerer | pu=1 ps=4 needs=artifacts | panel: 1/4 1/4 1/3 (was 2/2); queued because: a reader says it needs artifacts and its two scores are equal
+Last Light of Durin's Day | pu=2 ps=5 needs=devotion-R,tribe-dragon | panel: 2/5 2/5 2/5 (was 2/2); queued because: a reader says it needs tribe-dragon and its two scores are equal
+Bog Glider | pu=2 ps=4 needs=tribe-mercenary | panel: 2/5 2/4 2/4 (was 2/2); queued because: a reader says it needs has:mercenary+mv<=2 and its two scores are equal
+Lightwalker | pu=3 ps=5 needs=counters | panel: 2/5 3/5 3/5 (was 3/3); queued because: a reader says it needs counters and its two scores are equal
+Clock of Omens | pu=1 ps=3 needs=artifacts | panel: 1/3 1/4 1/3 (was 1/1); queued because: a reader says it needs artifacts and its two scores are equal
+Brass Infiniscope | pu=3 ps=5 needs=x-spells | panel: 3/5 3/5 3/5 (was 3/3); queued because: a reader says it needs x-spells and its two scores are equal
+Cult of the Waxing Moon | pu=3 ps=6 needs=transform | panel: 3/5 4/6 4/6 (was 3/3); queued because: a reader says it needs transform and its two scores are equal
+Teferi's Talent | pu=1 ps=5 needs=planeswalkers | panel: 1/5 1/4 1/5 (was 1/1); queued because: a reader says it needs planeswalkers and its two scores are equal
+Fist of Suns | pu=1 ps=4 needs=multicolor | panel: 1/3 1/2 1/3 (was 4/4); queued because: a reader says it needs multicolor and its two scores are equal
+Scarab of the Unseen | pu=1 ps=3 needs=auras | panel: 1/2 1/3 1/3 (was 1/1); queued because: a reader says it needs auras and its two scores are equal
+Weldfast Wingsmith | pu=3 ps=5 needs=artifacts | panel: 3/4 3/5 3/5 (was 3/3); queued because: a reader says it needs artifacts and its two scores are equal
+Maraleaf Rider | pu=3 ps=5 needs=food | panel: 3/5 3/5 3/5 (was 3/3); queued because: a reader says it needs food and its two scores are equal
+Baku Altar | pu=1 ps=4 needs=tribe-spirit | panel: 1/4 1/4 1/4 (was 1/1); queued because: a reader says it needs tribe-spirit, tribe-arcane and its two scores are equal
+Neglected Heirloom // Ashmouth Blade | pu=2 ps=5 needs=transform | panel: 2/5 3/5 2/5 (was 2/2); queued because: a reader says it needs transform and its two scores are equal
+Portcullis Vine | pu=2 ps=5 needs=defender | panel: 2/4 2/5 3/5 (was 2/2); queued because: a reader says it needs defender and its two scores are equal
+Hair-Strung Koto | pu=1 ps=3 needs=mill | panel: 1/3 1/3 1/2 (was 1/1); queued because: a reader says it needs creatures and its two scores are equal
+Spire Barrage | pu=3 ps=6 needs=devotion-R | panel: 4/6 3/6 3/6 (was 3/3); queued because: a reader says it needs devotion-R and its two scores are equal
+Timbermaw Larva | pu=3 ps=6 needs=devotion-G | panel: 3/6 3/6 3/5 (was 3/3); queued because: a reader says it needs devotion-G and its two scores are equal
+Journey for the Elixir | pu=1 ps=4 needs=card:Jiang_Yanggu | panel: 1/4 1/4 1/3 (was 1/1); queued because: a reader says it needs card:Jiang_Yanggu and its two scores are equal
+Tam, the Possibility | pu=3 ps=5 needs=planeswalkers | panel: 3/5 4/5 3/5 (was 3/3); queued because: a reader says it needs planeswalkers and its two scores are equal
+Kozilek's Unsealing | pu=2 ps=5 needs=big-creatures | panel: 2/5 2/5 2/5 (was 3/3); queued because: a reader says it needs has:creature+mv>=4 and its two scores are equal
+Knowledge and Power | pu=1 ps=5 needs=scry | panel: 2/5 1/4 1/5 (was 1/1); queued because: a reader says it needs scry and its two scores are equal
+Mirror Gallery | pu=1 ps=2 needs=legendary | panel: 1/2 1/2 1/2 (was 1/1); queued because: a reader says it needs legendary and its two scores are equal
+Blood Age General | pu=2 ps=4 needs=tribe-spirit | panel: 2/4 2/4 2/4 (was 3/3); queued because: a reader says it needs tribe-spirit and its two scores are equal
+Prophet of Distortion | pu=2 ps=5 needs=colorless-mana | panel: 2/4 2/5 2/5 (was 2/2); queued because: a reader says it needs colorless-mana and its two scores are equal
+Claws of Valakut | pu=2 ps=5 needs=devotion-R | panel: 2/5 2/5 2/5 (was 3/3); queued because: a reader says it needs devotion-R and its two scores are equal
+Thousand-Year Elixir | pu=2 ps=4 needs=tap-ability | panel: 1/4 2/4 2/5 (was 2/2); queued because: a reader says it needs tap-ability and its two scores are equal
+Amrou Scout | pu=2 ps=3 needs=tribe-rebel | panel: 2/4 2/4 2/5 (was 3/3); queued because: a reader says it needs tribe-rebel and its two scores are equal
+Valakut, the Molten Pinnacle | pu=2 ps=5 needs=devotion-R | panel: 2/5 2/4 2/5 (was 2/2); queued because: a reader says it needs devotion-R and its two scores are equal
+Honden of Life's Web | pu=4 ps=6 needs=tribe-shrine | panel: 3/6 5/6 4/7 (was 2/2); all three named other Shrines as the need (written by hand: two used words for it)
+Hold the Gates | pu=1 ps=4 needs=tribe-gate | panel: 1/4 1/4 1/4 (was 1/1); need written by hand, two panelists wrote Gates in words
+Ogre Jailbreaker | pu=3 ps=5 needs=tribe-gate | panel: 3/5 3/5 2/5 (was 2/2); need written by hand, two panelists wrote Gates in words
+Discreet Retreat | pu=2 ps=5 needs=tribe-assassin|mercenary|pirate|rogue|warlock | panel: 1/5 2/5 2/6 (was 1/1); outlaws, written by hand
+Peer Pressure | pu=2 ps=5 needs=tribe-any | panel: 2/6 2/5 2/5 (was 4/4); wants one creature type in numbers
