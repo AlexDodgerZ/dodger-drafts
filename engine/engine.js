@@ -53,6 +53,8 @@ export const DEFAULT_CONFIG = {
   deckCreatureFloor: 11,    // deck builder: swap in creatures until the deck has this many, when good ones are on the bench (0 = off)
   // Mana curve (Alex, 4 Dec 2026: a strong limited deck averages between 2 and 3 mana; experiment 009).
   mvWeight: [1, 1.2, 1.3, 1.1, 0.92, 0.75, 0.6, 0.5], // multiplier on how often a nonland card is drawn, by mana value (index 0-7, 7 = 7 or more); null = off
+  mvGapSoften: false,       // cards with a gap of two or more feel the curve weights half as much (experiment 011)
+  splashKeep: 0.5,          // how often a splash bundle keeps its seat when the pool has a thread (experiment 012)
   hybridWeight: 0.6,        // an all-hybrid card fits seven color pairs where a one-color card fits four, so it is drawn less often per pair
   deckLean: 0.15,           // deck builder: value added per mana a card costs under 3, taken off per mana over (0 = off)
   deckTopCap: 4,            // deck builder: cards at 5 mana or more beyond this many count for less (0 = off)
@@ -691,7 +693,11 @@ function staticWeight(c, cfg) {
   let w = (cfg.rarityWeight[c.rarity] ?? 1) * (c.land ? cfg.landWeight : (cfg.colorBreadthWeight[Math.min(3, c.colors.length)] ?? 1));
   if (!c.land) w *= cfg.qualityWeight[clamp(Math.round((c.pu + c.ps) / 2), 1, 4)];
   if (c.pu >= cfg.outlierPu) w *= cfg.outlierWeight;
-  if (cfg.mvWeight && !c.land) w *= cfg.mvWeight[clamp(Math.round(c.cmc), 0, 7)] ?? 1;
+  if (cfg.mvWeight && !c.land) {
+    const m = cfg.mvWeight[clamp(Math.round(c.cmc), 0, 7)] ?? 1;
+    // A build-around's cost is part of why you build around it: the curve leans on such cards half as hard (experiment 011).
+    w *= cfg.mvGapSoften && c.ps - c.pu >= 2 ? Math.sqrt(m) : m;
+  }
   if (c.hybrid) w *= cfg.hybridWeight;
   return w;
 }
@@ -715,7 +721,7 @@ function weightedEntry(list, cfg) {
 
 export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
   let cards = allCards;
-  const sig = JSON.stringify([cfg.rarityWeight, cfg.landWeight, cfg.colorBreadthWeight, cfg.qualityWeight, cfg.outlierPu, cfg.outlierWeight, cfg.cullAtOrBelow, cfg.mvWeight, cfg.hybridWeight]);
+  const sig = JSON.stringify([cfg.rarityWeight, cfg.landWeight, cfg.colorBreadthWeight, cfg.qualityWeight, cfg.outlierPu, cfg.outlierWeight, cfg.cullAtOrBelow, cfg.mvWeight, cfg.hybridWeight, cfg.mvGapSoften]);
   let byCfg = INDEXES.get(allCards);
   if (!byCfg) { byCfg = new Map(); INDEXES.set(allCards, byCfg); }
   let ix = byCfg.get(sig);
@@ -1007,6 +1013,9 @@ export function nextOffer(state) {
       // Give up the slot that does least for the deck being built: an off-plan one first, the on-plan bundle last.
       // (Taking the "plan" slot first cost the power drafter 8 points of viable decks: experiment 004, first way.)
       const give = { pivot: 0, flex: 1, splash: 2, open: 3, spike: 4, toolkit: 5, plan: 6 };
+      // Splashes are offered occasionally (Alex, 4 Dec 2026): some of the time the splash bundle keeps its seat and the
+      // thread takes the next one. Without this the thread took it every time (one splash bundle in 480 offers, critic C05).
+      if (cfg.splashKeep && r() < cfg.splashKeep) give.splash = 5.5;
       const order = template.map((k, i) => i).sort((a, b) => give[template[a]] - give[template[b]]);
       const usedCols = [];
       // By weight: the first slot goes to the thread most of the pool is in; a thread that just started gets the second

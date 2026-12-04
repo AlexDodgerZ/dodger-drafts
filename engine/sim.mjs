@@ -36,7 +36,7 @@ const deckCount = new Map();
 let draftTotal = 0;
 for (const bot of Object.keys(BOTS)) {
   const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
-    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, colorOffers: 0, colorKept: 0, colorNone: 0, mainOffers: 0, mainKept: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, lookFor: 0, lookMet: 0, deckMv: 0, curveOk: 0, poolMv: 0, offerMvSum: 0, offerMvN: 0, cheap: 0, top: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
+    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, colorOffers: 0, colorKept: 0, colorNone: 0, mainOffers: 0, mainKept: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, lookFor: 0, lookMet: 0, splashB: 0, flexB: 0, deckMv: 0, curveOk: 0, poolMv: 0, offerMvSum: 0, offerMvN: 0, cheap: 0, top: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
   const memory = []; // seen-card sets from this simulated player's last 3 drafts
   for (let d = 0; d < N; d++) {
     const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
@@ -48,6 +48,7 @@ for (const bot of Object.keys(BOTS)) {
         const offer = nextOffer(st);
         for (const b of offer.bundles) for (const c of b.cards) offerCount.set(c.id, (offerCount.get(c.id) || 0) + 1);
         for (const b of offer.bundles) for (const c of b.cards) if (!c.land) { R.offerMvSum += c.cmc; R.offerMvN++; }
+        for (const b of offer.bundles) { if (b.kind === "splash" && b.splash) R.splashB++; if (b.kind === "flex") R.flexB++; }
         // "Sooner rather than later" (Alex, 4 Dec 2026): what a card just taken points at should be on offer within two picks.
         pending = pending.filter((w) => {
           if (offer.bundles.some((b) => b.cards.some((c) => supplies(c, w.t)))) { R.lookFor++; R.lookMet++; return false; }
@@ -158,6 +159,7 @@ console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map
 console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));
 
 console.log("\nWhat a card points at, on offer within two picks:  " + Object.entries(results).map(([bot, R]) => `${bot} ${pct(R.lookMet, R.lookFor)} of ${(R.lookFor / Math.max(1, N - R.failed)).toFixed(1)} per draft`).join("   "));
+console.log("\nSplash bundles per draft:  " + Object.entries(results).map(([bot, R]) => `${bot} ${(R.splashB / Math.max(1, N - R.failed)).toFixed(2)} (flex ${(R.flexB / Math.max(1, N - R.failed)).toFixed(2)})`).join("   "));
 console.log("\nMana curve:");
 console.log("bot       deck avg mana value   decks averaging 2-3   pool avg   offered avg   cards at 2 or less   cards at 5 or more");
 for (const [bot, R] of Object.entries(results)) { const n = N - R.failed; console.log(bot.padEnd(8), (R.deckMv / n).toFixed(2).padStart(18), pct(R.curveOk, n).padStart(21), (R.poolMv / n).toFixed(2).padStart(10), (R.offerMvSum / Math.max(1, R.offerMvN)).toFixed(2).padStart(13), (R.cheap / n).toFixed(1).padStart(20), (R.top / n).toFixed(1).padStart(20)); }
@@ -167,7 +169,7 @@ for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R
 console.log("bot       offers continuing the pool's main thread   offers with a bundle in the pool's main color   offers with no card in that color");
 for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.mainKept, R.mainOffers).padStart(30), pct(R.colorKept, R.colorOffers).padStart(44), pct(R.colorNone, R.colorOffers).padStart(38));
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
-const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, lookMet: R.lookMet / Math.max(1, R.lookFor), lookPerDraft: R.lookFor / n, deckMv: R.deckMv / n, curveOk: R.curveOk / n, poolMv: R.poolMv / n, offerMv: R.offerMvSum / Math.max(1, R.offerMvN), cheap: R.cheap / n, top: R.top / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), mainKept: R.mainKept / Math.max(1, R.mainOffers), colorKept: R.colorKept / Math.max(1, R.colorOffers), colorNone: R.colorNone / Math.max(1, R.colorOffers), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, splashPerDraft: R.splashB / n, flexPerDraft: R.flexB / n, lookMet: R.lookMet / Math.max(1, R.lookFor), lookPerDraft: R.lookFor / n, deckMv: R.deckMv / n, curveOk: R.curveOk / n, poolMv: R.poolMv / n, offerMv: R.offerMvSum / Math.max(1, R.offerMvN), cheap: R.cheap / n, top: R.top / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), mainKept: R.mainKept / Math.max(1, R.mainOffers), colorKept: R.colorKept / Math.max(1, R.colorOffers), colorNone: R.colorNone / Math.max(1, R.colorOffers), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
 const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
 const limits = [
   ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],
@@ -188,6 +190,8 @@ const limits = [
   // Added in cycle 004 (experiments 009 and 010).
   ["75%+ of what a just-taken card points at is on offer within two picks", Object.values(summary.bots).every((b) => b.lookMet >= 0.75)],
   ["suggested decks average 3.2 mana or less", Object.values(summary.bots).every((b) => b.deckMv <= 3.2)],
+  // Added in cycle 005: this number slid for two cycles with nothing watching it.
+  ["17%+ of the synergy and loyal drafters' deck cards are supported synergy cards", summary.bots.synergy.synergyRealized >= 0.17 && summary.bots.loyal.synergyRealized >= 0.17],
 ];
 summary.broken = limits.filter(([, ok]) => !ok).map(([name]) => name);
 console.log("\nGuardrails: " + (summary.broken.length ? "BROKEN — " + summary.broken.join("; ") : "all " + limits.length + " hold"));
