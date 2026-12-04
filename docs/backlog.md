@@ -2,11 +2,17 @@
 
 Work the improvement cycle draws from. Add items at the bottom; delete them when done (the cycle report records what was done).
 
-## First for the next cycle: Alex's two offer principles (3 Dec 2026)
-Both are stated in `docs/improvement-process.md`, both have measures in the sim, and both are far from target. His flags: issue #1 (seed 178941, pick 2: nothing continued the party after Multiclass Baldric; Perimeter Enforcer came with no Detective) and issue #2 (Nemesis Phoenix: cull).
-- **Keep the thread going** (42% of offers continue a thread just started; target 90%). Idea: while the pool has a live thread, reserve one bundle slot for a package on it, and two slots on the pick right after it starts. Check that an alternation need such as Baldric's `tribe-cleric|rogue|warrior|wizard` is treated as a thread and finds its creatures.
-- **A build-around never comes alone** (a third of fresh build-arounds have nothing for them; target under 5%). Idea: `needyGap` 2 -> 1 and require an in-bundle supporter whenever the pool has none, in every bundle style (the flagged bundle was a "spike"); a card that can't be given a supporter is swapped out.
-- These two do not count against the one-experiment budget, but each runs as its own experiment, one after the other.
+## Done in cycle 002
+Alex's two offer principles are met and are guardrails now (experiments 003 and 004). His flags #1 and #2 are closed.
+
+## Next
+- **Cull batch 002** (88 cards) is with Alex: https://claude.ai/artifact/MzE2hiPMec3cGGTm1QdyQ3. Apply with `cull_batch.py apply 002-team-and-self-named EDITED.csv` when he is done.
+- **Deck builder** (`buildDeck`, three findings across two cycles): no minimum creature count (C05 seed 768020 built a deck it rated not viable, 10 creatures, seven benched); splashes at most two cards even with four fixers (C05 seed 635467); splashes without fixing (C06 seed 990644, two seeds in trial-001). Not offer logic: fix as its own change with the viable-deck measures.
+- **Thread slot costs to watch** (experiment 004): lopsided offers 0.7% -> 1.6%; pivot, flex and splash bundles are the ones that give way while a thread is live. If critics miss splash bundles, move `splash` later in the give-up order.
+- Offer findings from cycle-002 critics: picks 4-6 with one bundle in the pool's colors (C02 seed 225007); no fixing offered after a splash was taken (C05 seed 768020, picks 9-12); graveyard packages with almost nothing that fills the graveyard (C06 seed 930605, C03 seed 966521); `lifegain` support ignores the amount a card needs (Angelic Accord, C01 seed 620106); a pick of three weak artifact bundles (C04 seed 167714, pick 8).
+- Tag candidates after cycle 002: `exert` (three taggers; tiny), `modified`, `fog`, `tap-outlet` (two taggers each), a need for cheap evasive attackers (ninjutsu; C02), `gold` (multicolored-spell payoffs such as General Ferrous Rokiric; C05), `day-night`, `evoke`, `cost-reducer` (one each). Panel wants with no tag: defender, menace, Gates, modal spells, discover, exhaust, power-up, colorless spells, casting from outside the hand.
+- Panel brief questions to settle with Alex: cards that count a basic land type (read as devotion for now); {C} costs; duplicate copies (Charmed Stray); sideboard text (Wormhole Warp).
+- Rule leftovers: Auras that grant {C} to the opponent's permanent still get `colorless-mana` (Imprisoned in the Moon); Persistent Marshstalker counts as supported by a graveyard alone though most of its gap is Rats (averaging needs hides the important one).
 
 ## From Alex's first examples (3 Dec 2026)
 - `wincon` is curated and only Grave Titan has it. Targeted pass: cards with raw score 7+ that can win alone (large evasive or resilient threats, planeswalkers that take over, alternate win conditions). Then use it: a pool with no wincon by pick 7 should see them more.

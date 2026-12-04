@@ -1,0 +1,309 @@
+== Aloe Alchemist
+is: plot, buff
+needs: -
+new: plot = has Plot or cares about cards becoming plotted / cast from exile; sources: text "Plot" / "plotted"; use: like with like, and plot payoffs (cast-without-paying, plotted-matters) need it
+why: A two-drop that can be banked as a free pump-plus-trample on a later turn. Good alone; better beside other plot cards and payoffs.
+
+== Perimeter Enforcer
+is: lifegain
+needs: tribe-detective, morph
+why: It only grows when Detectives enter or flip face up, so it wants a Detective count and disguise Detectives (the face-up clause).
+
+== Wakandan Royal Guard
+is: counters, buff, etb
+needs: tribe-hero
+why: Puts counters on any creature, double on another Hero, so it is a Hero payoff but fine without them.
+
+== Barreling Attack
+is: combat-trick, buff, evasion
+needs: -
+why: Instant trample plus growth per blocker. A trick that is best on an already big creature, but needs nothing to be playable.
+
+== Champion of Arashin
+is: lifegain
+needs: -
+why: Vanilla lifelink body; only lifegain payoffs care about it.
+
+== Capricious Efreet
+is: removal
+needs: tokens
+why: Each upkeep it destroys one of up to three targets at random, one of which must be yours. Cheap tokens make that self-target a throwaway, tilting the odds to pure removal.
+
+== Centaur Omenreader
+is: ramp, snow
+needs: creatures, tap-outlet
+new: tap-outlet = lets you tap your own creatures for value outside attacking (crew, convoke, "tap an untapped creature you control" costs); sources: text "Crew", "Convoke", "Tap an untapped creature you control"; use: cards that want to be tapped (Omenreader, exert/tapped-matters) need it, like with like
+why: Cost reduction for creature spells only while tapped, so it wants a creature-heavy deck and some way to tap it without attacking. Snow type line is not computed yet.
+
+== Commando Raid
+is: removal
+needs: evasion, saboteur
+why: Turns a connecting attacker into a creature-kill equal to its power. It needs creatures that get through, and is in the same family as saboteur triggers (it grants one).
+
+== Lucius the Eternal
+is: dies-trigger
+needs: interaction, sac-outlet
+new: dies-trigger = permanent with a "when this dies" / "leaves the battlefield" payoff on itself; sources: text "When <this> dies" / "leaves the battlefield"; use: sac-outlet and sacrifice decks need it; like with like in aristocrats
+why: When it dies it hides under an opposing creature and returns when that creature leaves, so removal and bounce get it back. A sac outlet lets you choose when.
+
+== Dovin, Grand Arbiter
+is: tokens, artifacts, lifegain, card-advantage
+needs: creatures
+why: Thopter maker with a +1 that only ticks up when your creatures connect, so it wants a board of attackers (evasive ones best).
+
+== Grim Return
+is: reanimation, recursion
+needs: interaction
+why: Steals any creature that hit a graveyard this turn, including the opponent's, so it pairs with removal and combat or with your own sacrifice.
+
+== Stampeding Wildebeests
+is: self-bounce
+needs: etb
+new: self-bounce = returns your own permanents to hand (as cost, drawback or effect) so they can be recast; sources: text "return a creature you control to its owner's hand" / "return target permanent you control"; use: etb cards already list bounce-your-own as a need; engine should match them
+why: A 5/4 trampler for four whose drawback becomes value when the green creature returned has a good enters trigger. The green restriction is a color need written here in words.
+
+== Survey Mechan
+is: burn, card-advantage, lifegain
+needs: multicolor
+why: The 10-mana sac ability drops by each differently named land, a domain-like count that rewards many basic types and nonbasics. A hexproof flying blocker until then.
+
+== Cavalier of Gales
+is: etb, card-advantage, scry, dies-trigger
+needs: -
+why: Brainstorm on a 5/5 flier and a scry when it dies. Self-contained.
+
+== Assert Authority
+is: counterspell
+needs: artifacts
+why: Affinity makes a 7-mana hard counter cheap only with several artifacts on board.
+
+== Baneblade Scoundrel // Baneclaw Marauder
+is: transform, day-night
+needs: -
+new: day-night = daybound/nightbound and older werewolves that flip on spell counts; sources: text "Daybound", "Nightbound", "if no spells were cast last turn, transform"; use: like with like, and spell-tempo decks know they will flip them
+why: Punishes blockers with -1/-1 until end of turn (not counters). Wants other day/night cards to share the flip.
+
+== Multiclass Baldric
+is: buff, evasion-granting
+needs: tribe-cleric|rogue|warrior|wizard
+why: Grants keywords per party member and full protection with a full party; useless without party creatures.
+
+== Flawless Forgery
+is: spells, card-advantage
+needs: has:creature+pow>=3, mill
+why: Casts a copy of an instant or sorcery from the opponent's graveyard; casualty wants a power-3+ creature to sacrifice. Milling the opponent stocks the target pool (mill here means opponent-mill, in words).
+
+== Voracious Typhon
+is: graveyard-ability, counters
+needs: graveyard
+why: Escape needs four other cards in the graveyard, so self-mill and discard power it.
+
+== Hawkeye, Trick Shot
+is: burn, removal, etb
+needs: tribe-hero
+why: Pings once on entry by itself; each further Hero entering repeats it for more damage.
+
+== Kin-Tree Warden
+is: morph
+needs: -
+why: One-drop with regeneration and cheap morph; plain filler for face-down decks.
+
+== Scarscale Ritual
+is: card-advantage, minus-counters
+needs: tokens
+why: Divination for two that costs a -1/-1 counter on your creature; tokens or big creatures pay it cleanly, and -1/-1 counter payoffs like it.
+
+== Moltensteel Dragon
+is: -
+needs: -
+why: 4/4 flying firebreather castable in any deck via Phyrexian mana. A threat, but the {R/P} pump is below mana-sink size.
+
+== Charix, the Raging Isle
+is: high-toughness
+needs: has:land+island
+why: A 0/17 wall that turns into an attacker sized by Islands you control. Wants a heavy-Island deck.
+
+== Grisly Salvage
+is: graveyard, mill, card-advantage
+needs: -
+why: Instant-speed self-mill five plus a creature or land pick; a classic enabler for reanimation and graveyard abilities.
+
+== Aven Liberator
+is: morph, combat-trick
+needs: -
+why: Flier with a protection trick when it flips. Ordinary morph filler.
+
+== Bellowing Tanglewurm
+is: evasion-granting
+needs: creatures
+why: Gives other green creatures intimidate; wants many green creatures (a color need, in words).
+
+== Bury in Books
+is: removal
+needs: -
+why: Tuck removal, cheaper against attackers.
+
+== Nulldrifter
+is: card-advantage, evoke, attack-trigger
+needs: -
+new: evoke = creature with Evoke (enters and is sacrificed for its trigger); sources: text "Evoke"; use: sacrifice/dies payoffs and flicker or sac-trigger tricks want them; like with like
+why: Draw two on cast for three mana, or a 7-mana annihilating flier late. Flexible card advantage.
+
+== Thundering Mightmare
+is: counters
+needs: creatures
+why: Soulbond pairs it with another creature so both grow on each opposing spell; needs a partner creature.
+
+== Darksteel Reactor
+is: wincon
+needs: proliferate
+new: proliferate = adds counters of any kind to permanents (proliferate, "double the counters", extra charge counters); sources: text "proliferate", "double the number of ... counters"; use: counter-accumulation wincons and planeswalkers need it
+why: Indestructible 20-turn alternate win; only realistic with proliferate or counter doubling.
+
+== Phantom Tiger
+is: -
+needs: counters
+why: Shrinks instead of taking damage, so extra +1/+1 counters directly extend its life.
+
+== Runes of the Deus
+is: buff, evasion-granting, heroic
+needs: -
+why: Aura giving +1/+1 and double strike (red) or trample (green); best on a red-green creature.
+
+== Fen Stalker
+is: evasion
+needs: -
+why: Fear only when tapped out; a plain aggressive body.
+
+== Truck Toss
+is: burn, removal
+needs: vehicles
+why: Four damage for two with a Vehicle out, four otherwise.
+
+== Solitary Hunter // One of the Pack
+is: transform, day-night
+needs: -
+why: Old-style werewolf flipping on spell counts; same family as daybound.
+
+== Spire Patrol
+is: tapper, etb
+needs: -
+why: Flier that freezes a blocker for two turns. Ordinary tempo.
+
+== Epiphany Storm
+is: discard, heroic
+needs: -
+why: Aura granting a tap rummage; filters into graveyard decks. Gives a creature a tap ability (relevant for untappers).
+
+== Venom, Deadly Devourer
+is: graveyard-hate, opp-exile, counters
+needs: tribe-symbiote
+new: graveyard-hate = exiles cards from graveyards; sources: text "exile target card from a graveyard" / "exile ... graveyard"; use: child of interaction, answers graveyard decks; feeds opp-exile needs
+new: opp-exile = puts opponents' cards into exile (exile removal, graveyard hate, ingest); sources: text "exile" on opposing targets, "Ingest"; use: Eldrazi processors and other exile-matters cards need it
+why: Repeatable graveyard exile that grows Symbiotes, which is itself. A {3} sink and graveyard answer.
+
+== Bringer of the White Dawn
+is: recursion
+needs: has:artifact, graveyard, multicolor
+why: Returns an artifact from your graveyard every upkeep; wants artifact cards to discard or mill. The WUBRG alternative cost asks for five colors.
+
+== Lion Umbra
+is: buff, heroic
+needs: counters, equipment
+why: Enchant modified creature: only castable on a creature with counters, Equipment or another Aura of yours.
+
+== Homura, Human Ascendant // Homura's Essence
+is: dies-trigger, buff, evasion-granting, wincon
+needs: sac-outlet, creatures
+why: Becomes a +2/+2 flying anthem when it dies, so it wants a way to die on your terms and a board to pump.
+
+== Charmed Stray
+is: lifegain
+needs: card:Charmed_Stray
+why: Only grows with other copies of itself.
+
+== Tivash, Gloom Summoner
+is: tokens, lifegain
+needs: lifegain
+why: Converts each turn's lifegain into a flying Demon; more lifegain sources, bigger Demons.
+
+== Repository Skaab
+is: recursion, etb
+needs: sacrifice, spells
+why: Exploit regrowth of an instant or sorcery; wants fodder (tokens, dies-trigger creatures) and spells in the graveyard.
+
+== Seize the Soul
+is: removal, tokens
+needs: -
+why: Removal that haunts for a second kill.
+
+== Orim's Chant
+is: interaction, kicker
+needs: -
+why: Silence, kicked a one-turn fog of attacks. Protects combo turns or buys time.
+
+== Curse of Unbinding
+is: steal, mill, wincon
+needs: -
+why: Steals a creature off the opponent's library every turn and mills the rest.
+
+== Crystal Golem
+is: -
+needs: -
+why: Phases out on your end step: an attacker that can't block. Plain.
+
+== Faerie Vandal
+is: counters
+needs: card-draw
+why: Grows only when you draw a second card in a turn.
+
+== Vizier of the True
+is: exert, tapper
+needs: exert
+new: exert = creatures with exert or that reward exerting; sources: text "exert"; use: like with like; exert payoffs need it
+why: Taps a blocker whenever any of your creatures exerts, so it wants more exert creatures.
+
+== Ulamog's Nullifier
+is: counterspell, etb
+needs: opp-exile
+why: Flash counterspell on a body, but only if two opponent-owned cards are in exile.
+
+== River Kaijin
+is: high-toughness
+needs: -
+why: Vanilla 1/4 blocker.
+
+== Captivating Gyre
+is: bounce
+needs: -
+why: Triple bounce; tempo finisher.
+
+== Ace's Baseball Bat
+is: buff
+needs: legendary
+why: Equip {1} on legendary creatures, {3} otherwise.
+
+== War Balloon
+is: -
+needs: -
+why: Flying vehicle that can self-animate with fire counters; needs no crew support.
+
+== Walker of the Grove
+is: tokens, evoke
+needs: -
+why: Evoke for a 4/4 token or a 7/7 that leaves one behind.
+
+== Petals of Insight
+is: card-advantage
+needs: -
+why: Draw three, or loop it to dig; Arcane splice payoffs read from Scryfall.
+
+== Thornscape Apprentice
+is: tapper, tap-ability
+needs: -
+why: One-drop tapper with a first-strike mode.
+
+== Keeper of the Nine Gales
+is: bounce, tap-ability
+needs: tribe-bird
+why: Repeatable bounce that costs tapping two other Birds.

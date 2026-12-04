@@ -138,7 +138,7 @@ for (const c of cards) { const k = c.pu; byPu[k] ??= { n: 0, deck: 0 }; byPu[k].
 console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map(([k, v]) => `${k}:${(v.deck / v.n / draftTotal * 100).toFixed(1)}%`).join("  "));
 console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));
 
-console.log("\nAlex's offer principles (targets, not yet guardrails):");
+console.log("\nAlex's offer principles (guardrails since cycle 002):");
 console.log("bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)");
 for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.threadKept, R.threadOffers).padStart(22), pct(R.freshKept, R.freshOffers).padStart(38), pct(R.needyAlone, R.needyFresh).padStart(44), (R.needyAlone / Math.max(1, N - R.failed)).toFixed(1).padStart(18));
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
@@ -153,6 +153,10 @@ const limits = [
   ["lopsided offers under 3%", summary.bots.synergy.lopsided < 0.03],
   ["late pivots under 5%", summary.bots.synergy.latePivot < 0.05],
   ["most-offered card in under 10% of drafts", summary.mostOffered < 0.1],
+  // Alex's offer principles, guardrails since cycle 002 (experiments 003 and 004).
+  ["under 5% of new build-arounds offered with nothing for them", Object.values(summary.bots).every((b) => b.needyAlone < 0.05)],
+  ["95%+ of offers continue a thread the pool has", Object.values(summary.bots).every((b) => b.threadKept >= 0.95)],
+  ["90%+ of offers continue the thread just started", Object.values(summary.bots).every((b) => b.freshKept >= 0.9)],
 ];
 summary.broken = limits.filter(([, ok]) => !ok).map(([name]) => name);
 console.log("\nGuardrails: " + (summary.broken.length ? "BROKEN — " + summary.broken.join("; ") : "all " + limits.length + " hold"));

@@ -1,0 +1,73 @@
+# Cycle 002 (3 Dec 2026). Card fixes from playtest critics C01-C07 (run cycle-002); panel re-scores are appended below.
+Kumano Faces Kakkazan // Etching of Kumano | roles-=removal roles-=sweeper | C03 seed 966521: chapter I "deals 1 damage to each opponent and each planeswalker they control"; it never damages a creature
+Great Desert Prospector | needs-=artifacts needs+=creatures | C03 seed 574577: it makes the artifacts ("create a tapped Powerstone token for each other creature you control"); it needs a wide board
+Shadow Alley Denizen | needs-=tribe-vampire needs+=devotion-B | C03 seed 574577: "Whenever another black creature you control enters"; Vampires don't matter (Court Street Denizen uses devotion-W)
+Colleen Wing, Street Samurai | needs-=spells needs+=heroic | C03 seed 574577: triggers on "a spell that targets a creature you control", not on instants and sorceries in general
+Raphael, Tough Turtle | needs-=etb needs+=tokens | C04 seed 182992: Alliance ("whenever another creature you control enters") wants many creatures entering, not flicker
+Chatter of the Squirrel | needs-=sacrifice ps=3 | C06 seed 466328: it is the fodder (a 1/1 token with flashback), not a card that needs fodder
+Hunting Triad | needs-=counters ps=5 | C07 seed 885564: makes three Elf tokens or puts its own counters; nothing in it wants counters
+Pompous Gadabout | roles-=evasion | C07 seed 178941: "can't be blocked by creatures that don't have a name" only dodges face-down creatures
+Imprisoned in the Moon | roles-=ramp | C07 seed 178941: the colorless mana goes to the opponent's permanent
+Sengir Autocrat | needs-=sacrifice needs+=sac-outlet | C03 seed 574577: it makes three Serfs; what improves it is a way to sacrifice them
+Abyssal Nocturnus | is-=graveyard ps=5 | C05 seed 768020: "Whenever an opponent discards a card, this creature gets +2/+2 and gains fear": a payoff (the rule now gives it needs opp-discard), and it fills no graveyard of yours
+Dominion Assault Force | pu=4 ps=4 | C05 seed 635467 + C06 seed 930605: a 4-mana 4/4 vigilance with a minor enters effect was scored 6, level with premium removal
+Knight of Malice | pu=5 ps=5 | panel: 5/6 5/6 5/5 (was 6/6); queued because: critic C02: Scored 6, the same as Man-o'-War and Bleeding Edge. It is a 2-mana 2/2 first s
+Changeling Outcast | pu=2 ps=4 needs=tribe-any | panel: 2/4 2/4 2/3 (was 2/2); critic C02: a one-mana unblockable member of every tribe. The panel's 'equipment' was a near-miss; the lead wrote the need the critic and the text support
+Krark-Clan Ironworks | pu=1 ps=3 needs=artifacts | panel: 1/3 1/4 1/3 (was 2/5); queued because: critic C04: 'Sacrifice an artifact: Add {C}{C}' is a 4-mana artifact that only converts ar
+Rust Elemental | pu=3 ps=6 needs=artifacts | panel: 2/5 1/4 2/5 (was 3/6); queued because: critic C04: 'At the beginning of your upkeep, sacrifice another artifact. If you can't, ta
+Master of the Feast | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 8/8); queued because: critic C04: Scored 8, above Gurmag Rakshasa (7 anchor). It is a 3-mana 5/5 flier but 'At t
+Momo, Friendly Flier | pu=3 ps=5 needs=fliers | panel: 3/5 3/5 3/5 (was 3/3); queued because: critic C06: Scored 3/3 with no needs, but both abilities depend on other fliers: 'The firs
+Oketra's Monument | pu=4 ps=6 needs=creatures | panel: 5/6 4/6 5/6 (was 4/5); queued because: critic C01: Scored 4->5 on the generic need 'creatures', but its value depends on white cr
+Valgavoth's Onslaught | pu=7 ps=7 | panel: 7/8 7/7 7/7 (was 6/6); queued because: critic C01: Scored 6 flat, the same as common removal. At X=2 it is five mana for two 4/4s
+Call of the Conclave | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 6/6); queued because: critic C01: Scored 6, equal to Osseous Exhale and Nahiri's Binding, but it is a vanilla 3/
+Arvinox, the Mind Flail | pu=3 ps=5 needs=steal | panel: 3/5 4/5 3/5 (was 6/6), all three wanting 'steal effects (permanents you don't own)'; `steal` is now a need as well as a tag
+Spectral Arcanist | pu=4 ps=7 needs=tribe-spirit | panel: 4/6 4/6 4/5 (was 3/7); queued because: critic C01: Supported score 7 equals Draconic Roar, but even fully supported it is a 4-man
+Hypnotic Siren | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 4/4); queued because: critic C05: Scored 4/4, but it is a 1-mana 1/1 flier early and late a 7-mana Control Magic
+Worthy Cost | pu=4 ps=6 needs=tokens | panel: 4/6 4/6 4/6 (was 3/4); queued because: critic C03: Worthy Cost ('As an additional cost ... sacrifice a creature. Exile target cre
+Sengir Autocrat | pu=3 ps=5 needs=sac-outlet | panel: 3/5 3/5 3/5 (was 4/5); queued because: critic C03: Its 4→5 gap rests on needs sacrifice (fodder), but Autocrat is the fodder: 'cr
+Flesh Allergy | pu=4 ps=6 needs=tokens | panel: 4/6 4/6 4/6 (was 3/4); queued because: critic C07: Scored 3->4 on sacrifice, yet with fodder it is unconditional 'Destroy target 
+Doomgape | pu=3 ps=6 needs=tokens | panel: 3/6 3/6 4/6 (was 3/5); queued because: critic C07: Supported score 5 is too low: with tokens or recursive fodder it is a 7-mana 1
+Raffine's Silencer | pu=4 ps=6 needs=sac-outlet | panel: 4/5 5/6 5/6 (was 4/4); queued because: critic C07: 'When this creature dies, target creature an opponent controls gets -X/-X' mak
+Voracious Typhon | pu=5 ps=6 needs=graveyard | panel: 5/6 5/6 5/6 (was 6/6); queued because: discovery taggers disagree with the pipeline about the need 'discard'
+Bellowing Tanglewurm | pu=5 ps=7 needs=devotion-G | panel: 5/7 5/7 5/7 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'devotion-G'
+Wakandan Royal Guard | pu=4 ps=5 needs=tribe-hero | panel: 4/5 4/5 4/5 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'tribe-hero'
+Capricious Efreet | pu=6 ps=6 | panel: 5/5 6/6 6/6 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Scarscale Ritual | pu=5 ps=5 needs=minus-counters | panel: 5/5 4/5 5/6 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Homura, Human Ascendant // Homura's Essence | pu=6 ps=7 needs=sac-outlet | panel: 6/7 6/7 6/7 (was 6/6); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Commando Raid | pu=2 ps=4 needs=fliers | panel: 2/4 2/4 2/3 (was 2/2); queued because: discovery taggers disagree with the pipeline about the need 'evasion'
+Stampeding Wildebeests | pu=4 ps=6 needs=etb | panel: 4/6 3/5 3/6 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'etb'
+Phantom Tiger | pu=3 ps=4 needs=counters | panel: 3/4 3/4 4/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'counters'
+Bringer of the White Dawn | pu=2 ps=5 needs=artifacts,multicolor | panel: 2/5 2/5 2/5 (was 2/2); queued because: discovery taggers disagree with the pipeline about the need 'has:artifact'
+Charmed Stray | pu=2 ps=3 needs=card:Charmed_Stray | panel: 2/3 2/3 2/3 (was 2/2); queued because: discovery taggers disagree with the pipeline about the need 'card:Charmed_Stray'
+Ace's Baseball Bat | pu=4 ps=5 needs=legendary | panel: 4/5 4/5 4/5 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'legendary'
+Murk Strider | pu=3 ps=5 needs=opp-exile | panel: 3/5 3/5 3/5 (was 3/3); queued because: gap 3->4 waits on proposed tag ['ingest']
+Warden of the Beyond | pu=3 ps=6 needs=opp-exile | panel: 3/6 3/6 3/6 (was 3/3); queued because: gap 3->5 waits on proposed tag ['exile']
+Tyranid Harridan | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Cosmic Spider-Man | pu=9 ps=9 | panel: 9/9 9/9 9/9 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Flywheel Racer | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Spider-Punk | pu=4 ps=5 needs=tribe-spider | panel: 4/5 4/5 4/5 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Captain Jean-Luc Picard | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Sultai Ascendancy | pu=3 ps=5 needs=graveyard | panel: 3/5 3/5 3/5 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Battle at the Helvault | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 7/7); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Tam, Mindful First-Year | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Lashwrithe | pu=4 ps=6 | panel: 4/6 4/6 4/6 (was 5/5), all three wanting many Swamps; read as devotion-B by rule
+The Fourteenth Doctor | pu=3 ps=5 needs=tribe-doctor | panel: 3/4 4/5 4/6 (was 3/3); queued because: annotator marked low confidence
+Maralen of the Mornsong | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: annotator marked low confidence
+Dark Tutelage | pu=5 ps=5 | panel: 4/4 5/5 5/5 (was 3/3); queued because: annotator marked low confidence
+Glaring Fleshraker | pu=1 ps=6 needs=colorless-mana | panel: 2/6 2/6 1/6 (was 1/1); queued because: annotator marked low confidence
+Queen Kayla bin-Kroog | pu=4 ps=5 | panel: 4/6 4/5 3/5 (was 2/4)
+Sunbird's Invocation | pu=5 ps=5 | panel: 5/5 5/5 6/6 (was 3/3); queued because: annotator marked low confidence
+Gauntlet of Power | pu=4 ps=4 | panel: 4/4 5/6 4/5 (was 2/2); queued because: annotator marked low confidence
+Graveborn Muse | pu=6 ps=7 needs=tribe-zombie | panel: 6/7 6/7 6/7 (was 7/7); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Amped Raptor | pu=4 ps=6 needs=energy | panel: 4/6 5/6 4/6 (was 6/6); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Cloak and Dagger | pu=2 ps=5 needs=tribe-rogue | panel: 2/4 3/5 3/5 (was 2/2); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Spitting Earth | pu=5 ps=6 needs-=tribe-mountain | panel: 4/5 5/7 5/6 (was 3/6); the Mountain count is now read as devotion-R by rule
+Chromatic Lantern | pu=4 ps=6 needs=multicolor | panel: 4/5 4/6 4/6 (was 3/3); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Prismatic Omen | pu=1 ps=3 needs=multicolor | panel: 1/3 1/4 1/4 (was 3/3); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Chromatic Orrery | pu=2 ps=5 needs=multicolor | panel: 3/3 3/5 4/5 (was 2/2); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Joiner Adept | pu=3 ps=4 needs=multicolor | panel: 3/4 3/5 3/5 (was 4/4); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Dryad of the Ilysian Grove | pu=4 ps=5 needs=landfall | panel: 4/4 4/6 4/6 (was 5/5); queued because: cycle 002: critic finding, Alex's flags or examples, or the backlog
+Howl of the Night Pack | pu=3 ps=5 | panel: 3/5 4/5 3/5 (was 4/4), all three wanting many Forests; read as devotion-G by rule (critic C04 seed 182992)
+Charix, the Raging Isle | pu=4 ps=6 | panel: 3/5 5/6 4/6 (was 3/3), all three wanting many Islands; read as devotion-U by rule
+Seismic Strike | pu=5 ps=6 | panel: 5/7 5/6 5/6 (was 5/5), all three wanting many Mountains; read as devotion-R by rule
+Multiclass Baldric | pu=2 ps=5 | panel: 2/6 2/5 1/5 (was 2/4), all three wanting party creatures; its need already lists the four party types (Alex's flag, issue #1)

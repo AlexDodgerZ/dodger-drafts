@@ -8,12 +8,13 @@ const cards = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
 // Short ids: the first 10 characters of the Scryfall oracle id, lengthened if two collide.
 let len = 10;
 while (new Set(cards.map((c) => c.id.slice(0, len))).size < cards.length) len += 2;
-const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny"];
+const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes"];
 const slim = cards.map((c) => {
   const o = { id: c.id.slice(0, len) };
   for (const k of keep) if (c[k] !== undefined && c[k] !== null && !(Array.isArray(c[k]) && c[k].length === 0) && c[k] !== false) o[k] = c[k];
   for (const k of ["subtypes", "roles", "enables", "requires", "colors"]) o[k] ??= [];
   o.land ??= false; o.creature ??= false;
+  if (o.gapNeeds && o.gapNeeds.length === o.requires.length) delete o.gapNeeds; // same as requires: the engine falls back to it
   if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
   return o;
 });

@@ -67,7 +67,7 @@ Candidates are decided in step 4 together with the other vocabulary proposals.
 
 Follow `skills/draft-playtest-critic/SKILL.md` as lead: 12 drafts by default, plus the seeds Alex flagged. Then `python3 tools/triage.py cycle-NNN`.
 
-Until the critics have finished, leave `engine/` and `data/cards.json` alone: a change mid-run makes their reveals replay different offers. Use the wait for work that touches neither (reading discovery results, drafting rules in a scratch file).
+Until the critics have finished, leave `engine/` and `data/cards.json` alone: a change mid-run makes their reveals replay different offers. Use the wait for work that touches neither: read discovery results, or develop this cycle's experiments in a scratch copy (`cp -r engine tools /tmp/exp/` plus `data/cards.json`) and run `tools/ab.mjs` there. Bring the change into the repo once the critics are done, and repeat the A/B on the final data before deciding.
 
 ### 4. Decide what to act on
 
@@ -111,6 +111,8 @@ SIM_JSON=/tmp/after.json node engine/sim.mjs data/cards.json 60   # all guardrai
 node engine/bench.mjs                         # offers well under 100 ms
 node tools/build_site.mjs                     # then serve site/ and take a full draft in a browser: offers render, flags save, deck builds
 ```
+
+The site ships a slimmed card list: `tools/build_site.mjs` keeps only the fields named in its `keep` list. When the engine starts reading a new field on a card, add it there, or the site will quietly behave differently from the simulator.
 
 Compare before and after. A measure that got worse without an explanation is a reason to look again before shipping.
 

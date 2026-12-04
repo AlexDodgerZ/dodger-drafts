@@ -51,7 +51,12 @@
   "graveyard-ability": "Does something from your own graveyard: cast from there (flashback, escape, disturb), returns by itself (unearth, embalm), or has an ability that works there (Beetle, Legacy Criminal).",
   "evasion-granting": "Gives another creature a way past blockers: flying, menace, can't be blocked and the like.",
   "saboteur": "A creature with a \"whenever this deals combat damage to a player\" payoff (Scroll Thief).",
-  "buff": "Makes your creatures bigger, for a turn or for good: pump, +1/+1 counters on another creature, anthems."
+  "buff": "Makes your creatures bigger, for a turn or for good: pump, +1/+1 counters on another creature, anthems.",
+  "death-trigger": "A creature that leaves value behind when it dies or leaves the battlefield. The best thing to sacrifice.",
+  "opp-exile": "Puts the opponent's cards into exile: exile removal, graveyard exile, ingest.",
+  "proliferate": "Proliferates: adds one more of each counter already there.",
+  "plot": "Has Plot or cares about plotted cards. Plot cards want each other.",
+  "food": "Creates Food tokens."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -126,7 +131,11 @@
   "speed": "Other speed cards (and a deck that makes the opponent lose life every turn).",
   "opp-discard": "Effects that make the opponent discard (payoffs trigger on it or want an empty hand).",
   "saboteur": "Creatures that pay off for hitting the player (evasion-granters want them).",
-  "evasion-granting": "Ways to give a creature evasion (saboteurs without evasion of their own want them)."
+  "evasion-granting": "Ways to give a creature evasion (saboteurs without evasion of their own want them).",
+  "death-trigger": "Creatures that leave value behind when they die (sacrifice outlets want them).",
+  "opp-exile": "Cards that exile the opponent's cards (processors spend them).",
+  "food": "Food makers (cards that sacrifice or count Foods).",
+  "steal": "Effects that take the opponent's permanents (cards that count permanents you don't own)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -186,7 +195,10 @@
   "graveyard-cast": "graveyard-ability",
   "looting": "discard",
   "heavy-multicolor": "multicolor",
-  "evasion-granter": "evasion-granting"
+  "evasion-granter": "evasion-granting",
+  "dies-trigger": "death-trigger",
+  "graveyard-hate": "opp-exile",
+  "self-bounce": "etb"
  },
  "computedIs": [
   "spells",
@@ -235,7 +247,12 @@
   "graveyard-ability",
   "evasion-granting",
   "saboteur",
-  "buff"
+  "buff",
+  "death-trigger",
+  "opp-exile",
+  "proliferate",
+  "plot",
+  "food"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -257,6 +274,11 @@
   "graveyard-ability": "Alex, Beetle, Legacy Criminal example (3 Dec 2026); replaces cycle 001's graveyard-cast, now an alias",
   "evasion-granting": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)",
   "saboteur": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)",
-  "buff": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)"
+  "buff": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)",
+  "death-trigger": "cycle 002: three taggers in trial-001, two in cycle-002 (death-trigger, dies-trigger)",
+  "opp-exile": "cycle 002: all three taggers; the cycle-001 panel asked for it (processors)",
+  "proliferate": "cycle 002: all three discovery taggers",
+  "plot": "cycle 002: all three discovery taggers",
+  "food": "cycle 002: critic C01 (four cards tagged as needing artifacts); the cycle-001 panel asked for it"
  }
 }

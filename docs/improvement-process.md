@@ -58,13 +58,13 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 
 ## Measures (tracked in every cycle report)
 
-**Alex's offer principles** are printed by `engine/sim.mjs` under the guardrails. They are targets until met, then they become guardrails:
+**Alex's offer principles** are guardrails since cycle 002 (experiments 003 and 004), printed by `engine/sim.mjs`:
 
-| Measure | 3 Dec 2026 | Target |
-| --- | --- | --- |
-| Offers where some bundle continues a thread the pool has (two of its three cards feed it or ask for it) | 71-82% | 95% |
-| Offers right after a thread was started that continue that thread | 42% | 90% |
-| Build-arounds the pool has nothing for, offered in a bundle with nothing for them either | 33-39% (about 3 per draft) | under 5% |
+| Measure | Before (3 Dec 2026) | After cycle 002 | Guardrail |
+| --- | --- | --- | --- |
+| Offers where some bundle continues a thread the pool has (two of its three cards feed it or ask for it) | 71-82% | 99% | 95% or more |
+| Offers right after a thread was started that continue that thread | 42% | 99% | 90% or more |
+| Build-arounds the pool has nothing for, offered in a bundle with nothing for them either | 33-39% | 0% | under 5% |
 
 - **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
 - **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).

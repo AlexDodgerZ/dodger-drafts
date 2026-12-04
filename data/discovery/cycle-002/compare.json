@@ -1,0 +1,378 @@
+{
+ "run": "cycle-002",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 0,
+   "isAll": 0,
+   "needOk": 0,
+   "needAll": 0
+  },
+  {
+   "id": "T2",
+   "isHit": 0,
+   "isAll": 0,
+   "needOk": 0,
+   "needAll": 0
+  },
+  {
+   "id": "T3",
+   "isHit": 0,
+   "isAll": 0,
+   "needOk": 0,
+   "needAll": 0
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "opp-exile",
+   "taggers": [
+    "T2",
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Assert Authority",
+    "Venom, Deadly Devourer",
+    "Ulamog's Nullifier (needs)"
+   ],
+   "defs": [
+    "T1: puts opponents' cards into exile (exile removal, graveyard hate, ingest); sources: text \"exile\" on opposing targets, \"Ingest\"; use: Eldrazi processors and other exile-matters cards need it",
+    "T2: puts opponents' cards into exile (exiling removal, exiling counters, graveyard exile, ingest); sources: text \"exile\" aimed at an opponent's card or graveyard; use: processors and other cards that use cards their opponents own in exile need it",
+    "T3: puts opponents' cards into exile (exile removal, graveyard hate, ingest); sources: text \"exile target ... an opponent controls\", \"exile ... from a graveyard\", \"Ingest\"; use: needed by processors that use opponents' exiled cards (Ulamog's Nullifier)"
+   ]
+  },
+  {
+   "tag": "exert",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Vizier of the True",
+    "Vizier of the True (needs)"
+   ],
+   "defs": [
+    "T1: creatures with exert or that reward exerting; sources: text \"exert\"; use: like with like; exert payoffs need it",
+    "T2: exerts creatures or rewards exerting; sources: text \"exert\"; use: like with like, since exert payoffs need other exert creatures",
+    "T3: exerts creatures or rewards exerting; sources: text \"exert\"; use: like with like (exert payoffs need exert creatures)"
+   ]
+  },
+  {
+   "tag": "plot",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Aloe Alchemist"
+   ],
+   "defs": [
+    "T1: has Plot or cares about cards becoming plotted / cast from exile; sources: text \"Plot\" / \"plotted\"; use: like with like, and plot payoffs (cast-without-paying, plotted-matters) need it",
+    "T2: has Plot or cares about plotted cards; sources: text \"Plot {\" / \"becomes plotted\" / \"plotted card\"; use: like with like, and plot payoffs need plot sources",
+    "T3: has Plot or cares about plotted cards; sources: text \"Plot {\" / \"becomes plotted\" / \"plotted\"; use: like with like (plot decks want several plot cards, and plot payoffs need them)"
+   ]
+  },
+  {
+   "tag": "proliferate",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Darksteel Reactor (needs)"
+   ],
+   "defs": [
+    "T1: adds counters of any kind to permanents (proliferate, \"double the counters\", extra charge counters); sources: text \"proliferate\", \"double the number of ... counters\"; use: counter-accumulation wincons and planeswalkers need it",
+    "T2: adds one more of each counter already there (proliferate, \"put a counter on each permanent with a counter\"); sources: text \"proliferate\"; use: needed by cards with charge, loyalty, poison or +1/+1 counters that race a threshold",
+    "T3: adds more of every counter already present (proliferate, \"put a counter of each kind already there\"); sources: text \"proliferate\"; use: needed by charge/oil/loyalty/poison counter cards like Darksteel Reactor; like with like among counter decks"
+   ]
+  },
+  {
+   "tag": "graveyard-hate",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Venom, Deadly Devourer"
+   ],
+   "defs": [
+    "T1: exiles cards from graveyards; sources: text \"exile target card from a graveyard\" / \"exile ... graveyard\"; use: child of interaction, answers graveyard decks; feeds opp-exile needs",
+    "T2: exiles cards from any graveyard; sources: text \"exile target ... card from a graveyard\"; use: decks want one or two, it answers reanimation and recursion, and it is a kind of opp-exile",
+    "T3: exiles cards from graveyards (any graveyard or an opponent's); sources: text \"exile target card from a graveyard\", \"exile ... graveyard\"; use: a kind of interaction (child of interaction) against graveyard decks; decks want one or two"
+   ]
+  },
+  {
+   "tag": "tap-outlet",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Centaur Omenreader (needs)"
+   ],
+   "defs": [
+    "T1: lets you tap your own creatures for value outside attacking (crew, convoke, \"tap an untapped creature you control\" costs); sources: text \"Crew\", \"Convoke\", \"Tap an untapped creature you control\"; use: cards that want to be tapped (Omenreader, exert/tapped-matters) need it, like with like",
+    "T3: a way to tap your own creatures on demand without attacking: crew, convoke, \"tap an untapped creature you control\" costs, self-tap abilities; sources: text \"Crew\", \"Convoke\", \"Tap an untapped creature you control\"; use: needed by cards that reward being tapped (Omenreader, inspired-style, \"as long as this is tapped\"), so the engine can pair them with crew/convoke cards"
+   ]
+  },
+  {
+   "tag": "self-bounce",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Stampeding Wildebeests"
+   ],
+   "defs": [
+    "T1: returns your own permanents to hand (as cost, drawback or effect) so they can be recast; sources: text \"return a creature you control to its owner's hand\" / \"return target permanent you control\"; use: etb cards already list bounce-your-own as a need; engine should match them",
+    "T2: returns your own permanents to hand so their enters triggers can be reused; sources: text \"return ... you control to its owner's hand\"; use: the need side of etb cards, which already list bounce-your-own as their need"
+   ]
+  },
+  {
+   "tag": "modified",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Lion Umbra (needs)"
+   ],
+   "defs": [
+    "T2: puts counters, Equipment or Auras on your creatures; parent of counters, equipment and heroic Auras; sources: union of those tags; use: \"modified creature\" payoffs need it",
+    "T3: needs a creature that already carries Equipment, an Aura or counters; sources: union of counters, equipment and heroic/Aura cards; use: parent need for \"modified\" payoffs (Lion Umbra, NEO modified cards) so the engine pairs them with counter and equipment sources"
+   ]
+  },
+  {
+   "tag": "fog",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Orim's Chant"
+   ],
+   "defs": [
+    "T2: stops combat or casting for one turn (prevent combat damage, creatures can't attack, can't cast spells this turn); sources: text \"prevent all combat damage\" / \"creatures can't attack this turn\" / \"can't cast spells this turn\"; use: a child of interaction, which control and alternate-win decks want a few of",
+    "T3: stops combat for a turn (prevent all combat damage, creatures can't attack); sources: text \"prevent all combat damage\", \"creatures can't attack this turn\"; use: defensive interaction (child of interaction); decks want one or two; buys time for control and combo"
+   ]
+  },
+  {
+   "tag": "death-trigger",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Lucius the Eternal",
+    "Cavalier of Gales",
+    "Homura, Human Ascendant // Homura's Essence",
+    "Walker of the Grove"
+   ],
+   "defs": [
+    "T2: a creature that leaves value behind when it dies or leaves the battlefield (dies triggers, returns itself, leaves-play tokens); sources: text \"When this creature dies\" / \"When ~ dies\" / \"leaves the battlefield\"; use: what sac-outlet and the sacrifice need are looking for, and like with like in aristocrats decks"
+   ]
+  },
+  {
+   "tag": "dies-trigger",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Lucius the Eternal",
+    "Cavalier of Gales",
+    "Homura, Human Ascendant // Homura's Essence"
+   ],
+   "defs": [
+    "T1: permanent with a \"when this dies\" / \"leaves the battlefield\" payoff on itself; sources: text \"When <this> dies\" / \"leaves the battlefield\"; use: sac-outlet and sacrifice decks need it; like with like in aristocrats"
+   ]
+  },
+  {
+   "tag": "day-night",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Baneblade Scoundrel // Baneclaw Marauder",
+    "Solitary Hunter // One of the Pack"
+   ],
+   "defs": [
+    "T1: daybound/nightbound and older werewolves that flip on spell counts; sources: text \"Daybound\", \"Nightbound\", \"if no spells were cast last turn, transform\"; use: like with like, and spell-tempo decks know they will flip them"
+   ]
+  },
+  {
+   "tag": "evoke",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Nulldrifter",
+    "Walker of the Grove"
+   ],
+   "defs": [
+    "T1: creature with Evoke (enters and is sacrificed for its trigger); sources: text \"Evoke\"; use: sacrifice/dies payoffs and flicker or sac-trigger tricks want them; like with like"
+   ]
+  },
+  {
+   "tag": "cost-reducer",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Centaur Omenreader"
+   ],
+   "defs": [
+    "T2: makes a category of your own spells cheaper (creature spells, artifacts, instants); sources: text \"spells you cast cost {N} less\"; use: like ramp, pairs with decks heavy in that card type, and decks want only one or two"
+   ]
+  }
+ ],
+ "missIs": {
+  "combat-trick": [
+   "Aloe Alchemist",
+   "Aven Liberator"
+  ],
+  "buff": [
+   "Barreling Attack",
+   "Multiclass Baldric",
+   "Runes of the Deus"
+  ],
+  "evasion-granting": [
+   "Barreling Attack",
+   "Multiclass Baldric",
+   "Runes of the Deus",
+   "Homura, Human Ascendant // Homura's Essence"
+  ],
+  "ramp": [
+   "Centaur Omenreader"
+  ],
+  "snow": [
+   "Centaur Omenreader"
+  ],
+  "removal": [
+   "Commando Raid"
+  ],
+  "reanimation": [
+   "Grim Return"
+  ],
+  "burn": [
+   "Survey Mechan"
+  ],
+  "card-advantage": [
+   "Survey Mechan",
+   "Flawless Forgery"
+  ],
+  "lifegain": [
+   "Survey Mechan"
+  ],
+  "counters": [
+   "Voracious Typhon"
+  ],
+  "etb": [
+   "Hawkeye, Trick Shot"
+  ],
+  "graveyard": [
+   "Grisly Salvage"
+  ],
+  "mill": [
+   "Grisly Salvage",
+   "Curse of Unbinding"
+  ],
+  "wincon": [
+   "Darksteel Reactor",
+   "Curse of Unbinding"
+  ],
+  "heroic": [
+   "Lion Umbra"
+  ],
+  "interaction": [
+   "Orim's Chant"
+  ],
+  "steal": [
+   "Curse of Unbinding"
+  ],
+  "bounce": [
+   "Keeper of the Nine Gales"
+  ]
+ },
+ "missNeed": {
+  "morph": [
+   "Perimeter Enforcer"
+  ],
+  "tribe-hero": [
+   "Wakandan Royal Guard"
+  ],
+  "tokens": [
+   "Capricious Efreet"
+  ],
+  "creatures": [
+   "Centaur Omenreader",
+   "Dovin, Grand Arbiter",
+   "Scarscale Ritual",
+   "Bellowing Tanglewurm",
+   "Homura, Human Ascendant // Homura's Essence"
+  ],
+  "evasion": [
+   "Commando Raid"
+  ],
+  "interaction": [
+   "Lucius the Eternal"
+  ],
+  "etb": [
+   "Stampeding Wildebeests"
+  ],
+  "has:creature+pow>=3": [
+   "Flawless Forgery"
+  ],
+  "graveyard": [
+   "Voracious Typhon"
+  ],
+  "has:land+island": [
+   "Charix, the Raging Isle"
+  ],
+  "counters": [
+   "Phantom Tiger"
+  ],
+  "tribe-symbiote": [
+   "Venom, Deadly Devourer"
+  ],
+  "has:artifact": [
+   "Bringer of the White Dawn"
+  ],
+  "multicolor": [
+   "Bringer of the White Dawn"
+  ],
+  "sac-outlet": [
+   "Homura, Human Ascendant // Homura's Essence"
+  ],
+  "card:Charmed_Stray": [
+   "Charmed Stray"
+  ],
+  "legendary": [
+   "Ace's Baseball Bat"
+  ]
+ },
+ "extraNeed": {
+  "discard": [
+   "Voracious Typhon"
+  ],
+  "mill": [
+   "Voracious Typhon"
+  ],
+  "devotion-G": [
+   "Bellowing Tanglewurm"
+  ],
+  "saboteur": [
+   "Bellowing Tanglewurm"
+  ]
+ }
+}

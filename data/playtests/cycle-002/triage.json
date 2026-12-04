@@ -1,0 +1,39 @@
+{
+ "run": "cycle-002",
+ "drafts": 14,
+ "findings": 120,
+ "complaints_per_draft": 6.285714285714286,
+ "agreed": [
+  {
+   "card": "Dominion Assault Force",
+   "type": "score",
+   "findings": [
+    {
+     "critic": "C05",
+     "seed": 635467,
+     "pick": 10,
+     "type": "score",
+     "cards": [
+      "Dominion Assault Force"
+     ],
+     "claim": "Scored 6: a 4-mana 4/4 vigilance whose ETB is only 'exile target card from a graveyard' or 'surveil 1'. It is a near-vanilla on-curve body (anchor Centaur Courser 3); the same draft scored Charging Rhino 3 and Punk Frogs (4/5 ward 3) 4, and the engine's build played it as a 6 ahead of Sear.",
+     "fix": "pu=4 ps=4",
+     "confidence": "medium"
+    },
+    {
+     "critic": "C06",
+     "seed": 930605,
+     "pick": 9,
+     "type": "score",
+     "cards": [
+      "Dominion Assault Force"
+     ],
+     "claim": "Scored 6/6 for a 4-mana 4/4 vigilance with 'Exile target card from a graveyard' or 'Surveil 1'. That is an on-curve body with a minor ETB: Sagu Pummeler (anchor 5) is the same size with reach and renew, and Ferocious Zheng is 4.",
+     "fix": "pu=4 ps=4",
+     "confidence": "medium"
+    }
+   ]
+  }
+ ],
+ "rejected": []
+}
