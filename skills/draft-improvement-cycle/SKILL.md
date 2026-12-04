@@ -67,6 +67,8 @@ Candidates are decided in step 4 together with the other vocabulary proposals.
 
 Follow `skills/draft-playtest-critic/SKILL.md` as lead: 12 drafts by default, plus the seeds Alex flagged. Then `python3 tools/triage.py cycle-NNN`.
 
+Until the critics have finished, leave `engine/` and `data/cards.json` alone: a change mid-run makes their reveals replay different offers. Use the wait for work that touches neither (reading discovery results, drafting rules in a scratch file).
+
 ### 4. Decide what to act on
 
 Read `data/playtests/cycle-NNN/triage.md` top to bottom.
@@ -112,7 +114,7 @@ Compare before and after. A measure that got worse without an explanation is a r
 
 ### 9. Ship
 
-Commit (data, fixes, rules, the playtest run, the report), push to `main`, and confirm the GitHub Pages workflow succeeded (`gh api repos/AlexDodgerZ/dodger-drafts/actions/runs?per_page=1`; rerun it once if the deploy step failed for a reason unrelated to the change). Then `python3 tools/feedback.py --done <issue numbers>` and commit `data/feedback/processed.json`, so the same flags are not handled twice. Update `docs/backlog.md`: remove what was done, add what was found.
+Commit (data, fixes, rules, the playtest run, the report), push to `main`, and confirm the GitHub Pages workflow succeeded (`gh api repos/AlexDodgerZ/dodger-drafts/actions/runs?per_page=1`; rerun it once if the deploy step failed for a reason unrelated to the change; if no run appears for the pushed commit within a few minutes, start one with `gh api -X POST repos/AlexDodgerZ/dodger-drafts/actions/workflows/<file>/dispatches -f ref=main`). Then `python3 tools/feedback.py --done <issue numbers>` and commit `data/feedback/processed.json`, so the same flags are not handled twice. Update `docs/backlog.md`: remove what was done, add what was found.
 
 ### 10. Report
 
