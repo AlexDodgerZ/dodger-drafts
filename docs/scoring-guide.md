@@ -161,5 +161,4 @@ New needs tags for these: `devotion-W/U/B/R/G`, `legendary`, `discard`, `ramp`. 
 | Gray Merchant of Asphodel | 3 → 8 | devotion-B |
 | Emrakul, the World Anew | 2 → 8 | discard |
 | Karn's Temporal Sundering | 1 → 5 | legendary |
-| Sundering Titan | 4 → 5 | ramp |
 | Orcish Farmer | 1 / 1 | — (cull candidate) |

@@ -21,6 +21,17 @@ for c in cards:
         n += 1
 print(f"rule expensive-not-tagged: 'ramp' need dropped from {n} cards")
 
+# 1b. Tokens made for the opponent (Beast Within, Swan Song) are not token makers for your deck. (Cycle 001, critic C04.)
+import re as _re
+OPP = r"(its|their) (controller|owner) creates|that player creates|(target|each|an) opponent creates"
+n = 0
+for c in cards:
+    if c.get("reviewed") or "tokens" not in c.get("is", []): continue
+    t = _re.sub(r"\([^)]*\)", "", c.get("text") or "")
+    if _re.search(OPP, t, _re.I) and not _re.search(r"\bcreates?\b", _re.sub(OPP, "", t, flags=_re.I), _re.I):
+        c["is"] = [x for x in c["is"] if x != "tokens"]; n += 1
+print(f"rule opponent-tokens: 'tokens' dropped from {n} cards that only make tokens for the opponent")
+
 # 2. Cycle fixes: data/fixes/*.txt, one per line:  Card Name | ops | reason
 #    ops (space-separated): pu=N ps=N needs=a,b needs+=a needs-=a is+=a is-=a roles+=a roles-=a cull
 #    They never touch a card Alex scored or tagged himself.

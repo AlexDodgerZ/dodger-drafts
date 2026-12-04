@@ -43,7 +43,12 @@
   "etb": "Permanent with an enters trigger (computed). Need: flicker, bounce-your-own and copy effects.",
   "transform": "Transforming or melding card (computed).",
   "crime": "Cares about committing crimes (computed from text; such cards also need interaction).",
-  "wincon": "Can win the game by itself if unanswered (curated)."
+  "wincon": "Can win the game by itself if unanswered (curated).",
+  "steal": "Takes control of an opponent's permanent, for a turn or for good. A kind of interaction.",
+  "sac-outlet": "Lets you sacrifice your own creature or permanent on demand, as the cost of an ability or spell.",
+  "graveyard-cast": "Can be cast or brought back from your own graveyard by itself (flashback, escape, unearth, disturb, embalm and the like).",
+  "mana-sink": "A permanent with a reusable ability costing five or more mana, or X: something to spend spare mana on late.",
+  "speed": "Has \"Start your engines!\" or a max speed ability. Speed cards want each other in a fast deck."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -113,7 +118,10 @@
   "transform": "Wants cards that are 'transform' (see the is-tag).",
   "crime": "Wants cards that are 'crime' (see the is-tag).",
   "wincon": "Wants cards that are 'wincon' (see the is-tag).",
-  "bounce": "Wants cards that are 'bounce' (see the is-tag)."
+  "bounce": "Wants cards that are 'bounce' (see the is-tag).",
+  "sac-outlet": "A way to sacrifice your own creatures on demand (temporary steal effects keep the creature this way).",
+  "speed": "Other speed cards (and a deck that makes the opponent lose life every turn).",
+  "opp-discard": "Effects that make the opponent discard (payoffs trigger on it or want an empty hand)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -153,7 +161,8 @@
   "sweeper": "interaction",
   "bounce": "interaction",
   "tapper": "interaction",
-  "opp-discard": "interaction"
+  "opp-discard": "interaction",
+  "steal": "interaction"
  },
  "aliases": {
   "token-gen": "tokens",
@@ -162,7 +171,13 @@
   "flicker": "etb",
   "face-down": "morph",
   "surveil": "scry",
-  "infect": "poison"
+  "infect": "poison",
+  "theft": "steal",
+  "threaten": "steal",
+  "self-recursion": "graveyard-cast",
+  "graveyard-value": "graveyard-cast",
+  "sacrifice-outlet": "sac-outlet",
+  "untap": "tap-ability"
  },
  "computedIs": [
   "spells",
@@ -203,7 +218,12 @@
   "attack-trigger",
   "etb",
   "transform",
-  "crime"
+  "crime",
+  "steal",
+  "sac-outlet",
+  "graveyard-cast",
+  "mana-sink",
+  "speed"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -217,6 +237,11 @@
   "crime": "Alex, example Hardbristle Bandit",
   "wincon": "Alex, example Grave Titan",
   "attack-trigger": "Alex, example Grave Titan",
-  "transform": "Alex, example Graf Rats"
+  "transform": "Alex, example Graf Rats",
+  "steal": "cycle 001: all three discovery taggers in two runs (trial-001, cycle-001)",
+  "sac-outlet": "cycle 001: two discovery taggers; trial-001 critics (threaten effects counted token makers as support)",
+  "graveyard-cast": "cycle 001: three taggers in trial-001 (graveyard-cast, self-recursion), two in cycle-001 (self-recursion, graveyard-value)",
+  "mana-sink": "cycle 001: all three discovery taggers",
+  "speed": "cycle 001: annotators proposed it in the full-pool pass; the re-score panel asked for it in both runs (trial-001, cycle-001)"
  }
 }

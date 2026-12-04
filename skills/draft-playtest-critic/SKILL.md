@@ -21,6 +21,7 @@ Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/impro
    - **newcomer**: picks what looks fun and readable, underrates subtle cards;
    - **greedy**: splashes and stretches to three colors.
    Prompt: `You are critic C03 (persona: loyal) for run cycle-007, seeds 418222 and 90731. In /path/to/dodger-drafts read skills/draft-playtest-critic/SKILL.md and follow "Being a critic" exactly. Write only data/playtests/cycle-007/C03.findings.jsonl and your playtest state files.`
+   While critics are drafting, do not edit `engine/` or rebuild `data/cards.json`: offers are replayed from the seed, so a change mid-run makes a critic's reveal show different bundles from the ones they were dealt. Prepare changes somewhere else, or wait.
 3. When all are done: `python3 tools/triage.py <run>`. It validates every finding, groups them by card, and writes `data/playtests/<run>/triage.md`. Fix or drop any rejected lines it lists.
 4. Commit the run folder. Report: drafts played, complaints per draft, the findings two or more critics agree on, the offer-logic themes, and what the critics praised. If this is part of an improvement cycle, the cycle skill takes it from here.
 

@@ -1,7 +1,7 @@
 // Headless simulation harness for the bucket draft engine.
 // Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor } from "./engine.js";
 
 const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2], "utf8")));
 const N = +(process.argv[3] || 500);
@@ -36,7 +36,7 @@ const deckCount = new Map();
 let draftTotal = 0;
 for (const bot of Object.keys(BOTS)) {
   const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
-    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
+    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
   const memory = []; // seen-card sets from this simulated player's last 3 drafts
   for (let d = 0; d < N; d++) {
     const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
@@ -55,6 +55,7 @@ for (const bot of Object.keys(BOTS)) {
           if (st.pick >= 6 && plan.length === 2) {
             const off = b.cards.filter((c) => !c.land && !fits(c, plan)).length;
             R.lateBundles++; if (off >= 2) R.latePivot++; if (off === 1) R.lateOneOff++;
+            for (const c of b.cards) if (!c.land && !fits(c, plan)) { R.lateOff++; if (!splashColor(c, plan)) R.lateOffHard++; }
             if (b.style === "package") { R.latePkg++; if (liveTheme(b.theme, poolProfile)) R.latePkgLive++; }
           }
         }
@@ -130,7 +131,7 @@ console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map
 console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));
 
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
-const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), synergyRealized: R.synergyRealized / R.deckCards }; };
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), synergyRealized: R.synergyRealized / R.deckCards }; };
 const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
 const limits = [
   ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],

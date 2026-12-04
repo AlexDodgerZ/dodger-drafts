@@ -51,6 +51,7 @@ const dir = path.join(root, "data/playtests", run);
 const file = path.join(dir, seed + ".json");
 let version = "dev";
 try { version = execSync("git rev-parse --short HEAD", { cwd: root, encoding: "utf8" }).trim(); } catch {}
+try { if (execSync("git status --porcelain engine data/cards.json", { cwd: root, encoding: "utf8" }).trim()) version += "+edited"; } catch {} // uncommitted engine or data changes also change the offers
 let state = { seed, version, picks: [], why: [], offered: [] };
 if (cmd === "start") { fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(file, JSON.stringify(state)); }
 else if (fs.existsSync(file)) state = JSON.parse(fs.readFileSync(file, "utf8"));

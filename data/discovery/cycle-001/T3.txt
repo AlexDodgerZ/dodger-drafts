@@ -1,0 +1,306 @@
+== Vexing Arcanix
+is: burn, mana-sink
+needs: -
+new: mana-sink = a repeatable activated ability that turns spare mana into value or damage every turn (pump, tokens, cards, damage); sources: activated abilities with a generic cost of {3}+ or {X} that don't sacrifice/exile the card itself (Snake Basket is the one-shot exception), plus judgment; use: the payoff side of ramp, so ramp decks should be offered a few, and real build-around sinks carry needs: ramp
+why: A repeatable 2-damage pinger that also slowly mills the opponent; slow, but it's a place to put mana every turn in a long game.
+
+== Mistfire Weaver
+is: morph, combat-trick
+needs: -
+why: Flying is read from keywords; the unmorph trigger works like an instant-speed hexproof trick that protects a creature from removal.
+
+== Fire-Field Ogre
+is: recursion
+needs: graveyard
+why: Unearth means it wants to reach the graveyard cheaply (self-mill, discard outlets, or chump-trading first) so it can be reused as a one-turn hasty attacker.
+
+== Gutter Skulk
+is: -
+needs: -
+why: Vanilla 2/2; everything about it is on the type line.
+
+== Entropic Specter
+is: opp-discard, interaction
+needs: -
+why: Its size scales with the opponent's hand, so it pairs well with effects that make opponents draw (Kuroki, symmetrical wheels), but those are too few to need a tag.
+
+== Trustworthy Scout
+is: card-advantage
+needs: card:Trustworthy_Scout, graveyard
+why: Only does anything with more copies of itself, and needs to reach the graveyard first (dying, discard, mill) to fetch the next copy.
+
+== Blood Divination
+is: card-advantage, sac-outlet
+needs: sacrifice
+new: sac-outlet = a way to sacrifice your own creatures/permanents on demand (sacrifice as a cost of a spell or ability); sources: text "Sacrifice a/another/X creature" in a cost or additional cost; use: the counterpart to the existing `sacrifice` need: steal/threaten effects, death triggers and token makers want an outlet, and outlets want fodder
+why: Best with a token or a creature that's about to die anyway (or a stolen one); fodder is the need.
+
+== Emeritus of Truce // Swords to Plowshares
+is: removal, tokens, etb, interaction
+needs: -
+why: A creature plus a premium removal spell in one card. Giving the Inkling to the opponent turns on "prepared", so the card manages its own condition.
+
+== Viewpoint Synchronization
+is: ramp, fixing
+needs: tribe-assassin
+why: A 5-mana ramp-and-fixing sorcery that gets much better with Assassins (freerunning cost of 3); with no Assassins in the deck it's just slow fixing.
+
+== Goblin Psychopath
+is: -
+needs: -
+why: A big, risky body with nothing a deck can build around.
+
+== Treacherous Urge
+is: steal, interaction, opp-discard
+needs: -
+new: steal = gains control of an opponent's creature or permanent, temporarily or permanently; sources: text "gain control of", "exchange control", "under your control" applied to an opponent's card; use: child of interaction; temporary steals want a sac-outlet, permanent steals are removal; like with like for a "theft" deck
+why: Reveals their hand and borrows their best creature for one attack; a sac outlet adds nothing since it is sacrificed anyway, but it does trigger "entered without being cast" payoffs like Satoru.
+
+== Kuroki, Thief of Talents
+is: card-advantage, counters
+needs: -
+why: Either grows every turn or casts the opponent's best spell for free; filling the opponent's hand also powers up cards like Entropic Specter.
+
+== Inkwell Leviathan
+is: wincon, evasion
+needs: -
+why: A shroud 7/11 trampler is a finisher once it lands; 9 mana makes it a natural cheat-into-play target (reanimation, Akul), but its cost alone shouldn't mean a ramp tag.
+
+== Giant Tortoise
+is: -
+needs: -
+why: An early defensive blocker; nothing to build around.
+
+== Wretched Banquet
+is: removal, interaction
+needs: -
+why: One-mana removal that only kills the smallest creature on the board; best in decks of big creatures.
+
+== Adult Gold Dragon
+is: lifegain
+needs: -
+why: Flying, lifelink and haste are keywords; a strong aggressive body, but it doesn't win the game by itself.
+
+== Alpha Kavu
+is: -
+needs: tribe-kavu
+why: The ability only targets Kavu; without others it's mostly a 2/2 that can shrink-and-toughen itself.
+
+== Dawn Charm
+is: combat-trick, counterspell, interaction
+needs: -
+why: Fog, regenerate, or a narrow counterspell; a flexible defensive trick.
+
+== Wildheart Invoker
+is: mana-sink, evasion
+needs: ramp
+why: The 8-mana activation is the reason to play it, so real ramp makes it a repeatable finisher (trample is granted, so it counts as evasion).
+
+== Wilson, Refined Grizzly
+is: -
+needs: -
+why: A hard-to-answer 2-drop; "Choose a Background" only matters in Commander, so it needs nothing in draft.
+
+== Lifespark Spellbomb
+is: card-advantage
+needs: -
+why: A cantripping 1-mana artifact; it counts toward has:artifact+mv<=1 needs (Trinket Mage) and artifact-sacrifice payoffs.
+
+== Invasion of Moag // Bloomwielder Dryads
+is: counters, transform
+needs: creatures
+why: The +1/+1 counter on each creature scales with how many creatures you have; the back side keeps adding counters.
+
+== Eyes Everywhere
+is: scry, steal, mana-sink
+needs: -
+why: Scry every turn, then a repeatable late-game swap for their best permanent; a mana sink for long games.
+
+== Pitiless Gorgon
+is: -
+needs: -
+why: Deathtouch body with hybrid cost; keyword-only.
+
+== Satoru, the Infiltrator
+is: card-advantage
+needs: cheat-into-play
+new: cheat-into-play = puts creatures (or other permanents) onto the battlefield without casting them: reanimation, flicker, ninjutsu, "put from your hand onto the battlefield", stealing from hand; sources: text "onto the battlefield" from hand/graveyard/exile, "return ... to the battlefield", ninjutsu; parent of reanimation; use: needed by Satoru-style "no mana spent" payoffs and offered with expensive fatties
+why: Only draws when creatures enter without being cast, so it wants flicker, reanimation, ninjutsu (it's a Ninja itself) or Akul-style cheats.
+
+== Furnace Strider
+is: oil
+needs: -
+why: A big body that gives haste to two later creatures; oil counters are computed.
+
+== Celestial Archon
+is: heroic, fliers
+needs: -
+why: Bestow lets it act as an Aura on your own creature and then stay as a creature when that creature dies.
+
+== Atris, Oracle of Half-Truths
+is: card-advantage, graveyard, etb
+needs: -
+why: A split-the-piles draw that also fills your graveyard, so graveyard payoffs like it.
+
+== Arrest
+is: removal, interaction
+needs: -
+why: Aura-based removal that also shuts off activated abilities.
+
+== Run for Your Life
+is: evasion, alpha-strike
+needs: graveyard
+new: alpha-strike = a one-shot effect that turns a board of creatures into a lethal attack (mass or near-unblockable evasion, mass pump, mass haste); sources: overload/"creatures you control" pump or "can't be blocked" spells, plus judgment; use: needs creatures; a deck wants one or two as its way to finish
+why: Escape needs four other cards in the graveyard, so self-mill makes it a repeatable finisher.
+
+== Uncage the Menagerie
+is: tutor, card-advantage, x-spells
+needs: creatures, ramp
+why: Needs several creatures with different names at the same mana value; extra mana raises X and makes it much better.
+
+== Overbeing of Myth
+is: card-advantage
+needs: card-draw
+why: Its size equals your hand size, so extra draws make it bigger, and it brings one of its own.
+
+== Assassin Den
+is: counters, evasion, mana-sink
+needs: -
+why: A defender that turns spare mana into a growing, unblockable attacker every turn.
+
+== Court Archers
+is: -
+needs: -
+why: Reach and exalted are keywords; a defensive common.
+
+== Sire of Stagnation
+is: card-advantage
+needs: -
+why: Draws two each time an opponent plays a land and exiles their library; a strong value engine on its own.
+
+== Gilt-Leaf Winnower
+is: removal, etb, interaction
+needs: -
+why: ETB removal with an odd restriction (non-Elf, power not equal to toughness); flicker and bounce-your-own make it better.
+
+== Trial of Knowledge
+is: card-advantage, etb
+needs: tribe-cartouche
+why: Draw-three-discard-one on entry; Cartouches return it to hand so you can cast it again.
+
+== Reckless Scholar
+is: discard, tap-ability, graveyard
+needs: -
+why: A repeatable looter that fills the graveyard; untap effects make it better.
+
+== Rush of Knowledge
+is: card-advantage
+needs: has:permanent+mv>=5
+why: Draws only as many cards as your most expensive permanent's mana value; it needs a big permanent on the board.
+
+== Roc Hatchling
+is: -
+needs: -
+why: Becomes a 3/2 flier after four turns; nothing to build around.
+
+== Runehorn Hellkite
+is: card-advantage, recursion
+needs: graveyard
+why: A 6-mana flier whose graveyard wheel needs it to get there first (discard, self-mill, or dying).
+
+== Rubinia Soulsinger
+is: steal, removal, tap-ability, interaction
+needs: -
+why: Steals a creature for as long as it stays tapped; sac outlets let you keep the value permanently.
+
+== Chilling Grasp
+is: tapper, interaction
+needs: discard
+why: Madness wants discard outlets, which make it a cheaper instant tapper.
+
+== Agent of Masks
+is: lifegain, drain
+needs: -
+new: drain = repeatable "each opponent loses life, you gain life" effects that win slowly without combat; sources: text "loses N life" + "you gain", "each opponent loses"; use: like with like; a drain deck wants several and is a non-combat way to win
+why: A drain engine that also gets better with copies and lifegain payoffs.
+
+== Insectoid Exterminator
+is: scry
+needs: sacrifice
+why: Disappear wants your permanents leaving the battlefield (sacrifice, tokens dying, flicker).
+
+== Finale of Eternity
+is: sweeper, removal, x-spells, reanimation, interaction
+needs: ramp
+why: A one-sided sweeper at any X; at X=10 it also brings back your whole graveyard, which makes it a real ramp build-around.
+
+== Teleportal
+is: evasion, alpha-strike
+needs: creatures
+why: A cheap way to make one creature unblockable, or overload it to make the whole team unblockable for lethal.
+
+== Ivy Seer
+is: tap-ability
+needs: -
+why: Its pump counts green cards in your hand, so it wants a heavily green deck (a color need, which has: can't express yet).
+
+== Toxic Scorpion
+is: combat-trick, etb
+needs: -
+why: Gives deathtouch to another creature on entry, like a combat trick on a body.
+
+== Katabatic Winds
+is: interaction
+needs: -
+why: Shuts off fliers on both sides; good against flier decks and bad in your own (anti-synergy with fliers that tags can't express yet).
+
+== Snake Basket
+is: tokens, mana-sink
+needs: ramp
+why: Converts any amount of mana into tokens in one go; better with more mana, and the snakes are good sacrifice fodder.
+
+== Akul the Unrepentant
+is: wincon, sac-outlet, cheat-into-play
+needs: tokens, big-creatures
+why: Needs cheap fodder (tokens) to sacrifice, and big creatures in hand to put onto the battlefield.
+
+== Sphinx of Clear Skies
+is: wincon, card-advantage, domain
+needs: fixing
+new: domain = cares about the number of basic land types among your lands; sources: text "basic land types among lands you control" / "Domain"; use: needs fixing and basic-type duals/land-type changers; like with like in multicolor decks
+why: Its card advantage scales with basic land types, so fixing that brings in more basic types makes it better.
+
+== Mind Drain
+is: opp-discard, interaction
+needs: -
+why: Two-for-one hand attack with a small drain.
+
+== Curious Pair // Treats to Share
+is: adventure, artifacts, lifegain
+needs: -
+why: A creature plus a Food; useful to artifact and Food decks.
+
+== Razorgrass Invoker
+is: mana-sink
+needs: ramp
+why: The 8-mana pump only matters with real ramp; otherwise it's a vanilla 4/3.
+
+== Druid of Purification
+is: removal, etb, interaction
+needs: -
+why: Artifact/enchantment removal on a body; the opponent picks too, but only among permanents you don't control.
+
+== Dream Thrush
+is: tap-ability, fixing
+needs: -
+why: Changing a land's basic type fixes colors, and can enable landwalk (Inkwell Leviathan's islandwalk) or domain.
+
+== Frenzied Arynx
+is: counters, mana-sink
+needs: -
+why: Riot can give it a +1/+1 counter, and the firebreathing ability is a late-game mana sink.
+
+== Windrider Eel
+is: -
+needs: landfall
+why: A flier that hits much harder with extra land drops.

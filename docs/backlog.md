@@ -4,7 +4,6 @@ Work the improvement cycle draws from. Add items at the bottom; delete them when
 
 ## From Alex's first examples (3 Dec 2026)
 - `wincon` is curated and only Grave Titan has it. Targeted pass: cards with raw score 7+ that can win alone (large evasive or resilient threats, planeswalkers that take over, alternate win conditions). Then use it: a pool with no wincon by pick 7 should see them more.
-- `tap-ability` has no payoffs yet. Targeted pass: cards that untap your creatures or permanents repeatedly should need `tap-ability` (not one-shot combat tricks).
 - `interaction` as a need: crime cards get it by rule. Check other cards that reward targeting or answering the opponent.
 - Like-with-like tags (`likeWithLike` in the engine config): review which other tags belong (landfall payoffs, lifegain, tokens?).
 - `has:` needs so far come from restricted tutors only. Look for other cards with a precise requirement (e.g. "creature with power 4 or greater", "legendary creature").
@@ -17,7 +16,7 @@ speed, exile, crime (done by rule), flicker (alias of etb), food, steal, saga, a
 ## Scores
 - Sonnet-annotated cards (annotation files `ba*.txt` listed in `data/pool-full/agent_map_sonnet.json`) gave a supported-score gap less often than Opus. Re-check for missing gaps.
 - 71 groups of near-identical cards with different scores: `data/pool-full/report.md`.
-- 27 cards whose gap waits on an unpromoted tag (`psProposed` in data/cards.json).
+- 19 cards whose gap waits on an unpromoted tag (`psProposed` in data/cards.json).
 
 ## Rules the annotators could not settle
 Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, meld back faces.
@@ -26,24 +25,34 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 - Color balance: synergy decks lean white, red, black (Alex's dial).
 - Culling: `cullAtOrBelow` exists and is off; culls are suggested in batches Alex reviews.
 
-## From the first playtest trial (trial-001, 3 Dec 2026; 4 drafts, 23 complaints, full list in data/playtests/trial-001/triage.md)
-- **Offer logic:** the suggested deck splashed a third color with no fixing in the pool (two seeds).
-- **Support counted too generously:** lifegain payoffs showed as 75% supported with one weak source; threaten effects count token makers as support although they need a sacrifice outlet (vocabulary gap: `sac-outlet` as distinct from fodder); "leaves the graveyard" payoffs are satisfied by self-mill (vocabulary gap).
+## From the first playtest trial (trial-001)
+- **Support counted too generously:** lifegain payoffs showed as 75% supported with one weak source; "leaves the graveyard" payoffs are satisfied by self-mill (vocabulary gap). (Threaten effects now need `sac-outlet`.)
 - **Needs too broad (use `has:`):** Angelic Aberration (creatures with power or toughness 1 or less), United Battlefront and Kami of Industry (mana value 3 or less).
 - **Vocabulary:** count of a basic land type (Corrupt is tagged devotion-B).
-- **Cull candidates (need Alex's approval):** Enduring Renewal, Phyrexian Splicer.
-- Fixed already: landfall, bounce and morph text rules misfired (landcycling, exile-return effects, foretell/hideaway).
 
-## Tag candidates from the first discovery trial (trial-001, 3 Dec 2026; 30 cards, 3 taggers; data/discovery/trial-001/compare.md)
-All three taggers reached these independently. None is adopted yet: each still needs its text rule written and measured.
-- **untappers need `tap-ability`** (taggers called it `untap`): gives Alex's tap-ability tag its payoff side. Rule: "untap target creature / all creatures you control / it".
-- **`death-trigger`**: "when this dies" creatures as the best fodder for sacrifice needs (today any token counts the same).
-- **`steal`** (also `theft`): gain-control effects; child of interaction; threaten-style ones need a sacrifice outlet, which matches the critics' finding.
-- **`cost-reduction`**: makes your other spells cheaper or grants improvise/convoke.
-- **`graveyard-cast`** (also `self-recursion`): escape, flashback, unearth, disturb, embalm; needs graveyard filling; like with like.
-- **`ring`**: "the Ring tempts you"; like with like. **`empower`**: "Empower Jace" cards; like with like.
-Reached by two taggers: `library-empty`, `free-cast` (also `cheat`). One tagger each: `mana-sink`, `basic-type-matters`, `alt-win`, `leave-battlefield`, `gift`, `flash-enabler`.
-Also from the trial: `has:` cannot express colors or keywords yet (reach, red creature); two taggers called Kitnap and Flamespeaker's Will removal, and Jace, Reality Sculptor and Chromanticore wincons.
+## Tag candidates still open (after cycle 001)
+Adopted in cycle 001: steal, sac-outlet, graveyard-cast, mana-sink, speed; untappers now need tap-ability; opp-discard became a need.
+- **A color need** (most evidence): 109 cards with one or two colors carry `multicolor` ("three or more colors") when they only want their second color (Mortipede, Elite Arrester, Vein Drinker; critic C04 and C02). Belligerent Hatchling and Dream Thief want spells of a color; Ivy Seer wants green cards in hand (tagger T3). Proposal: a structured need `color:R`, computed from off-color activation costs and "red spell" wording, then drop `multicolor` from those cards.
+- `death-trigger`, `cost-reduction` (three taggers in trial-001; not seen in cycle-001). `death-trigger` would separate good sacrifice fodder from any token.
+- `domain` (two taggers; critics' "count of a basic land type"), `drain` (two taggers), `cheat-into-play` / `free-entry` (three taggers under two names; Satoru-style "wasn't cast" payoffs), `flicker` as a source tag (critic C04: Preston, the Vanisher has nothing to ask for; today `flicker` is an alias of the `etb` need).
+- One tagger each: `anthem`, `alpha-strike`, `opp-draw`, `hand-size`, `library-empty`, `free-cast`, `basic-type-matters`, `alt-win`, `gift`, `flash-enabler`. `ring`, `empower`: like with like, small.
+- Needs the panel described in words: defender and menace creatures (`has:` cannot express keywords), cards that exile the opponent's cards (processors), food makers, Gates, modal spells, party types, swamp count, mutate, discover, power-up, exhaust, instant-speed spells (Faerie Tauntings, critic C04).
+- `has:` cannot express colors or keywords yet. There is no way to write an anti-synergy (Katabatic Winds in a deck of fliers).
+
+## Offer experiments to try next (one per cycle)
+- **Mana sinks as top end**: `mana-sink` (664 cards) is computed but offers don't use it yet. Hypothesis: counting a sink like a six-drop in the ramp pairing gives ramp decks something to spend mana on.
+- **Follow-up for an early tribal or mechanic package**: critic C06 took Faeries at pick 1 (seed 990644) and saw one more Faerie in eleven picks; Slivers at pick 1 (seed 197994) and none until pick 9; poison at pick 2 and support only at picks 11-12.
+- **Suggested deck splashes without fixing**: seed 990644 (Alela, with Golden Egg benched), and two seeds in trial-001.
+- **Late off-color cards** (experiment 002, not kept): one in ten can't be splashed. See its README for the next idea.
+- Removal drought in the deck's colors through the middle picks (C02 seed 425360, picks 5-8); late bundles of three unrelated colors (C04 seed 669868, picks 7 and 11); a "spells package" padded with an unrelated card (C04 seed 189748, pick 2).
+
+## Rules and cards left from cycle 001
+- `card:` needs fire on riders nobody assembles (Sift Through Sands). Tribal sacrifice outlets ("Sacrifice an Elemental:") and outlets worded as effects are not `sac-outlet`. Steal abilities granted in quotes (Chamber of Manipulation) are missed.
+- Discard outlets tagged as needing discard: ten left after the panel (Kris Mage, Glint-Horn Buccaneer, Chase Stein and others confirmed as they are); H.M.S. Bounty wants a Whale (starved tribe); Scaldkin.
+- Contested by the panel: Fire-Field Ogre, Warden of the First Tree, Cruel Ultimatum. The split is one question: is a three-color card scored for a two-color deck or for its own colors? Needs a rule in `docs/panel-brief.md` (ask Alex).
+- Single cards suggested for culling (critics and panelists; Alex has not seen them): Elixir of Vitality; Limited Resources; Donate; Counterbalance; Gluntch, the Bestower; Zevlor, Elturel Exile; Enduring Renewal; Phyrexian Splicer.
+- Watch: the synergy drafter's viable decks went from 98.7% to about 94% in cycle 001 (guardrail is 85%). Three ablations at 150 drafts (without the outlet need, without the new like-with-like tags, without the threaten and second-spell need changes) all stayed at 93-95%, so no single change explains it.
+- Three of six playtest critics were stopped by Opus safeguards (false positives) in cycle 001; one of four in trial-001. Six drafts were played instead of twelve.
 
 ## From the first re-score panel (rescore trial-001, 3 Dec 2026; 60 cards, 25 changed, 27 confirmed, 7 contested)
 - **Contested (good candidates for an example from Alex):** Chromanticore, Cruel Ultimatum, Warden of the First Tree (how to score cards that need three or more colors, or off-color mana), Blight Pile, Vent Sentinel (defender payoffs), Cauldron Familiar (Food), Memory Worm.

@@ -1,0 +1,61 @@
+# Cycle 001 (3 Dec 2026). Card fixes from playtest critics C02, C04, C06 (run cycle-001); panel re-scores are appended below.
+Burning-Fist Minotaur | needs-=discard ps=4 | C02 seed 283353: "{1}{R}, Discard a card:" makes it the discard outlet itself; the gap rested on the wrong need
+Mageta the Lion | needs-=discard ps=4 | C04 seed 189748: its own ability is the discard ("Discard two cards: Destroy all creatures"); score left to the panel
+Chandra Ablaze | needs-=discard ps=5 | C04 seed 189748: her +1 is the discard; she wants red cards, not outlets; score left to the panel
+Ornery Tumblewagg | needs-=vehicles | C04 seed 189748: a Mount with Saddle 2, crewed by ordinary creatures; never wants Vehicles
+Preston, the Vanisher | needs=reanimation | C04 seed 669868: triggers only on nontoken creatures that weren't cast, so tokens never help; reanimation is the nearest existing source (flicker has no tag yet)
+Armguard Familiar | needs-=equipment ps=4 | C06 seed 990644: it is the Equipment itself (Reconfigure); other Equipment does nothing for it
+Infested Fleshcutter | needs-=equipment ps=4 | same pattern as Armguard Familiar: an Equipment tagged as needing Equipment
+Pathway Arrows | needs-=equipment ps=2 | same pattern
+Jousting Lance | needs-=equipment ps=2 | same pattern
+Magebane Armor | needs-=equipment ps=3 | same pattern
+Transmogrant's Crown | needs-=equipment | same pattern; its sacrifice need stays
+Earth Kingdom Protectors | needs+=tribe-ally ps=3 | C04 seed 669868: its only ability protects "another target Ally you control"
+Homing Sliver | ps=4 needs+=tribe-sliver | C06 seed 197994: gives every Sliver in hand slivercycling; a tutor engine only in a Sliver deck
+Staunch Crewmate | pu=3 ps=5 needs+=artifacts | C02 seed 283353: only finds "an artifact or Pirate card"; a 2/1 for 2 without them
+Slimebind | roles+=removal | C06 seed 990644: "Flash / Enchanted creature gets -4/-0" neutralizes an attacker like Chant of the Skifsang, which has the role
+Fallen Ferromancer | needs-=poison | C06 seed 197994: "{1}{R}, {T}: deals 1 damage to any target" with infect is a repeatable -1/-1 pinger, good with no other poison cards; score left to the panel
+Fall of the Titans | pu=5 ps=6 needs=second-spell | panel: 5/6 5/6 5/6 (was 5/5); queued because: critic C02: Scored 5, but it is an instant dealing 'X damage to each of up to two targets'
+Sword of Vengeance | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: critic C04: Scored 4 next to Greatsword of Tyr 6 and Inquisitorial Rosette 6, yet 'Equippe
+Bloodline Bidding | pu=2 ps=6 needs=graveyard | panel: 2/5 2/6 2/5 (was 2/6); queued because: critic C06: 8-mana sorcery that returns only creature cards of one chosen type; in a two-c
+Tezzeret's Touch | pu=1 ps=5 needs=artifacts | panel: 1/5 1/5 1/5 (was 1/4); queued because: critic C06: With artifacts it is a 3-mana aura that turns a Golden Egg or Powerstone into 
+Fallen Ferromancer | pu=5 ps=6 needs=poison | panel: 5/6 5/5 5/6 (was 4/4); queued because: critic C06: '{1}{R}, {T}: This creature deals 1 damage to any target' with infect, so each
+Treacherous Urge | pu=2 ps=4 needs=sac-outlet | panel: 2/4 2/4 2/4 (was 3/4); queued because: discovery taggers disagree with the pipeline about the need 'sacrifice'
+Run for Your Life | pu=2 ps=4 needs=graveyard | panel: 3/4 3/4 2/3 (was 2/2); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Alpha Kavu | pu=2 ps=3 needs=tribe-kavu | panel: 2/3 2/3 2/3 (was 2/2); queued because: discovery taggers disagree with the pipeline about the need 'tribe-kavu'
+Wildheart Invoker | pu=5 ps=5 | panel: 5/5 5/5 5/6 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'ramp'
+Teleportal | pu=3 ps=4 needs=creatures | panel: 3/4 3/4 3/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Overbeing of Myth | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'card-draw'
+Rush of Knowledge | pu=3 ps=5 needs=has:permanent+mv>=5 | panel: 3/5 3/5 4/5 (was 5/5); the need they described in words, written as an exact filter
+Insectoid Exterminator | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'sacrifice'
+Gastal Thrillseeker | pu=5 ps=5 | panel: 5/6 5/6 5/6 (was 4/4); queued because: gap 4->5 waits on proposed tag ['speed']
+Gastal Raider | pu=4 ps=4 | panel: 4/5 4/5 4/5 (was 3/3); queued because: gap 3->4 waits on proposed tag ['speed']
+Dairy Cow | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Guiltfeeder | pu=3 ps=5 needs=mill | panel: 3/5 3/4 4/6 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Terisiare's Devastation | pu=3 ps=6 needs=artifacts | panel: 5/6 4/6 3/6 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Worldly Counsel | pu=3 ps=4 needs=multicolor | panel: 3/4 3/5 3/4 (was 2/2); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Plunge into Darkness | pu=3 ps=3 | panel: 3/3 3/4 3/4 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Skybox Ferry | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Struggle // Survive | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Swooping Pteranodon | pu=7 ps=8 needs=sac-outlet | panel: 7/8 7/7 7/8 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Rock Slide | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Hollowhenge Overlord | pu=8 ps=8 | panel: 8/8 8/8 8/9 (was 7/7); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Gluntch, the Bestower | pu=3 ps=3 | panel: 3/3 3/3 4/4 (was 5/5); queued because: annotator marked low confidence
+Meteor Storm | pu=3 ps=3 | panel: 3/3 3/4 3/3 (was 2/2); queued because: annotator marked low confidence
+Hallar, the Firefletcher | pu=3 ps=6 needs=kicker | panel: 3/6 3/6 3/6 (was 3/5); queued because: annotator marked low confidence
+Donate | pu=1 ps=1 | panel: 1/1 1/2 1/2 (was 2/3); the 'sacrifice' need two panelists reached for is a near-miss, dropped by the lead
+Roost of Drakes | pu=3 ps=6 needs=kicker | panel: 3/6 3/6 3/6 (was 2/5); queued because: annotator marked low confidence
+The Cyber-Controller | pu=6 ps=6 needs=artifacts | panel: 6/7 7/7 5/6 (was 3/6); queued because: annotator marked low confidence
+Weftwalking | pu=2 ps=2 | panel: 2/2 2/2 4/4 (was 4/4); queued because: annotator marked low confidence
+Volatile Stormdrake | pu=7 ps=8 needs=energy | panel: 7/8 7/8 7/8 (was 7/7); queued because: annotator marked low confidence
+Phage the Untouchable | pu=6 ps=6 | panel: 7/7 6/6 6/6 (was 1/4); queued because: annotator marked low confidence
+Ghalta the Immovable | pu=2 ps=6 needs=high-toughness | panel: 2/6 2/6 2/6 (was 2/5); queued because: annotator marked low confidence
+Case of the Uneaten Feast | pu=1 ps=5 needs=lifegain | panel: 3/5 2/4 2/5 (was 1/3); queued because: annotator marked low confidence
+Eiganjo Free-Riders | pu=3 ps=6 needs=etb | panel: 5/6 4/6 4/6 (was 3/3); queued because: annotator marked low confidence
+The Clone Saga | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Nadu, Winged Wisdom | pu=6 ps=8 needs=heroic | panel: 6/8 6/8 6/8 (was 5/7); queued because: annotator marked low confidence
+Mageta the Lion | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 4/4); queued because: cycle 001: critic finding or the discard-outlet-needs-discard pattern
+Chandra Ablaze | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 5/5); queued because: cycle 001: critic finding or the discard-outlet-needs-discard pattern
+Hell Mongrel | pu=4 ps=5 needs=discard | panel: 4/5 4/5 4/5 (was 3/5); queued because: cycle 001: critic finding or the discard-outlet-needs-discard pattern
+Lotleth Troll | pu=5 ps=6 needs=discard | panel: 5/6 5/6 5/5 (was 4/6); queued because: cycle 001: critic finding or the discard-outlet-needs-discard pattern
+Psychic Frog | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/8); queued because: cycle 001: critic finding or the discard-outlet-needs-discard pattern

@@ -25,6 +25,7 @@ export const DEFAULT_CONFIG = {
   offColorByPick: [{ until: 6, v: 0.7 }, { until: 9, v: 0.5 }, { until: 12, v: 0.4 }],
   splashValue: 0.75,        // a splashable off-color card when fixing for it exists
   pivotUntil: 6,            // picks 1-6 may offer full pivots; later only flex/splash
+  flexOffSplashable: false, // experiment 002: from pivotUntil on, a flex bundle's off-color card must have a single off-color pip
   phases: [
     { until: 3, templates: [["open", "open", "open"]] },
     { until: 6, templates: [["plan", "spike", "pivot"], ["plan", "toolkit", "pivot"], ["toolkit", "spike", "pivot"]] },
@@ -33,7 +34,7 @@ export const DEFAULT_CONFIG = {
   ],
   needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
   // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
-  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4 },
+  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-cast": 4, speed: 6 },
   // Experiments: offer-logic changes live behind a setting until an A/B run (tools/ab.mjs) earns them a default.
   latePackageLive: true,    // after the pivot window, build package bundles only around themes the pool already has (experiment 001, kept)
   maxNeedBoost: 6,          // cap on stacked need boosts for one card
@@ -43,7 +44,7 @@ export const DEFAULT_CONFIG = {
   creatureTarget: 15,
   rareTarget: [2, 5],
   needyGap: 2,              // ps - pu at which a card must come with support
-  supportThreshold: { default: 4, spells: 6, creatures: 12, multicolor: 3, "card-draw": 4, "big-creatures": 4, burn: 3 },
+  supportThreshold: { default: 4, spells: 6, creatures: 12, multicolor: 3, "card-draw": 4, "big-creatures": 4, burn: 3, "sac-outlet": 2, "opp-discard": 3 },
 };
 
 const COLORS = ["W", "U", "B", "R", "G"];
@@ -51,7 +52,7 @@ const COLORS = ["W", "U", "B", "R", "G"];
 const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall", "interaction", "etb", "fliers", "high-toughness", "second-spell", "scry",
   "kicker", "tap-ability", "attack-trigger", "transform", "x-spells", "mill", "colorless-mana", "heroic", "discard", "bounce", "tapper", "opp-discard"]);
 // Parent tags: a card with the child tag also has the parent (see data/tags-v1.json "parents").
-export const PARENTS = { removal: "interaction", burn: "interaction", counterspell: "interaction", sweeper: "interaction", bounce: "interaction", tapper: "interaction", "opp-discard": "interaction" };
+export const PARENTS = { removal: "interaction", burn: "interaction", counterspell: "interaction", sweeper: "interaction", bounce: "interaction", tapper: "interaction", "opp-discard": "interaction", steal: "interaction" };
 const TUTOR_BROAD = { artifact: "artifacts", enchantment: "enchantments", equipment: "equipment", creature: "creatures" };
 export const nameKey = (c) => c.name.split(" // ")[0].replace(/ /g, "_");
 const isStructured = (t) => t.startsWith("card:") || t.startsWith("has:");
@@ -135,11 +136,15 @@ export function prepareCards(raw) {
     if (/return [^.]*creature cards? [^.]*from (a|your|any|target player's) graveyards? to the battlefield|put [^.]*creature card [^.]*from (a|your) graveyard onto the battlefield/i.test(text)) is.add("reanimation");
     if (/\b(put|with|distribute) [^.]*-1\/-1 counters?/i.test(text)) is.add("minus-counters");
     // Spells and Auras that target your own creature (reminder text and Equipment don't count).
-    if (!c.creature && !/Equipment/.test(ty) && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(text.replace(/\([^)]*\)/g, ""))) is.add("heroic");
+    // An Aura meant for the opponent's creature (shrinks it, locks it down, takes it) is not one.
+    const noRem = text.replace(/\([^)]*\)/g, "");
+    const debuffAura = /Aura/.test(ty) && /enchanted creature (gets -\d+\/|can't (attack|block)|doesn't untap|loses all|is a |becomes a )|you control enchanted creature|enchant creature (an opponent controls|you don't control)/i.test(noRem) && !/enchanted creature gets \+|target creature you control/i.test(noRem);
+    if (!c.creature && !/Equipment/.test(ty) && !debuffAura && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(noRem)) is.add("heroic");
     if (/\{E\}/.test(text)) is.add("energy");
     if (/Lesson/.test(ty)) is.add("lessons");
     if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
     if (/oil counter/i.test(text)) is.add("oil");
+    if (/start your engines|max speed/i.test(text)) is.add("speed"); // cycle 001: speed cards want each other and a fast deck
     if (has("Connive") || /\bconnives?\b/i.test(text)) is.add("connive");
     if (/Planeswalker/.test(ty)) is.add("planeswalkers");
     if (!c.creature && !c.land && c.cmc <= 2 && /Instant|Sorcery/.test(ty)) is.add("second-spell");
@@ -151,9 +156,30 @@ export function prepareCards(raw) {
     const own = text.replace(/"[^"]*"/g, ""); // without abilities this card grants to other things
     if (text.split(/[.\n]/).some((s) => /\breturn\b[^.]*\bto (its|their) owners?'s? hands?/i.test(s) && /\b(target|each|all)\b/i.test(s) && !/you control|you own|exiled|graveyard/i.test(s))) is.add("bounce");
     if (/(?:^|[\s(])tap (?:up to \w+ )?target (?!creature you control|permanent you control|land you control|artifact you control)/im.test(text)) is.add("tapper");
-    if (/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) is.add("opp-discard");
+    if (/(target|each) (player|opponent)s? discards|opponent discards|(target|each) (player|opponent)[^.]*(reveals? (their|his or her) hand|'s hand)[^\n]*(that player|they) discards? (that|those|it\b)/i.test(text)) is.add("opp-discard");
     // Bounce is its own kind of interaction, not removal.
     if (is.has("bounce") && !/destroy|exile|damage|gets? [-+]\d+\/-\d|fights?|sacrifices?|on (the )?(top|bottom) of/i.test(text)) roles.delete("removal");
+    // --- Tags adopted in cycle 001 (from discovery taggers and playtest critics) ---
+    const bare = own.replace(/\([^)]*\)/g, ""); // no reminder text, no abilities granted to other things
+    // Steal: takes control of something an opponent has. (Not "its owner gains control" or taking back what you own.)
+    const stealS = bare.split(/[.\n]/).filter((s) => /\b(gain control of|exchange control of)\b/i.test(s) && !/\b(opponent|player|controller|owner)s? gains? control|you own\b|gain control of this\b/i.test(s));
+    if (stealS.length) is.add("steal");
+    const threaten = stealS.some((s) => /until end of turn/i.test(s));
+    // Sacrifice outlet: sacrificing your own creature or permanent is a cost you can pay on demand (an ability cost or an additional cost).
+    // Known misses: outlets worded as an effect ("you may sacrifice a creature. If you do, ...").
+    const outletCost = bare.match(/(?:^|\n|[,\u2014] ?)sacrifice (?:a|an|another|two|three|x|any number of) ([^:.\n]*?)(creature|artifact|permanent|token)s?[^:.\n]*:/i)
+      || bare.match(/as an additional cost to cast this spell, sacrifice (?:a|an|another|two|x) ([^.\n]*?)(creature|artifact|permanent)/i);
+    if (outletCost) is.add("sac-outlet");
+    // Graveyard-cast: the card can be cast or brought back from your own graveyard by itself.
+    if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover") || /\b(cast|play) this (card|spell) from your graveyard\b/i.test(bare)) is.add("graveyard-cast");
+    // Mana sink: a permanent with an activated ability costing five or more mana (or X) that it can use again and again.
+    if (!/Instant|Sorcery|Planeswalker/.test(ty.split(" // ")[0]) && bare.split("\n").some((l) => {
+      const m = l.match(/^([^:"]*\{[^:"]*):/);
+      if (!m || /sacrifice this|exile this|return this|: add \{|activate only once\b(?! each)/i.test(l) || l.toLowerCase().includes("sacrifice " + front.toLowerCase())) return false;
+      let mv = 0;
+      for (const sym of m[1].match(/\{[^}]+\}/g) || []) mv += sym === "{X}" ? 5 : /^\{\d+\}$/.test(sym) ? +sym.slice(1, -1) : /^\{[TQES]\}$/.test(sym) ? 0 : 1;
+      return mv >= 5;
+    })) is.add("mana-sink");
     for (const t of [...roles, ...is]) if (PARENTS[t]) is.add(PARENTS[t]);
     const subj = [...new Set(["this creature", "this permanent", "this artifact", "this enchantment", "this vehicle", "this land", front, front.split(",")[0]])]
       .map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
@@ -163,6 +189,17 @@ export function prepareCards(raw) {
     if (has("Transform", "Daybound", "Disturb", "Craft") || /\b(transforms?|meld(s|ed)?)\b/i.test(text)) is.add("transform");
     let needs = (c.needs || []).slice();
     // Needs that can be read from the card's own text.
+    const need = (t) => { if (!needs.includes(t)) needs.push(t); };
+    // A temporary steal keeps the creature only if you can sacrifice it; an outlet wants fodder.
+    if (threaten) { need("sac-outlet"); if (!/sacrific/i.test(bare)) needs = needs.filter((t) => t !== "sacrifice"); } // fodder doesn't help; an outlet does
+    if (/whenever you sacrifice (a|an|another|one or more) (other )?(nontoken )?(creatures?|permanents?|artifacts? or creatures?|creatures? or artifacts?)/i.test(bare) && !outletCost) need("sac-outlet");
+    // Payoffs for the opponent discarding want the cards that make them discard.
+    if (/whenever (an opponent|a player|one or more opponents|each opponent) discards|opponent has (no|one or fewer|two or fewer) cards in hand/i.test(bare) && !is.has("opp-discard")) need("opp-discard");
+    // "Your second spell each turn" wants cheap spells of any kind, not instants and sorceries as such.
+    if (/second spell each turn/i.test(bare)) { need("second-spell"); if (!/instant|sorcery|noncreature/i.test(bare)) needs = needs.filter((t) => t !== "spells"); }
+    if (outletCost && /creature|permanent/i.test(outletCost[2]) && !/artifact|token|treasure|food|clue/i.test(outletCost[1])) need("sacrifice");
+    // Repeatable untappers want creatures with tap abilities (one-shot tricks and threaten effects don't count).
+    if (!/Instant|Sorcery|Planeswalker/.test(ty.split(" // ")[0]) && !stealS.length && bare.split("\n").some((l) => /(:|whenever|at the beginning)[^\n]*\buntap (another |up to \w+ )?(other )?target (creature|permanent)\b(?! an opponent)|(:|whenever|at the beginning)[^\n]*\buntap (all|each) (other )?(creatures|permanents) you control|: untap enchanted creature/i.test(l))) need("tap-ability");
     if (/commit(s|ted)? a crime/i.test(text)) { is.add("crime"); if (!needs.includes("interaction")) needs.push("interaction"); }
     if (/\b(named|Melds with|Partner with) /.test(text)) {
       names ||= new Set(raw.map((x) => x.name.split(" // ")[0]));
@@ -554,7 +591,9 @@ function buildBundle(state, kind, p) {
   if (style === "flex") {
     // Two cards in your colors (leaning on your main color) plus one interesting card from outside them.
     const offCols = COLORS.filter((x) => !plan.includes(x));
-    const off = add(cached("flex:" + key(plan), () => offCols.flatMap((x) => draw(state, ix.mono[x], Math.ceil(cfg.shortlistSize / 3)))),
+    // Late in the draft the outside card has to be one a two-color deck could really splash: a single off-color pip.
+    const offList = cached("flex:" + key(plan), () => offCols.flatMap((x) => draw(state, ix.mono[x], Math.ceil(cfg.shortlistSize / 3))));
+    const off = add(cfg.flexOffSplashable && pick >= cfg.pivotUntil ? offList.filter((c) => splashColor(c, plan)) : offList,
       (c) => nw(c) * Math.pow(c.pu / 4, 2) * (1 + (p.color[c.colors[0]] > 0 ? 0.5 : 0)));
     if (!off) return null;
     splash = off.colors[0];
