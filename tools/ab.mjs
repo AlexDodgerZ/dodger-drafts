@@ -23,7 +23,7 @@ if (cmd === "sim") {
   const a = runSim(["/tmp/ab-empty.json"], "/tmp/ab-a.json"), b = runSim([ovPath], "/tmp/ab-b.json");
   const pct = (x) => (100 * x).toFixed(1) + "%";
   const rows = [["viable decks", "viable", pct, 1], ["deck score", "score", (x) => x.toFixed(1), 1], ["synergy realized", "synergyRealized", pct, 1], ["2-5 rares", "raresOk", pct, 1],
-    ["late packages on a theme the pool has", "latePkgLive", pct, 1], ["late off-color cards that can't be splashed", "lateOffHard", pct, -1], ["lopsided offers", "lopsided", pct, -1], ["late pivots", "latePivot", pct, -1], ["unsupported synergy offers", "needyBad", String, -1], ["failed offers", "failed", String, -1]];
+    ["late packages on a theme the pool has", "latePkgLive", pct, 1], ["offers continuing a pool thread", "threadKept", pct, 1], ["offers continuing the thread just started", "freshKept", pct, 1], ["new build-arounds offered with nothing for them", "needyAlone", pct, -1], ["late off-color cards that can't be splashed", "lateOffHard", pct, -1], ["lopsided offers", "lopsided", pct, -1], ["late pivots", "latePivot", pct, -1], ["unsupported synergy offers", "needyBad", String, -1], ["failed offers", "failed", String, -1]];
   console.log(`Overrides: ${JSON.stringify(overrides)}   (${N} drafts per bot, same seeds)\n`);
   console.log("measure".padEnd(40), "bot       before     after     change");
   for (const [label, k, fmt, good] of rows) for (const bot of Object.keys(a.bots)) {

@@ -1,7 +1,7 @@
 // Headless simulation harness for the bucket draft engine.
 // Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor, threads, continuesThread, lonelyNeedy } from "./engine.js";
 
 const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2], "utf8")));
 const N = +(process.argv[3] || 500);
@@ -36,17 +36,25 @@ const deckCount = new Map();
 let draftTotal = 0;
 for (const bot of Object.keys(BOTS)) {
   const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
-    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
+    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
   const memory = []; // seen-card sets from this simulated player's last 3 drafts
   for (let d = 0; d < N; d++) {
     const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
     const st = createDraft(cards, seed, overrides, new Set(memory.flatMap((s) => [...s])));
     const pr = rng(seed ^ 0x5eed);
     try {
+      let prevThreads = new Set();
       while (!isDone(st)) {
         const offer = nextOffer(st);
         for (const b of offer.bundles) for (const c of b.cards) offerCount.set(c.id, (offerCount.get(c.id) || 0) + 1);
         const poolProfile = profile(st.pool);
+        // Alex's principles: does some bundle continue a thread the pool has, and the thread the last pick started?
+        const th = threads(st.pool), fresh = [...th].filter((t) => !prevThreads.has(t));
+        const keeps = (ts) => offer.bundles.some((b) => ts.some((t) => continuesThread(b.cards, t)));
+        if (th.size) { R.threadOffers++; if (keeps([...th])) R.threadKept++; }
+        if (fresh.length) { R.freshOffers++; if (keeps(fresh)) R.freshKept++; }
+        prevThreads = th;
+        for (const b of offer.bundles) { const l = lonelyNeedy(b.cards, poolProfile); R.needyFresh += l.fresh.length; R.needyAlone += l.alone.length; }
         const plan = poolProfile.top;
         for (const b of offer.bundles) {
           R.bundles++;
@@ -130,8 +138,11 @@ for (const c of cards) { const k = c.pu; byPu[k] ??= { n: 0, deck: 0 }; byPu[k].
 console.log("Deck appearances per card, by raw power:", Object.entries(byPu).map(([k, v]) => `${k}:${(v.deck / v.n / draftTotal * 100).toFixed(1)}%`).join("  "));
 console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort((a, b) => b[1] - a[1]).map(([k, v]) => k + " " + v).join(", "));
 
+console.log("\nAlex's offer principles (targets, not yet guardrails):");
+console.log("bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)");
+for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.threadKept, R.threadOffers).padStart(22), pct(R.freshKept, R.freshOffers).padStart(38), pct(R.needyAlone, R.needyFresh).padStart(44), (R.needyAlone / Math.max(1, N - R.failed)).toFixed(1).padStart(18));
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
-const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), synergyRealized: R.synergyRealized / R.deckCards }; };
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
 const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
 const limits = [
   ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],

@@ -38,7 +38,8 @@ The state files are `data/playtests/RUN/<seed>.json`, one per seed; yours are th
 
 For each pick, before choosing, jot down in those notes what a person at the table would think:
 - Is each bundle a coherent thing to take, or three unrelated cards?
-- Does a card obviously need other cards to be worth playing, and are those cards in the bundle or already in your pool?
+- Does a card obviously need other cards to be worth playing, and are those cards in the bundle or already in your pool? Alex's rule: a card you wouldn't take without support (a tribal payoff with none of its tribe) must come with at least one supporting card. Note every one that comes alone.
+- If your pool has started a theme (you took a build-around last pick or earlier), does at least one bundle clearly continue it, with most of its cards? Right after you start one there should be a couple of ways to go further. Note every pick where the thread is dropped.
 - Is there a real choice, or is one bundle plainly best or all three plainly wrong for this pool?
 - From pick 7 on: do the bundles serve the deck you are building, with at most a splash or one flexible card, or are they pulling you into new colors?
 - What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?

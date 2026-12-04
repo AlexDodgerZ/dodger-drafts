@@ -13,14 +13,16 @@ Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/impro
 
 ## 1. Choose one hypothesis
 
-Pick the offer problem with the most evidence: something Alex said first, then a theme several playtest drafts share, then the backlog. Write it in `data/experiments/NNN-short-name/README.md` before touching code:
+Pick the offer problem with the most evidence: something Alex said first, then a theme several playtest drafts share, then the backlog. Alex's stated principles have standing measures, printed by `engine/sim.mjs` under "Alex's offer principles" with targets in `docs/improvement-process.md` (an offer continues the pool's thread; a build-around never comes without support). Any of them short of its target comes before everything else. Write it in `data/experiments/NNN-short-name/README.md` before touching code:
 
 - **Problem**: what goes wrong, with the seeds and picks where it was seen.
 - **Hypothesis**: one sentence, "if the engine did X, then Y would stop happening".
 - **Measure**: the number that should move, and which way. If no existing measure captures it, add one to `engine/sim.mjs` first and record its baseline; a change with no measure can't be judged.
 - **Risk**: what could get worse (fewer real choices, less variety, a starved bundle style).
 
-One experiment per cycle. Two changes at once can't be told apart.
+One experiment at a time. Two changes at once can't be told apart, so when a cycle runs more than one (it may, for Alex's principles), finish and decide the first before starting the second.
+
+For a principle of Alex's the question is not whether to do it but how: if the first way of doing it makes other measures clearly worse, try a second way in the same cycle rather than dropping it, and say in the report what each cost.
 
 ## 2. Implement it behind a setting
 

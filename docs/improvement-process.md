@@ -45,6 +45,8 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - Tags have parents: `interaction` covers removal, burn, counterspell, sweeper, bounce, tapper, opp-discard, steal.
 - A card is scored in a deck of its own colors: three-color cards, gold cards and off-color activations get one flat score, and colors are never a need. `multicolor` is kept for text that asks for many colors and for cards that fix a whole mana base (Chromatic Lantern, but not a single any-color mana source such as Hardbristle Bandit).
 - A card that works from the graveyard (`graveyard-ability`) likes looting and self-mill; evasion-granters and saboteurs want each other (Beetle, Legacy Criminal; Scroll Thief).
+- **Keep the thread going.** When the pool has a theme (a build-around was taken), at least one bundle in each offer should clearly be mostly about that theme, and right after the pick that started it there should be a couple of ways to go further. Take Multiclass Baldric and the next offer should ask "want to keep pulling at the party thread?"; take Bellowing Tanglewurm and green creatures should keep coming.
+- **A build-around never comes alone.** A card you would not want without support (Perimeter Enforcer without another Detective) is only offered in a bundle that holds at least one card supporting it, unless the pool already has that support. This holds for any gap, not only large ones.
 - Wants are not gaps: a pairing the engine reads from the text (the two lines above, outlets and fodder, untappers and tap abilities) decides what a card is offered with, but a supported score rests only on the needs it was scored for (`gapNeeds` in the engine).
 - Matching is not only is-to-needs. Like wants like (a second mana creature, another crime card), and cards that share a need belong together.
 - A need is not a tag when it can be computed: expensive cards are not tagged "needs ramp"; the engine reads mana value.
@@ -55,6 +57,14 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - Synergy cards must come with support. Late picks flex or splash, they don't pivot. 2-5 rares per deck. Weak cards still make decks.
 
 ## Measures (tracked in every cycle report)
+
+**Alex's offer principles** are printed by `engine/sim.mjs` under the guardrails. They are targets until met, then they become guardrails:
+
+| Measure | 3 Dec 2026 | Target |
+| --- | --- | --- |
+| Offers where some bundle continues a thread the pool has (two of its three cards feed it or ask for it) | 71-82% | 95% |
+| Offers right after a thread was started that continue that thread | 42% | 90% |
+| Build-arounds the pool has nothing for, offered in a bundle with nothing for them either | 33-39% (about 3 per draft) | under 5% |
 
 - **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
 - **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).

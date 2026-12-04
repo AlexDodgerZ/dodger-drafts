@@ -2,6 +2,12 @@
 
 Work the improvement cycle draws from. Add items at the bottom; delete them when done (the cycle report records what was done).
 
+## First for the next cycle: Alex's two offer principles (3 Dec 2026)
+Both are stated in `docs/improvement-process.md`, both have measures in the sim, and both are far from target. His flags: issue #1 (seed 178941, pick 2: nothing continued the party after Multiclass Baldric; Perimeter Enforcer came with no Detective) and issue #2 (Nemesis Phoenix: cull).
+- **Keep the thread going** (42% of offers continue a thread just started; target 90%). Idea: while the pool has a live thread, reserve one bundle slot for a package on it, and two slots on the pick right after it starts. Check that an alternation need such as Baldric's `tribe-cleric|rogue|warrior|wizard` is treated as a thread and finds its creatures.
+- **A build-around never comes alone** (a third of fresh build-arounds have nothing for them; target under 5%). Idea: `needyGap` 2 -> 1 and require an in-bundle supporter whenever the pool has none, in every bundle style (the flagged bundle was a "spike"); a card that can't be given a supporter is swapped out.
+- These two do not count against the one-experiment budget, but each runs as its own experiment, one after the other.
+
 ## From Alex's first examples (3 Dec 2026)
 - `wincon` is curated and only Grave Titan has it. Targeted pass: cards with raw score 7+ that can win alone (large evasive or resilient threats, planeswalkers that take over, alternate win conditions). Then use it: a pool with no wincon by pick 7 should see them more.
 - `interaction` as a need: crime cards get it by rule. Check other cards that reward targeting or answering the opponent.

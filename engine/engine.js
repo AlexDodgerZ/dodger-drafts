@@ -405,6 +405,23 @@ export function effValue(card, p, cfg = DEFAULT_CONFIG) {
 }
 
 // Synergy rule: a card that needs support must find it in the pool or in its own bundle.
+// --- Alex's two offer principles (3 Dec 2026), as things that can be counted ---
+// Threads: the specific things the pool's build-arounds ask for. An offer should let you keep pulling a thread you started
+// (Multiclass Baldric: more of the party; Bellowing Tanglewurm: green creatures).
+export function threads(pool) {
+  const s = new Set();
+  for (const c of pool) if (c.ps > c.pu) for (const t of c.gapNeeds || c.requires) if (!GENERIC.has(t)) s.add(t);
+  return s;
+}
+// A bundle continues a thread when most of it (two of three cards) feeds it or asks for it.
+export function continuesThread(cards, t) { return cards.filter((c) => contributes(c, t) || c.requires.includes(t)).length >= 2; }
+// Build-arounds the pool has nothing for yet. `alone` are the ones whose bundle has nothing for them either
+// (Perimeter Enforcer without another Detective): cards nobody wants to take.
+export function lonelyNeedy(cards, pp) {
+  const specific = (c) => (c.gapNeeds || c.requires).filter((t) => !GENERIC.has(t));
+  const fresh = cards.filter((c) => c.ps > c.pu && specific(c).length && specific(c).every((t) => supportFor(t, pp) === 0));
+  return { fresh, alone: fresh.filter((c) => !cards.some((m) => m !== c && specific(c).some((t) => contributes(m, t)))) };
+}
 export function needyUnsupported(cards, pool, cfg = DEFAULT_CONFIG, pp = profile(pool)) {
   return cards.filter((c) => c.ps - c.pu >= cfg.needyGap && supportFraction(c, pp) < 0.5
     && !cards.some((m) => m !== c && c.requires.some((t) => contributes(m, t))));
