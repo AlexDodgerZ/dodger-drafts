@@ -42,6 +42,8 @@ For each pick, before choosing, jot down in those notes what a person at the tab
 - If your pool has started a theme (you took a build-around last pick or earlier), does at least one bundle clearly continue it, with most of its cards? Right after you start one there should be a couple of ways to go further. Note every pick where the thread is dropped.
 - Is there a real choice, or is one bundle plainly best or all three plainly wrong for this pool?
 - From pick 7 on: do the bundles serve the deck you are building, with at most a splash or one flexible card, or are they pulling you into new colors?
+- Read every card you take the way a player does and write down what its text makes you look for, even when the card is fine alone (a card that mentions Dragons makes you want a Dragon; a flashback card makes you want looting or mill; "return a creature you control to its owner's hand" makes you want enters abilities). Alex's rule: you should see at least one such card sooner rather than later. Note what you were looking for and at which pick, if ever, it came.
+- Mana curve: after picks 4, 8 and 12 write how many nonland cards your pool has at 1-2, 3, 4 and 5 or more mana. A strong limited deck averages between 2 and 3. Note when you needed cheap plays and none were on offer, or when the offers kept pushing expensive cards at a pool that was already top-heavy.
 - What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?
 
 Then pick as your persona would. Finish all your seeds blind before revealing any of them: once you have seen the engine's scores for one draft, you can't unsee how it rates cards.
@@ -56,7 +58,7 @@ Tag definitions are in `data/tags-v1.json` (for example, the `sacrifice` need me
 
 This shows every offer with the bundle kinds, each card's scores (`unsupported→supported`), its is-tags, roles and needs, how well your pool supported it, which bundle the engine's own drafters would take, and the deck the engine would build from your pool. Go through it against your blind notes and look for:
 
-- **tag**: a need or is-tag that the card's text doesn't justify, or one that is missing. Computed tags come from text rules, so a wrong one usually means a rule misfired: report those as **rule**, with the card as the example.
+- **tag**: a need or is-tag that the card's text doesn't justify, or one that is missing. Go through the list of things your blind notes say each card made you look for: every one the engine's needs line lacks is a finding (say what in the text points at it). Computed tags come from text rules, so a wrong one usually means a rule misfired: report those as **rule**, with the card as the example.
 - **score**: a card whose score is off by 2 or more against the anchor cards or against clearly comparable cards you saw. Especially: a build-around with equal scores (the gap is missing), or a gap resting on the wrong need.
 - **offer**: a bundle or a whole pick that the engine got wrong even though the card data is right: a synergy card without its support, a late pivot, a non-choice, three bundles too alike, a deck need that never got offered.
 - **cull**: a card nobody should ever be offered in this format.
