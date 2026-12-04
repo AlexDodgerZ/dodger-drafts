@@ -2,22 +2,26 @@
 
 Work the improvement cycle draws from. Add items at the bottom; delete them when done (the cycle report records what was done).
 
-## Done in cycle 003
-Alex's flags in issues 3 and 4 are closed. Experiments 005 (tribal threads), 006 (early color), 007 (main thread gets the slot) and 008 (11-creature floor in the suggested deck) are kept; guardrails are 13. Cull batch 003 applied (153 cut). Tags `ring` and `cast-from-exile` added.
+## Done in cycle 004
+Alex's answers applied (batch 004 cut, graveyard effects, no automatic deck). Every card with rules text read for needs and wants (`data/needs/read.txt`); experiments 009 (curve) and 010 (sooner rather than later) kept; guardrails are 15; tags `auras`, `cycling`, `treasure`, `defender`, `gold`.
 
 ## Next
-- **Cull batch 004** (45 cards: 22 initiative, 15 conjure wording, 6 critic singles, 2 meld results) is with Alex: https://claude.ai/artifact/4FHQ4KxwFr4HmbofzqLMY2 . Apply with `python3 tools/cull_batch.py apply 004-digital-initiative-and-singles EDITED.csv` once he has marked it.
-- **Self-named cards**: 24 of the 29 queued in cycle 003 got a gap for their copies. Queue the other 60 or so with flat scores (`copies` set and `ps == pu` after `prepareCards`).
-- **Synergy realized fell** from 23.2% to 21.7% of the synergy drafter's deck cards in cycle 003 with no guardrail on it. Find which change did it (suspects: the creature floor swapping out supported noncreatures; thread bundles leaning to stronger cards) before adding more offer changes.
+- **Supported synergy cards in decks fell two cycles running** (synergy drafter 23.2% -> 21.3% -> 20.3%; loyal 24.4% -> 20.5% in cycle 004) with no guardrail on it. Find the cause before another offer change: run the sim with one setting off at a time (`deckLean`, `deckTopCap`, `mvWeight`, `specificFirst`, `deckCreatureFloor`, `threadByWeight`). Alex cares about themes, so this is the first thing to do.
+- **448 cards a reader says need something, with equal scores**: the panel gave a gap to 44 of 60 sampled. Queue 120 a cycle (list: cards with `rneeds` and `ps == pu` in `data/cards.json`), or all at once if Alex says so (asked in the cycle 004 report).
+- **Splash and flex bundles have nearly vanished** (critic C05, cycle 004: one of each in 480 offers): the thread slot gives up those seats first and the pool almost always has a thread. Asked Alex whether he misses them.
+- **Treasure makers as fixing**: 145 of 330 carry the role. Asked Alex. A rule either way would make the deck builder's splash consistent.
+- **Speed**: an offer takes about 70 ms (was 41) and the first about 1.1 s (was 0.5 s) now that 16,750 cards carry wants. Limit is 100 ms. Look at `themeCards` and the index build.
+- **Unread cards**: cards added to the pool after cycle 004 have no reading. `node tools/needs_pass.mjs count` shows how many; the needs-reader skill covers them.
+- **Reader ideas without a tag** (`data/needs/ideas.json`): untap effects (23), colorless creatures and spells (36), emptying your hand (25), differently named lands (18), Clue makers (11), deathtouch creatures (9), modal spells (9), high mana value cards (9).
+- **Rules left from cycle 004 critics**: reanimation spells want big creatures (116 cards; check what readers gave them first); "Blight N" without reminder text is not `minus-counters`; a list after "named" reads only the first name (Kaldra); Gift tokens for the opponent count as yours; enters triggers worded "if you cast it" count for blink (38 cards); `colorless-mana` on cards that only sacrifice Scions (Deathless Behemoth); Compulsive Research tagged `opp-discard`.
+- **One build-around can flood a draft**: four all-Equipment bundles, no creatures, in picks 5-7 after one Equipment card (C04 seed 156140). A thread bundle should carry bodies when the pool is short of them.
+- **Deck builder**: splashes at most two cards and without checking fixing; `splashColor` counts a hybrid pip as its first color.
+- **Needs for a keyword**: `defender` is a tag now. Menace creatures (Sonorous Howlbonder) still have none.
+- Critic C02 was stopped by Opus safeguards in cycle 004 (false positive); 12 drafts were played, not 14.
 - **Main-thread slot costs to watch** (experiment 007): the power drafter's viable decks, about 3 points; decks with 2-5 rares moved around between runs (75-91%), so measure at 150 drafts before reading anything into it.
-- **Flashback wants looting and mill**: critics objected in cycles 002 and 003; asked Alex in the cycle 003 report whether only repeatable graveyard abilities should want them.
-- **Needs for a keyword** (defender, menace): asked for by the panel in three runs (Blight Pile, Vent Sentinel, Sonorous Howlbonder). `has:` cannot express keywords; add `has:creature+kw=defender` or the like.
 - **A permanent of another color** as a need (Dark Temper, critic C02 cycle 003): no tag.
-- **Deck builder**: the creature floor is in. Still open: splashes at most two cards and without checking fixing; hybrid cards now fit either color but `splashColor` still counts a hybrid pip as its first color.
-- **Meld results** in the pool with no mana cost (Ragnarok, Divine Deliverance; Titania, Gaea Incarnate): in batch 004. If Alex cuts them, drop meld results in the pool build instead of one by one.
 - `tools/discover.mjs compare` splits `card:` names that contain commas and shows the tail as a tag (`_the_thrice-called`). Panelists also drop commas from `card:` names; say how to write them in `docs/panel-brief.md`.
 - A drawback death trigger still counts as `death-trigger` for sacrifice pairing (Hypnox: sacrificing it refunds the opponent).
-- Replaying a flag: a note made before cycle 003 may not have its own draft in the log if the seed was drafted again. Notes made after carry their own log (the issue lists it under "Draft logs"); pick the log whose pick count is one less than the note's pick.
 - **Held-out examples** (Abiding Grace, Luxknight Breacher): the pipeline has all 3 is-tags and neither card's full set of needs (it lacked "a one-mana creature" for Abiding Grace and `tokens` for Luxknight Breacher). They go on the next discovery sheet unmarked.
 - **Thread slot costs to watch** (experiment 004): lopsided offers 0.7% -> 1.6%; pivot, flex and splash bundles are the ones that give way while a thread is live. If critics miss splash bundles, move `splash` later in the give-up order.
 - Offer findings from cycle-002 critics: picks 4-6 with one bundle in the pool's colors (C02 seed 225007); no fixing offered after a splash was taken (C05 seed 768020, picks 9-12); graveyard packages with almost nothing that fills the graveyard (C06 seed 930605, C03 seed 966521); `lifegain` support ignores the amount a card needs (Angelic Accord, C01 seed 620106); a pick of three weak artifact bundles (C04 seed 167714, pick 8).
