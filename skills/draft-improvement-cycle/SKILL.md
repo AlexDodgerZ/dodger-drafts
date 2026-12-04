@@ -41,6 +41,8 @@ An issue can list more than one log for a seed, because a note keeps the draft a
 
 ### 2. Teach and discover
 
+**Read.** If Alex asks about needs or synergies, or `node tools/needs_pass.mjs count` shows cards that have not been read (new cards in the pool), follow `skills/draft-needs-reader/SKILL.md` for them. A card nobody has read has only the needs text rules found.
+
 **Teach.** If `data/examples/` has examples that no rule or pass has been written for yet (the check shows `from example` or `MISSING` on teach examples), follow `skills/draft-teach-by-example/SKILL.md` for them first. Examples are the highest-value input.
 
 **Discover.** Alex wants the process to come up with tags the way he does: by reading a card's facts and text and thinking about how decks are built, not only by filling in tags that already exist. So each cycle a few agents do his exercise on a sample of cards, and the cycle looks at what they came up with that the tag list has no word for.
@@ -118,7 +120,7 @@ The site ships a slimmed card list: `tools/build_site.mjs` keeps only the fields
 
 Compare before and after. A measure that got worse without an explanation is a reason to look again before shipping.
 
-The baseline has to be the engine and data as they were when the cycle began. If the working tree has moved since (rules written while critics drafted), take it from a scratch copy: `git archive HEAD engine data/cards.json | tar -x -C /tmp/head`, and run the sim there. Use 150 drafts for the numbers that go in the report; 60 is only a smoke test. `tools/ab.mjs` writes fixed temp files, so run one A/B at a time; plain `engine/sim.mjs data/cards.json N overrides.json` runs can go side by side. Copy results out of `/tmp` as each run finishes: a container restart empties it and kills background runs.
+The baseline has to be the engine and data as they were when the cycle began. If the working tree has moved since (rules written while critics drafted), take it from a scratch copy: `git archive HEAD engine data/cards.json | tar -x -C /tmp/head`, and run the sim there. Use 150 drafts for the numbers that go in the report; 60 is only a smoke test. `tools/ab.mjs` writes fixed temp files, so run one A/B at a time; plain `engine/sim.mjs data/cards.json N overrides.json` runs can go side by side. Write results under `/home/claude`, not `/tmp`: a container restart empties `/tmp` and kills background runs. The machine has about 8 GB of memory: a sim takes 2 GB and every critic's `playtest.mjs` call takes 0.8 GB, so a sim started while seven critics draft is killed without a message (an empty output file is the sign). Take the baseline before launching critics or after they finish, and do not trust a "done" marker left by an earlier attempt.
 
 ### 9. Ship
 
