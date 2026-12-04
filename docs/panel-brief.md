@@ -25,6 +25,8 @@ Alex's spot-check of agent scores found three:
 - **Mana creatures and premium cantrips are underrated** (Llanowar Elves and Ponder are 6).
 - **Plain bodies are overrated** (a 3-mana 3/3 with no text is a 3).
 
+**Colors are not a need.** Score every card for a deck that is already in all of the card's colors, including three-color cards and cards with off-color activation costs (Alex's ruling). Cruel Ultimatum is a flat 7, not 3 rising to 7. Use `multicolor` only when the text itself asks for many colors (domain, converge) or the card fixes a whole mana base.
+
 ## Output
 
 One line per card, in sheet order, to the file you were given:
@@ -36,4 +38,4 @@ Other Card | 5 5 | -
 
 If a card deserves a gap but no existing tag says what it wants, still give the gap and write the want in plain words after a question mark: `Cauldron Familiar | 2 5 | ?food makers`. Don't force a near-miss tag onto it (not `burn` for a speed card, not `discard` for a card that wants the opponent to discard): a wrong need makes the engine offer the wrong support.
 
-Work from the sheet and the documents named above only. Do not open `data/cards.json`, any `.key.json` file, or another panelist's answers. Finish with a two-line reply: cards scored, and the three you were least sure about.
+Work from the sheet and the documents named above only. Do not open `data/cards.json`, any `.key.json` file, or another panelist's answers. Finish with a short reply: cards scored, the three you were least sure about, and anything in this brief that was unclear.

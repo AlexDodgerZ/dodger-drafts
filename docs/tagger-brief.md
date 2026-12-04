@@ -44,3 +44,5 @@ Expensive cards do not "need ramp": the engine reads mana value. Tag ramp as a n
 - Tag every card on the sheet, in order. Most cards are ordinary; say so with plain tags rather than straining for something new.
 - Write only your own answer file.
 - Finish with a short reply: cards tagged, the new tags you invented (one line each), and anything in this brief that was unclear.
+
+**Colors are not a need.** Score and tag every card for a deck that is already in all of the card's colors (Alex's ruling, 3 Dec 2026). Never give `multicolor` to a card because it is gold, three-color, or has an off-color activation cost; keep it for text that asks for many colors (domain, converge) and for cards that fix a whole mana base.

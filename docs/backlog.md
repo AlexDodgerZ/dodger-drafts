@@ -31,8 +31,8 @@ Hoser vs narrow-but-playable, station and saddle, votes and goad in one-on-one, 
 - **Vocabulary:** count of a basic land type (Corrupt is tagged devotion-B).
 
 ## Tag candidates still open (after cycle 001)
-Adopted in cycle 001: steal, sac-outlet, graveyard-cast, mana-sink, speed; untappers now need tap-ability; opp-discard became a need.
-- **A color need** (most evidence): 109 cards with one or two colors carry `multicolor` ("three or more colors") when they only want their second color (Mortipede, Elite Arrester, Vein Drinker; critic C04 and C02). Belligerent Hatchling and Dream Thief want spells of a color; Ivy Seer wants green cards in hand (tagger T3). Proposal: a structured need `color:R`, computed from off-color activation costs and "red spell" wording, then drop `multicolor` from those cards.
+Adopted in cycle 001: steal, sac-outlet, graveyard-cast (renamed graveyard-ability, Alex's word), mana-sink, speed. From Alex's Beetle example: evasion-granting, saboteur, buff (nothing wants `buff` yet). untappers now need tap-ability; opp-discard became a need.
+- **A color want**: Belligerent Hatchling and Dream Thief want spells of a color; Ivy Seer wants green cards in hand. (The 282 cards that carried `multicolor` only for their own colors were settled by Alex's ruling on 3 Dec 2026.)
 - `death-trigger`, `cost-reduction` (three taggers in trial-001; not seen in cycle-001). `death-trigger` would separate good sacrifice fodder from any token.
 - `domain` (two taggers; critics' "count of a basic land type"), `drain` (two taggers), `cheat-into-play` / `free-entry` (three taggers under two names; Satoru-style "wasn't cast" payoffs), `flicker` as a source tag (critic C04: Preston, the Vanisher has nothing to ask for; today `flicker` is an alias of the `etb` need).
 - One tagger each: `anthem`, `alpha-strike`, `opp-draw`, `hand-size`, `library-empty`, `free-cast`, `basic-type-matters`, `alt-win`, `gift`, `flash-enabler`. `ring`, `empower`: like with like, small.
@@ -40,6 +40,7 @@ Adopted in cycle 001: steal, sac-outlet, graveyard-cast, mana-sink, speed; untap
 - `has:` cannot express colors or keywords yet. There is no way to write an anti-synergy (Katabatic Winds in a deck of fliers).
 
 ## Offer experiments to try next (one per cycle)
+- **Fixers are worth more the more colors the pool plays** (Alex, Chromatic Lantern): computed like ramp and top end, with no tag. Today the engine only pairs them; their value does not rise.
 - **Mana sinks as top end**: `mana-sink` (664 cards) is computed but offers don't use it yet. Hypothesis: counting a sink like a six-drop in the ramp pairing gives ramp decks something to spend mana on.
 - **Follow-up for an early tribal or mechanic package**: critic C06 took Faeries at pick 1 (seed 990644) and saw one more Faerie in eleven picks; Slivers at pick 1 (seed 197994) and none until pick 9; poison at pick 2 and support only at picks 11-12.
 - **Suggested deck splashes without fixing**: seed 990644 (Alela, with Golden Egg benched), and two seeds in trial-001.
@@ -49,8 +50,8 @@ Adopted in cycle 001: steal, sac-outlet, graveyard-cast, mana-sink, speed; untap
 ## Rules and cards left from cycle 001
 - `card:` needs fire on riders nobody assembles (Sift Through Sands). Tribal sacrifice outlets ("Sacrifice an Elemental:") and outlets worded as effects are not `sac-outlet`. Steal abilities granted in quotes (Chamber of Manipulation) are missed.
 - Discard outlets tagged as needing discard: ten left after the panel (Kris Mage, Glint-Horn Buccaneer, Chase Stein and others confirmed as they are); H.M.S. Bounty wants a Whale (starved tribe); Scaldkin.
-- Contested by the panel: Fire-Field Ogre, Warden of the First Tree, Cruel Ultimatum. The split is one question: is a three-color card scored for a two-color deck or for its own colors? Needs a rule in `docs/panel-brief.md` (ask Alex).
-- Single cards suggested for culling (critics and panelists; Alex has not seen them): Elixir of Vitality; Limited Resources; Donate; Counterbalance; Gluntch, the Bestower; Zevlor, Elturel Exile; Enduring Renewal; Phyrexian Splicer.
+- After Alex's own-colors ruling, 75 cards lost `multicolor` but keep another need and a gap; their unsupported score may still be marked down for color. Queue them for the panel (three-color cards with needs such as spells, graveyard, ramp).
+- Chromatic Lantern and the eleven other whole-base fixers (Prismatic Omen, Chromatic Orrery, Joiner Adept, Dryad of the Ilysian Grove) now want `multicolor` but are scored flat (Lantern 3/3): queue them for the panel so the gap Alex described exists.
 - Watch: the synergy drafter's viable decks went from 98.7% to about 94% in cycle 001 (guardrail is 85%). Three ablations at 150 drafts (without the outlet need, without the new like-with-like tags, without the threaten and second-spell need changes) all stayed at 93-95%, so no single change explains it.
 - Three of six playtest critics were stopped by Opus safeguards (false positives) in cycle 001; one of four in trial-001. Six drafts were played instead of twelve.
 

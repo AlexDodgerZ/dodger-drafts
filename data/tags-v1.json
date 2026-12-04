@@ -46,9 +46,12 @@
   "wincon": "Can win the game by itself if unanswered (curated).",
   "steal": "Takes control of an opponent's permanent, for a turn or for good. A kind of interaction.",
   "sac-outlet": "Lets you sacrifice your own creature or permanent on demand, as the cost of an ability or spell.",
-  "graveyard-cast": "Can be cast or brought back from your own graveyard by itself (flashback, escape, unearth, disturb, embalm and the like).",
   "mana-sink": "A permanent with a reusable ability costing five or more mana, or X: something to spend spare mana on late.",
-  "speed": "Has \"Start your engines!\" or a max speed ability. Speed cards want each other in a fast deck."
+  "speed": "Has \"Start your engines!\" or a max speed ability. Speed cards want each other in a fast deck.",
+  "graveyard-ability": "Does something from your own graveyard: cast from there (flashback, escape, disturb), returns by itself (unearth, embalm), or has an ability that works there (Beetle, Legacy Criminal).",
+  "evasion-granting": "Gives another creature a way past blockers: flying, menace, can't be blocked and the like.",
+  "saboteur": "A creature with a \"whenever this deals combat damage to a player\" payoff (Scroll Thief).",
+  "buff": "Makes your creatures bigger, for a turn or for good: pump, +1/+1 counters on another creature, anthems."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -121,7 +124,9 @@
   "bounce": "Wants cards that are 'bounce' (see the is-tag).",
   "sac-outlet": "A way to sacrifice your own creatures on demand (temporary steal effects keep the creature this way).",
   "speed": "Other speed cards (and a deck that makes the opponent lose life every turn).",
-  "opp-discard": "Effects that make the opponent discard (payoffs trigger on it or want an empty hand)."
+  "opp-discard": "Effects that make the opponent discard (payoffs trigger on it or want an empty hand).",
+  "saboteur": "Creatures that pay off for hitting the player (evasion-granters want them).",
+  "evasion-granting": "Ways to give a creature evasion (saboteurs without evasion of their own want them)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -174,10 +179,14 @@
   "infect": "poison",
   "theft": "steal",
   "threaten": "steal",
-  "self-recursion": "graveyard-cast",
-  "graveyard-value": "graveyard-cast",
+  "self-recursion": "graveyard-ability",
+  "graveyard-value": "graveyard-ability",
   "sacrifice-outlet": "sac-outlet",
-  "untap": "tap-ability"
+  "untap": "tap-ability",
+  "graveyard-cast": "graveyard-ability",
+  "looting": "discard",
+  "heavy-multicolor": "multicolor",
+  "evasion-granter": "evasion-granting"
  },
  "computedIs": [
   "spells",
@@ -221,9 +230,12 @@
   "crime",
   "steal",
   "sac-outlet",
-  "graveyard-cast",
   "mana-sink",
-  "speed"
+  "speed",
+  "graveyard-ability",
+  "evasion-granting",
+  "saboteur",
+  "buff"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -240,8 +252,11 @@
   "transform": "Alex, example Graf Rats",
   "steal": "cycle 001: all three discovery taggers in two runs (trial-001, cycle-001)",
   "sac-outlet": "cycle 001: two discovery taggers; trial-001 critics (threaten effects counted token makers as support)",
-  "graveyard-cast": "cycle 001: three taggers in trial-001 (graveyard-cast, self-recursion), two in cycle-001 (self-recursion, graveyard-value)",
   "mana-sink": "cycle 001: all three discovery taggers",
-  "speed": "cycle 001: annotators proposed it in the full-pool pass; the re-score panel asked for it in both runs (trial-001, cycle-001)"
+  "speed": "cycle 001: annotators proposed it in the full-pool pass; the re-score panel asked for it in both runs (trial-001, cycle-001)",
+  "graveyard-ability": "Alex, Beetle, Legacy Criminal example (3 Dec 2026); replaces cycle 001's graveyard-cast, now an alias",
+  "evasion-granting": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)",
+  "saboteur": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)",
+  "buff": "Alex, Beetle, Legacy Criminal example (3 Dec 2026)"
  }
 }

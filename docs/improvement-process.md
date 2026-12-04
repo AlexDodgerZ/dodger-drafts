@@ -42,7 +42,10 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 ## Principles Alex has stated
 
 - Anything Scryfall states outright (color, type, creature type, mana value, keywords) is read, never tagged.
-- Tags have parents: `interaction` covers removal, burn, counterspell, sweeper, bounce, tapper, opp-discard.
+- Tags have parents: `interaction` covers removal, burn, counterspell, sweeper, bounce, tapper, opp-discard, steal.
+- A card is scored in a deck of its own colors: three-color cards, gold cards and off-color activations get one flat score, and colors are never a need. `multicolor` is kept for text that asks for many colors and for cards that fix a whole mana base (Chromatic Lantern, but not a single any-color mana source such as Hardbristle Bandit).
+- A card that works from the graveyard (`graveyard-ability`) likes looting and self-mill; evasion-granters and saboteurs want each other (Beetle, Legacy Criminal; Scroll Thief).
+- Wants are not gaps: a pairing the engine reads from the text (the two lines above, outlets and fodder, untappers and tap abilities) decides what a card is offered with, but a supported score rests only on the needs it was scored for (`gapNeeds` in the engine).
 - Matching is not only is-to-needs. Like wants like (a second mana creature, another crime card), and cards that share a need belong together.
 - A need is not a tag when it can be computed: expensive cards are not tagged "needs ramp"; the engine reads mana value.
 - A card that needs one specific card or property says exactly that: `card:Midnight_Scavengers`, `has:artifact+mv<=1`.

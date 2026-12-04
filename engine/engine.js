@@ -34,7 +34,7 @@ export const DEFAULT_CONFIG = {
   ],
   needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
   // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
-  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-cast": 4, speed: 6 },
+  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-ability": 4, speed: 6 },
   // Experiments: offer-logic changes live behind a setting until an A/B run (tools/ab.mjs) earns them a default.
   latePackageLive: true,    // after the pivot window, build package bundles only around themes the pool already has (experiment 001, kept)
   maxNeedBoost: 6,          // cap on stacked need boosts for one card
@@ -170,8 +170,17 @@ export function prepareCards(raw) {
     const outletCost = bare.match(/(?:^|\n|[,\u2014] ?)sacrifice (?:a|an|another|two|three|x|any number of) ([^:.\n]*?)(creature|artifact|permanent|token)s?[^:.\n]*:/i)
       || bare.match(/as an additional cost to cast this spell, sacrifice (?:a|an|another|two|x) ([^.\n]*?)(creature|artifact|permanent)/i);
     if (outletCost) is.add("sac-outlet");
-    // Graveyard-cast: the card can be cast or brought back from your own graveyard by itself.
-    if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover") || /\b(cast|play) this (card|spell) from your graveyard\b/i.test(bare)) is.add("graveyard-cast");
+    // Graveyard-ability (Alex, Beetle example): the card does something from your own graveyard, whether it is cast from there
+    // (flashback, escape, disturb), comes back by itself (unearth, embalm), or has an ability that works there.
+    if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover", "Dredge")
+      || /\b(cast|play) this (card|spell) from your graveyard\b|this card from your graveyard|this card is in your graveyard/i.test(bare)) is.add("graveyard-ability");
+    // Evasion-granting (Alex): gives another creature a way past blockers. Saboteur: a creature that pays off for hitting the player.
+    const EV = "(flying|menace|shadow|fear|intimidate|horsemanship|skulk)";
+    if (new RegExp("(target|enchanted|equipped)[^.\\n]{0,60}creature[^.\\n]{0,60}(gains?|has|have|and) " + EV + "|(target|enchanted|equipped) creature[^.\\n]{0,60}can't be blocked|target [^.\\n]{0,40}creature[^\\n]{0,90}\\b(it|that creature) (gains? " + EV + "|can't be blocked)|creatures you control (gain|have) " + EV + "|creatures you control can't be blocked", "i").test(bare)) is.add("evasion-granting");
+    const sabo = c.creature && /whenever (this creature|[^.\n]{0,40}) deals combat damage to (a player|an opponent)/i.test(bare) && !/whenever (a|another|one or more|an?other) [^.\n]{0,40}(creatures?|you control)[^.\n]{0,30} deals? combat damage/i.test(bare);
+    if (sabo) is.add("saboteur");
+    // Buff (Alex): makes your creatures bigger, for a turn or for good.
+    if (/target [^.\n]{0,30}creature[^.\n]{0,40}gets \+\d|put (a|an|two|three|four|five|x|that many) \+1\/\+1 counters? on (each of )?(up to \w+ )?(another )?(other )?(target|each)[^.\n]{0,30}creature|creatures you control get \+\d|(enchanted|equipped) creature gets \+\d/i.test(bare)) is.add("buff");
     // Mana sink: a permanent with an activated ability costing five or more mana (or X) that it can use again and again.
     if (!/Instant|Sorcery|Planeswalker/.test(ty.split(" // ")[0]) && bare.split("\n").some((l) => {
       const m = l.match(/^([^:"]*\{[^:"]*):/);
@@ -190,16 +199,28 @@ export function prepareCards(raw) {
     let needs = (c.needs || []).slice();
     // Needs that can be read from the card's own text.
     const need = (t) => { if (!needs.includes(t)) needs.push(t); };
+    // A "want" pairs the card with what it likes without making its supported score depend on it: scores that have a gap were
+    // set for the needs the card already had, and averaging a new want into them would dilute that support.
+    const wants = new Set();
+    const want = (t) => { if (!needs.includes(t)) { needs.push(t); wants.add(t); } };
     // A temporary steal keeps the creature only if you can sacrifice it; an outlet wants fodder.
     if (threaten) { need("sac-outlet"); if (!/sacrific/i.test(bare)) needs = needs.filter((t) => t !== "sacrifice"); } // fodder doesn't help; an outlet does
     if (/whenever you sacrifice (a|an|another|one or more) (other )?(nontoken )?(creatures?|permanents?|artifacts? or creatures?|creatures? or artifacts?)/i.test(bare) && !outletCost) need("sac-outlet");
+    // A card that works from the graveyard likes being put there: looting and self-mill (Alex, Beetle example).
+    if (is.has("graveyard-ability")) { want("discard"); want("mill"); }
+    // Evasion-granters and saboteurs want each other, unless the saboteur already gets through by itself.
+    if (is.has("evasion-granting") && !sabo) want("saboteur");
+    if (sabo && !has("Flying", "Menace", "Shadow", "Fear", "Intimidate", "Horsemanship", "Skulk") && !/can't be blocked/i.test(bare)) want("evasion-granting");
+    // A card that fixes your whole mana base is at its best in a deck of three or more colors (Alex, Chromatic Lantern example).
+    // One any-color mana source does not count: his Hardbristle Bandit example has no such need.
+    if (/lands you control have "[^"]*any color|(^|\n)(you|players) may spend mana as though it were mana of any (color|type)\.|lands you control are every basic land type/i.test(noRem)) want("multicolor");
     // Payoffs for the opponent discarding want the cards that make them discard.
     if (/whenever (an opponent|a player|one or more opponents|each opponent) discards|opponent has (no|one or fewer|two or fewer) cards in hand/i.test(bare) && !is.has("opp-discard")) need("opp-discard");
     // "Your second spell each turn" wants cheap spells of any kind, not instants and sorceries as such.
     if (/second spell each turn/i.test(bare)) { need("second-spell"); if (!/instant|sorcery|noncreature/i.test(bare)) needs = needs.filter((t) => t !== "spells"); }
-    if (outletCost && /creature|permanent/i.test(outletCost[2]) && !/artifact|token|treasure|food|clue/i.test(outletCost[1])) need("sacrifice");
+    if (outletCost && /creature|permanent/i.test(outletCost[2]) && !/artifact|token|treasure|food|clue/i.test(outletCost[1])) want("sacrifice");
     // Repeatable untappers want creatures with tap abilities (one-shot tricks and threaten effects don't count).
-    if (!/Instant|Sorcery|Planeswalker/.test(ty.split(" // ")[0]) && !stealS.length && bare.split("\n").some((l) => /(:|whenever|at the beginning)[^\n]*\buntap (another |up to \w+ )?(other )?target (creature|permanent)\b(?! an opponent)|(:|whenever|at the beginning)[^\n]*\buntap (all|each) (other )?(creatures|permanents) you control|: untap enchanted creature/i.test(l))) need("tap-ability");
+    if (!/Instant|Sorcery|Planeswalker/.test(ty.split(" // ")[0]) && !stealS.length && bare.split("\n").some((l) => /(:|whenever|at the beginning)[^\n]*\buntap (another |up to \w+ )?(other )?target (creature|permanent)\b(?! an opponent)|(:|whenever|at the beginning)[^\n]*\buntap (all|each) (other )?(creatures|permanents) you control|: untap enchanted creature/i.test(l))) want("tap-ability");
     if (/commit(s|ted)? a crime/i.test(text)) { is.add("crime"); if (!needs.includes("interaction")) needs.push("interaction"); }
     if (/\b(named|Melds with|Partner with) /.test(text)) {
       names ||= new Set(raw.map((x) => x.name.split(" // ")[0]));
@@ -214,7 +235,8 @@ export function prepareCards(raw) {
       needs.push(t);
     }
     const fixAny = /any color|any one color|basic land/i.test(text);
-    return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, payoffs: needs, fixAny };
+    const hard = needs.filter((t) => !wants.has(t));
+    return { ...c, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, gapNeeds: hard.length ? hard : needs, payoffs: needs, fixAny };
   });
 }
 const GENERIC = new Set(["tribe-any", "creatures", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
@@ -303,7 +325,7 @@ export function profile(cards) {
   }
   for (const c of cards) {
     if (c.ps <= c.pu) continue;
-    for (const t of c.requires) if (supportFor(t, p) < threshold(t)) p.demand[t] = (p.demand[t] || 0) + (c.ps - c.pu);
+    for (const t of c.gapNeeds || c.requires) if (supportFor(t, p) < threshold(t)) p.demand[t] = (p.demand[t] || 0) + (c.ps - c.pu);
   }
   return p;
 }
@@ -368,9 +390,10 @@ export function liveTheme(t, p) {
 
 export function supportFraction(card, p) {
   if (card.ps <= card.pu || card.requires.length === 0) return 1;
+  const needs = card.gapNeeds || card.requires; // the needs its supported score rests on (wants are left out)
   let s = 0;
-  for (const t of card.requires) s += Math.min(1, supportFor(t, p) / threshold(t));
-  return s / card.requires.length;
+  for (const t of needs) s += Math.min(1, supportFor(t, p) / threshold(t));
+  return s / needs.length;
 }
 
 // Value of a card in a pool: raw score, plus its synergy gap as far as the pool supports it,

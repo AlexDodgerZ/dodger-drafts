@@ -32,6 +32,16 @@ for c in cards:
         c["is"] = [x for x in c["is"] if x != "tokens"]; n += 1
 print(f"rule opponent-tokens: 'tokens' dropped from {n} cards that only make tokens for the opponent")
 
+# 1c. A card's unsupported score assumes the deck is already in the card's colors (Alex, 3 Dec 2026, on three-color cards).
+# So "multicolor" is not a need a card gets from its own colors; it stays only where the text asks for many colors.
+MULTI_TEXT = r"domain|converge|sunburst|multicolored|three or more colors|each color|colors? of mana|five colors|all colors|number of colors|vivid|different colors|any color|gold"
+n = m = 0
+for c in cards:
+    if c.get("reviewed") or "multicolor" not in c.get("needs", []) or _re.search(MULTI_TEXT, c.get("text") or "", _re.I): continue
+    c["needs"] = [x for x in c["needs"] if x != "multicolor"]; n += 1
+    if not c["needs"] and c.get("ps", 0) > c.get("pu", 0): c["pu"] = c["ps"]; m += 1
+print(f"rule own-colors: 'multicolor' dropped from {n} cards that only wanted their own colors; {m} of them now score their supported value flat")
+
 # 2. Cycle fixes: data/fixes/*.txt, one per line:  Card Name | ops | reason
 #    ops (space-separated): pu=N ps=N needs=a,b needs+=a needs-=a is+=a is-=a roles+=a roles-=a cull
 #    They never touch a card Alex scored or tagged himself.

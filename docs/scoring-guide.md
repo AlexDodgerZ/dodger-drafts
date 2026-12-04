@@ -137,7 +137,7 @@ Eight annotators hit the same judgment calls repeatedly; these are now the rule.
 - **Land search is `fixing`, not `tutor`.** `tutor` is for nonland cards.
 - **One-color hosers are `x`** (Scarabs, Circles of Protection, "whenever an opponent casts a red spell"). Lands that are strictly worse than a basic land score 1, not `x`. Narrow but main-deckable cards score 1–3, not `x`.
 - **Creature-type needs:** `r:tribe-<type>` works for any subtype on the type line, including Shrine and Gate. "Choose a creature type" payoffs use `r:tribe-any`.
-- **Mono-color cards whose abilities need another color:** score the castable part as `pu` and use `r:multicolor` for the rest.
+- **A card is scored in a deck of its own colors** (Alex, 3 Dec 2026). A three-color card, a gold card, or a mono-color card whose abilities need another color gets one flat score for a deck that can pay for all of it; its colors are not a need. `multicolor` is only for cards whose text asks for many colors (domain, converge, "multicolored") and for cards that fix a whole mana base (Chromatic Lantern).
 - **A needs tag with equal scores is fine.** It marks a light preference and helps the engine bridge themes.
 - **Needs with no tag yet** (party, venture, heroic, madness/discard, devotion, poison, legendary): propose with `?:`, keep `ps = pu`, and say in the comment what `ps` would be. These will be scored when the tag is added.
 

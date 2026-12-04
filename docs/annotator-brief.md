@@ -47,3 +47,5 @@ These are now real `needs` tags. The engine computes which cards enable them fro
 `poison`, `venture`, `morph` (face-down), `scry` (scry/surveil), `kicker`, `explore`, `adventure`, `reanimation`, `minus-counters` (-1/-1), `heroic` (spells/Auras that target your creature), `energy`, `lessons`, `x-spells`, `oil`, `connive`. Party payoffs: `r:tribe-cleric|rogue|warrior|wizard`.
 
 **Creating a tag.** If a card really needs something no tag covers, give it the real supported score anyway and write `?:newtag`, plus a short definition in the comment: `# ?newtag = what the enablers are`. Keep the name short and lowercase with hyphens. Proposed tags get added to the master list after review.
+
+**Colors are not a need.** Score and tag every card for a deck that is already in all of the card's colors (Alex's ruling, 3 Dec 2026). Never give `multicolor` to a card because it is gold, three-color, or has an off-color activation cost; keep it for text that asks for many colors (domain, converge) and for cards that fix a whole mana base.
