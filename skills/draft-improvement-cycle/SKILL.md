@@ -151,8 +151,11 @@ Cards fixed (count, with the three most interesting), rules changed, tags added,
 ## New tags
 Each tag added this cycle: what it means, where the idea came from (Alex, discovery, critics), how many cards carry it, three sample cards. He can veto any of them with a word. Also list strong candidates that missed the bar and why.
 
+## Calls I made
+Judgment calls of the kind Alex has asked not to be consulted on ("does this kind of card count as that", which tag, which of two readings of a rule): each in one line with the reasoning, so he can overturn any with a word. Decide these from the card text and the principles in `docs/improvement-process.md`; do not turn them into questions.
+
 ## Decisions for Alex
-At most five, each answerable yes or no: review this cull batch (link, count)? keep this experiment? merge these two tags?
+At most five, each answerable yes or no, and only what he alone can settle: taste and feel (how cheap, how often), a large spend (a pool-wide agent run), a cull batch to review (link, count).
 
 ## Contested and deferred
 Cards the panel split on, findings sent to the backlog.

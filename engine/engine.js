@@ -235,6 +235,19 @@ export function prepareCards(raw) {
     if (/\bAura\b/.test(ty)) is.add("auras");
     if (has("Cycling", "Landcycling", "Basic landcycling", "Typecycling") || /\b[a-z]*cycling \{/i.test(noRem)) is.add("cycling");
     if (/creates? [^.\n]*\bTreasure tokens?/i.test(bare)) is.add("treasure");
+    // What a token does, its maker does (Alex, 4 Dec 2026: "Every Treasure maker should count as fixing. Same thing for Clues
+    // and card draw, Blood and rummaging, Mutagen tokens and counters"). The rest of the list is the same reasoning applied
+    // to the other tokens that do something: Gold and Landers fix, Food gains life, Maps and Incubators make counters,
+    // Powerstones ramp, Shards draw, Junk plays cards from exile. A token handed to the opponent does not count.
+    const makesTok = (name) => bare.split(/[.\n]/).some((x) => new RegExp(`\\bcreates? [^.]*\\b${name} tokens?`, "i").test(x) && !/\b(opponents?|each other player|that player) creates?\b/i.test(x));
+    let tokenFix = false;
+    if (makesTok("Treasure") || makesTok("Gold") || makesTok("Lander")) { roles.add("fixing"); tokenFix = true; }
+    if (makesTok("Lander") || makesTok("Powerstone")) roles.add("ramp");
+    if (makesTok("Clue") || makesTok("Shard") || /\binvestigates?\b/i.test(bare)) roles.add("card-advantage");
+    if (makesTok("Blood")) is.add("discard");
+    if (makesTok("Mutagen") || makesTok("Map") || makesTok("Incubator")) is.add("counters");
+    if (makesTok("Food")) is.add("lifegain");
+    if (makesTok("Junk")) is.add("cast-from-exile");
     if (c.creature && has("Defender")) is.add("defender");
     if (!c.land && (c.colors || []).length >= 2) is.add("gold");
     if (has("Extort")) is.add("lifegain");
@@ -320,7 +333,7 @@ export function prepareCards(raw) {
       needs = needs.filter((x) => x !== TUTOR_BROAD[kind] && x !== "tribe-" + adj && !x.startsWith("has:"));
       needs.push(t);
     }
-    const fixAny = /any color|any one color|basic land/i.test(text);
+    const fixAny = tokenFix || /any color|any one color|basic land/i.test(text);
     // A card that names a creature type the tribal way ("Dragons you control", "another Zombie", "Elf spells") wants that
     // tribe, whatever its scores say (Alex, flag issue #3: Atarka, World Render had no Dragon need at all).
     for (const m of bare.matchAll(/([A-Z][a-z]+) (?:you control|creatures? you control|spells?(?! or ability)|cards?\b|creature (?:cards?|spells?))|(?:[Oo]ther|[Aa]nother|each other) ([A-Z][a-z]+)\b/g)) {
