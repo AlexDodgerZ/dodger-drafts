@@ -19,10 +19,12 @@ const overrides = JSON.parse(fs.readFileSync(ovPath, "utf8"));
 if (cmd === "sim") {
   const N = rest[0] || "60";
   const runSim = (args, json) => { try { execFileSync("node", [root + "engine/sim.mjs", root + "data/cards.json", N, ...args], { env: { ...process.env, SIM_JSON: json }, stdio: "ignore", maxBuffer: 1 << 26 }); } catch {} return JSON.parse(fs.readFileSync(json, "utf8")); };
-  fs.writeFileSync("/tmp/ab-empty.json", "{}");
-  const a = runSim(["/tmp/ab-empty.json"], "/tmp/ab-a.json"), b = runSim([ovPath], "/tmp/ab-b.json");
+  const tmp = (n) => `/tmp/ab-${process.pid}-${n}.json`;   // per-process names, so two A/Bs can run side by side
+  fs.writeFileSync(tmp("empty"), "{}");
+  const a = runSim([tmp("empty")], tmp("a")), b = runSim([ovPath], tmp("b"));
   const pct = (x) => (100 * x).toFixed(1) + "%";
   const rows = [["viable decks", "viable", pct, 1], ["deck score", "score", (x) => x.toFixed(1), 1], ["synergy realized", "synergyRealized", pct, 1], ["2-5 rares", "raresOk", pct, 1],
+    ["deck average mana value", "deckMv", (x) => x.toFixed(2), -1], ["decks averaging 2-3 mana", "curveOk", pct, 1], ["deck cards at 2 mana or less", "cheap", (x) => x.toFixed(1), 1], ["deck cards at 5 mana or more", "top", (x) => x.toFixed(1), -1], ["offered cards' average mana value", "offerMv", (x) => x.toFixed(2), -1],
     ["late packages on a theme the pool has", "latePkgLive", pct, 1], ["offers with a bundle in the pool's main color", "colorKept", pct, 1], ["offers with no card in the pool's main color", "colorNone", pct, -1], ["offers continuing the pool's main thread", "mainKept", pct, 1], ["offers continuing a pool thread", "threadKept", pct, 1], ["offers continuing the thread just started", "freshKept", pct, 1], ["new build-arounds offered with nothing for them", "needyAlone", pct, -1], ["late off-color cards that can't be splashed", "lateOffHard", pct, -1], ["lopsided offers", "lopsided", pct, -1], ["late pivots", "latePivot", pct, -1], ["unsupported synergy offers", "needyBad", String, -1], ["failed offers", "failed", String, -1]];
   console.log(`Overrides: ${JSON.stringify(overrides)}   (${N} drafts per bot, same seeds)\n`);
   console.log("measure".padEnd(40), "bot       before     after     change");

@@ -199,8 +199,12 @@ export function prepareCards(raw) {
     if (outletCost) is.add("sac-outlet");
     // Graveyard-ability (Alex, Beetle example): the card does something from your own graveyard, whether it is cast from there
     // (flashback, escape, disturb), comes back by itself (unearth, embalm), or has an ability that works there.
-    if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover", "Dredge")
-      || /\b(cast|play) this (card|spell) from your graveyard\b|exile this card from your graveyard|(^|\n)[^\n:]*:[^\n]*this card from your graveyard|this card is in your graveyard/i.test(bare)) is.add("graveyard-ability");
+    // Alex, 4 Dec 2026: every card with an effect from the graveyard counts, one-shot or not (flashback, disturb, harmonize,
+    // beam me up), and so does a card that brings itself back when something happens (Bloodghast, Spit Flame).
+    const selfName = (c.name.split(" // ")[0].split(",")[0]).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover", "Dredge", "Beam me up", "Mayhem")
+      || /\b(cast|play) this (card|spell) from your graveyard\b|exile this card from your graveyard|(^|\n)[^\n:]*:[^\n]*this card from your graveyard|this card is in your graveyard/i.test(bare)
+      || new RegExp(`(return|put) (this card|${selfName})(, [^.]*,)? from your graveyard`, "i").test(bare)) is.add("graveyard-ability");
     // Evasion-granting (Alex): gives another creature a way past blockers. Saboteur: a creature that pays off for hitting the player.
     const EV = "(flying|menace|shadow|fear|intimidate|horsemanship|skulk)";
     if (new RegExp("(target|enchanted|equipped)[^.\\n]{0,60}creature[^.\\n]{0,140}(gains?|has|have|and) " + EV + "|(target|enchanted|equipped) creature[^.\\n]{0,60}can't be blocked|target [^.\\n]{0,40}creature[^\\n]{0,90}\\b(it|that creature) (gains? " + EV + "|can't be blocked)|creatures you control (gain|have) " + EV + "|creatures you control can't be blocked", "i").test(bare) && !debuffAura) is.add("evasion-granting");

@@ -373,7 +373,7 @@ function renderOffer() {
 function renderDeck() {
   $("status").textContent = `Draft complete · seed ${st.seed}`;
   $("main").innerHTML = `<div class="deckhead"><div><h2>Your deck</h2>
-      <div class="note">Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares.</div></div>
+      <div class="note">${deck ? `Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares.` : "Your whole pool is in the main deck. Click cards to sideboard them, or press “Suggest a build”."}</div></div>
       <div class="ctl"><b id="deckcount"></b> <button id="copy">Copy list</button></div></div>
     <p class="note" id="copied"></p>
     <div class="pickflag">${flagOpen && flagOpen.scope === "draft" ? `<section class="bundle">${flagForm("draft", null)}</section>` : `<button class="flag" data-flag="draft" data-on="${notes().some((n) => n.seed === st.seed && n.scope === "draft")}">Note on this draft</button>`}</div>
@@ -381,7 +381,8 @@ function renderDeck() {
   renderTracker();
   $("copy").onclick = async () => {
     const { main, basics } = deckCounts();
-    const list = main.map((c) => "1 " + c.name).join("\n") + `\n${basics} basic lands (${deck.colors.join("/")})`;
+    const cols = deck ? deck.colors : profile(main).top;
+    const list = main.map((c) => "1 " + c.name).join("\n") + `\n${basics} basic lands${cols.length ? ` (${cols.join("/")})` : ""}`;
     try { await navigator.clipboard.writeText(list); $("copied").textContent = "Decklist copied."; } catch { $("copied").textContent = list; }
   };
 }
@@ -398,7 +399,7 @@ function start(seed) {
 
 function finish() {
   const r = store.get("bd-recent", []); r.push([...st.seen]); store.set("bd-recent", r.slice(-3));
-  const mine = side; applySuggestion(); for (const id of mine) side.add(id); // keep anything you sideboarded yourself
+  // No deck is suggested until the player asks for one (Alex, 4 Dec 2026): the pool stays as they left it.
   saveLog(); renderDeck(); renderPool();
 }
 
@@ -414,7 +415,7 @@ $("main").addEventListener("click", (e) => {
   if (mv && st) { const id = mv.dataset.move; side.has(id) ? side.delete(id) : side.add(id); touched = true; saveLog(); renderTracker(); renderPool(); return; }
   const so = e.target.closest("[data-sort]");
   if (so) { sortMode = so.dataset.sort; try { localStorage.setItem("bd-sort", sortMode); } catch {} renderTracker(); return; }
-  if (e.target.closest("#suggest") && st) { applySuggestion(); touched = true; saveLog(); renderTracker(); renderPool(); }
+  if (e.target.closest("#suggest") && st) { applySuggestion(); touched = true; saveLog(); if ($("copy")) renderDeck(); else renderTracker(); renderPool(); }
 });
 $("go").onclick = () => { const v = parseInt($("seed").value, 10); start(Number.isFinite(v) && v !== (st && st.seed) ? v : Math.floor(Math.random() * 1e6)); };
 $("seed").addEventListener("keydown", (e) => { if (e.key === "Enter") { const v = parseInt($("seed").value, 10); if (Number.isFinite(v)) start(v); } });
