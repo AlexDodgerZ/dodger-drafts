@@ -22,7 +22,8 @@ MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense 
     ("myriad", r"\bmyriad\b"), ("melee", r"\bmelee\b"), ("undaunted", r"\bundaunted\b"), ("tempting offer", r"tempting offer"), ("join forces", r"join forces"),
     ("commander", r"\bcommanders?\b|command zone|lieutenant"),
     ("needs more than one opponent", r"two or more opponents|three or more opponents|more than one opponent"),   # Alex flagged Nemesis Phoenix (issue #2)
-    ("team play", r"\byour team\b|\bteammates?\b"),                                                           # Battlebond (critic C02, cycle 002)
+    ("team play", r"\byour team\b|\bteammates?\b"),
+    ("initiative", r"\btakes? the initiative\b|\bhave the initiative\b"),                                    # monarch-style, from Commander Legends (critic C04, cycle 003)                                                           # Battlebond (critic C02, cycle 002)
 ]
 # Wording that scales with the number of opponents is fine one-on-one in ordinary sets (Alex: tentpole sets print plenty of it).
 # It only counts for cards first printed in a multiplayer product: c["mpset"], from tools/first_print.py.
@@ -49,7 +50,19 @@ def commander_only(c):
     if re.search(r"can be your commander", t, re.I): return "can be your commander"
     return None
 
+def digital_wording(c):
+    """Actions only a digital client can do: conjure, seek, perpetually. Nothing in a paper pool can carry them out (critic C06, cycle 003)."""
+    t = re.sub(r"^[^\n—]*—", "", body(c), flags=re.M)          # an ability word such as "Seek out —" or "Conjure Elemental —" is not the action
+    m = re.search(r"\bconjures?\b|\bseeks? (a|an|two|three|x)\b|\bperpetually\b|\bintensity\b|\bspellbook\b", t, re.I)
+    return m.group(0).lower() if m else None
+
+def suggested(c):
+    """Single cards a critic or Alex's own draft pointed at: data/culls/suggested.txt, one `Card | reason` per line."""
+    return {p[0]: (p[1] if len(p) > 1 else "suggested") for p in read_list("suggested.txt")}.get(c["name"])
+
 CATEGORIES = {
+    "digital-wording": ("Conjure, seek, perpetually: actions only a digital client can carry out (any score)", digital_wording, False),
+    "suggested": ("Single cards a playtest critic thought nobody would play", suggested, True),
     "multiplayer": ("Built around several opponents, voting, goad, the monarch or a commander (any score)", multiplayer, False),
     "commander-only": ("Partner, Friends forever, Background, Doctor's companion, or commander in the reminder text (any score)", commander_only, False),
     "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser, True),

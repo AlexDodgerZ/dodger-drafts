@@ -42,7 +42,7 @@ One batch per theme, so he can judge it with one question in mind. It writes `da
 
 Put the batch in a spreadsheet he can edit (a Sheet if the session offers one, importing the CSV; otherwise send the CSV). Tell him the count and the breakdown by reason, and that anything typed in the Spare column, or a deleted row, spares that card. Then stop: applying waits for him. In an unattended run, put the link under "Decisions for Alex" in the cycle report.
 
-Single cards need no batch: when Alex flags a card "Shouldn't be in the card pool" or names one in conversation, add it to `data/culls/cards.txt` with his reason.
+Single cards need no batch: when Alex flags a card "Shouldn't be in the card pool" or names one in conversation, add it to `data/culls/cards.txt` with his reason. A single card that a playtest critic or the panel thinks nobody would play is not approved by that: add it to `data/culls/suggested.txt` (`Card | reason`), and the `suggested` category puts it in the next batch he reviews.
 
 ## 4. Apply his decisions
 

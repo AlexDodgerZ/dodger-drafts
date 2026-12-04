@@ -269,7 +269,8 @@ function saveFlag() {
   const f = $("fbform");
   const scope = f.dataset.scope, i = f.dataset.i === "" ? null : +f.dataset.i;
   const on = (g) => [...f.querySelectorAll(`[data-chip=${g}][aria-pressed=true]`)].map((x) => x.textContent);
-  const n = { ...flagContext(scope, i), about: on("about"), reasons: on("reason"), text: $("fbtext").value.trim(), ver: VER };
+  // The note keeps the draft as it stood: the per-seed log is overwritten when the same seed is drafted again.
+  const n = { ...flagContext(scope, i), about: on("about"), reasons: on("reason"), text: $("fbtext").value.trim(), ver: VER, log: st.history.length ? draftLog() : "" };
   if (!n.reasons.length && !n.text) { $("fbtext").focus(); return; }
   const all = notes().filter((x) => noteKey(x) !== noteKey(n));
   n.id = Date.now().toString(36) + Math.floor(Math.random() * 1e4).toString(36);
@@ -295,7 +296,10 @@ function feedbackBody() {
   const seeds = [...new Set(open.map((n) => n.seed))];
   if (!seeds.length && st && st.history.length) seeds.push(st.seed);
   const title = open.length ? `[flag] ${open.length} note${open.length > 1 ? "s" : ""} · seed ${seeds.join(", ")}` : `[flag] draft log · seed ${seeds.join(", ")}`;
-  const body = [`Site version ${VER}`, "", ...open.map(noteMd).flatMap((x) => [x, ""]), "<details><summary>Draft logs</summary>", "", ...seeds.filter((x) => logs[x]).map((x) => "`" + logs[x] + "`"), "", "</details>"].join("\n");
+  // A note made in an earlier draft of a seed that has since been drafted again sends its own log too.
+  const picksOf = (l) => l.split("~S")[0];
+  const older = [...new Set(open.filter((n) => n.log && !(logs[n.seed] || "").startsWith(picksOf(n.log))).map((n) => n.log))];
+  const body = [`Site version ${VER}`, "", ...open.map(noteMd).flatMap((x) => [x, ""]), "<details><summary>Draft logs</summary>", "", ...seeds.filter((x) => logs[x]).map((x) => "`" + logs[x] + "`"), ...older.map((x) => "`" + x + "`"), "", "</details>"].join("\n");
   return { title, body, count: open.length };
 }
 function renderFeedback() {

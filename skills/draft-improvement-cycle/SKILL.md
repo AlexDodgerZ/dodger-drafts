@@ -37,6 +37,8 @@ SIM_JSON=/tmp/before.json node engine/sim.mjs data/cards.json 60    # baseline g
 
 For each draft log in the inbox, `node tools/playtest.mjs log "<log>"` shows what he was offered and took, with today's tags and scores, and which cards he moved to the sideboard.
 
+An issue can list more than one log for a seed, because a note keeps the draft as it stood when it was written and the seed may have been drafted again since. To replay a note, use the log whose number of picks is one less than the note's pick. Then replay the flagged pick many times, not once: build the pool from the log, set `state.pool`, `state.pick` and `state.threadsSeen` (the threads the pool had before its last pick) on a fresh draft, call `nextOffer` on sixty seeds, and count how often the thing he missed is on offer. One replay shows an offer; sixty show whether the complaint would come back.
+
 ### 2. Teach and discover
 
 **Teach.** If `data/examples/` has examples that no rule or pass has been written for yet (the check shows `from example` or `MISSING` on teach examples), follow `skills/draft-teach-by-example/SKILL.md` for them first. Examples are the highest-value input.
@@ -77,7 +79,7 @@ Read `data/playtests/cycle-NNN/triage.md` top to bottom.
 - **Card findings two or more critics agree on:** verify against the card's rules text, then fix.
 - **Single-critic card findings:** fix only if high confidence and the card text settles it. Otherwise add the card to the re-score queue (step 6) or the backlog.
 - **Rule findings:** fix the rule and measure it as the teach skill describes (count, read 30 matches and 30 near-misses).
-- **Offer findings:** first read the block "Alex's offer principles" that `engine/sim.mjs` prints and the table of targets in `docs/improvement-process.md`. Every principle short of its target gets an experiment this cycle (step 7), in the order the backlog lists them. Only then look for a theme that several drafts share and choose at most one more. The rest go to the backlog with their seeds.
+- **Offer findings:** first read the block "Alex's offer principles" that `engine/sim.mjs` prints and the table of targets in `docs/improvement-process.md`. Every principle short of its target gets an experiment this cycle (step 7), in the order the backlog lists them. Only then look for a theme that several drafts share and choose at most one more. The rest go to the backlog with their seeds. When critics report the very thing a guardrail is meant to stop and the guardrail still passes, the measure is too loose: tighten the measure before changing the offers (cycle 003: "continues a thread" passed at 99% while the pool's main theme was dropped for many picks, because any one-card thread counted; the fix began with a new measure, the pool's main thread).
 - **Vocabulary** (candidates from discovery, critics, annotators and the backlog): follow `skills/draft-tag-steward/SKILL.md`. It decides which tags to adopt, alias, merge or reject, writes and measures the rule that finds each tag's cards, and repairs what `node tools/tag_health.mjs` shows (needs without sources, unused or duplicate tags). New tags go live within the budget without waiting for Alex; the report lists each one so he can veto it.
 - **Cull findings:** follow `skills/draft-pool-culler/SKILL.md`. Single cards Alex flagged are removed; anything broader goes into a batch of suggestions for him to review as a spreadsheet. If he has finished reviewing an earlier batch, apply it.
 
@@ -115,6 +117,8 @@ node tools/build_site.mjs                     # then serve site/ and take a full
 The site ships a slimmed card list: `tools/build_site.mjs` keeps only the fields named in its `keep` list. When the engine starts reading a new field on a card, add it there, or the site will quietly behave differently from the simulator.
 
 Compare before and after. A measure that got worse without an explanation is a reason to look again before shipping.
+
+The baseline has to be the engine and data as they were when the cycle began. If the working tree has moved since (rules written while critics drafted), take it from a scratch copy: `git archive HEAD engine data/cards.json | tar -x -C /tmp/head`, and run the sim there. Use 150 drafts for the numbers that go in the report; 60 is only a smoke test. `tools/ab.mjs` writes fixed temp files, so run one A/B at a time; plain `engine/sim.mjs data/cards.json N overrides.json` runs can go side by side. Copy results out of `/tmp` as each run finishes: a container restart empties it and kills background runs.
 
 ### 9. Ship
 

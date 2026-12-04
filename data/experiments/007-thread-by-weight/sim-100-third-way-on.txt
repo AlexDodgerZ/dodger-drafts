@@ -1,0 +1,27 @@
+Cards in pool: 30831   drafts per bot: 100
+bot      viable  deck-score  strong(18+@4.5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed
+power     96.0%       120.3          28.0%           23.0                11.9%              7.3%             1.9%            0.45               48.4%             8.6%       0
+synergy  100.0%       122.5          60.0%           23.0                22.5%             21.7%             1.5%            0.45               50.8%             5.6%       0
+loyal    100.0%       122.2          67.0%           23.0                22.3%             20.8%             1.4%            0.45               49.7%             1.0%       0
+random    99.0%       119.0          35.0%           23.0                26.0%             20.5%             1.5%            0.45               48.8%             7.3%       0
+
+bot      late-bundles:pivot(2+ off)  flex(1 off)  unsupported-synergy  rares/deck  rares-in-2-5  2-drop-creatures  creatures  splash  drafted-lands-played  fixing-offered/draft
+power                          0.1%         5.5%                    0         4.3         89.0%               3.8       13.6   31.0%                   0.1                   9.1
+synergy                        0.1%         4.6%                    0         4.5         77.0%               4.6       14.3   11.0%                   0.1                   8.0
+loyal                          0.2%         4.3%                    0         4.3         82.0%               4.4       14.3    2.0%                   0.1                   6.2
+random                         0.0%         4.2%                    0         4.3         83.0%               4.2       13.9   19.0%                   0.1                   9.1
+
+Variety: 15461/30831 cards offered at least once; 5624/30831 made at least one deck.
+Most-offered card appears in 9.5% of drafts; median card 0.5%. Expected if uniform: 0.4%.
+Most offered: Thranduil, Sindarin Liege // Silvan Rally (10%), Hei Bai, Spirit of Balance (8%), Bullseye, Death Dealer (7%), Feisty Spikeling (7%), Twinned Vision (7%)
+Deck appearances per card, by raw power: 1:0.0%  2:0.0%  3:0.0%  4:0.1%  5:0.1%  6:0.2%  7:0.1%  8:0.0%  9:0.0%  10:0.0%
+Synergy deck colors: WB 17, BR 13, BG 12, RG 12, WR 11, UG 10, UR 8, UB 6, WG 6, WU 5
+
+Alex's offer principles (guardrails since cycle 002):
+bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)
+power                     99.3%                                  99.0%                                         0.0%                0.0
+synergy                  100.0%                                  98.8%                                         0.0%                0.0
+loyal                     99.7%                                  98.6%                                         0.0%                0.0
+random                    99.9%                                  98.3%                                         0.0%                0.0
+
+Guardrails: all 11 hold

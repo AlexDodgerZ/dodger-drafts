@@ -46,6 +46,9 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - A card is scored in a deck of its own colors: three-color cards, gold cards and off-color activations get one flat score, and colors are never a need. `multicolor` is kept for text that asks for many colors and for cards that fix a whole mana base (Chromatic Lantern, but not a single any-color mana source such as Hardbristle Bandit).
 - A card that works from the graveyard (`graveyard-ability`) likes looting and self-mill; evasion-granters and saboteurs want each other (Beetle, Legacy Criminal; Scroll Thief).
 - **Keep the thread going.** When the pool has a theme (a build-around was taken), at least one bundle in each offer should clearly be mostly about that theme, and right after the pick that started it there should be a couple of ways to go further. Take Multiclass Baldric and the next offer should ask "want to keep pulling at the party thread?"; take Bellowing Tanglewurm and green creatures should keep coming.
+- **The main thread gets the slot.** "Continuing a theme" means the theme most of the pool is in, not any one-card theme: a pool with eleven Allies is shown Allies. The thread slot is drawn by weight (`threadStrength`), and a just-started thread still gets a second slot (experiment 007).
+- **A card that names a creature type starts a thread**, even when it is strong on its own: take a Dragon synergy card (Atarka, World Render; Boneyard Scourge) and Dragons, or now and then a changeling, should follow (experiment 005).
+- **Don't push me off my colors early.** After the first bundle, every offer has something in the colors the pool leans to ("having zero blue cards after just picking three is not ideal"): picks 2 and 3 are one bundle in the pool's colors and two open ones (experiment 006).
 - **Self-named cards are fun and stay in** (Accumulated Knowledge, Say Its Name, Relentless Rats). The engine reads how many copies make the card work, offers it as a set of copies (with the card it names, when it names one: Altanak with Say Its Name), and keeps offering one more until the pool has them all. Never cull a card for referring to itself.
 - **"Partner with X" cards are always offered together with X.** Every other Partner, Friends forever, Background or Doctor's companion card, and generally anything with "commander" in its reminder text, is suggested for culling.
 - Cards that count one basic land type want a deck heavy in that color (Howl of the Night Pack: heavy green; Seismic Strike: substantially red). A {C} in a cost is a real need (`colorless-mana`).
@@ -61,13 +64,15 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 
 ## Measures (tracked in every cycle report)
 
-**Alex's offer principles** are guardrails since cycle 002 (experiments 003 and 004), printed by `engine/sim.mjs`:
+**Alex's offer principles** are guardrails since cycle 002 (experiments 003 and 004; two more since cycle 003, experiments 006 and 007), printed by `engine/sim.mjs`. Since cycle 003 a thread also starts from any card that names a creature type, so the first two rows count more threads than they did:
 
 | Measure | Before (3 Dec 2026) | After cycle 002 | Guardrail |
 | --- | --- | --- | --- |
 | Offers where some bundle continues a thread the pool has (two of its three cards feed it or ask for it) | 71-82% | 99% | 95% or more |
 | Offers right after a thread was started that continue that thread | 42% | 99% | 90% or more |
 | Build-arounds the pool has nothing for, offered in a bundle with nothing for them either | 33-39% | 0% | under 5% |
+| Offers where some bundle continues the pool's main thread (the strongest, once worth three cards); added in cycle 003 | 62-66% | 86-89% after cycle 003 | 80% or more |
+| Offers with no card in the pool's main color; added in cycle 003 | 3.8-5.6% | 0.1-0.4% after cycle 003 | under 3% |
 
 - **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
 - **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).

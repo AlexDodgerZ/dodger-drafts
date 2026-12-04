@@ -1,0 +1,74 @@
+# Cycle 003 card fixes. Format in README.md. Critic findings are in data/playtests/cycle-003/.
+Wall of Forgotten Pharaohs | roles-=removal | C: pings players and planeswalkers only, never a creature
+Invasion Tactics | needs-=creatures needs+=tribe-ally | C: the card draw counts only Allies dealing combat damage
+Tuktuk Scrapper | ps=4 needs+=tribe-ally | C: triggers on every Ally entering and counts Allies; alone it is a 2/2 with one Shatter
+Their Number Is Legion | needs-=artifacts | C: makes its own artifact tokens, asks for no other artifacts
+Flames of the Raze-Boar | pu=3 ps=6 needs=big-creatures | panel: 4/5 5/6 4/6 (was 3/4); queued because: critic C04: Instant: 4 damage to a creature, then 2 to each other creature that player con
+Blood Speaker | pu=2 ps=5 needs=tribe-demon | panel: 2/5 2/5 2/5 (was 2/3); queued because: critic C06: Compressed build-around gap: with one Demon in the deck it is a repeatable tut
+Invoke the Ancients | pu=7 ps=7 | panel: 6/6 7/7 7/7 (was 5/5); queued because: critic C06: Scored 5 flat, below Balamb T-Rexaur (6) in the same draft: it makes two 4/5s,
+Marsh Casualties | pu=6 ps=6 | panel: 5/5 6/6 6/6 (was 4/4); queued because: critic C01: Scored 4 and benched by the engine's build, but it is a one-sided sweeper: 'Cr
+Lava-Field Overlord | pu=4 ps=4 | panel: 4/4 4/4 3/3 (was 4/6); queued because: critic C01: Scored 4->6 with needs ramp, but it costs {7}{R}{R} and Assist does nothing on
+Appa, the Vigilant | pu=6 ps=7 needs=tribe-ally | panel: 6/7 6/7 6/7 (was 5/6); queued because: critic C03: Scored 5→6. Alone it is a 7-mana 6/6 with flying and vigilance, a solid 6. Wit
+Mistform Ultimus | pu=3 ps=4 needs=tribe-any | panel: 3/4 3/4 2/4 (was 3/5); queued because: critic C03: Scored 3→5 with needs tribe-any, but its only text is 'Mistform Ultimus is eve
+Daggerfang Duo | pu=5 ps=5 | panel: 5/5 5/5 5/6 (was 6/6); queued because: critic C07: A 3-mana 3/2 deathtouch with 'you may mill two cards' is scored 6, the level o
+Say Its Name | pu=4 ps=6 needs=card:Say_Its_Name | panel: 4/7 4/6 4/6 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'card:Altanak,_the_Thrice-Call
+Slogurk, the Overslime | pu=5 ps=6 needs=mill | panel: 5/6 5/6 5/6 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Fates' Reversal | pu=3 ps=5 needs=venture | panel: 4/5 3/3 4/5 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Shadow Stinger | pu=3 ps=5 needs=tribe-rogue | panel: 3/5 3/5 3/5 (was 3/4); queued because: discovery taggers disagree with the pipeline about the need 'evasion-granting'
+Outland Colossus | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 7/7); queued because: discovery taggers disagree with the pipeline about the need 'evasion-granting'
+Guild Thief | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'evasion-granting'
+Syr Elenora, the Discerning | pu=4 ps=5 needs=card-draw | panel: 4/5 4/5 4/5 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'card-draw'
+Arisen Gorgon | pu=3 ps=3 | panel: 3/4 3/4 3/4 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'has:planeswalker+liliana'
+Glacial Crasher | pu=2 ps=4 needs=devotion-R | panel: 2/4 2/4 2/4 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'has:land+mountain'
+Crimson Muckwader | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'has:land+swamp'
+Memory Worm | pu=1 ps=5 needs=cast-from-exile | panel: 1/5 2/5 2/5 (was 1/1); queued because: gap 1->3 waits on proposed tag ['cast-elsewhere']
+Rakdos, the Showstopper | pu=7 ps=7 | panel: 7/7 7/8 7/7 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Blessing of the Nephilim | pu=2 ps=4 needs=multicolor | panel: 2/4 2/4 2/4 (was 2/2); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Melek, Izzet Paragon | pu=4 ps=6 needs=spells | panel: 4/6 4/7 4/7 (was 3/6); queued because: annotator marked low confidence
+Curator of Sun's Creation | pu=3 ps=3 | panel: 3/5 3/6 3/5 (was 2/2); queued because: annotator marked low confidence
+Toshiro Umezawa | pu=3 ps=6 needs=spells | panel: 4/6 4/6 3/5 (was 3/3); queued because: annotator marked low confidence
+Diviner's Portent | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: annotator marked low confidence
+Leyline of Abundance | pu=2 ps=5 needs=ramp | panel: 2/5 2/5 2/5 (was 1/3); queued because: annotator marked low confidence
+Beastmaster Ascension | pu=3 ps=5 needs=tokens | panel: 3/6 3/7 3/6 (was 2/5); queued because: annotator marked low confidence
+Distant Memories | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: annotator marked low confidence
+Broodwarden | pu=3 ps=6 needs=tokens | panel: 3/5 3/6 3/5 (was 4/6); queued because: annotator marked low confidence
+Turtle Power! | pu=1 ps=5 needs=tribe-turtle | panel: 1/5 1/5 1/4 (was 1/1); queued because: annotator marked low confidence
+Honden of Cleansing Fire | pu=2 ps=3 needs=tribe-shrine | panel: 2/3 2/3 2/3 (was 2/5); queued because: annotator marked low confidence
+Yes Man, Personal Securitron | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Autochthon Wurm | pu=1 ps=3 needs=tokens | panel: 2/5 1/4 1/3 (was 1/3); queued because: annotator marked low confidence
+Storyteller Pixie | pu=5 ps=6 needs=adventure | panel: 5/6 5/6 5/6 (was 6/6); queued because: critic finding in cycle-003 triage (score or need)
+Evangelize | pu=4 ps=4 | panel: 4/5 4/4 4/4 (was 3/4); queued because: critic finding in cycle-003 triage (score or need)
+Hate Mirage | pu=2 ps=4 needs=sac-outlet | panel: 3/4 4/5 3/4 (was 2/4); queued because: critic finding in cycle-003 triage (score or need)
+Willow Geist | pu=2 ps=5 needs=graveyard | panel: 2/5 2/5 2/5 (was 2/3); queued because: critic finding in cycle-003 triage (score or need)
+Burden of Proof | pu=4 ps=5 needs=tribe-detective | panel: 3/5 4/5 4/5 (was 4/4); queued because: critic finding in cycle-003 triage (score or need)
+Samut, Vizier of Naktamun | pu=6 ps=6 | panel: 6/6 5/6 6/6 (was 6/7); queued because: critic finding in cycle-003 triage (score or need)
+Bramblewood Paragon | pu=3 ps=5 needs=tribe-warrior | panel: 3/5 3/6 3/5 (was 3/5); queued because: critic finding in cycle-003 triage (score or need)
+Cherished Hatchling | pu=2 ps=5 needs=tribe-dinosaur | panel: 2/5 2/5 2/5 (was 2/3); queued because: critic finding in cycle-003 triage (score or need)
+Feral Lightning | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 3/4); queued because: critic finding in cycle-003 triage (score or need)
+Gorion, Wise Mentor | pu=4 ps=6 needs=adventure | panel: 5/7 4/6 4/6 (was 6/6); queued because: critic finding in cycle-003 triage (score or need)
+Galvanic Bombardment | pu=6 ps=7 needs=card:Galvanic_Bombardment | panel: 5/7 6/7 6/7 (was 6/6); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Plague Rats | pu=1 ps=5 needs=card:Plague_Rats | panel: 1/5 1/5 1/5 (was 1/1); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Mothers Yamazaki | pu=2 ps=5 needs=card:Mothers_Yamazaki | panel: 2/5 2/6 1/5 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Gathering Throng | pu=3 ps=6 needs=card:Gathering_Throng | panel: 3/6 3/5 3/6 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Squadron Hawk | pu=3 ps=6 needs=card:Squadron_Hawk | panel: 3/6 3/6 3/6 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Llanowar Sentinel | pu=3 ps=5 needs=card:Llanowar_Sentinel | panel: 3/5 3/5 3/5 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Goblin Gathering | pu=3 ps=6 needs=card:Goblin_Gathering | panel: 3/6 3/5 3/6 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Infectious Bloodlust | pu=2 ps=4 needs=card:Infectious_Bloodlust | panel: 3/5 3/4 2/4 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Timberpack Wolf | pu=3 ps=5 needs=card:Timberpack_Wolf | panel: 3/5 3/5 3/5 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Caller of the Untamed | pu=6 ps=6 | panel: 6/6 6/7 6/7 (was 2/2); the gap was for copies of itself, which it does not want (it refers to itself as "cards named"), so the scores are flat
+Kindle | pu=5 ps=7 needs=card:Kindle | panel: 5/7 5/6 6/7 (was 5/5); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Dragon's Approach | pu=2 ps=6 needs=card:Dragon's_Approach,tribe-dragon | panel: 2/5 2/6 2/6 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Howling Wolf | pu=2 ps=5 needs=card:Howling_Wolf | panel: 2/5 3/5 3/6 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Hare Apparent | pu=3 ps=7 needs=card:Hare_Apparent | panel: 3/6 3/7 3/7 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Volatile Chimera | pu=4 ps=4 | panel: 5/5 4/5 4/5 (was 2/2); same as Caller of the Untamed: no copies wanted, flat
+Nazgûl | pu=3 ps=7 needs=card:Nazgûl | panel: 4/7 4/7 5/7 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Biovisionary | pu=3 ps=5 needs=card:Biovisionary | panel: 3/5 3/5 3/6 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Rune Snag | pu=4 ps=5 needs=card:Rune_Snag | panel: 4/5 4/5 4/6 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Templar Knight | pu=4 ps=5 needs=card:Templar_Knight | panel: 4/5 4/5 4/5 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Magitek Infantry | pu=3 ps=5 needs=card:Magitek_Infantry | panel: 3/5 3/5 3/5 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Embermage Goblin | pu=5 ps=6 needs=card:Embermage_Goblin | panel: 5/6 5/6 5/6 (was 5/5); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Relentless Rats | pu=2 ps=6 needs=card:Relentless_Rats | panel: 2/6 2/6 3/6 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Undead Servant | pu=3 ps=5 needs=card:Undead_Servant | panel: 3/5 3/5 3/6 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Hedron Alignment | pu=1 ps=4 needs=card:Hedron_Alignment | panel: 2/4 1/4 1/4 (was 1/1); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Battalion Foot Soldier | pu=2 ps=5 needs=card:Battalion_Foot_Soldier | panel: 2/5 2/4 2/5 (was 2/2); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)
+Kjeldoran War Cry | pu=3 ps=5 needs=card:Kjeldoran_War_Cry | panel: 3/5 4/6 3/5 (was 3/3); queued because: self-named card with equal scores: it wants more copies of itself (cycle 003 rule)

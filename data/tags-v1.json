@@ -56,7 +56,9 @@
   "opp-exile": "Puts the opponent's cards into exile: exile removal, graveyard exile, ingest.",
   "proliferate": "Proliferates: adds one more of each counter already there.",
   "plot": "Has Plot or cares about plotted cards. Plot cards want each other.",
-  "food": "Creates Food tokens."
+  "food": "Creates Food tokens.",
+  "ring": "\"The Ring tempts you\" cards and Ring-bearer payoffs. They want each other.",
+  "cast-from-exile": "Lets you play cards from exile: impulse draw, foretell, plot."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -135,7 +137,8 @@
   "death-trigger": "Creatures that leave value behind when they die (sacrifice outlets want them).",
   "opp-exile": "Cards that exile the opponent's cards (processors spend them).",
   "food": "Food makers (cards that sacrifice or count Foods).",
-  "steal": "Effects that take the opponent's permanents (cards that count permanents you don't own)."
+  "steal": "Effects that take the opponent's permanents (cards that count permanents you don't own).",
+  "cast-from-exile": "Ways to play cards from exile (payoffs for casting from exile or from outside your hand)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -201,7 +204,16 @@
   "self-bounce": "etb",
   "reanimate": "reanimation",
   "1-drop": "has:creature+mv<=1",
-  "one-drop": "has:creature+mv<=1"
+  "one-drop": "has:creature+mv<=1",
+  "ring-tempts": "ring",
+  "impulse": "cast-from-exile",
+  "free-cast": "cast-from-exile",
+  "big-hand": "card-draw",
+  "hand-size": "card-draw",
+  "tribal": "tribe-any",
+  "same-name": "card:self",
+  "wants-copies": "card:self",
+  "named-copies": "card:self"
  },
  "computedIs": [
   "spells",
@@ -255,7 +267,9 @@
   "opp-exile",
   "proliferate",
   "plot",
-  "food"
+  "food",
+  "ring",
+  "cast-from-exile"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -282,6 +296,8 @@
   "opp-exile": "cycle 002: all three taggers; the cycle-001 panel asked for it (processors)",
   "proliferate": "cycle 002: all three discovery taggers",
   "plot": "cycle 002: all three discovery taggers",
-  "food": "cycle 002: critic C01 (four cards tagged as needing artifacts); the cycle-001 panel asked for it"
+  "food": "cycle 002: critic C01 (four cards tagged as needing artifacts); the cycle-001 panel asked for it",
+  "ring": "cycle 003: three discovery taggers (ring, ring-tempts); one in trial-001",
+  "cast-from-exile": "cycle 003: three discovery taggers (impulse, cast-from-exile); the cycle-002 panel wanted \"casting from outside the hand\""
  }
 }

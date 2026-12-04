@@ -2,15 +2,23 @@
 
 Work the improvement cycle draws from. Add items at the bottom; delete them when done (the cycle report records what was done).
 
-## Done in cycle 002
-Alex's two offer principles are met and are guardrails now (experiments 003 and 004). His flags #1 and #2 are closed.
+## Done in cycle 003
+Alex's flags in issues 3 and 4 are closed. Experiments 005 (tribal threads), 006 (early color), 007 (main thread gets the slot) and 008 (11-creature floor in the suggested deck) are kept; guardrails are 13. Cull batch 003 applied (153 cut). Tags `ring` and `cast-from-exile` added.
 
 ## Next
-- **Cull batch 002** applied (3 Dec 2026): 22 cut (12 Battlebond team-play cards, 10 Battlebond lands), 66 spared (the four "partner with" cards and all 62 self-named cards).
-- **Cull batch 003** (153 cards: Partner 64, Background 27, Doctor's companion 24, "can be your commander" 23, commander in reminder text 14, Friends forever 1) is with Alex: https://claude.ai/artifact/8fP7svEds4erJnrPQALTzn. Apply with `cull_batch.py apply 003-partner-and-commander-text EDITED.csv` when he is done.
-- **Self-named cards** (90 cards, 295 extra copies in the draft): they carry no score gap yet, so the simulated drafters undervalue them. Queue all 90 for the panel with the question "one copy / with its copies". Check the copy counts the rule guessed (3, 4 or 6) and legendary cards among them. Critics should draft a seed that opens on one.
+- **Cull batch 004** (45 cards: 22 initiative, 15 conjure wording, 6 critic singles, 2 meld results) is with Alex: https://claude.ai/artifact/4FHQ4KxwFr4HmbofzqLMY2 . Apply with `python3 tools/cull_batch.py apply 004-digital-initiative-and-singles EDITED.csv` once he has marked it.
+- **Self-named cards**: 24 of the 29 queued in cycle 003 got a gap for their copies. Queue the other 60 or so with flat scores (`copies` set and `ps == pu` after `prepareCards`).
+- **Synergy realized fell** from 23.2% to 21.7% of the synergy drafter's deck cards in cycle 003 with no guardrail on it. Find which change did it (suspects: the creature floor swapping out supported noncreatures; thread bundles leaning to stronger cards) before adding more offer changes.
+- **Main-thread slot costs to watch** (experiment 007): the power drafter's viable decks, about 3 points; decks with 2-5 rares moved around between runs (75-91%), so measure at 150 drafts before reading anything into it.
+- **Flashback wants looting and mill**: critics objected in cycles 002 and 003; asked Alex in the cycle 003 report whether only repeatable graveyard abilities should want them.
+- **Needs for a keyword** (defender, menace): asked for by the panel in three runs (Blight Pile, Vent Sentinel, Sonorous Howlbonder). `has:` cannot express keywords; add `has:creature+kw=defender` or the like.
+- **A permanent of another color** as a need (Dark Temper, critic C02 cycle 003): no tag.
+- **Deck builder**: the creature floor is in. Still open: splashes at most two cards and without checking fixing; hybrid cards now fit either color but `splashColor` still counts a hybrid pip as its first color.
+- **Meld results** in the pool with no mana cost (Ragnarok, Divine Deliverance; Titania, Gaea Incarnate): in batch 004. If Alex cuts them, drop meld results in the pool build instead of one by one.
+- `tools/discover.mjs compare` splits `card:` names that contain commas and shows the tail as a tag (`_the_thrice-called`). Panelists also drop commas from `card:` names; say how to write them in `docs/panel-brief.md`.
+- A drawback death trigger still counts as `death-trigger` for sacrifice pairing (Hypnox: sacrificing it refunds the opponent).
+- Replaying a flag: a note made before cycle 003 may not have its own draft in the log if the seed was drafted again. Notes made after carry their own log (the issue lists it under "Draft logs"); pick the log whose pick count is one less than the note's pick.
 - **Held-out examples** (Abiding Grace, Luxknight Breacher): the pipeline has all 3 is-tags and neither card's full set of needs (it lacked "a one-mana creature" for Abiding Grace and `tokens` for Luxknight Breacher). They go on the next discovery sheet unmarked.
-- **Deck builder** (`buildDeck`, three findings across two cycles): no minimum creature count (C05 seed 768020 built a deck it rated not viable, 10 creatures, seven benched); splashes at most two cards even with four fixers (C05 seed 635467); splashes without fixing (C06 seed 990644, two seeds in trial-001). Not offer logic: fix as its own change with the viable-deck measures.
 - **Thread slot costs to watch** (experiment 004): lopsided offers 0.7% -> 1.6%; pivot, flex and splash bundles are the ones that give way while a thread is live. If critics miss splash bundles, move `splash` later in the give-up order.
 - Offer findings from cycle-002 critics: picks 4-6 with one bundle in the pool's colors (C02 seed 225007); no fixing offered after a splash was taken (C05 seed 768020, picks 9-12); graveyard packages with almost nothing that fills the graveyard (C06 seed 930605, C03 seed 966521); `lifegain` support ignores the amount a card needs (Angelic Accord, C01 seed 620106); a pick of three weak artifact bundles (C04 seed 167714, pick 8).
 - Tag candidates after cycle 002: `exert` (three taggers; tiny), `modified`, `fog`, `tap-outlet` (two taggers each), a need for cheap evasive attackers (ninjutsu; C02), `gold` (multicolored-spell payoffs such as General Ferrous Rokiric; C05), `day-night`, `evoke`, `cost-reducer` (one each). Panel wants with no tag: defender, menace, Gates, modal spells, discover, exhaust, power-up, colorless spells, casting from outside the hand.

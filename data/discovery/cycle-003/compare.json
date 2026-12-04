@@ -1,0 +1,361 @@
+{
+ "run": "cycle-003",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "big-hand",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Triskaidekaphile",
+    "Syr Elenora, the Discerning"
+   ],
+   "defs": [
+    "T1: cares about having many cards in hand (power or wins equal to hand size, no maximum hand size); sources: text \"number of cards in your hand\", \"no maximum hand size\"; use: like with like, and such cards need card-draw",
+    "T2: rewards having many cards in hand (power equal to hand size, no maximum hand size, win with N cards); sources: text \"cards in your hand\" as a count, \"no maximum hand size\"; use: needs card-draw, like wants like in a draw-go deck",
+    "T3: rewards having many cards in hand (power equal to hand size, no maximum hand size, hand-count win); sources: text \"cards in your hand\" (not \"no cards\"), \"no maximum hand size\"; use: like with like; such cards need card-draw and dislike hellbent cards"
+   ]
+  },
+  {
+   "tag": "_the_thrice-called",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Say Its Name (needs)"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "_avid_arcanist",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Pako, Arcane Retriever (needs)"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "impulse",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Commander Liara Portyr",
+    "Charred Foyer // Warped Space",
+    "Charred Foyer // Warped Space (needs)"
+   ],
+   "defs": [
+    "T1: exiles cards from your library and lets you play them for a limited time; sources: text \"exile the top\" + \"you may (play|cast)\"; use: like with like, and payoffs for casting from exile need it",
+    "T3: exiles cards from your library that you may play for a limited time; sources: text \"exile the top\" + \"you may play|cast\"; use: like with like, and needed by cast-from-exile payoffs (Warped Space)"
+   ]
+  },
+  {
+   "tag": "untapper",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Oreskos Sun Guide (needs)",
+    "Essence of Antiquity",
+    "Leaping Ambush"
+   ],
+   "defs": [
+    "T1: untaps your own creatures or permanents; sources: text \"untap target creature\", \"untap them\", \"untap all creatures you control\"; use: tap-ability and inspired cards need it",
+    "T2: untaps your own creatures or permanents; sources: text \"untap target creature\", \"untap them\", \"untap all creatures you control\"; use: tap-ability cards and inspired/untap payoffs need it"
+   ]
+  },
+  {
+   "tag": "ring-tempts",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Frodo, Sauron's Bane",
+    "Frodo, Sauron's Bane (needs)"
+   ],
+   "defs": [
+    "T1: makes the Ring tempt you, or cares how often it has; sources: text \"the Ring tempts you\"; use: like with like, a deck wants several so Frodo's win condition comes online",
+    "T2: the Ring tempts you, or cares how many times it has; sources: text \"the Ring tempts you\"; use: like wants like, Ring cards stack toward each other's payoffs"
+   ]
+  },
+  {
+   "tag": "tribal",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Weight of Conscience (needs)"
+   ],
+   "defs": [
+    "T2: needs many creatures sharing one creature type, whatever the type; sources: text \"share a creature type\", \"creature type of your choice\", \"chosen type\"; use: needs creatures of one type, offered beside tribal cards of any tribe",
+    "T3: rewards having many creatures that share a creature type, without naming the type; sources: text \"share a creature type\" / \"choose a creature type\"; use: a need met by any deck heavy in one tribe; like with like"
+   ]
+  },
+  {
+   "tag": "same-name",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Say Its Name",
+    "Say Its Name (needs)",
+    "Accumulated Knowledge",
+    "Accumulated Knowledge (needs)"
+   ],
+   "defs": [
+    "T2: cares about other copies of itself or cards with the same name (Accumulated Knowledge, Say Its Name, Rat Colony); sources: text \"named <this card>\" or \"cards named\"; use: like wants like, the engine should offer more copies of the same card together"
+   ]
+  },
+  {
+   "tag": "cast-from-exile",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Commander Liara Portyr",
+    "Charred Foyer // Warped Space",
+    "Mnemonic Betrayal"
+   ],
+   "defs": [
+    "T2: exiles cards and lets you play them, or rewards casting from exile (impulse draw, foretell payoffs); sources: text \"you may play/cast ... from exile\", \"spells you cast from exile\"; use: sources and payoffs meet (Warped Space, Liara), like wants like"
+   ]
+  },
+  {
+   "tag": "wants-copies",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Say Its Name",
+    "Accumulated Knowledge"
+   ],
+   "defs": [
+    "T1: a card that gets better the more copies of itself you have; sources: text \"named <this card's name>\" or \"cards named\"; use: like with like, the engine should offer a second copy when a drafter has one"
+   ]
+  },
+  {
+   "tag": "named-copies",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Say Its Name",
+    "Accumulated Knowledge"
+   ],
+   "defs": [
+    "T3: gets better the more copies of itself are in the deck or graveyard; sources: text \"named <this card's name>\" / \"cards named\"; use: like with like, the engine should offer a second and third copy together"
+   ]
+  },
+  {
+   "tag": "ring",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Frodo, Sauron's Bane",
+    "Frodo, Sauron's Bane (needs)"
+   ],
+   "defs": [
+    "T3: the Ring tempts you, or cares how many times it has; sources: text \"the Ring tempts you\"; use: like with like, ring cards want each other to reach four temptations"
+   ]
+  },
+  {
+   "tag": "lands-to-graveyard",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Slogurk, the Overslime (needs)"
+   ],
+   "defs": [
+    "T1: puts your own land cards into your graveyard (self-mill, sacrificing lands, discarding lands, fetchlands); sources: text \"land card is put into your graveyard\", sacrifice-a-land costs, mill; use: some cards need it (Slogurk, lands-in-graveyard payoffs)"
+   ]
+  },
+  {
+   "tag": "land-graveyard",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Slogurk, the Overslime (needs)"
+   ],
+   "defs": [
+    "T2: puts land cards into your graveyard (fetchlands, land sacrifice, discarding or milling lands), or rewards it; sources: text \"land card is put into your graveyard\", \"sacrifice a land\", fetchland search-and-sacrifice text; use: payoffs like Slogurk need it, sources are its is-side"
+   ]
+  },
+  {
+   "tag": "hellbent",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Dark Suspicions"
+   ],
+   "defs": [
+    "T3: rewards you for having few or no cards in hand; sources: text \"no cards in hand\" / \"minus the number of cards in your hand\"; use: like with like, and opposed to big-hand cards; wants a low curve that empties the hand"
+   ]
+  },
+  {
+   "tag": "graveyard-hate",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: removes cards from graveyards by tucking or exiling them; sources: text \"from a graveyard\" + exile/\"bottom of its owner's library\"; use: parent of opp-exile's graveyard cases, and graveyard-heavy decks should notice opponents will have it",
+    "T2: removes cards from graveyards (exile them or put them into a library); sources: text \"exile ... graveyard\", \"from a graveyard on the bottom of\"; use: a kind of interaction; decks want one or two against graveyard decks",
+    "T3: removes cards from graveyards (exile or put into library), as a defense against graveyard decks; sources: text \"from a graveyard\" / \"all graveyards\" + exile|library; use: decks want one or two; the engine can offer it against graveyard-heavy pools; broader than opp-exile's graveyard part"
+   ]
+  }
+ ],
+ "missIs": {
+  "card-advantage": [
+   "Bonecrusher Giant // Stomp",
+   "Mnemonic Betrayal"
+  ],
+  "interaction": [
+   "Hollowhenge Spirit",
+   "Spara's Adjudicators",
+   "Brand of Ill Omen"
+  ],
+  "combat-trick": [
+   "Hollowhenge Spirit",
+   "Polymorphous Rush",
+   "Essence of Antiquity"
+  ],
+  "death-trigger": [
+   "Arcbound Slasher",
+   "Mycosynth Wellspring"
+  ],
+  "wincon": [
+   "Triskaidekaphile",
+   "Sigil of the Empty Throne"
+  ],
+  "saboteur": [
+   "Frodo, Sauron's Bane"
+  ],
+  "heroic": [
+   "Polymorphous Rush"
+  ],
+  "transform": [
+   "Bushi Tenderfoot // Kenzo the Hardhearted"
+  ],
+  "buff": [
+   "Sylvia Brightspear",
+   "Iron Man, Futurist Paragon"
+  ],
+  "mill": [
+   "Shadow Stinger"
+  ],
+  "opp-exile": [
+   "Dutiful Knowledge Seeker",
+   "Mnemonic Betrayal"
+  ]
+ },
+ "missNeed": {
+  "card:Altanak": [
+   "Say Its Name"
+  ],
+  "has:artifact+creature": [
+   "Arcbound Slasher"
+  ],
+  "evasion-granting": [
+   "Outland Colossus",
+   "Guild Thief"
+  ],
+  "card-draw": [
+   "Triskaidekaphile",
+   "Syr Elenora, the Discerning"
+  ],
+  "sac-outlet": [
+   "Mycosynth Wellspring"
+  ],
+  "creatures": [
+   "Polymorphous Rush",
+   "Luxknight Breacher"
+  ],
+  "has:planeswalker+liliana": [
+   "Arisen Gorgon"
+  ],
+  "has:land+mountain": [
+   "Glacial Crasher"
+  ],
+  "has:land+swamp": [
+   "Crimson Muckwader"
+  ],
+  "card:Haldan": [
+   "Pako, Arcane Retriever"
+  ],
+  "mill": [
+   "Mnemonic Betrayal"
+  ],
+  "artifacts": [
+   "Iron Man, Futurist Paragon"
+  ]
+ },
+ "extraNeed": {
+  "card:Altanak,_the_Thrice-Called": [
+   "Say Its Name"
+  ],
+  "graveyard": [
+   "Slogurk, the Overslime",
+   "Fates' Reversal"
+  ],
+  "sac-outlet": [
+   "Slogurk, the Overslime"
+  ],
+  "tribe-any": [
+   "Weight of Conscience"
+  ],
+  "evasion-granting": [
+   "Shadow Stinger"
+  ],
+  "card:Haldan,_Avid_Arcanist": [
+   "Pako, Arcane Retriever"
+  ],
+  "saboteur": [
+   "Iron Man, Futurist Paragon"
+  ],
+  "tokens": [
+   "Luxknight Breacher"
+  ]
+ }
+}

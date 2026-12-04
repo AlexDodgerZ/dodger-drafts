@@ -1,0 +1,73 @@
+Overrides: {"threadByWeight":true}   (100 drafts per bot, same seeds)
+
+measure                                  bot       before     after     change
+viable decks                             power       91.0%     84.0%     worse
+viable decks                             synergy     95.0%     93.0%     worse
+viable decks                             loyal       92.0%     93.0%     better
+viable decks                             random      93.0%     91.0%     worse
+deck score                               power       119.4     123.1     better
+deck score                               synergy     121.1     124.6     better
+deck score                               loyal       120.9     124.7     better
+deck score                               random      117.2     121.4     better
+synergy realized                         power        7.4%      6.4%     worse
+synergy realized                         synergy     23.5%     21.8%     worse
+synergy realized                         loyal       25.7%     21.4%     worse
+synergy realized                         random      22.7%     20.7%     worse
+2-5 rares                                power       87.0%     77.0%     worse
+2-5 rares                                synergy     91.0%     67.0%     worse
+2-5 rares                                loyal       78.0%     72.0%     worse
+2-5 rares                                random      86.0%     83.0%     worse
+late packages on a theme the pool has    power      100.0%    100.0%     
+late packages on a theme the pool has    synergy    100.0%    100.0%     
+late packages on a theme the pool has    loyal      100.0%    100.0%     
+late packages on a theme the pool has    random     100.0%    100.0%     
+offers with a bundle in the pool's main color power       84.0%     84.7%     better
+offers with a bundle in the pool's main color synergy     84.6%     87.4%     better
+offers with a bundle in the pool's main color loyal       83.3%     87.6%     better
+offers with a bundle in the pool's main color random      82.2%     86.1%     better
+offers with no card in the pool's main color power        1.8%      2.1%     worse
+offers with no card in the pool's main color synergy      1.5%      0.9%     better
+offers with no card in the pool's main color loyal        1.8%      1.5%     better
+offers with no card in the pool's main color random       2.3%      1.4%     better
+offers continuing the pool's main thread power       63.9%     88.8%     better
+offers continuing the pool's main thread synergy     62.2%     86.6%     better
+offers continuing the pool's main thread loyal       63.9%     83.8%     better
+offers continuing the pool's main thread random      65.5%     86.1%     better
+offers continuing a pool thread          power       99.9%     99.5%     worse
+offers continuing a pool thread          synergy     99.7%     99.6%     worse
+offers continuing a pool thread          loyal      100.0%    100.0%     
+offers continuing a pool thread          random      99.8%     99.9%     better
+offers continuing the thread just started power       99.1%     98.2%     worse
+offers continuing the thread just started synergy     98.8%     97.5%     worse
+offers continuing the thread just started loyal       99.8%     99.3%     worse
+offers continuing the thread just started random      99.0%     97.0%     worse
+new build-arounds offered with nothing for them power        0.0%      0.0%     
+new build-arounds offered with nothing for them synergy      0.0%      0.0%     
+new build-arounds offered with nothing for them loyal        0.0%      0.0%     
+new build-arounds offered with nothing for them random       0.0%      0.0%     
+late off-color cards that can't be splashed power        0.0%      3.6%     worse
+late off-color cards that can't be splashed synergy      0.0%      0.0%     
+late off-color cards that can't be splashed loyal        1.1%      0.0%     better
+late off-color cards that can't be splashed random       1.1%      1.5%     worse
+lopsided offers                          power        1.7%      2.1%     worse
+lopsided offers                          synergy      2.3%      2.4%     worse
+lopsided offers                          loyal        2.4%      1.8%     better
+lopsided offers                          random       2.2%      2.2%     
+late pivots                              power        0.0%      0.1%     worse
+late pivots                              synergy      0.1%      0.0%     better
+late pivots                              loyal        0.0%      0.0%     
+late pivots                              random       0.1%      0.0%     better
+unsupported synergy offers               power           0         0     
+unsupported synergy offers               synergy         0         0     
+unsupported synergy offers               loyal           0         0     
+unsupported synergy offers               random          0         0     
+failed offers                            power           0         0     
+failed offers                            synergy         0         0     
+failed offers                            loyal           0         0     
+failed offers                            random          0         0     
+
+most-offered card: 10.5% -> 9.5%;  cards ever offered: 50.6% -> 50.1%
+guardrails before: BROKEN most-offered card in under 10% of drafts
+guardrails after:  hold
+
+Differences of a point or two on 60 drafts are noise; rerun with 150 before reading anything into them.

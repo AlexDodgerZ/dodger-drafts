@@ -1,7 +1,7 @@
 // Headless simulation harness for the bucket draft engine.
 // Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor, threads, continuesThread, lonelyNeedy } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor, threads, continuesThread, lonelyNeedy, mainThread } from "./engine.js";
 
 const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2], "utf8")));
 const N = +(process.argv[3] || 500);
@@ -36,7 +36,7 @@ const deckCount = new Map();
 let draftTotal = 0;
 for (const bot of Object.keys(BOTS)) {
   const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
-    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
+    disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, colorOffers: 0, colorKept: 0, colorNone: 0, mainOffers: 0, mainKept: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
   const memory = []; // seen-card sets from this simulated player's last 3 drafts
   for (let d = 0; d < N; d++) {
     const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
@@ -54,6 +54,11 @@ for (const bot of Object.keys(BOTS)) {
         if (th.size) { R.threadOffers++; if (keeps([...th])) R.threadKept++; }
         if (fresh.length) { R.freshOffers++; if (keeps(fresh)) R.freshKept++; }
         prevThreads = th;
+        const mt = mainThread(st.pool);
+        if (mt) { R.mainOffers++; if (offer.bundles.some((b) => continuesThread(b.cards, mt))) R.mainKept++; }
+        // Alex, flag issue #3: after taking cards of a color, some bundle should have that color.
+        const mainCol = poolProfile.top[0];
+        if (mainCol) { R.colorOffers++; if (offer.bundles.some((b) => b.cards.filter((c) => !c.land && c.colors.includes(mainCol)).length >= 2)) R.colorKept++; if (!offer.bundles.some((b) => b.cards.some((c) => c.colors.includes(mainCol)))) R.colorNone++; }
         for (const b of offer.bundles) { const l = lonelyNeedy(b.cards, poolProfile); R.needyFresh += l.fresh.length; R.needyAlone += l.alone.length; }
         const plan = poolProfile.top;
         for (const b of offer.bundles) {
@@ -141,8 +146,10 @@ console.log("Synergy deck colors:", Object.entries(results.synergy.colors).sort(
 console.log("\nAlex's offer principles (guardrails since cycle 002):");
 console.log("bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)");
 for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.threadKept, R.threadOffers).padStart(22), pct(R.freshKept, R.freshOffers).padStart(38), pct(R.needyAlone, R.needyFresh).padStart(44), (R.needyAlone / Math.max(1, N - R.failed)).toFixed(1).padStart(18));
+console.log("bot       offers continuing the pool's main thread   offers with a bundle in the pool's main color   offers with no card in that color");
+for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.mainKept, R.mainOffers).padStart(30), pct(R.colorKept, R.colorOffers).padStart(44), pct(R.colorNone, R.colorOffers).padStart(38));
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
-const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), mainKept: R.mainKept / Math.max(1, R.mainOffers), colorKept: R.colorKept / Math.max(1, R.colorOffers), colorNone: R.colorNone / Math.max(1, R.colorOffers), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
 const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
 const limits = [
   ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],
@@ -157,6 +164,9 @@ const limits = [
   ["under 5% of new build-arounds offered with nothing for them", Object.values(summary.bots).every((b) => b.needyAlone < 0.05)],
   ["95%+ of offers continue a thread the pool has", Object.values(summary.bots).every((b) => b.threadKept >= 0.95)],
   ["90%+ of offers continue the thread just started", Object.values(summary.bots).every((b) => b.freshKept >= 0.9)],
+  // Added in cycle 003 (experiments 006 and 007).
+  ["80%+ of offers continue the pool's main thread", Object.values(summary.bots).every((b) => b.mainKept >= 0.8)],
+  ["under 3% of offers have no card in the pool's main color", Object.values(summary.bots).every((b) => b.colorNone < 0.03)],
 ];
 summary.broken = limits.filter(([, ok]) => !ok).map(([name]) => name);
 console.log("\nGuardrails: " + (summary.broken.length ? "BROKEN — " + summary.broken.join("; ") : "all " + limits.length + " hold"));

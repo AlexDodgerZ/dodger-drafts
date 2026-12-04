@@ -1,0 +1,306 @@
+== Bonecrusher Giant // Stomp
+is: removal, burn, interaction, adventure
+needs: -
+why: A two-for-one: Stomp is cheap burn and the Giant is an efficient body that punishes targeting. Good in any red deck, needs nothing.
+
+== Say Its Name
+is: mill, graveyard, recursion, wants-copies
+needs: card:Say_Its_Name, card:Altanak,_the_Thrice-Called
+new: wants-copies = a card that gets better the more copies of itself you have; sources: text "named <this card's name>" or "cards named"; use: like with like, the engine should offer a second copy when a drafter has one
+why: Alone it is a small mill-and-regrowth spell; with two more copies and Altanak it becomes a free 7-drop. It also returns lands, which suits lands-to-graveyard decks.
+
+== Drake Haven
+is: tokens
+needs: discard
+why: A payoff engine that does nothing without cycling and looting; each discard becomes a 2/2 flier.
+
+== Herald of Serra
+is: -
+needs: -
+why: An efficient flier whose echo is a tempo cost. Nothing to build around.
+
+== Dark Suspicions
+is: -
+needs: -
+why: Drains opponents who hold more cards than you; best in a low-curve deck that empties its hand, but that is a playstyle rather than a tag-worthy need.
+
+== Hollowhenge Spirit
+is: etb, interaction, combat-trick
+needs: -
+why: A flash flier whose enters trigger acts like a fog for one attacker or blocker. Works with flicker effects.
+
+== Arcbound Slasher
+is: counters, death-trigger
+needs: has:artifact+creature
+why: Modular passes its counters on when it dies, so it wants other artifact creatures, and it is good fodder for sacrifice.
+
+== Outland Colossus
+is: saboteur, counters, evasion
+needs: evasion-granting
+why: Becomes a 12/12 once it connects; giving it flying or unblockability makes renown easy.
+
+== Zurgo's Vanguard
+is: tokens, attack-trigger
+needs: creatures
+why: Its power counts your creatures, so it wants a wide board; the mobilize token is sacrifice fodder too.
+
+== Triskaidekaphile
+is: wincon, big-hand, card-advantage
+needs: card-draw
+new: big-hand = cares about having many cards in hand (power or wins equal to hand size, no maximum hand size); sources: text "number of cards in your hand", "no maximum hand size"; use: like with like, and such cards need card-draw
+why: An alternate wincon that needs lots of drawing to reach thirteen cards; the repeatable draw is its own engine late.
+
+== Syr Elenora, the Discerning
+is: big-hand, card-advantage, etb
+needs: card-draw
+why: Its power equals your hand size, so it is best in a draw-heavy control deck.
+
+== Shrapnel Blast
+is: burn, removal, interaction
+needs: artifacts
+why: Five damage needs an artifact to sacrifice: tokens like Treasure or Clue, or cheap artifacts.
+
+== Abiding Grace
+is: lifegain, reanimation, recursion
+needs: has:creature+mv<=1
+why: Every turn it reanimates a creature with mana value exactly 1, so it needs a deck of one-drops (ideally ones that die or get sacrificed).
+
+== Frodo, Sauron's Bane
+is: lifegain, saboteur, wincon, ring-tempts
+needs: ring-tempts
+new: ring-tempts = makes the Ring tempt you, or cares how often it has; sources: text "the Ring tempts you"; use: like with like, a deck wants several so Frodo's win condition comes online
+why: A one-drop that levels into a lifelinker and then a rogue that wins the game once the Ring has tempted you four times; other temptation cards speed that up.
+
+== Commander Liara Portyr
+is: impulse, card-advantage
+needs: creatures
+new: impulse = exiles cards from your library and lets you play them for a limited time; sources: text "exile the top" + "you may (play|cast)"; use: like with like, and payoffs for casting from exile need it
+why: Gives card advantage whenever you attack, so it wants an aggressive creature deck.
+
+== Mycosynth Wellspring
+is: fixing, etb
+needs: -
+why: Fetches a basic land when it enters and again when it dies, so it fixes and is good artifact sacrifice fodder.
+
+== Jolrael's Centaur
+is: -
+needs: -
+why: A plain shroud beater.
+
+== Polymorphous Rush
+is: combat-trick, heroic
+needs: big-creatures
+why: Turns your creatures into copies of the biggest creature on the battlefield; best when there is a big creature to copy, and strive rewards a wide board.
+
+== Oketra's Avenger
+is: -
+needs: -
+why: An aggressive two-drop. Nothing to build around.
+
+== Wasteland Scorpion
+is: discard
+needs: -
+why: A deathtouch blocker that can cycle; feeds cycling payoffs.
+
+== Defender en-Vec
+is: -
+needs: -
+why: A temporary blocker that prevents damage. Plain.
+
+== Law-Rune Enforcer
+is: tapper, interaction, tap-ability
+needs: -
+why: A repeatable one-mana tapper; untap effects make it tap more.
+
+== Charred Foyer // Warped Space
+is: impulse, card-advantage
+needs: impulse
+why: Charred Foyer is impulse draw every upkeep; Warped Space makes one spell cast from exile free each turn, so it rewards every impulse, plot, foretell or suspend card in the deck.
+
+== Sigil of the Empty Throne
+is: tokens, wincon
+needs: enchantments
+why: Every enchantment spell becomes a 4/4 flying Angel; it needs a deck full of enchantments.
+
+== Deep-Sea Kraken
+is: evasion
+needs: -
+why: An unblockable 6/6 that you suspend early; opponents casting spells speed it up.
+
+== Bushi Tenderfoot // Kenzo the Hardhearted
+is: -
+needs: -
+why: A one-drop that flips into a double strike legend after killing a creature. It works on its own.
+
+== Sylvia Brightspear
+is: buff
+needs: card:Khorvath_Brightflame, tribe-dragon
+why: Partner fetches Khorvath, and it gives your Dragons double strike, so it wants Dragons.
+
+== Spara's Adjudicators
+is: etb, interaction, fixing
+needs: -
+why: Its enters trigger keeps a creature from attacking or blocking for a turn, and from hand it can turn a land into a Bant fixer.
+
+== Carrion Wurm
+is: -
+needs: -
+why: A big body whose drawback any player with a graveyard can use. Nothing to build around.
+
+== Accumulated Knowledge
+is: card-advantage, wants-copies
+needs: card:Accumulated_Knowledge
+why: Draws more with each copy already in graveyards, so it wants several copies.
+
+== Haktos the Unscarred
+is: -
+needs: -
+why: An aggressive 6/1 that is hard to remove. Plain.
+
+== Reviving Dose
+is: lifegain, card-advantage
+needs: -
+why: A cantrip that gains life.
+
+== Slogurk, the Overslime
+is: counters, recursion
+needs: lands-to-graveyard
+new: lands-to-graveyard = puts your own land cards into your graveyard (self-mill, sacrificing lands, discarding lands, fetchlands); sources: text "land card is put into your graveyard", sacrifice-a-land costs, mill; use: some cards need it (Slogurk, lands-in-graveyard payoffs)
+why: Grows whenever a land hits your graveyard and returns lands when it leaves, so it wants self-mill and land sacrifice.
+
+== Weight of Conscience
+is: removal, interaction
+needs: creatures
+why: A Pacifism that becomes exile if you have two creatures that share a type; best in a tribal deck.
+
+== Lumbering Laundry
+is: morph
+needs: -
+why: A disguise body that can be cast face down; its ability is a minor answer to opposing face-down cards.
+
+== Oreskos Sun Guide
+is: lifegain
+needs: untapper
+new: untapper = untaps your own creatures or permanents; sources: text "untap target creature", "untap them", "untap all creatures you control"; use: tap-ability and inspired cards need it
+why: Gains life each time it untaps, so it rewards attacking and cards that untap it.
+
+== Adaptive Snapjaw
+is: counters
+needs: high-toughness
+why: A 6/2 with evolve only grows when a creature with toughness greater than 2 enters, so it wants high-toughness creatures.
+
+== Arisen Gorgon
+is: -
+needs: has:planeswalker+liliana
+why: A 3/3 that gets deathtouch only with a Liliana planeswalker.
+
+== Guild Thief
+is: saboteur, counters, evasion
+needs: evasion-granting
+why: Grows every time it connects, and can make itself unblockable for a mana sink later.
+
+== Startle
+is: card-advantage, tokens, combat-trick
+needs: -
+why: A cantrip that blunts an attacker and leaves a decayed token for sacrifice.
+
+== Blustersquall
+is: tapper, interaction
+needs: -
+why: A cheap tapper that becomes a one-sided mass tap late for an alpha strike.
+
+== Shipwreck Patrol
+is: tapper, interaction, etb
+needs: -
+why: Its enters trigger taps and stuns a creature; flicker effects reuse it.
+
+== Kalamax, the Stormsire
+is: spells, counters
+needs: spells
+why: Copies your first instant each turn while tapped and grows from it, so it wants lots of instants.
+
+== Four Knocks
+is: card-advantage
+needs: -
+why: Draws an extra card for four turns. Plain card advantage.
+
+== Balduvian Warlord
+is: tap-ability
+needs: -
+why: Manipulates blocks to let an attacker through. Untap effects make it work more often.
+
+== Serra's Liturgy
+is: removal, interaction
+needs: -
+why: Slow artifact and enchantment removal that grows over time.
+
+== Glacial Crasher
+is: -
+needs: has:land+mountain
+why: A big trampler that can't attack unless a Mountain is on the battlefield; wants a Mountain in your deck.
+
+== Essence of Antiquity
+is: morph, combat-trick, untapper
+needs: -
+why: Unmorphing it gives your team hexproof and untaps them, which works with tap-abilities and attacking.
+
+== Flowstone Charger
+is: attack-trigger
+needs: -
+why: Attacks as a 5/2. Plain aggressive body.
+
+== Shadow Stinger
+is: saboteur, mill
+needs: tribe-rogue
+why: Gets deathtouch by tapping another Rogue and mills on connect, so it wants a Rogue mill deck.
+
+== Dutiful Knowledge Seeker
+is: counters, graveyard-hate
+needs: -
+new: graveyard-hate = removes cards from graveyards by tucking or exiling them; sources: text "from a graveyard" + exile/"bottom of its owner's library"; use: parent of opp-exile's graveyard cases, and graveyard-heavy decks should notice opponents will have it
+why: It removes graveyard cards repeatably and grows when it does.
+
+== Fates' Reversal
+is: recursion, venture
+needs: -
+why: Returns a creature card and ventures into the dungeon.
+
+== Crimson Muckwader
+is: -
+needs: has:land+swamp
+why: A 3/2 for two with a Swamp, and it regenerates with black mana.
+
+== Warren Elder
+is: buff
+needs: creatures
+why: A repeatable team pump that wants a wide board.
+
+== Pako, Arcane Retriever
+is: attack-trigger, counters
+needs: card:Haldan,_Avid_Arcanist
+why: Grows on attack; with its partner Haldan, the fetch-counter cards become playable.
+
+== Leaping Ambush
+is: combat-trick, untapper, heroic
+needs: -
+why: A cheap trick that also untaps a creature after it attacks or uses a tap ability.
+
+== Mnemonic Betrayal
+is: card-advantage
+needs: -
+why: Casts the opponent's graveyard for a turn; strong in long games.
+
+== Brand of Ill Omen
+is: interaction
+needs: -
+why: Stops a creature deck from casting creatures, but cumulative upkeep makes it temporary.
+
+== Iron Man, Futurist Paragon
+is: evasion-granting, buff
+needs: artifacts
+why: Turns an artifact or creature into a 5/5 flier each combat; artifact tokens become big threats.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Enters with a counter for each other creature and artifact, so it wants a wide board.

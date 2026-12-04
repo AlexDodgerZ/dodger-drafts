@@ -27,14 +27,16 @@ export const DEFAULT_CONFIG = {
   pivotUntil: 6,            // picks 1-6 may offer full pivots; later only flex/splash
   flexOffSplashable: false, // experiment 002: from pivotUntil on, a flex bundle's off-color card must have a single off-color pip
   phases: [
-    { until: 3, templates: [["open", "open", "open"]] },
+    { until: 1, templates: [["open", "open", "open"]] },
+    // From the second pick on, one bundle leans on the color the pool has started (Alex, flag issue #3; experiment 006).
+    { until: 3, templates: [["plan", "open", "open"]] },
     { until: 6, templates: [["plan", "spike", "pivot"], ["plan", "toolkit", "pivot"], ["toolkit", "spike", "pivot"]] },
     { until: 9, templates: [["plan", "spike", "flex"], ["plan", "toolkit", "flex"], ["plan", "spike", "splash"]] },
     { until: 12, templates: [["toolkit", "plan", "splash"], ["toolkit", "plan", "flex"], ["toolkit", "plan", "spike"]] },
   ],
   needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
   // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
-  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-ability": 4, speed: 6, plot: 4, proliferate: 3 },
+  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-ability": 4, speed: 6, plot: 4, proliferate: 3, ring: 4 },
   // Experiments: offer-logic changes live behind a setting until an A/B run (tools/ab.mjs) earns them a default.
   latePackageLive: true,    // after the pivot window, build package bundles only around themes the pool already has (experiment 001, kept)
   maxNeedBoost: 6,          // cap on stacked need boosts for one card
@@ -45,6 +47,10 @@ export const DEFAULT_CONFIG = {
   rareTarget: [2, 5],
   needyGap: 2,              // ps - pu at which a card must come with support
   needyAlways: true,        // any build-around the pool has nothing for comes with a card that supports it (Alex's principle; experiment 003, kept)
+  threadByWeight: true,     // experiment 007: the thread slot goes to the thread most of the pool is in, not to a random one
+  tribalThreads: true,      // experiment 005: a card that names a creature type starts a thread even when its two scores are equal
+  planKeepsColor: true,     // experiment 006, second part: the "plan" bundle always holds a card of the pool's main color
+  deckCreatureFloor: 11,    // deck builder: swap in creatures until the deck has this many, when good ones are on the bench (0 = off)
   threadSlot: true,         // while the pool has a thread, one bundle continues it, two right after it starts (Alex's principle; experiment 004, kept)
   supportThreshold: { default: 4, spells: 6, creatures: 12, multicolor: 3, "card-draw": 4, "big-creatures": 4, burn: 3, "sac-outlet": 2, "opp-discard": 3 },
 };
@@ -100,7 +106,18 @@ const EVASION_KEYWORDS = new Set(["Flying", "Menace", "Shadow", "Fear", "Intimid
 
 // Turn schema-v1 card data into engine cards: add the tags that are computed from Scryfall facts
 // (see data/tags-v1.json "computed"). Call once after loading cards.json.
+// Subtypes that are not creature types: a changeling is not a Desert, and a Soldier-token maker is not a Shrine.
+const NOT_TRIBES = new Set(["equipment", "aura", "vehicle", "saga", "food", "treasure", "clue", "role", "shrine", "background", "class", "case", "room", "fortification",
+  "attraction", "spacecraft", "planet", "desert", "cave", "gate", "town", "locus", "lair", "sphere", "mine", "tower", "power-plant", "urza's", "plains", "island", "swamp", "mountain", "forest"]);
+// Creature types a card can care about: any subtype at least eight creatures in the pool have.
+function tribeWords(raw) {
+  const n = {};
+  for (const c of raw) if (c.creature) for (const t of c.subtypes || []) n[t] = (n[t] || 0) + 1;
+  return new Set(Object.keys(n).filter((t) => n[t] >= 8 && !NOT_TRIBES.has(t.toLowerCase())));
+}
+const singular = (w, T) => [w, w.replace(/ves$/, "f"), w.replace(/ies$/, "y"), w.replace(/s$/, ""), w.replace(/es$/, "")].find((x) => T.has(x));
 export function prepareCards(raw) {
+  const TRIBES = raw.length && !raw[0].enables ? tribeWords(raw) : new Set();
   let names = null;
   const prepared = raw.map((c) => {
     if (c.enables) return c.payoffs ? c : { ...c, payoffs: c.requires }; // already prepared (site build)
@@ -183,7 +200,7 @@ export function prepareCards(raw) {
     // Graveyard-ability (Alex, Beetle example): the card does something from your own graveyard, whether it is cast from there
     // (flashback, escape, disturb), comes back by itself (unearth, embalm), or has an ability that works there.
     if (has("Flashback", "Escape", "Unearth", "Disturb", "Embalm", "Eternalize", "Jump-start", "Retrace", "Aftermath", "Encore", "Harmonize", "Scavenge", "Recover", "Dredge")
-      || /\b(cast|play) this (card|spell) from your graveyard\b|this card from your graveyard|this card is in your graveyard/i.test(bare)) is.add("graveyard-ability");
+      || /\b(cast|play) this (card|spell) from your graveyard\b|exile this card from your graveyard|(^|\n)[^\n:]*:[^\n]*this card from your graveyard|this card is in your graveyard/i.test(bare)) is.add("graveyard-ability");
     // Evasion-granting (Alex): gives another creature a way past blockers. Saboteur: a creature that pays off for hitting the player.
     const EV = "(flying|menace|shadow|fear|intimidate|horsemanship|skulk)";
     if (new RegExp("(target|enchanted|equipped)[^.\\n]{0,60}creature[^.\\n]{0,140}(gains?|has|have|and) " + EV + "|(target|enchanted|equipped) creature[^.\\n]{0,60}can't be blocked|target [^.\\n]{0,40}creature[^\\n]{0,90}\\b(it|that creature) (gains? " + EV + "|can't be blocked)|creatures you control (gain|have) " + EV + "|creatures you control can't be blocked", "i").test(bare) && !debuffAura) is.add("evasion-granting");
@@ -194,6 +211,9 @@ export function prepareCards(raw) {
     if (has("Ingest") || (/\bexile (up to \w+ )?(another )?target (creature|permanent|nonland permanent|artifact|enchantment|planeswalker|spell|attacking|tapped|nonland|noncreature|card from a graveyard)|exile [^.\n]{0,60}(an opponent controls|you don't control|opponent's graveyard|from (a|target player's|each opponent's|all) graveyards?)|opponent exiles/i.test(bare)
       && !/exile (another )?target (creature|permanent|artifact)[^.\n]{0,25} you control|exile target [^.\n]{0,30}from your graveyard|then return (it|that card|them|those cards) to the battlefield|return (it|that card|the exiled cards?) to the battlefield under (its|their) owner/i.test(bare))) is.add("opp-exile");
     if (has("Proliferate") || /\bproliferates?\b/i.test(bare)) is.add("proliferate");
+    // Cycle 003 (discovery, three taggers each): the Ring, and playing cards from exile.
+    if (/the Ring tempts you|Ring-bearer/i.test(bare)) is.add("ring");
+    if (/exile the top [^.\n]*cards? of your library[^\n]{0,160}(you may|may) (play|cast)|exile [^.\n]*\. (until|you may)[^.\n]{0,80}(play|cast) (it|that card|them|those cards|cards exiled)/i.test(bare) || has("Foretell", "Plot")) is.add("cast-from-exile");
     if (/creates? [^.\n]*\bFood tokens?/i.test(bare)) is.add("food");
     if (has("Plot") || /\bplot(ted)?\b/i.test(bare)) is.add("plot");
     // Buff (Alex): makes your creatures bigger, for a turn or for good.
@@ -206,7 +226,8 @@ export function prepareCards(raw) {
       for (const sym of m[1].match(/\{[^}]+\}/g) || []) mv += sym === "{X}" ? 5 : /^\{\d+\}$/.test(sym) ? +sym.slice(1, -1) : /^\{[TQES]\}$/.test(sym) ? 0 : 1;
       return mv >= 5;
     })) is.add("mana-sink");
-    for (const t of [...roles, ...is]) if (PARENTS[t]) is.add(PARENTS[t]);
+    const faceOnly = roles.has("burn") && /damage to (target|each|that) (player|opponent)/i.test(bare) && !/any target|any other target|target (creature|attacking|blocking|tapped|permanent|planeswalker|battle)|each (other )?creature|destroy|exile target|fights?\b|-\d+\/-\d+/i.test(bare);
+    for (const t of [...roles, ...is]) if (PARENTS[t] && !(faceOnly && (t === "burn" || t === "removal"))) is.add(PARENTS[t]);
     const subj = [...new Set(["this creature", "this permanent", "this artifact", "this enchantment", "this vehicle", "this land", front, front.split(",")[0]])]
       .map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
     // Death-trigger: a creature that leaves value behind when it dies. The best thing to sacrifice.
@@ -233,11 +254,16 @@ export function prepareCards(raw) {
     if (/return (a|an|another|target|two|one or more) [^.\n]{0,30}(creature|permanent)s? you control to (its|their) owner'?s? hands?/i.test(bare)) want("etb");
     // Food: makers and the cards that eat it (cycle 002; these were tagged as needing artifacts).
     if (/sacrifice (a|an|two|three|x) Foods?\b|Foods? you control|whenever you sacrifice a Food|for each Food/i.test(bare) && !is.has("food")) { need("food"); if (!/artifact/i.test(bare)) needs = needs.filter((t) => t !== "artifacts"); }
+    // A {C} in the card's cost or in an ability's cost is a real need (Alex, 3 Dec 2026).
+    if (/\{C\}/.test((c.cost || "").split(" // ")[0]) || bare.split("\n").some((l) => /^[^:"]*\{C\}[^:"]*:/.test(l))) need("colorless-mana");
     // Counting one basic land type means "be heavy in that color": the nearest thing the engine can count is devotion.
-    const basicCount = bare.match(/(?:for each|number of) (Plains|Islands?|Swamps?|Mountains?|Forests?) you control/i);
+    const basicCount = bare.match(/(?:for each|number of) (Plains|Islands?|Swamps?|Mountains?|Forests?) you control/i) || bare.match(/(?:^|\n)Enchant (Plains|Island|Swamp|Mountain|Forest)\b/) || bare.match(/(?:if|as long as) you control an? (Plains|Island|Swamp|Mountain|Forest)\b/);
     if (basicCount) { need("devotion-" + { p: "W", i: "U", s: "B", m: "R", f: "G" }[basicCount[1][0].toLowerCase()]); needs = needs.filter((t) => !/^tribe-(plains|island|swamp|mountain|forest)$/.test(t)); }
     // Corrupted and similar: the card checks for poison it does not give.
     if (checksPoison && !givesPoison) need("poison");
+    // Payoffs for casting from exile need the cards that let you; hand-size payoffs need card draw (cycle 003).
+    if (/cast (a spell|one or more spells|your (first|second) spell)[^.\n]{0,30}from (exile|anywhere other than your hand)|spells? you cast from (exile|anywhere other than your hand)|play a (card|land) from exile/i.test(bare) && !is.has("cast-from-exile")) need("cast-from-exile");
+    if (/no maximum hand size|(number of|for each) cards? in your hand|(seven|five|six|eight|\d+) or more cards in (your )?hand/i.test(bare)) want("card-draw");
     // Processors need the opponent's cards in exile.
     if (/(an opponent owns|your opponents own|owned by an opponent)[^.\n]{0,25}(from|in) exile/i.test(bare)) need("opp-exile");
     // A card that works from the graveyard likes being put there: looting and self-mill (Alex, Beetle example).
@@ -258,7 +284,7 @@ export function prepareCards(raw) {
     if (/commit(s|ted)? a crime/i.test(text)) { is.add("crime"); if (!needs.includes("interaction")) needs.push("interaction"); }
     if (/\b(named|Melds with|Partner with) /.test(text)) {
       names ||= new Set(raw.map((x) => x.name.split(" // ")[0]));
-      for (const n of namedCards(text, front, names)) { const t = "card:" + n.replace(/ /g, "_"); if (!needs.includes(t)) needs.push(t); }
+      for (const n of namedCards(text.replace(/[^.\n]*\b(conjures?|seeks?)\b[^.\n]*/gi, ""), front, names)) { const t = "card:" + n.replace(/ /g, "_"); if (!needs.includes(t)) needs.push(t); }
     }
     const tm = text.match(/search your library for (?:a|an|up to (?:one|two|three)) ([a-z]+ )?(artifact|creature|enchantment|instant|sorcery|land|equipment|aura|planeswalker|permanent) cards? with (mana value|converted mana cost|power|toughness) (\d+) or (less|greater)/i);
     if (tm) {
@@ -269,11 +295,20 @@ export function prepareCards(raw) {
       needs.push(t);
     }
     const fixAny = /any color|any one color|basic land/i.test(text);
+    // A card that names a creature type the tribal way ("Dragons you control", "another Zombie", "Elf spells") wants that
+    // tribe, whatever its scores say (Alex, flag issue #3: Atarka, World Render had no Dragon need at all).
+    for (const m of bare.matchAll(/([A-Z][a-z]+) (?:you control|creatures? you control|spells?(?! or ability)|cards?\b|creature (?:cards?|spells?))|(?:[Oo]ther|[Aa]nother|each other) ([A-Z][a-z]+)\b/g)) {
+      const t = singular(m[1] || m[2], TRIBES);
+      if (t && !needs.some((x) => x.startsWith("tribe-") && x.slice(6).split("|").includes(t.toLowerCase()))) want("tribe-" + t.toLowerCase());
+    }
     // Self-named cards (Alex, 3 Dec 2026): a card whose text counts or fetches other copies of itself wants several copies in
     // the pool, so the draft carries that many copies of it. How many: three when it says "two other cards named", six when a
     // deck may have any number, otherwise four.
     let copies = 0;
-    if (!c.land && new RegExp(`(?:cards?|creatures?|permanents?|spells?) named ${front.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w-])`, "i").test(noRem)) {
+    // Not a wish for more copies: digital-only wording that makes the card itself, and Conspiracy's "exiled with cards named X",
+    // which is how a draft-matters card refers to itself (Caller of the Untamed; panel, cycle 003).
+    const noConjure = noRem.replace(/[^.\n]*\b(conjures?|seeks?|exiled with cards named|noted for cards named)\b[^.\n]*/gi, "");
+    if (!c.land && new RegExp(`(?:cards?|creatures?|permanents?|spells?)(?: you (?:control|own))? named ${front.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w-])`, "i").test(noConjure)) {
       copies = /two other (cards|creatures) named/i.test(noRem) ? 3 : /a deck can have (any number of|up to \w+) cards named/i.test(noRem) ? 6 : 4;
       want("card:" + front.replace(/ /g, "_"));
     }
@@ -290,7 +325,10 @@ export function prepareCards(raw) {
       const found = [...new Set([...noRem.matchAll(/\b(Plains|Island|Swamp|Mountain|Forest)\b/g)].map((m) => LT[m[1]]))];
       if (found.length && found.length < 5) colors = COLORS.filter((x) => found.includes(x));
     }
+    const pipsAll = ((c.cost || "").split(" // ")[0].match(/\{[^}]+\}/g) || []).filter((x) => /[WUBRG]/.test(x));
+    const hy = pipsAll.length && pipsAll.every((x) => /^\{[WUBRG]\/[WUBRG]\}$/.test(x) && x === pipsAll[0]) && colors.length === 2 ? [pipsAll[0][1], pipsAll[0][3]] : null;
     const out = { ...c, colors, enables: [...is].sort(), roles: [...roles].sort(), requires: needs, gapNeeds: hard.length ? hard : needs, payoffs: needs, fixAny };
+    if (hy && hy.every((x) => colors.includes(x))) out.hybrid = hy;
     if (copies) out.copies = copies;
     if (pw) out.pairWith = "card:" + pw[1].trim().replace(/ /g, "_");
     if (changeling) out.changeling = true;
@@ -334,7 +372,8 @@ function shuffle(r, arr) {
 const pairs = [];
 for (let i = 0; i < 5; i++) for (let j = i + 1; j < 5; j++) pairs.push([COLORS[i], COLORS[j]]);
 
-export function fits(card, colors) { return card.colors.every((c) => colors.includes(c)); }
+// A hybrid card ({W/B}{W/B}{W/B}) fits a deck that has either of its colors.
+export function fits(card, colors) { return card.hybrid ? card.hybrid.some((c) => colors.includes(c)) : card.colors.every((c) => colors.includes(c)); }
 function isRare(c) { return c.rarity === "rare" || c.rarity === "mythic"; }
 function pipsOf(c, color) { return ((c.cost || "").split(" // ")[0].match(new RegExp(`\\{[^}]*${color}[^}]*\\}`, "g")) || []).length; }
 // An off-plan card a two-color deck could splash: exactly one extra color, one pip of it.
@@ -408,7 +447,7 @@ function supportFor(t, p) {
   if (t.startsWith("devotion-")) return p.permColor[t.slice(9)] || 0;
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return Math.max(0, ...Object.values(p.tribe));
-    return Math.max(0, ...t.slice(6).split("|").map((k) => p.tribe[k] || 0)) + (p.changeling || 0);
+    return Math.max(0, ...t.slice(6).split("|").map((k) => p.tribe[k] || 0)) + (t.slice(6).split("|").some((k) => !NOT_TRIBES.has(k)) ? p.changeling || 0 : 0);
   }
   switch (t) {
     case "multicolor": return p.active.length;
@@ -432,7 +471,7 @@ export function contributes(c, t) {
   if (t.startsWith("tribe-")) {
     if (t === "tribe-any") return c.creature;
     const want = t.slice(6).split("|");
-    return c.changeling || c.subtypes.some((s) => want.includes(s.toLowerCase())) || (c.makes || []).some((k) => want.includes(k));
+    return (c.changeling && want.some((k) => !NOT_TRIBES.has(k))) || c.subtypes.some((s) => want.includes(s.toLowerCase())) || (c.makes || []).some((k) => want.includes(k));
   }
   switch (t) {
     case "multicolor": return c.roles.includes("fixing") || c.colors.length >= 2;
@@ -472,13 +511,29 @@ export function effValue(card, p, cfg = DEFAULT_CONFIG) {
 // --- Alex's two offer principles (3 Dec 2026), as things that can be counted ---
 // Threads: the specific things the pool's build-arounds ask for. An offer should let you keep pulling a thread you started
 // (Multiclass Baldric: more of the party; Bellowing Tanglewurm: green creatures).
-export function threads(pool, withCopies = false) {
+export function threads(pool, withCopies = false, tribal = true) {
   const s = new Set();
   for (const c of pool) if (c.ps > c.pu) for (const t of c.gapNeeds || c.requires) if (!GENERIC.has(t)) s.add(t);
+  // A card that asks for a tribe starts a thread even when its scores are equal: "I just took a Dragon synergy card".
+  if (tribal) for (const c of pool) for (const t of c.requires) if (t.startsWith("tribe-") && t !== "tribe-any") s.add(t);
   // A self-named card is a thread until the pool holds all the copies it wants (the engine follows these; the guardrail
   // measure leaves them out, because a copy the player passed on cannot be offered again).
   if (withCopies) for (const c of pool) if (c.copies && pool.filter((x) => x.name === c.name).length < c.copies) s.add("card:" + nameKey(c));
   return s;
+}
+// How much of the pool is in a thread: the cards that ask for it (more for a real gap) and the cards that feed it.
+export function threadStrength(pool, t) {
+  let s = 0;
+  for (const c of pool) {
+    if (c.requires.includes(t)) s += c.ps > c.pu && (c.gapNeeds || c.requires).includes(t) ? 1 + (c.ps - c.pu) : 1;
+    else if (contributes(c, t)) s += 0.5;
+  }
+  return s;
+}
+export function mainThread(pool) {
+  let best = null, bs = 0;
+  for (const t of threads(pool)) { const v = threadStrength(pool, t); if (v > bs) { bs = v; best = t; } }
+  return bs >= 3 ? best : null; // "established": more than one card's worth
 }
 // A bundle continues a thread when most of it (two of three cards) feeds it or asks for it; one more copy is enough for a self-named card.
 export function continuesThread(cards, t) { return cards.filter((c) => contributes(c, t) || c.requires.includes(t)).length >= (t.startsWith("card:") ? 1 : 2); }
@@ -623,7 +678,8 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
 function themeCards(ix, t) {
   const base = ix.theme[t] || [];
   if (!t.startsWith("tribe-") || t === "tribe-any") return base;
-  return [...new Set([...base, ...t.slice(6).split("|").flatMap((k) => ix.sub[k] || []), ...(ix.changelings || [])])];
+  const types = t.slice(6).split("|");
+  return [...new Set([...base, ...types.flatMap((k) => ix.sub[k] || []), ...(types.some((k) => !NOT_TRIBES.has(k)) ? ix.changelings || [] : [])])];
 }
 
 // Weighted draw of up to k unseen cards from an index entry: O(k log n).
@@ -759,8 +815,15 @@ function buildBundle(state, kind, p, opts = {}) {
     for (let i = 0; i < nPay; i++) add(lists.payoffs, nw);
     // Cards that feed many themes would otherwise be picked by every theme's bundles.
     const spread = (c) => 1 / Math.sqrt(Math.max(1, c.enables.filter((t) => !BROAD_SOURCES.has(t) && !COMPUTED_TYPE_TAGS.has(t)).length));
+    // A thread bundle that comes every pick has to be worth taking, so its support leans toward the better cards
+    // (experiment 007: without this the power drafter lost 7 points of viable decks).
+    const tq = kind === "thread" && cfg.threadByWeight ? (c) => 0.3 + c.pu / 4 : () => 1;
     if (theme.startsWith("card:")) add(lists.enablers, nw); // one more copy (or the card it names); the rest of the bundle is ordinary
-    else while (chosen.length < 3 && add(lists.enablers, (c) => nw(c) * spread(c)));
+    else {
+      // A changeling answers every tribe's thread, so without this the same few changelings turn up in a tenth of all drafts.
+      const every = theme.startsWith("tribe-") ? (c) => (c.changeling ? 0.4 : 1) : () => 1;
+      while (chosen.length < 3 && add(lists.enablers, (c) => nw(c) * spread(c) * tq(c) * every(c)));
+    }
   } else if (style === "toolkit") {
     for (let i = 0; i < 3; i++) add(inColors(colors), (c) => nw(c) * nw(c) * (0.5 + c.pu / 10));
   }
@@ -793,6 +856,16 @@ function buildBundle(state, kind, p, opts = {}) {
       if (!done) return null;
     }
     if (lonelyNeedy(chosen, p).alone.length) return null;
+  }
+  // A "plan" bundle is the player's way to stay where they are, so it holds at least one card of the pool's main color
+  // (Alex, issue #3: no blue card on offer after three blue picks). The swap is skipped if it would strand a build-around.
+  if (kind === "plan" && cfg.planKeepsColor && p.top[0] && !chosen.some((c) => c.colors.includes(p.top[0]))) {
+    const sw = weightedPick(r, inColors(colors).filter((c) => !c.land && c.colors.includes(p.top[0]) && !chosen.includes(c) && !mustHave(c).length), nw);
+    for (const i of sw ? [2, 1, 0] : []) {
+      const was = chosen[i]; chosen[i] = sw;
+      if (!lonelyNeedy(chosen, p).alone.length && !needyUnsupported(chosen, null, cfg, p).length) break;
+      chosen[i] = was;
+    }
   }
   if (kind === "thread" && !continuesThread(chosen, theme)) return null;
   if (needyUnsupported(chosen, null, cfg, p).length) return null;
@@ -838,9 +911,9 @@ export function nextOffer(state) {
   const threadPlan = [];
   if (cfg.threadSlot) {
     const plan = p.top.length === 2 ? p.top : null;
-    const owners = (t) => state.pool.filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t));
+    const owners = (t) => state.pool.filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t) || (t.startsWith("tribe-") && c.requires.includes(t)));
     // After the pivot window a thread whose cards are outside the player's two colors has been left behind.
-    const th = [...threads(state.pool, true)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
+    const th = [...threads(state.pool, true, cfg.tribalThreads)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
     const fresh = th.filter((t) => !(state.threadsSeen || new Set()).has(t));
     state.threadsSeen = new Set(th);
     if (th.length) {
@@ -849,8 +922,12 @@ export function nextOffer(state) {
       const give = { pivot: 0, flex: 1, splash: 2, open: 3, spike: 4, toolkit: 5, plan: 6 };
       const order = template.map((k, i) => i).sort((a, b) => give[template[a]] - give[template[b]]);
       const usedCols = [];
+      // By weight: the first slot goes to the thread most of the pool is in; a thread that just started gets the second
+      // slot (both slots when it is also the strongest, so there are two ways to follow it).
+      const strong = cfg.threadByWeight ? weightedPick(r, th, (x) => Math.pow(threadStrength(state.pool, x), 3)) : null;
       for (let n = 0; n < (fresh.length ? 2 : 1); n++) {
-        const t = weightedPick(r, fresh.length ? fresh : th, (x) => (p.demand[x] ? 2 : 1));
+        const t = cfg.threadByWeight ? (n === 0 ? strong : weightedPick(r, fresh, (x) => threadStrength(state.pool, x)))
+          : weightedPick(r, fresh.length ? fresh : th, (x) => (p.demand[x] ? 2 : 1));
         let colors = plan && pick >= cfg.pivotUntil ? plan : null;
         if (!colors) {
           const cols = [...new Set(owners(t).flatMap((c) => c.colors))];
@@ -917,7 +994,7 @@ export function nextOffer(state) {
 // ---------- deckbuilding ----------
 
 // Greedy 23: values adjusted so cheap creatures are favored until there are five, big drops capped at four.
-function curvePick(ranked) {
+function curvePick(ranked, floor = 0) {
   const main = [], rest = ranked.slice();
   while (main.length < 23 && rest.length) {
     const twos = main.filter((x) => x.c.creature && x.c.cmc <= 2).length;
@@ -925,6 +1002,13 @@ function curvePick(ranked) {
     const adj = (x) => x.v + (x.c.creature && x.c.cmc <= 2 && twos < 5 ? 0.8 : 0) - (x.c.cmc >= 6 && bigs >= 3 ? 1.5 : 0);
     rest.sort((a, b) => adj(b) - adj(a));
     main.push(rest.shift());
+  }
+  // A deck needs bodies: while it is short of creatures and a playable one sits on the bench, it replaces the weakest noncreature.
+  for (let guard = 0; guard < 8 && main.filter((x) => x.c.creature).length < floor; guard++) {
+    const inn = rest.filter((x) => x.c.creature && x.v >= 3).sort((a, b) => b.v - a.v)[0];
+    const out = main.filter((x) => !x.c.creature).sort((a, b) => a.v - b.v)[0];
+    if (!inn || !out || out.v - inn.v > 2.5) break;
+    main[main.indexOf(out)] = inn; rest.splice(rest.indexOf(inn), 1);
   }
   return main.sort((a, b) => b.v - a.v);
 }
@@ -935,7 +1019,7 @@ export function buildDeck(pool, cfg = DEFAULT_CONFIG) {
     const spells = pool.filter((c) => !c.land && fits(c, pr));
     const p = profile(spells);
     const ranked = spells.map((c) => ({ c, v: effValue(c, p) })).sort((a, b) => b.v - a.v);
-    const main = curvePick(ranked);
+    const main = curvePick(ranked, cfg.deckCreatureFloor);
     const score = main.reduce((s, x) => s + x.v, 0) - Math.max(0, 23 - main.length) * 3;
     if (!best || score > best.score) best = { colors: pr, main, score, splash: null };
   }
