@@ -44,6 +44,9 @@ IDEAS = [(r"\baura", "auras"), (r"\barcane\b", "tribe-arcane"), (r"cycl", "cycli
          (r"\brooms?\b", "has:room"), (r"\bbattles?\b", "has:battle"), (r"\bsagas?\b", "has:saga"),
          (r"(deathtouch|trample|haste|vigilance|menace|lifelink|reach|flash|hexproof|indestructible) creatures?|creatures? with (deathtouch|trample|haste|vigilance|menace|lifelink|reach|flash|hexproof|indestructible)$", lambda m: "has:creature+" + (m.group(1) or m.group(2)).lower()),
          (r"(first|double) strike", lambda m: "has:creature+" + m.group(1).lower() + "_strike"),
+         (r"\b(white|blue|black|red|green) creatures?$", lambda m: "has:creature+" + m.group(1).lower()),
+         (r"snow lands?", "has:land+snow"), (r"counters? (put |placed )?on (this|it)\b|ways to put counters on (this|it)", "counter-giver"),
+         (r"noncreature spells?", "noncreature"),
          (r"\b(white|blue|black|red|green) (creature|spell|permanent|card)s?$", lambda m: "devotion-" + {"white": "W", "blue": "U", "black": "B", "red": "R", "green": "G"}[m.group(1).lower()])]
 def idea(t):
     if not t.startswith("?"): return t

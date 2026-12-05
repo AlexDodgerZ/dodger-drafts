@@ -1,6 +1,6 @@
 {
  "version": "2",
- "notes": "Tag vocabulary v2. 'is' = what a card provides, 'needs' = what it asks for, 'roles' = jobs in a deck. Tags in 'computedIs' are derived by engine/engine.js prepareCards from Scryfall text and must never be hand-tagged; the rest of 'is' and 'roles' are curated (annotators, Alex's examples). 'parents': a card with the child tag also has the parent. 'aliases': other names accepted in examples and annotations. 'needs' may also be tribe-<type> or tribe-<a>|<b> (any subtype on the type line), devotion-<color>, card:<Card_Name> (one specific card; underscores for spaces) or has:<cond>+<cond> (any card matching every condition: type-line words, keywords such as deathtouch or first_strike, is-tags such as gold, `card` for any nonland card, mv<=N, mv>=N, pow<=N, tou>=N). Some needs are computed too: card: from 'Melds with / Partner with / named', has: from restricted tutors, interaction from crime text. Expensive cards are not tagged as needing ramp: the engine reads mana value. Propose new tags with ?:name in annotation files.",
+ "notes": "Tag vocabulary v2. 'is' = what a card provides, 'needs' = what it asks for, 'roles' = jobs in a deck. Tags in 'computedIs' are derived by engine/engine.js prepareCards from Scryfall text and must never be hand-tagged; the rest of 'is' and 'roles' are curated (annotators, Alex's examples). 'parents': a card with the child tag also has the parent. 'aliases': other names accepted in examples and annotations. 'needs' may also be tribe-<type> or tribe-<a>|<b> (any subtype on the type line), devotion-<color>, card:<Card_Name> (one specific card; underscores for spaces) or has:<cond>+<cond> (any card matching every condition: type-line words, keywords such as deathtouch or first_strike, is-tags such as gold, `card` for any nonland card, a color word such as `blue` (has:creature+blue for \"blue creatures you control\"), `snow` (has:land+snow), mv<=N, mv>=N, pow<=N, tou>=N). Some needs are computed too: card: from 'Melds with / Partner with / named', has: from restricted tutors, interaction from crime text. Expensive cards are not tagged as needing ramp: the engine reads mana value. Propose new tags with ?:name in annotation files.",
  "is": {
   "tokens": "Creates creature tokens. A card that only makes Treasure, Food, Clues and the like is `sacrifice` fodder, not a token maker (cycle 006).",
   "counters": "Puts +1/+1 counters on creatures.",
@@ -23,7 +23,7 @@
   "reanimation": "Effects that put creature cards from a graveyard onto the battlefield (computed). Need: self-entomb/discard-a-fatty payoffs that want reanimation.",
   "minus-counters": "Cards that put -1/-1 counters (computed). Need: -1/-1 counter payoffs (not +1/+1 counters).",
   "heroic": "Noncreature spells/Auras that target or enchant your own creature (computed). Need: heroic / 'becomes the target' payoffs.",
-  "energy": "Energy producers (computed). Need: energy spenders.",
+  "energy": "Gives energy (computed). A card that only spends energy supplies none (cycle 007).",
   "lessons": "Lesson cards (computed). Need: learn payoffs.",
   "x-spells": "Spells with {X} in their cost (computed). Need: X-spell payoffs.",
   "oil": "Oil-counter cards (computed). Need: oil payoffs.",
@@ -31,7 +31,7 @@
   "planeswalkers": "Planeswalker cards (computed). Need: planeswalker payoffs.",
   "second-spell": "Cheap instants/sorceries, MV 2 or less (computed). Need: second-spell-each-turn payoffs.",
   "colorless-mana": "Sources of {C}: lands/rocks producing colorless, Eldrazi Spawn/Scion makers (computed). Need: cards with {C} in the cost.",
-  "high-toughness": "Creatures with toughness greater than power (computed). Need: Doran-style payoffs.",
+  "high-toughness": "A real backside (computed since cycle 007): toughness above power and either 4 or more, or at least twice the power (1/4, 2/4, 0/3). Not a 1/2 or a 4/5.",
   "fliers": "Creatures with flying (computed). Need: flier payoffs.",
   "mill": "Cards that mill (computed). Need: payoffs for cards in graveyards from milling.",
   "interaction": "Parent tag: anything that interacts with the opponent's cards (removal, burn, counterspell, sweeper, bounce, tapper, opp-discard). Computed from its children.",
@@ -68,7 +68,8 @@
   "untap": "Untaps your own creature or permanent on demand (computed; not a threaten effect).",
   "flash": "Something to do on the opponent's turn: an instant, or a card with flash (computed).",
   "activated-ability": "A creature with an ability you pay mana to use (computed; not a mana ability).",
-  "dice": "Rolls dice (computed)."
+  "dice": "Rolls dice (computed).",
+  "counter-giver": "Puts +1/+1 counters on creatures other than itself (computed): on target or each creature, support, bolster, mentor, graft, modular, proliferate, moving counters."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -159,7 +160,9 @@
   "flash": "Instants and flash cards (\"whenever you cast a spell during an opponent's turn\").",
   "activated-ability": "Creatures with activated abilities (cost reducers, \"whenever you activate an ability\").",
   "dice": "Cards that roll dice (\"whenever you roll one or more dice\").",
-  "removal": "Removal that kills (\"whenever a creature an opponent controls dies\"); supplied by the removal role."
+  "removal": "Removal that kills (\"whenever a creature an opponent controls dies\"); supplied by the removal role.",
+  "noncreature": "Noncreature spells of any kind: instants, sorceries, Auras, Equipment, artifacts (prowess, \"whenever you cast a noncreature spell\"). A card that says \"instant or sorcery\" asks for `spells` instead.",
+  "counter-giver": "Counters put on this card (\"whenever one or more +1/+1 counters are put on this creature\"). A creature that only grows itself does not help; `counters` is for cards that want creatures with counters on them."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -305,7 +308,8 @@
   "flash",
   "activated-ability",
   "dice",
-  "graveyard"
+  "graveyard",
+  "counter-giver"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -344,6 +348,8 @@
   "untap": "cycle 006: readers' idea \"untap effects\" (23 cards); inspired had no pairing in the keyword census",
   "flash": "cycle 006: readers' ideas \"instants and flash\" (16 cards)",
   "activated-ability": "cycle 006: readers' ideas (18 cards) and the cycle 005 panel (Heartstone, Training Grounds)",
-  "dice": "cycle 006: readers' idea \"dice rolling\" (8 cards); nothing else paired these"
+  "dice": "cycle 006: readers' idea \"dice rolling\" (8 cards); nothing else paired these",
+  "noncreature": "cycle 007: the is-tag existed and nothing used it; critic C02, cycle 006 (268 prowess-style cards asked for `spells`, so Equipment and Auras never counted)",
+  "counter-giver": "cycle 007: pairing audits 006 and 007 (counters put on the asking card were paired with creatures that grow only themselves: 46-50% no)"
  }
 }

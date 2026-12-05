@@ -1,0 +1,324 @@
+P001a | Y | blue creature, gets the +1/+1 and the flying
+P001b | Y | blue creature, gets the +1/+1
+C001 | wrong: - | missing: -
+P002a | Y | artifact entering triggers the -1/-1
+P002b | Y | artifact entering triggers the -1/-1
+P002c | Y | artifact creature for modular, plus Powerstone is a second artifact entering
+P002d | Y | artifact creature to receive modular counters
+C002 | wrong: - | missing: artifact tokens (Treasure, Clues) for repeated triggers
+P003a | Y | Equipment for Gilgamesh to put onto the battlefield
+P003b | Y | Equipment for Gilgamesh to put onto the battlefield
+P003c | Y | changeling is a Samurai to attach to
+P003d | Y | Samurai to attach equipment to
+C003 | wrong: - | missing: -
+P004a | Y | repeatable untap of equipped creature triggers inspired
+P004b | Y | +1 untap every turn triggers inspired
+C004 | wrong: - | missing: evasion so it can attack and survive to untap
+P005a | Y | another Dinosaur
+P005b | Y | another Dinosaur
+C005 | wrong: - | missing: -
+P006a | W | discarding it to Bullseye works, but descend 8 is rarely met
+P006b | W | discard fodder that can be cast later; loose fit
+P006c | Y | cheap artifact to sacrifice
+P006d | Y | artifact to sacrifice
+P006e | N | Saproling tokens are not artifacts; Bullseye sacrifices artifacts only
+P006f | N | creature token, not an artifact; Bullseye cannot sacrifice it
+C006 | wrong: sacrifice | missing: artifact tokens (Treasure, Clues, Food); cards that like being discarded (madness, flashback)
+P007a | Y | dies into a token, two bodies of fodder
+P007b | Y | each sacrificed nontoken creature leaves a Zombie to sacrifice
+P007c | Y | leaves value when sacrificed
+P007d | N | its death trigger wipes your own board; bad fodder
+P007e | Y | pings opponent, raises speed
+P007f | Y | speed card that also drains to raise speed
+C007 | wrong: - | missing: Vehicles to sacrifice
+P008a | W | colorless but only a creature when crewed; awkward counter target
+P008b | Y | colorless creature entering with counters triggers Omarthis
+P008c | Y | repeatable way to sacrifice Omarthis for the manifest
+P008d | W | one-shot sacrifice
+C008 | wrong: - | missing: ways to put +1/+1 counters on your other creatures
+P009a | N | token creature; Gate only triggers on nontoken deaths
+P009b | N | token creature; Gate only triggers on nontoken deaths
+P009c | Y | repeatable sacrifice outlet
+P009d | Y | repeatable sacrifice outlet
+P009e | W | dumps cards into graveyard, not specifically creature cards
+P009f | W | single discard, little graveyard filling
+C009 | wrong: tokens | missing: cheap nontoken creatures that die well; self-mill for creature cards in graveyard
+P010a | Y | repeated +1/+1 counters, each one deals damage
+P010b | Y | repeated +1/+1 counters
+P010c | N | card does not ask for enchantments
+P010d | N | card does not ask for enchantments
+P010e | Y | proliferate plus infect counters
+P010f | W | one-shot proliferate
+C010 | wrong: enchantments | missing: -1/-1 counter makers
+P011a | Y | cycling card triggers it
+P011b | Y | cycling card triggers it
+P011c | W | one connive on entry
+P011d | Y | repeatable loot every turn
+C011 | wrong: - | missing: -
+P012a | Y | activated ability to spend the {C} on
+P012b | Y | activated ability to spend the {C} on
+P012c | Y | colorless spell castable with its mana
+P012d | Y | colorless spell castable with its mana
+C012 | wrong: - | missing: creatures with cheap activated abilities
+P013a | N | its Construct tokens have defender and cannot attack
+P013b | Y | flying haste 2/2 tokens attack and trigger it
+P013c | Y | power 1 attacker
+P013d | Y | 1/1 flying haste attacker
+C013 | wrong: - | missing: -
+P014a | W | shares max speed but does nothing to raise speed
+P014b | Y | evasive attacker raises speed
+P014c | W | front face sacrifices only once on entry
+P014d | Y | free repeatable sacrifice outlet
+C014 | wrong: - | missing: -
+P015a | W | mills a single card
+P015b | W | one-shot mill four
+P015c | Y | repeatable loot to discard it
+P015d | Y | repeatable loot to discard it
+C015 | wrong: - | missing: -
+P016a | W | already flies; the Aura adds little
+P016b | W | already flies; the Aura adds little
+C016 | wrong: - | missing: ground creatures with combat-damage triggers
+P017a | W | random mill three; may not hit Elves
+P017b | W | random mill three; may not hit Elves
+P017c | W | Elf but no activated ability and not legendary
+P017d | W | Elf but no activated ability and not legendary
+P017e | W | discard puts cards in graveyard but symmetric and untargeted
+P017f | Y | loot each attack to bin Elf cards
+C017 | wrong: - | missing: Elves with activated abilities; legendary Elves
+P018a | Y | permanent with cycling to return
+P018b | Y | permanent with landcycling to return
+P018c | W | Blood tokens allow a discard but rarely
+P018d | W | dumps hand into graveyard once
+C018 | wrong: - | missing: -
+P019a | Y | repeatable discard outlet to bin a fatty
+P019b | Y | free discard outlet
+P019c | W | one-shot mill three
+P019d | Y | mills three every turn
+P019e | N | exiles your discarded cards from the graveyard; the opposite
+P019f | W | connive only when a creature died
+C019 | wrong: - | missing: big creatures to reanimate
+P020a | N | Linessa is itself the mana sink; another sink competes for mana
+P020b | N | Linessa is itself the mana sink; another sink competes for mana
+C020 | wrong: mana-sink | missing: extra mana to pump X; your own creatures with enters triggers to rebuy
+P071a | Y | discards hand and three more, filling graveyard
+P071b | N | only opponents can activate the discard
+P071c | Y | instant, grows it from the graveyard
+P071d | Y | sorcery that also discards
+C071 | wrong: - | missing: -
+P072a | N | gaining control is not casting a spell you don't own
+P072b | N | stealing creatures does not trigger Vaan
+P072c | Y | Rogue
+P072d | Y | Rogue
+C072 | wrong: steal | missing: evasive Scouts, Pirates, Rogues; other ways to cast opponents' cards
+P073a | Y | Human enables flash
+P073b | Y | Human enables flash
+P073c | W | decent recruit discard, but loose
+P073d | W | decent recruit discard, but loose
+C073 | wrong: - | missing: tokens or wide board for the anthem
+P074a | Y | mills permanent cards into graveyard
+P074b | Y | repeatable discard outlet
+P074c | Y | loot on each hit
+P074d | N | only discards duplicate legendaries
+P074e | W | conditional mill on death
+P074f | N | a mill payoff, not a mill source
+C074 | wrong: - | missing: -
+P075a | W | text merely allows a Vehicle target
+P075b | W | text merely allows a Vehicle target
+P075c | Y | repeatable outlet for its death trigger
+P075d | W | one-shot sacrifice
+C075 | wrong: - | missing: flicker to reuse the enters trigger
+P076a | Y | flier to connect and draw
+P076b | Y | flier to connect and draw
+P076c | W | grants flying to a token copy, not the equipped creature
+P076d | Y | gives flying
+C076 | wrong: - | missing: -
+P077a | Y | mana value 3 or less creature
+P077b | Y | mana value 3 or less creature
+C077 | wrong: - | missing: -
+P078a | W | already has flying; the spell adds nothing
+P078b | Y | ground creature with a combat-damage trigger
+C078 | wrong: - | missing: -
+P079a | W | connive only via convoke
+P079b | W | discards only when it dies
+P079c | W | mill two once
+P079d | W | mill three once
+C079 | wrong: - | missing: -
+P080a | Y | Vehicle
+P080b | Y | Vehicle
+P080c | W | one-shot discard two
+P080d | W | discard outlet, loose fit
+P080e | N | needs snow permanents to mill
+P080f | W | needs several defenders to mill much
+C080 | wrong: - | missing: evasive Vehicles
+P081a | N | mills the opponent, not your graveyard
+P081b | W | conditional loot
+P081c | Y | mill three for one mana
+P081d | W | mill five only on death
+C081 | wrong: - | missing: -
+P082a | W | scry 1 is a minor enters trigger
+P082b | Y | venture enters trigger worth repeating
+C082 | wrong: - | missing: flicker/blink effects
+P083a | N | not a Clue; generic artifacts do not transform it
+P083b | N | not a Clue
+P083c | Y | flying to connect and investigate
+P083d | Y | flying to connect and investigate
+P083e | Y | noncreature spell for prowess
+P083f | Y | noncreature spell for prowess
+C083 | wrong: artifacts | missing: Clue makers (investigate)
+P084a | Y | strong enters trigger to copy
+P084b | W | minor enters trigger
+P084c | Y | Elemental for behold
+P084d | Y | Elemental; copy dies at end step for damage
+P084e | W | random discard once
+P084f | W | random discard once
+C084 | wrong: - | missing: creatures that do something when they die
+P085a | Y | pump doubled by double strike
+P085b | Y | repeatable pump doubled by double strike
+C085 | wrong: - | missing: creatures with combat-damage triggers
+P086a | Y | repeatable discard outlet
+P086b | N | exiles creature cards from graveyards; mills opponent
+P086c | Y | repeatable discard outlet
+P086d | W | symmetric, situational discard
+P086e | Y | Angel
+P086f | Y | Angel
+C086 | wrong: - | missing: big creatures to return
+P087a | Y | cycling
+P087b | Y | landcycling
+P087c | Y | loot every attack
+P087d | Y | repeatable loot
+C087 | wrong: - | missing: -
+P088a | N | nothing in Javelineer cares about graveyard abilities
+P088b | W | dies attacking and comes back, loosely
+C088 | wrong: graveyard-ability | missing: -
+P089a | Y | Equipment
+P089b | Y | Equipment
+C089 | wrong: - | missing: -
+P090a | Y | surveil 2 worth flickering
+P090b | W | minor enters trigger
+P090c | Y | changeling Spirit
+P090d | Y | changeling Spirit
+C090 | wrong: - | missing: -
+P091a | Y | card leaves graveyard
+P091b | Y | card leaves graveyard
+P091c | Y | scavenge leaves graveyard
+P091d | Y | unearth leaves graveyard
+P091e | Y | mills and returns a card from graveyard
+P091f | W | discards fill graveyard, loosely
+C091 | wrong: - | missing: -
+P092a | Y | Vehicle that attacks
+P092b | W | only becomes a Vehicle with eight cards in graveyard
+C092 | wrong: - | missing: -
+P093a | Y | instant to exile and recast
+P093b | Y | sorcery to exile and recast
+P093c | W | optional discard; not noncreature-specific
+P093d | W | random discard once
+P093e | Y | repeatable mill
+P093f | W | mill two once
+C093 | wrong: - | missing: -
+P094a | Y | flying lets it connect
+P094b | Y | repeatable unblockable
+P094c | W | discards hand once when flipped
+P094d | W | loot only on mutate
+C094 | wrong: - | missing: -
+P095a | Y | changeling Squirrel
+P095b | Y | changeling Squirrel
+C095 | wrong: - | missing: -
+P096a | Y | Goblin
+P096b | Y | Goblin
+C096 | wrong: - | missing: -
+P097a | N | another discard; Flubs wants discard payoffs
+P097b | N | another discard; Flubs wants discard payoffs
+P097c | Y | discard it, returns from graveyard
+P097d | Y | flashback card benefits from discard
+C097 | wrong: discard | missing: madness or cycling payoffs; extra lands to play
+P098a | N | five-color activation, not realistic
+P098b | Y | repeatable +1/+1 counters to proliferate
+P098c | N | persist -1/-1 on your own creature; proliferate kills it
+P098d | Y | puts a -1/-1 counter to proliferate
+C098 | wrong: - | missing: poison/infect sources
+P099a | Y | two lands entering
+P099b | W | one extra land drop
+C099 | wrong: - | missing: artifact spells to use Powerstone mana
+P100a | Y | instant
+P100b | Y | sorcery
+C100 | wrong: - | missing: -
+P101a | Y | repeatable shadow
+P101b | N | menace only for Humans; Raving Dead is a Zombie
+C101 | wrong: - | missing: -
+P102a | Y | toughness 2 tutor target
+P102b | Y | toughness 2 tutor target
+C102 | wrong: - | missing: -
+P103a | Y | death value when sacrificed
+P103b | Y | death value when sacrificed
+P103c | W | expensive, conditional tokens
+P103d | N | gives the opponent the Dragon
+C103 | wrong: - | missing: -
+P104a | Y | planeswalker to fetch
+P104b | Y | planeswalker to fetch
+C104 | wrong: - | missing: -
+P105a | Y | repeatable loot
+P105b | W | one Blood token
+P105c | Y | mills lots of cards
+P105d | W | mill three once
+C105 | wrong: - | missing: big creatures to reanimate
+P106a | Y | fodder with death value
+P106b | Y | Sturdy Shield token is spare fodder
+P106c | Y | Food is fodder
+P106d | Y | Food is fodder
+C106 | wrong: - | missing: -
+P107a | Y | Ring tempts
+P107b | Y | Ring tempts
+P107c | W | mills on death, loosely
+P107d | W | mill two once
+P107e | Y | two tokens to sacrifice
+P107f | Y | repeatable tokens to sacrifice
+C107 | wrong: - | missing: -
+P108a | Y | extra land each turn
+P108b | Y | extra land each turn
+C108 | wrong: - | missing: -
+P109a | Y | attacker that raises speed
+P109b | Y | pings opponent, raises speed
+C109 | wrong: - | missing: -
+P110a | Y | emerge fodder with death value
+P110b | Y | emerge fodder with death value
+P110c | Y | emerge fodder that draws
+P110d | N | not fodder; exiles your creatures
+C110 | wrong: - | missing: -
+P111a | Y | Equipment
+P111b | Y | Equipment
+P111c | N | enchants a Mountain, not a creature
+P111d | Y | creature Aura
+C111 | wrong: - | missing: -
+P112a | N | not a creature
+P112b | N | not a colorless creature; token is white
+C112 | wrong: - | missing: colorless creatures (devoid, Eldrazi Spawn/Scion makers)
+P113a | W | one token on death
+P113b | W | one Germ token
+C113 | wrong: - | missing: -
+P114a | Y | survives 2 damage
+P114b | Y | survives 2 damage
+C114 | wrong: - | missing: -
+P115a | Y | Lesson
+P115b | Y | Lesson
+P115c | Y | repeatable sacrifice
+P115d | W | one-shot sacrifice
+C115 | wrong: - | missing: cheap spells that target your own creature
+P116a | Y | energy source
+P116b | Y | energy source
+P116c | W | expensive artifact as fodder
+P116d | Y | cheap artifact fodder
+C116 | wrong: - | missing: artifact tokens (Treasure, Clues)
+P117a | Y | scry every attack
+P117b | W | scry once
+C117 | wrong: - | missing: surveil cards
+P118a | N | ability costs no mana
+P118b | Y | mana ability to spend on
+P118c | Y | artifact spell
+P118d | Y | artifact spell
+C118 | wrong: - | missing: -
+P119a | Y | free sacrifice outlet
+P119b | Y | sacrifice outlet
+C119 | wrong: - | missing: -
+P120a | Y | instant
+P120b | Y | instant
+C120 | wrong: - | missing: -

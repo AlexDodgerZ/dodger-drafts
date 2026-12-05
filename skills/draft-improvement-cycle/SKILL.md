@@ -75,11 +75,24 @@ The readers say what each card looks for; the audit checks that what the engine 
 node tools/pair_audit.mjs sheet cycle-NNN 50 20 3       # 170 cards: each want with two cards the engine would bring for it
 ```
 
-Give each sheet to an auditor agent (Opus), each working alone: `You are auditor A2. In /path/to/dodger-drafts read docs/audit-brief.md, then judge every pair and every card on data/audit/cycle-NNN/sheet-A2.md exactly as the brief describes. Write your answers to data/audit/cycle-NNN/A2.txt and write no other file. Do not open any other file in the repository.` Then `node tools/pair_audit.mjs compare cycle-NNN` and read `compare.md`:
+Give each sheet to an auditor agent (Opus), each working alone: `You are auditor A2. In /path/to/dodger-drafts read docs/audit-brief.md, then judge every pair and every card on data/audit/cycle-NNN/sheet-A2.md exactly as the brief describes. Write your answers to data/audit/cycle-NNN/A2.txt and write no other file. Do not open any other file in the repository.` Then `node tools/pair_audit.mjs compare cycle-NNN` and read `compare.md`.
+
+**Half the cards are held out.** `compare.md` shows verdicts in detail only for every other card and gives the rest as numbers. Read and fix from the detailed half; never open the auditors' answer files for the held-out cards. Two audits of different cards differ by about four points from the draw alone (cycle 007 measured 73% and 71% on two samples with fixes in between), so fresh samples cannot show a fix worth three, and a rule written to mend a card you have seen teaches the sample, not the engine. The held-out half is the cards you have not seen.
+
+Reading the detailed half:
 - **By tag, worst first.** A tag with many "no" verdicts has a supply rule that is too loose (fix the rule in `prepareCards`, or `contributes`) or is being asked for by cards that mean something narrower (swap the want by reading the card's own text, as the `swap` block in `prepareCards` does). Fix the tag, not the pair.
 - **Wants called wrong** by two auditors: a rule or a reading misfired. If the want comes from a principle Alex stated (flashback cards want looting and mill), it stays, and the report says the auditors disagreed.
 - **What is missing**: ideas two auditors name independently are candidates for the tag steward; one that a `has:` condition can say needs no new tag.
-After the fixes, draw a fresh sheet (`cycle-NNNb`) and audit again: the share of "yes" verdicts before and after goes in the report. Do not re-audit the same cards; fixing the sampled pairs by hand would only teach the sample.
+- Kinds of mistake found so far, worth checking first: the opponent's side of a tag (their discard, their mill); the card's own condition lost (snow only, nontoken only, artifact creatures only); a card tagged as wanting the very thing it is (a discard outlet "wanting discard").
+
+After the fixes, measure on the same cards:
+
+```
+node tools/pair_audit.mjs sheet cycle-NNNb 50 20 3 --cards cycle-NNN      # the same cards, with what the engine brings for them now
+node tools/pair_audit.mjs compare cycle-NNNb --against cycle-NNN          # the held-out half, before and after
+```
+
+The held-out before-and-after line goes in the report. The next cycle draws new cards.
 
 ### 3. Playtest
 

@@ -1,0 +1,303 @@
+P001a | Y | repeatable proliferate; Samson adds an extra counter each time
+P001b | W | conditional one-shot proliferate
+P001c | Y | enters with a counter, Samson makes it two
+P001d | Y | puts +1/+1 counters, Samson boosts them
+C001 | wrong: - | missing: -
+P002a | Y | targets my creature and adds a counter
+P002b | Y | cheap trick targeting my creature
+C002 | wrong: - | missing: -
+P003a | Y | power-2 creature that also makes small tokens
+P003b | Y | power-2 creature, flash
+C003 | wrong: - | missing: -
+P004a | Y | instant to cast on opponent's turn
+P004b | Y | cheap instant on opponent's turn
+P004c | Y | instant, castable on opponent's turn
+P004d | Y | cheap instant on opponent's turn
+C004 | wrong: - | missing: flash creatures
+P005a | Y | looted-away flashback card still gets cast
+P005b | Y | discarded retrace card stays usable
+C005 | wrong: - | missing: madness or discard payoffs
+P006a | W | any creature triggers Lita; its enters trigger is irrelevant
+P006b | W | any creature triggers Lita; its enters trigger is irrelevant
+P006c | Y | cheap creature token entering triggers alliance
+P006d | Y | kicked, three creatures enter
+C006 | wrong: etb | missing: lots of cheap creatures
+P007a | Y | cheap colorless spell
+P007b | Y | cheap colorless spell
+P007c | Y | colorless spell
+P007d | Y | colorless spell
+C007 | wrong: - | missing: -
+P008a | Y | toughness 6 creature dying drains
+P008b | Y | toughness 4 creature
+P008c | Y | repeatable token fodder
+P008d | W | one token only
+P008e | Y | sacrifice it for a leave trigger
+P008f | Y | sacrifice it to draw
+C008 | wrong: - | missing: creatures with toughness 4 or more (not just toughness above power)
+P009a | Y | planeswalker to fetch
+P009b | Y | planeswalker to fetch
+C009 | wrong: - | missing: -
+P010a | N | Beast wants stolen creatures hitting their owner, not my saboteurs
+P010b | N | gives opponent a token; nothing to do with stolen creatures
+P010c | Y | sacrifice the stolen creature
+P010d | Y | sacrifice the stolen creature for removal
+C010 | wrong: saboteur | missing: more threaten-style steal effects
+P011a | Y | repeatable discard puts spells in graveyard
+P011b | Y | repeatable discard outlet
+P011c | Y | rummage outlet fills graveyard with spells
+P011d | W | optional discard only when attacking
+P011e | Y | repeatable self-mill
+P011f | Y | mills four, itself a flashback sorcery
+C011 | wrong: - | missing: -
+P012a | Y | black/red creature with enters trigger to rebuy
+P012b | Y | black creature with enters trigger to rebuy
+C012 | wrong: - | missing: -
+P013a | Y | named card required
+P013c | Y | named card required
+P013e | Y | named card fetched
+C013 | wrong: graveyard-ability | missing: -
+P014a | Y | manifest dread makes a face-down creature
+P014b | Y | megamorph face-down creature
+C014 | wrong: - | missing: -
+C015 | wrong: - | missing: -
+P016a | Y | makes repeated tokens, also on chapter II discard
+P016b | W | one Rat token to sacrifice
+P016c | Y | mills four, creature target for chapter III
+P016d | Y | mills three, dies itself
+P016e | W | a creature to reanimate but does not fill graveyard
+P016f | Y | discard a big creature to reanimate
+C016 | wrong: - | missing: creatures that die well; big creatures worth reanimating
+P017a | Y | poisons opponent so Rats get bigger
+P017b | Y | infect, poisons opponent
+C017 | wrong: - | missing: -
+P018a | Y | adds charge and poison counters
+P018b | Y | adds charge and poison counters
+P018c | Y | poison payoff
+P018d | Y | another poison source
+C018 | wrong: - | missing: -
+P019a | W | discarding a flashback card is mild value; not a draw
+P019b | W | discarding a flashback card is mild value
+C019 | wrong: - | missing: madness cards
+P020a | N | not fodder; a one-shot pump
+P020b | W | Food can't feed a creature sacrifice; Rats only from Food sacrifice
+P020c | Y | dies with value
+P020d | Y | dies leaving two tokens
+C020 | wrong: sacrifice | missing: repeatable creature-token makers
+P121a | N | not cast, so kicker never triggers; haste already given
+P121b | Y | draws a card on enter
+C121 | wrong: - | missing: lots of creatures in deck; creatures with death triggers
+P122a | Y | repeated looting puts a big creature in graveyard
+P122b | W | connive only on convoked creatures, one-shot
+P122c | Y | discard a creature card
+P122d | Y | mills and discards
+P122e | Y | mills three every turn
+P122f | Y | mills three each upkeep
+C122 | wrong: - | missing: big creatures worth reanimating
+P123a | Y | sacrifices Roalesk and adds a counter
+P123b | Y | many +1/+1 counters to proliferate
+P123c | Y | free repeatable sac outlet
+P123d | Y | sac outlet
+C123 | wrong: - | missing: -
+P124a | Y | mills three
+P124b | Y | can mill myself four
+P124c | Y | free discard outlet
+P124d | W | one-shot discard on a 7-drop
+C124 | wrong: - | missing: -
+P125a | Y | nonlegendary artifact spell
+P125b | Y | nonlegendary artifact spell
+P125c | W | one token copy
+P125d | W | one token copy
+P125e | Y | repeatable sac outlet
+P125f | W | one-shot sacrifice
+C125 | wrong: - | missing: creatures with power 2 or more to sacrifice
+P126a | Y | discard to put Despair in graveyard
+P126b | Y | repeatable discard outlet
+P126c | W | Driven already grants the trigger; wants a wide board
+P126d | W | Driven already grants the trigger
+P126e | Y | self-mill two
+P126f | N | mill payoff, mills nothing
+C126 | wrong: saboteur | missing: a wide board of attackers
+P127a | Y | targets Legolas, adds counter
+P127b | Y | targets both sides, triggers both abilities
+P127c | Y | targets opponent's creature
+P127d | N | targets artifacts/enchantments, not creatures
+C127 | wrong: - | missing: -
+P128a | N | Mauler needs nontoken creatures; tokens can't be sacrificed
+P128b | Y | nontoken creature that dies well
+P128c | Y | nontoken creature with death value
+P128d | Y | persist returns it
+C128 | wrong: tokens | missing: -
+P129a | Y | sac outlet with value
+P129b | Y | sac outlet
+P129c | Y | mills three
+P129d | N | opponent discards; fills nothing of mine
+P129e | Y | milled, then unearth
+P129f | Y | dredge with mill
+C129 | wrong: - | missing: -
+P130a | Y | Vibranium tokens make it unblockable
+P130b | Y | artifact to spend Vibranium mana on
+C130 | wrong: - | missing: creatures with power 2 or more to crew
+P131a | Y | artifact
+P131b | Y | artifact that moves equipment
+C131 | wrong: - | missing: -
+P132a | Y | evasive haste attacker making opponent lose life
+P132b | W | one power, rarely 3 damage alone
+C132 | wrong: - | missing: evasive attackers; burn
+P133a | W | discard it, but return condition unhelped
+P133b | Y | discard it, cast from graveyard
+C133 | wrong: - | missing: payoffs for a full graveyard
+P134a | Y | planeswalker
+P134b | Y | planeswalker
+C134 | wrong: - | missing: -
+P135a | Y | rebuy kicked enters trigger
+P135b | Y | support enters trigger to reuse
+C135 | wrong: - | missing: -
+P136a | Y | vehicle to crew
+P136b | Y | vehicle to crew
+C136 | wrong: - | missing: Spacecraft to station
+P137a | Y | creature card leaves graveyard
+P137b | Y | creature card leaves graveyard
+P137c | Y | mills creatures and exiles Elf cards
+P137d | W | surveil 1 slowly fills graveyard
+P137e | N | not a creature card
+P137f | Y | eternalize exiles creature card from graveyard
+C137 | wrong: - | missing: -
+P138a | Y | mills two every turn
+P138b | W | one surveil 2
+P138c | Y | Blood tokens give repeated discard
+P138d | Y | repeatable discard outlet
+P138e | Y | mills three
+P138f | Y | repeatable self-mill
+C138 | wrong: - | missing: -
+P139a | Y | Human
+P139b | Y | Human
+C139 | wrong: - | missing: -
+P140a | Y | creature with tap ability to untap
+P140b | Y | artifact creature with tap ability
+C140 | wrong: - | missing: -
+P141a | Y | planeswalker to use the -3
+P141b | Y | planeswalker to use the -3
+P141c | Y | sorcery to copy
+P141d | Y | instant to copy
+C141 | wrong: - | missing: -
+P142a | Y | sac outlet with value
+P142b | Y | cheap sac outlet
+P142c | Y | puts a counter on my creature
+P142d | W | counters only when awakened, on a land
+C142 | wrong: - | missing: -
+P143a | Y | noncreature spell
+P143b | Y | noncreature spell
+C143 | wrong: - | missing: -
+P144a | Y | landcycling counts as cycling
+P144b | Y | cycling
+C144 | wrong: - | missing: -
+P145a | Y | energy source
+P145b | Y | energy and artifact tokens
+P145c | Y | artifact creature
+P145d | Y | artifact creature
+C145 | wrong: - | missing: -
+P146a | Y | Faerie
+P146b | Y | Faerie Rogue with flying
+P146c | Y | Rogue
+P146d | Y | Rogue, can become unblockable
+P146e | Y | Faerie Rogue flier
+P146f | Y | Faerie flier
+C146 | wrong: - | missing: -
+P147a | Y | crew taps it
+P147b | N | living metal; no crew cost to tap for
+C147 | wrong: - | missing: other ways to tap it (convoke, saddle)
+P148a | Y | artifact creature survives the sweep
+P148b | Y | artifact creature survives
+C148 | wrong: - | missing: -
+P149a | Y | discards whole hand
+P149b | W | random discard
+P149c | Y | repeatable self-mill
+P149d | Y | repeated self-mill
+C149 | wrong: - | missing: -
+P150a | Y | instant-speed sacrifice puts creatures in graveyard
+P150b | N | tokens never reach the graveyard to copy
+P150c | W | one-shot outlet on an Aura
+P150d | Y | repeatable sac outlet
+C150 | wrong: sacrifice | missing: creatures with strong enters or death triggers to copy
+P151a | W | surveil only with a Dragon
+P151b | W | mills two, randomly
+P151c | Y | sorcery for spell mastery
+P151d | Y | instant for spell mastery
+C151 | wrong: - | missing: landfall payoffs
+P152a | Y | Spider
+P152b | Y | Spider
+C152 | wrong: - | missing: -
+P153a | Y | flier
+P153b | Y | flier
+C153 | wrong: - | missing: lifegain payoffs
+P154a | Y | enters trigger to replay
+P154b | Y | enters trigger to replay
+C154 | wrong: - | missing: -
+P155a | W | five-color recast cost unusable in limited
+P155b | Y | discard, returns from graveyard
+C155 | wrong: - | missing: madness cards
+P156a | Y | enters trigger each turn
+P156b | N | only triggers if G spent to cast; flicker isn't casting
+C156 | wrong: - | missing: -
+P157a | W | sacrificing a real card as fodder
+P157b | W | sacrificing a real card as fodder
+P157c | Y | three tokens to bargain
+P157d | Y | Germ token plus equipment
+P157e | W | sacrificing a real creature card
+P157f | Y | dies to draw, good bargain fodder
+C157 | wrong: - | missing: -
+P158a | Y | mills three
+P158b | W | mills one at a time
+P158c | Y | cheap creature to return
+P158d | Y | cheap creature to return
+P158e | W | mills one per turn
+P158f | W | discard only to untap it
+C158 | wrong: - | missing: cheap creatures with enters triggers
+P159a | Y | mills repeatedly
+P159b | Y | mills two
+P159c | Y | mills two repeatedly
+P159d | Y | discards fill graveyard
+P159e | Y | repeated connive
+P159f | Y | discards three
+C159 | wrong: - | missing: permanents with strong enters triggers to rebuy
+P160a | Y | makes Food to sacrifice
+P160b | Y | Food each turn
+P160c | W | only one card leaves graveyard
+P160d | W | only one card leaves graveyard
+C160 | wrong: - | missing: cards that exile several from your graveyard (escape, delve)
+P161a | Y | X spell
+P161b | Y | X spell
+P161c | N | counters on itself, not Zimone
+P161d | W | moves counters to entering creatures, not Zimone
+C161 | wrong: counters | missing: -
+P162a | Y | sacrifice it to draw
+P162b | Y | repeatable sac outlet
+C162 | wrong: - | missing: flicker or bounce to reuse its enters trigger
+P163a | Y | morph card
+P163b | N | exiles face down; not a face-down creature
+C163 | wrong: - | missing: -
+C164 | wrong: - | missing: -
+P165a | Y | opponent discards a chosen nonland card
+P165b | W | needs a Desert
+C165 | wrong: - | missing: edicts that make the opponent sacrifice
+P166a | Y | repeatable sac outlet
+P166b | Y | repeatable sac outlet
+P166c | W | one token
+P166d | Y | Blood tokens to sacrifice
+C166 | wrong: - | missing: -
+P167a | Y | Servo artifact creatures to receive counters
+P167b | Y | artifact creature
+C167 | wrong: - | missing: -
+P168a | Y | mills three
+P168b | Y | mills four
+P168c | W | needs equipment to connive
+P168d | Y | discards three
+P168e | Y | connive fills graveyard
+P168f | Y | discards a card
+C168 | wrong: - | missing: -
+P169a | Y | artifact spell
+P169b | Y | cheap artifact spell
+C169 | wrong: - | missing: legendary cards and Sagas
+P170a | Y | equipment
+P170b | Y | cheap equipment
+C170 | wrong: - | missing: -

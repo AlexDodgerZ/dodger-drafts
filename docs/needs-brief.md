@@ -91,6 +91,12 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
 - **Crimes.** A card that cares about committing crimes wants `interaction` (ways to target the opponent's things), not `crime`.
 - **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
 - **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
+- **Cycle 007.** Prowess and "whenever you cast a noncreature spell" want `noncreature` (Auras, Equipment and artifacts
+  count too); a card that says "instant or sorcery" wants `spells`. Counters put on *this* card ("whenever one or more +1/+1
+  counters are put on this creature") want `counter-giver`; `counters` is for cards that want creatures with counters on them.
+  A color asked of creatures is `has:creature+blue`, not a devotion. Snow lands are `has:land+snow`; snow permanents
+  `has:permanent+snow`. "Enchantment creatures" are `has:enchantment+creature`. A sacrifice of one creature type ("sacrifice
+  a Merfolk") is that tribe's want and nothing else.
 - **New tags in cycle 006**: `colorless` (colorless spells and creatures), `untap` (ways to untap it: inspired), `flash` (instants
   and flash cards, for "during an opponent's turn"), `activated-ability` (creatures with abilities you pay for), `dice`,
   `removal` (for "whenever a creature an opponent controls dies").
@@ -99,7 +105,7 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   party is `tribe-cleric|rogue|warrior|wizard`. Where a card accepts either of two other things (an artifact or an enchantment),
   list both.
 - **`has:` may join type words**: `has:artifact+creature` for "artifact creatures you control".
-- **A color on another card.** "Black creatures you control" wants a deck heavy in black: `devotion-B`. A color asked of one
+- **A color on another card.** "Black creatures you control" wants black creatures: `has:creature+black` (since cycle 007; a devotion counts any permanent). A color asked of one
   other card in passing ("red mana symbols in its cost") is not a devotion: write it after a question mark.
 - **Blink, bounce and copy.** A card that exiles and returns, bounces or copies your own permanents wants `etb`.
 - **Tap and untap effects** on your own permanents want `tap-ability`.

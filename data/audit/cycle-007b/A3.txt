@@ -1,0 +1,311 @@
+P001a | Y | blue creature, gets the +1/+1
+P001b | Y | blue (G/U) creature, gets the +1/+1
+C001 | wrong: - | missing: -
+P002a | Y | artifact entering triggers the -1/-1
+P002b | Y | artifact entering triggers the -1/-1
+P002c | Y | artifact creature for modular, plus Powerstone is a second artifact entering
+P002d | Y | artifact creature to receive modular counters
+C002 | wrong: - | missing: artifact token makers (Treasure, Clues) for repeated triggers
+P003a | Y | Equipment to hit off the top six
+P003b | Y | Equipment to hit off the top six
+P003c | Y | changeling counts as a Samurai to attach to
+P003d | Y | Samurai to carry the free Equipment
+C003 | wrong: - | missing: -
+P004a | Y | repeatable untap of the equipped creature
+P004b | Y | +1 untaps it every turn
+C004 | wrong: - | missing: ways to tap it safely (evasion so it can attack and survive)
+P005a | Y | another Dinosaur turns on vigilance
+P005b | Y | another Dinosaur turns on vigilance
+C005 | wrong: - | missing: -
+P006a | W | good to discard, but Descend 8 is rarely live in limited
+P006b | Y | discard it, then cast it from the graveyard
+P006c | W | an artifact, but not one you want to sacrifice
+P006d | Y | cheap disposable artifact, cast for X=0 or used up then sacrificed
+P006e | N | Bullseye sacrifices artifacts, not Saprolings or creatures
+P006f | N | creature fodder; Bullseye cannot sacrifice creatures
+C006 | wrong: - | missing: artifact tokens to sacrifice (Treasure, Clues, Food)
+P007a | Y | dies and leaves a token, two bodies to sacrifice
+P007b | Y | sacrificed nontoken creatures come back as Zombies
+P007c | Y | leaves a small value when sacrificed
+P007d | W | death trigger wipes your own board; six-mana three-color fodder
+P007e | Y | speed card, pings to raise speed
+P007f | Y | speed card
+C007 | wrong: - | missing: -
+P008a | W | colorless, but a Vehicle; rarely a creature to put counters on
+P008b | Y | colorless creature that gets +1/+1 counters
+P008c | Y | repeatable sac outlet to cash in the death manifest
+P008d | W | one-shot sacrifice cost, not an outlet on demand
+C008 | wrong: - | missing: ways to put +1/+1 counters on other creatures
+P009a | N | makes a token; Gate only triggers on nontoken creatures
+P009b | N | token does not trigger Gate; just a removal spell
+P009c | Y | repeatable sac outlet for nontoken creatures
+P009d | Y | repeatable sac outlet for nontoken creatures
+P009e | Y | +1 mills several cards each turn
+P009f | W | one discard, little graveyard filling
+C009 | wrong: tokens | missing: cheap nontoken creatures that die well; self-mill to get six creature cards
+P010a | Y | puts +1/+1 counters repeatedly, each triggers damage
+P010b | Y | puts a counter on each hit
+P010c | N | card wants counters, not enchantments; this adds none
+P010d | N | enchantment with no counters
+P010e | Y | infect and proliferate both put counters
+P010f | Y | proliferate puts counters
+C010 | wrong: enchantments | missing: -1/-1 counters on enemy creatures and other counter kinds
+P011a | Y | cycling triggers the -1/-1 counters
+P011b | Y | cycling triggers the -1/-1 counters
+P011c | W | connives once on entry, then nothing
+P011d | Y | repeatable loot outlet
+C011 | wrong: - | missing: -
+P012a | Y | ability to spend the restricted mana on
+P012b | Y | ability to spend the restricted mana on
+P012c | Y | colorless spell to cast with it
+P012d | Y | colorless spell to cast with it
+C012 | wrong: - | missing: cheap activated abilities to use the mana every turn
+P013a | N | defender tokens cannot attack
+P013b | Y | flying haste 2/2 tokens attack each turn
+P013c | Y | power 1 attacker, pump comes after the trigger
+P013d | Y | 1/1 flying haste attacker
+C013 | wrong: - | missing: -
+P014a | Y | speed card
+P014b | Y | speed card
+P014c | W | front face sacrifices only once on entry; outlet needs transform
+P014d | Y | free repeatable sac outlet
+C014 | wrong: - | missing: -
+P015a | W | mills one card; unlikely to hit Aven
+P015b | W | one random mill four
+P015c | Y | repeatable loot to bin it for embalm
+P015d | Y | repeatable loot to bin it for embalm
+C015 | wrong: - | missing: -
+P016a | W | already flies; Snow Devil adds little
+P016b | W | already flies; Snow Devil adds little
+C016 | wrong: - | missing: ground creatures with combat-damage payoffs; big ground creatures to give flying
+P017a | W | random self-mill once; card wants specific Elves in the yard
+P017b | W | expensive one-shot mill three
+P017c | N | Elf with no activated ability and not legendary
+P017d | N | Elf with no activated ability and not legendary
+P017e | Y | +1 makes you discard every turn
+P017f | Y | loot on each attack
+C017 | wrong: - | missing: Elves with activated abilities; legendary Elves
+P018a | Y | permanent with cycling to return
+P018b | Y | permanent with cycling to return
+P018c | N | equipment; does not put cycling permanents in the yard
+P018d | W | discards a hand, not cycling cards
+C018 | wrong: - | missing: cycling cards that are permanents, not instants or sorceries
+P019a | Y | repeatable discard outlet for a fatty
+P019b | Y | free repeatable discard outlet
+P019c | Y | mills three of any player's library
+P019d | Y | mills both players every turn
+P019e | N | exiles your discarded cards; empties the graveyard
+P019f | W | conditional connive at end step
+C019 | wrong: - | missing: big creatures worth reanimating
+P020a | N | another mana sink; Linessa already is one
+P020b | W | extra mana helps X, but it is another sink too
+C020 | wrong: mana-sink | missing: mana rocks or ramp to make X big
+P121a | W | returns only when a six-drop enters
+P121b | Y | ability works from the graveyard
+C121 | wrong: - | missing: -
+P122a | Y | exiles a permanent, adds a time counter
+P122b | Y | exiles a permanent, adds a time counter
+C122 | wrong: - | missing: other exile-from-anywhere effects (escape, flashback, flicker)
+P123a | N | rewards counters but puts none; only evolves it
+P123b | Y | grows itself with counters, gets the spread bonus
+C123 | wrong: - | missing: creatures bigger than 3/2 to trigger evolve
+P124a | Y | Pirate for cheap equip
+P124b | Y | Pirate for cheap equip
+P124c | W | returns only when a Ninja enters
+P124d | Y | flashback; loot it away then cast
+C124 | wrong: - | missing: -
+P125a | Y | free sac outlet, Phoenix returns to hand
+P125b | Y | equip Phoenix, sacrifice it for damage and rebuy
+C125 | wrong: - | missing: -
+P126a | Y | can return your own permanent to grow Justice
+P126b | Y | channel bounce of your own creature
+P126c | W | ETB only tutors a specific card
+P126d | W | ETB is only 3 life
+C126 | wrong: - | missing: self-bounce to reuse Justice's entry
+P127a | Y | returns itself repeatedly when targeted
+P127b | Y | can return your own permanents
+P127c | Y | good ETB to replay
+P127d | Y | ETB to replay
+C127 | wrong: - | missing: -
+P128a | Y | Food token is an artifact to sacrifice
+P128b | Y | Food plus a sacrificeable artifact
+P128c | Y | sacrifices Blood tokens, which are artifacts
+P128d | W | sacrifices creatures, not artifacts
+P128e | Y | artifact with mana value 5
+P128f | Y | two artifacts
+C128 | wrong: - | missing: ways to sacrifice artifacts (Treasure, Clue makers)
+P129a | Y | cheap noncreature spell
+P129b | Y | cheap noncreature spell
+C129 | wrong: - | missing: -
+P130a | Y | lifelink keeps life total high
+P130b | W | conditional on opponent's colors, often small
+C130 | wrong: - | missing: -
+P131a | W | reanimates only artifact creatures
+P131b | Y | returns a binned two-drop
+P131c | Y | flashback from the yard
+P131d | Y | recovers from the yard
+C131 | wrong: - | missing: -
+P132a | Y | extra land drops, repeatable
+P132b | N | land arrives after attackers are declared; too late
+C132 | wrong: - | missing: -
+P133a | Y | artifact to find
+P133b | Y | artifact to find
+C133 | wrong: - | missing: -
+P134a | Y | puts a land onto the battlefield
+P134b | Y | extra land per turn
+C134 | wrong: - | missing: -
+P135a | Y | spends energy
+P135b | Y | spends energy
+C135 | wrong: - | missing: -
+P136a | Y | cheap energy for more loots
+P136b | Y | energy for more loots
+P136c | Y | flashback; loot it away
+P136d | Y | flashback; loot it away
+C136 | wrong: - | missing: -
+P137a | W | one army token per -2
+P137b | Y | Treasure every attack to feed it
+P137c | Y | mobilize token to sacrifice that end step
+P137d | Y | two tokens when kicked
+C137 | wrong: - | missing: -
+P138a | Y | the named card
+C138 | wrong: - | missing: -
+P139a | W | random discard may not hit Anger
+P139b | Y | discard Anger on attack
+P139c | W | seven-mana random mill
+P139d | W | random mill four
+C139 | wrong: - | missing: -
+P140a | W | random mill two
+P140b | W | mill one at a time
+P140c | Y | free outlet for its death trigger
+P140d | Y | sacrifice it for damage and a card
+P140e | Y | repeatable discard outlet
+P140f | Y | discard two
+C140 | wrong: - | missing: -
+P141a | Y | repeatable sac outlet
+P141b | W | one-shot sacrifice
+C141 | wrong: - | missing: -
+P142a | Y | another poison source
+P142b | Y | another infect creature
+C142 | wrong: - | missing: pump spells to boost infect damage
+P143a | Y | sorcery to store
+P143b | Y | sorcery to store
+C143 | wrong: - | missing: -
+P144a | Y | energy toward exhaust
+P144b | Y | energy toward exhaust
+P144c | Y | gives it flying to connect
+P144d | Y | gives it flying to connect
+C144 | wrong: - | missing: -
+P145a | W | mills only when kicked
+P145b | Y | mill four, fills yard
+P145c | Y | discard a creature to return
+P145d | Y | discards each attack
+C145 | wrong: - | missing: -
+P146a | Y | Equipment to hone
+P146b | Y | Equipment to hone
+C146 | wrong: - | missing: -
+P147a | W | not a Cat itself; Cat tokens do not trigger Arahbo
+P147b | Y | nontoken Cat, triggers token
+C147 | wrong: - | missing: -
+P148a | Y | proliferate adds counters, triggers damage
+P148b | Y | repeatable proliferate
+P148c | Y | puts +1/+1 counters
+P148d | Y | puts a +1/+1 counter
+C148 | wrong: - | missing: -
+P149a | Y | adventure card
+P149b | Y | adventure card
+C149 | wrong: - | missing: -
+P150a | Y | untaps on attack
+P150b | Y | repeatable untap
+C150 | wrong: - | missing: -
+P151a | Y | Sliver
+P151b | Y | Sliver
+C151 | wrong: - | missing: -
+P152a | Y | ability from the graveyard
+P152b | Y | eternalize from the graveyard
+C152 | wrong: - | missing: evasive creatures to carry it
+P153a | W | mills only when targeted
+P153b | W | mills once per Clue
+P153c | Y | repeated connive fills yard
+P153d | Y | mill two plus cards
+P153e | Y | repeatable discard
+P153f | Y | repeatable discard outlet
+C153 | wrong: - | missing: -
+P154a | Y | Equipment to double
+P154b | Y | Equipment to double
+C154 | wrong: - | missing: -
+P155a | Y | flying to get unblocked
+P155b | Y | intimidate makes it unblocked
+C155 | wrong: - | missing: cheap evasive creatures to swap out with ninjutsu
+P156a | Y | makes opponent discard
+P156b | Y | makes opponent discard
+C156 | wrong: - | missing: -
+P157a | Y | flying to get unblocked
+P157b | Y | flying to get unblocked
+C157 | wrong: - | missing: cheap evasive creatures to swap out with ninjutsu
+P158a | W | death trigger kills your own board
+P158b | Y | leaves a token when sacrificed
+P158c | Y | army token to sacrifice
+P158d | Y | two tokens to sacrifice
+C158 | wrong: - | missing: -
+P159a | N | Final Parting chooses what goes to the yard
+P159b | N | Final Parting chooses what goes to the yard
+P159c | Y | cast from graveyard
+P159d | Y | unearth from graveyard
+P159e | Y | reanimates the binned creature
+P159f | Y | repeatable reanimation
+C159 | wrong: graveyard | missing: big creatures worth reanimating
+P160a | N | Force does not care about flash cards
+P160b | N | Force does not care about flash cards
+C160 | wrong: flash | missing: black cards to exile for the free cast
+P161a | Y | X spell spends lots of mana
+P161b | Y | X spell spends lots of mana
+P161c | Y | repeatable sac outlet
+P161d | W | needs three creatures
+C161 | wrong: - | missing: -
+P162a | Y | discard a creature card
+P162b | Y | repeatable discard
+P162c | Y | mills three
+P162d | Y | mills two
+P162e | W | loot only on landfall
+P162f | Y | mill every upkeep
+C162 | wrong: - | missing: -
+P163a | W | it already cycles itself into the yard
+P163b | W | it already cycles itself into the yard
+P163c | W | it already cycles itself into the yard
+P163d | W | it already cycles itself into the yard
+C163 | wrong: - | missing: -
+P164a | Y | loot each attack
+P164b | Y | Blood tokens give discards
+P164c | Y | mills three
+P164d | W | mill needs many Zombies
+P164e | Y | repeated surveil
+P164f | W | one surveil 1
+C164 | wrong: - | missing: non-Human creatures to mutate onto
+P165a | N | creature card; Spock can only take noncreature cards
+P165b | Y | noncreature card to find
+C165 | wrong: - | missing: noncreature permanents (artifacts, enchantments)
+P166a | Y | artifact creature to sacrifice
+P166b | Y | artifact creature to sacrifice
+P166c | Y | artifact creature with death value
+P166d | N | not an artifact; cannot be sacrificed
+P166e | Y | artifact creature to sacrifice
+P166f | Y | artifact creature to sacrifice
+C166 | wrong: - | missing: artifact creature tokens (Thopters, Servos)
+P167a | Y | cycling triggers it
+P167b | Y | landcycling triggers it
+P167c | W | needs experience counters to discard
+P167d | Y | discards every upkeep
+C167 | wrong: - | missing: -
+P168a | Y | cheap artifact to sacrifice
+P168b | Y | artifact to sacrifice
+P168c | Y | artifact creature that leaves artifact tokens
+P168d | N | Ninja tokens are not artifacts
+C168 | wrong: tokens | missing: artifact tokens (Treasure, Clues, Thopters); big artifacts to fetch
+P169a | N | it is an outlet itself; wants cards to discard
+P169b | N | another outlet; Avatar needs cards, not outlets
+P169c | W | needs Eldrazi Scions
+P169d | Y | escape from the graveyard; good to discard
+C169 | wrong: discard | missing: cheap card draw to refill the hand
+P170a | Y | repeatable sac outlet
+P170b | Y | repeatable sac outlet
+C170 | wrong: - | missing: -

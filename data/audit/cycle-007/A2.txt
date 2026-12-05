@@ -1,0 +1,322 @@
+P001a | Y | repeatable proliferate; each one adds two counters with Samson out
+P001b | W | one-shot, conditional proliferate on a removal spell
+P001c | Y | enters with a +1/+1 counter, Samson makes it two
+P001d | Y | puts two +1/+1 counters, Samson makes it three
+C001 | wrong: - | missing: mana sinks or X spells to use its big mana
+P002a | Y | targets your creature and adds a counter too
+P002b | Y | cheap pump that targets your creature
+C002 | wrong: - | missing: repeatable targeting of your creature (equip, targeted abilities)
+P003a | Y | power 2 creature, and its Halfling tokens also trigger Phantom
+P003b | Y | power 2 creature with flash
+C003 | wrong: - | missing: makers of small creature tokens
+P004a | Y | instant cast on opponent's turn makes a Soldier
+P004b | Y | cheap instant for opponent's turn
+P004c | Y | instant castable on opponent's turn
+P004d | Y | cheap instant for opponent's turn
+C004 | wrong: - | missing: -
+P005a | Y | looting it away still lets you flash it back
+P005b | Y | discard it to the +1, cast it from graveyard later
+C005 | wrong: - | missing: madness or other discard payoffs
+P006a | W | any creature entering triggers Lita; its enters ability adds nothing
+P006b | W | any creature entering triggers Lita; its enters ability adds nothing
+P006c | Y | makes a creature token, another entry for Lita
+P006d | Y | kicked, three creatures enter in one turn: all three modes
+C006 | wrong: etb | missing: -
+P007a | Y | colorless artifact spell pumps Sentinel
+P007b | Y | one-mana colorless spell
+P007c | Y | colorless artifact spell
+P007d | Y | colorless artifact creature spell
+C007 | wrong: - | missing: -
+P008a | Y | toughness 6, drains when it dies
+P008b | Y | toughness 4, drains when it dies
+P008c | Y | repeatable token to sacrifice
+P008d | W | one 2/3 token
+P008e | Y | leaves-play trigger gives value when sacrificed
+P008f | Y | sacrificed, it draws a card
+C008 | wrong: - | missing: creatures with toughness 4 or more regardless of power
+P009a | Y | a planeswalker for Sylex to fetch
+P009b | Y | a planeswalker for Sylex to fetch
+C009 | wrong: - | missing: -
+P010a | N | Beast wants stolen creatures hitting their owner, not saboteurs
+P010b | N | hitting the player is not what Beast asks; it wants steal effects
+P010c | Y | repeatable outlet for the stolen creature
+P010d | Y | sacrifice the stolen creature to kill another
+C010 | wrong: saboteur | missing: more steal-until-end-of-turn effects; untap effects to clear stun counters
+P011a | Y | repeatable discard outlet bins instants and sorceries
+P011b | Y | repeatable discard outlet
+P011c | Y | repeatable looter fills graveyard with spells
+P011d | W | optional discard only when attacking
+P011e | Y | repeatable self-mill
+P011f | W | one expensive mill four, aimed at creatures
+C011 | wrong: - | missing: -
+P012a | Y | black-red creature with enters trigger to rebuy
+P012b | Y | black creature with enters trigger to rebuy
+C012 | wrong: - | missing: -
+P013a | Y | the named card
+P013c | Y | the named card
+P013e | Y | the named card
+C013 | wrong: - | missing: other Arcane spells
+P014a | Y | manifest dread puts a face-down creature in
+P014b | Y | megamorph creature cast face down
+C014 | wrong: - | missing: -
+C015 | wrong: - | missing: legendary artifacts to search for
+P016a | Y | repeatable tokens, and chapter II feeds it too
+P016b | Y | Rat token is ready sacrifice for chapter I
+P016c | Y | mill four fills graveyard for chapter III
+P016d | Y | mill three and itself lands in graveyard
+P016e | Y | a 5/5 flying Dragon is a fine chapter III target
+P016f | Y | discard cost puts a creature in the graveyard
+C016 | wrong: discard | missing: big creatures worth returning; creatures that die well
+P017a | Y | gives the opponent poison counters
+P017b | Y | infect creature poisons the opponent
+C017 | wrong: - | missing: -
+P018a | Y | proliferate adds charge and poison counters
+P018b | Y | proliferate adds charge and poison counters
+P018c | Y | grows with the opponent's poison counters
+P018d | Y | adds poison counters to the same plan
+C018 | wrong: - | missing: -
+P019a | Y | discard it to regenerate, flash it back later
+P019b | Y | discard it to regenerate, flash it back later
+C019 | wrong: - | missing: madness cards
+P020a | W | only if cast in response to the upkeep trigger
+P020b | W | one Rat per Food, and Food costs mana
+P020c | Y | dies with value when Demon eats it
+P020d | Y | dying leaves two more bodies to feed Demon
+C020 | wrong: - | missing: -
+P071a | Y | channel onto a deathtouch creature kills all blockers
+P071b | Y | channel onto a deathtouch creature kills all blockers
+C071 | wrong: - | missing: other attackers that get in while everything blocks Shinen
+P072a | Y | enters trigger to reuse with Beam me up
+P072b | Y | enters trigger to reuse with Beam me up
+P072c | W | casting it puts it in graveyard anyway
+P072d | W | casting it puts it in graveyard anyway
+P072e | W | random mill; card reaches graveyard by being cast
+P072f | W | random mill; card reaches graveyard by being cast
+C072 | wrong: discard, mill | missing: cheap permanents (mana value 3 or less) to find
+P073a | Y | tempts you on enter and leave
+P073b | Y | pays off each time the Ring tempts
+C073 | wrong: - | missing: -
+P074a | Y | defender that blocks and lets defenders attack
+P074b | Y | cheap defender to block
+C074 | wrong: - | missing: -
+P075a | N | consumes energy instead of supplying it
+P075b | Y | produces six energy over two uses
+C075 | wrong: - | missing: -
+P076a | Y | equipment makes a creature modified
+P076b | Y | cheap equipment cast counts as a modification
+P076c | W | counters only via a seven-mana once-only power-up
+P076d | Y | counter every combat modifies a creature
+C076 | wrong: - | missing: Auras on your creatures
+P077a | Y | mill four fills yards for Balthor
+P077b | W | symmetric one-card mills, slow
+P077c | Y | changeling is a Minion
+P077d | Y | a Minion
+P077e | Y | discard outlet puts creatures in graveyard
+P077f | W | one symmetric discard
+C077 | wrong: - | missing: big black and red creatures to bring back
+P078a | W | casting it puts it in graveyard anyway
+P078b | W | casting it puts it in graveyard anyway
+P078c | W | random mill; card reaches graveyard by being cast
+P078d | W | random mill; card reaches graveyard by being cast
+P078e | Y | a Giant enables the graveyard recast
+P078f | Y | a Giant enables the graveyard recast
+C078 | wrong: discard, mill | missing: -
+P079a | Y | equipment makes a creature modified
+P079b | Y | equipment makes a creature modified
+P079c | Y | attacking alone puts counters on a creature
+P079d | Y | mentor puts a counter on another attacker
+C079 | wrong: - | missing: Auras on your creatures
+P080a | W | gains life only with cycling and spare mana
+P080b | Y | gains 3 life on entering
+P080c | Y | Warrior adds to the party
+P080d | W | another Cleric; Mage already fills that slot
+C080 | wrong: - | missing: -
+P081a | Y | repeatable looting fills graveyard
+P081b | Y | repeatable discard outlet
+P081c | Y | repeatable looting fills graveyard
+P081d | Y | repeated surveil fills graveyard
+P081e | Y | repeatable self-mill
+P081f | W | mills you only if you aim it at yourself
+C081 | wrong: - | missing: varied card types (artifacts, enchantments, lands) for delirium
+P082a | Y | kicker spell
+P082b | Y | kicker creature
+C082 | wrong: - | missing: -
+P083a | Y | the named partner
+P083c | Y | taps an opposing creature
+P083d | Y | keeps an opposing creature tapped
+C083 | wrong: - | missing: -
+P084a | Y | Food sacrificed on your turn enables revolt
+P084b | Y | Food sacrificed enables revolt
+P084c | N | tokens but nothing makes a permanent leave
+P084d | N | tokens but nothing makes a permanent leave
+P084e | Y | repeatable outlet enables revolt
+P084f | W | needs an enchantment target to activate
+C084 | wrong: - | missing: Treasure or Clue makers; flicker or bounce of your own permanents
+P085a | Y | puts counters on itself over time
+P085b | Y | counter on each creature you control
+C085 | wrong: - | missing: creatures with tap abilities
+P086a | Y | outlet plus its own defender fodder
+P086b | Y | repeatable outlet that adds counters
+P086c | Y | mills you three
+P086d | Y | discard outlet fills graveyard
+P086e | W | one small token
+P086f | W | one 0/0 Germ body
+C086 | wrong: - | missing: cheap creatures (mana value 3 or less) to return
+P087a | Y | opponent discards two
+P087b | Y | opponent discards a card
+P087c | Y | Jetsam mills each opponent three
+P087d | N | mills you, not the opponent
+C087 | wrong: - | missing: mill aimed at the opponent
+P088a | Y | 1/3 survives the Wave
+P088b | Y | 2/4 survives the Wave
+C088 | wrong: - | missing: -
+P089a | Y | trample gets damage through
+P089b | Y | grants flying when attacking wide
+C089 | wrong: - | missing: -
+P090a | N | deals no damage
+P090b | Y | damaging sorcery kills with deathtouch
+C090 | wrong: - | missing: damage-dealing instants and sorceries
+P091a | W | one discard, only when a creature dies
+P091b | Y | Zola's Villain tokens make it connive
+P091c | W | one discard, or it dies into graveyard
+P091d | Y | repeated surveil fills graveyard
+P091e | W | mills two but takes creatures back out
+P091f | Y | mills three and itself lands in graveyard
+C091 | wrong: - | missing: -
+P092c | Y | a Rat
+P092d | Y | makes Rat tokens repeatedly
+C092 | wrong: - | missing: -
+P093a | Y | evasive attacker to ninjutsu
+P093b | Y | evasive attacker to ninjutsu
+P093c | Y | unblockable aura
+P093d | Y | flier that grants flying
+P093e | Y | cheap enter trigger to rebuy with ninjutsu
+P093f | Y | draw-two enter trigger to rebuy with ninjutsu
+C093 | wrong: - | missing: -
+P094a | Y | two-mana instant for second spell
+P094b | Y | one-mana instant for second spell
+P094c | Y | free instant if graveyard allows
+P094d | Y | one-mana instant
+C094 | wrong: - | missing: -
+P095a | Y | artifact mana value 3
+P095b | Y | artifact mana value 2
+P095c | Y | creature mana value 2
+P095d | Y | creature mana value 3
+C095 | wrong: - | missing: -
+P096a | N | explore payoff, not an explorer
+P096b | Y | explores
+C096 | wrong: - | missing: -
+P097a | Y | backup enter trigger to reuse
+P097b | Y | enter trigger to reuse
+C097 | wrong: - | missing: -
+P098a | Y | repeatable outlet plus tokens
+P098b | Y | repeatable outlet
+P098c | Y | repeatable Soldier tokens
+P098d | W | tokens only when Angels die
+C098 | wrong: - | missing: -
+P099a | Y | mana tap ability to untap
+P099b | Y | tap ability to untap
+C099 | wrong: - | missing: landfall cards to replay the Forest
+P100a | W | one-shot outlet
+P100b | Y | repeatable outlet
+P100c | N | Treasures are not creatures; Zulaport counts creatures dying
+P100d | Y | creature that dies well
+C100 | wrong: - | missing: creature tokens, not Treasure or Food
+P101a | Y | saboteur that wants flying
+P101b | Y | power 1 saboteur, legal return target
+P101c | Y | discard outlet every attack
+P101d | W | discard only when countering a cheap spell
+P101e | W | mills two once
+P101f | W | mills you only if aimed at yourself
+C101 | wrong: - | missing: -
+P102a | Y | legendary creature
+P102b | Y | legendary creature
+C102 | wrong: - | missing: -
+P103a | N | another outlet, not fodder
+P103b | Y | dies with value
+P103c | Y | Vehicle to sacrifice for a card
+P103d | Y | Vehicle to sacrifice for a card
+P103e | Y | dies into two tokens
+P103f | W | value only with Elves
+C103 | wrong: - | missing: -
+P104a | W | suspect must happen on Juggler's entry; costly same-turn line
+P104b | Y | instant sacrifice of the stolen creature
+C104 | wrong: - | missing: -
+P105a | Y | repeated discard bins outlaws
+P105b | Y | discard every upkeep
+P105c | Y | mill four
+P105d | W | seven-mana Vehicle, crew 4, mills on attack
+P105e | Y | Rogue
+P105f | Y | Rogue
+C105 | wrong: - | missing: -
+P106a | Y | two +1/+1 counters on creatures
+P106b | Y | creature gaining counters each upkeep
+C106 | wrong: - | missing: -
+P107a | Y | sacrifice it to exile a threat
+P107b | Y | sacrifice it as a cost
+C107 | wrong: - | missing: -
+P108a | W | casting it puts it in graveyard anyway
+P108b | W | casting it puts it in graveyard anyway
+P108c | W | random mill; card reaches graveyard by being cast
+P108d | W | random mill; card reaches graveyard by being cast
+C108 | wrong: discard, mill | missing: -
+P109a | Y | counter on equipped creature
+P109b | W | counters only on exile triggers
+P109c | N | Treasures, no creatures with counters dying
+P109d | W | eternalize, not a death trigger
+P109e | Y | four tokens entering at once
+P109f | Y | token every turn
+C109 | wrong: - | missing: sacrifice outlets for creatures with counters
+P110a | N | counters go on face-up creatures and itself, not Witness
+P110b | N | counters only on itself
+P110c | Y | discard outlet bins permanents
+P110d | Y | looting bins permanents
+P110e | Y | mill three
+P110f | Y | mill three
+C110 | wrong: - | missing: repeatable +1/+1 counters on target creature; proliferate
+P111a | Y | Merfolk to champion or sacrifice
+P111b | Y | Merfolk to champion or sacrifice
+P111c | N | not a Merfolk
+P111d | N | Spawn tokens are not Merfolk
+P111e | Y | grants flying to connect
+P111f | Y | grants unblockable to connect
+C111 | wrong: sacrifice | missing: Merfolk token makers
+P112a | Y | targets your creature
+P112b | Y | Aura targets your creature
+C112 | wrong: - | missing: -
+P113a | Y | connive discards it for flashback draw
+P113b | N | the opponent discards, not you
+P113c | W | random mill three
+P113d | W | mills you only if aimed at yourself
+C113 | wrong: - | missing: -
+P114a | W | makes tokens only if you already make tokens
+P114b | W | one Army token every few turns
+P114c | Y | dies with value
+P114d | Y | dies leaving a Treasure
+C114 | wrong: - | missing: -
+P115a | Y | Equipment spell and graveyard target
+P115b | Y | Equipment spell with mana value 4
+P115c | Y | noncreature spell
+P115d | Y | noncreature spell
+C115 | wrong: - | missing: expensive noncreature spells for bigger Thor damage
+P116a | W | only if Gnome is the chosen type
+P116b | Y | repeatable outlet
+C116 | wrong: - | missing: -
+P117a | N | makes a planeswalker token, no creatures
+P117b | W | tokens only when casting Villains
+P117c | W | value only if it has counters
+P117d | Y | dies into a Zombie
+C117 | wrong: - | missing: -
+P118a | N | another morph does nothing for this card
+P118b | W | a Bird to return, not for being a morph
+P118c | Y | Bird to return, and rebuys its connive
+P118d | Y | Bird to return
+C118 | wrong: morph | missing: -
+P119a | Y | produces energy
+P119b | Y | produces three energy
+C119 | wrong: - | missing: -
+P120a | Y | repeatable flying for the cipher carrier
+P120b | N | only lands become fliers
+P120c | Y | evasive creature to encode on
+P120d | Y | evasive creature to encode on
+C120 | wrong: - | missing: opponent mill to stock their graveyard with spells

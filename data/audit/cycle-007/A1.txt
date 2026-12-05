@@ -1,0 +1,321 @@
+P001a | Y | repeatable proliferate; Samson adds one more of each counter
+P001b | W | one-shot proliferate, only if the destroyed permanent was cheap
+P001c | Y | enters with a +1/+1 counter, Samson makes it two
+P001d | Y | puts two +1/+1 counters, Samson makes it three
+C001 | wrong: - | missing: mana sinks or X spells to spend its big mana
+P002a | Y | targets your creature and adds a counter too
+P002b | Y | cheap pump that targets your own creature
+C002 | wrong: - | missing: cheap equipment to retarget it each turn
+P003a | Y | power 2 creature that also makes 1/1 tokens entering
+P003b | Y | power 2 flash creature triggers it
+C003 | wrong: - | missing: token makers (each small token triggers it)
+P004a | Y | instant to cast on the opponent's turn
+P004b | Y | cheap instant for the opponent's turn
+P004c | Y | instant castable on the opponent's turn
+P004d | Y | cheap instant for the opponent's turn
+C004 | wrong: - | missing: -
+P005a | Y | flashback card is fine to discard to the +1
+P005b | Y | retrace card works from the graveyard after a loot
+C005 | wrong: - | missing: madness cards
+P006a | W | any creature triggers Lita; its enters trigger adds nothing
+P006b | W | any creature triggers Lita; its enters trigger adds nothing
+P006c | W | one token, one trigger, once
+P006d | Y | three creatures entering in one turn, three triggers
+C006 | wrong: etb | missing: lots of cheap creatures
+P007a | Y | colorless artifact spell
+P007b | Y | cheap colorless spell
+P007c | Y | colorless spell
+P007d | Y | colorless creature spell
+C007 | wrong: - | missing: devoid spells
+P008a | Y | toughness 6, drains when it dies
+P008b | Y | toughness 4, drains when it dies
+P008c | Y | repeatable fodder for the sacrifice ability
+P008d | W | one token only
+P008e | Y | fodder that leaves value when it dies
+P008f | Y | fodder that replaces itself when it dies
+C008 | wrong: - | missing: creatures with toughness 4 or more (not just toughness above power)
+P009a | Y | planeswalker to fetch
+P009b | Y | planeswalker to fetch
+C009 | wrong: - | missing: -
+P010a | N | its own hit trigger; Beast needs a creature hitting its owner
+P010b | N | Beast does not care about your creatures hitting the opponent
+P010c | Y | repeatable outlet for the stolen creature
+P010d | Y | sacrifices the stolen creature after combat
+C010 | wrong: saboteur | missing: more threaten (steal until end of turn) effects
+P011a | Y | repeatable discard outlet bins instants and sorceries
+P011b | Y | repeatable discard outlet
+P011c | Y | repeatable loot outlet
+P011d | Y | discards on each attack
+P011e | Y | repeatable self-mill
+P011f | Y | mills four of your own cards
+C011 | wrong: - | missing: -
+P012a | Y | black-red creature with an enters trigger to rebuy
+P012b | Y | black creature with an enters trigger to rebuy
+C012 | wrong: - | missing: -
+P013a | Y | the named card
+P013c | Y | the named card
+P013e | Y | the named card
+C013 | wrong: - | missing: -
+P014a | Y | manifest dread puts a face-down creature in
+P014b | Y | megamorph creature cast face down
+C014 | wrong: - | missing: -
+C015 | wrong: - | missing: legendary artifacts to fetch
+P016a | Y | steady token stream from opponent discards
+P016b | W | one Rat token
+P016c | Y | mills four, finds a creature to return
+P016d | Y | fodder that also mills three
+P016e | W | good return target only if it reaches the graveyard
+P016f | Y | discard a big creature to return with chapter III
+C016 | wrong: - | missing: creatures that die well; big creatures worth returning
+P017a | Y | poisons the opponent so Rats get +1/+1
+P017b | Y | another infect creature
+C017 | wrong: - | missing: -
+P018a | Y | proliferate adds a charge counter and poison
+P018b | Y | proliferate adds a charge counter and poison
+P018c | Y | grows with the poison the tokens deal
+P018d | W | separate poison source; no link to infect tokens
+C018 | wrong: - | missing: -
+P019a | Y | flashback card is fine to discard
+P019b | Y | flashback card is fine to discard
+C019 | wrong: - | missing: madness cards
+P020a | N | makes no fodder for the upkeep sacrifice
+P020b | W | at most one Rat per Food
+P020c | Y | creature that leaves value when sacrificed
+P020d | Y | sacrificed, leaves two more fodder bodies
+C020 | wrong: sacrifice | missing: repeatable creature token makers
+P021a | Y | power 1 creature to make unblockable
+P021b | Y | power 2 creature to make unblockable
+C021 | wrong: - | missing: small creatures that reward hitting the player
+P022a | W | random mill of one card rarely finds this Aura
+P022b | Y | mills and rewards casting it from the graveyard
+P022c | Y | repeatable discard to bin the Aura
+P022d | N | exiles discarded cards, so the Aura cannot be recast
+P022e | Y | another speed card
+P022f | Y | another speed card
+C022 | wrong: vehicles | missing: cheap evasive attackers to raise speed
+P023a | W | only helps with snow lands; makes no snow mana itself
+P023b | Y | makes snow mana rocks
+C023 | wrong: - | missing: creatures with power 4 or more
+P024a | Y | Aura for your own creature
+P024b | W | +3/-3 is mainly for the opponent's creature
+C024 | wrong: - | missing: -
+P025a | N | not an artifact, gets no flying
+P025b | N | not an artifact, already flies
+P025c | Y | artifact creature
+P025d | Y | artifact creature
+C025 | wrong: saboteur | missing: high-power creatures to station it
+P026a | W | random mill of two may hit it
+P026b | W | random mill of three may hit it
+P026c | Y | encore card is fine to discard
+P026d | Y | graveyard ability, fine to discard
+P026e | Y | repeated discard lets you bin it for disturb
+P026f | Y | discard it from hand to disturb later
+C026 | wrong: - | missing: madness cards
+P027a | Y | planeswalker to return
+P027b | Y | planeswalker to return
+P027c | Y | self-mill finds creatures to return
+P027d | Y | self-mill finds creatures to return
+P027e | Y | repeatable discard bins creatures
+P027f | Y | repeatable loot bins creatures
+C027 | wrong: - | missing: -
+P028a | W | counters only when other Merfolk enter
+P028b | Y | enters with +1/+1 counters
+C028 | wrong: - | missing: -
+P029a | Y | repeatable proliferate twice
+P029b | W | one proliferate only when it dies
+P029c | Y | puts +1/+1 counters twice
+P029d | Y | enters with +1/+1 counters
+C029 | wrong: - | missing: -
+P030a | Y | planeswalker to load
+P030b | Y | planeswalker to load
+C030 | wrong: - | missing: -
+P031a | Y | repeatable unblockable
+P031b | Y | equipment gives flying
+C031 | wrong: - | missing: energy sources
+P032a | Y | changeling is a Hero for cheap equip
+P032b | Y | changeling is a Hero for cheap equip
+P032c | W | already flies; Armor adds only size
+P032d | N | its trigger is on Army damage, not its own
+C032 | wrong: - | missing: -
+P033a | Y | repeatable tapper sets up the destroy
+P033b | Y | taps a creature before casting it
+C033 | wrong: - | missing: high-power creatures to station it
+P034a | W | random mill of three
+P034b | W | random mill needs targeting
+P034c | W | one connive could bin it
+P034d | Y | repeatable loot bins it for disturb
+P034e | Y | free sacrifice outlet for the dies trigger
+P034f | Y | sacrifice outlet for the dies trigger
+C034 | wrong: graveyard | missing: -
+P035a | Y | produces energy
+P035b | Y | produces energy
+C035 | wrong: - | missing: -
+P036a | N | tap ability costs no mana; James's mana is unusable
+P036b | Y | generic-cost abilities to pay with its mana
+P036c | Y | expensive ability to pay with its mana
+P036d | W | power-up activates only once
+C036 | wrong: - | missing: equipment with generic equip costs
+P037a | Y | repeatable discard bins cheap creatures
+P037b | W | symmetric wipe; fills graveyard by technicality
+P037c | Y | one-drop creature to return
+P037d | Y | one-drop creature to return
+P037e | W | conditional discard on hitting a player
+P037f | W | surveil 1 once
+C037 | wrong: - | missing: cheap creatures with enters triggers
+P038a | Y | mills three
+P038b | Y | mills three
+P038c | N | discard only when a player cannot sacrifice
+P038d | Y | discard cost enables madness
+C038 | wrong: - | missing: -
+P039a | Y | returns itself from graveyard, fine to discard
+P039b | Y | flashback card fine to discard
+C039 | wrong: - | missing: madness cards
+P040a | W | surveil 1, one card
+P040b | Y | discards two cards
+P040c | Y | mills two
+P040d | Y | mills three
+P040e | Y | makes Food to forage
+P040f | Y | repeatable Food maker
+C040 | wrong: - | missing: -
+P041a | Y | sacrifice outlet for the stolen creature
+P041b | Y | sacrifice outlet for the stolen creature
+P041c | Y | Lizard
+P041d | Y | Lizard
+C041 | wrong: - | missing: -
+P042a | Y | speed card
+P042b | Y | speed card
+P042c | Y | escape card fine to discard
+P042d | Y | flashback card fine to discard
+C042 | wrong: - | missing: -
+P043a | Y | sacrifices and kills, two deaths
+P043b | Y | repeatable sacrifice outlet
+P043c | Y | dies and leaves another body
+P043d | W | small fodder, offspring token is costly
+C043 | wrong: - | missing: -
+P044a | Y | dies well and is a good return target
+P044b | W | one Army token
+P044c | W | surveil 1 per attack
+P044d | W | surveil 2 once
+P044e | W | loot only on combat damage
+P044f | Y | discards two and is a big return target
+C044 | wrong: - | missing: big creatures to return
+P045a | Y | makes it a Zombie with boosted power
+P045b | Y | Zombie
+P045c | W | already flies
+P045d | Y | no evasion, rewards hitting the player
+P045e | Y | Zombie with a death trigger
+P045f | Y | dies and leaves a counter
+C045 | wrong: - | missing: pump or counters on Zombies and Mutants
+P046a | Y | scry sets the top before the attack trigger
+P046b | Y | scry sets the top card
+C046 | wrong: - | missing: -
+P047a | W | toughness one above power, tiny gain
+P047b | W | toughness one above power, tiny gain
+C047 | wrong: - | missing: walls and creatures with toughness far above power
+P048a | Y | equipment raises its power
+P048b | W | one-shot pump
+C048 | wrong: - | missing: -
+P049a | Y | repeatable sacrifice outlet
+P049b | Y | repeatable sacrifice outlet
+P049c | Y | decayed tokens die when attacking
+P049d | Y | dies and leaves more bodies
+C049 | wrong: - | missing: -
+P050a | Y | instant that ends in the graveyard
+P050b | Y | instant that ends in the graveyard
+P050c | Y | Wizard
+P050d | Y | changeling is a Wizard
+P050e | Y | discards whole hand into the graveyard
+P050f | Y | discards hand and bins itself
+C050 | wrong: - | missing: -
+P051a | Y | graveyard ability, fine to discard
+P051b | Y | returns itself, fine to discard
+C051 | wrong: - | missing: madness cards
+P052a | W | 4/5 becomes 5/4, one point
+P052b | W | 4/5 becomes 5/4, one point
+C052 | wrong: - | missing: walls and creatures with toughness far above power
+P053a | Y | enchantment creature to return
+P053b | Y | enchantment creature that goes to graveyard
+P053c | N | Aura, not an enchantment creature
+P053d | N | Aura, not an enchantment creature
+C053 | wrong: enchantments | missing: self-mill to bin enchantment creatures
+P054a | Y | repeatable sacrifice outlet
+P054b | Y | sacrifices a creature
+P054c | Y | two Treasures to sacrifice same turn
+P054d | Y | Treasure plus stolen creature to sacrifice
+C054 | wrong: - | missing: -
+P055a | N | snow creature, not a snow land
+P055b | N | snow creature, not a snow land
+C055 | wrong: - | missing: snow lands
+P056a | Y | returns itself, fine to discard
+P056b | Y | flashback card fine to discard
+C056 | wrong: - | missing: madness cards
+P057a | Y | Aura on your creature
+P057b | N | instant, attaches nothing
+P057c | Y | Aura on your creature
+P057d | N | enchants a land
+C057 | wrong: heroic | missing: -
+P058a | Y | Vehicle to fetch
+P058b | Y | Vehicle to fetch
+P058c | Y | discards two
+P058d | Y | repeatable discard
+P058e | W | random mill of three
+P058f | W | random mill
+C058 | wrong: - | missing: creatures to crew
+P059a | Y | defender
+P059b | Y | defender
+C059 | wrong: - | missing: -
+P060a | W | random mill of two
+P060b | W | random mill of two
+P060c | Y | connive can bin it for eternalize
+P060d | Y | discards a creature card, it qualifies
+C060 | wrong: - | missing: ways to pump its power; payoffs for opponents discarding
+P061a | Y | targets it
+P061b | Y | targets it, survives -2
+C061 | wrong: - | missing: payoffs for opponents discarding
+P062a | Y | dies with value
+P062b | Y | dies with value
+P062c | N | token goes to the opponent
+P062d | Y | attacking token can be sacrificed post-combat
+C062 | wrong: - | missing: high-toughness creatures to sacrifice for life
+P063a | N | instant, does not enchant it
+P063b | Y | Aura on your creature
+P063c | Y | Aura on your creature
+P063d | Y | Aura on your creature
+C063 | wrong: heroic | missing: -
+P064a | Y | spends energy
+P064b | Y | spends energy
+C064 | wrong: - | missing: -
+P065a | N | Aura; it copies only non-Aura enchantments
+P065b | Y | enchantment creature
+P065c | N | not an enchantment creature, gets no menace
+P065d | N | not an enchantment creature, gets no menace
+P065e | Y | enchantment creature
+P065f | Y | enchantment creature
+C065 | wrong: saboteur | missing: non-Aura enchantments to copy
+P066a | Y | enchantment, rebounces itself
+P066b | Y | enchantment creature
+P066c | Y | repeatable loot
+P066d | Y | discards whole hand
+P066e | W | conditional mill
+P066f | W | random mill of two
+C066 | wrong: - | missing: -
+P067a | Y | cycling
+P067b | Y | cycling
+P067c | Y | repeatable discard
+P067d | W | adapt loots only once
+C067 | wrong: - | missing: -
+P068a | Y | Vampire
+P068b | Y | Vampire
+P068c | W | random mill, needs Vampire/Wizard
+P068d | W | random mill, needs Vampire/Wizard
+P068e | Y | repeatable discard
+P068f | Y | repeatable loot
+C068 | wrong: - | missing: -
+P069a | W | expensive instant, no storm count
+P069b | W | expensive instant, no storm count
+C069 | wrong: - | missing: cheap instants and sorceries
+P070a | Y | Aura on your creature
+P070b | Y | Aura on your creature
+P070c | Y | equipment
+P070d | Y | equipment
+C070 | wrong: - | missing: -

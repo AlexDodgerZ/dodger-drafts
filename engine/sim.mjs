@@ -1,7 +1,7 @@
 // Headless simulation harness for the bucket draft engine.
 // Usage: node sim.mjs CARDS.json [draftsPerBot=500] [configOverrides.json]
 import fs from "node:fs";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor, threads, continuesThread, lonelyNeedy, mainThread, lookingFor, supplies, realThird } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, fits, buildDeck, rng, DEFAULT_CONFIG, needyUnsupported, bundleValue, prepareCards, liveTheme, splashColor, threads, continuesThread, lonelyNeedy, mainThread, lookingFor, supplies, realThird, seatThreads, threadStrength } from "./engine.js";
 
 const cards = prepareCards(JSON.parse(fs.readFileSync(process.argv[2], "utf8")));
 const N = +(process.argv[3] || 500);
@@ -38,7 +38,7 @@ for (const bot of Object.keys(BOTS)) {
   const R = { viable: 0, playables: 0, weakInDeck: 0, deckCards: 0, synergyRealized: 0, maxShare: [], lopsided: 0, offers: 0,
     disagree: 0, colors: {}, offColorPicks: 0, picks: 0, multiTheme: 0, score: 0, failed: 0, spread: 0, strong: 0, lateBundles: 0, latePivot: 0, lateOneOff: 0, latePkg: 0, latePkgLive: 0, lateOff: 0, lateOffHard: 0, colorOffers: 0, colorKept: 0, colorNone: 0, mainOffers: 0, mainKept: 0, threadOffers: 0, threadKept: 0, freshOffers: 0, freshKept: 0, needyFresh: 0, needyAlone: 0, needyBad: 0, bundles: 0, rares: 0, rareOk: 0, lookFor: 0, lookMet: 0, splashB: 0, flexB: 0, deckMv: 0, curveOk: 0, poolMv: 0, offerMvSum: 0, offerMvN: 0, cheap: 0, top: 0, twoDrops: 0, creatures: 0, splash: 0, deckLands: 0, fixingOffered: 0 };
   // Lands and colors (Alex, 4 Dec 2026: "I basically never get offered lands"; "might be pigeonholing into 2-color strategies").
-  Object.assign(R, { landsOff: 0, fixLandsOff: 0, usableFixLandsOff: 0, landBundles: 0, landsTaken: 0, fixLandsTaken: 0, colorChange: 0, colorChangeN: 0, latePivot3: 0, fixLate: 0, fixLateOn: 0, triB: 0, thirdB: 0, poolThird: 0, poolThirdN: 0, deck3: 0, thirdCards: 0, offersWithFixLand: 0, lateThird: 0, lateCards: 0 });
+  Object.assign(R, { landsOff: 0, fixLandsOff: 0, usableFixLandsOff: 0, landBundles: 0, landsTaken: 0, fixLandsTaken: 0, colorChange: 0, colorChangeN: 0, latePivot3: 0, themeB: 0, minorSeat: 0, fixLate: 0, fixLateOn: 0, triB: 0, thirdB: 0, poolThird: 0, poolThirdN: 0, deck3: 0, thirdCards: 0, offersWithFixLand: 0, lateThird: 0, lateCards: 0 });
   const memory = []; // seen-card sets from this simulated player's last 3 drafts
   for (let d = 0; d < N; d++) {
     const seed = 1000 * (Object.keys(BOTS).indexOf(bot) + 1) + d;
@@ -59,7 +59,7 @@ for (const bot of Object.keys(BOTS)) {
         });
         const poolProfile = profile(st.pool);
         // Alex's principles: does some bundle continue a thread the pool has, and the thread the last pick started?
-        const th = threads(st.pool), fresh = [...th].filter((t) => !prevThreads.has(t));
+        const th = seatThreads(st.pool, cfg), fresh = [...th].filter((t) => !prevThreads.has(t));
         const keeps = (ts) => offer.bundles.some((b) => ts.some((t) => continuesThread(b.cards, t)));
         if (th.size) { R.threadOffers++; if (keeps([...th])) R.threadKept++; }
         if (fresh.length) { R.freshOffers++; if (keeps(fresh)) R.freshKept++; }
@@ -88,6 +88,8 @@ for (const bot of Object.keys(BOTS)) {
           // A late pivot, read with the third color in mind: two or more cards outside the pool's colors, where a real third color counts as the pool's.
           if (st.pick >= 6 && plan.length === 2) { const t3 = realThird(poolProfile, cfg); if (b.cards.filter((c) => !c.land && !fits(c, t3 ? [...plan, t3] : plan)).length >= 2) R.latePivot3++; }
           if (b.style === "tri") R.triB++;
+          // A theme bundle spent on a want the pool barely holds (strength under 2.5: one card with a one-point gap or none, and nothing feeding it).
+          if (b.kind === "thread" && b.theme) { R.themeB++; if (!b.theme.startsWith("card:") && threadStrength(st.pool, b.theme) < 2.5) R.minorSeat++; }
           if (b.kind === "toolkit" && b.splash) R.thirdB++;
           R.bundles++;
           R.needyBad += needyUnsupported(b.cards, st.pool).length;
@@ -188,6 +190,7 @@ console.log("bot       lands offered/draft   fixing lands   usable fixing lands 
 for (const [bot, R] of Object.entries(results)) { const n = N - R.failed; console.log(bot.padEnd(8), (R.landsOff / n).toFixed(1).padStart(18), (R.fixLandsOff / n).toFixed(1).padStart(14), (R.usableFixLandsOff / n).toFixed(1).padStart(21), pct(R.offersWithFixLand, R.offers).padStart(27), (R.landsTaken / n).toFixed(2).padStart(13), (R.fixLandsTaken / n).toFixed(2).padStart(20), (R.deckLands / n).toFixed(2).padStart(15), pct(R.lateThird, R.lateCards).padStart(40), pct(R.colorChange, R.colorChangeN).padStart(33), pct(R.deck3, n).padStart(38)); }
 console.log("Three-color bundles per draft (early):  " + Object.entries(results).map(([bot, R]) => `${bot} ${(R.triB / Math.max(1, N - R.failed)).toFixed(2)}`).join("   ") + "\nThird-color bundles per draft (late):  " + Object.entries(results).map(([bot, R]) => `${bot} ${(R.thirdB / Math.max(1, N - R.failed)).toFixed(2)}`).join("   ")
   + "\nFixing lands offered from pick 4 on that make only colors the pool is in:  " + Object.entries(results).map(([bot, R]) => `${bot} ${pct(R.fixLateOn, R.fixLate)}`).join("   ")
+  + "\nTheme bundles per draft, and those spent on a want the pool barely holds:  " + Object.entries(results).map(([bot, R]) => `${bot} ${(R.themeB / Math.max(1, N - R.failed)).toFixed(1)} / ${(R.minorSeat / Math.max(1, N - R.failed)).toFixed(2)}`).join("   ")
   + "\nLate offers where the pool has a real third color:  " + Object.entries(results).map(([bot, R]) => `${bot} ${pct(R.poolThird, R.poolThirdN)}`).join("   ")
   + "\nLate bundles with two or more cards outside the pool's colors (third color counted):  " + Object.entries(results).map(([bot, R]) => `${bot} ${pct(R.latePivot3, R.lateBundles)}`).join("   "));
 console.log("\nMana curve:");
@@ -199,7 +202,7 @@ for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R
 console.log("bot       offers continuing the pool's main thread   offers with a bundle in the pool's main color   offers with no card in that color");
 for (const [bot, R] of Object.entries(results)) console.log(bot.padEnd(8), pct(R.mainKept, R.mainOffers).padStart(30), pct(R.colorKept, R.colorOffers).padStart(44), pct(R.colorNone, R.colorOffers).padStart(38));
 // Guardrails: the limits every change has to stay inside. Set SIM_JSON=path to also write the numbers; exit code 1 if any limit is broken.
-const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, landsOff: R.landsOff / n, fixLandsOff: R.fixLandsOff / n, usableFixLandsOff: R.usableFixLandsOff / n, offersWithFixLand: R.offersWithFixLand / R.offers, landsTaken: R.landsTaken / n, fixLandsTaken: R.fixLandsTaken / n, deckLands: R.deckLands / n, lateThird: R.lateThird / Math.max(1, R.lateCards), colorChange: R.colorChange / Math.max(1, R.colorChangeN), deck3: R.deck3 / n, fixLateOn: R.fixLateOn / Math.max(1, R.fixLate), latePivot3: R.latePivot3 / Math.max(1, R.lateBundles), triPerDraft: R.triB / n, thirdPerDraft: R.thirdB / n, poolThird: R.poolThird / Math.max(1, R.poolThirdN), splashDecks: R.splash / n, splashPerDraft: R.splashB / n, flexPerDraft: R.flexB / n, lookMet: R.lookMet / Math.max(1, R.lookFor), lookPerDraft: R.lookFor / n, deckMv: R.deckMv / n, curveOk: R.curveOk / n, poolMv: R.poolMv / n, offerMv: R.offerMvSum / Math.max(1, R.offerMvN), cheap: R.cheap / n, top: R.top / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), mainKept: R.mainKept / Math.max(1, R.mainOffers), colorKept: R.colorKept / Math.max(1, R.colorOffers), colorNone: R.colorNone / Math.max(1, R.colorOffers), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
+const g = (bot) => { const R = results[bot], n = N - R.failed; return { viable: R.viable / n, score: R.score / n, landsOff: R.landsOff / n, fixLandsOff: R.fixLandsOff / n, usableFixLandsOff: R.usableFixLandsOff / n, offersWithFixLand: R.offersWithFixLand / R.offers, landsTaken: R.landsTaken / n, fixLandsTaken: R.fixLandsTaken / n, deckLands: R.deckLands / n, lateThird: R.lateThird / Math.max(1, R.lateCards), colorChange: R.colorChange / Math.max(1, R.colorChangeN), deck3: R.deck3 / n, themePerDraft: R.themeB / n, minorSeatPerDraft: R.minorSeat / n, fixLateOn: R.fixLateOn / Math.max(1, R.fixLate), latePivot3: R.latePivot3 / Math.max(1, R.lateBundles), triPerDraft: R.triB / n, thirdPerDraft: R.thirdB / n, poolThird: R.poolThird / Math.max(1, R.poolThirdN), splashDecks: R.splash / n, splashPerDraft: R.splashB / n, flexPerDraft: R.flexB / n, lookMet: R.lookMet / Math.max(1, R.lookFor), lookPerDraft: R.lookFor / n, deckMv: R.deckMv / n, curveOk: R.curveOk / n, poolMv: R.poolMv / n, offerMv: R.offerMvSum / Math.max(1, R.offerMvN), cheap: R.cheap / n, top: R.top / n, raresOk: R.rareOk / n, rares: R.rares / n, needyBad: R.needyBad, failed: R.failed, lopsided: R.lopsided / R.offers, latePivot: R.latePivot / Math.max(1, R.lateBundles), latePkgLive: R.latePkgLive / Math.max(1, R.latePkg), lateOffHard: R.lateOffHard / Math.max(1, R.lateOff), mainKept: R.mainKept / Math.max(1, R.mainOffers), colorKept: R.colorKept / Math.max(1, R.colorOffers), colorNone: R.colorNone / Math.max(1, R.colorOffers), threadKept: R.threadKept / Math.max(1, R.threadOffers), freshKept: R.freshKept / Math.max(1, R.freshOffers), needyAlone: R.needyAlone / Math.max(1, R.needyFresh), needyAlonePerDraft: R.needyAlone / Math.max(1, n), synergyRealized: R.synergyRealized / R.deckCards }; };
 const summary = { cards: cards.length, draftsPerBot: N, bots: Object.fromEntries(Object.keys(results).map((b) => [b, g(b)])), mostOffered: perDraft[0], offeredShare: offerCount.size / cards.length };
 const limits = [
   ["no synergy card offered without support", Object.values(summary.bots).every((b) => b.needyBad === 0)],
