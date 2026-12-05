@@ -1,0 +1,310 @@
+P001a | Y | Tempts the Ring again from the graveyard
+P001b | Y | Tempts the Ring and pays off each tempt
+P001c | Y | Self-mill three can put creature cards in the yard to return
+P001d | Y | Mills you three and dies itself, giving creatures to return
+P001e | W | Surveil 2 fills the yard only slightly
+P001f | N | Makes the opponent discard; nothing goes into my graveyard
+C001 | wrong: - | missing: -
+P002a | Y | Cheap creature leaving a flier when sacrificed
+P002b | Y | Cheap fodder leaving a Treasure
+P002c | W | Six-mana 5/5 is poor fodder despite the Incubator
+P002d | W | Death trigger only on the transformed back face
+C002 | wrong: - | missing: other plot cards
+P003a | W | One-shot scry; Legolas wants repeatable scry
+P003b | N | Surveil is not scry; does not trigger Legolas
+P003c | N | Kills artifacts/enchantments, no opposing creature dies
+P003d | N | Bounce does not make an opposing creature die
+C003 | wrong: - | missing: -
+P004a | Y | Enchantment card to discard instead of two cards
+P004b | Y | Enchantment card to discard instead of two cards
+P004c | Y | Discarded Skaab can return from the graveyard
+P004d | Y | Mayhem casts it from yard after discarding it
+C004 | wrong: - | missing: -
+P005a | Y | Dredge card gets value when discarded
+P005b | W | Only returns with 3+ lifegain in a turn
+C005 | wrong: - | missing: madness cards or cards that reward being discarded
+P006a | Y | Copy makes two more Goblins
+P006b | Y | Copy repeats the artifact kill
+P006c | Y | Copy dies at end step and returns an artifact
+P006d | W | Destroy a Wall is rarely relevant
+C006 | wrong: - | missing: creatures with attack triggers
+P007a | Y | Vehicle to crew, tapping Racer to loot
+P007b | Y | Crew 1 vehicle taps Racer for loot
+P007c | Y | Flashback card is fine to loot away
+P007d | Y | Vehicle that also returns from the graveyard
+C007 | wrong: - | missing: -
+P008a | Y | Returning and recasting steals again
+P008b | Y | Enters trigger worth replaying
+C008 | wrong: - | missing: -
+P009a | Y | Cheap spell to grow storm count
+P009b | Y | One-mana spell before Scion adds a copy
+P009c | Y | Dragon that gets +1/+1
+P009d | Y | Dragon that gets +1/+1
+C009 | wrong: - | missing: -
+P010a | Y | Puts a +1/+1 counter, gaining trample
+P010b | Y | Gives counters to each creature
+C010 | wrong: - | missing: lands with different names (duals/nonbasics)
+P011a | Y | Disguise creature enters face down
+P011b | Y | Morph creature enters face down
+C011 | wrong: - | missing: -
+P012a | Y | Cycling card triggers Drift
+P012b | Y | Landcycling counts as cycling
+P012c | Y | Flickered enters trigger repeats card selection
+P012d | Y | Flickered Katara spreads counters again
+P012e | Y | Landcycling card triggers Drift
+P012f | Y | Cycling card triggers Drift
+C012 | wrong: discard | missing: -
+P013a | Y | Wolf
+P013b | Y | Wolf
+P013c | Y | Changeling counts as Wolf/Werewolf
+P013d | Y | Makes a creature every type, so a Werewolf
+C013 | wrong: - | missing: -
+P014a | N | Food token, not a creature token
+P014b | W | One small Citizen token, once
+P014c | N | A lone Human gives no shared-type token engine
+P014d | N | Construct with no tribe or tokens
+C014 | wrong: - | missing: repeatable creature-token makers of one shared type
+P015a | Y | Landfall self-mill fills the yard
+P015b | W | Mills one per death, random player
+P015c | Y | Draws when Dragon Man's discard cost is paid
+P015d | W | Discards itself only; creature adds no power
+P015e | Y | Noncreature permanent, sets power to 3
+P015f | Y | Noncreature permanent, sets power to 4
+C015 | wrong: - | missing: high mana value noncreature cards
+P016a | N | Discards only itself; not an outlet for Embolden
+P016b | N | Discards only itself; not an outlet for Embolden
+P016c | Y | Repeatable self-mill can bin Embolden
+P016d | W | Mills on damage, may hit Embolden by luck
+C016 | wrong: - | missing: -
+P017a | Y | Big creature with counters for the draw mode
+P017b | W | Uses counters only for regeneration
+C017 | wrong: - | missing: creatures with high power
+P018a | Y | Targets an opposing attacker or blocker
+P018b | Y | Can target opponent, committing a crime
+P018c | N | Crime payoff, does not commit crimes
+P018d | N | Crime payoff, does not commit crimes
+C018 | wrong: - | missing: repeatable cheap targeting of opponents
+P019a | N | Makes opponent discard; nothing for my graveyard
+P019b | N | Anti-discard card, nothing to return
+P019c | Y | Self-mill and itself a 2-drop to return
+P019d | Y | Repeatable self-mill
+P019e | Y | Two-mana creature to return with -2
+P019f | Y | One-mana creature to return with -2
+C019 | wrong: - | missing: -
+P020a | Y | Taps a blocker each attack for exile
+P020b | Y | Taps target creature on entry
+C020 | wrong: - | missing: -
+P071a | Y | Evasive attacker draws cards
+P071b | Y | Flier that can grant flying
+P071c | N | Sacrifices artifacts only, not Curiosity
+P071d | Y | Sacrifice outlet that returns Curiosity as enchantment
+P071e | Y | Grants flying repeatedly
+P071f | Y | Makes a creature unblockable
+C071 | wrong: - | missing: -
+P072a | Y | Grants flying each attack
+P072b | Y | Gives all creatures menace
+C072 | wrong: - | missing: -
+P073a | Y | Enchantment worth returning
+P073b | Y | Enchantment with strong enters effect to return
+P073c | Y | Artifact to return
+P073d | Y | Artifact to return
+C073 | wrong: - | missing: ways to put artifacts or enchantments into the graveyard
+P074a | Y | Hasty copy attacks with its trigger
+P074b | Y | Attack trigger on copy
+P074c | N | Fetches a Mountain then sacrifices one when copy leaves
+P074d | Y | Copy's entry trigger removes a blocker
+C074 | wrong: - | missing: creatures with dies triggers
+P075a | Y | Self-mill and itself a cheap creature to return
+P075b | Y | Mills three into graveyard
+P075c | N | Cycles itself, does not discard a creature
+P075d | W | Forced discard on death, one card
+P075e | Y | Three-drop creature to return and buff
+P075f | Y | Three-drop artifact creature to return and buff
+C075 | wrong: - | missing: cheap creatures with strong enters effects
+P076a | W | Needs three Clerics to return
+P076b | W | Needs opponent on three poison to return
+P076c | W | Needs much lifegain to return big creatures
+P076d | Y | Repeatable reanimation for discarded creatures
+P076e | Y | Creature card to discard
+P076f | Y | Creature card to discard
+C076 | wrong: - | missing: -
+P077a | Y | Crew 3 taps Ace for life
+P077b | Y | Crew 1 taps Ace for life
+P077c | N | Taps itself, not Ace
+P077d | N | Taps itself, not Ace
+C077 | wrong: tap-ability | missing: lifegain payoffs
+P078a | Y | Zombie
+P078b | Y | Zombie
+C078 | wrong: - | missing: -
+P079a | Y | Attack trigger doubled
+P079b | Y | Attack trigger doubled
+C079 | wrong: - | missing: -
+P080a | Y | Cheap sorcery for second spell
+P080b | Y | Cheap sorcery for second spell
+C080 | wrong: - | missing: -
+P081a | Y | One-mana instant to flash back
+P081b | Y | Instant to flash back
+C081 | wrong: - | missing: -
+P082a | N | Not a Chandra planeswalker
+P082b | N | Not a Chandra planeswalker
+P082c | Y | Elemental to cast with the mana
+P082d | Y | Elemental to cast with the mana
+C082 | wrong: - | missing: Chandra planeswalkers specifically
+P083a | Y | Discarded jump-start card casts from yard
+P083b | Y | Discarded disturb card casts from yard
+C083 | wrong: - | missing: lots of creatures to convoke
+P084a | W | Mills only when enchanted creature dies
+P084b | Y | Repeatable self-mill
+P084c | N | Discards itself, not a creature card
+P084d | Y | Self-mill two fills yard
+P084e | N | Discards a Swamp, not a creature
+P084f | N | Exiles opponent's card; cycles itself only
+C084 | wrong: - | missing: strong creatures to discard or mill then reanimate
+P085a | N | Nothing to do with my graveyard
+P085b | W | One Blood token is a one-shot discard outlet
+P085c | Y | Mills three into graveyard
+P085d | Y | Repeatable self-mill
+P085e | Y | Repeatable loot puts creatures in yard
+P085f | W | Loot needs another artifact to tap
+C085 | wrong: - | missing: -
+P086a | Y | Enters trigger repeats on return
+P086b | Y | Fabricate repeats on return
+C086 | wrong: - | missing: sacrifice outlets
+P087a | Y | Noncreature discard with flashback
+P087b | Y | Creature discard with encore
+P087c | Y | Changeling counts as Moogle
+P087d | Y | Changeling counts as Moogle
+C087 | wrong: - | missing: -
+P088a | Y | The named card
+C088 | wrong: - | missing: -
+P089a | Y | Gives Army fear to connect
+P089b | Y | Gives Army flying
+P089c | Y | Tempts the Ring, triggering the draw
+P089d | Y | Tempts the Ring, triggering the draw
+C089 | wrong: - | missing: other amass Orcs cards
+P090a | W | Six-mana fodder; symmetric life loss
+P090b | N | Leaves-play trigger undoes the life loss
+P090c | W | Tokens only at max speed
+P090d | Y | Persist returns after exploit
+C090 | wrong: - | missing: -
+P091a | Y | Encore from yard after discard
+P091b | Y | Scavenge from yard after discard
+C091 | wrong: - | missing: -
+P092a | W | Copy's random discard offsets leave draw
+P092b | W | Symmetric scry 1 is tiny
+P092c | W | Copying a weak pump adds little
+P092d | Y | Copy doubles damage
+C092 | wrong: - | missing: -
+P093a | Y | Enters blocking, bounces the attacker
+P093b | Y | Enters trigger draws a card
+C093 | wrong: - | missing: expensive big creatures to put in
+P094a | Y | X spell to spend combat mana
+P094b | Y | Instant X spell for combat mana
+P094c | W | Needs white mana Sakiko can't make
+P094d | Y | Monstrosity sink payable with green
+C094 | wrong: - | missing: evasive or large attackers
+P095a | Y | The named card
+C095 | wrong: - | missing: other cascade spells
+P096a | N | Snow artifact, not a snow land
+P096b | N | Snow creature, not a snow land
+P096c | Y | Pays off for hitting the player
+P096d | Y | Pays off for hitting the player
+C096 | wrong: - | missing: snow lands
+P097a | N | Gold instant, not a multicolored creature
+P097b | Y | Multicolored creature
+C097 | wrong: - | missing: -
+P098a | N | Transforming artifact, not a creature to equip
+P098b | Y | Creature that transforms
+C098 | wrong: - | missing: -
+P099a | Y | Enchantment entering draws
+P099b | Y | Enchantment entering draws
+P099c | Y | Aura to search for
+P099d | Y | Aura to search for
+P099e | W | Changeling technically a Demigod card
+P099f | W | Changeling technically a Demigod card
+C099 | wrong: - | missing: -
+P100a | Y | Draws on combat damage
+P100b | Y | Card advantage on combat damage
+C100 | wrong: - | missing: creatures that reward being enchanted or targeted
+P101a | Y | Loot tap ability to untap
+P101b | W | Marginal tap ability
+C101 | wrong: - | missing: -
+P102a | Y | Wizard for cheap equip
+P102b | Y | Wizard for cheap equip
+P102c | Y | Gives creatures intimidate
+P102d | Y | Equipped creatures gain flying
+C102 | wrong: - | missing: -
+P103a | W | Manifest isn't a face-down payoff
+P103b | W | Manifest isn't a face-down payoff
+P103c | N | Lone Wurm, no shared creature type
+P103d | N | Lone Spuzzem, no shared creature type
+C103 | wrong: - | missing: many creatures sharing one type
+P104a | Y | Equipment to put on creatures
+P104b | Y | Equipment, attaches to Koll himself
+P104c | Y | Three tokens to equip
+P104d | Y | Equipment that brings a token
+C104 | wrong: - | missing: Auras for your own creatures
+P105a | W | Discard outlet unneeded; card reaches yard by casting
+P105b | W | Discard outlet unneeded; card reaches yard by casting
+P105c | W | Mill unneeded; card reaches yard by casting
+P105d | W | Mill unneeded; card reaches yard by casting
+P105e | Y | Nontoken changeling Snake returns it
+P105f | Y | Nontoken Snake returns it
+C105 | wrong: discard, mill | missing: -
+P106a | Y | Puts extra lands onto battlefield
+P106b | Y | Puts two extra lands onto battlefield
+C106 | wrong: - | missing: -
+P107a | Y | Sacrifices stolen creature for value
+P107b | N | Sacrifices artifacts only
+P107c | Y | Can sacrifice the stolen creature
+P107d | N | Fodder; card wants an outlet, not fodder
+C107 | wrong: sacrifice | missing: -
+P108a | Y | Berserker creature
+P108b | N | Kindred instant, can't attack as Berserker
+C108 | wrong: - | missing: -
+P109a | Y | Noncreature spell grows Estinien
+P109b | Y | Noncreature spell grows Estinien
+P109c | Y | Changeling counts as Dragon
+P109d | Y | Dragon
+C109 | wrong: - | missing: -
+P110a | Y | Dinosaur discounted
+P110b | W | Changeling Dinosaur, discount barely applies
+C110 | wrong: - | missing: -
+P111a | Y | Extra lands for energy
+P111b | Y | Extra land drops for energy
+C111 | wrong: - | missing: expensive permanents to cast with energy
+P112a | Y | Tempts the Ring
+P112b | Y | Tempts the Ring
+C112 | wrong: - | missing: ways to make Frodo unblockable
+P113a | W | Can return own creature, mostly used on opponents
+P113b | N | Bounces only opponent's permanents
+P113c | Y | Returns my artifact to hand
+P113d | W | Enters trigger, but nothing returns it
+C113 | wrong: - | missing: effects that return your own permanents to hand
+P114a | Y | Changeling Vampire survives the sweep
+P114b | Y | Changeling Vampire survives the sweep
+C114 | wrong: - | missing: -
+P115a | N | Untapping ends Oyster's effect
+P115b | Y | Loot tap ability to untap
+P115c | Y | Cheap spell triggers untap
+P115d | Y | Cheap spell triggers untap
+C115 | wrong: - | missing: mana rocks and mana creatures
+P116a | Y | Mills five, adding card types
+P116b | W | Adds a sorcery to yard, little else
+P116c | N | Exiles graveyard cards; anti-synergy
+P116d | N | Exiles opponent's card; nothing for my yard
+C116 | wrong: graveyard-ability | missing: different card types in the graveyard
+P117a | Y | Another snow permanent
+P117b | Y | Another snow permanent
+C117 | wrong: - | missing: -
+P118a | N | Makes Food, not creatures to sacrifice
+P118b | N | Makes Treasure, not creatures to sacrifice
+P118c | N | Sacrificing the twin also sacrifices Stangg
+P118d | W | Death trigger only on transformed face
+C118 | wrong: - | missing: cheap creature tokens to sacrifice
+P119a | W | Already flies; not face down so no menace
+P119b | W | Saboteur, but menace only for face-down creatures
+P119c | Y | Manifests creatures to turn face up
+P119d | Y | Manifest dread, face-down with menace
+C119 | wrong: saboteur | missing: morph or disguise creatures with cheap turn-up costs
+C120 | wrong: - | missing: -

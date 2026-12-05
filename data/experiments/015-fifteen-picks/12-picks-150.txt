@@ -1,0 +1,54 @@
+Cards in pool: 30777   drafts per bot: 150
+bot      viable  deck-score  strong(18+@4.5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed
+power     91.3%       116.6          15.3%           23.0                12.6%              4.4%             1.9%            0.44               48.4%            10.1%       0
+synergy   98.0%       119.5          36.0%           23.0                23.2%             20.6%             1.2%            0.44               49.8%             7.5%       0
+loyal     98.0%       118.4          42.0%           23.0                23.6%             19.4%             1.0%            0.44               48.4%             0.9%       0
+random    98.0%       115.9          19.3%           23.0                25.9%             20.0%             1.7%            0.45               49.3%             8.2%       0
+
+bot      late-bundles:pivot(2+ off)  flex(1 off)  unsupported-synergy  rares/deck  rares-in-2-5  2-drop-creatures  creatures  splash  drafted-lands-played  fixing-offered/draft
+power                          1.9%         8.9%                    0         4.4         78.0%               4.8       13.5   51.3%                   1.0                  12.1
+synergy                        1.0%         8.6%                    0         4.5         79.3%               5.3       14.2   36.7%                   0.8                  12.1
+loyal                          0.3%         7.6%                    0         4.3         82.7%               5.6       13.7    7.3%                   0.7                   9.8
+random                         1.4%         8.3%                    0         4.3         78.7%               5.0       13.9   38.0%                   1.0                  11.8
+
+Variety: 18256/30777 cards offered at least once; 7191/30777 made at least one deck.
+Most-offered card appears in 7.5% of drafts; median card 0.3%. Expected if uniform: 0.4%.
+Most offered: Macabre Waltz (8%), Demand Answers (7%), Twinned Vision (6%), Undertaker (6%), Theorix Metamage // Omit Variables (6%)
+Deck appearances per card, by raw power: 1:0.0%  2:0.0%  3:0.0%  4:0.1%  5:0.1%  6:0.1%  7:0.1%  8:0.0%  9:0.0%  10:0.0%
+Synergy deck colors: BG 22, BR 22, WB 21, RG 17, UG 14, UB 14, WU 13, WG 13, UR 7, WR 7
+
+What a card points at, on offer within two picks:  power 81.2% of 7.9 per draft   synergy 82.2% of 7.8 per draft   loyal 83.0% of 7.6 per draft   random 80.6% of 8.2 per draft
+
+Splash bundles per draft:  power 0.27 (flex 0.69)   synergy 0.37 (flex 0.67)   loyal 0.19 (flex 0.77)   random 0.37 (flex 0.67)
+
+Lands and colors:
+bot       lands offered/draft   fixing lands   usable fixing lands   offers with a fixing land   lands taken   fixing lands taken   lands in deck   late cards outside the two main colors   color pair changed after pick 6   decks with 3+ cards of a third color
+power                   4.4            4.2                   4.0                       33.3%          1.55                 1.46            0.97                                     4.6%                              4.7%                                   2.7%
+synergy                 4.6            4.3                   4.1                       34.1%          1.37                 1.33            0.81                                     3.7%                              2.0%                                   2.7%
+loyal                   4.4            4.0                   3.9                       32.6%          0.93                 0.81            0.70                                     2.8%                              0.0%                                   0.0%
+random                  4.6            4.3                   4.1                       33.1%          1.55                 1.46            1.02                                     3.9%                              6.0%                                   2.0%
+Three-color bundles per draft (early):  power 0.61   synergy 0.54   loyal 0.45   random 0.56
+Third-color bundles per draft (late):  power 0.50   synergy 0.25   loyal 0.01   random 0.29
+Late offers where the pool has a real third color:  power 37.7%   synergy 26.1%   loyal 2.8%   random 27.7%
+Late bundles with two or more cards outside the pool's colors (third color counted):  power 0.3%   synergy 0.1%   loyal 0.3%   random 0.3%
+
+Mana curve:
+bot       deck avg mana value   decks averaging 2-3   pool avg   offered avg   cards at 2 or less   cards at 5 or more
+power                  3.00                 57.3%       2.98          3.03                  9.5                  3.1
+synergy                3.04                 49.3%       3.04          3.00                  9.5                  3.4
+loyal                  3.00                 52.0%       3.00          3.00                 10.1                  3.3
+random                 3.03                 52.0%       3.04          3.02                  9.6                  3.2
+
+Alex's offer principles (guardrails since cycle 002):
+bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)
+power                     98.9%                                  98.0%                                         0.0%                0.0
+synergy                   99.6%                                  97.0%                                         0.0%                0.0
+loyal                     99.9%                                  98.8%                                         0.0%                0.0
+random                    99.5%                                  95.8%                                         0.0%                0.0
+bot       offers continuing the pool's main thread   offers with a bundle in the pool's main color   offers with no card in that color
+power                             82.6%                                        82.2%                                   0.3%
+synergy                           83.8%                                        84.5%                                   0.2%
+loyal                             82.4%                                        84.6%                                   0.1%
+random                            81.6%                                        84.3%                                   0.1%
+
+Guardrails: all 16 hold

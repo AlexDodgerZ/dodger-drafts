@@ -67,6 +67,20 @@ Read `compare.md`:
 
 Candidates are decided in step 4 together with the other vocabulary proposals.
 
+### 2b. Audit the pairings
+
+The readers say what each card looks for; the audit checks that what the engine *brings* for it is what a player would mean. It is the direct measure of the synergy logic, and where its systematic mistakes show (the first audit found that half of what was brought for "a full graveyard" was the opponent's discard, and that cards asking to sacrifice a creature were handed Treasure makers).
+
+```
+node tools/pair_audit.mjs sheet cycle-NNN 50 20 3       # 170 cards: each want with two cards the engine would bring for it
+```
+
+Give each sheet to an auditor agent (Opus), each working alone: `You are auditor A2. In /path/to/dodger-drafts read docs/audit-brief.md, then judge every pair and every card on data/audit/cycle-NNN/sheet-A2.md exactly as the brief describes. Write your answers to data/audit/cycle-NNN/A2.txt and write no other file. Do not open any other file in the repository.` Then `node tools/pair_audit.mjs compare cycle-NNN` and read `compare.md`:
+- **By tag, worst first.** A tag with many "no" verdicts has a supply rule that is too loose (fix the rule in `prepareCards`, or `contributes`) or is being asked for by cards that mean something narrower (swap the want by reading the card's own text, as the `swap` block in `prepareCards` does). Fix the tag, not the pair.
+- **Wants called wrong** by two auditors: a rule or a reading misfired. If the want comes from a principle Alex stated (flashback cards want looting and mill), it stays, and the report says the auditors disagreed.
+- **What is missing**: ideas two auditors name independently are candidates for the tag steward; one that a `has:` condition can say needs no new tag.
+After the fixes, draw a fresh sheet (`cycle-NNNb`) and audit again: the share of "yes" verdicts before and after goes in the report. Do not re-audit the same cards; fixing the sampled pairs by hand would only teach the sample.
+
 ### 3. Playtest
 
 Follow `skills/draft-playtest-critic/SKILL.md` as lead: 12 drafts by default, plus the seeds Alex flagged. Then `python3 tools/triage.py cycle-NNN`.
@@ -138,6 +152,7 @@ Write `docs/cycles/NNN.md` and give Alex the same content, short enough to read 
 | Agreement with Alex's examples (taught / held out) | | |
 | Critic complaints per draft | | |
 | Taggers' agreement with Alex's held-out examples | | |
+| Pairing audit: pairs a player would call right (yes / weak / no) | | |
 | Alex's flags handled this cycle | | |
 | Guardrails | | |
 | Alex's offer principles: thread continued / thread just started / build-arounds alone | | |

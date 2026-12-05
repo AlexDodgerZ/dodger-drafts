@@ -69,7 +69,10 @@ for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt
                     if t.startswith("_") and toks and toks[-1].startswith("card:"): toks[-1] += "," + t
                     else: toks.append(t)
                 for t in toks:
-                    if how == "-=": cur = [x for x in cur if x != t]
+                    if how == "-=":
+                        cur = [x for x in cur if x != t]
+                        # A need taken off by hand stays off: the readers' pass and the engine's text rules do not put it back.
+                        if k == "needs" and t not in c.setdefault("noneed", []): c["noneed"].append(t)
                     elif t not in cur: cur.append(t)
                 c[k] = cur
         c["ps"] = max(c["ps"], c["pu"])

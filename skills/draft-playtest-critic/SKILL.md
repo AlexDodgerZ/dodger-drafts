@@ -45,6 +45,8 @@ For each pick, before choosing, jot down in those notes what a person at the tab
 - Read every card you take the way a player does and write down what its text makes you look for, even when the card is fine alone (a card that mentions Dragons makes you want a Dragon; a flashback card makes you want looting or mill; "return a creature you control to its owner's hand" makes you want enters abilities). Alex's rule: you should see at least one such card sooner rather than later. Note what you were looking for and at which pick, if ever, it came.
 - Mana curve: after picks 4, 8 and 12 write how many nonland cards your pool has at 1-2, 3, 4 and 5 or more mana. A strong limited deck averages between 2 and 3. Note when you needed cheap plays and none were on offer, or when the offers kept pushing expensive cards at a pool that was already top-heavy.
 - What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?
+- Lands: note every land you were offered and whether it was one you could use (it makes your colors, or lets you cast a card you hold or were offered beside it). Alex asked for more fixing lands; a land that makes two colors you are not in is a finding, and so is a draft where you wanted fixing and saw none.
+- Colors: Alex felt slightly pushed into two-color decks. Note when a third color you had real cards in stopped getting any support, when a three-color card came with no way to cast it, and equally when the offers pulled you out of a two-color deck you were happy in.
 
 Then pick as your persona would. Finish all your seeds blind before revealing any of them: once you have seen the engine's scores for one draft, you can't unsee how it rates cards.
 

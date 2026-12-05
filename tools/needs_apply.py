@@ -9,7 +9,7 @@ data/needs/ideas.json by the merge step. Alex's own examples are never touched.
 Called by tools/apply_rules.py on every rebuild; also runs alone:  needs_apply.py IN.json OUT.json"""
 import json, os, re, sys
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-HAS = re.compile(r"^has:[a-z]+(\+[a-z]+)*(\+(mv|pow|tou)(<=|>=|=)\d+)*$")
+HAS = re.compile(r"^has:[a-z_]+(\+[a-z_]+)*(\+(mv|pow|tou)(<=|>=|=)\d+)*$")
 NOT_WANTS = {"lands", "noncreature", "cheap-creature", "evasion", "fixing"}   # facts about a card, not things a card looks for
 
 def read_lines(path):
@@ -32,11 +32,24 @@ def read_lines(path):
 
 # Ideas readers wrote after a question mark that a tag now covers (the tag steward adds a line when it adopts one).
 IDEAS = [(r"\baura", "auras"), (r"\barcane\b", "tribe-arcane"), (r"cycl", "cycling"), (r"treasure", "treasure"), (r"defender", "defender"),
-         (r"multicolou?red|\bgold\b", "gold"), (r"shar(e|ing) a (creature )?type|of one type|same (creature )?type|creature-type payoff", "tribe-any")]
+         (r"multicolou?red creature", "has:creature+gold"), (r"multicolou?red|\bgold\b", "gold"),
+         (r"many creature types|different (creature )?types", None),   # wants variety, the opposite of a tribe
+         (r"shar(e|ing|ed) (a |one )?(creature )?types?|of one (creature )?type|same (creature )?type|creature-type payoff", "tribe-any"),
+         # Adopted in cycle 006 (tag steward): new tags, and ideas an existing tag or a has: condition already says.
+         (r"colorless (creature|spell|permanent|card)", "colorless"), (r"untap", "untap"), (r"instants? and flash|instant-speed|flash (card|creature|spell)", "flash"),
+         (r"exhaust", "has:card+exhaust"), (r"activated abilit", "activated-ability"), (r"\bdice\b|\bd20\b|die roll", "dice"),
+         (r"empty(ing)? (your )?hand|hellbent", "discard"), (r"energy", "energy"),
+         (r"card types in (your )?graveyard|lands? (cards? )?in (your )?graveyard", "mill"),
+         (r"high mana value|mana value 5 or (more|greater)", "has:card+mv>=5"), (r"mana value 4 or (more|greater)", "has:card+mv>=4"),
+         (r"\brooms?\b", "has:room"), (r"\bbattles?\b", "has:battle"), (r"\bsagas?\b", "has:saga"),
+         (r"(deathtouch|trample|haste|vigilance|menace|lifelink|reach|flash|hexproof|indestructible) creatures?|creatures? with (deathtouch|trample|haste|vigilance|menace|lifelink|reach|flash|hexproof|indestructible)$", lambda m: "has:creature+" + (m.group(1) or m.group(2)).lower()),
+         (r"(first|double) strike", lambda m: "has:creature+" + m.group(1).lower() + "_strike"),
+         (r"\b(white|blue|black|red|green) (creature|spell|permanent|card)s?$", lambda m: "devotion-" + {"white": "W", "blue": "U", "black": "B", "red": "R", "green": "G"}[m.group(1).lower()])]
 def idea(t):
     if not t.startswith("?"): return t
     for pat, tag in IDEAS:
-        if re.search(pat, t, re.I): return tag
+        m = re.search(pat, t, re.I)
+        if m: return (tag(m) if callable(tag) else tag) or t
     return t
 
 def apply(cards, root=ROOT):
@@ -59,7 +72,8 @@ def apply(cards, root=ROOT):
         if c["name"] not in read or c.get("example"): continue
         need, want = ([alias.get(idea(t), idea(t)) for t in l] for l in read[c["name"]])
         own = "card:" + c["name"].split(" // ")[0].replace(" ", "_")
-        good = lambda l: [t for t in dict.fromkeys(l) if ok(t) and t != own]
+        off = set(c.get("noneed") or [])   # needs a cycle fix took off this card by hand
+        good = lambda l: [t for t in dict.fromkeys(l) if ok(t) and t != own and t not in off]
         gn, gw = good(need), [t for t in good(want) if t not in need]
         dropped += len(need) + len(want) - len(gn) - len(gw)
         if gn: c["rneeds"] = gn

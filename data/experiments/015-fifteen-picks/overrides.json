@@ -1,0 +1,8 @@
+{"picks":15,"pivotUntil":7,
+ "offColorByPick":[{"until":7,"v":0.7},{"until":11,"v":0.5},{"until":15,"v":0.4}],
+ "phases":[
+  {"until":1,"templates":[["open","open","open"]]},
+  {"until":4,"templates":[["plan","open","open"]]},
+  {"until":7,"templates":[["plan","spike","pivot"],["plan","toolkit","pivot"],["toolkit","spike","pivot"]]},
+  {"until":11,"templates":[["plan","spike","flex"],["plan","toolkit","flex"],["plan","spike","splash"]]},
+  {"until":15,"templates":[["toolkit","plan","splash"],["toolkit","plan","flex"],["toolkit","plan","spike"]]}]}

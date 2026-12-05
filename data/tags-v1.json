@@ -1,10 +1,10 @@
 {
  "version": "2",
- "notes": "Tag vocabulary v2. 'is' = what a card provides, 'needs' = what it asks for, 'roles' = jobs in a deck. Tags in 'computedIs' are derived by engine/engine.js prepareCards from Scryfall text and must never be hand-tagged; the rest of 'is' and 'roles' are curated (annotators, Alex's examples). 'parents': a card with the child tag also has the parent. 'aliases': other names accepted in examples and annotations. 'needs' may also be tribe-<type> or tribe-<a>|<b> (any subtype on the type line), devotion-<color>, card:<Card_Name> (one specific card; underscores for spaces) or has:<cond>+<cond> (any card matching every condition: type-line words, mv<=N, mv>=N, pow<=N, tou>=N). Some needs are computed too: card: from 'Melds with / Partner with / named', has: from restricted tutors, interaction from crime text. Expensive cards are not tagged as needing ramp: the engine reads mana value. Propose new tags with ?:name in annotation files.",
+ "notes": "Tag vocabulary v2. 'is' = what a card provides, 'needs' = what it asks for, 'roles' = jobs in a deck. Tags in 'computedIs' are derived by engine/engine.js prepareCards from Scryfall text and must never be hand-tagged; the rest of 'is' and 'roles' are curated (annotators, Alex's examples). 'parents': a card with the child tag also has the parent. 'aliases': other names accepted in examples and annotations. 'needs' may also be tribe-<type> or tribe-<a>|<b> (any subtype on the type line), devotion-<color>, card:<Card_Name> (one specific card; underscores for spaces) or has:<cond>+<cond> (any card matching every condition: type-line words, keywords such as deathtouch or first_strike, is-tags such as gold, `card` for any nonland card, mv<=N, mv>=N, pow<=N, tou>=N). Some needs are computed too: card: from 'Melds with / Partner with / named', has: from restricted tutors, interaction from crime text. Expensive cards are not tagged as needing ramp: the engine reads mana value. Propose new tags with ?:name in annotation files.",
  "is": {
-  "tokens": "Creates tokens.",
+  "tokens": "Creates creature tokens. A card that only makes Treasure, Food, Clues and the like is `sacrifice` fodder, not a token maker (cycle 006).",
   "counters": "Puts +1/+1 counters on creatures.",
-  "graveyard": "Fills your graveyard: mill, surveil, discard, cycling, self-sacrifice.",
+  "graveyard": "Fills your own graveyard (computed since cycle 006): mill, surveil, looting and other discard outlets, cycling, dredge. Not making the opponent discard, and not graveyard hate.",
   "artifacts": "Makes artifact tokens (Treasure, Clue, Food, Map...). Artifact cards are computed; only tag non-artifact cards that make artifacts.",
   "enchantments": "Makes enchantment tokens or returns enchantments. Enchantment cards are computed.",
   "lifegain": "Gains life (including lifelink and Food).",
@@ -12,11 +12,11 @@
   "equipment": "Makes or fetches Equipment. Equipment cards are computed.",
   "vehicles": "Makes or fetches Vehicles. Vehicle cards are computed.",
   "snow": "Is a snow permanent or makes snow mana (snow type line is not computed yet).",
-  "discard": "Your own discard outlets: rummaging, looting, discard costs, cycling (computed; tag only unusual ones).",
+  "discard": "Your own discard outlets (computed): rummaging, looting, discard costs. Cycling discards only itself and has its own tag (cycle 006).",
   "poison": "Infect/toxic/poison-counter cards (computed from text). Need: corrupted and poison payoffs.",
   "venture": "Venture into the dungeon / initiative (computed). Need: dungeon-completion payoffs.",
   "morph": "Face-down cards: morph, megamorph, disguise, manifest, cloak (computed). Need: face-down/turned-face-up payoffs.",
-  "scry": "Scry/surveil sources (computed). Need: payoffs that trigger on scry or surveil.",
+  "scry": "Scry sources (computed). Surveil is not scry (cycle 006): a card that says \"whenever you surveil\" asks for has:card+surveil.",
   "kicker": "Kicker cards (computed). Need: kicked-spell payoffs.",
   "explore": "Explore cards (computed). Need: explore payoffs.",
   "adventure": "Adventure cards (computed). Need: adventure payoffs.",
@@ -45,7 +45,7 @@
   "crime": "Cares about committing crimes (computed from text; such cards also need interaction).",
   "wincon": "Can win the game by itself if unanswered (curated).",
   "steal": "Takes control of an opponent's permanent, for a turn or for good. A kind of interaction.",
-  "sac-outlet": "Lets you sacrifice your own creature or permanent on demand, as the cost of an ability or spell.",
+  "sac-outlet": "Sacrifices your own creature or permanent on demand (computed). An outlet for artifacts only does not count (cycle 006).",
   "mana-sink": "A permanent with a reusable ability costing five or more mana, or X: something to spend spare mana on late.",
   "speed": "Has \"Start your engines!\" or a max speed ability. Speed cards want each other in a fast deck.",
   "graveyard-ability": "Does something from your own graveyard: cast from there (flashback, escape, disturb), returns by itself (unearth, embalm), or has an ability that works there (Beetle, Legacy Criminal).",
@@ -63,7 +63,12 @@
   "cycling": "Cards with cycling of any kind. (computed)",
   "treasure": "Makes Treasure tokens. (computed)",
   "defender": "Creatures with defender. (computed)",
-  "gold": "Multicolored nonland cards. (computed)"
+  "gold": "Multicolored nonland cards. (computed)",
+  "colorless": "A colorless nonland card: nothing colored in its cost, or devoid (computed).",
+  "untap": "Untaps your own creature or permanent on demand (computed; not a threaten effect).",
+  "flash": "Something to do on the opponent's turn: an instant, or a card with flash (computed).",
+  "activated-ability": "A creature with an ability you pay mana to use (computed; not a mana ability).",
+  "dice": "Rolls dice (computed)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -80,7 +85,7 @@
  },
  "needs": {
   "spells": "Instants and sorceries (prowess-style, flurry, magecraft).",
-  "tokens": "Tokens.",
+  "tokens": "Creature tokens (a wide board, creatures to sacrifice).",
   "counters": "+1/+1 counters.",
   "graveyard": "A full graveyard.",
   "artifacts": "Artifacts.",
@@ -88,7 +93,7 @@
   "lifegain": "Life gain.",
   "equipment": "Equipment.",
   "vehicles": "Vehicles to crew.",
-  "sacrifice": "Fodder to sacrifice or creatures dying.",
+  "sacrifice": "Fodder of any kind to sacrifice: tokens, Treasure, Food, creatures that die well. A card that says \"sacrifice a creature\" asks for `tokens` and `death-trigger` instead (cycle 006).",
   "landfall": "Lands entering beyond one per turn.",
   "creatures": "Lots of creatures.",
   "big-creatures": "Creatures with power 4 or more.",
@@ -109,7 +114,7 @@
   "poison": "Infect/toxic/poison-counter cards (computed from text). Need: corrupted and poison payoffs.",
   "venture": "Venture into the dungeon / initiative (computed). Need: dungeon-completion payoffs.",
   "morph": "Face-down cards: morph, megamorph, disguise, manifest, cloak (computed). Need: face-down/turned-face-up payoffs.",
-  "scry": "Scry/surveil sources (computed). Need: payoffs that trigger on scry or surveil.",
+  "scry": "Scry sources, for payoffs that trigger on scry.",
   "kicker": "Kicker cards (computed). Need: kicked-spell payoffs.",
   "explore": "Explore cards (computed). Need: explore payoffs.",
   "adventure": "Adventure cards (computed). Need: adventure payoffs.",
@@ -148,7 +153,13 @@
   "cycling": "Cycling cards (payoffs for cycling or discarding them).",
   "treasure": "Treasure makers (cards that count or spend Treasures).",
   "defender": "Creatures with defender (payoffs that count them or let them attack).",
-  "gold": "Multicolored cards (payoffs for casting or controlling them)."
+  "gold": "Multicolored cards (payoffs for casting or controlling them).",
+  "colorless": "Colorless spells and creatures (\"colorless spells you cast\", \"another colorless creature\").",
+  "untap": "Ways to untap it (inspired, \"whenever this becomes untapped\").",
+  "flash": "Instants and flash cards (\"whenever you cast a spell during an opponent's turn\").",
+  "activated-ability": "Creatures with activated abilities (cost reducers, \"whenever you activate an ability\").",
+  "dice": "Cards that roll dice (\"whenever you roll one or more dice\").",
+  "removal": "Removal that kills (\"whenever a creature an opponent controls dies\"); supplied by the removal role."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -288,7 +299,13 @@
   "cycling",
   "treasure",
   "defender",
-  "gold"
+  "gold",
+  "colorless",
+  "untap",
+  "flash",
+  "activated-ability",
+  "dice",
+  "graveyard"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -322,6 +339,11 @@
   "cycling": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
   "treasure": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
   "defender": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
-  "gold": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards"
+  "gold": "Needs reading pass, cycle 004: readers wrote it after a question mark on many cards",
+  "colorless": "cycle 006: readers' ideas with no tag (colorless creatures 24, colorless spells 12)",
+  "untap": "cycle 006: readers' idea \"untap effects\" (23 cards); inspired had no pairing in the keyword census",
+  "flash": "cycle 006: readers' ideas \"instants and flash\" (16 cards)",
+  "activated-ability": "cycle 006: readers' ideas (18 cards) and the cycle 005 panel (Heartstone, Training Grounds)",
+  "dice": "cycle 006: readers' idea \"dice rolling\" (8 cards); nothing else paired these"
  }
 }

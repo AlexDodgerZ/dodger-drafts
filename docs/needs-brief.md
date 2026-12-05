@@ -67,7 +67,10 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
 - `tribe-<type>` for any creature type or other subtype (`tribe-dragon`, `tribe-gate`); party is `tribe-cleric|rogue|warrior|wizard`.
 - `card:Exact_Name` (underscores for spaces, commas kept) for one named card.
 - `has:` for an exact property: type-line words and `mv`, `pow`, `tou` comparisons joined with `+`: `has:artifact+mv<=1`,
-  `has:creature+pow>=4`, `has:creature+mv<=1`.
+  `has:creature+pow>=4`, `has:creature+mv<=1`. Since cycle 006 a condition may also be a keyword (`has:creature+deathtouch`,
+  `has:creature+first_strike`, `has:card+surveil`), a tag (`has:creature+gold` for multicolored creatures) or `card` for any
+  nonland card (`has:card+mv>=5` for "spells with mana value 5 or greater"). Rooms, Sagas, battles and named planeswalkers are
+  type words: `has:room`, `has:saga`, `has:battle`, `has:planeswalker+chandra`.
 - When no tag says it, write the idea after a question mark in a few plain words: `?creatures with defender`, `?modal spells`. Do not
   bend a nearby tag to fit. These are how missing tags get found.
 
@@ -76,16 +79,28 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
 - **The graveyard, both directions.** A card that works from the graveyard wants `discard` and `mill`. A card that discards as a
   cost, loots, or mills yourself wants `graveyard-ability`: cards that are glad to be put there. A card that returns or reanimates
   creature cards from your graveyard wants `discard` and `mill` too. A card that puts itself there (sacrifices itself) wants nothing.
-- **Sacrifice, three tags.** A card that sacrifices your creatures as a cost or effect wants `sacrifice` (fodder: tokens, cheap
-  bodies) and, when the fodder should pay you back, `death-trigger`. A card that pays off when your creatures die or are sacrificed
-  wants `sac-outlet` and `sacrifice`. A temporary steal wants `sac-outlet`.
+- **Sacrifice, by what is sacrificed** (sharpened after the pairing audit, cycle 006). A card that sacrifices your *creatures*
+  wants `tokens` (creature tokens) and `death-trigger` (creatures that pay you back for dying). A card that sacrifices artifacts,
+  or any permanent, wants `sacrifice` (fodder of any kind: Treasure, Food, tokens). A creature that leaves something behind when
+  it dies wants `sac-outlet`, not fodder. A card that pays off when your creatures die wants `sac-outlet` and `tokens`. A
+  temporary steal wants `sac-outlet`.
+- **`tokens` means creature tokens.** A card that wants Treasure, Food or Clues wants `treasure`, `food`, or `artifacts`.
+- **`discard` means an outlet**: looting, rummaging, a discard cost. A card that says "whenever you cycle" wants `cycling`; a card
+  that wants its own graveyard full wants `mill` and `discard`. `graveyard` (a full graveyard) is for threshold, delirium, delve
+  and the like.
+- **Crimes.** A card that cares about committing crimes wants `interaction` (ways to target the opponent's things), not `crime`.
+- **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
+- **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
+- **New tags in cycle 006**: `colorless` (colorless spells and creatures), `untap` (ways to untap it: inspired), `flash` (instants
+  and flash cards, for "during an opponent's turn"), `activated-ability` (creatures with abilities you pay for), `dice`,
+  `removal` (for "whenever a creature an opponent controls dies").
 - **Noncreature spells.** "Whenever you cast a noncreature spell" and "instant or sorcery" both want `spells`.
 - **Any one of several types** uses `|`: outlaws are `tribe-assassin|mercenary|pirate|rogue|warlock`, amass is `tribe-orc|army`,
   party is `tribe-cleric|rogue|warrior|wizard`. Where a card accepts either of two other things (an artifact or an enchantment),
   list both.
 - **`has:` may join type words**: `has:artifact+creature` for "artifact creatures you control".
-- **A color on another card** ("a black or green creature also attacks", "red mana symbols in its cost") is not a devotion. Write
-  it after a question mark.
+- **A color on another card.** "Black creatures you control" wants a deck heavy in black: `devotion-B`. A color asked of one
+  other card in passing ("red mana symbols in its cost") is not a devotion: write it after a question mark.
 - **Blink, bounce and copy.** A card that exiles and returns, bounces or copies your own permanents wants `etb`.
 - **Tap and untap effects** on your own permanents want `tap-ability`.
 

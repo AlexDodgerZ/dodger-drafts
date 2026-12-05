@@ -226,7 +226,7 @@ const REASONS = {
   draft: ["Deck came together", "Deck never came together", "Too many dead picks", "Colors never settled", "Needed fixing and never saw it", "Loved it"],
 };
 const notes = () => store.get("bd-notes", []);
-const STYLE = { spike: "s", package: "p", toolkit: "t", flex: "f", splash: "x" };
+const STYLE = { spike: "s", package: "p", toolkit: "t", flex: "f", splash: "x", tri: "3" };
 // Compact replayable record of a draft, made only of URL-safe characters: v1.seed.version~<chosen><styles>.<9 ids>~...~S.<sideboard ids>
 function draftLog() {
   const picks = st.history.map((h) => h.chosen + h.offer.bundles.map((b) => STYLE[b.style] || "o").join("") + "." + h.offer.bundles.flatMap((b) => b.cards.map((c) => c.id)).join("."));

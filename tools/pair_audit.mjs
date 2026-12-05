@@ -1,0 +1,109 @@
+// Pairing audit: is what the engine pairs a card with really what a player would look for?
+// For a sample of cards that look for something, the sheet shows each want and two cards the engine says supply it.
+// Auditors (agents reading the card text, each alone) judge every pair and say what the card's tags miss.
+//
+//   node tools/pair_audit.mjs sheet RUN [OWN=50] [SHARED=20] [AUDITORS=3]   -> data/audit/RUN/sheet-A1.md ... (+ key.json)
+//   node tools/pair_audit.mjs compare RUN                                   -> data/audit/RUN/compare.md
+//
+// Answers go in data/audit/RUN/A1.txt:   P012a | Y | reason     (one line per pair: Y yes, W weak, N no)
+//                                        C012 | wrong: tag, tag or - | missing: plain words or -
+import fs from "node:fs";
+import { prepareCards, contributes, fits, rng } from "../engine/engine.js";
+const root = new URL("..", import.meta.url).pathname;
+const [cmd, run, ...rest] = process.argv.slice(2);
+if (!["sheet", "compare"].includes(cmd) || !run) { console.error("usage: pair_audit.mjs sheet RUN [OWN] [SHARED] [AUDITORS] | compare RUN"); process.exit(2); }
+const dir = root + "data/audit/" + run + "/";
+fs.mkdirSync(dir, { recursive: true });
+const GENERIC = new Set(["creatures", "lands", "ramp", "card-draw", "burn", "legendary", "multicolor", "big-creatures"]);
+
+if (cmd === "sheet") {
+  const OWN = +(rest[0] || 50), SHARED = +(rest[1] || 20), K = +(rest[2] || 3);
+  const cards = prepareCards(JSON.parse(fs.readFileSync(root + "data/cards.json", "utf8"))).filter((c) => !c.copyOf && !c.land);
+  const V = JSON.parse(fs.readFileSync(root + "data/tags-v1.json", "utf8"));
+  const r = rng(run.split("").reduce((a, ch) => a * 31 + ch.charCodeAt(0), 7) >>> 0);
+  const pick = (l) => l[Math.floor(r() * l.length)];
+  const wantsOf = (c) => c.requires.filter((t) => !GENERIC.has(t) && !t.startsWith("devotion-"));
+  const pool = cards.filter((c) => wantsOf(c).length && c.pu >= 2);
+  // Stratify by tag so rare wants are seen too: draw a tag (weight sqrt of its cards), then a card that has it.
+  const byTag = {};
+  const kind = (t) => (t.startsWith("tribe-") ? "tribe-*" : t.startsWith("card:") ? "card:*" : t.startsWith("has:") ? "has:*" : t);
+  for (const c of pool) for (const t of wantsOf(c)) (byTag[kind(t)] ||= []).push(c);
+  const tags = Object.keys(byTag), tw = tags.map((t) => Math.sqrt(byTag[t].length));
+  const total = tw.reduce((a, b) => a + b, 0);
+  const drawTag = () => { let x = r() * total; for (let i = 0; i < tags.length; i++) { x -= tw[i]; if (x <= 0) return tags[i]; } return tags[tags.length - 1]; };
+  const chosen = new Map();
+  while (chosen.size < SHARED + OWN * K) { const t = drawTag(); const c = pick(byTag[t]); if (!chosen.has(c.id)) chosen.set(c.id, { c, lead: t }); }
+  const sup = new Map();
+  const suppliers = (t) => { if (!sup.has(t)) sup.set(t, cards.filter((x) => x.pu >= 2 && contributes(x, t))); return sup.get(t); };
+  const W = { common: 1, uncommon: 0.75, rare: 0.3, mythic: 0.13 };
+  const face = (c) => `**${c.name}** ${c.cost || ""} — ${c.type}${c.pt && c.pt[0] != null ? " " + c.pt.join("/") : ""}\n> ${(c.text || "").replace(/\n/g, "\n> ")}`;
+  const key = {}, blocks = [];
+  let n = 0;
+  for (const { c, lead } of chosen.values()) {
+    n++;
+    const id = String(n).padStart(3, "0");
+    // The tag the card was drawn for, then up to two more of its wants.
+    const ws = wantsOf(c);
+    const first = ws.find((t) => kind(t) === lead);
+    const list = [first, ...ws.filter((t) => t !== first).sort(() => r() - 0.5).slice(0, 2)].filter(Boolean);
+    let out = `### C${id}\n${face(c)}\n\nThe engine says it looks for: ${ws.map((t) => "`" + t + "`").join(", ")}\n`;
+    key["C" + id] = { card: c.name, wants: ws, pairs: {} };
+    list.forEach((t, i) => {
+      // Two suppliers the way an offer would find them: the card's own colors first, commoner cards more often.
+      const all = suppliers(t).filter((x) => x.id !== c.id);
+      const near = all.filter((x) => t.startsWith("card:") || !c.colors.length || !x.colors.length || x.colors.some((y) => c.colors.includes(y)));
+      const from = near.length >= 2 ? near : all;
+      const got = [];
+      for (let tries = 0; tries < 60 && got.length < Math.min(2, from.length); tries++) { const x = pick(from); if (!got.includes(x) && r() < (W[x.rarity] ?? 1)) got.push(x); }
+      got.forEach((x, j) => {
+        const pid = "P" + id + "abcdef"[i * 2 + j];
+        key["C" + id].pairs[pid] = { tag: t, supplier: x.name };
+        out += `\n**${pid}** — for \`${t}\` the engine would bring:\n${face(x)}\n`;
+      });
+      if (!got.length) out += `\n(no card in the pool supplies \`${t}\`)\n`;
+    });
+    blocks.push(out);
+  }
+  const defs = Object.entries({ ...V.is, ...V.needs }).map(([t, d]) => `- \`${t}\`: ${d}`).join("\n");
+  const head = (a) => `# Pairing audit ${run}, auditor ${a}\n\nRead docs/audit-brief.md first. Write your answers to data/audit/${run}/${a}.txt.\n\n## What the tags mean\n${defs}\n- \`tribe-x\`: creatures of that type (changelings and makers of such tokens count). \`has:...\`: any card matching every condition. \`card:Name\`: that card.\n\n## Cards\n\n`;
+  for (let a = 1; a <= K; a++) {
+    const mine = [...blocks.slice(0, SHARED), ...blocks.slice(SHARED + (a - 1) * OWN, SHARED + a * OWN)];
+    fs.writeFileSync(dir + `sheet-A${a}.md`, head("A" + a) + mine.join("\n---\n\n"));
+  }
+  fs.writeFileSync(dir + "key.json", JSON.stringify({ shared: SHARED, own: OWN, auditors: K, cards: key }, null, 1));
+  console.log(`${chosen.size} cards, ${Object.values(key).reduce((a, k) => a + Object.keys(k.pairs).length, 0)} pairs -> ${dir}sheet-A1..A${K}.md`);
+}
+
+if (cmd === "compare") {
+  const key = JSON.parse(fs.readFileSync(dir + "key.json", "utf8"));
+  const files = fs.readdirSync(dir).filter((f) => /^A\d+\.txt$/.test(f));
+  const pairs = {}, cardNotes = {};
+  for (const f of files) for (const l of fs.readFileSync(dir + f, "utf8").split("\n")) {
+    const p = l.split(" | ").map((x) => x.trim());
+    if (/^P\d+[a-f]$/.test(p[0]) && /^[YWN]$/i.test(p[1] || "")) (pairs[p[0]] ||= []).push({ a: f.slice(0, -4), v: p[1].toUpperCase(), why: p[2] || "" });
+    else if (/^C\d+$/.test(p[0])) (cardNotes[p[0]] ||= []).push({ a: f.slice(0, -4), wrong: (p[1] || "").replace(/^wrong:\s*/i, ""), missing: (p[2] || "").replace(/^missing:\s*/i, "") });
+  }
+  const kind = (t) => (t.startsWith("tribe-") ? "tribe-*" : t.startsWith("card:") ? "card:*" : t.startsWith("has:") ? "has:*" : t);
+  const byTag = {}, tot = { Y: 0, W: 0, N: 0 };
+  let agreeN = 0, agree = 0;
+  const bad = [];
+  for (const [cid, k] of Object.entries(key.cards)) for (const [pid, pr] of Object.entries(k.pairs)) {
+    const vs = pairs[pid] || [];
+    if (!vs.length) continue;
+    const t = (byTag[kind(pr.tag)] ||= { Y: 0, W: 0, N: 0 });
+    for (const v of vs) { t[v.v]++; tot[v.v]++; }
+    if (vs.length >= 2) { agreeN++; if (vs.every((v) => v.v === vs[0].v)) agree++; }
+    if (vs.some((v) => v.v === "N")) bad.push(`- \`${pr.tag}\`: **${k.card}** with **${pr.supplier}** — ${vs.map((v) => `${v.a} ${v.v}: ${v.why}`).join(" / ")}`);
+  }
+  const n = tot.Y + tot.W + tot.N;
+  let out = `# Pairing audit ${run}\n\n${files.length} auditors, ${n} judgments: **${(100 * tot.Y / n).toFixed(1)}% yes**, ${(100 * tot.W / n).toFixed(1)}% weak, ${(100 * tot.N / n).toFixed(1)}% no.\n`;
+  out += `Pairs two or more auditors judged: ${agreeN}, same verdict on ${agree} (${(100 * agree / Math.max(1, agreeN)).toFixed(0)}%).\n\n## By tag (worst first)\n\ntag | judgments | yes | weak | no\n--- | --- | --- | --- | ---\n`;
+  for (const [t, v] of Object.entries(byTag).sort((a, b) => (a[1].Y / (a[1].Y + a[1].W + a[1].N)) - (b[1].Y / (b[1].Y + b[1].W + b[1].N)))) { const s = v.Y + v.W + v.N; out += `${t} | ${s} | ${Math.round(100 * v.Y / s)}% | ${Math.round(100 * v.W / s)}% | ${Math.round(100 * v.N / s)}%\n`; }
+  out += `\n## Pairs an auditor said no to\n\n${bad.join("\n")}\n\n## Wants an auditor called wrong\n\n`;
+  for (const [cid, ns] of Object.entries(cardNotes)) for (const x of ns) if (x.wrong && x.wrong !== "-") out += `- **${key.cards[cid]?.card}** (has ${key.cards[cid]?.wants.join(", ")}): ${x.a} says wrong: ${x.wrong}\n`;
+  out += `\n## What auditors say is missing\n\n`;
+  for (const [cid, ns] of Object.entries(cardNotes)) for (const x of ns) if (x.missing && x.missing !== "-") out += `- **${key.cards[cid]?.card}** (has ${key.cards[cid]?.wants.join(", ")}): ${x.a}: ${x.missing}\n`;
+  fs.writeFileSync(dir + "compare.md", out);
+  fs.writeFileSync(dir + "summary.json", JSON.stringify({ judgments: n, yes: tot.Y / n, weak: tot.W / n, no: tot.N / n, agreePairs: agreeN, agree: agree / Math.max(1, agreeN) }));
+  console.log(out.split("\n").slice(0, 5).join("\n"));
+}

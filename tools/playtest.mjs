@@ -19,7 +19,17 @@ const run = opt("run", "adhoc"), why = opt("why", "");
 const [cmd, a1, a2] = args;
 if (!cmd || !a1) { console.error("usage: playtest.mjs start|pick|show|reveal SEED [A|B|C] [--run NAME] [--why TEXT]  |  playtest.mjs log LOGSTRING"); process.exit(2); }
 
-const cards = prepareCards(JSON.parse(fs.readFileSync(root + "data/cards.json", "utf8")));
+// Preparing 30,000 cards takes half a minute, and a critic calls this tool some thirty times: keep the prepared list
+// beside the data, keyed by the card file and the engine, and reuse it while neither has changed.
+function loadCards() {
+  const src = root + "data/cards.json", eng = root + "engine/engine.js", cache = root + "data/.prepared.json";
+  const key = [src, eng].map((f) => { const st = fs.statSync(f); return st.mtimeMs + ":" + st.size; }).join("|");
+  try { const c = JSON.parse(fs.readFileSync(cache, "utf8")); if (c.key === key) return prepareCards(c.cards); } catch {}
+  const list = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
+  try { fs.writeFileSync(cache + "." + process.pid, JSON.stringify({ key, cards: list })); fs.renameSync(cache + "." + process.pid, cache); } catch {}
+  return list;
+}
+const cards = loadCards();
 const one = (s) => (s || "").replace(/\n/g, " / ");
 const line = (c) => `${c.name} ${c.cost || ""} — ${c.type}${c.pt && c.pt[0] != null ? ` — ${c.pt[0]}/${c.pt[1]}` : ""} [${c.rarity}]`;
 const blind = (c, k) => `  ${k}. ${line(c)}\n     ${one(c.text) || "(no rules text)"}`;
@@ -29,7 +39,7 @@ if (cmd === "log") {
   const parts = a1.replace(/`/g, "").split("~");
   const [, seed, ver] = parts[0].split(".");
   const find = (id) => cards.find((c) => c.id.startsWith(id)) || { name: "?" + id, pu: 0, ps: 0, enables: [], roles: [], requires: [], cost: "", type: "?", rarity: "?" };
-  const STYLE = { s: "spike", p: "package", t: "toolkit", f: "flex", x: "splash", o: "?" };
+  const STYLE = { s: "spike", p: "package", t: "toolkit", f: "flex", x: "splash", 3: "tri", o: "?" };
   console.log(`Draft log: seed ${seed}, site version ${ver}. Tags and scores shown are today's, not necessarily the version the player saw.`);
   const pool = [];
   parts.slice(1).forEach((p, n) => {

@@ -1,0 +1,302 @@
+P001a | Y | colorless artifact creature; casting it is a colorless spell
+P001b | Y | one-mana colorless spell triggers the pump
+P001c | Y | colorless artifact creature spell
+P001d | Y | colorless artifact creature spell
+C001 | wrong: - | missing: devoid/Eldrazi spells
+P002a | Y | repeatable edict kills opposing creatures to steal back
+P002b | W | steals but does not kill; only dies if you sacrifice or trade it
+P002c | Y | flying token, repeated by cipher; fodder for the X edict
+P002d | Y | leaves a Thopter behind; two bodies of edict fodder
+P002e | Y | repeatable sac outlet; each death triggers the 3-life return
+P002f | Y | repeatable sac outlet for the return loop
+C002 | wrong: - | missing: ramp to make X big; life gain to keep paying 3 life
+P003a | Y | changeling is a Sliver and gets the ability
+P003b | Y | changeling is a Sliver
+C003 | wrong: - | missing: -
+P004a | Y | noncreature spell grows it
+P004b | Y | noncreature spell, technically counts
+C004 | wrong: - | missing: cheap noncreature permanents (artifacts, enchantments)
+P005a | W | one card per hit for each yard; slow trickle
+P005b | Y | mills three from each graveyard
+P005c | N | opponent chooses to discard; not my discard outlet
+P005d | W | one discard via echo, once
+P005e | N | rewards discarding, puts nothing new into graveyards
+P005f | Y | repeatable discard outlet fills my graveyard
+C005 | wrong: - | missing: -
+P006a | Y | sorcery triggers the team pump
+P006b | Y | sorcery triggers the team pump
+C006 | wrong: - | missing: a wide board of creatures
+P007a | Y | mills three to find creatures
+P007b | Y | mills three
+P007c | W | optional single discard on chapter III
+P007d | Y | repeatable discard outlet for creature cards
+C007 | wrong: - | missing: creatures with strong enters effects to rebuy
+P008a | W | token only if opponent lost life; one small body
+P008b | Y | cheap 1/1 token as sacrifice fodder
+P008c | Y | repeatable sac outlet
+P008d | Y | repeatable sac outlet
+C008 | wrong: - | missing: creatures that leave value when they die
+P009a | Y | repeated discards can bin Combatant
+P009b | Y | repeatable loot to discard it
+P009c | W | one random card per turn; rarely hits it
+P009d | Y | target yourself, mill four
+C009 | wrong: - | missing: ways to sacrifice it
+P010a | N | gives the opponent the Food; they gain life
+P010b | W | lifelink only after casting an instant or sorcery
+C010 | wrong: - | missing: -
+P011a | Y | attack trigger fires again in the extra combat
+P011b | Y | attack trigger fires twice
+C011 | wrong: - | missing: creatures that pay off for hitting the player
+P012a | Y | gives flying so the loot connects
+P012b | Y | repeatable flying for a blue carrier
+P012c | Y | looted into yard, then works from graveyard
+P012d | Y | flashback card is fine to discard
+C012 | wrong: - | missing: evasive creatures to carry it
+P013a | Y | one-mana instant enables second spell
+P013b | Y | two-mana instant enables second spell
+C013 | wrong: - | missing: -
+P014a | Y | another planeswalker lends loyalty abilities
+P014b | Y | another planeswalker lends loyalty abilities
+C014 | wrong: - | missing: -
+P015a | Y | cheap artifact to spend Powerstone mana on
+P015b | Y | artifact spell castable with Powerstone mana
+C015 | wrong: - | missing: activated abilities to sink colorless Powerstone mana
+P016a | Y | toxic body plus another Mite for poison/corrupted
+P016b | Y | infect adds poison counters
+C016 | wrong: - | missing: -
+P017a | Y | artifact creature that leaves a Treasure when sacrificed
+P017b | N | not an artifact creature; cannot be sacrificed
+P017c | N | Zombie tokens are not artifact creatures
+P017d | Y | repeatable Gnome artifact creature tokens
+P017e | Y | artifact creature to sacrifice
+P017f | Y | artifact creature, unearth it then sacrifice
+C017 | wrong: - | missing: artifact creature tokens (Thopters, Servos, Gnomes)
+P018a | N | not a Kithkin; cannot be championed
+P018b | N | not a Kithkin; cannot be championed
+P018c | Y | changeling Kithkin to champion
+P018d | Y | changeling Kithkin to champion
+C018 | wrong: etb | missing: -
+P019a | N | shroud: cannot be equipped
+P019b | Y | combat damage payoff wanting the evasion it grants
+P019c | Y | Rogue grants deathtouch
+P019d | Y | Rogue grants deathtouch
+C019 | wrong: - | missing: -
+P020a | W | one 3-life gain against cumulative cost
+P020b | Y | three lifelinkers, damage to them prevented
+C020 | wrong: - | missing: -
+P071a | W | trigger doubles but extra hexproof does nothing
+P071b | Y | doubled trigger taps two creatures
+C071 | wrong: - | missing: landfall or "whenever a creature enters" payoffs
+P072a | N | supplies lands entering; Riker already does that
+P072b | N | puts a land in; Riker needs payoffs not more lands
+C072 | wrong: landfall | missing: landfall payoffs ("whenever a land enters")
+P073a | Y | encore works after discarding it
+P073b | Y | unearth works after discarding it
+P073c | N | another discard outlet; Chase already is one
+P073d | N | another discard outlet; Chase already is one
+C073 | wrong: discard | missing: madness cards or cards that want to be discarded
+P074a | Y | targeting an opponent's spell is a crime
+P074b | Y | tapping opposing creatures is a crime
+C074 | wrong: - | missing: cheap ways to target opponents (crime)
+P075a | Y | discard it, recast from graveyard
+P075b | Y | flashback card is good to discard
+P075c | Y | repeatable discard outlet, each one deals damage
+P075d | Y | repeatable discard on exert
+C075 | wrong: - | missing: -
+P076a | Y | Mouse
+P076b | Y | Bird
+C076 | wrong: - | missing: -
+P077a | Y | puts +1/+1 counters on equipped Human
+P077b | N | counters only on Bosco, a Bear
+P077c | Y | Human
+P077d | Y | Human that gives everyone outlast counters
+C077 | wrong: - | missing: bigger creatures to attack alongside (training)
+P078a | Y | flying and trample so it connects
+P078b | Y | shadow is near-unblockable
+P078c | W | mills two but takes the best creature back to hand
+P078d | Y | mill two yourself
+P078e | Y | repeatable discard outlet
+P078f | W | single optional discard
+C078 | wrong: - | missing: big creatures worth reanimating
+P079a | Y | repeatable discard outlet fills yard
+P079b | Y | repeatable self-mill
+P079c | Y | discards creature cards exactly
+P079d | Y | repeatable loot
+P079e | Y | mills three
+P079f | Y | mills three
+C079 | wrong: - | missing: -
+P080a | W | toughness 1 gives only -1/-1
+P080b | Y | toughness 4 sweeps -4/-4
+P080c | Y | dies with value
+P080d | Y | toughness 5 sweep plus its death damage
+P080e | Y | repeatable 2/2 fodder
+P080f | W | sacrificing your 6/6 Dragon is a technicality
+C080 | wrong: - | missing: -
+P081a | Y | more energy for chapter III
+P081b | Y | energy maker and spender
+C081 | wrong: - | missing: -
+P082a | Y | power 7
+P082b | Y | power 5
+C082 | wrong: - | missing: -
+P083a | Y | counter on Wretch, proliferate kills it, it returns
+P083b | Y | repeatable -1/-1 counter on Wretch
+P083c | Y | repeatable sac outlet
+P083d | Y | sac outlet, upkeep only
+C083 | wrong: - | missing: -
+P084a | Y | infect creature
+P084b | W | poisonous only on Snakes; Insects gain nothing
+C084 | wrong: - | missing: pump spells for infect attackers
+P085a | Y | Lesson to learn
+P085b | Y | Lesson to learn
+P085c | Y | discarded via learn, disturb later
+P085d | Y | discarded via learn, cast from graveyard
+C085 | wrong: - | missing: -
+P086a | Y | repeatable self-mill
+P086b | Y | mills four
+P086c | N | opponent discards; nothing into my graveyard
+P086d | Y | repeatable loot fills my graveyard
+C086 | wrong: - | missing: other noncombat damage (burn); varied card types in graveyard
+P087a | N | noncreature artifact; needs colorless creatures
+P087b | N | noncreature artifact; needs colorless creatures
+P087c | Y | face-down creature with flying, colorless attacker
+P087d | Y | morph creature face down
+C087 | wrong: - | missing: colorless creatures (artifact creatures, Eldrazi)
+P088a | W | one token enters once
+P088b | N | Incubator is not a creature token when it enters
+C088 | wrong: - | missing: -
+P089a | Y | dies into a manifest
+P089b | Y | token plus Equipment artifact: two fodder
+C089 | wrong: - | missing: -
+P090a | W | scry only with eight in opponent's yard
+P090b | W | scry only when you target it
+C090 | wrong: - | missing: surveil cards
+P091a | W | one-shot untap
+P091b | Y | untaps on every land drop
+C091 | wrong: - | missing: -
+P092a | Y | enters draw
+P092b | Y | enters tutor
+C092 | wrong: - | missing: -
+P093a | W | token only if the damage kills
+P093b | W | one token after sacrificing the target
+P093c | Y | dies into Treasure
+P093d | W | trigger only if it dies during combat
+P093e | Y | Angel, toughness 7 makes seven Blood
+P093f | Y | Angel to sacrifice
+C093 | wrong: - | missing: big creature cards to mass reanimate
+P094a | Y | repeatable opponent discard
+P094b | W | discards only a named card
+P094c | W | one-shot sacrifice
+P094d | Y | repeatable sac outlet; Aclazotz returns as land
+C094 | wrong: - | missing: -
+P095a | Y | mills two from each graveyard
+P095b | Y | mills four
+P095c | W | surveil 1, once
+P095d | Y | loots twice
+P095e | Y | loot
+P095f | Y | discard after draw three
+C095 | wrong: - | missing: -
+P096a | Y | dies into opponent discard
+P096b | Y | dies into land creature
+P096c | Y | repeatable Vibranium artifact tokens
+P096d | Y | Treasure fodder
+C096 | wrong: - | missing: -
+P097a | W | one card per hit
+P097b | N | pulls creatures out of graveyard
+P097c | Y | discards whole hand
+P097d | Y | repeatable discard
+P097e | Y | repeated mill three
+P097f | Y | repeatable mill four on yourself
+C097 | wrong: - | missing: creatures with strong enters effects worth returning
+P098a | Y | instant triggers prowess
+P098b | Y | sorcery triggers prowess
+C098 | wrong: - | missing: -
+P099a | Y | artifact to tap for improvise
+P099b | Y | cheap artifact to tap
+C099 | wrong: - | missing: -
+P100a | Y | trample for a growing deathtoucher
+P100b | Y | repeatable flying
+P100c | N | modular moves counters to artifact creatures only
+P100d | N | counters only on its own tokens
+C100 | wrong: - | missing: ways to put +1/+1 counters on it; proliferate
+P101a | Y | infect adds poison
+P101b | Y | poison on unblocked attack
+P101c | Y | unblockable
+P101d | W | one-turn menace
+C101 | wrong: - | missing: -
+P102a | N | Yedora triggers on nontoken deaths only
+P102b | N | token copy does not trigger Yedora
+P102c | Y | repeatable sac outlet
+P102d | Y | repeatable sac outlet
+C102 | wrong: tokens | missing: nontoken creatures that die well; landfall payoffs
+P103a | Y | instant for graveyard
+P103b | N | adventure goes to exile; never instant/sorcery in yard
+C103 | wrong: - | missing: -
+P104a | Y | Ring tempts
+P104b | Y | Ring tempts
+P104c | Y | repeatable sac outlet
+P104d | W | one-shot sacrifice
+C104 | wrong: - | missing: -
+P105a | Y | flier castable from the top
+P105b | Y | flash flier castable from the top
+P105c | N | instant without flash keyword can't be cast from top
+P105d | N | instant without flash keyword can't be cast from top
+C105 | wrong: - | missing: creatures with flash
+P106a | Y | power 1
+P106b | Y | power 2
+C106 | wrong: - | missing: small creature tokens
+P107a | Y | discard it, disturb later
+P107b | Y | mayhem rewards discarding it
+C107 | wrong: - | missing: madness cards
+P108a | Y | token plus Equipment fodder
+P108b | Y | repeated Zombie tokens
+P108c | Y | dies into three tokens
+P108d | Y | dies with value
+C108 | wrong: - | missing: -
+P109a | Y | opponent discards two
+P109b | Y | opponent discards
+P109c | Y | edict kills creature
+P109d | N | no removal; pings players only
+C109 | wrong: - | missing: payoffs for gaining life
+P110a | W | land return keeps land drops late; once
+P110b | W | extra land drop once; one land already enough
+C110 | wrong: landfall | missing: venture / dungeon payoffs
+P111a | Y | adventure plus later 5-drop cast
+P111b | Y | instant cast pumps it
+C111 | wrong: - | missing: expensive instant-speed spells
+P112a | N | Force wants blue cards to pitch, not instants
+P112b | N | Force wants blue cards to pitch, not instants
+C112 | wrong: flash | missing: lots of blue cards
+P113a | Y | artifact to sacrifice, makes Food too
+P113b | Y | artifact to sacrifice
+P113c | Y | nontoken Vampire
+P113d | Y | changeling Vampire
+C113 | wrong: - | missing: artifact tokens (Treasure, Food, Clues); sac outlets
+P114a | Y | Turtle
+P114b | Y | Mutant
+C114 | wrong: - | missing: -
+P115a | Y | repeatable sac outlet
+P115b | Y | repeatable sac outlet
+C115 | wrong: - | missing: -
+P116a | Y | enchantment
+P116b | Y | enchantment
+C116 | wrong: - | missing: -
+P117a | Y | 2/1 token to sacrifice
+P117b | Y | two Spawn fodder
+P117c | Y | dies into manifest
+P117d | Y | dies into curse
+C117 | wrong: - | missing: -
+P118a | Y | two tokens to sacrifice
+P118b | W | temporary token sacrificable only post-combat
+P118c | Y | dies exiling two creatures
+P118d | Y | dies into two tokens
+C118 | wrong: - | missing: -
+P119a | Y | historic artifact copied
+P119b | Y | artifact; copy makes another germ
+C119 | wrong: - | missing: legendary cards and Sagas
+P120a | W | one token mode
+P120b | Y | two tokens
+P120c | Y | stolen creature to sacrifice
+P120d | Y | threaten then sacrifice
+P120e | Y | dies into manifest
+P120f | Y | undying returns
+C120 | wrong: - | missing: -

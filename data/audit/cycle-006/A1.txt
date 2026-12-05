@@ -1,0 +1,328 @@
+P001a | Y | tempts the Ring again from the graveyard; Ring cards want each other
+P001b | Y | tempts the Ring and pays off for tempting
+P001c | Y | mills three of my cards, likely a creature to return
+P001d | Y | mills me three on death, fills my graveyard with targets
+P001e | W | surveil 2 can bin a creature, but only slightly
+P001f | N | opponent discards; my own card is exiled, not put in graveyard
+C001 | wrong: - | missing: creatures with strong enter effects worth returning
+P002a | Y | cheap fodder that leaves a flier behind
+P002b | Y | cheap fodder that leaves a Treasure
+P002c | W | six-mana 5/5 is poor fodder for a three-drop's enter trigger
+P002d | W | death trigger only on the transformed side; front is just a cheap body
+C002 | wrong: - | missing: cheap token makers to sacrifice; other plot cards
+P003a | W | one-shot scry, and Legolas must already be tapped
+P003b | N | surveil is not scry; Legolas does not trigger
+P003c | N | kills artifacts/enchantments and gives bears; no opposing creature dies
+P003d | N | bounce does not make a creature die
+C003 | wrong: - | missing: repeatable scry sources; removal that kills rather than bounces or exiles
+P004a | Y | enchantment card to discard instead of two cards
+P004b | Y | enchantment card to discard instead of two cards
+P004c | Y | discarding it is fine; it returns from the graveyard
+P004d | Y | discard it, then cast it cheaper with mayhem
+C004 | wrong: - | missing: -
+P005a | Y | discard it to Rats, then dredge it back
+P005b | W | returns only after gaining 3 life in a turn
+C005 | wrong: - | missing: madness cards or payoffs for discarding
+P006a | Y | copy makes two more Goblins
+P006b | Y | copy repeats the enter trigger
+P006c | Y | sacrificed copy triggers its death ability
+P006d | W | death trigger only hits Walls
+C006 | wrong: - | missing: creatures with attack triggers (copy has haste)
+P007a | Y | crewing taps the Racer to loot
+P007b | Y | crewing taps the Racer; jump-start likes discarded spells
+P007c | Y | flashback card is free value to loot away
+P007d | Y | vehicle to crew and a card that wants discards
+C007 | wrong: - | missing: -
+P008a | W | bouncing Rangers ends the steal; bouncing the stolen creature is the real play
+P008b | Y | re-casting replays its card-selection enter trigger
+C008 | wrong: - | missing: -
+P009a | Y | cheap spell to raise storm count
+P009b | Y | one-mana cantrip raises storm count
+P009c | Y | a Dragon that gets +1/+1
+P009d | Y | a Dragon that gets +1/+1
+C009 | wrong: - | missing: cheap spells of any type to build storm count
+P010a | Y | +1/+1 counter on a creature gives it trample
+P010b | Y | every creature enters with a counter, gets trample
+C010 | wrong: - | missing: nonbasic lands with different names
+P011a | Y | disguise puts a face-down creature in
+P011b | Y | morph puts a face-down creature in
+C011 | wrong: - | missing: -
+P012a | Y | cycling triggers the flicker
+P012b | Y | plainscycling is cycling; triggers the flicker
+P012c | W | flickered Hussar is sacrificed since no W was spent
+P012d | Y | flicker repeats counters on the team
+P012e | Y | plainscycling triggers flicker; enter trigger also gains life
+P012f | Y | cycling triggers the flicker
+C012 | wrong: discard | missing: -
+P013a | Y | a Wolf: cost reduction and draws on death
+P013b | Y | a Wolf: cost reduction and draws on death
+P013c | Y | changeling counts as Wolf and Werewolf
+P013d | Y | makes a creature every type, so a Wolf
+C013 | wrong: - | missing: -
+P014a | N | Food is not a creature token of a chosen type
+P014b | W | one small Citizen token copied once
+P014c | W | a lone nontoken Human gets +1/+0; no tokens
+P014d | W | a lone nontoken Construct gets +1/+0; no tokens
+C014 | wrong: - | missing: repeatable makers of creature tokens that share one type
+P015a | Y | self-mill fills graveyard with noncreature cards or Dragon Man
+P015b | W | mills one card per death
+P015c | Y | Dragon Man's discard cost draws a card off Rielle
+P015d | W | cycler only discards itself; a creature adds no power
+P015e | Y | three-mana noncreature permanent sets power 3
+P015f | Y | four-mana noncreature permanent sets power 4
+C015 | wrong: - | missing: expensive noncreature cards, including instants and sorceries
+P016a | N | cycling discards only itself, not Embolden
+P016b | N | landcycling discards only itself, not Embolden
+P016c | W | mills one at a time, might hit Embolden
+P016d | W | random mill on combat damage
+C016 | wrong: - | missing: -
+P017a | W | big body helps the draw mode, not because of counters
+P017b | W | uses counters, but Season supplies them rather than wants them
+C017 | wrong: counters | missing: creatures with power 4 or more
+P018a | Y | targeting an opponent's attacker is a crime
+P018b | Y | pinging opponent or their creature is a crime
+P018c | N | crime payoff, not a way to commit crimes
+P018d | N | crime payoff, not a way to commit crimes
+C018 | wrong: - | missing: -
+P019a | N | makes the opponent discard; I need my own creatures in graveyard
+P019b | N | only triggers when opponent forces discard; goes to battlefield, not graveyard
+P019c | Y | mills me two and is itself a two-drop to return
+P019d | W | mills one per activation, slowly
+P019e | Y | two-mana creature to return
+P019f | Y | one-mana creature to return
+C019 | wrong: - | missing: -
+P020a | Y | taps an opposing creature every attack
+P020b | Y | taps a creature, then Excoriate it
+C020 | wrong: - | missing: -
+P021a | Y | multicolored creature gains flying
+P021b | N | gold instant; Glider only helps multicolored creatures
+P021c | N | mono-blue; Glider does not give it flying
+P021d | N | mono-blue and already flies
+C021 | wrong: saboteur | missing: multicolored creatures specifically, not gold spells
+P022a | Y | proliferate restores indestructible and lifelink counters
+P022b | Y | proliferates twice
+C022 | wrong: - | missing: -
+P023a | Y | mana value 1 in library; fetch and cast big
+P023b | Y | one-mana creature to fetch
+P023c | Y | one-mana artifact to fetch
+P023d | Y | one-mana artifact to fetch
+P023e | Y | one-mana enchantment to fetch
+P023f | Y | one-mana enchantment to fetch
+C023 | wrong: - | missing: -
+P024a | Y | Adventure spell draws a card
+P024b | Y | Adventure spell draws a card
+C024 | wrong: - | missing: -
+P025a | W | one conditional 1/1 token
+P025b | Y | makes token copies repeatedly to sacrifice
+P025c | Y | sacrifice it, tempt, buy it back
+P025d | Y | dies for value when sacrificed
+C025 | wrong: - | missing: Treasure makers
+P026a | Y | makes a creature a Sliver
+P026b | Y | changeling is a Sliver
+C026 | wrong: - | missing: -
+P027a | Y | repeatable token fodder
+P027b | W | one 1/1 token
+P027c | Y | dies with a trigger
+P027d | Y | leaves a Treasure when sacrificed
+C027 | wrong: - | missing: -
+P028a | N | sacrifices an Aura, not the enchanted creature
+P028b | Y | sacrifices creatures on demand
+C028 | wrong: - | missing: -
+P029a | Y | repeatable life gain to stay ahead
+P029b | Y | can gain lifelink repeatedly
+C029 | wrong: - | missing: -
+P030a | Y | artifact plus creature token to tap
+P030b | Y | creature tokens to tap
+P030c | Y | artifact to tap for mana
+P030d | Y | artifact to tap for mana
+C030 | wrong: - | missing: -
+P031a | Y | planeswalker gains the sacrifice ability
+P031b | Y | planeswalker gains the sacrifice ability
+P031c | Y | two tokens to sacrifice into 4/4s
+P031d | W | six-mana fodder; trading a 5/3 for a 4/4
+C031 | wrong: - | missing: -
+P032a | Y | attack trigger that doubles
+P032b | Y | attack trigger that doubles
+C032 | wrong: - | missing: -
+P033a | Y | artifact spell makes a Thopter
+P033b | Y | artifact spell makes a Thopter
+C033 | wrong: - | missing: -
+P034a | Y | flying lets it connect and draw
+P034b | W | already unblockable; needs no flying
+C034 | wrong: - | missing: -
+P035a | Y | three-mana sorcery triggers the roll
+P035b | Y | Believe from graveyard is a five-mana sorcery
+C035 | wrong: - | missing: instants and sorceries with mana value 3 or more
+P036a | Y | empties opponent's hand so attacks draw
+P036b | Y | repeatable opponent discard empties hand
+P036c | W | sacrificing Aclazotz just flips it to a land
+P036d | W | sacrificing Aclazotz just flips it to a land
+C036 | wrong: sac-outlet | missing: -
+P037a | Y | can target myself to mill four
+P037b | Y | mills me three
+P037c | N | opponent discards; nothing goes to my graveyard
+P037d | Y | mills me every upkeep
+P037e | Y | landcycles a big creature into my graveyard
+P037f | N | ward discard is paid by the opponent
+C037 | wrong: - | missing: big creatures worth reanimating
+P038a | Y | repeatable surveil fills graveyard
+P038b | Y | mills two each attack
+P038c | Y | discards creature cards
+P038d | Y | draws then discards two
+P038e | Y | mills X and makes Zombies
+P038f | Y | everyone mills three
+C038 | wrong: - | missing: big creature cards worth exiling for counters
+P039a | Y | Spirit with disturb
+P039b | Y | Spirit card to discard
+P039c | W | flashback card is fine to discard but no counter
+P039d | W | discard outlet, but not a Spirit or disturb card
+C039 | wrong: - | missing: cards with disturb
+P040a | Y | surveil returns Operative
+P040b | Y | surveil returns Operative
+P040c | N | cycling discards only itself
+P040d | Y | discard outlet can pitch Operative
+P040e | Y | mills me four, can bin Operative
+P040f | Y | mills me two each attack
+C040 | wrong: - | missing: -
+P041a | N | mana value 3, below Bello's 4
+P041b | N | Auras are excluded
+P041c | N | Equipment excluded and mana value 1
+P041d | Y | four-mana non-Equipment artifact becomes a 4/4
+C041 | wrong: - | missing: non-Equipment artifacts and non-Aura enchantments with mana value 4+
+P042a | Y | creature cast from exile gets +2/+0 and haste
+P042b | Y | creature cast from exile gets +2/+0 and haste
+P042c | W | noncreature, no trigger; only escape fuel
+P042d | N | unearth is not casting; no trigger
+P042e | W | mill only if opponent allows
+P042f | Y | mills me every turn for escape fuel
+C042 | wrong: - | missing: plot creatures; creatures cast from the graveyard
+P043a | W | five-mana fodder
+P043b | N | no death value; damage tokens are unrelated
+P043c | W | four-mana fodder, minor death trigger
+P043d | W | seven-mana creature as fodder
+P043e | W | second outlet; Carver is its own outlet
+P043f | W | second outlet; Carver is its own outlet
+C043 | wrong: sac-outlet | missing: -
+P044a | Y | three-power fodder with death value
+P044b | W | token arrives slowly via Room
+C044 | wrong: - | missing: Demons or Devils
+P045a | Y | another speed card
+P045b | Y | another speed card
+C045 | wrong: - | missing: -
+P046a | Y | a Doctor
+P046b | Y | a Doctor
+C046 | wrong: - | missing: -
+P047a | Y | counters to proliferate
+P047b | Y | counters to proliferate
+P047c | Y | cheap instant to trigger proliferate
+P047d | Y | cheap sorcery, can be cast twice
+C047 | wrong: - | missing: -
+P048a | Y | free sac outlet
+P048b | Y | sac outlet that draws
+P048c | N | token; fungus counters go only on nontoken creatures
+P048d | N | tokens; fungus counters go only on nontoken creatures
+C048 | wrong: - | missing: -
+P049a | Y | Powerstones pay {C} for abilities
+P049b | Y | produces {C}
+P049c | Y | backup enter trigger to flicker
+P049d | N | enchantment; Displacer flickers only creatures
+C049 | wrong: - | missing: -
+P050a | Y | repeatable sac of Human tokens
+P050b | W | one-shot sacrifice
+P050c | Y | a Human
+P050d | Y | a Human
+C050 | wrong: - | missing: -
+P051a | Y | Aura targets it and is an enchantment to find
+P051b | Y | an enchantment to find
+P051c | Y | targets my creature
+P051d | Y | Aura targets my creature
+C051 | wrong: - | missing: -
+P052a | Y | dies with a token left
+P052b | Y | dies and fills my graveyard
+P052c | W | one token, slow
+P052d | Y | persist returns after sacrifice
+P052e | N | opponent discards; nothing in my graveyard
+P052f | W | Blood token discard fills graveyard slightly
+C052 | wrong: - | missing: -
+P053a | Y | Equipment to attach
+P053b | Y | Equipment to attach
+P053c | Y | a Dwarf
+P053d | Y | a Dwarf
+C053 | wrong: - | missing: -
+P054a | Y | sacrifices a Devil for value
+P054b | Y | repeatable creature sacrifice
+C054 | wrong: - | missing: -
+P055a | Y | attack trigger fires twice
+P055b | Y | attack trigger fires twice
+C055 | wrong: - | missing: -
+P056a | Y | can target myself to discard creatures
+P056b | N | cycling bins a land destruction spell, not a creature
+P056c | Y | can mill myself five
+P056d | W | needs defenders to mill much
+P056e | Y | repeatable discard outlet
+P056f | Y | repeatable discard outlet
+C056 | wrong: - | missing: -
+P057a | Y | mills me four
+P057b | Y | can mill myself four
+P057c | N | cycling discards only itself
+P057d | Y | discard outlet for nonland cards
+C057 | wrong: - | missing: -
+P058a | Y | flier to encode on
+P058b | Y | flier to encode on
+P058c | Y | gives flying to carry cipher
+P058d | Y | gives flying to carry cipher
+C058 | wrong: - | missing: -
+P059a | Y | enter trigger to copy
+P059b | Y | enter trigger to copy
+P059c | Y | instant to copy
+P059d | Y | instant to copy
+C059 | wrong: - | missing: -
+P060a | N | sacrifices an artifact, not a creature
+P060b | Y | sacrifices the stolen creature
+C060 | wrong: - | missing: -
+P061a | Y | Aura targets it
+P061b | Y | targets it cheaply
+C061 | wrong: - | missing: -
+P062a | W | already flies
+P062b | Y | ground creature with combat damage payoff
+C062 | wrong: - | missing: -
+P063a | Y | Saga goes to the graveyard; recast it
+P063b | Y | enchantment to recast
+P063c | Y | a Warrior
+P063d | Y | a Warrior
+P063e | Y | a Warrior
+P063f | Y | a Warrior
+C063 | wrong: - | missing: -
+P064a | Y | repeatable discard outlet
+P064b | Y | discard puts a creature in my graveyard
+P064c | Y | creature mana value 2 to return
+P064d | Y | creature mana value 1 to return
+P064e | W | mills one card
+P064f | Y | mills me repeatedly
+C064 | wrong: - | missing: -
+P065a | Y | enter trigger to copy
+P065b | Y | enter trigger to copy
+C065 | wrong: - | missing: -
+P066a | W | aggressive, but does not lower opponent's life itself
+P066b | W | aggressive, but indirect
+C066 | wrong: - | missing: direct damage to the opponent
+P067a | W | one-shot discard of any card
+P067b | Y | repeatable discard
+C067 | wrong: - | missing: big creature cards to discard
+P068a | Y | ping opponent: a repeatable crime
+P068b | N | no targeting; not a crime
+P068c | W | payoff, though menace helps Servant connect
+P068d | N | crime payoff, not a way to commit crimes
+P068e | Y | gives flying
+P068f | N | gives flying only to Chimeras
+C068 | wrong: - | missing: -
+P069a | W | landcycling puts one permanent card in graveyard
+P069b | W | cycles itself, but exiles graveyard cards
+P069c | Y | mills me every upkeep
+P069d | Y | mills me four
+P069e | Y | repeatable creature discard
+P069f | Y | mills me every upkeep
+C069 | wrong: - | missing: -
+P070a | Y | a Warrior for party
+P070b | Y | changeling fills a party slot
+C070 | wrong: - | missing: -

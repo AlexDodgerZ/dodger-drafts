@@ -1,0 +1,328 @@
+P001a | Y | colorless artifact creature is a colorless spell
+P001b | Y | one-mana colorless artifact, cheap colorless spell trigger
+P001c | Y | colorless artifact spell triggers the pump
+P001d | Y | cheap colorless spell
+C001 | wrong: - | missing: -
+P002a | Y | repeatable edict makes opposing creatures die
+P002b | W | steals rather than kills; nothing dies by itself
+P002c | Y | cipher makes a flier token every hit, fodder for X
+P002d | Y | dies into a token, double fodder for the sacrifice
+P002e | Y | repeatable sacrifice outlet
+P002f | Y | repeatable sacrifice outlet
+C002 | wrong: - | missing: creatures that leave value when they die; extra mana for the X cost
+P003a | Y | changeling is a Sliver and gets the ability
+P003b | Y | changeling is a Sliver and gets the ability
+C003 | wrong: - | missing: ways to give it first strike or deathtouch
+P004a | Y | instant is a noncreature spell
+P004b | Y | sorcery is a noncreature spell
+C004 | wrong: - | missing: cheap noncreature permanents (Auras, Equipment) also trigger it
+P005a | W | one card per hit into each graveyard
+P005b | Y | each player mills three on death
+P005c | N | opponent chooses discard; feeds their graveyard at best, not reliably
+P005d | W | echo discard is a one-time discard
+P005e | N | discard payoff, does not put cards in a graveyard
+P005f | Y | repeatable discard outlet fills your graveyard
+C005 | wrong: - | missing: -
+P006a | Y | sorcery triggers the team pump
+P006b | Y | sorcery triggers the team pump
+C006 | wrong: - | missing: a wide board of creatures to pump
+P007a | Y | mills three, more creature cards to return
+P007b | Y | mills three for creature cards to return
+P007c | W | discard is optional and late; mill chapter helps a little
+P007d | Y | repeatable discard outlet puts creature cards in graveyard
+C007 | wrong: - | missing: creatures with strong enters abilities worth returning
+P008a | W | conditional single token
+P008b | Y | guaranteed token; one death is one full edict
+P008c | Y | repeatable sacrifice outlet
+P008d | Y | repeatable sacrifice outlet
+C008 | wrong: - | missing: creatures that leave value when they die
+P009a | W | discard only on combat damage, not controllable
+P009b | Y | repeatable loot discards it on demand
+P009c | W | mills one random card per turn
+P009d | W | random mill four, may miss it
+C009 | wrong: - | missing: ways to sacrifice it (a 1/1 meant to die)
+P010a | N | gift Food goes to the opponent; no life for you
+P010b | W | lifelink only after an instant or sorcery
+C010 | wrong: - | missing: -
+P011a | Y | attack trigger fires twice with the extra combat
+P011b | Y | attack trigger fires twice with the extra combat
+C011 | wrong: - | missing: -
+P012a | Y | gives the equipped creature flying to connect
+P012b | Y | repeatable flying grant to connect
+P012c | Y | loot discards it, then use its graveyard ability
+P012d | Y | loot discards it into flashback
+C012 | wrong: - | missing: creatures that already have flying or evasion to equip
+P013a | Y | one-mana instant, easy second spell
+P013b | Y | two-mana instant, easy second spell
+C013 | wrong: - | missing: cheap creatures (any second spell counts)
+P014a | Y | another planeswalker lends its loyalty abilities
+P014b | Y | another planeswalker lends its loyalty abilities
+C014 | wrong: - | missing: -
+P015a | Y | artifact to spend Powerstone mana on, with activations
+P015b | Y | artifact castable with Powerstone mana
+C015 | wrong: - | missing: mana sinks and activated abilities for Powerstone mana
+P016a | Y | toxic creature and Mite add poison
+P016b | Y | infect adds poison
+C016 | wrong: - | missing: evasive attackers to carry it
+P017a | Y | artifact creature that dies into a Treasure
+P017b | N | not an artifact creature; can't be sacrificed to it
+P017c | N | Zombie tokens are not artifacts
+P017d | Y | repeatable artifact creature tokens to sacrifice
+P017e | Y | artifact creature to sacrifice
+P017f | Y | artifact creature; unearth then sacrifice for value
+C017 | wrong: - | missing: -
+P018a | N | not a Kithkin; Champion only re-triggers a championed Kithkin
+P018b | N | not a Kithkin; Champion can't use it
+P018c | Y | changeling counts as a Kithkin to champion
+P018d | Y | changeling counts as a Kithkin to champion
+C018 | wrong: etb | missing: -
+P019a | Y | Rogue with combat-damage payoff, gets deathtouch
+P019b | Y | combat-damage payoff wants the granted evasion
+P019c | Y | Rogue turns on deathtouch
+P019d | Y | Rogue turns on deathtouch
+C019 | wrong: - | missing: -
+P020a | W | one-shot 3 life for a recurring life cost
+P020b | Y | three lifelinkers keep paying the upkeep
+C020 | wrong: - | missing: a board of attackers that swing freely while it lasts
+P021a | W | just a historic artifact; no Food or creature synergy
+P021b | W | just a historic artifact; no Food or creature synergy
+C021 | wrong: - | missing: cheap nontoken creatures; Food payoffs
+P022a | Y | Bard turns on the attack trigger
+P022b | Y | Bard turns on the attack trigger
+P022c | Y | Saga to add lore counters to
+P022d | Y | Saga to add lore counters to
+P022e | Y | Saga to add lore counters to
+P022f | Y | Saga to add lore counters to
+C022 | wrong: tribe-saga | missing: -
+P023a | Y | another speed card raises speed together
+P023b | Y | another speed card raises speed together
+P023c | Y | discard outlet puts it in the graveyard to recast
+P023d | Y | upkeep discard puts it in the graveyard to recast
+P023e | W | random mill three, rarely hits the Aura
+P023f | W | mills one random card per turn
+C023 | wrong: - | missing: -
+P024a | Y | surveil 2 fills the graveyard
+P024b | Y | connives every attack, fills the graveyard
+P024c | W | mills only when targeted
+P024d | Y | repeatable self-mill two
+C024 | wrong: - | missing: -
+P025a | Y | Aura to stack on it, draws a card
+P025b | N | not an Aura; no draw, no +2/+2
+P025c | Y | Aura spell draws; can enchant an opponent as removal
+P025d | Y | Aura that also returns Auras
+C025 | wrong: - | missing: -
+P026a | Y | 2 life plus its own enter trigger reaches 3
+P026b | Y | 3 life each upkeep turns on the draw
+P026c | W | tokens usually go to the opponent
+P026d | W | one token, needs a sacrifice
+P026e | W | single cheap artifact entering, one life
+P026f | W | single artifact entering, one life
+C026 | wrong: - | missing: cards that make several tokens at once (Treasure, Food, creatures)
+P027a | N | Food can't be exploited; Exploit needs a creature
+P027b | W | token only on combat damage
+P027c | Y | leaves a Zombie behind; unearth then exploit
+P027d | Y | dies into an Incubator
+C027 | wrong: sacrifice | missing: cheap creature tokens to exploit
+P028a | Y | nontoken creature that draws when sacrificed
+P028b | Y | nontoken creature with a death trigger
+P028c | W | mills one card per sorcery activation
+P028d | Y | repeatable mill fills graveyard with creature cards
+P028e | W | optional single discard per turn
+P028f | Y | mills two
+C028 | wrong: tokens, graveyard-ability | missing: high-power nontoken creatures to sacrifice
+P029a | Y | menace helps it connect
+P029b | Y | team menace helps it connect
+C029 | wrong: - | missing: -
+P030a | Y | connives, Leader adds a draw
+P030b | Y | repeatable connive
+P030c | Y | disturb card wants to be discarded
+P030d | Y | flashback card wants to be discarded
+C030 | wrong: - | missing: -
+P031a | Y | attack trigger fires twice
+P031b | Y | attack trigger fires twice
+C031 | wrong: - | missing: -
+P032a | Y | changeling is a Hero
+P032b | Y | changeling is a Hero
+C032 | wrong: - | missing: -
+P033a | Y | reanimates the discarded creature
+P033b | W | only artifact creatures MV 3 or less
+P033c | Y | Zombie card makes a token when discarded
+P033d | Y | Zombie card makes a token when discarded
+P033e | Y | creature card with renew worth discarding
+P033f | N | sorcery; only creature cards can be discarded
+C033 | wrong: - | missing: -
+P034a | Y | artifact MV 4 triggers counters, Vibranium pays
+P034b | Y | artifact MV 5 triggers counters
+P034c | Y | artifact castable with Vibranium mana
+P034d | Y | artifact castable with Vibranium mana
+C034 | wrong: - | missing: -
+P035a | W | one lone creature; needs many of one type
+P035b | W | one lone creature; needs many of one type
+C035 | wrong: - | missing: many creatures sharing one type, or changelings
+P036a | Y | Mercenary MV 2 to fetch
+P036b | Y | Mercenary MV 2 to fetch
+P036c | Y | Mercenary MV 2 to fetch
+P036d | Y | Mercenary MV 3 to fetch
+C036 | wrong: - | missing: -
+P037a | Y | repeatable discard turns on mayhem
+P037b | W | one-shot connive
+P037c | Y | flashback, cheaper from graveyard
+P037d | W | graveyard ability isn't a cast; no discount
+C037 | wrong: - | missing: -
+P038a | Y | exiles from the battlefield on your turn
+P038b | W | one exile, conditional on an artifact target
+P038c | N | puts cards on the library bottom, not exile
+P038d | W | single slow exile
+C038 | wrong: - | missing: ways to exile cards from graveyards (escape, graveyard hate)
+P039a | N | its own transform needs no other transform cards
+P039b | N | its own transform needs no other transform cards
+C039 | wrong: transform | missing: -
+P040a | Y | cheap artifact to bargain
+P040b | W | bargaining a 3-mana vehicle is a stretch
+P040c | W | tokens only from modal spells
+P040d | Y | token to bargain
+P040e | Y | three tokens to bargain
+P040f | Y | token to bargain
+C040 | wrong: - | missing: -
+P041a | Y | instant adds a page counter
+P041b | Y | instant adds a page counter
+C041 | wrong: - | missing: -
+P042a | Y | lifelink plus drain toward 30
+P042b | W | needs another Ally to gain life
+C042 | wrong: - | missing: -
+P043a | W | single forced discard
+P043b | Y | repeatable loot bins Lessons
+P043c | Y | Lesson card
+P043d | Y | Lesson card
+P043e | W | random mill three
+P043f | W | random mill four, one-shot
+C043 | wrong: - | missing: -
+P044a | N | Rat tokens taken don't enter under your control
+P044b | N | needs two other named artifacts to steal
+C044 | wrong: - | missing: reanimating creatures from the opponent's graveyard
+P045a | Y | self-mill three on demand
+P045b | Y | mills three and returns creatures
+P045c | Y | repeatable discard outlet
+P045d | Y | repeatable discard outlet
+P045e | N | doesn't put cards in your graveyard
+P045f | W | one Blood token, one discard
+C045 | wrong: - | missing: big creatures to reanimate
+P046a | Y | Lesson to learn
+P046b | Y | Lesson to learn
+C046 | wrong: - | missing: -
+P047a | N | discards lands only, not Elf cards
+P047b | W | could discard an Elf card
+P047c | W | Elf tokens only after it dies
+P047d | Y | Elf to behold
+P047e | W | random mill three may hit an Elf
+P047f | W | random mill one per turn
+C047 | wrong: - | missing: -
+P048a | N | sorcery can't be cast on the opponent's turn
+P048b | Y | instant cast on their turn
+P048c | Y | flash creature, gives more flash
+P048d | Y | flash artifact cast on their turn
+P048e | Y | enters trigger to rebuy
+P048f | Y | flash with enters trigger to rebuy
+C048 | wrong: - | missing: -
+P049a | W | legendary creatures only
+P049b | Y | repeatable return from graveyard
+P049c | Y | mills creature cards to be removed later
+P049d | Y | mills and returns a creature card
+P049e | Y | exiles a creature card from your graveyard
+P049f | W | conditional loot
+C049 | wrong: - | missing: ways to exile creature cards from your graveyard
+P050a | N | not an Aura or Equipment
+P050b | N | not an Aura or Equipment
+P050c | Y | Equipment to attach
+P050d | Y | Equipment to attach
+P050e | Y | Aura to attach
+P050f | Y | Aura to attach
+C050 | wrong: activated-ability | missing: -
+P051a | Y | sorcery to mill into
+P051b | Y | instant to mill into
+C051 | wrong: - | missing: legendary creatures to untap it
+P052a | Y | kicker card
+P052b | Y | kicker card
+C052 | wrong: - | missing: -
+P053a | Y | Adventure card reduces cost
+P053b | Y | Adventure card reduces cost
+P053c | Y | instant reduces cost
+P053d | Y | instant reduces cost
+C053 | wrong: - | missing: -
+P054a | Y | big death trigger worth sacrificing
+P054b | Y | death trigger worth sacrificing
+P054c | N | instant; can't be discarded as a creature card
+P054d | Y | creature card with encore worth discarding
+P054e | Y | two tokens to sacrifice
+P054f | W | conditional tokens
+C054 | wrong: - | missing: -
+P055a | W | only pumps Wolves and Werewolves
+P055b | W | sorcery-speed sink, odd fit after attacks
+C055 | wrong: - | missing: instants and flash creatures to cast after attacking
+P056a | Y | cheap instant as second spell
+P056b | Y | one-mana instant as second spell
+P056c | Y | cheap X sorcery as second spell
+P056d | Y | cheap sorcery as second spell
+P056e | Y | artifact creature to move modular counters onto
+P056f | Y | artifact creature to move modular counters onto
+C056 | wrong: - | missing: -
+P057a | Y | sorcery in graveyard grows the Fractal
+P057b | Y | instant in graveyard grows the Fractal
+C057 | wrong: - | missing: -
+P058a | Y | noncreature spell enables draw
+P058b | Y | noncreature spell enables draw
+C058 | wrong: - | missing: -
+P059a | Y | sacrifice outlet kills the enchanted creature
+P059b | W | only sacrifices defenders
+P059c | N | Food fodder; the Aura needs the enchanted creature to die
+P059d | W | Saproling could carry it, but slow and conditional
+C059 | wrong: sacrifice | missing: big creatures to fetch; cheap creatures to enchant
+P060a | Y | persist creature to destroy for value
+P060b | Y | death trigger to destroy for value
+P060c | W | death value Aura; not a buff reason
+P060d | N | nothing for the Staff to use
+C060 | wrong: buff | missing: permanents with counters to proliferate
+P061a | W | single counter on a stolen creature
+P061b | W | counters only with Adventure creatures
+C061 | wrong: - | missing: -
+P062a | Y | Equipment to tutor
+P062b | Y | Equipment to tutor; Sun-Spider is legendary
+P062c | Y | Aura to tutor
+P062d | Y | Aura to tutor
+C062 | wrong: - | missing: -
+P063a | W | slow late token
+P063b | W | token arrives at end step, too late for the check
+P063c | W | narrow enters trigger to rebuy
+P063d | Y | two creatures enter with Spirit mode
+C063 | wrong: - | missing: cards that make two creatures at once
+P064a | Y | Germ token to sacrifice
+P064b | Y | two tokens to sacrifice
+P064c | Y | dies for drain
+P064d | Y | dies into a token
+C064 | wrong: - | missing: -
+P065a | Y | makes colorless mana
+P065b | Y | Spawn make colorless mana
+C065 | wrong: - | missing: -
+P066a | Y | surveil bins it, then disturb
+P066b | Y | surveil bins it, then unearth
+P066c | Y | enters trigger doubled by copy
+P066d | Y | enters trigger doubled by copy
+C066 | wrong: - | missing: evasive creatures to connect on chapter III
+P067a | N | doesn't fill the graveyard
+P067b | Y | repeatable discard fills graveyard
+P067c | W | one card per attack
+P067d | Y | repeatable self-mill
+P067e | Y | repeatable loot
+P067f | Y | discards whole hand
+C067 | wrong: - | missing: -
+P068a | W | gets its own -1/-1 counter only after dying once
+P068b | W | gives itself counters but rarely dies
+C068 | wrong: - | missing: ways to put -1/-1 counters on opposing creatures
+P069a | Y | targeted spell draws one
+P069b | Y | targeted spell draws one
+P069c | Y | counter mode targets
+P069d | Y | targeted spell draws one
+C069 | wrong: - | missing: spells with two or more targets
+P070a | Y | enters trigger to rebuy
+P070b | Y | enters trigger to rebuy
+C070 | wrong: - | missing: -

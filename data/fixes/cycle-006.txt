@@ -1,0 +1,19 @@
+# Cycle 006. Wants that two or three pairing auditors, each alone, called wrong, where the card's text settles it.
+Thoughtweft Trio | needs-=etb | audit cycle-006c, three auditors: champion returns the Kithkin it exiled, there is no enters ability to reuse
+Season of Gathering | needs-=counters | audit cycle-006, two auditors: it puts counters on one creature of its own; the draw mode wants high power
+Rime Tender | needs-=tap-ability | audit cycle-006b, three auditors: it untaps only snow permanents, so tap abilities in general do not help
+# Playtest critics, cycle 006: single-critic findings the card's text settles.
+Guru Pathik | needs-=enchantments | C02 seed 480140: text cares only about "a Lesson, Saga, or Shrine card"; an Aura counted as its support
+Wisdom of Ages | needs-=ramp | C03: it just costs seven; ramp is never a need for being expensive
+Utopia Sprawl | needs-=ramp | C03: it is ramp itself; what it asks for is Forests (devotion-G, from "Enchant Forest")
+Cacophony Unleashed | needs-=ramp | C03: it just costs seven; its ask is other enchantments
+Demolition Field | roles-=fixing | C03 seed 555294: taps for {C}; the basic comes only after destroying an opponent's nonbasic land
+Seraphic Steed | needs=creatures | C04 seed 467241: Saddle 4 is total power 4 from any creatures, not a creature with power 4
+Troyan, Gutsy Explorer | needs+=has:card+mv>=5 | C05 seed 576170: its mana casts only spells with mana value 5 or greater or X spells
+Rupture Spire | pu=3 ps=3 | C05: same rules text as Archway Commons, which is 3
+Contagious Vorrac | pu=4 ps=4 | C01 seed 159140: a 3-mana 3/3 that finds a land or proliferates is on-curve with a small bonus, not a 6
+Path to the World Tree | roles-=burn,removal | C04 seed 467241: the damage needs {2}{W}{U}{B}{R}{G}; in a two-color deck it is a land tutor
+Kyoshi Warriors | needs-=tribe-ally | C01: it makes an Ally and is one; nothing on it rewards other Allies
+Marang River Prowler | needs-=devotion-B | C05: "a black or green permanent" is one permanent of either color, not devotion to black
+Public Thoroughfare | needs-=artifacts | C05: "tap an untapped artifact or land": any land does
+Tar Pitcher | needs-=tokens | C03: it sacrifices only Goblins; tribe-goblin already says so

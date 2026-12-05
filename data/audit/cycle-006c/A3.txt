@@ -1,0 +1,317 @@
+P001a | Y | colorless artifact creature, casting it triggers the pump
+P001b | Y | one-mana colorless spell triggers the pump
+P001c | Y | colorless artifact spell triggers the pump
+P001d | Y | colorless artifact spell triggers the pump
+C001 | wrong: - | missing: -
+P002a | W | edict only if it connects; opponent creature dying is conditional
+P002b | N | steals a creature, nothing dies
+P002c | Y | flying token now and more via cipher, fodder for the sacrifice
+P002d | Y | dies into a Thopter, recursion fodder
+P002e | Y | repeatable sac outlet to loop creatures back
+P002f | Y | repeatable sac outlet to loop creatures back
+C002 | wrong: - | missing: creatures with strong enters or dies abilities to loop back
+P003a | Y | changeling is a Sliver and gets the shared ability
+P003b | Y | changeling is a Sliver and gets the shared ability
+C003 | wrong: - | missing: -
+P004a | Y | instant triggers the counter
+P004b | Y | sorcery is a noncreature spell
+C004 | wrong: - | missing: cheap noncreature artifacts and enchantments also trigger it
+P005a | W | mills one card per hit, trickle
+P005b | Y | each player mills three, creatures for the manifest
+P005c | N | opponent may choose not to discard; not a discard outlet
+P005d | W | one discard via echo, one-shot
+P005e | N | a discard payoff, does not fill graveyards
+P005f | Y | repeatable discard outlet puts creature cards in the yard
+C005 | wrong: - | missing: -
+P006a | Y | sorcery triggers the team pump
+P006b | Y | sorcery triggers the team pump
+C006 | wrong: - | missing: a wide board to pump; cheap noncreature artifacts and enchantments
+P007a | Y | mills three to find creatures to return
+P007b | Y | mills three to find creatures to return
+P007c | W | mills three in chapter II; discard is its own recursion
+P007d | Y | repeatable discard outlet puts creatures in the yard
+C007 | wrong: - | missing: creatures with enters abilities worth getting back
+P008a | W | conditional single token
+P008b | W | one small token to sacrifice
+P008c | Y | repeatable sac outlet, each sac is an edict
+P008d | Y | repeatable sac outlet, each sac is an edict
+C008 | wrong: - | missing: creatures that leave value when they die
+P009a | Y | discards on each hit let you bin it
+P009b | Y | repeatable loot to discard it
+P009c | W | random mill one per turn rarely hits this card
+P009d | W | mill four is a lottery for one specific card
+C009 | wrong: - | missing: -
+P010a | N | gives the opponent the Food or costs you life
+P010b | W | lifelink only on turns you cast an instant or sorcery
+C010 | wrong: - | missing: -
+P011a | Y | attack trigger fires in both combats
+P011b | W | trigger needs other attacking Beasts, usually blank
+C011 | wrong: - | missing: creatures with combat-damage-to-player triggers
+P012a | Y | gives flying to the equipped creature
+P012b | Y | repeatable flying for a blue carrier
+P012c | Y | loots from the graveyard, good to discard
+P012d | Y | flashback, good to discard
+C012 | wrong: - | missing: evasive creatures to carry it
+P013a | Y | one-mana instant, cheap second spell
+P013b | Y | two-mana instant, cheap second spell
+C013 | wrong: - | missing: cheap creatures, any spell counts
+P014a | Y | another planeswalker whose abilities Bolas gains
+P014b | Y | another planeswalker whose abilities Bolas gains
+C014 | wrong: - | missing: -
+P015a | Y | cheap artifact, Powerstone mana pays for it and its abilities
+P015b | Y | artifact castable with Powerstone mana
+C015 | wrong: - | missing: activated abilities to spend Powerstone mana on
+P016a | Y | toxic and Mites, more poison
+P016b | Y | infect creature adds poison
+C016 | wrong: - | missing: sturdy or evasive creatures to carry it every turn
+P017a | Y | artifact creature that leaves a Treasure
+P017b | N | not an artifact creature, cannot be sacrificed here
+P017c | N | Zombie tokens are not artifacts
+P017d | Y | repeatable artifact creature tokens
+P017e | Y | artifact creature to sacrifice
+P017f | Y | artifact creature that unearths back
+C017 | wrong: - | missing: artifact creature token makers (Thopters, Servos)
+P018a | N | not a Kithkin, cannot be championed
+P018b | N | not a Kithkin, cannot be championed
+P018c | Y | changeling is a Kithkin to champion
+P018d | Y | changeling is a Kithkin to champion
+C018 | wrong: etb | missing: Kithkin with enters abilities to champion
+P019a | N | shroud stops you equipping it; Rogue type only helps others
+P019b | Y | combat-damage payoff that likes the granted keywords
+P019c | Y | Rogue turns on deathtouch
+P019d | Y | Rogue turns on deathtouch
+C019 | wrong: - | missing: -
+P020a | W | one-shot 3 life for a growing upkeep
+P020b | Y | three lifelinkers, repeated life
+C020 | wrong: - | missing: -
+P121a | Y | team flying from the graveyard, itself a flier
+P121b | Y | evasion for the carrier
+P121c | Y | instant to imprint
+P121d | W | symmetrical sweeper, copies hurt your own carrier
+C121 | wrong: - | missing: evasive creatures to carry it
+P122a | Y | Treasure on each hit
+P122b | Y | Treasure each attack
+C122 | wrong: - | missing: -
+P123a | N | no counters to proliferate
+P123b | N | no counters to proliferate
+P123c | Y | poison counters to proliferate
+P123d | Y | poison counters to proliferate
+P123e | Y | loyalty to proliferate
+P123f | Y | loyalty to proliferate
+C123 | wrong: buff | missing: cards that put +1/+1 counters; -1/-1 counters on enemy creatures
+P124a | Y | Aura goes to the yard when the creature dies
+P124b | W | enchantment that never leaves on its own
+C124 | wrong: - | missing: Sagas and enchantments that sacrifice themselves
+P125a | Y | artifact to exile for craft
+P125b | Y | artifact to exile for craft
+P125c | N | surveil 1 puts no artifact in the graveyard
+P125d | W | artifact body, but it exiles from graveyards
+C125 | wrong: - | missing: a wide board for the anthem side
+P126a | Y | undying, sacrifice it and it returns
+P126b | Y | small value when sacrificed
+P126c | Y | repeatable Rat tokens to attack or sacrifice
+P126d | Y | token each turn, fodder
+C126 | wrong: - | missing: -
+P127a | Y | repeatable venture toward completing a dungeon
+P127b | Y | repeatable venture toward completing a dungeon
+C127 | wrong: - | missing: -
+P128a | Y | 2/3 hits for 3
+P128b | Y | 2/3 hits for 3
+C128 | wrong: - | missing: cheap spells to trigger extort
+P129a | Y | creature that leaves value when it dies
+P129b | Y | dies into a mill three
+P129c | Y | flashback, surveil fuels it
+P129d | Y | scavenge from the yard
+P129e | W | offspring token is one small body, no death value
+P129f | W | maybe one Spirit token
+C129 | wrong: - | missing: -
+P130a | Y | two tokens to make creatures die
+P130b | N | Treasure is not a creature; morbid needs a creature death
+P130c | Y | sac outlet for morbid
+P130d | Y | sac outlet for morbid
+C130 | wrong: - | missing: -
+P131a | Y | flying for the Treasure trigger
+P131b | Y | menace for the Treasure trigger
+C131 | wrong: - | missing: cards that use Treasures
+P132a | Y | battle to attack
+P132b | Y | battle to attack
+C132 | wrong: - | missing: -
+P133a | W | tap ability needs all five colors
+P133b | Y | tap ability to reuse after untapping
+C133 | wrong: - | missing: -
+P134a | Y | leaves-play trigger when exploited
+P134b | Y | persist returns, good exploit fodder
+P134c | Y | token per creature cast
+P134d | Y | Myr token per nontoken creature
+C134 | wrong: - | missing: -
+P135a | Y | repeatable proliferate
+P135b | Y | proliferate once
+C135 | wrong: - | missing: extra mana for a big X
+P136a | Y | sac outlet that draws
+P136b | Y | sac outlet, Game dies for value
+C136 | wrong: - | missing: -
+P137a | Y | sac Seraph, exile something, get Spirits
+P137b | Y | repeatable sac outlet
+C137 | wrong: - | missing: -
+P138a | Y | discards to put it in the yard
+P138b | Y | repeatable loot to bin it
+P138c | W | mill two rarely hits one specific card
+P138d | W | mill four is a lottery and may exile it
+C138 | wrong: - | missing: permanents of many colors
+P139a | Y | free sac outlet
+P139b | W | sac outlet only after transforming
+C139 | wrong: - | missing: -
+P140a | Y | legendary artifact creature gets double strike
+P140b | N | noncreature artifact, nothing to give double strike
+C140 | wrong: - | missing: legendary creatures; artifact creatures not noncreature artifacts
+P141a | Y | instant for the yard
+P141b | Y | sorcery that ends in the yard
+P141c | Y | sorcery that discards two
+P141d | W | slow loot on hits
+C141 | wrong: - | missing: -
+P142a | W | needs a colorless 7-drop
+P142b | Y | jump-start, surveil puts it in the yard
+C142 | wrong: - | missing: cards that count cards in your graveyard
+P143a | Y | enters trigger to reuse
+P143b | Y | enters trigger, also proliferates verse counters
+C143 | wrong: - | missing: proliferate to add verse counters
+P144a | Y | extra land onto the battlefield
+P144b | Y | extra land drop each turn
+C144 | wrong: - | missing: -
+P145a | N | opponent mills, wrong graveyard
+P145b | Y | self-mill half and a wipe fills your yard
+P145c | Y | mills three
+P145d | Y | discards two, fills the yard
+P145e | Y | discard hand fills the yard
+P145f | Y | discard-two cost fills the yard
+C145 | wrong: - | missing: -
+P146a | Y | changeling is a Knight card
+P146b | Y | Knight to return
+P146c | Y | mills three to bin a Knight
+P146d | Y | mills three to bin a Knight
+P146e | Y | repeatable loot to bin a Knight
+P146f | W | one discard, one-shot
+C146 | wrong: - | missing: -
+P147a | Y | artifact creature that dies
+P147b | Y | artifact creature that dies
+P147c | Y | artifact creature with its own sac
+P147d | N | no tap ability to untap, not a creature
+P147e | N | its token is not an artifact; Forge has no tap ability
+P147f | N | not an artifact
+C147 | wrong: - | missing: artifacts with tap abilities to untap; artifact creature tokens
+P148a | Y | discard it, it returns later
+P148b | Y | discard it, buy it back
+C148 | wrong: - | missing: madness cards
+P149a | Y | target opponent mills three
+P149b | Y | each player mills three
+C149 | wrong: - | missing: -
+P150a | W | already unblockable, flying adds nothing
+P150b | W | already flying
+C150 | wrong: - | missing: -
+P151a | N | not a Spirit, cannot be bounced
+P151b | N | not a Spirit, cannot be bounced
+P151c | Y | Spirit to protect with bounce
+P151d | Y | Spirit
+C151 | wrong: etb | missing: Spirits with enters abilities
+P152a | Y | enters trigger to reuse
+P152b | Y | enters mill, permanent cards for descend
+P152c | Y | mills three, permanents stay
+P152d | Y | mills three
+P152e | W | surveil two, small
+P152f | W | discard rarely used to fill the yard
+C152 | wrong: - | missing: -
+P153a | W | discard outlet, Bolt needs no outlet
+P153b | Y | sorcery that discards more spells
+P153c | W | mill two once, not instants or sorceries specifically
+P153d | W | one Blood token discard
+P153e | Y | instant for the count
+P153f | Y | instant for the count
+C153 | wrong: - | missing: cards that are good to discard (madness, flashback)
+P154a | W | mill three rarely hits one specific card
+P154b | W | mill two rarely hits one specific card
+P154c | N | opponent discards, wrong player
+P154d | Y | discard Soul as kicker for six counters
+C154 | wrong: - | missing: -
+P155a | W | Dragon only after the Egg dies
+P155b | W | Dragon that leaves each end step
+C155 | wrong: - | missing: -
+P156a | Y | named partner
+P156c | Y | mobilize tokens to sacrifice
+P156d | W | token only when a Human dies
+P156e | W | death trigger only after paying to transform
+P156f | Y | dies into Squirrels
+C156 | wrong: - | missing: -
+P157a | Y | instant triggers prowess
+P157b | Y | instant triggers prowess
+C157 | wrong: - | missing: cheap noncreature artifacts and enchantments also trigger it
+P158a | W | conditional kill, often just forces an attack
+P158b | N | exile, the creature does not die
+P158c | Y | dies into a token
+P158d | Y | dies for card selection
+P158e | W | encore tokens are niche and conditional
+P158f | Y | token every turn
+C158 | wrong: - | missing: -
+P159a | Y | kicked enters token to rebuy
+P159b | Y | enters trigger to rebuy
+P159c | W | milling it to cast Chance is a technicality
+P159d | W | milling it to cast Chance is a technicality
+P159e | W | random discard rarely bins it
+P159f | W | outlet could bin it for Chance, a technicality
+C159 | wrong: mill, discard | missing: cards that like being discarded (madness, flashback)
+P160a | W | seven-drop discard only after converge draw
+P160b | Y | repeatable discard outlet
+P160c | Y | repeatable discard outlet
+P160d | Y | mills two
+P160e | Y | creature with mana value 3 or less
+P160f | Y | creature with mana value 3 or less
+C160 | wrong: - | missing: cheap creatures with strong enters abilities
+P161a | Y | two-color creature returns two cards
+P161b | Y | two-color creature returns two cards
+P161c | Y | two-color creature with a death trigger
+P161d | N | death makes you discard the cards you returned
+P161e | W | mono-color copy tokens, conditional
+P161f | W | tokens need Auras attached
+C161 | wrong: - | missing: -
+P162a | W | adds a sorcery and a discard but removes creatures
+P162b | Y | surveil two fills the yard
+P162c | Y | mills three
+P162d | Y | mills four
+P162e | Y | escape, works from the yard
+P162f | Y | works from the yard
+C162 | wrong: - | missing: artifacts, enchantments and other card types for delirium
+P163a | W | discards hand but draws two back
+P163b | Y | repeatable discard outlet empties the hand
+P163c | Y | plot card
+P163d | Y | plot card
+C163 | wrong: - | missing: cheap cards to empty your hand quickly
+P164a | Y | flashback from the yard
+P164b | Y | returns itself from the yard
+C164 | wrong: - | missing: -
+P165a | Y | sac outlet for morbid
+P165b | Y | sac outlet for morbid
+C165 | wrong: - | missing: cheap fodder creatures to sacrifice
+P166a | Y | two-mana artifact to fetch
+P166b | N | mana value 3, cannot be fetched
+P166c | Y | two-mana artifact to fetch
+P166d | Y | two-mana artifact to fetch
+C166 | wrong: - | missing: -
+P167a | Y | four power and a death draw
+P167b | W | one power, gives only -1/-1
+P167c | W | expensive single artifact token
+P167d | Y | dies into a Zombie token
+C167 | wrong: - | missing: high-power creatures to sacrifice
+P168a | Y | 2/3 survives a -0/-1 counter
+P168b | Y | 1/3 survives -0/-1 counters
+C168 | wrong: - | missing: -
+P169a | Y | discard outlet bins Rona
+P169b | Y | instant that discards two
+P169c | Y | instant triggers drain
+P169d | Y | instant triggers drain
+P169e | W | mills one per death
+P169f | Y | mills and can reanimate Rona
+C169 | wrong: - | missing: -
+P170a | Y | returns after dying, revolt and value
+P170b | Y | dies for a mill four
+P170c | W | token copies need a blue permanent
+P170d | Y | repeatable tokens to sacrifice
+C170 | wrong: - | missing: Treasure, Clues or Food that leave on their own

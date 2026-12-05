@@ -1,0 +1,339 @@
+P001a | Y | its graveyard ability tempts with the Ring again
+P001b | Y | tempts on entry and pays off every temptation
+P001c | Y | self-mill three puts creature cards in the graveyard to return
+P001d | Y | mills you three when it dies, stocking creature cards
+P001e | W | surveil 2 can bin a creature, but only lightly
+P001f | N | opponent discards; the exile from your hand never reaches your graveyard
+C001 | wrong: - | missing: -
+P002a | Y | cheap body that leaves a flier when sacrificed
+P002b | Y | cheap body that leaves a Treasure when sacrificed
+P002c | W | death value is real but a six-drop is poor fodder for draw two
+P002d | W | death trigger only on the back face after paying four to transform
+C002 | wrong: - | missing: cheap token makers as fodder
+P003a | W | one-time scry 2; Legolas wants scry every turn
+P003b | N | surveil is not scry; Legolas never triggers
+P003c | N | kills artifacts and enchantments, no opposing creature dies
+P003d | N | bounce does not make a creature die; no counter
+C003 | wrong: - | missing: removal that kills creatures (not bounce or tap); repeatable scry
+P004a | Y | enchantment card to discard instead of two cards
+P004b | Y | cheap enchantment card to discard
+P004c | Y | discarding it is fine, it returns from the graveyard
+P004d | Y | discard it, then cast it with mayhem
+C004 | wrong: - | missing: -
+P005a | Y | dredge card is happy to be discarded
+P005b | W | returns only on turns you gain 3 life
+C005 | wrong: - | missing: cards that reward being discarded (madness)
+P006a | Y | copy makes two more Goblins, which stay
+P006b | Y | copy re-triggers artifact destruction
+P006c | Y | copy dies at end step and returns an artifact
+P006d | W | death trigger only matters against Walls
+C006 | wrong: - | missing: creatures with attack triggers to copy with haste
+P007a | Y | crew 1 vehicle taps the pilot to loot
+P007b | Y | crew 1 vehicle taps the pilot to loot
+P007c | Y | flashback card is happy to be looted away
+P007d | Y | discarded or crashed, it returns from the graveyard
+C007 | wrong: - | missing: -
+P008a | Y | bounce and recast to steal again
+P008b | Y | bounce and recast for another card selection
+C008 | wrong: - | missing: -
+P009a | Y | cheap sorcery raises storm count
+P009b | Y | one-mana sorcery raises storm count
+P009c | Y | Dragon that gets the +1/+1
+P009d | Y | Dragon that gets the +1/+1
+C009 | wrong: - | missing: -
+P010a | Y | puts a +1/+1 counter on a creature, gaining trample
+P010b | Y | every other creature enters with a counter
+C010 | wrong: - | missing: nonbasic lands with different names
+P011a | Y | disguise creature enters face down
+P011b | Y | morph creature enters face down
+C011 | wrong: - | missing: -
+P012a | Y | cycling card triggers the flicker
+P012b | Y | landcycling counts as cycling
+P012c | W | flickered copy is sacrificed (no W spent), only the card look remains
+P012d | Y | flicker re-triggers counters on each creature
+P012e | Y | landcycling triggers the flicker
+P012f | Y | cycling card triggers the flicker
+C012 | wrong: discard | missing: -
+P013a | Y | Wolf for cost reduction and draw trigger
+P013b | Y | Wolf for cost reduction and draw trigger
+P013c | Y | changeling counts as Wolf and Werewolf
+P013d | W | aura makes a creature a Wolf, but just one
+C013 | wrong: - | missing: -
+P014a | N | Food is not a creature token of the chosen type
+P014b | W | one 1/1 Citizen token, once
+P014c | W | a lone Human; no shared-type plan
+P014d | N | lone Construct; no type plan or tokens
+C014 | wrong: - | missing: repeated creature tokens sharing one type
+P015a | Y | repeatable self-mill fills the graveyard with noncreatures
+P015b | W | mills only one card per death
+P015c | Y | draws when Dragon Man is cast by discarding
+P015d | W | cycles itself; a creature, adds nothing to power
+P015e | Y | three-mana noncreature permanent raises power
+P015f | Y | four-mana noncreature permanent raises power
+C015 | wrong: - | missing: expensive noncreature cards (high mana value artifacts, enchantments, spells)
+P016a | N | cycles only itself; does not discard Embolden
+P016b | N | cycles only itself; does not discard Embolden
+P016c | W | random one-card mill rarely finds Embolden
+P016d | W | random mill rarely finds Embolden
+C016 | wrong: discard, mill | missing: -
+P017a | Y | seven-power body fuels the draw mode
+P017b | W | gets one counter; not a big creature to draw off
+C017 | wrong: counters | missing: creatures with high power for the draw mode
+P018a | Y | targets an opposing attacker or blocker: a crime
+P018b | Y | ping the opponent or their creature: a crime
+P018c | N | crime payoff, does not commit crimes
+P018d | N | crime payoff, does not commit crimes
+C018 | wrong: - | missing: cards that target opponents or their permanents (crime enablers)
+P019a | N | makes the opponent discard; fills their graveyard
+P019b | N | nothing goes to your graveyard
+P019c | Y | mills two and is itself a two-drop to return
+P019d | W | mills one at a time; not a creature for the minus
+P019e | Y | two-mana creature to return
+P019f | Y | one-mana creature to return
+C019 | wrong: - | missing: cheap creatures with enter-the-battlefield value
+P020a | Y | taps a blocker each attack for exiling
+P020b | Y | taps a creature on entry for exiling
+C020 | wrong: - | missing: -
+P121a | Y | Aura on your creature makes a Dragon
+P121b | N | not an Aura; never attaches
+P121c | Y | Aura attaches, makes a Dragon
+P121d | N | targeting spell, not an Aura; no trigger
+C121 | wrong: - | missing: Auras specifically, not any enchantment or targeting spell
+P122a | Y | sacrifice fodder that leaves a Treasure
+P122b | W | power 2, its condition rarely met
+P122c | W | one Servo from a seven-drop
+P122d | N | Treasure is not a creature to sacrifice
+C122 | wrong: - | missing: -
+P123a | W | steal is a far ultimate
+P123b | N | steal ends before upkeep; never counted
+P123c | Y | Rogue is an outlaw
+P123d | Y | Pirate is an outlaw
+P123e | Y | Rogue is an outlaw
+P123f | Y | Rogue is an outlaw
+C123 | wrong: - | missing: -
+P124a | Y | kicker creature triggers Hallar
+P124b | Y | cheap kicker spell triggers Hallar
+C124 | wrong: - | missing: -
+P125a | Y | free-ish sacrifice outlet for Tuktuk
+P125b | Y | sacrifices Tuktuk as cost
+P125c | N | Treasure; no way to kill Tuktuk
+P125d | N | more fodder, not an outlet
+C125 | wrong: sacrifice | missing: -
+P126a | Y | Vehicle to reanimate each turn
+P126b | Y | Vehicle to reanimate each turn
+P126c | Y | mills three to find Vehicles
+P126d | Y | mills two or more
+P126e | W | discards only when damaged, unreliable
+P126f | W | connive needs targeting spells
+C126 | wrong: - | missing: -
+P127a | N | Gandalf never wants to be sacrificed
+P127b | N | Gandalf never wants to be sacrificed
+P127c | Y | instant triggers pump and scry
+P127d | Y | any spell triggers Gandalf
+C127 | wrong: sac-outlet | missing: -
+P128a | W | one chapter lets you discard it
+P128b | Y | sacrifices the temporary token, or discards for flashback
+P128c | N | more dying creatures; card makes its own fodder
+P128d | N | no sac outlet or payoff
+P128e | W | random mill rarely finds it
+P128f | W | random mill rarely finds it
+C128 | wrong: sacrifice | missing: sacrifice outlets for the temporary token; death payoffs
+P129a | Y | flying and draws on attack
+P129b | W | one-turn team flying
+P129c | W | graveyard ability needs max speed
+P129d | W | small graveyard payoff after discard
+C129 | wrong: - | missing: permanents of several colors
+P130a | Y | power 1 with a hit payoff
+P130b | N | power 6; Subira can't target it
+P130c | Y | power 2 attacker
+P130d | Y | power 1 to make unblockable and draw
+P130e | Y | discard hand then cast with mayhem
+P130f | Y | discarded, it makes a token later
+C130 | wrong: - | missing: -
+P131a | Y | another venture source
+P131b | Y | another venture source
+P131c | Y | flying for the deathtoucher
+P131d | Y | menace makes it hard to block
+C131 | wrong: - | missing: -
+P132a | N | returns only when the opponent makes you discard
+P132b | Y | discard it, return it later
+C132 | wrong: - | missing: -
+P133a | N | mostly makes the opponent discard
+P133b | Y | discards creature cards
+P133c | Y | dies, triggers recover
+P133d | N | no sacrifice or dying
+P133e | Y | dies and mills three
+P133f | Y | mills three
+C133 | wrong: - | missing: -
+P134a | Y | blue enter trigger to rebuy
+P134b | Y | black enter trigger to rebuy
+C134 | wrong: - | missing: -
+P135a | W | changeling artifact, not a creature most turns
+P135b | Y | changeling creature counts as Merfolk
+C135 | wrong: - | missing: -
+P136a | N | counters on itself, not the Mascot
+P136b | N | counters on itself, not the Mascot
+C136 | wrong: - | missing: ways to put +1/+1 counters on another creature
+P137a | N | exiles your discarded cards; anti-synergy
+P137b | Y | Blood token discards a fatty
+P137c | N | Vehicle, not a creature card in the graveyard
+P137d | W | opponent's cards; small amounts
+P137e | W | one card per hit
+P137f | Y | mills you each attack
+C137 | wrong: - | missing: big creatures worth reanimating
+P138a | Y | land enters, triggers landfall
+P138b | Y | land every attack
+C138 | wrong: - | missing: -
+P139a | Y | aftermath half cast from the graveyard
+P139b | Y | discard it, make a token later
+P139c | W | shares speed, doesn't raise it
+P139d | Y | cheap attacker pushes life loss
+C139 | wrong: - | missing: -
+P140a | Y | opponent discards each upkeep
+P140b | Y | opponent discards
+P140c | N | mills you, not the opponent
+P140d | Y | opponent mills two
+C140 | wrong: - | missing: cards that mill the opponent
+P141a | Y | Spirit
+P141b | Y | Spirit
+C141 | wrong: - | missing: -
+P142a | W | conditional mill
+P142b | Y | mills two
+P142c | W | loot only on combat damage
+P142d | Y | discards creature cards
+P142e | Y | discards two
+P142f | Y | Blood discards
+C142 | wrong: - | missing: big creatures worth reanimating
+P143a | N | wrath effect, not a discard outlet
+P143b | W | one discard on death
+P143c | W | random mill rarely finds it
+P143d | N | mills the opponent
+P143e | Y | enter trigger to rebuy
+P143f | W | 2 life is minor
+C143 | wrong: discard, mill | missing: -
+P144a | Y | combat damage payoff
+P144b | N | payoff is for Armies, not Sauron
+C144 | wrong: - | missing: -
+P145a | Y | planeswalker gets loyalty
+P145b | Y | planeswalker gets loyalty
+P145c | Y | lifelink flier gains life
+P145d | Y | lifelink gains life
+C145 | wrong: - | missing: -
+C146 | wrong: - | missing: -
+P147a | Y | power 1 with a hit payoff
+P147b | W | only face down is power 2
+C147 | wrong: - | missing: creatures with power 2 or less
+P148a | Y | three-mana Equipment to attach
+P148b | Y | two-mana Equipment to attach
+C148 | wrong: - | missing: -
+P149a | W | one big token, poor fodder
+P149b | Y | four tokens that ping on death
+P149c | W | artifact, but expensive fodder
+P149d | W | expensive fodder
+P149e | Y | dies and leaves Rats
+P149f | Y | dies and returns
+C149 | wrong: - | missing: cheap artifact tokens (Treasure, Clues, Food)
+P150a | N | payoff, not a graveyard source
+P150b | W | surveil 1 is small
+P150c | W | one discard
+P150d | Y | Blood discards repeatably
+P150e | N | mills the opponent
+P150f | Y | mills you and exiles from the graveyard
+C150 | wrong: - | missing: cheap permanents worth returning; repeatable graveyard-leaving effects
+P151a | Y | extra land each attack
+P151b | N | opponent puts lands in
+P151c | Y | enter trigger to blink
+P151d | Y | enter trigger to blink
+C151 | wrong: - | missing: -
+P152a | Y | flying, connects
+P152b | Y | hard to block
+P152c | W | discard to Gix for encore, 8 mana
+P152d | Y | flashback after discard
+C152 | wrong: - | missing: cheap evasive creatures
+C153 | wrong: - | missing: -
+P154a | N | casts from exile, not Lara's targets
+P154b | N | plot, unrelated
+C154 | wrong: cast-from-exile | missing: legendary artifacts or lands in the graveyard
+P155a | Y | dies and exiles a card to play
+P155b | Y | persist, sacrifice twice
+P155c | N | Treasure, not a creature
+P155d | W | 4/4 tokens, poor fodder
+C155 | wrong: - | missing: -
+P156a | Y | enter trigger to blink
+P156b | Y | enter trigger to blink
+P156c | Y | two tokens, two life
+P156d | W | one Servo
+C156 | wrong: - | missing: life gain payoffs
+P157a | N | not a creature
+P157b | N | not a creature
+P157c | Y | dies and leaves a Mite
+P157d | N | colorless; returns nothing
+P157e | W | mono-green, returns itself
+P157f | N | Food, not a creature
+C157 | wrong: - | missing: multicolored creatures to sacrifice
+P158a | Y | mills eight
+P158b | W | mills one
+P158c | Y | artifact creature, unearth
+P158d | Y | artifact creature
+P158e | W | loot only on damage
+P158f | Y | discard your hand
+C158 | wrong: - | missing: -
+P159a | Y | mills two each attack, cheap
+P159b | W | mills your life total; risky
+P159c | Y | one-mana sorcery
+P159d | Y | one-mana instant
+P159e | Y | discards itself, MV 2 to return
+P159f | W | MV 5 too big to return
+C159 | wrong: - | missing: cheap permanents (MV 2 or less) worth rebuying
+P160a | Y | planeswalker
+P160b | Y | planeswalker
+P160c | Y | connive can put a counter
+P160d | W | counters on itself, already flies
+P160e | Y | combat damage payoff
+P160f | Y | combat damage payoff
+C160 | wrong: - | missing: -
+P161a | W | needs Villains
+P161b | Y | mills each turn
+P161c | N | cycling, no creatures
+P161d | W | surveil 1
+P161e | Y | sorcery triggers magecraft
+P161f | Y | instant triggers magecraft
+C161 | wrong: - | missing: -
+P162a | Y | partner, coin flips
+C162 | wrong: - | missing: other coin-flip cards
+P163a | Y | eternalize from the graveyard
+P163b | Y | flashback after discard
+C163 | wrong: - | missing: -
+P164a | W | needs another Vampire
+P164b | N | meaningless enter trigger
+C164 | wrong: - | missing: red and white creatures for the anthems
+P165a | Y | instant
+P165b | Y | instant
+P165c | Y | one-mana instant
+P165d | Y | cheap instant
+C165 | wrong: - | missing: -
+P166a | Y | Warrior
+P166b | Y | Warrior
+P166c | Y | Snake
+P166d | Y | Snake Warrior
+P166e | Y | Warrior
+P166f | Y | Warrior
+C166 | wrong: - | missing: -
+P167a | Y | flier
+P167b | Y | flier
+C167 | wrong: - | missing: -
+P168a | Y | Aura makes a creature
+P168b | N | Saga, not an Aura
+P168c | Y | Aura
+P168d | Y | Aura
+C168 | wrong: - | missing: -
+P169a | Y | Kithkin tokens
+P169b | N | Kindred instant, not a creature
+C169 | wrong: - | missing: -
+P170a | N | competes for graveyard cards
+P170b | W | fills graveyard via discard
+P170c | W | one card
+P170d | N | no graveyard filling
+P170e | Y | repeatable mill
+P170f | Y | mills two
+C170 | wrong: graveyard-ability | missing: -

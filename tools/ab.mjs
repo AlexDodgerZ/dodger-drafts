@@ -24,13 +24,14 @@ if (cmd === "sim") {
   const a = runSim([tmp("empty")], tmp("a")), b = runSim([ovPath], tmp("b"));
   const pct = (x) => (100 * x).toFixed(1) + "%";
   const rows = [["viable decks", "viable", pct, 1], ["deck score", "score", (x) => x.toFixed(1), 1], ["synergy realized", "synergyRealized", pct, 1], ["2-5 rares", "raresOk", pct, 1],
+    ["offers with a fixing land", "offersWithFixLand", pct, 1], ["lands taken per draft", "landsTaken", (x) => x.toFixed(2), 0], ["drafted lands in the deck", "deckLands", (x) => x.toFixed(2), 0], ["late cards outside the two main colors", "lateThird", pct, 0], ["decks with 3+ cards of a third color", "deck3", pct, 0], ["decks with a splash or third color", "splashDecks", pct, 0],
     ["what a card points at, on offer within two picks", "lookMet", pct, 1], ["splash bundles per draft", "splashPerDraft", (x) => x.toFixed(2), 1], ["deck average mana value", "deckMv", (x) => x.toFixed(2), -1], ["decks averaging 2-3 mana", "curveOk", pct, 1], ["deck cards at 2 mana or less", "cheap", (x) => x.toFixed(1), 1], ["deck cards at 5 mana or more", "top", (x) => x.toFixed(1), -1], ["offered cards' average mana value", "offerMv", (x) => x.toFixed(2), -1],
     ["late packages on a theme the pool has", "latePkgLive", pct, 1], ["offers with a bundle in the pool's main color", "colorKept", pct, 1], ["offers with no card in the pool's main color", "colorNone", pct, -1], ["offers continuing the pool's main thread", "mainKept", pct, 1], ["offers continuing a pool thread", "threadKept", pct, 1], ["offers continuing the thread just started", "freshKept", pct, 1], ["new build-arounds offered with nothing for them", "needyAlone", pct, -1], ["late off-color cards that can't be splashed", "lateOffHard", pct, -1], ["lopsided offers", "lopsided", pct, -1], ["late pivots", "latePivot", pct, -1], ["unsupported synergy offers", "needyBad", String, -1], ["failed offers", "failed", String, -1]];
   console.log(`Overrides: ${JSON.stringify(overrides)}   (${N} drafts per bot, same seeds)\n`);
   console.log("measure".padEnd(40), "bot       before     after     change");
   for (const [label, k, fmt, good] of rows) for (const bot of Object.keys(a.bots)) {
     const x = a.bots[bot][k], y = b.bots[bot][k], d = y - x;
-    const mark = Math.abs(d) < 1e-9 ? "" : d * good > 0 ? "better" : "worse";
+    const mark = Math.abs(d) < 1e-9 || !good ? "" : d * good > 0 ? "better" : "worse";
     console.log(label.padEnd(40), bot.padEnd(8), fmt(x).padStart(8), fmt(y).padStart(9), "   ", mark);
   }
   console.log(`\nmost-offered card: ${pct(a.mostOffered)} -> ${pct(b.mostOffered)};  cards ever offered: ${pct(a.offeredShare)} -> ${pct(b.offeredShare)}`);
