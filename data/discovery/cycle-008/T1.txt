@@ -1,0 +1,305 @@
+== Deep-Sea Kraken
+is: wincon, evasion, time-counters
+needs: -
+new: time-counters = cares about or uses time counters: suspend, vanishing, fading, impending; sources: text "time counter" or keyword suspend/vanishing/fading; use: like with like (suspend decks want several, as do suspend payoffs that add or remove time counters)
+why: An unblockable 6/6 wins by itself once it lands. Suspend 9 is slow, but opponents' spells speed it up, so it is a cheap early play that turns into a threat.
+
+== Nyx-Fleece Ram
+is: lifegain, high-toughness, stall
+needs: -
+new: stall = slows the opponent's attacks so a slower deck reaches its late game: walls, propaganda effects, fogs, high-toughness blockers that also gain life; sources: judgment, helped by defender, high-toughness and text like "can't attack you unless"; use: decks built around expensive wincons want a few, and the engine can notice a slow deck with none (Alex's "ways to delay the game" on Grave Titan)
+why: A 0/5 that gains life every turn exists to hold the ground. Ordinary defensive filler for a control deck.
+
+== Paperfin Rascal
+is: counters, etb
+needs: -
+why: A plain 2/2 that sometimes enters as a 3/3. Its +1/+1 counter is incidental.
+
+== Zanam Djinn
+is: -
+needs: -
+why: A big flier with a drawback that shrinks it in a mostly-blue game. Nothing for other cards to find.
+
+== Iroas, God of Victory
+is: evasion-granting
+needs: devotion-R, devotion-W
+why: Gives all your creatures menace and protects your attackers from combat damage, which suits an aggressive deck that wants to attack every turn. It only becomes a creature with a lot of red and white permanents.
+
+== Teferi's Drake
+is: -
+needs: -
+why: A 3/2 flier that is only around every other turn. Filler.
+
+== Woodcloaker
+is: morph, evasion-granting
+needs: -
+why: Its turned-face-up trigger gives trample for one turn. A minor morph card.
+
+== Illicit Auction
+is: steal, interaction
+needs: lifegain
+why: Takes their best creature for good if you can outbid them in life, so a high life total or lifegain makes it much stronger.
+
+== Fearful Villager // Fearsome Werewolf
+is: transform
+needs: -
+why: A day/night werewolf with menace on both sides. Filler.
+
+== Crazed Armodon
+is: self-sacrifice
+needs: -
+new: self-sacrifice = a creature that removes itself on its own soon after it enters or after you use it: evoke, vanishing, warp, echo skipped, "destroy this at end step"; sources: text "sacrifice it/this" in triggered or upkeep clauses, keywords evoke/vanishing/warp/echo, "destroy this creature at the beginning of the next end step"; use: these want flicker, "whenever a creature dies" payoffs and copy effects, and their dying feeds cards like Garza's Assassin
+why: Hits hard for one turn and then dies. It gets better with things that pay off a creature dying.
+
+== Farrelite Priest
+is: -
+needs: -
+why: Turns generic mana into white mana, so it filters rather than ramps. Only a heavy white deck would notice it.
+
+== Ingot Chewer
+is: etb, artifact-removal, removal, interaction, self-sacrifice
+needs: -
+new: artifact-removal = removal that only hits artifacts and/or enchantments (Naturalize effects); sources: text "destroy/exile target artifact" or "artifact or enchantment" without "creature"; use: a child of removal that the engine should not count as creature removal; a deck wants at most one or two
+why: Evoke lets it be a one-red-mana Shatter, or a 3/3 with a Shatter attached. Narrow removal.
+
+== Bone Pit Brute
+is: etb, buff
+needs: -
+why: A big menace body whose enters trigger gives +4/+0 for a lethal turn. Plain top-end.
+
+== Soratami Rainshaper
+is: protection
+needs: -
+new: protection = keeps your own creatures alive against removal: grants shroud, hexproof, protection or indestructible; sources: text "gains (shroud|hexproof|protection|indestructible)" on a creature you control; use: Aura and Equipment decks that stack everything on one creature want a few
+why: An evasive 2/1 that can protect a key creature by returning a land to hand.
+
+== Obsidian Charmaw
+is: etb, land-destruction, interaction
+needs: -
+new: land-destruction = destroys or otherwise punishes opposing lands; sources: text "destroy target (nonbasic )?land"; use: a child of interaction, and a deck wants only a few
+why: A 4/4 flying Dragon that kills a nonbasic land. In a draft that mostly means hitting a dual land.
+
+== Ravaging Riftwurm
+is: kicker, time-counters, self-sacrifice
+needs: -
+why: A cheap 6/6 that only lasts a few turns. It fits a fast deck, and kicker makes it last longer.
+
+== Pit Spawn
+is: removal, opp-exile
+needs: -
+why: Expensive first striker that exiles anything it damages, with a heavy black upkeep cost.
+
+== Tomorrow, Azami's Familiar
+is: high-toughness
+needs: card-draw
+why: Turns every draw into picking the best of the top three cards. Its value grows with each extra draw, so it is a small card-draw build-around.
+
+== Thief's Knife
+is: tokens, buff, card-advantage, tribe-rogue
+needs: evasion
+why: Comes with its own 1/1 Hero that draws a card on combat damage. It is best on a creature that can't be blocked or flies. Equip 4 is steep.
+
+== Homarid Warrior
+is: protection
+needs: -
+why: Can give itself shroud to dodge removal. Filler.
+
+== Divinity of Pride
+is: lifegain
+needs: lifegain
+why: Lifelink pushes you toward 25 life, and more lifegain turns it into an 8/8 flying lifelinker.
+
+== Alchemax Slayer-Bots
+is: etb, tapper, interaction
+needs: -
+why: A 2/2 whose stun counter keeps a blocker or attacker tapped for two turns. Tempo creature.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Gets bigger with every other creature and artifact you control when it enters, so a wide board of tokens or artifacts makes it strong.
+
+== Veiled Apparition
+is: -
+needs: -
+why: An enchantment that becomes a 3/3 flier when the opponent casts a spell, with an upkeep tax. Odd filler.
+
+== Spinning Darkness
+is: removal, burn, lifegain, interaction
+needs: graveyard
+why: Free removal if three black cards are already in your graveyard. Filling the graveyard turns it into a free spell.
+
+== Seashell Cameo
+is: ramp, fixing
+needs: -
+why: A two-color mana rock.
+
+== Feral Invocation
+is: buff, combat-trick, heroic
+needs: -
+why: Flash Aura giving +2/+2. A combat trick that stays.
+
+== Soulblade Renewer
+is: etb, counter-giver, counters, buff, card-advantage
+needs: card:Soulblade_Corrupter
+why: Support 2 grows two creatures. Its partner gets fetched only if Soulblade Corrupter is in the deck.
+
+== Glarewielder
+is: etb, evasion-granting, self-sacrifice
+needs: -
+why: Stops two blockers for a turn, either as a hasty attacker or evoked cheaply. Good for an aggressive deck's final push.
+
+== Kinsbaile Balloonist
+is: evasion-granting, attack-trigger
+needs: -
+why: Gives another attacker flying every time it attacks. Best with one big ground creature to carry over the top.
+
+== Pinnacle Emissary
+is: tokens, cast-from-exile
+needs: has:artifact
+why: Makes a flying Drone every time you cast an artifact spell, so it needs many artifact cards.
+
+== Opal Titan
+is: -
+needs: -
+why: An enchantment that becomes a 4/4 when the opponent casts a creature spell. Its protection depends on what they cast.
+
+== Frostfist Strider
+is: etb, tapper, interaction
+needs: -
+why: A warded 4/4 that stuns a creature as it enters. Solid tempo.
+
+== Kasmina, Enigma Sage
+is: planeswalkers, tokens, counters, scry
+needs: planeswalkers, spells
+why: Makes Fractal tokens of any size and gives its abilities to your other planeswalkers. Its ultimate casts an instant or sorcery for free.
+
+== Stormtide Leviathan
+is: wincon, stall
+needs: -
+why: An unblockable 8/8 that also stops most ground attacks against you. It wins and holds the board at once. It makes every land an Island, which also turns on islandwalk and Tide Shaper.
+
+== Kaldra Compleat
+is: wincon, tokens, removal
+needs: -
+why: A 5/5 indestructible haste Germ that exiles anything it damages. It wins by itself.
+
+== Quilled Sliver
+is: tap-ability, removal, interaction
+needs: tribe-sliver
+why: Gives every Sliver a ping against attacking or blocking creatures. One Sliver alone is a weak pinger, and the card grows with the Sliver count.
+
+== Dream Devourer
+is: cast-from-exile
+needs: -
+why: Gives every card in your hand foretell, which smooths the curve, and gets +2/+0 when you foretell.
+
+== Wall of Heat
+is: high-toughness, stall
+needs: -
+why: A 2/6 wall. Pure stall.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv=1
+why: Returns a one-mana-value creature every turn. It only works with several MV-1 creatures, ideally ones that die well.
+
+== Breezekeeper
+is: -
+needs: -
+why: A phasing 4/4 flier. Filler.
+
+== Battering Wurm
+is: evasion
+needs: -
+why: Smaller creatures can't block it. Bloodthirst rewards early damage. Plain top-end.
+
+== Rally Maneuver
+is: combat-trick, buff, lifegain
+needs: -
+why: A two-creature combat trick.
+
+== Artful Takedown
+is: removal, tapper, interaction
+needs: -
+why: Kills a small creature or taps one down. Flexible removal.
+
+== Forbidding Spirit
+is: etb, stall
+needs: -
+why: A 3/3 that taxes attacks for a turn cycle, which buys time.
+
+== March of Otherworldly Light
+is: removal, opp-exile, x-spells, interaction
+needs: -
+why: Flexible instant-speed exile removal. Exiling white cards from hand lowers the cost.
+
+== Squadron Hawk
+is: etb, card-advantage, tutor
+needs: card:Squadron_Hawk
+why: Only gives card advantage with more copies in the deck. One copy is a 1/1 flier.
+
+== Garza's Assassin
+is: removal, interaction, graveyard-ability, recursion
+needs: sac-outlet, self-sacrifice
+why: Sacrifices itself to kill a creature, then recover brings it back when another creature dies. Creatures that die on their own or a sacrifice outlet let it come back again and again.
+
+== Relentless Rats
+is: -
+needs: card:Relentless_Rats
+why: Worth taking only with several copies.
+
+== Skystreak Engineer
+is: counters
+needs: -
+why: A cheap flier that later grows into a 3/5 for five mana once. Filler.
+
+== Cryogen Relic
+is: etb, card-advantage, tapper, interaction
+needs: -
+why: Draws a card when it enters and again when it leaves, so it is good artifact fodder for sacrifice and blink.
+
+== Magmaw
+is: sac-outlet, burn, interaction
+needs: sacrifice
+why: A repeatable sacrifice outlet that turns tokens, Treasure and Food into pings.
+
+== Eight-and-a-Half-Tails
+is: protection
+needs: -
+why: Protects your permanents from white, and can make an opposing spell or permanent white first, which turns that into a general shield. A combo-ish protection piece.
+
+== Sunder Shaman
+is: saboteur, artifact-removal, evasion
+needs: -
+why: A hard-to-block 5/5 that destroys an artifact or enchantment when it connects.
+
+== Pouncing Jaguar
+is: -
+needs: -
+why: A 2/2 for G with echo. A cheap aggressive creature.
+
+== Contract Hero
+is: treasure, artifacts, attack-trigger, discard
+needs: artifacts
+why: Makes a Treasure, then turns artifacts or extra cards into attack bonuses. Better with more artifact fodder.
+
+== Thromok the Insatiable
+is: counters
+needs: tokens, death-trigger
+why: Devour grows quadratically with the number of creatures eaten. It wants cheap tokens and creatures that die well.
+
+== Tide Shaper
+is: kicker, etb
+needs: -
+why: A one-drop that can make itself a 2/2 by kicking it. Filler, though it pairs with islandwalk.
+
+== Zo-Zu the Punisher
+is: burn
+needs: -
+why: Every land drop damages its controller, both players. An aggressive deck gets the most out of it.
+
+== The Mightstone and Weakstone
+is: etb, ramp, colorless-mana, removal, card-advantage, interaction, transform
+needs: has:artifact, card:Urza,_Lord_Protector
+why: Either draws two cards or kills a creature. Its mana only pays for artifacts, so it ramps only in an artifact deck. It melds only with Urza, Lord Protector.

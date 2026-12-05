@@ -1,0 +1,284 @@
+P001a | Y | Equipment lets the defender attack and adds deathtouch/lifelink
+P001b | N | Can only attach to power 3 or greater; the Knight has 2 power
+P001c | Y | Aura lets it attack and makes it a 4/7
+P001d | Y | Aura lets it attack and gives lifelink
+C001 | wrong: - | missing: -
+P002a | N | Tucks into library; the creature never dies
+P002b | N | Destroys an enchantment, kills no creature
+C002 | wrong: - | missing: -
+P003a | W | Random big mill may hit it; retrace needs lands in hand, not graveyard
+P003b | Y | Returns a land card to hand, fuel for retrace
+P003c | W | Can discard it, but it is cast from hand first anyway
+P003d | Y | Puts a basic land in hand to discard for retrace
+C003 | wrong: discard | missing: extra land cards in hand (land draw, land to hand)
+P004a | Y | Sorcery targeting my creature triggers the team pump
+P004b | Y | Aura cast on it targets it
+C004 | wrong: - | missing: -
+P005a | Y | Two-mana instant, easy second spell
+P005b | Y | One-mana instant, easy second spell
+C005 | wrong: - | missing: -
+P006a | Y | Sorcery worth rebuying with flashback
+P006b | Y | Sorcery to give flashback
+P006c | Y | Repeatable discard puts sorceries in the graveyard to rebuy
+P006d | Y | Is a sorcery and discards another into the graveyard
+C006 | wrong: - | missing: -
+P007a | N | Card wants scry triggers; it reaches the graveyard by being cast
+P007b | N | Discarding is not what it asks for; it wants scry
+P007c | Y | Scry 1 on enters triggers the draw
+P007d | Y | Scries at X=1 or X=4+
+C007 | wrong: discard, mill | missing: -
+P008a | Y | Noncreature spell returns it from the graveyard
+P008b | Y | Noncreature spell returns it from the graveyard
+P008c | W | Repeated mill can target me, but random
+P008d | Y | Discard outlet puts it straight in the graveyard
+C008 | wrong: - | missing: -
+P009a | Y | Two Treasures in one turn feed its tap ability
+P009b | W | Treasures only when it dies, an incidental one-shot
+C009 | wrong: - | missing: -
+P010a | Y | Learn can discard it, then unearth it
+P010b | Y | Discard via learn, cast aftermath half from graveyard
+P010c | Y | Lesson for learn to fetch
+P010d | Y | Lesson for learn to fetch, removal
+C010 | wrong: - | missing: -
+P011a | Y | Puts a +1/+1 counter on it when attacking with others
+P011b | N | Only puts counters on itself
+C011 | wrong: - | missing: -
+P012a | Y | Changeling is a Sliver; sacrifices for mana
+P012b | Y | Changeling is a Sliver
+C012 | wrong: - | missing: -
+P013a | Y | Mills cards to exile for escape
+P013b | Y | Mill three fills the graveyard for escape
+P013c | Y | Surveil 2 fills the graveyard
+P013d | Y | Mills two cards to exile for escape
+C013 | wrong: - | missing: -
+P014a | Y | Changeling is a Kavu attacker
+P014b | Y | Actual Kavu
+C014 | wrong: - | missing: -
+P015a | Y | Noncreature artifact spell triggers the tap
+P015b | Y | One-mana instant triggers the tap
+C015 | wrong: - | missing: -
+P016a | Y | Artifact becomes a Food to sacrifice
+P016b | Y | Artifact becomes a Food to sacrifice
+P016c | N | Opponent's sacrifice choice; not an artifact to use as Food
+P016d | N | Creature tokens are not artifacts, so not Food
+C016 | wrong: sacrifice | missing: -
+P017a | Y | Free sac outlet kills the target to return it
+P017b | Y | Sac outlet makes the target die
+P017c | Y | Returning it repeats the enters pump
+P017d | Y | Returning it fetches another land
+C017 | wrong: - | missing: -
+P018a | Y | Free-ish sac outlet triggers the -1/-1 counter
+P018b | Y | Sac outlet triggers the death effect
+C018 | wrong: - | missing: -
+P019a | Y | Ally it can reveal
+P019b | Y | Changeling counts as an Ally card
+P019c | Y | Equipment it can reveal
+P019d | Y | Equipment it can reveal
+C019 | wrong: - | missing: -
+P020a | Y | Arcane spell rebuys it
+P020b | Y | Arcane spell rebuys it
+P020c | Y | Spirit spell rebuys it
+P020d | Y | Spirit spell rebuys it
+C020 | wrong: - | missing: -
+P021a | Y | Nontoken artifact creature to exile, base power 4
+P021b | Y | Nontoken artifact creature to exile
+P021c | Y | Aura makes it unblockable alone
+P021d | Y | Equipment makes it unblockable
+C021 | wrong: - | missing: -
+P022a | Y | +2 puts counters on it every turn
+P022b | Y | Repeated counter whenever day/night flips
+C022 | wrong: - | missing: -
+P023a | Y | Another Vehicle doubles the damage count
+P023b | Y | Another Vehicle for the count
+C023 | wrong: - | missing: -
+P024a | Y | Repeatable sacrifice on my turn
+P024b | W | One-shot sacrifice
+P024c | W | Gives a death token but no way to leave on my turn
+P024d | Y | Saga leaves on my turn, plus token fodder
+C024 | wrong: - | missing: -
+P025a | Y | Connive can discard it for flashback
+P025b | Y | Repeatable discard outlet
+P025c | W | Random mill of two rarely hits it
+P025d | W | Random mill of three rarely hits it
+C025 | wrong: - | missing: -
+P026a | Y | Six-mana ability to spend combat mana on
+P026b | Y | Pump abilities soak up extra mana
+C026 | wrong: - | missing: -
+P027a | Y | Forces me to discard each upkeep for madness
+P027b | Y | Repeatable discard outlet for madness
+C027 | wrong: - | missing: -
+P028a | W | Random mill might hit it
+P028b | W | Random mill might hit it
+P028c | Y | Repeatable loot can discard it
+P028d | W | Discard only when damaged, awkward
+C028 | wrong: - | missing: -
+P029a | Y | Dies readily, a permanent leaving the battlefield
+P029b | W | Two small bodies, no way to make them leave
+P029c | Y | Ring tempts on enters
+P029d | Y | Ring tempts repeatedly
+C029 | wrong: - | missing: sac outlets to make permanents leave on my turn
+P030a | W | Random mill rarely hits it
+P030b | W | Random mill rarely hits it
+P030c | Y | Repeatable discard puts it in the graveyard for harmonize
+P030d | Y | Discard it, then harmonize later
+C030 | wrong: - | missing: high-power creatures to tap for harmonize
+P031a | N | Does not fill or exile from graveyards
+P031b | W | Mills two for later graveyard exile
+P031c | Y | Exiles a creature on my turn
+P031d | Y | Exiles a card from a graveyard
+C031 | wrong: - | missing: cards that exile from my graveyard (escape, delve)
+P032a | Y | Artifact pumps its power
+P032b | Y | Artifact pumps its power
+P032c | Y | Enchantment pumps its power
+P032d | Y | Enchantment pumps its power
+C032 | wrong: - | missing: -
+P033a | Y | Dies into a Treasure, also sac fodder
+P033b | Y | Death returns the exiled artifact
+P033c | W | One small token
+P033d | Y | Many tokens to sacrifice
+C033 | wrong: - | missing: -
+P034a | W | One wolf token, conditional
+P034b | Y | Lander token sacrifices itself
+P034c | Y | Repeatable sac outlet
+P034d | Y | Repeatable sac outlet
+C034 | wrong: - | missing: -
+P035a | Y | Artifact spell for its mana
+P035b | Y | Artifact spell for its mana
+P035c | Y | Named card it fetches
+C035 | wrong: - | missing: -
+P036a | Y | Its partner, coin flips and card draw
+C036 | wrong: - | missing: other cards that flip coins
+P037a | N | Crewed by tapping tokens, has no crew
+P037b | Y | Crew 2 vehicle it can crew as a 4-power
+C037 | wrong: - | missing: -
+P038a | Y | Artifact keeps it alive
+P038b | Y | Artifact keeps it alive
+C038 | wrong: - | missing: -
+P039a | W | Slow random mill
+P039b | W | Slow random mill
+P039c | Y | Blinking it makes two more Spirits
+P039d | Y | Blinking repeats graveyard exile on a flier
+C039 | wrong: - | missing: -
+P040a | Y | Gives energy to spend on haste
+P040b | Y | Gives four energy
+C040 | wrong: - | missing: -
+P041a | N | Targets a land, not a creature
+P041b | N | Targets a player, not a creature
+P041c | N | Activated ability, not an instant or sorcery
+P041d | N | No spell, no targeting
+C041 | wrong: - | missing: cheap instants/sorceries that target a creature (pump, removal)
+P042a | Y | Toughness 4 for big mana
+P042b | W | Toughness 3 only, small boost
+C042 | wrong: - | missing: -
+P043a | Y | Death trigger deals damage
+P043b | Y | Leaves value on death
+P043c | Y | Death trigger, cheap
+P043d | N | Treasure on adventure, nothing on death
+C043 | wrong: - | missing: -
+P044a | Y | Discarded hand can be unearthed
+P044b | Y | Discarded, then flashed back
+P044c | Y | Power 2 creature for unblockable and draw
+P044d | Y | Power 2 creature
+C044 | wrong: - | missing: -
+P045a | Y | Discard it, then flashback
+P045b | Y | Discard it, then flashback
+P045c | W | Expensive slow mill
+P045d | W | Mill on hit, random
+C045 | wrong: - | missing: -
+P046a | Y | Missed reveal goes to graveyard, then flashback
+P046b | Y | Milled creature returns to hand
+P046c | W | One creature of a type, needs many
+P046d | W | One creature of a type, needs many
+C046 | wrong: - | missing: many creatures sharing one type
+P047a | Y | Discard it, then flashback
+P047b | Y | Discard it, then flashback
+C047 | wrong: - | missing: -
+C048 | wrong: - | missing: -
+P049a | W | One-shot lifegain, it wants it every turn
+P049b | W | One-shot lifegain
+C049 | wrong: - | missing: -
+P050a | W | Repeated mill, random
+P050b | W | Occasional mill, random
+P050c | Y | Discard after sac can discard it
+P050d | N | Discards creature cards only
+C050 | wrong: - | missing: -
+P051a | Y | Aura on my creature for the death trigger
+P051b | N | Umbra armor stops the creature dying
+P051c | Y | Creature with MV 1 to return
+P051d | Y | Creature with MV 2 to return
+C051 | wrong: - | missing: -
+P052a | Y | Discard it, cast aftermath half
+P052b | Y | Discard it, flashback
+P052c | Y | Treasures to sacrifice instead
+P052d | Y | Three Clues to sacrifice
+C052 | wrong: - | missing: -
+P053a | W | Aura to return, discard is opponent's
+P053b | Y | Repeated loot bins Auras
+P053c | Y | Aura to return
+P053d | Y | Aura to return
+C053 | wrong: - | missing: -
+P054a | Y | Puts a counter on it
+P054b | N | Only counters on itself
+C054 | wrong: - | missing: -
+P055a | N | Has its own oil, gives none
+P055b | N | Has its own oil, gives none
+P055c | Y | Proliferate adds oil
+P055d | W | Proliferate only when lands miss
+C055 | wrong: oil | missing: -
+P056a | Y | Tap artifact to untap
+P056b | N | No tap ability
+C056 | wrong: - | missing: artifacts with tap abilities
+P057a | Y | Discard outlet triggers damage
+P057b | Y | Repeated discard triggers damage
+P057c | Y | Opponent discards, triggers damage
+P057d | N | Exiles, no discard
+C057 | wrong: - | missing: -
+P058a | Y | Instant to exile and copy
+P058b | Y | Instant to exile and copy
+C058 | wrong: - | missing: -
+P059a | Y | Flier enables the tap
+P059b | Y | Flier enables the tap
+C059 | wrong: - | missing: -
+P060a | Y | Vampire to die
+P060b | Y | Vampire to die
+P060c | Y | Sac outlet triggers drain
+P060d | Y | Sac outlet triggers drain
+C060 | wrong: - | missing: -
+P061a | Y | Repeatable sac outlet
+P061b | Y | Repeatable sac outlet
+C061 | wrong: - | missing: -
+P062a | Y | Rolls on every attack
+P062b | W | One roll on enters
+C062 | wrong: - | missing: -
+P063a | Y | Cheap sorcery made cheaper
+P063b | Y | Cheap instant made cheaper
+P063c | Y | Permanent power boost
+P063d | W | Pump for one turn
+C063 | wrong: - | missing: -
+P064a | Y | Artifact enters gives flying
+P064b | Y | Cheap flash artifact
+P064c | W | Already flies, gains nothing
+P064d | W | Already flies, gains nothing
+C064 | wrong: - | missing: ground creatures that reward hitting the player
+P065a | Y | Spirit pumps it
+P065b | Y | Spirit, can rebuy to pump
+C065 | wrong: - | missing: -
+P066a | W | Brief steal only
+P066b | Y | Permanent exchange
+C066 | wrong: - | missing: -
+P067a | N | Not an Aura
+P067b | N | Not an Aura
+P067c | Y | Aura enables exile
+P067d | Y | Aura enables exile
+C067 | wrong: enchantments | missing: -
+P068a | Y | Counter on it
+P068b | N | Counters on land
+C068 | wrong: - | missing: expensive spells to trigger increment
+P069a | W | Conditional counter
+P069b | Y | Fractal with counter
+C069 | wrong: - | missing: -
+P070a | Y | Cheap instant to recast
+P070b | Y | Cheap sorcery to recast
+P070c | Y | Mill fills cheap spells
+P070d | Y | Repeated mill
+C070 | wrong: - | missing: -

@@ -20,6 +20,7 @@ for c in first.values():
     t = c.get("oracle_text", "")
     ci = sorted(c["color_identity"])
     pu = 4 if len(ci) >= 3 or "enters tapped" not in t else 3
+    if "becomes a" in t and "creature" in t: pu = 5  # a land that turns into a creature is a threat as well as a dual (critic C01, cycle 008)
     added.append({"id": c["oracle_id"], "name": c["name"], "cost": "", "cmc": 0, "colors": ci, "type": c["type_line"],
         "subtypes": c["type_line"].split(" — ")[1].split(" // ")[0].split() if " — " in c["type_line"] else [], "rarity": c["rarity"], "set": c["set"],
         "image": (c.get("image_uris") or {}).get("normal") or ((c.get("card_faces") or [{}])[0].get("image_uris") or {}).get("normal"),

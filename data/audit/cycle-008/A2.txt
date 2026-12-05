@@ -1,0 +1,316 @@
+P001a | Y | Aura on own creature lets the Knight attack, plus flying
+P001b | Y | cheap Aura on own creature turns off defender, recurs via escape
+P001c | Y | Equipment attached lets the Knight attack
+P001d | Y | Equipment attached lets the Knight attack
+C001 | wrong: - | missing: -
+P002a | N | steals a creature; nothing dies
+P002b | N | opponent discards; no creature dies
+P002c | W | only kills X/1 creatures
+P002d | Y | X damage kills an opposing creature
+C002 | wrong: interaction | missing: -
+P003a | N | loot only when another legendary Elf enters; almost never
+P003b | W | one optional discard; land-in-hand is what retrace needs
+P003c | W | one-shot mill might bin it; retrace card reaches graveyard by casting anyway
+P003d | W | one-shot mill; card goes to graveyard by being cast anyway
+C003 | wrong: discard, mill | missing: extra land cards in hand to feed retrace, creatures with trample
+P004a | W | targets own creature, but stops Hero's own damage
+P004b | Y | Aura targeting own creature triggers team pump
+C004 | wrong: - | missing: a wide board to use the team +1/+0
+P005a | Y | two-mana instant enables second spell
+P005b | Y | one-mana cantrip instant enables second spell
+C005 | wrong: - | missing: instants or flash cards to spend her opponent's-turn mana
+P006a | W | mills one card per attack, rarely a sorcery
+P006b | W | one-shot mill of three may hit a sorcery
+P006c | W | one optional discard to bin a sorcery
+P006d | W | forced upkeep discards bin sorceries, but incidental
+P006e | Y | sorcery worth recasting with flashback
+P006f | Y | strong sorcery to recast with flashback
+C006 | wrong: - | missing: sorceries specifically (instants do nothing)
+P007a | Y | scry 1 mode triggers the graveyard draw
+P007b | Y | repeatable scry triggers it each turn
+P007c | N | card reaches graveyard by being cast; mill adds nothing
+P007d | N | mill unneeded; card goes to graveyard on resolution
+P007e | W | could discard it, but it's cast normally anyway
+P007f | N | needs kicked spells; unrelated
+C007 | wrong: discard, mill | missing: -
+P008a | W | kicker can discard Cie'th once
+P008b | N | discard payoff, not an outlet
+P008c | Y | cheap noncreature spell triggers return
+P008d | Y | noncreature spell triggers return
+P008e | W | one-shot self-mill might hit it
+P008f | W | can target yourself to discard it; technicality
+C008 | wrong: - | missing: -
+P009a | Y | makes a Treasure the turn it enters
+P009b | W | coin flip and sacrifice needed for Treasures
+C009 | wrong: - | missing: -
+P010a | Y | Lesson to fetch with learn
+P010b | Y | Lesson to fetch with learn
+P010c | Y | discard it via learn, buy it back
+P010d | N | only returns if an opponent makes you discard
+C010 | wrong: - | missing: -
+P011a | W | counters only after a {7} transform
+P011b | Y | landfall counters on each creature, including him
+C011 | wrong: - | missing: other creatures to attack alongside him
+P012a | N | not a Sliver; Basal Sliver can't sacrifice it
+P012b | N | not a Sliver; Basal Sliver can't sacrifice it
+P012c | Y | Sliver to sacrifice for mana
+P012d | Y | Sliver to sacrifice for mana
+C012 | wrong: death-trigger | missing: Slivers with death triggers, things to spend a burst of black mana on
+P013a | W | mills only when targeted
+P013b | W | mills two own cards once
+P013c | Y | surveil 2 bins cards for escape
+P013d | Y | Omit Variables mills three
+P013e | Y | repeatable loot fills graveyard
+P013f | Y | discards whole hand into graveyard
+C013 | wrong: - | missing: -
+P014a | Y | another Kavu to attack with
+P014b | Y | changeling counts as a Kavu
+C014 | wrong: - | missing: -
+P015a | Y | noncreature artifact spell triggers tap
+P015b | Y | noncreature instant triggers tap
+C015 | wrong: - | missing: -
+P016a | Y | makes a Food to sacrifice and gain life
+P016b | Y | artifact that also makes a Food
+P016c | Y | artifact becomes a Food to sacrifice
+P016d | Y | cheap artifact becomes a Food
+P016e | N | enchantment token; Ragost only sacrifices artifacts/Food
+P016f | N | Wall token isn't an artifact or Food
+C016 | wrong: sacrifice | missing: -
+P017a | Y | sacrifices the targeted creature to bring it back
+P017b | Y | repeatable sac outlet for the return
+P017c | Y | ETB to replay, and Scions as fodder
+P017d | Y | big ETB worth replaying
+C017 | wrong: - | missing: -
+P018a | Y | sacrifices creatures on demand
+P018b | Y | sacrifices creatures, sorcery speed
+C018 | wrong: - | missing: -
+P019a | Y | Lesson he can find
+P019b | Y | Lesson he can find
+P019c | Y | Equipment he can find
+P019d | Y | Equipment he can find
+P019e | Y | Equipment he can find (Ally tokens a bonus)
+P019f | Y | Ally creature card he can find
+C019 | wrong: - | missing: -
+P020a | Y | Arcane spell returns it; also flickers it
+P020b | Y | Arcane spell returns it and kills enchantments
+P020c | N | makes a Spirit token, not a Spirit spell
+P020d | N | makes Spirit tokens, not Spirit spells
+C020 | wrong: - | missing: Spirit creature cards (tokens do nothing)
+P071a | Y | Equipment that grows the double striker
+P071b | Y | cheap stat Equipment doubled by double strike
+C071 | wrong: - | missing: pump spells and Auras
+P072a | Y | tap ability can be reused after untap
+P072b | W | {6} tap ability; rarely reused
+C072 | wrong: - | missing: +1/+1 counter payoffs
+P073a | Y | repeatable discard bins instants/sorceries
+P073b | Y | sorcery that also discards one
+P073c | Y | repeatable self-mill
+P073d | Y | mills a card each turn
+P073e | Y | cheap instant, also discards
+P073f | Y | instant to recast from graveyard
+C073 | wrong: - | missing: -
+P074a | N | doesn't put permanents in graveyard this turn
+P074b | N | unrelated; removes graveyard cards
+P074c | Y | ETB to replay
+P074d | Y | ETB to replay
+P074e | W | one Hero token as fodder
+P074f | N | payoff, not fodder
+C074 | wrong: graveyard | missing: lands that sacrifice themselves, creatures that die well
+P075a | Y | Aura to return and modify
+P075b | Y | Aura to return and modify
+P075c | Y | Equipment to return and modify
+P075d | Y | Equipment to return and modify
+P075e | Y | spreads +1/+1 counters, creatures become modified
+P075f | Y | repeatable counters make creatures modified
+C075 | wrong: - | missing: -
+P076a | Y | more venture toward dungeon completion
+P076b | Y | repeatable venture
+C076 | wrong: - | missing: -
+P077a | Y | activated ability to spend the mana on
+P077b | Y | X ability soaks up the mana
+P077c | Y | artifact spell to spend the mana on
+P077d | Y | artifact spell plus repeatable ability
+C077 | wrong: - | missing: -
+P078a | Y | sac outlet that draws
+P078b | Y | cheap free-ish sac outlet
+C078 | wrong: - | missing: -
+P079a | Y | the partner, which sacrifices the Humans Trynn makes
+C079 | wrong: - | missing: -
+P080a | W | one Mutagen counter, once
+P080b | Y | counters on a land plus trample anthem
+P080c | Y | Warrior enters with extra counter
+P080d | Y | Warrior enters with extra counter
+C080 | wrong: - | missing: -
+P081a | Y | adds +1/+1 counters to proliferate
+P081b | Y | adds +1/+1 counters to proliferate
+C081 | wrong: - | missing: ways to give it evasion or more power
+P082a | Y | dies with value when sacrificed
+P082b | Y | dies into three tokens
+P082c | Y | Vampire to get counters
+P082d | Y | Vampire to get counters
+P082e | W | one small token
+P082f | Y | several Zombie tokens to sacrifice
+C082 | wrong: - | missing: -
+P083a | W | one Thopter toward three creatures
+P083b | Y | repeatable tokens widen the board
+C083 | wrong: - | missing: -
+P084a | Y | multicolored spell triggers damage
+P084b | Y | multicolored spell triggers damage
+C084 | wrong: - | missing: -
+P085a | Y | more energy for tapping
+P085b | Y | more energy for tapping
+C085 | wrong: - | missing: -
+P086a | Y | white creature to tap for flashback
+P086b | Y | white creature to tap for flashback
+P086c | W | mills one card at a time
+P086d | N | five-color activation; unrealistic
+P086e | Y | repeatable discard outlet to bin it
+P086f | W | one-shot loot
+C086 | wrong: - | missing: -
+P087a | Y | Vehicle for it to crew
+P087b | Y | Vehicle it crews alone
+C087 | wrong: - | missing: -
+P088a | Y | more poison plus proliferate
+P088b | Y | infect adds poison
+C088 | wrong: - | missing: -
+P089a | Y | puts counters on creatures
+P089b | Y | puts counters, twice
+C089 | wrong: - | missing: ways to sacrifice or bounce your own countered permanents
+P090a | Y | ETB worth replaying
+P090b | N | replaying it helps the opponent
+C090 | wrong: - | missing: -
+P091a | Y | cheap activation gets cheaper
+P091b | Y | activated abilities get cheaper
+C091 | wrong: - | missing: ways to raise Agatha's power
+P092a | Y | puts a land onto battlefield
+P092b | Y | puts a land onto battlefield
+C092 | wrong: - | missing: -
+P093a | Y | red ETB creature to replay
+P093b | Y | red ETB creature to replay
+P093c | Y | red ETB creature to replay
+P093d | Y | red creature to return safely
+C093 | wrong: - | missing: green creatures with enters triggers
+P094a | Y | snow permanent grows it
+P094b | Y | snow permanent that makes more snow
+P094c | Y | snow permanent
+P094d | Y | snow permanent
+C094 | wrong: - | missing: snow lands
+P095a | Y | another venture
+P095b | Y | venture plus removal
+P095c | Y | trample/menace gets the deathtoucher through
+P095d | Y | makes it unblockable
+C095 | wrong: - | missing: -
+P096a | Y | crew then attack untapped crew
+P096b | Y | crew without losing attacker
+P096c | N | untapping ends the steal
+P096d | W | niche tap ability
+C096 | wrong: - | missing: -
+P097a | Y | dies well, triggers Clue
+P097b | W | one small Army token
+P097c | Y | repeatable sac outlet
+P097d | Y | free sac outlet
+C097 | wrong: - | missing: flicker or self-bounce effects
+P098a | W | only creature cards discarded
+P098b | Y | repeatable discard bins varied types
+P098c | W | adds instant/sorcery types once
+P098d | N | needs opponent's creature leaving graveyard
+P098e | Y | self-mill three
+P098f | Y | self-mill three
+C098 | wrong: graveyard-ability | missing: varied card types (artifacts, enchantments, lands) for delirium
+P099a | Y | discard a Demigod to return later
+P099b | Y | repeatable loot bins Demigods
+P099c | W | mills one card per combat
+P099d | W | mills two once
+C099 | wrong: - | missing: -
+P100a | W | mills one; card cycles itself anyway
+P100b | W | one-shot mill three
+P100c | N | discards only legendary cards
+P100d | W | mill two once
+P100e | W | outlet redundant with plainscycling
+P100f | W | one-shot loot
+C100 | wrong: graveyard | missing: -
+P101a | Y | Ally token to pump
+P101b | Y | changeling counts as Ally
+C101 | wrong: - | missing: -
+P102a | Y | cheap instant for second spell
+P102b | Y | cheap sorcery for second spell
+P102c | W | maybe one counter
+P102d | Y | counter, and flicker resets vanishing
+C102 | wrong: - | missing: -
+P103a | N | text has no graveyard-ability hook
+P103b | N | text has no graveyard-ability hook
+C103 | wrong: graveyard-ability | missing: -
+P104a | W | needs explore to drop lands
+P104b | Y | extra land drop
+C104 | wrong: - | missing: -
+P105a | W | conditional return from graveyard
+P105b | Y | discard it, use from graveyard
+C105 | wrong: - | missing: -
+P106a | Y | dies with value when sacrificed
+P106b | Y | dies with value when sacrificed
+P106c | N | tokens only after crafting six artifacts
+P106d | W | one 3/3 token
+P106e | N | one mode of five-mana spell; Tymaret dies naturally
+P106f | N | Tymaret reaches graveyard by dying
+C106 | wrong: discard, mill | missing: -
+P107a | N | instant, not a creature entering in combat
+P107b | N | instant, not a creature entering in combat
+P107c | Y | Equipment to attach
+P107d | Y | Equipment plus body to attach to
+C107 | wrong: - | missing: creatures with flash or that enter attacking
+P108a | Y | cheaper activations
+P108b | Y | cheaper activations
+C108 | wrong: - | missing: creatures with adapt
+P109a | Y | targeting opponent's creature is a crime
+P109b | Y | repeatable targeting of opponent
+P109c | W | one-shot self-mill
+P109d | W | one-shot self-mill
+P109e | Y | repeatable discard outlet
+P109f | W | one discard via echo
+C109 | wrong: - | missing: repeatable ways to target opponents or their stuff
+P110a | Y | discard a Dragon to cast later
+P110b | N | discard payoff, not an outlet
+P110c | Y | Dragon creature
+P110d | Y | Dragon creature
+P110e | Y | repeatable self-mill
+P110f | Y | self-mill five
+C110 | wrong: - | missing: -
+P111a | Y | combat damage triggers twice
+P111b | Y | combat damage trigger doubled
+P111c | Y | attack trigger twice, flying
+P111d | Y | attack trigger twice
+C111 | wrong: - | missing: evasive creatures to carry it
+P112a | Y | landcycling counts as cycling
+P112b | Y | cycling card
+P112c | Y | ETB worth flickering
+P112d | Y | ETB worth flickering
+C112 | wrong: - | missing: -
+P113a | Y | Tezzeret planeswalker
+P113c | Y | Tezzeret planeswalker
+P113d | Y | Tezzeret planeswalker
+C113 | wrong: - | missing: -
+P114a | Y | explores twice
+P114b | Y | explores
+C114 | wrong: - | missing: -
+P115a | Y | unearth uses milled copy
+P115b | Y | harmonize from graveyard
+C115 | wrong: - | missing: -
+P116a | Y | Equipment draws cards
+P116b | Y | Equipment draws cards
+P116c | Y | Aura on Wyleth draws cards
+P116d | N | enchants opponent, not Wyleth
+C116 | wrong: - | missing: -
+P117a | W | untap via limited energy
+P117b | W | one-shot untap
+C117 | wrong: - | missing: ways to tap it or let it attack safely
+P118a | Y | sac outlet kills creatures
+P118b | Y | sac outlet kills creatures
+P118c | N | conditional tokens; no creature dying
+P118d | N | Food isn't a creature
+C118 | wrong: sacrifice | missing: creature tokens to sacrifice
+P119a | Y | artifact to find
+P119b | Y | artifact to find
+C119 | wrong: - | missing: -
+P120a | Y | ETB replayed
+P120b | Y | ETB replayed
+C120 | wrong: - | missing: -

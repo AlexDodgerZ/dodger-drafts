@@ -97,6 +97,15 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   A color asked of creatures is `has:creature+blue`, not a devotion. Snow lands are `has:land+snow`; snow permanents
   `has:permanent+snow`. "Enchantment creatures" are `has:enchantment+creature`. A sacrifice of one creature type ("sacrifice
   a Merfolk") is that tribe's want and nothing else.
+- **Cycle 008.** A creature type wanted as *cards or spells* ("search for a Goblin card", "whenever you cast a Spirit
+  spell") is `has:goblin`, `has:spirit`: a token of the type does not meet it. "Sorcery card" with no mention of instants
+  is `has:sorcery` (and `has:instant` the other way); "instant or sorcery with mana value 2 or less" is
+  `has:instant|sorcery+mv<=2`. A death payoff that counts one creature type ("another Vampire you control dies") wants that
+  type and no fodder. "Sacrifice a Food" wants Foods, not creatures. "Whenever a creature an opponent controls dies" wants
+  `removal`, not `interaction`. "Whenever you cast a spell during an opponent's turn" wants `flash` only. Evasion that
+  reaches only small creatures wants `has:creature+saboteur+pow<=2`. Counters other than +1/+1 (charge, plan, hour) are not
+  `counter-giver`. A morph that speaks only of itself being turned face up wants nothing. A card that starts its own
+  engines does not want `speed`. Cards that move time counters on other things want `time-counters` (new tag).
 - **New tags in cycle 006**: `colorless` (colorless spells and creatures), `untap` (ways to untap it: inspired), `flash` (instants
   and flash cards, for "during an opponent's turn"), `activated-ability` (creatures with abilities you pay for), `dice`,
   `removal` (for "whenever a creature an opponent controls dies").

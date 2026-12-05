@@ -1,0 +1,323 @@
+P001a | Y | Aura on my creature lets it attack
+P001b | Y | cheap Aura on my creature lets it attack
+P001c | Y | Equipment lets it attack
+P001d | Y | Equipment lets it attack
+C001 | wrong: - | missing: -
+P002a | N | steals a creature; nothing dies
+P002b | N | opponent discards; no creature dies
+P002c | W | only kills one-toughness creatures; usually just shrinks
+P002d | Y | kills opposing creatures for the drain
+C002 | wrong: - | missing: -
+P003a | W | loot only when another legendary Elf enters
+P003b | Y | optional discard bins Monstrify for retrace
+P003c | Y | self-mill four can bin Monstrify
+P003d | W | mills two once, usually aimed at opponent
+C003 | wrong: - | missing: spare lands to discard for retrace (land draw, land search)
+P004a | W | targets it but stops all its damage
+P004b | Y | Aura targeting my creature triggers it
+C004 | wrong: - | missing: cheap pump or cantrip spells to target it often; a wide board for the team pump
+P005a | Y | two-mana instant for second spell
+P005b | Y | one-mana cantrip for second spell
+C005 | wrong: - | missing: instants and flash cards to spend its mana on the opponent's turn
+P006a | W | mills one card per attack, random
+P006b | Y | mills three into my graveyard
+P006c | W | one optional discard
+P006d | Y | discards every upkeep
+P006e | Y | strong sorcery worth flashing back
+P006f | Y | flexible sorcery worth flashing back
+C006 | wrong: - | missing: strong sorceries specifically (instants do nothing for it)
+P007a | Y | scry 1 triggers the graveyard draw
+P007b | Y | repeatable scry
+P007c | Y | repeated self-mill puts it in graveyard
+P007d | W | mill meant for opponent, slow
+P007e | Y | connive every attack lets me bin it
+P007f | W | loot only when casting kicked spells
+C007 | wrong: - | missing: -
+P008a | Y | kicker discards a creature card like this
+P008b | N | discard payoff, not a discard outlet
+P008c | Y | cheap noncreature spell returns it
+P008d | Y | noncreature spell returns it
+P008e | Y | self-mill three can bin it
+P008f | W | targeting self discards and mills one
+C008 | wrong: - | missing: -
+P009a | W | one Treasure on entry only
+P009b | W | needs a sacrifice and a won coin flip
+C009 | wrong: - | missing: -
+P010a | Y | Lesson to learn
+P010b | Y | Lesson to learn
+P010c | Y | discarded via learn, buys itself back
+P010d | N | only returns when an opponent makes me discard
+C010 | wrong: - | missing: -
+P011a | W | counter only after a seven-mana transform
+P011b | Y | landfall puts counters on everyone
+C011 | wrong: - | missing: other cheap creatures to attack alongside him
+P012a | N | not a Sliver; Basal can't sacrifice it
+P012b | N | not a Sliver; Basal can't sacrifice it
+P012c | Y | another Sliver
+P012d | Y | another Sliver
+C012 | wrong: death-trigger (only Slivers can be sacrificed) | missing: expensive black spells to use the BB
+P013a | W | mills only when targeted
+P013b | Y | mills me two toward escape
+P013c | Y | surveil two fills graveyard
+P013d | Y | Omit Variables mills three
+P013e | W | only two loots without more energy
+P013f | Y | discards my hand into graveyard
+C013 | wrong: - | missing: -
+P014a | Y | another Kavu
+P014b | Y | changeling counts as Kavu
+C014 | wrong: - | missing: -
+P015a | Y | noncreature artifact spell
+P015b | Y | noncreature instant
+C015 | wrong: - | missing: -
+P016a | Y | makes a Food to sacrifice
+P016b | Y | artifact that also makes Food
+P016c | W | artifact, but sacrificing a creature for 3 is poor
+P016d | Y | cheap artifact becomes Food
+P016e | N | enchantment token; Ragost only sacrifices Foods/artifacts
+P016f | N | Wall tokens aren't artifacts; can't be sacrificed
+C016 | wrong: sacrifice (only Foods and artifacts can be used) | missing: -
+P017a | Y | instant-speed sacrifice outlet
+P017b | Y | repeatable sacrifice outlet
+P017c | Y | enters trigger worth repeating
+P017d | Y | strong enters trigger to repeat
+C017 | wrong: - | missing: -
+P018a | Y | repeatable sacrifice outlet
+P018b | Y | sacrifices creatures on demand
+C018 | wrong: - | missing: -
+P019a | Y | Lesson he can find
+P019b | Y | Lesson he can find
+P019c | Y | Equipment he can find
+P019d | Y | Equipment he can find
+P019e | W | Ally tokens aren't cards he finds; it's Equipment though
+P019f | Y | Ally card he can find
+C019 | wrong: - | missing: -
+P020a | Y | Arcane spell returns it
+P020b | Y | Arcane spell returns it
+P020c | N | makes Spirit tokens, not a Spirit spell
+P020d | N | makes Spirit tokens, not a Spirit spell
+C020 | wrong: - | missing: -
+P021a | W | one-shot flying, only if kicked
+P021b | Y | repeatable unblockable for power 1
+P021c | Y | nontoken artifact creature to copy
+P021d | Y | nontoken artifact creature to copy
+C021 | wrong: - | missing: high-power nontoken artifact creatures to copy
+P022a | Y | puts a counter on it
+P022b | Y | repeatable counter on it
+C022 | wrong: - | missing: -
+P023a | Y | another Vehicle
+P023b | Y | another Vehicle
+C023 | wrong: - | missing: -
+P024a | Y | sacrifice outlet on my turn
+P024b | Y | free sacrifice outlet
+P024c | W | encore tokens leave once at end step
+P024d | Y | Map token leaves on my turn
+C024 | wrong: - | missing: lots of creatures for the +1/+0 anthem
+P025a | Y | self-mill two can bin it
+P025b | Y | self-mill four can bin it
+P025c | N | discards only creature cards; this is an instant
+P025d | N | discards only creature cards; this is an instant
+C025 | wrong: - | missing: -
+P026a | Y | X sink for leftover mana
+P026b | Y | five-mana repeatable sink
+C026 | wrong: - | missing: -
+P027a | W | optional discard only when it dies
+P027b | Y | repeatable discard outlet
+C027 | wrong: - | missing: -
+P028c | W | connive only when attacking
+P028d | Y | repeatable loot bins it
+P028e | W | mill limited by energy
+P028f | W | mills two once
+C028 | wrong: - | missing: -
+P029a | Y | tempts with the Ring
+P029b | Y | tempts with the Ring
+P029c | W | fodder but needs a way to die
+P029d | W | tokens but nothing makes them leave
+P029e | Y | Food to sacrifice
+P029f | Y | Food each saddled attack
+C029 | wrong: - | missing: sacrifice outlets to make permanents leave each turn
+P030a | N | needs a second Skoa to discard
+P030b | Y | discards it, rebound repeats
+P030c | Y | repeatable self-mill
+P030d | W | mills one, once
+C030 | wrong: - | missing: high-power creatures to tap for harmonize; ramp for X
+P031a | Y | exiles graveyard cards on my turn
+P031b | W | exiles from hand; counts toward seven but no draw
+P031c | W | fills graveyard but doesn't exile anything
+P031d | W | fills graveyard but doesn't exile anything
+C031 | wrong: - | missing: my own exile-from-graveyard costs (escape, delve, graveyard hate)
+P032a | Y | enchantment adds power
+P032b | Y | enchantment adds power
+P032c | Y | artifact adds power
+P032d | Y | artifact adds power
+C032 | wrong: - | missing: -
+P033a | Y | death trigger rewards sacrificing it
+P033b | Y | death trigger rewards sacrificing it
+P033c | Y | free doomed token every attack
+P033d | W | token only at the very end, rarely
+P033e | W | artifact fodder, but costly
+P033f | Y | cheap artifact creature fodder
+C033 | wrong: - | missing: -
+P034a | Y | makes a Food to sacrifice
+P034b | W | Food only with a Squirrel
+P034c | Y | repeatable Treasure to sacrifice
+P034d | W | fodder, but six mana
+P034e | Y | repeatable sacrifice outlet
+P034f | W | one-shot sacrifice on cast
+C034 | wrong: - | missing: -
+P035a | Y | the named card
+P035c | Y | artifact for its mana
+P035d | Y | artifact for its mana
+P035e | Y | the named card
+C035 | wrong: - | missing: -
+P036a | Y | its partner
+C036 | wrong: - | missing: other coin-flip cards
+P037a | Y | Vehicle to crew while not attacking
+P037b | Y | Vehicle to crew while not attacking
+C037 | wrong: - | missing: -
+P038a | W | sacrifices itself; artifact doesn't stay
+P038b | Y | artifact that stays
+C038 | wrong: - | missing: cheap artifacts that stay on the battlefield
+P039a | Y | enters trigger to repeat
+P039b | Y | enters trigger to repeat
+P039c | W | mills one, once
+P039d | W | mills only on Vehicle combat damage
+P039e | W | loot only when Dwarf or Equipment enters
+P039f | Y | repeatable discard outlet
+C039 | wrong: - | missing: -
+P040a | N | energy payoff; produces no energy
+P040b | Y | produces three energy
+C040 | wrong: - | missing: -
+P041a | N | creature ability, not a spell
+P041b | N | artifact, not an instant or sorcery
+P041c | Y | sorcery that targets my creature
+P041d | Y | instant that targets a creature
+C041 | wrong: - | missing: cheap targeted tricks
+P042a | W | only toughness two
+P042b | Y | toughness six makes six mana
+C042 | wrong: - | missing: things to spend lots of mana on
+P043a | W | one token per activation, slow
+P043b | Y | creature tokens to sacrifice
+P043c | Y | death trigger when sacrificed
+P043d | Y | death trigger when sacrificed
+C043 | wrong: - | missing: -
+P044a | Y | casts from graveyard after discarding hand
+P044b | Y | flashback after discarding hand
+P044c | Y | power 1, and grows from the discard
+P044d | Y | power 2 creature
+P044e | N | power 3; Subira can't make it unblockable
+P044f | N | power 6; Subira can't help it
+C044 | wrong: - | missing: saboteurs with power 2 or less
+P045a | Y | loots
+P045b | W | discard only for late eternalize
+P045c | Y | Omit Variables mills three
+P045d | Y | self-mill on demand
+P045e | Y | ability from graveyard
+P045f | Y | embalm from graveyard
+C045 | wrong: - | missing: -
+P046a | Y | returns from graveyard on demand
+P046b | Y | escapes from graveyard
+P046c | W | random creature; needs a shared type
+P046d | W | random creature; needs a shared type
+C046 | wrong: - | missing: many creatures sharing one type
+P047a | Y | unearth after discard
+P047b | Y | flashback after discard
+C047 | wrong: - | missing: -
+C048 | wrong: - | missing: -
+P049a | W | lifelink only at six mana
+P049b | W | one-shot conditional life gain
+C049 | wrong: - | missing: -
+P050a | Y | discard cost bins it
+P050b | Y | optional discard bins it
+P050c | Y | mills four when it dies
+P050d | Y | mills two
+C050 | wrong: - | missing: -
+P051a | Y | Aura on my creature
+P051b | W | umbra armor stops the creature dying
+P051c | Y | creature with MV 2
+P051d | Y | creature with MV 2
+C051 | wrong: - | missing: removal Auras on opposing creatures; sacrifice outlets
+P052a | Y | fodder that leaves Treasure
+P052b | Y | fodder with a death trigger
+P052c | Y | flashback after discard
+P052d | Y | flashback after discard
+C052 | wrong: - | missing: -
+P053a | Y | discards an Aura
+P053b | Y | discards hand every turn
+P053c | Y | Aura for creatures
+P053d | N | enchants land; can't attach to Hakim
+P053e | W | mills one per death
+P053f | Y | self-mill three
+C053 | wrong: - | missing: -
+P054a | N | +1/+0 counters, not +1/+1
+P054b | N | pump without counters
+P054c | W | one counter, once
+P054d | Y | counters every combat
+C054 | wrong: buff | missing: -
+P055a | W | adds one oil counter once
+P055b | W | one proliferate
+P055c | N | its own oil; doesn't help Sac
+P055d | N | its own oil; doesn't help Sac
+C055 | wrong: oil | missing: -
+P056a | N | creature tap ability; it untaps artifacts only
+P056b | N | creature tap ability; it untaps artifacts only
+P056c | Y | artifact with a tap ability to untap
+P056d | W | artifact, but untapping it is just vigilance
+C056 | wrong: tap-ability | missing: artifacts with tap abilities (mana rocks, tap-activated artifacts)
+P057a | Y | everyone discards three
+P057b | Y | opponent discards on death
+P057c | Y | repeatable discard outlet
+P057d | Y | loots every attack
+C057 | wrong: - | missing: -
+P058a | W | sorcery to exile, but weak on its own
+P058b | Y | instant to recast
+C058 | wrong: - | missing: expensive instants and sorceries; evasive creatures
+P059a | Y | flier
+P059b | Y | flier
+C059 | wrong: - | missing: -
+P060a | N | not a Vampire
+P060b | N | Zombie tokens, not Vampires
+P060c | Y | Vampire
+P060d | Y | Vampire
+P060e | W | outlet only on transformed side
+P060f | Y | sacrifice outlet
+C060 | wrong: sacrifice (only Vampires trigger it) | missing: -
+P061a | W | one sacrifice to transform
+P061b | Y | sacrifice for removal
+C061 | wrong: - | missing: -
+P062a | N | dice payoff; rolls no dice
+P062b | Y | repeatable die roll
+C062 | wrong: - | missing: -
+P063a | W | counter only when drawing a second card
+P063b | Y | equipment raises its power
+P063c | Y | cheap sorcery
+P063d | Y | sorcery to discount
+C063 | wrong: - | missing: ways to make day and night change
+P064a | Y | artifact entering
+P064b | Y | artifact entering
+P064c | W | already flies
+P064d | Y | grounded saboteur gets flying
+C064 | wrong: - | missing: cheap artifacts or artifact tokens entering often
+P065a | Y | changeling Spirit
+P065b | Y | Spirit
+C065 | wrong: - | missing: -
+P066a | Y | steals Dragons
+P066b | W | steals only Slivers
+C066 | wrong: - | missing: -
+P067a | N | enchants land, not Krond
+P067b | Y | Aura for Krond
+P067c | N | enchants land, not Krond
+P067d | Y | Aura for Krond
+C067 | wrong: enchantments | missing: -
+P068a | N | grows itself only
+P068b | Y | outlast puts counters on it
+C068 | wrong: counters | missing: spells costing three or more to trigger increment; big green spells to use the mana
+P069a | Y | counters to grow
+P069b | Y | counters on itself
+C069 | wrong: - | missing: -
+P070a | Y | MV 2 instant to recast
+P070b | Y | MV 2 instant to recast
+P070c | W | slow mill for equipment deck
+P070d | Y | self-mill four
+P070e | N | MV 5; sword can't cast it
+P070f | N | MV 8; sword can't cast it
+C070 | wrong: - | missing: -

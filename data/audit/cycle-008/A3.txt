@@ -1,0 +1,330 @@
+P001a | Y | an Aura lets it attack, and the flying makes it a real threat
+P001b | Y | cheap Aura lets it attack and comes back with escape
+P001c | Y | Equipment lets it attack
+P001d | Y | Equipment lets it attack
+C001 | wrong: - | missing: -
+P002a | N | steals a creature; nothing dies
+P002b | N | makes the opponent discard; no creature dies
+P002c | W | kills only X/1s on its own
+P002d | Y | X damage kills a creature, which triggers the life loss
+C002 | wrong: interaction | missing: edicts that make the opponent sacrifice
+P003a | W | loots only when another legendary Elf enters
+P003b | W | can discard only off a rare Room trigger
+P003c | W | one-shot random mill might bin Monstrify
+P003d | W | mills two; only by chance binning Monstrify
+C003 | wrong: - | missing: spare land cards to discard for retrace
+P004a | Y | Aura that targets it triggers the team pump
+P004b | Y | Aura that targets it triggers the team pump
+C004 | wrong: - | missing: a wide board to use the +1/+0 pump
+P005a | Y | two-mana instant, easy second spell
+P005b | Y | one-mana cantrip, easy second spell
+C005 | wrong: - | missing: flash cards to spend its {C}{C} on the opponent's turn
+P006a | W | random one-card mill only sometimes bins a sorcery
+P006b | W | random mill only sometimes bins a sorcery
+P006c | W | can pitch a sorcery to then flash back, a stretch
+P006d | W | upkeep discard can bin a sorcery, a stretch
+P006e | Y | a sorcery worth casting twice: another 4/4
+P006f | Y | a flexible sorcery worth flashing back
+C006 | wrong: - | missing: sorceries specifically (instants do nothing)
+P007a | Y | scry 1 mode draws the card back from the graveyard
+P007b | Y | repeatable scry each turn
+P007c | W | only bins it unplayed; casting it gets it there anyway
+P007d | W | only bins it unplayed; casting it gets it there anyway
+P007e | W | could discard it, but casting it gets it there anyway
+P007f | N | loots only on kicked spells
+C007 | wrong: discard, mill | missing: -
+P008a | Y | can discard Cie'th as the kicker cost
+P008b | N | rewards discarding; is not a discard outlet
+P008c | Y | cheap noncreature spell returns it
+P008d | Y | noncreature spell returns it
+P008e | W | random self-mill of three might bin it
+P008f | W | can target yourself, but discard plus one mill is minor
+C008 | wrong: - | missing: -
+P009a | Y | makes a Treasure the turn hasty Vazi taps
+P009b | W | Treasures only on a won coin flip
+C009 | wrong: - | missing: -
+P010a | Y | Lesson to fetch with learn
+P010b | Y | Lesson to fetch with learn
+P010c | Y | rummage it away, buy it back later
+P010d | N | returns only when the opponent makes you discard
+C010 | wrong: - | missing: -
+P011a | W | counters only after the seven-mana transform
+P011b | Y | landfall puts counters on everything, Pipsqueak included
+C011 | wrong: - | missing: -
+P012a | N | not a Sliver, so Basal cannot sacrifice it
+P012b | N | not a Sliver, so Basal cannot sacrifice it
+P012c | Y | a Sliver
+P012d | Y | a Sliver
+C012 | wrong: death-trigger | missing: expensive black spells to spend the {B}{B} on
+P013a | W | mills only when targeted
+P013b | W | two cards of mine, once
+P013c | W | surveil 2 bins a couple of cards once
+P013d | Y | mills three; the shuffle-back is optional
+P013e | W | only two loots from its energy
+P013f | Y | dumps a whole hand into the graveyard
+C013 | wrong: - | missing: -
+P014a | Y | another Kavu to attack with
+P014b | Y | changeling counts as a Kavu
+C014 | wrong: - | missing: -
+P015a | Y | an artifact is a noncreature spell
+P015b | Y | an instant is a noncreature spell
+C015 | wrong: - | missing: -
+P016a | Y | makes a Food for Ragost to sacrifice
+P016b | Y | an artifact itself, and makes a Food
+P016c | W | an artifact, but too costly a creature to sacrifice as Food
+P016d | Y | cheap artifact that becomes Food
+P016e | N | an enchantment token; Ragost sacrifices only Foods/artifacts
+P016f | N | Walls need Heroes getting counters, and aren't artifacts anyway
+C016 | wrong: sacrifice | missing: -
+P017a | Y | sacrifice a creature, then Saffi brings it back
+P017b | Y | sacrifice outlet that pairs with Saffi's return
+P017c | Y | enters trigger worth repeating
+P017d | Y | big enters trigger worth repeating
+C017 | wrong: - | missing: -
+P018a | Y | repeatable way to sacrifice it
+P018b | Y | sacrifices creatures, a real outlet
+C018 | wrong: - | missing: -
+P019a | Y | a Lesson Piandao can find
+P019b | Y | a Lesson Piandao can find
+P019c | Y | Equipment Piandao can find
+P019d | Y | Equipment Piandao can find
+P019e | W | found as Equipment; Ally tokens don't count for Piandao
+P019f | Y | an Ally card Piandao can find
+C019 | wrong: - | missing: -
+P020a | Y | Arcane spell returns it to reuse the enchantment kill
+P020b | Y | Arcane spell returns it
+P020c | N | makes a Spirit token; not a Spirit spell
+P020d | N | makes Spirit tokens; not a Spirit spell
+C020 | wrong: - | missing: -
+P121a | Y | mills four, stocking the graveyard
+P121b | Y | mills three
+P121c | Y | discards every upkeep
+P121d | N | exiles discarded cards, emptying the graveyard
+P121e | Y | mills two for a single regrowth
+P121f | Y | mills three
+C121 | wrong: - | missing: -
+P122a | Y | a Villain
+P122b | Y | a Villain
+C122 | wrong: - | missing: -
+P123a | Y | repeatable looting fills the graveyard with types
+P123b | Y | repeatable looting fills the graveyard
+P123c | Y | Goblin tokens plus a way to sacrifice them
+P123d | Y | Treasure plus an Army: two types to sacrifice
+P123e | Y | mills two
+P123f | Y | mills four, including lands
+C123 | wrong: - | missing: -
+P124a | Y | Equipment to tutor and cheaply equip
+P124b | Y | Equipment to tutor and cheaply equip
+P124c | N | equip is the ability; creature abilities don't matter
+P124d | N | equip is the ability; creature abilities don't matter
+C124 | wrong: activated-ability | missing: -
+P125a | Y | a Spirit spell
+P125b | Y | changeling creature spell is a Spirit
+C125 | wrong: - | missing: your own fliers that dodge its damage
+P126a | W | must flip after three deaths first
+P126b | Y | repeatable creature kill
+P126c | W | one small token
+P126d | Y | dies twice: itself and its Thopter
+P126e | Y | sacrifice outlet
+P126f | Y | sacrifice outlet
+C126 | wrong: - | missing: -
+P127a | Y | another Shrine
+P127b | Y | another Shrine
+C127 | wrong: - | missing: -
+P128a | N | the copy enters attacking, so attack triggers never fire
+P128b | N | the copy enters attacking, so attack triggers never fire
+P128c | Y | hasty attacker whose copy repeats the damage enters trigger
+P128d | W | land exile is temporary and mild
+C128 | wrong: attack-trigger | missing: -
+P129a | Y | cheap artifact
+P129b | Y | cheap artifact
+C129 | wrong: - | missing: expensive artifacts for the chapter III damage
+P130a | Y | power 1 creature
+P130b | Y | power 0 creature, maybe plus a Servo
+P130c | N | the Incubator isn't a creature when it enters
+P130d | W | one token, one counter
+C130 | wrong: - | missing: -
+P131a | Y | cheap sorcery for the second spell
+P131b | Y | cheap, and flashback gives another
+P131c | W | five mana is hard to cast as a second spell
+P131d | Y | three-mana draw spell, good to copy
+C131 | wrong: - | missing: -
+P132a | N | creature abilities aren't copied; it wants land abilities
+P132b | N | creature abilities aren't copied; it wants land abilities
+C132 | wrong: activated-ability | missing: lands with activated abilities
+P133a | Y | bounce enters trigger repeats each copy
+P133b | Y | enters trigger repeats each copy
+C133 | wrong: - | missing: -
+P134a | N | needs a second Page to discard
+P134b | W | one optional discard could bin it
+P134c | W | random death mill
+P134d | W | random self-mill
+C134 | wrong: - | missing: day/night cards
+P135a | Y | a Horse to give away
+P135b | Y | changeling is a Horse
+C135 | wrong: - | missing: -
+P136a | Y | green creature gains intimidate
+P136b | Y | hybrid green creature gains intimidate
+C136 | wrong: - | missing: -
+P137a | W | menace helps connect; text barely needs it
+P137b | W | late conditional menace
+C137 | wrong: evasion-granting | missing: -
+P138a | N | +1/+1 counters; its trigger needs charge counters
+P138b | N | +1/+1 counters; its trigger needs charge counters
+P138c | W | one 1/1 to tap, one charge counter
+P138d | N | robots come only at eight mana; exiles small creatures
+C138 | wrong: counter-giver | missing: high-power creatures to tap for station
+P139a | W | one-shot 3 life
+P139b | Y | big life gain, big draw
+C139 | wrong: - | missing: -
+P140a | Y | changeling is a Cleric
+P140b | Y | a Cleric
+P140c | N | not a Cleric; its tokens don't trigger it
+P140d | N | Ninja token is not a Cleric
+P140e | Y | sacrifice outlet for Clerics
+P140f | Y | sacrifice outlet for Clerics
+C140 | wrong: sacrifice | missing: -
+P141a | Y | a card leaves the graveyard
+P141b | Y | a card leaves the graveyard
+P141c | Y | returns from graveyard on multicolor spells, leaving it
+P141d | Y | returns from graveyard, leaving it
+P141e | W | fills the graveyard; Vash wants cards leaving
+P141f | W | fills the graveyard; Vash wants cards leaving
+C141 | wrong: - | missing: cards that exile from your graveyard as a cost
+P142a | Y | a Vehicle to tutor, also places counters
+P142b | Y | a Vehicle to tutor
+P142c | W | changeling counts as a Mount, but no saddle payoff
+P142d | W | changeling counts as a Mount, but no saddle payoff
+P142e | W | counters only with morbid
+P142f | Y | puts counters every turn and on newcomers
+C142 | wrong: - | missing: -
+P143a | Y | toxic adds to the poison clock
+P143b | Y | toxic adds to the poison clock
+P143c | Y | deathtouch creature
+P143d | Y | deathtouch creature
+C143 | wrong: - | missing: ways to give creatures deathtouch
+P144a | Y | you discard a creature to reanimate
+P144b | Y | dumps a hand into the graveyard
+P144c | Y | mills three
+P144d | W | mills two but takes the creature back to hand
+P144e | W | one card per hit
+P144f | W | Blood loots, slow and costly
+C144 | wrong: - | missing: -
+P145a | Y | creature that pays off for hitting the player
+P145b | Y | creature that pays off for hitting the player
+C145 | wrong: - | missing: cheap creatures with enters triggers to replay after the bounce
+P146a | Y | connive can discard it
+P146b | N | the opponent discards
+P146c | W | odd symmetric replacement; rarely bins it
+P146d | W | mills two only sometimes
+C146 | wrong: - | missing: -
+P147a | Y | mills three
+P147b | Y | can mill yourself three
+P147c | Y | repeatable discard outlet
+P147d | Y | discards a whole hand
+P147e | Y | mills five on enter and each attack
+P147f | N | needs a second Page to discard
+C147 | wrong: - | missing: -
+P148a | Y | repeatable two tokens
+P148b | Y | Angel token each saddled attack
+P148c | Y | infect plus proliferate
+P148d | Y | poisonous Snakes give poison
+P148e | Y | puts a +1/+1 counter
+P148f | Y | scavenge counters
+C148 | wrong: - | missing: -
+P149a | Y | repeatable Soldier tokens
+P149b | Y | Worm token each land
+C149 | wrong: - | missing: -
+P150a | Y | a Soldier
+P150b | Y | a Soldier
+C150 | wrong: - | missing: -
+P151a | Y | plot casts from exile
+P151b | Y | plot casts from exile, plus flashback
+P151c | W | counters land on a noncreature Incubator
+P151d | Y | Lisette puts counters on each creature
+P151e | N | encore is an ability, not a cast
+P151f | Y | flashback casts from the graveyard
+C151 | wrong: - | missing: -
+P152a | Y | loots on each creature spell
+P152b | Y | repeatable discard outlet
+P152c | Y | repeatable self-mill
+P152d | W | discards only creature cards, one type
+P152e | Y | mills four
+P152f | Y | repeatable self-mill
+C152 | wrong: - | missing: a spread of card types (lands, artifacts, enchantments) in the graveyard
+P153a | Y | creature with a tap ability
+P153b | Y | creature with activated abilities
+C153 | wrong: - | missing: -
+P154a | W | counters only if they pay
+P154b | Y | monstrosity puts three counters to double
+C154 | wrong: - | missing: -
+P155a | Y | a snow permanent
+P155b | Y | a snow permanent
+P155c | Y | enters trigger worth flickering
+P155d | N | the flicker isn't bargained, so nothing triggers
+P155e | Y | a snow permanent
+P155f | Y | a snow permanent
+C155 | wrong: - | missing: -
+P156a | Y | 1/3, toughness over power
+P156b | Y | 1/2, toughness over power
+P156c | W | one 2/2 token
+P156d | W | one 2/2 token mode
+P156e | Y | dies and comes back, good fodder
+P156f | Y | death trigger draws cards
+C156 | wrong: - | missing: -
+P157a | Y | a Merfolk
+P157b | Y | a Merfolk
+C157 | wrong: - | missing: -
+C158 | wrong: - | missing: -
+P159a | Y | flying for any number of creatures
+P159b | W | flying only when you discard
+P159c | W | flier needing a rare Elemental to champion
+P159d | Y | a flier
+C159 | wrong: - | missing: -
+P160a | N | another morph, not a face-down payoff
+P160b | N | exiles cards face down; no face-down creatures
+C160 | wrong: - | missing: -
+P161a | Y | the Ring tempts you
+P161b | Y | the Ring tempts you
+P161c | Y | dies for value as its sacrifice
+P161d | Y | dies for value as its sacrifice
+P161e | W | can discard Gollum; it reaches the graveyard by dying anyway
+P161f | W | discards and returns creatures; overlaps Gollum's own recursion
+C161 | wrong: - | missing: -
+P162a | Y | a Beast
+P162b | Y | a Beast
+C162 | wrong: - | missing: -
+P163a | Y | life gain to double
+P163b | Y | life gain to double
+C163 | wrong: - | missing: -
+P164a | Y | Equipment, equip 1
+P164b | Y | Equipment, equip 1
+P164c | Y | Vehicle
+P164d | Y | Vehicle, crew 1
+C164 | wrong: - | missing: -
+P165a | Y | Goblin
+P165b | Y | Goblins and tokens
+P165c | W | +3 power but -3 toughness kills most hosts
+P165d | Y | buff toward the total power 6
+C165 | wrong: - | missing: -
+P166a | Y | enters trigger to copy
+P166b | Y | enters trigger to copy
+C166 | wrong: - | missing: -
+P167a | W | populate needs a token already; mainly an outlet
+P167b | Y | repeatable tokens
+P167c | Y | sacrifice outlet
+P167d | Y | sacrifice outlet
+C167 | wrong: - | missing: -
+P168a | Y | instant cast on their turn
+P168b | Y | instant cast on their turn
+P168c | Y | instant cast on their turn
+P168d | Y | instant cast on their turn
+C168 | wrong: spells | missing: -
+P169a | Y | exiles and plays a card each Pirate attack
+P169b | Y | plays a card from exile
+P169c | W | unearth isn't a cast; its exile play counts
+P169d | Y | flashback is a cast from the graveyard
+C169 | wrong: - | missing: -
+P170a | Y | Equipment to transform it
+P170b | Y | cheap Equipment to transform it
+C170 | wrong: - | missing: -

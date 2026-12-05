@@ -1,0 +1,280 @@
+P001a | Y | equipment lets it attack; deathtouch and lifelink on a 2/3
+P001b | N | only attaches to power 3 or greater; this is power 2
+P001c | Y | Aura lets it attack as a 4/7
+P001d | Y | Aura lets it attack with lifelink
+C001 | wrong: - | missing: -
+P002a | N | tucks into library; the creature never dies
+P002b | N | destroys enchantments, not creatures
+C002 | wrong: - | missing: -
+P003a | W | random graveyard returns may hand back lands; mill itself not needed
+P003b | W | returns one land card to hand for retrace
+P003c | N | another discard outlet; retrace already is one
+P003d | W | fetches one basic land to hand to discard
+C003 | wrong: discard, mill | missing: extra land cards in hand (land fetchers, lots of lands)
+P004a | Y | sorcery targeting my creature triggers the team pump
+P004b | Y | Aura spell targets my creature
+C004 | wrong: - | missing: -
+P005a | Y | two-mana instant, easy second spell
+P005b | Y | one-mana instant, easy second spell
+C005 | wrong: - | missing: -
+P006a | Y | sorcery to rebuy from graveyard
+P006b | Y | sorcery to rebuy from graveyard
+P006c | W | can discard a sorcery for Recoup, minor
+P006d | Y | sorcery itself and discards another sorcery
+C006 | wrong: - | missing: -
+P007a | W | connive can bin it, but casting puts it there anyway
+P007b | W | loot can bin it, but casting puts it there anyway
+P007c | Y | ETB scry 1 triggers the graveyard draw
+P007d | Y | X=1 scry triggers the graveyard draw
+C007 | wrong: discard, mill | missing: -
+P008a | Y | noncreature sorcery returns it
+P008b | Y | noncreature sorcery returns it
+P008c | W | can mill self two only when creatures leave
+P008d | Y | discard and mill put it in graveyard repeatedly
+C008 | wrong: - | missing: -
+P009a | Y | makes two Treasures in one turn
+P009b | W | Treasures only on death, tapped
+C009 | wrong: - | missing: -
+P010a | Y | discard it to learn, then unearth it
+P010b | Y | discard it to learn, then cast aftermath half
+P010c | Y | Lesson to fetch with learn
+P010d | Y | Lesson to fetch with learn
+C010 | wrong: - | missing: -
+P011a | Y | puts a counter on an attacking creature
+P011b | N | counters only go on Tidus himself
+C011 | wrong: - | missing: -
+P012a | Y | changeling counts as a Sliver
+P012b | Y | changeling counts as a Sliver
+C012 | wrong: - | missing: -
+P013a | Y | mills me two to fuel escape
+P013b | Y | mill three mode fuels escape
+P013c | Y | surveil 2 fills graveyard
+P013d | Y | mills two to fuel escape
+C013 | wrong: - | missing: -
+P014a | Y | changeling is a Kavu
+P014b | Y | another Kavu to attack with
+C014 | wrong: - | missing: -
+P015a | Y | noncreature artifact spell triggers tap
+P015b | Y | cheap instant triggers tap
+C015 | wrong: - | missing: -
+P016a | Y | artifact becomes Food to sacrifice
+P016b | Y | artifact becomes Food to sacrifice
+P016c | N | opponent sacrifices; supplies no Food or artifact
+P016d | N | creature tokens are not artifacts or Food
+C016 | wrong: - | missing: -
+P017a | Y | free sac outlet to kill the creature on demand
+P017b | Y | sac outlet to kill the creature on demand
+P017c | Y | ETB worth getting again
+P017d | Y | ETB land search worth getting again
+C017 | wrong: - | missing: -
+P018a | Y | repeatable sac outlet for death trigger
+P018b | Y | repeatable sac outlet for death trigger
+C018 | wrong: - | missing: -
+P019a | Y | Ally to find off attack
+P019b | Y | changeling is an Ally
+P019c | Y | Equipment to find off attack
+P019d | Y | Equipment to find off attack
+C019 | wrong: - | missing: -
+P020a | Y | Arcane spell lets it return
+P020b | Y | Arcane spell lets it return
+P020c | Y | Spirit spell lets it return
+P020d | Y | Spirit spell lets it return
+C020 | wrong: - | missing: -
+P071a | N | no power boost; double strike gains nothing
+P071b | Y | +1/+0 and flying, doubled by double strike
+C071 | wrong: - | missing: pump spells and power-boosting Auras
+P072a | Y | tap ability to reuse after untap
+P072b | Y | tap ability to reuse after untap
+C072 | wrong: - | missing: -
+P073a | W | random self-mill, may hit instants or sorceries
+P073b | W | mills one a turn, mostly plays it instead
+P073c | Y | sorcery itself and discards another spell
+P073d | W | surveil 1, and its other ability removes graveyard cards
+C073 | wrong: - | missing: -
+P074a | Y | sac outlet to return creatures same turn
+P074b | Y | sac outlet to return creatures same turn
+P074c | W | tiny lifegain ETB
+P074d | Y | draw ETB worth repeating
+C074 | wrong: graveyard | missing: permanents that sacrifice themselves for value
+P075a | Y | Equipment to return and modify
+P075b | Y | Equipment to return and modify
+P075c | Y | enters with counters, is modified
+P075d | W | counter only after expensive megamorph
+C075 | wrong: - | missing: -
+P076a | Y | repeatable venture to progress dungeon
+P076b | Y | repeatable venture to progress dungeon
+C076 | wrong: - | missing: -
+P077a | Y | activated ability to spend restricted mana
+P077b | Y | activated ability to spend restricted mana
+P077c | Y | artifact spell to spend restricted mana
+P077d | Y | artifact spell to spend restricted mana
+C077 | wrong: - | missing: -
+P078a | Y | sac outlet triggers land search
+P078b | Y | sac outlet triggers land search
+C078 | wrong: - | missing: -
+P079a | Y | partner card it fetches
+C079 | wrong: - | missing: -
+P080a | Y | Warrior gets counter and trample
+P080b | Y | Warrior gets counter and trample
+P080c | W | counters only on itself, slowly
+P080d | Y | can name Warrior, adds counters
+C080 | wrong: - | missing: -
+P081a | N | counter payoff, carries no counters to proliferate
+P081b | N | counter payoff, carries no counters to proliferate
+C081 | wrong: - | missing: ways to give it evasion so it deals damage
+P082a | Y | returns after being sacrificed
+P082b | Y | undying returns after sacrifice
+P082c | W | one token via adventure, sacrificing to make it
+P082d | W | temporary token, exiled at end step
+C082 | wrong: - | missing: -
+P083a | W | one token only
+P083b | Y | repeatable big tokens
+C083 | wrong: - | missing: -
+P084a | Y | multicolored spell
+P084b | Y | multicolored spell
+C084 | wrong: - | missing: -
+P085a | Y | extra energy for more taps
+P085b | Y | extra energy for more taps
+C085 | wrong: - | missing: -
+P086a | Y | white creature to tap for flashback
+P086b | Y | white creature to tap for flashback
+P086c | W | mills only on creature death
+P086d | W | mills one, rather takes it to hand
+C086 | wrong: - | missing: -
+P087a | Y | crews big Vehicle more easily
+P087b | Y | Vehicle it crews alone
+C087 | wrong: - | missing: -
+P088a | Y | toxic adds poison
+P088b | Y | toxic adds poison
+C088 | wrong: - | missing: -
+P089a | Y | carries counters to move
+P089b | Y | puts counters on whole team
+C089 | wrong: - | missing: ways to sacrifice or bounce creatures with counters
+P090a | Y | ETB worth rebuying
+P090b | Y | ETB worth rebuying
+C090 | wrong: - | missing: -
+P091a | Y | expensive activated ability to discount
+P091b | Y | activated ability to discount
+C091 | wrong: - | missing: ways to raise Agatha's power
+P092a | Y | puts two lands onto battlefield
+P092b | Y | puts a land onto battlefield
+C092 | wrong: - | missing: -
+P093a | Y | ETB worth rebuying
+P093b | Y | ETB worth rebuying
+P093c | Y | green creature with ETB to return
+P093d | W | green creature but no ETB to reuse
+C093 | wrong: - | missing: -
+P094a | Y | snow permanent
+P094b | Y | snow permanent
+P094c | Y | snow creature making snow tokens
+P094d | Y | snow permanent
+C094 | wrong: - | missing: -
+P095a | Y | more venture to progress dungeon
+P095b | Y | more venture to progress dungeon
+P095c | Y | makes it unblockable repeatedly
+P095d | Y | makes it unblockable
+C095 | wrong: - | missing: -
+P096a | Y | tap ability usable twice on my turn
+P096b | W | tap ability mostly for opponent's turn
+P096c | Y | crewing taps creatures that then untap
+P096d | Y | crewing taps creatures that then untap
+C096 | wrong: - | missing: -
+P097a | Y | sac outlet makes creatures leave
+P097b | Y | sac outlet makes creatures leave
+P097c | Y | sacrifices itself, triggers investigate
+P097d | Y | Spawn token to sacrifice
+C097 | wrong: - | missing: -
+P098a | Y | fills graveyard toward delirium
+P098b | W | adds instant/sorcery type only
+P098c | Y | mills two toward delirium
+P098d | Y | mills three toward delirium
+C098 | wrong: graveyard-ability | missing: varied card types in graveyard (artifacts, enchantments, lands)
+P099a | Y | self-mill can bin Demigods
+P099b | Y | mills four and can reanimate Demigod
+P099c | W | random discard might hit Demigod
+P099d | W | mills one per turn, not a discard outlet
+C099 | wrong: - | missing: -
+P100a | W | surveil 1 occasionally
+P100b | Y | loot discards it for eternalize
+P100c | Y | loot discards it for eternalize
+P100d | Y | loot discards it for eternalize
+C100 | wrong: graveyard | missing: -
+P101a | Y | Ally to pump
+P101b | Y | changeling is an Ally
+C101 | wrong: - | missing: -
+P102a | Y | cheap instant as second spell
+P102b | W | only castable when attacked; narrow
+P102c | Y | adds counters to proliferate
+P102d | Y | carries counter to proliferate
+C102 | wrong: - | missing: -
+P103a | Y | milled, it returns itself
+P103b | Y | milled, cast via disturb
+C103 | wrong: - | missing: -
+P104a | W | one extra land, kicked only
+P104b | Y | repeatable extra land drops
+C104 | wrong: - | missing: -
+P105a | Y | discard it, then flashback
+P105b | W | needs Gates to matter
+C105 | wrong: - | missing: -
+P106a | W | self-mill may bin Tymaret
+P106b | W | self-mill may bin Tymaret
+P106c | Y | discard Tymaret to graveyard repeatedly
+P106d | W | Blood tokens discard only after combat damage
+C106 | wrong: - | missing: -
+P107a | N | instant, not a creature entering
+P107b | N | instant, not a creature entering
+P107c | Y | Equipment to attach
+P107d | Y | Equipment to attach
+C107 | wrong: - | missing: creatures with flash; tokens that enter attacking
+P108a | Y | ability cost drops to one
+P108b | Y | ability cost drops to one
+C108 | wrong: - | missing: creatures with adapt
+P109a | W | loot only on creature death
+P109b | Y | connive discard, plus graveyard target is a crime
+P109c | W | mills two
+P109d | Y | mills four
+C109 | wrong: - | missing: -
+P110a | Y | repeatable loot bins Dragons
+P110b | W | random discard
+P110c | Y | changeling is a Dragon
+P110d | Y | changeling is a Dragon
+C110 | wrong: - | missing: -
+P111a | Y | combat damage trigger doubled
+P111b | Y | combat damage trigger doubled
+P111c | Y | attack trigger in extra combat
+P111d | Y | attack trigger in extra combat
+C111 | wrong: - | missing: -
+P112a | Y | ETB draw/discard to repeat
+P112b | Y | ETB worth repeating
+P112c | Y | landcycling triggers it
+P112d | Y | cycling triggers it
+C112 | wrong: - | missing: -
+P113a | Y | Tezzeret planeswalker
+P113b | Y | Tezzeret planeswalker
+P113c | Y | Tezzeret planeswalker
+C113 | wrong: - | missing: -
+P114a | W | single Map, one explore
+P114b | Y | repeatable explore
+C114 | wrong: - | missing: -
+P115a | Y | milled, scavenge from graveyard
+P115b | Y | milled, cast aftermath half
+C115 | wrong: - | missing: -
+P116a | Y | Aura on Wyleth draws
+P116b | N | enchants a Plains, not Wyleth
+P116c | Y | Equipment on Wyleth draws
+P116d | Y | Equipment on Wyleth draws
+C116 | wrong: - | missing: -
+P117a | W | untap still once per turn
+P117b | Y | extra untap triggers inspired
+C117 | wrong: - | missing: ways to tap him without attacking
+P118a | W | one token from graveyard
+P118b | Y | two tokens to die
+P118c | Y | sac outlet triggers Treasure
+P118d | Y | sac outlet triggers Treasure
+C118 | wrong: - | missing: -
+P119a | Y | artifact to find
+P119b | Y | artifact to find
+C119 | wrong: - | missing: -
+P120a | Y | strong ETB on mass flicker
+P120b | W | tiny scry ETB
+C120 | wrong: - | missing: -

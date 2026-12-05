@@ -1,0 +1,316 @@
+{
+ "run": "cycle-008",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "time-counters",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Deep-Sea Kraken",
+    "Ravaging Riftwurm"
+   ],
+   "defs": [
+    "T1: cares about or uses time counters: suspend, vanishing, fading, impending; sources: text \"time counter\" or keyword suspend/vanishing/fading; use: like with like (suspend decks want several, as do suspend payoffs that add or remove time counters)",
+    "T2: uses time counters (suspend, vanishing, fading, impending) or removes/adds them; sources: text \"time counter\", suspend/vanishing/fading keywords; use: like with like (suspend decks), and the cards that remove time counters or proliferate should be offered with it",
+    "T3: cards that use time counters (suspend, vanishing, impending) or add/remove them; sources: text \"time counter\"; use: like with like, and payoffs that remove time counters need it"
+   ]
+  },
+  {
+   "tag": "_lord_protector",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "The Mightstone and Weakstone (needs)"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "stall",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Nyx-Fleece Ram",
+    "Stormtide Leviathan",
+    "Quilled Sliver",
+    "Wall of Heat",
+    "Forbidding Spirit"
+   ],
+   "defs": [
+    "T1: slows the opponent's attacks so a slower deck reaches its late game: walls, propaganda effects, fogs, high-toughness blockers that also gain life; sources: judgment, helped by defender, high-toughness and text like \"can't attack you unless\"; use: decks built around expensive wincons want a few, and the engine can notice a slow deck with none (Alex's \"ways to delay the game\" on Grave Titan)",
+    "T2: buys time against attackers without trading away cards: big-butt blockers, attack taxes, pingers of attackers, fogs, steady lifegain on a body; sources: judgment, helped by high-toughness + defender + \"can't attack you unless\" + \"prevent all combat damage\"; use: decks with expensive wincons or mana-sinks want a few (Alex's \"ways to delay the game\" for Grave Titan), and an engine can notice a slow deck that has none"
+   ]
+  },
+  {
+   "tag": "protection",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Soratami Rainshaper",
+    "Homarid Warrior",
+    "Eight-and-a-Half-Tails"
+   ],
+   "defs": [
+    "T1: keeps your own creatures alive against removal: grants shroud, hexproof, protection or indestructible; sources: text \"gains (shroud|hexproof|protection|indestructible)\" on a creature you control; use: Aura and Equipment decks that stack everything on one creature want a few",
+    "T3: gives your own creature or permanent hexproof, shroud, protection or indestructible on demand; sources: text \"target creature you control gains (hexproof|shroud|protection|indestructible)\", plus equipment/auras that grant those; use: auras, equipment and heroic decks need it to keep their investment alive; decks want one or two"
+   ]
+  },
+  {
+   "tag": "self-sacrifice",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Crazed Armodon",
+    "Ingot Chewer",
+    "Ravaging Riftwurm",
+    "Glarewielder",
+    "Garza's Assassin (needs)"
+   ],
+   "defs": [
+    "T1: a creature that removes itself on its own soon after it enters or after you use it: evoke, vanishing, warp, echo skipped, \"destroy this at end step\"; sources: text \"sacrifice it/this\" in triggered or upkeep clauses, keywords evoke/vanishing/warp/echo, \"destroy this creature at the beginning of the next end step\"; use: these want flicker, \"whenever a creature dies\" payoffs and copy effects, and their dying feeds cards like Garza's Assassin"
+   ]
+  },
+  {
+   "tag": "protection-granting",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Iroas, God of Victory",
+    "Soratami Rainshaper",
+    "Eight-and-a-Half-Tails"
+   ],
+   "defs": [
+    "T2: gives your own creatures or permanents shroud, hexproof, protection, indestructible or damage prevention; sources: text \"gains shroud/hexproof/indestructible/protection\" targeting a creature you control, \"prevent all damage ... creatures you control\"; use: aura, equipment and heroic decks that build one big creature want a few; parent-like to combat-trick protection"
+   ]
+  },
+  {
+   "tag": "stun",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Alchemax Slayer-Bots",
+    "Frostfist Strider",
+    "Cryogen Relic"
+   ],
+   "defs": [
+    "T3: puts stun counters on opposing permanents, a longer tap-down; sources: text \"stun counter\"; use: a child of tapper/interaction, and proliferate cards can find it"
+   ]
+  },
+  {
+   "tag": "artifact-removal",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Ingot Chewer",
+    "Sunder Shaman"
+   ],
+   "defs": [
+    "T1: removal that only hits artifacts and/or enchantments (Naturalize effects); sources: text \"destroy/exile target artifact\" or \"artifact or enchantment\" without \"creature\"; use: a child of removal that the engine should not count as creature removal; a deck wants at most one or two"
+   ]
+  },
+  {
+   "tag": "copies-matter",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Squadron Hawk",
+    "Relentless Rats"
+   ],
+   "defs": [
+    "T2: only good with more copies of itself in the deck (searches for, counts or allows extra copies of its own name); sources: text \"named <this card's name>\" or \"any number of cards named\"; use: like with like for the same name; the engine should offer duplicates together or score it low when the pool has none"
+   ]
+  },
+  {
+   "tag": "pay-life",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Illicit Auction",
+    "Garza's Assassin"
+   ],
+   "defs": [
+    "T3: spends your own life as a resource (bids, pay half your life, Phyrexian-style life costs); sources: text \"pay ... life\", \"loses life equal\", judgment for bidding; use: pairs with lifegain sources, and life totals become a resource the engine can see"
+   ]
+  },
+  {
+   "tag": "land-destruction",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Obsidian Charmaw"
+   ],
+   "defs": [
+    "T1: destroys or otherwise punishes opposing lands; sources: text \"destroy target (nonbasic )?land\"; use: a child of interaction, and a deck wants only a few"
+   ]
+  },
+  {
+   "tag": "same-name",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: cards that are better with more copies of themselves (Squadron Hawk, Relentless Rats, Persistent Petitioners, \"any number of cards named\"); sources: text that names itself (\"named <this card>\"), plus \"A deck can have any number\"; use: the engine should offer extra copies of the same card together and not treat duplicates as redundant"
+   ]
+  }
+ ],
+ "missIs": {
+  "wincon": [
+   "Deep-Sea Kraken",
+   "Stormtide Leviathan",
+   "Kaldra Compleat"
+  ],
+  "evasion-granting": [
+   "Woodcloaker",
+   "Glarewielder"
+  ],
+  "steal": [
+   "Illicit Auction"
+  ],
+  "interaction": [
+   "Illicit Auction"
+  ],
+  "removal": [
+   "Pit Spawn"
+  ],
+  "opp-exile": [
+   "Pit Spawn"
+  ],
+  "buff": [
+   "Soulblade Renewer"
+  ],
+  "cast-from-exile": [
+   "Pinnacle Emissary",
+   "Dream Devourer"
+  ],
+  "tokens": [
+   "Kaldra Compleat"
+  ],
+  "tap-ability": [
+   "Quilled Sliver"
+  ],
+  "card-advantage": [
+   "Squadron Hawk"
+  ],
+  "etb": [
+   "Cryogen Relic",
+   "The Mightstone and Weakstone"
+  ],
+  "tapper": [
+   "Cryogen Relic"
+  ]
+ },
+ "missNeed": {
+  "devotion-r": [
+   "Iroas, God of Victory"
+  ],
+  "devotion-w": [
+   "Iroas, God of Victory"
+  ],
+  "creatures": [
+   "Iroas, God of Victory",
+   "Luxknight Breacher"
+  ],
+  "lifegain": [
+   "Illicit Auction"
+  ],
+  "card-draw": [
+   "Tomorrow, Azami's Familiar"
+  ],
+  "evasion-granting": [
+   "Thief's Knife"
+  ],
+  "spells": [
+   "Kasmina, Enigma Sage"
+  ],
+  "fliers": [
+   "Stormtide Leviathan"
+  ],
+  "tokens": [
+   "Thromok the Insatiable"
+  ],
+  "death-trigger": [
+   "Thromok the Insatiable"
+  ],
+  "card:Urza": [
+   "The Mightstone and Weakstone"
+  ]
+ },
+ "extraNeed": {
+  "devotion-R": [
+   "Iroas, God of Victory"
+  ],
+  "devotion-W": [
+   "Iroas, God of Victory"
+  ],
+  "saboteur": [
+   "Iroas, God of Victory",
+   "Kinsbaile Balloonist"
+  ],
+  "tokens": [
+   "Luxknight Breacher"
+  ],
+  "mill": [
+   "Spinning Darkness",
+   "Garza's Assassin"
+  ],
+  "ramp": [
+   "March of Otherworldly Light"
+  ],
+  "discard": [
+   "Garza's Assassin"
+  ],
+  "sacrifice": [
+   "Garza's Assassin",
+   "Thromok the Insatiable"
+  ],
+  "graveyard-ability": [
+   "Contract Hero"
+  ],
+  "card:Urza,_Lord_Protector": [
+   "The Mightstone and Weakstone"
+  ]
+ }
+}
