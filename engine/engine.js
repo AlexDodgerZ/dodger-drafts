@@ -54,7 +54,8 @@ export const DEFAULT_CONFIG = {
   // Mana curve (Alex, 4 Dec 2026: a strong limited deck averages between 2 and 3 mana; experiment 009).
   mvWeight: [1, 1.2, 1.3, 1.1, 0.92, 0.75, 0.6, 0.5], // multiplier on how often a nonland card is drawn, by mana value (index 0-7, 7 = 7 or more); null = off
   mvGapSoften: false,       // cards with a gap of two or more feel the curve weights half as much (experiment 011)
-  splashKeep: 0.5,          // how often a splash bundle keeps its seat when the pool has a thread (experiment 012)
+  splashMinPu: 6,           // the off-color card in a splash bundle has to be worth splashing (critics, cycle 005)
+  splashKeep: 0.25,         // how often a splash bundle keeps its seat when the pool has a thread (experiment 012; 0.5 cost the power drafter viable decks)
   hybridWeight: 0.6,        // an all-hybrid card fits seven color pairs where a one-color card fits four, so it is drawn less often per pair
   deckLean: 0.15,           // deck builder: value added per mana a card costs under 3, taken off per mana over (0 = off)
   deckTopCap: 4,            // deck builder: cards at 5 mana or more beyond this many count for less (0 = off)
@@ -92,7 +93,7 @@ function parseHas(t) {
 }
 function matchHas(c, t) {
   return parseHas(t).every((f) => {
-    if (f.k === "type") return f.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : f.re.test(c.type);
+    if (f.k === "type") return f.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : f.re.test(c.type) || (c.keywords || []).some((k) => k.toLowerCase() === f.w); // a type word or a keyword (has:creature+deathtouch)
     const v = f.k === "mv" ? c.cmc : c.pt ? +c.pt[f.k === "pow" ? 0 : 1] : NaN;
     return f.op === "<=" ? v <= f.n : f.op === ">=" ? v >= f.n : v === f.n;
   });
@@ -105,12 +106,21 @@ function namedCards(text, self, names) {
   while ((m = re.exec(text))) {
     // "a token named X" (also "token with flying named X") names a token, not a card.
     if (/\btokens?\b[^.\n]*$/.test(text.slice(Math.max(0, m.index - 80), m.index))) continue;
-    const rest = text.slice(m.index + m[0].length, m.index + m[0].length + 60);
-    for (let i = rest.length; i > 2; i--) {
-      if (i < rest.length && /[A-Za-z0-9]/.test(rest[i])) continue;
-      const cand = rest.slice(0, i);
-      if (/^ [A-Z]/.test(rest.slice(i, i + 2))) continue; // the name goes on ("Humble Merchant" is not the card "Humble")
-      if (names.has(cand)) { if (cand !== self) out.add(cand); break; }
+    // A list of names is read to its end: "named Sword of Kaldra, Shield of Kaldra, and Helm of Kaldra" (critic C06, cycle 004).
+    for (let at = m.index + m[0].length, more = true; more; ) {
+      more = false;
+      const rest = text.slice(at, at + 60);
+      for (let i = rest.length; i > 2; i--) {
+        if (i < rest.length && /[A-Za-z0-9]/.test(rest[i])) continue;
+        const cand = rest.slice(0, i);
+        if (/^ [A-Z]/.test(rest.slice(i, i + 2))) continue; // the name goes on ("Humble Merchant" is not the card "Humble")
+        if (names.has(cand)) {
+          if (cand !== self) out.add(cand);
+          const next = rest.slice(i).match(/^(, and |, or |, | and | or )/);
+          if (next) { at += i + next[0].length; more = true; }
+          break;
+        }
+      }
     }
   }
   return [...out];
@@ -157,7 +167,7 @@ export function prepareCards(raw) {
     // (Landcycling and tutors that put the land into your hand don't count.)
     if (/search your library for [^.]*land[^.]*onto the battlefield|put [^.]*land cards? [^.]*onto the battlefield|additional land/i.test(text.replace(/\([^)]*\)/g, ""))) is.add("landfall");
     // Discard outlets (for madness and similar): your own discards and cycling, not making an opponent discard.
-    if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || (c.keywords || []).includes("Cycling")) is.add("discard");
+    if ((/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(text) && !/(target|each) (player|opponent)s? discards|opponent discards/i.test(text)) || /each player discards/i.test(text) || (c.keywords || []).includes("Cycling")) is.add("discard");
     // Mechanic enablers read from Scryfall text/keywords (never hand-tagged).
     const kw = new Set(c.keywords || []);
     const has = (...k) => k.some((x) => kw.has(x));
@@ -166,13 +176,13 @@ export function prepareCards(raw) {
     if (givesPoison || (/poison counter/i.test(text) && !checksPoison)) is.add("poison");
     if (/venture into the dungeon|take the initiative/i.test(text)) is.add("venture");
     // Face-down creatures on the battlefield (not foretell or hideaway, which only exile cards face down).
-    if (has("Morph", "Megamorph", "Disguise", "Manifest", "Cloak", "Manifest dread") || /face-down (creature|permanent|spell)|turned face up|turn [^.]*face up|\bmanifests?\b/i.test(text)) is.add("morph");
+    if (has("Morph", "Megamorph", "Disguise", "Manifest", "Cloak", "Manifest dread") || /face-down (creature|permanent|spell)|\bturned face up|\bturn (it|this creature|this permanent|a face-down|target face-down)[^.]*face up|\bmanifests?\b/i.test(text)) is.add("morph"); // not "return it ... front face up" on a Saga
     if (has("Scry", "Surveil") || /\b(scry|surveil) (\d|X)/i.test(text)) is.add("scry");
     if (has("Kicker", "Multikicker")) is.add("kicker");
     if (has("Explore") || /\bexplores?\b/i.test(text)) is.add("explore");
     if (/Adventure/.test(ty)) is.add("adventure");
     if (/return [^.]*creature cards? [^.]*from (a|your|any|target player's) graveyards? to the battlefield|put [^.]*creature card [^.]*from (a|your) graveyard onto the battlefield/i.test(text)) is.add("reanimation");
-    if (/\b(put|with|distribute) [^.]*-1\/-1 counters?/i.test(text)) is.add("minus-counters");
+    if (/\b(put|with|distribute) [^.]*-1\/-1 counters?/i.test(text) || /\bblights? (\d+|X)\b/i.test(text)) is.add("minus-counters"); // blight N puts -1/-1 counters (critic C06)
     // Spells and Auras that target your own creature (reminder text and Equipment don't count).
     // An Aura meant for the opponent's creature (shrinks it, locks it down, takes it) is not one.
     const noRem = text.replace(/\([^)]*\)/g, "");
@@ -251,7 +261,9 @@ export function prepareCards(raw) {
     if (makesTok("Food")) is.add("lifegain");
     if (makesTok("Junk")) is.add("cast-from-exile");
     if (c.creature && has("Defender")) is.add("defender");
-    if (!c.land && (c.colors || []).length >= 2) is.add("gold");
+    // Multicolored by its mana cost. The colors field holds color identity, which made 670 one-color cards with an off-color
+    // ability "gold" (critics C01 and C05, cycle 005). Devoid cards are colorless.
+    if (!c.land && !has("Devoid") && new Set((c.cost || "").split(" // ")[0].match(/[WUBRG]/g) || []).size >= 2) is.add("gold");
     if (has("Extort")) is.add("lifegain");
     // Buff (Alex): makes your creatures bigger, for a turn or for good.
     if (/target [^.\n]{0,30}creature[^.\n]{0,40}gets \+\d|put (a|an|two|three|four|five|x|that many) \+1\/\+1 counters? on (each of )?(up to \w+ )?(another )?(other )?(target|each)[^.\n]{0,30}creature|creatures you control get \+\d|(enchanted|equipped) creature gets \+\d/i.test(bare)) is.add("buff");
@@ -273,7 +285,8 @@ export function prepareCards(raw) {
     if (c.creature && ((dt && !(/leaves/i.test(dt[1]) && /return (the|that|each|all) exiled|exiled cards?|exile all|sacrifice|remove all|destroy/i.test(dt[2]))) || has("Persist", "Undying"))) is.add("death-trigger");
     if (c.creature && /\{T\}[^:\n]*:/.test(own)) is.add("tap-ability");
     if (c.creature && new RegExp(`whenever (${subj})( enters( the battlefield)?( or|,))? attacks`, "i").test(own)) is.add("attack-trigger");
-    if (!/Instant|Sorcery/.test(ty.split(" // ")[0]) && new RegExp(`when(ever)? (${subj}) enters`, "i").test(own)) is.add("etb");
+    if (!/Instant|Sorcery/.test(ty.split(" // ")[0]) && new RegExp(`when(ever)? (${subj}) enters`, "i").test(own)
+      && !new RegExp(`when(ever)? (${subj}) enters[^.\\n]*, if you cast (it|this)`, "i").test(own.replace(new RegExp(`when(ever)? (${subj}) enters(?![^.\\n]*, if you cast)`, "ig"), ""))) is.add("etb"); // "if you cast it" does nothing when blinked (critic C01)
     if (has("Transform", "Daybound", "Disturb", "Craft") || /\b(transforms?|meld(s|ed)?)\b/i.test(text)) is.add("transform");
     let needs = (c.needs || []).slice();
     // Needs that can be read from the card's own text.
@@ -348,6 +361,8 @@ export function prepareCards(raw) {
       const t = singular(m[1], TRIBES);
       if (t && !needs.some((x) => x.startsWith("tribe-") && x.slice(6).split("|").includes(t.toLowerCase()))) want("tribe-" + t.toLowerCase());
     }
+    // "Creatures you control with deathtouch" wants creatures with that keyword (critic C04, cycle 005).
+    for (const m of bare.matchAll(/creatures? you control with (deathtouch|trample|menace|lifelink|vigilance|haste|reach)\b/gi)) want("has:creature+" + m[1].toLowerCase());
     // Counters in the text the way a player reads them: "each creature you control with a counter on it" (critic C03).
     if (/creatures? you control with (a|an|one or more) (\+1\/\+1 )?counters? on (it|them)/i.test(bare)) want("counters");
     // Self-named cards (Alex, 3 Dec 2026): a card whose text counts or fetches other copies of itself wants several copies in
@@ -834,7 +849,7 @@ function buildBundle(state, kind, p, opts = {}) {
 
   if (style === "splash") {
     // A strong single-pip card from a third color, a way to cast it, and a card in your colors.
-    const off = add(splashOffs(), (c) => nw(c) * (c.pu - 3));
+    const off = add(splashOffs().filter((c) => c.pu >= cfg.splashMinPu), (c) => nw(c) * (c.pu - 3));
     if (off) {
       splash = splashColor(off, plan);
       const fixer = add(cached("fix:" + key(plan) + splash, () => unseen(ix.fixers).filter((c) => fixesFor(c, splash) && fits(c, [...plan, splash]))), (c) => (c.land ? 3 : 1) * (1 + c.pu / 5));
@@ -928,7 +943,10 @@ function buildBundle(state, kind, p, opts = {}) {
       let done = 0;
       for (const i of swappable) {
         if (done >= (c.copies ? 2 : 1)) break;
-        const sw = weightedPick(r, sup.filter((x) => x !== c && !chosen.includes(x)), (x) => nw(x) * (0.4 + x.pu / 5));
+        // A set of copies that also names another card brings that card first (Alex: "Altanak plus two Say Its Name").
+        const others = c.copies && done === 0 && !state.pool.some((x) => x.name !== c.name && needs.some((t) => contributes(x, t)))
+          ? sup.filter((x) => x.name !== c.name && !chosen.includes(x)) : [];
+        const sw = weightedPick(r, others.length ? others : sup.filter((x) => x !== c && !chosen.includes(x)), (x) => nw(x) * (0.4 + x.pu / 5));
         if (!sw) break;
         chosen[i] = sw; done++;
       }

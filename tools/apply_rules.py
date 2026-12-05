@@ -64,7 +64,11 @@ for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt
             if k in ("pu", "ps"): c[k] = int(v)
             else:
                 cur = [] if how == "=" else list(c.get(k, []))
-                for t in v.split(","):
+                toks = []
+                for t in v.split(","):                 # a card: name may hold a comma ("card:Pako,_Arcane_Retriever")
+                    if t.startswith("_") and toks and toks[-1].startswith("card:"): toks[-1] += "," + t
+                    else: toks.append(t)
+                for t in toks:
                     if how == "-=": cur = [x for x in cur if x != t]
                     elif t not in cur: cur.append(t)
                 c[k] = cur

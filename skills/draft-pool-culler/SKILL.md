@@ -28,7 +28,7 @@ python3 tools/cull_report.py /tmp/cull.md
 
 It gives each category's count, its five highest-scored cards and five at random. Read them. If a category catches cards that clearly don't fit its title (a pump spell with a color rider counted as a hoser; "each opponent" on a card that plays the same against one), narrow its function and rerun. A clean batch costs Alex less time than a broad one.
 
-Add a category when evidence points at a kind of card none covers: Alex flags several cards of one kind as "Shouldn't be in the card pool", critics report cull findings that share a reason, or the tag health report shows payoffs whose need can never be met. Keep each one about *why the card doesn't belong*.
+Add a category when evidence points at a kind of card none covers: Alex flags several cards of one kind as "Shouldn't be in the card pool", critics report cull findings that share a reason, or the tag health report shows payoffs whose need can never be met. Write it as a function with a one-line title, like the existing ones. Keep each one about *why the card doesn't belong*.
 
 ## 2. Make a batch
 
@@ -42,7 +42,7 @@ One batch per theme, so he can judge it with one question in mind. It writes `da
 
 Put the batch in a spreadsheet he can edit (a Sheet if the session offers one, importing the CSV; otherwise send the CSV). Tell him the count and the breakdown by reason, and that anything typed in the Spare column, or a deleted row, spares that card. Then stop: applying waits for him. In an unattended run, put the link under "Decisions for Alex" in the cycle report.
 
-Single cards need no batch: when Alex flags a card "Shouldn't be in the card pool" or names one in conversation, add it to `data/culls/cards.txt` with his reason. A single card that a playtest critic or the panel thinks nobody would play is not approved by that: add it to `data/culls/suggested.txt` (`Card | reason`), and the `suggested` category puts it in the next batch he reviews.
+Single cards need no batch: when Alex flags a card "Shouldn't be in the card pool" or names one in conversation, add it to `data/culls/cards.txt` with his reason. That is approval for that card only. A single card that a playtest critic or the panel thinks nobody would play is not approved by that: add it to `data/culls/suggested.txt` (`Card | reason`), and the `suggested` category puts it in the next batch he reviews.
 
 ## 4. Apply his decisions
 

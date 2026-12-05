@@ -86,6 +86,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 | Offers with no card in the pool's main color; added in cycle 003 | 3.8-5.6% | 0.1-0.4% after cycle 003 | under 3% |
 | What a just-taken card points at (a need or want the pool has nothing else for), on offer within two picks; added in cycle 004 | 53-58% | 84% after cycle 004 | 75% or more |
 | Suggested deck's average mana value; added in cycle 004 | 3.45-3.51 | 3.00-3.04 after cycle 004 | 3.2 or less |
+| Share of the synergy and loyal drafters' deck cards that are supported synergy cards (worth 1.5 more in the deck than alone); guardrail since cycle 005 | 23% in cycle 002 | 19-21% at the start of cycle 005 | 17% or more |
 
 - **Agreement with Alex**: `node tools/check_examples.mjs` (share of his is-tags and needs the pipeline produces by itself; held-out `split: test` examples are the honest number).
 - **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).

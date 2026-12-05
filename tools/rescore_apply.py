@@ -27,7 +27,13 @@ for f in files:
         try: pu, ps = map(int, p[1].replace("→", " ").replace("->", " ").replace("/", " ").split()[:2])
         except (ValueError, IndexError): print(f"{os.path.basename(f)}:{n} unreadable: {line[:70]}"); continue
         if p[0] not in key: print(f"{os.path.basename(f)}:{n} card not on the sheet: {p[0]}"); continue
-        raw_needs = [t.strip() for t in (p[2] if len(p) > 2 else "").split(",") if t.strip() and t.strip() not in ("-", "none")]
+        raw_needs = []
+        for t in (p[2] if len(p) > 2 else "").split(","):
+            t = t.strip()
+            if not t or t in ("-", "none"): continue
+            # a card: name may hold a comma: "card:Pako,_Arcane_Retriever" or "card:Pako, Arcane_Retriever"
+            if raw_needs and raw_needs[-1].startswith("card:") and (t.startswith("_") or not any(ch in t for ch in ":-") and t[:1].isupper()): raw_needs[-1] += ",_" + t.lstrip("_").replace(" ", "_")
+            else: raw_needs.append(t)
         needs = []
         for t in raw_needs:
             if t.startswith("?"): wanted[p[0]].append(t.lstrip("?: ").lower()); continue      # a need no tag covers yet

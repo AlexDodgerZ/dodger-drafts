@@ -2,22 +2,24 @@
 
 Work the improvement cycle draws from. Add items at the bottom; delete them when done (the cycle report records what was done).
 
-## Done in cycle 004
-Alex's answers applied (batch 004 cut, graveyard effects, no automatic deck). Every card with rules text read for needs and wants (`data/needs/read.txt`); experiments 009 (curve) and 010 (sooner rather than later) kept; guardrails are 15; tags `auras`, `cycling`, `treasure`, `defender`, `gold`.
+## Done in cycle 005
+Alex's four answers applied (curve stays; all 469 "needs something, scores equal" cards paneled, 364 got a gap; splash bundles keep a seat a quarter of the time; what a token does, its maker does). Judgment calls are now made in the cycle and listed in the report. Experiment 011 not kept, 012 kept; guardrails are 16.
 
 ## Next
-- **Supported synergy cards in decks fell two cycles running** (synergy drafter 23.2% -> 21.3% -> 20.3%; loyal 24.4% -> 20.5% in cycle 004) with no guardrail on it. Find the cause before another offer change: run the sim with one setting off at a time (`deckLean`, `deckTopCap`, `mvWeight`, `specificFirst`, `deckCreatureFloor`, `threadByWeight`). Alex cares about themes, so this is the first thing to do.
-- **448 cards a reader says need something, with equal scores**: the panel gave a gap to 44 of 60 sampled. Queue 120 a cycle (list: cards with `rneeds` and `ps == pu` in `data/cards.json`), or all at once if Alex says so (asked in the cycle 004 report).
-- **Splash and flex bundles have nearly vanished** (critic C05, cycle 004: one of each in 480 offers): the thread slot gives up those seats first and the pool almost always has a thread. Asked Alex whether he misses them.
-- **Treasure makers as fixing**: 145 of 330 carry the role. Asked Alex. A rule either way would make the deck builder's splash consistent.
-- **Speed**: an offer takes about 70 ms (was 41) and the first about 1.1 s (was 0.5 s) now that 16,750 cards carry wants. Limit is 100 ms. Look at `themeCards` and the index build.
+- **Most-offered card is creeping up** (6.7% → 7.5-8.2% in cycle 005; limit 10%): cheap cards that supply many wants (Impulsive Pilferer, Minion Missile, Bone Shards, Macabre Waltz, Rakdos Guildmage). The nod and thread weights should lean harder away from cards already seen often.
+- **Splash cost to the power drafter**: at `splashKeep` 0.5 it lost about five points of viable decks; shipped at 0.25. If Alex wants more splashes, first make the splash bundle carry two on-color playables.
+- **The thread slot at picks 3-5 can go to a minor one-card need in off colors** while the pool's main theme gets no bundle (critic C02, cycle 005, seed 326192 picks 4-5: landfall for one card, then three black spells for Doomskar Oracle). Early in a draft thread strengths are close, so the weighted draw is nearly random. Candidate experiment: before pick 6, weight by strength to a higher power, or require the thread's owner to fit the pool's colors.
+- **Splash bundles come late and are often not usable** (critics C02, C03, C05: pick 12, or two in a row, or no card worth it). The off-color card must now score 6 or more. Still open: none before pick 7, and a "spike" bundle can carry an off-color card without fixing.
+- **Supported synergy cards in decks** now has a guardrail (17%). The curve costs the synergy drafter about two points of it (experiment 011); softening the curve for build-arounds did not bring it back.
+- **Rules still open from critics**: reanimation spells want big creatures; Gift tokens for the opponent count as yours; `colorless-mana` on cards that only sacrifice Scions (Deathless Behemoth); Compulsive Research tagged `opp-discard`; "first strike" and "double strike" payoffs (two-word keywords are not matched by `has:` yet).
+- **Card findings from cycle 005 critics not acted on** (single critic, medium confidence; queue for the panel): Hymn to Tourach, Detention Chariot, Spider Spawning, Drown in Filth, Waterbending Lesson, Mission Briefing, Jihad, Skrelv, Defector Mite, Tend the Sprigs, Scaled Herbalist, Living Terrain, Ninja Pizza, Ashenmoor Cohort, Galactic Wayfarer, Ral Zarek.
+- **Gaps waiting on a tag** (from the 469-card panel): creatures with activated abilities (Heartstone, Training Grounds), battle cards (Begin the Invasion), Room enchantments (Ghostly Keybearer), flashback cards as a need (Runic Repetition), a named planeswalker (Liliana's Scrounger).
+- **Speed**: an offer takes about 52 ms (limit 100) and the first about 1.0 s (was 0.5 s before 16,750 cards carried wants). Look at the index build if the first offer feels slow.
 - **Unread cards**: cards added to the pool after cycle 004 have no reading. `node tools/needs_pass.mjs count` shows how many; the needs-reader skill covers them.
 - **Reader ideas without a tag** (`data/needs/ideas.json`): untap effects (23), colorless creatures and spells (36), emptying your hand (25), differently named lands (18), Clue makers (11), deathtouch creatures (9), modal spells (9), high mana value cards (9).
-- **Rules left from cycle 004 critics**: reanimation spells want big creatures (116 cards; check what readers gave them first); "Blight N" without reminder text is not `minus-counters`; a list after "named" reads only the first name (Kaldra); Gift tokens for the opponent count as yours; enters triggers worded "if you cast it" count for blink (38 cards); `colorless-mana` on cards that only sacrifice Scions (Deathless Behemoth); Compulsive Research tagged `opp-discard`.
 - **One build-around can flood a draft**: four all-Equipment bundles, no creatures, in picks 5-7 after one Equipment card (C04 seed 156140). A thread bundle should carry bodies when the pool is short of them.
 - **Deck builder**: splashes at most two cards and without checking fixing; `splashColor` counts a hybrid pip as its first color.
 - **Needs for a keyword**: `defender` is a tag now. Menace creatures (Sonorous Howlbonder) still have none.
-- Critic C02 was stopped by Opus safeguards in cycle 004 (false positive); 12 drafts were played, not 14.
 - **Main-thread slot costs to watch** (experiment 007): the power drafter's viable decks, about 3 points; decks with 2-5 rares moved around between runs (75-91%), so measure at 150 drafts before reading anything into it.
 - **A permanent of another color** as a need (Dark Temper, critic C02 cycle 003): no tag.
 - `tools/discover.mjs compare` splits `card:` names that contain commas and shows the tail as a tag (`_the_thrice-called`). Panelists also drop commas from `card:` names; say how to write them in `docs/panel-brief.md`.
