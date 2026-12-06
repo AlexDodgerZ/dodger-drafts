@@ -21,6 +21,14 @@ def color_hoser(c):
         or re.search(rf"\b(destroy|damage to)\b[^.]*\b{BASIC}\b(?! card)", first) or "circle of protection" in c["name"].lower() or re.search(r"^rune of protection", c["name"].lower())
     return bool(hits) and not re.search(r"you control|from your (hand|graveyard)|choose one|gets? \+|additional|as an additional cost|rather than pay|choose a color", t)
 
+def sturdy(c):
+    """A cheap body with a big back end: Alex spared these in batch 007 (16 of 154: Aegis Turtle 0/5 for one, Grizzled Leotau
+    1/5 for two, Kami of Old Stone 1/7 for four). Toughness two or more above the mana value with some power, or four above."""
+    try: p, t = int(c["pt"][0]), int(c["pt"][1])
+    except Exception: return False
+    mv = c.get("cmc") or 0
+    return (t >= mv + 2 and p >= 1) or t >= mv + 4
+
 MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense with several opponents
     ("goad", r"\bgoad(s|ed)?\b"), ("voting", r"\bvotes?\b|council's dilemma|will of the council|secret council"), ("monarch", r"\bmonarch\b"),
     ("myriad", r"\bmyriad\b"), ("melee", r"\bmelee\b"), ("undaunted", r"\bundaunted\b"), ("tempting offer", r"tempting offer"), ("join forces", r"join forces"),
@@ -71,7 +79,7 @@ CATEGORIES = {
     "commander-only": ("Partner, Friends forever, Background, Doctor's companion, or commander in the reminder text (any score)", commander_only, False),
     "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser, True),
     "score-1-no-upside": ("Scored 1 with no supported score above it", lambda c: c["pu"] == 1 and c["ps"] == 1 and not c.get("land"), True),
-    "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower", lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2, True),
+    "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower", lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2 and not sturdy(c), True),
     "low-confidence-weak": ("Cards the annotators were unsure about and scored 2 or lower", lambda c: bool(c.get("low")) and c["ps"] <= 2, True),
 }
 ACTIVE = dict(CATEGORIES)
