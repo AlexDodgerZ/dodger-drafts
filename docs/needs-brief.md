@@ -97,6 +97,13 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   A color asked of creatures is `has:creature+blue`, not a devotion. Snow lands are `has:land+snow`; snow permanents
   `has:permanent+snow`. "Enchantment creatures" are `has:enchantment+creature`. A sacrifice of one creature type ("sacrifice
   a Merfolk") is that tribe's want and nothing else.
+- **Cycle 009.** Supply has a strength. A card that mills two once, loots once or makes one token is a *light* supplier:
+  it still counts, and the offers bring the ones that keep doing it first. So do not drop a want because its usual suppliers
+  are thin; the engine ranks them. A payoff for milling ("whenever a player mills") mills nothing; a card that only rewards
+  +1/+1 counters puts none. A discard that takes one kind of card ("discard a creature card") is not an outlet for the
+  rest. Revolt wants a sacrifice outlet (something has to leave), not fodder. Exploit and casualty want creature tokens. A
+  card whose only mention of a creature type is the token it makes does not want that type. "Tap or untap target creature"
+  and detain are tappers. Mutagen makers and "target creature you control explores" are `counter-giver`.
 - **Cycle 008.** A creature type wanted as *cards or spells* ("search for a Goblin card", "whenever you cast a Spirit
   spell") is `has:goblin`, `has:spirit`: a token of the type does not meet it. "Sorcery card" with no mention of instants
   is `has:sorcery` (and `has:instant` the other way); "instant or sorcery with mana value 2 or less" is

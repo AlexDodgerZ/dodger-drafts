@@ -1,0 +1,273 @@
+P001a | Y | big creature to discard that returns itself to hand from the graveyard
+P001b | W | creature card with a graveyard use, but small value to discard
+P001c | Y | returns the discarded creature card to the battlefield
+P001d | Y | reanimates the discarded creature card
+C001 | wrong: - | missing: -
+P002a | Y | the named card
+P002c | Y | the named card
+C002 | wrong: - | missing: -
+P003a | Y | Gideon planeswalker turns on the untap
+P003b | Y | Gideon planeswalker turns on the untap
+P003c | Y | tap ability worth untapping
+P003d | Y | several tap abilities worth untapping
+C003 | wrong: - | missing: -
+P004a | Y | infect adds poison toward corrupted
+P004b | Y | infect adds poison toward corrupted
+P004c | Y | enters with +1/+1 counters to proliferate
+P004d | W | counters only when a creature died that turn
+C004 | wrong: - | missing: -
+P005a | W | tokens only on the crafted back face at seven mana
+P005b | W | copies a token; makes none without one
+C005 | wrong: - | missing: -
+P006a | W | makes tokens but needs a creature sacrificed first
+P006b | Y | Scion token is a fine creature to take the -1/-1 counter
+C006 | wrong: - | missing: creatures with undying or persist; -1/-1 counter payoffs
+P007a | Y | cheap instant to build storm count
+P007b | W | three-mana instant, clunky for chaining spells
+P007c | Y | one-mana instant raises storm count
+P007d | Y | cheap instant, flashback adds another spell
+C007 | wrong: - | missing: -
+P008a | Y | Aura enters for constellation and enchants a creature
+P008b | Y | nonlegendary enchantment for constellation and copying
+C008 | wrong: - | missing: Auras to put on your own creatures
+P009a | Y | permanently steals creatures
+P009b | W | steal lasts one turn only
+C009 | wrong: - | missing: -
+P010a | Y | undying returns after being sacrificed
+P010b | Y | afterlife leaves Spirits when sacrificed
+P010c | W | one token from a seven-mana spell
+P010d | W | one late token from the graveyard
+C010 | wrong: - | missing: -
+P011a | Y | multicolored spell
+P011b | Y | multicolored spell
+C011 | wrong: - | missing: -
+P012a | Y | adds a counter every turn, boosted by Samson
+P012b | Y | evolve counters get the extra counter
+P012c | Y | proliferate gets the extra counter
+P012d | Y | proliferate gets the extra counter
+C012 | wrong: - | missing: -
+P013a | W | one-shot counters for the death proliferate
+P013b | W | counters only on Advisors, conditional
+P013c | Y | free sac outlet triggers its death proliferate
+P013d | Y | sac outlet triggers its death proliferate
+C013 | wrong: - | missing: -
+P014a | Y | untapping it gives more mana
+P014b | Y | untapping reuses its tap ability
+C014 | wrong: - | missing: ways to deal damage to your own creature
+P015a | W | gets counters only on some attacks
+P015b | Y | adapt reliably gives it +1/+1 counters
+C015 | wrong: - | missing: -
+P016a | Y | unearth creature wants to be discarded
+P016b | W | graveyard cast only at max speed
+C016 | wrong: - | missing: madness cards to discard
+P017a | Y | proliferate adds quest counters
+P017b | Y | proliferate adds quest counters
+C017 | wrong: - | missing: -
+P018a | Y | enchantment adds to its power
+P018b | Y | enchantment creature adds to its power
+P018c | Y | artifact adds to its power
+P018d | Y | artifact adds to its power
+C018 | wrong: - | missing: -
+P019a | Y | battle to attack
+P019b | Y | battle to attack
+C019 | wrong: - | missing: -
+P020a | Y | flash creature cast on opponent's turn
+P020b | Y | flash creature cast on opponent's turn
+C020 | wrong: - | missing: -
+P121a | W | changeling counts as Goblin spell, technicality
+P121b | Y | Goblin spell
+C121 | wrong: - | missing: -
+P122a | Y | Spirit gets the counter
+P122b | Y | Spirit gets the counter
+P122c | W | flicker just resets its exile; little gain
+P122d | Y | enters trigger draws and adds counter again
+C122 | wrong: - | missing: -
+P123a | W | needs a token already to make the Beast
+P123b | W | tokens only under a narrow condition
+P123c | W | toughness 4 but too good to exploit
+P123d | N | toughness 1 bounces nothing
+C123 | wrong: - | missing: cheap walls or creatures with death triggers to exploit
+P124a | Y | lifelink gains life each turn
+P124b | Y | grants lifelink
+C124 | wrong: - | missing: -
+P125a | Y | death trigger pays off the sacrifice
+P125b | Y | leaves tokens when sacrificed
+P125c | Y | toughness 4 to sacrifice, plus death trigger
+P125d | Y | toughness 3 to sacrifice
+C125 | wrong: - | missing: -
+P126a | Y | the named card
+P126c | Y | the named card
+C126 | wrong: - | missing: -
+P127a | Y | tap ability to untap
+P127b | Y | tap abilities to untap
+C127 | wrong: - | missing: -
+P128a | Y | makes opponent discard
+P128b | Y | makes opponent discard three
+C128 | wrong: - | missing: -
+P129a | N | card already fills the graveyard; wants payoffs not more mill
+P129b | N | card already fills the graveyard; wants payoffs not more mill
+P129c | Y | flashback uses surveiled cards
+P129d | Y | flashback works from graveyard
+C129 | wrong: graveyard | missing: surveil payoffs; cards that count graveyard size
+P130a | Y | discard it, then use it from the graveyard
+P130b | Y | discard it, then cast with mayhem
+C130 | wrong: - | missing: -
+P131a | Y | lifelink to stay ahead on life
+P131b | W | lifegain only if opponent has green or white creature
+C131 | wrong: - | missing: -
+P132a | Y | puts a counter, it gets trample
+P132b | Y | Warrior that grows with counters
+P132c | Y | Warrior gets an extra counter
+P132d | Y | Warrior gets an extra counter
+C132 | wrong: - | missing: -
+P133a | Y | instant to flash back with minus three
+P133b | Y | sorcery to flash back with minus three
+P133c | W | graveyard use only at max speed
+P133d | Y | flashback card to loot away
+C133 | wrong: - | missing: -
+P134a | Y | mills five toward threshold
+P134b | Y | puts several cards in graveyard
+P134c | Y | discards each turn fill the graveyard
+P134d | W | connive needs targeting spells
+C134 | wrong: - | missing: -
+P135a | N | card does not care about artifact creatures
+P135b | N | card does not care about artifact creatures
+P135c | Y | rolls a die, triggers on 4 or higher
+P135d | Y | rolls a die every attack
+C135 | wrong: has:artifact+creature | missing: Treasure makers for extra dice
+P136a | N | Equipment is not a Clue or Food
+P136b | N | artifact creature, not a Clue or Food
+P136c | Y | partner, makes Clues and Food
+C136 | wrong: artifacts | missing: Clue makers; bigger creatures to train with
+P137a | Y | pays off for hitting the player
+P137b | Y | hits the player, and sacrifices itself for a drain
+P137c | Y | sac outlet triggers the drain
+P137d | Y | sac outlet triggers the drain
+C137 | wrong: - | missing: -
+P138a | Y | taps an opposing creature each attack
+P138b | Y | taps target creature
+C138 | wrong: - | missing: -
+P139a | Y | taps an opposing creature each attack
+P139b | Y | repeatable tapper
+C139 | wrong: - | missing: -
+P140a | W | one token, once
+P140b | W | token only sometimes on combat damage
+P140c | Y | green creature
+P140d | Y | green creature
+C140 | wrong: - | missing: -
+P141a | W | loots only on artifact spells
+P141b | Y | surveils on each noncreature spell
+P141c | Y | sorcery for the graveyard count
+P141d | Y | instant and sorcery for the graveyard count
+C141 | wrong: - | missing: -
+P142a | Y | Vehicle enters with extra counters
+P142b | Y | Vehicle enters with extra counters
+C142 | wrong: - | missing: creatures with power 3 or more to crew it
+P143a | Y | Human spell
+P143b | Y | Human spell
+C143 | wrong: - | missing: -
+P144a | Y | sinks spare green mana
+P144b | Y | sinks spare mana
+P144c | Y | X spell for the extra mana
+P144d | Y | X spell for the extra mana
+C144 | wrong: - | missing: -
+P145a | N | steals, does not kill
+P145b | W | 1 damage kills only small creatures
+C145 | wrong: - | missing: kill spells and burn; Rat makers
+P146a | Y | discard puts Me in the graveyard and draws extra
+P146b | Y | discards and refills hand
+P146c | W | mills one card at a time
+P146d | Y | dumps four cards into graveyard
+C146 | wrong: - | missing: card draw to have cards to discard
+P147a | Y | makes Saprolings
+P147b | Y | makes a Saproling
+C147 | wrong: - | missing: -
+P148a | Y | flier survives the ground sweep
+P148b | W | only the transformed face flies
+C148 | wrong: - | missing: -
+P149a | Y | kills an opponent's creature
+P149b | Y | opponent's creatures die
+C149 | wrong: - | missing: -
+P150a | Y | Adventure card
+P150b | Y | Adventure card
+C150 | wrong: - | missing: -
+P151a | Y | Equipment to attach
+P151b | Y | Equipment to attach
+C151 | wrong: - | missing: -
+P152a | Y | makes it unblockable
+P152b | Y | gives it flying
+P152c | W | tempts only if countered spell was legendary
+P152d | Y | tempts on death
+C152 | wrong: - | missing: -
+P153a | N | it needs ways to tap or untap it, not tap abilities
+P153b | N | it needs ways to tap or untap it, not tap abilities
+P153c | Y | three counters to double
+P153d | Y | counters to double
+C153 | wrong: tap-ability | missing: ways to tap it, like Vehicles to crew; untap effects
+P154a | Y | discard it, flash back for two cards
+P154b | Y | discard it, flash it back
+C154 | wrong: - | missing: -
+P155a | W | two-mana spell, small pump
+P155b | Y | huge mana value pump
+C155 | wrong: - | missing: flash creatures and instants to pump in combat
+P156a | Y | Germ token to sacrifice for a Beast
+P156b | W | makes one token by sacrificing creatures
+C156 | wrong: - | missing: -
+P157a | W | one mana spent, one token
+P157b | Y | lots of mana spent, many tokens
+C157 | wrong: - | missing: X spells to pour mana into
+P158a | Y | artifact to exile for craft
+P158b | Y | artifact for craft, leaves another artifact
+P158c | W | loots but needs artifact cards to discard
+P158d | W | rummages but needs artifact cards to discard
+C158 | wrong: - | missing: -
+P159a | W | one-time X ability, needs blue
+P159b | N | colored exhaust cost; its colorless mana cannot pay
+P159c | N | UU cost; its colorless mana cannot pay
+P159d | Y | generic part payable with its mana
+C159 | wrong: - | missing: Equipment and Clues with generic activation costs
+P160a | Y | toughness greater than power triggers it
+P160b | Y | toughness greater than power triggers it
+C160 | wrong: - | missing: -
+P161a | Y | fetches extra lands
+P161b | Y | puts an extra land onto battlefield
+C161 | wrong: - | missing: -
+P162a | Y | free sacrifice after hard-casting
+P162b | Y | sacrifice for leave trigger
+C162 | wrong: - | missing: flicker or bounce to reuse the leave trigger
+P163a | Y | Goblin to sacrifice
+P163b | Y | Goblin that leaves a Treasure
+P163c | N | makes the opponent sacrifice; nothing for me
+P163d | N | not a Goblin; cannot be sacrificed to it
+C163 | wrong: sacrifice | missing: -
+P164a | Y | grows when it connects
+P164b | W | already flies; grant wasted
+C164 | wrong: - | missing: -
+P165a | Y | menace plus single-block limit makes it unblockable
+P165b | W | already flies
+C165 | wrong: - | missing: -
+P166a | Y | loots every turn
+P166b | Y | puts three cards in graveyard
+P166c | Y | puts cards in graveyard
+P166d | Y | mills four
+C166 | wrong: - | missing: -
+P167a | N | graveyard ability needs a Bolas planeswalker
+P167b | Y | unearth card to discard
+P167c | Y | mills it into the graveyard for its ability
+P167d | W | self-mill two at a cost
+C167 | wrong: - | missing: -
+P168a | Y | gives it menace and then counters
+P168b | N | counters only on itself
+P168c | Y | proliferate reloads its counter
+P168d | Y | proliferate up to four times
+C168 | wrong: - | missing: -
+P169a | Y | mills five toward instant and sorcery
+P169b | W | mills only when double-faced artifact enters
+P169c | Y | discards hand, is an instant itself
+P169d | Y | loots spells into the graveyard
+C169 | wrong: - | missing: -
+P170a | Y | proliferate counts many permanents
+P170b | Y | proliferate counts many permanents
+P170c | Y | puts a counter each attack
+P170d | Y | puts a counter per artifact entering
+C170 | wrong: - | missing: -

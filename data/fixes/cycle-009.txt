@@ -1,0 +1,43 @@
+# Cycle 009. Panel moves are appended by tools/rescore_apply.py.
+Scarscale Ritual | needs-=minus-counters | audit cycle-009, three auditors: its -1/-1 counter is a cost; more -1/-1 sources do nothing for it
+Urborg Panther | needs-=death-trigger needs-=tokens | audit cycle-009, three auditors: it sacrifices itself and two named cards for Spirit of the Night
+Elite Vanguard | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it from a cull of creatures scored 2 or lower: he thinks it is playable
+Nyxborn Courser | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it from a cull of creatures scored 2 or lower: he thinks it is playable
+Yawgmoth's Agenda | pu=4 ps=5 needs=graveyard | panel: 3/5 5/5 4/6 (was 2/2); queued because: critic C02: Scored 3->5 with the gap resting on needs graveyard/mill/discard, but its own 
+Semester Foreseer // Peer Review | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 7/7); queued because: critic C02: Scored 7 flat: a 4-mana 3/4 with surveil 1 plus one prepared copy of a 3-mana 
+Twinblade Assassins | pu=5 ps=6 needs=sacrifice | panel: 5/6 5/6 5/6 (was 5/5); queued because: critic score finding, cycle 008
+Honden of Infinite Rage | pu=5 ps=7 needs=tribe-shrine | panel: 5/7 5/7 5/7 (was 5/6); queued because: critic score finding, cycle 008
+Kinsbaile Balloonist | pu=3 ps=5 needs=big-creatures | panel: 4/5 4/5 3/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'saboteur'
+Garza's Assassin | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Kasmina, Enigma Sage | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'spells'
+Glassblower's Puzzleknot | pu=2 ps=4 needs=energy | panel: 1/3 2/4 2/4 (was 2/2); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Cowed by Wisdom | pu=2 ps=2 | panel: 2/2 2/2 2/3 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Consulate Crackdown | pu=1 ps=1 | panel: 1/1 1/1 1/1 (was 2/2); queued because: annotator marked low confidence
+Fateful Handoff | pu=2 ps=2 | panel: 2/2 2/4 2/3 (was 3/3); queued because: annotator marked low confidence
+Merieke Ri Berit | pu=6 ps=8 needs=sac-outlet | panel: 7/8 7/8 8/8 (was 6/6); queued because: annotator marked low confidence
+Disciple of Caelus Nin | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: annotator marked low confidence
+Season of Loss | pu=5 ps=7 needs=graveyard | panel: 6/7 6/7 5/7 (was 5/6); queued because: annotator marked low confidence
+Gate Smasher | pu=2 ps=5 needs=high-toughness | panel: 3/5 3/5 2/4 (was 2/3); queued because: annotator marked low confidence
+Angelic Arbiter | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: annotator marked low confidence
+Fraying Omnipotence | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: annotator marked low confidence
+Nyxathid | pu=4 ps=7 needs=opp-discard | panel: 6/7 5/7 5/7 (was 4/5); queued because: annotator marked low confidence
+Merciless Eviction | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: annotator marked low confidence
+Benevolent Offering | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: annotator marked low confidence
+Mindwrack Demon | pu=6 ps=7 needs=graveyard | panel: 6/7 6/7 7/8 (was 3/7); queued because: annotator marked low confidence
+Brash Taunter | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 4/5); queued because: annotator marked low confidence
+Evil Eye of Orms-by-Gore | pu=3 ps=3 | panel: 3/3 3/4 3/3 (was 2/2); queued because: annotator marked low confidence
+River Song | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: annotator marked low confidence
+Gravespawn Sovereign | pu=2 ps=6 needs=tribe-zombie | panel: 2/6 2/6 2/6 (was 1/4); queued because: annotator marked low confidence
+Fiend Artisan | pu=4 ps=7 needs=graveyard,tokens | panel: 4/7 4/7 4/7 (was 4/7); queued because: annotator marked low confidence
+Neglected Heirloom // Ashmouth Blade | needs=has:creature+transform | critic C02 cycle 009 (seed 516751): it flips only when the equipped creature transforms
+Herald of the Forgotten | needs=cycling | critic C02 cycle 009 (seed 780758): returns permanents with cycling; its gap rested on graveyard and ramp
+Zenith Flare | needs=cycling | critic C02 cycle 009 (seed 780758): counts cards with cycling in the graveyard
+Erdwal Illuminator | needs-=artifacts | critic C03 cycle 009 (seed 954568): wants investigate, not artifacts
+Gemstone Mine | needs-=multicolor | critic C04 cycle 009 (seed 348198): it gives fixing, it does not ask for it
+Dark Temper | needs-=devotion-B needs+=has:permanent+black | critic C04 cycle 009 (seed 348198): one black permanent turns it on
+Persistent Specimen | needs-=sacrifice needs+=sac-outlet | critic C05 cycle 009 (seed 900029): it is the fodder
+Jadar, Ghoulcaller of Nephalia | needs-=sacrifice needs+=sac-outlet | critic C05 cycle 009 (seed 900029): it makes its own fodder each turn
+Caprichrome | needs-=sacrifice needs+=artifacts | critic C02 cycle 009 (seed 780758): devour artifact eats only artifacts
+Three Tree Scribe | needs-=tokens | critic C02 cycle 009 (seed 780758): triggers on leaving without dying; tokens that die do nothing
+Sorcerer of the Fang | roles-=removal | critic C02 cycle 009 (seed 516751): its damage reaches only opponents and planeswalkers
+Ozox, the Clattering King | needs-=card:Ozox,_the_Clattering_King | critic C01 cycle 009 (seed 796233): legendary, and it only returns itself

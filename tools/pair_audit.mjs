@@ -15,7 +15,7 @@
 // Answers go in data/audit/RUN/A1.txt:   P012a | Y | reason     (one line per pair: Y yes, W weak, N no)
 //                                        C012 | wrong: tag, tag or - | missing: plain words or -
 import fs from "node:fs";
-import { prepareCards, contributes, fits, rng } from "../engine/engine.js";
+import { prepareCards, contributes, fits, rng, supplyWeight } from "../engine/engine.js";
 const root = new URL("..", import.meta.url).pathname;
 const argv = process.argv.slice(2);
 const flag = (name) => { const i = argv.indexOf(name); if (i < 0) return null; const v = argv[i + 1]; argv.splice(i, 2); return v; };
@@ -72,7 +72,7 @@ if (cmd === "sheet") {
       const near = all.filter((x) => t.startsWith("card:") || !c.colors.length || !x.colors.length || x.colors.some((y) => c.colors.includes(y)));
       const from = near.length >= 2 ? near : all;
       const got = [];
-      for (let tries = 0; tries < 60 && got.length < Math.min(2, from.length); tries++) { const x = pick(from); if (!got.includes(x) && r() < (W[x.rarity] ?? 1)) got.push(x); }
+      for (let tries = 0; tries < 60 && got.length < Math.min(2, from.length); tries++) { const x = pick(from); if (!got.includes(x) && r() < (W[x.rarity] ?? 1) * supplyWeight(x, t)) got.push(x); } // light suppliers as rarely as the offers bring them
       got.forEach((x, j) => {
         const pid = "P" + id + "abcdef"[i * 2 + j];
         key["C" + id].pairs[pid] = { tag: t, supplier: x.name };

@@ -1,0 +1,284 @@
+P001a | Y | discard it to pump, it returns itself from graveyard to hand
+P001b | Y | creature card with a graveyard ability, good discard fodder
+P001c | Y | reanimates the creature card you discarded
+P001d | Y | returns a discarded creature card to the battlefield
+C001 | wrong: - | missing: ways to draw extra creature cards to discard
+P002a | Y | the named card it asks for
+P002c | Y | the named card it asks for
+C002 | wrong: - | missing: -
+P003a | Y | Gideon planeswalker enables the untap
+P003b | Y | Gideon planeswalker enables the untap
+P003c | Y | tap ability worth untapping
+P003d | Y | several tap abilities worth untapping
+C003 | wrong: - | missing: -
+P004a | Y | infect adds poison for corrupted and proliferate
+P004b | Y | infect adds poison for corrupted and proliferate
+P004c | Y | +1/+1 counters to proliferate
+P004d | Y | puts +1/+1 counters to proliferate
+C004 | wrong: - | missing: -
+P005a | W | tokens only after a seven-mana craft
+P005b | W | copies a token but needs one already
+C005 | wrong: - | missing: -
+P006a | Y | makes several small tokens to take the counter
+P006b | Y | Scion token takes the -1/-1 counter
+C006 | wrong: - | missing: creatures that shrug off -1/-1 counters (persist, high toughness)
+P007a | Y | cheap instant adds storm count
+P007b | Y | instant adds storm count
+P007c | Y | one-mana instant adds storm count
+P007d | Y | cheap instant, flashback adds another
+C007 | wrong: - | missing: -
+P008a | Y | Aura triggers constellation and enchants for the copy trigger
+P008b | Y | nonlegendary enchantment to trigger and copy
+C008 | wrong: - | missing: Auras to put on its own creatures
+P009a | Y | permanent steal counts as a permanent you don't own
+P009b | N | control only until end of turn; Arvinox needs lasting ownership mismatch
+C009 | wrong: - | missing: -
+P010a | Y | undying returns after sacrifice
+P010b | Y | leaves two fliers when sacrificed
+P010c | Y | token body to sacrifice
+P010d | Y | token from graveyard is sacrifice fodder
+C010 | wrong: - | missing: -
+P011a | Y | multicolored spell makes a Human
+P011b | Y | multicolored spell makes a Human
+C011 | wrong: - | missing: -
+P012a | Y | repeatable +1/+1 counters get doubled up
+P012b | Y | evolve counters get the extra one
+P012c | Y | proliferate gives one more counter each
+P012d | Y | proliferate gives one more counter each
+C012 | wrong: - | missing: -
+P013a | W | one-shot counters for the proliferate
+P013b | W | counters only on Advisors when opponent discards or mills
+P013c | Y | sacrifice outlet to trigger death proliferate
+P013d | Y | sacrifice outlet to trigger death proliferate
+C013 | wrong: - | missing: -
+P014a | Y | tap-for-mana creature worth untapping
+P014b | Y | tap ability worth untapping
+C014 | wrong: - | missing: ways to damage it yourself (fight, pingers)
+P015a | W | counters only on itself and only sometimes
+P015b | Y | adapt gives itself counters to fight with
+C015 | wrong: - | missing: -
+P016a | Y | discarded, it unearths back
+P016b | W | graveyard cast only at max speed
+C016 | wrong: - | missing: -
+P017a | Y | proliferates quest counters
+P017b | Y | taps on attack, proliferates quest counters
+C017 | wrong: - | missing: -
+P018a | Y | enchantment adds power
+P018b | Y | enchantment creature adds power
+P018c | Y | cheap artifact adds power
+P018d | Y | cheap artifact adds power
+C018 | wrong: - | missing: -
+P019a | Y | a battle to attack
+P019b | Y | a battle to attack
+C019 | wrong: - | missing: -
+P020a | Y | flash spell on opponent's turn
+P020b | Y | flash spell on opponent's turn
+C020 | wrong: - | missing: -
+P071a | Y | sacrifice the stolen creature
+P071b | Y | sacrifice stolen creature after attacking
+C071 | wrong: - | missing: creatures with the biggest power on the table
+P072a | Y | discard creature cards into the graveyard
+P072b | Y | discard creature cards into the graveyard
+P072c | W | only unplayed cards reach the graveyard
+P072d | Y | puts three cards into your graveyard
+C072 | wrong: - | missing: big creature cards worth copying
+P073a | Y | a Lesson to learn
+P073b | Y | a Lesson to learn
+P073c | Y | sacrifice outlet triggers learn
+P073d | Y | sacrifice outlet triggers learn
+C073 | wrong: - | missing: -
+P074a | W | scry only with spell mastery
+P074b | Y | enters with scry 2
+C074 | wrong: - | missing: surveil cards
+P075a | Y | ETB to blink with its ability
+P075b | Y | strong ETB to blink
+P075c | Y | creature activated ability draws a card
+P075d | Y | creature activated ability draws a card
+C075 | wrong: - | missing: -
+P076a | Y | 2/4 deals 4 with it
+P076b | Y | 2/4 deals 4 with it
+C076 | wrong: - | missing: -
+P077a | Y | repeatable self-mill puts it in graveyard
+P077b | Y | mills you on damage
+P077c | Y | loot to discard it
+P077d | W | loot only when a creature dies
+C077 | wrong: - | missing: -
+P078a | Y | activated ability to copy
+P078b | Y | activated ability to copy
+C078 | wrong: - | missing: -
+P079a | Y | discard it to the graveyard
+P079b | W | loot only at max speed
+P079c | Y | self-mill on creature death
+P079d | Y | repeatable self-mill
+C079 | wrong: - | missing: -
+P080a | Y | snow permanent adds size
+P080b | Y | snow permanent, also snow mana
+P080c | Y | snow creature adds size
+P080d | Y | snow creature adds size
+C080 | wrong: - | missing: -
+P081a | Y | enchantment card to return
+P081b | N | in graveyard it is a battle, not an enchantment
+P081c | Y | artifact that sacrifices itself, worth returning
+P081d | Y | artifact to return
+C081 | wrong: - | missing: artifacts or enchantments that sacrifice themselves for value
+P082a | Y | another Ring tempts source
+P082b | Y | repeated Ring tempts
+C082 | wrong: - | missing: -
+P083a | Y | morph enters face down
+P083b | Y | manifests a face-down creature
+C083 | wrong: - | missing: -
+P084a | Y | sacrifice outlet triggers its death
+P084b | Y | sacrifice outlet triggers its death
+P084c | W | counters only on itself, no payoff for the counter
+P084d | W | gives a counter, doesn't reward counters
+C084 | wrong: - | missing: -
+P085a | Y | sweeper makes permanents leave before attack
+P085b | W | destroys only blockers, after the attack trigger
+P085c | Y | dies and returns, makes permanents leave
+P085d | Y | thrull tokens and itself to sacrifice
+C085 | wrong: - | missing: flicker or bounce to use before attacking
+P086a | Y | gains 2 life
+P086b | Y | gains 2 life
+C086 | wrong: - | missing: ways to pay or lose life yourself
+P087a | N | needs untappers or ways to tap it, not tap abilities
+P087b | N | needs untappers or ways to tap it, not tap abilities
+C087 | wrong: tap-ability | missing: untap effects; ways to tap it (crew, convoke)
+P088a | Y | enchantment spell gains life
+P088b | Y | enchantment spell gains life
+C088 | wrong: - | missing: -
+P089a | Y | repeatable Robot tokens to sacrifice
+P089b | W | one token after six energy
+P089c | Y | draws when sacrificed
+P089d | Y | dies with value
+C089 | wrong: - | missing: -
+P090a | Y | artifact creatures give two poison each
+P090b | Y | toxic tokens give poison
+C090 | wrong: - | missing: -
+P091a | Y | suspend cards carry time counters to remove
+P091b | N | removing its time counters kills it sooner
+C091 | wrong: - | missing: -
+P092a | Y | mills ten for creature cards
+P092b | Y | mills four
+P092c | Y | discard puts creature cards in graveyard
+P092d | W | Blood only after opponent creatures die
+C092 | wrong: - | missing: -
+P093a | Y | changeling is an Ally
+P093b | Y | Ally
+C093 | wrong: - | missing: -
+P094a | Y | artifact spell for energy
+P094b | Y | artifact spell for energy
+P094c | W | surveil might bin an artifact
+P094d | W | loot might bin an artifact
+C094 | wrong: - | missing: -
+P095a | Y | Adventure card discounted
+P095b | Y | Adventure card discounted
+C095 | wrong: - | missing: -
+P096a | Y | castable from graveyard after discarding hand
+P096b | Y | flashback after discarding hand
+P096c | Y | noncreature spell adds oil
+P096d | Y | noncreature spell adds oil
+C096 | wrong: - | missing: -
+P097a | Y | crew taps it to gain life
+P097b | Y | crew taps it to gain life
+P097c | N | can't tap it; taps power 3 or less
+P097d | N | its own tap ability, doesn't tap Shuttle Ace
+C097 | wrong: tap-ability | missing: ways to tap it (convoke, tap-cost spells)
+P098a | Y | artifact to sacrifice
+P098b | Y | artifact to sacrifice
+P098c | Y | token to sacrifice, pays off deaths
+P098d | Y | leaves a token, unearths
+C098 | wrong: - | missing: high-power creatures to sacrifice for Treasure
+P099a | Y | discard it to unearth
+P099b | Y | discard outlet bins it
+P099c | N | sacrifices only Auras, not creatures
+P099d | Y | sacrifice outlet for its token
+C099 | wrong: - | missing: -
+P100a | W | one-mana spell returns for one damage
+P100b | W | two-mana spell returns for two damage
+C100 | wrong: - | missing: expensive instants and sorceries
+P101a | Y | lore counters each deal damage
+P101b | N | plain anthem, puts no counters
+P101c | Y | puts counters repeatedly
+P101d | Y | puts counters repeatedly
+C101 | wrong: enchantments | missing: -
+P102a | Y | repeatable self-mill fills to seven
+P102b | Y | self-mill fills graveyard
+P102c | Y | a Rat
+P102d | Y | changeling Rat
+C102 | wrong: - | missing: -
+P103a | Y | loots instants into graveyard
+P103b | N | exiles discarded cards from the graveyard
+P103c | Y | repeatable self-mill
+P103d | Y | self-mill four
+C103 | wrong: - | missing: expensive instants and sorceries
+P104a | W | needs scry to use from graveyard
+P104b | Y | discard it, harmonize from graveyard
+P104c | Y | tap ability worth untapping
+P104d | Y | tap ability worth untapping
+C104 | wrong: - | missing: -
+P105a | N | colorless mana only for artifacts
+P105b | W | delayed colorless mana, needs a Wizard
+C105 | wrong: - | missing: -
+P106a | Y | returns itself after Class damage
+P106b | W | return needs two Treasures
+P106c | Y | repeatable discard for level 2 damage
+P106d | W | one-time hand discard
+C106 | wrong: - | missing: -
+P107a | Y | enchantment adds size
+P107b | Y | creature, later Aura, adds size
+C107 | wrong: - | missing: -
+P108a | Y | Vehicle to find
+P108b | Y | Vehicle to find
+P108c | Y | Equipment to find
+P108d | Y | Equipment to find
+C108 | wrong: - | missing: Hero creatures
+P109a | Y | sacrifice the stolen creature
+P109b | Y | sacrifice the stolen creature
+C109 | wrong: - | missing: -
+P110a | W | reanimates Pirates only
+P110b | Y | reanimates discarded creatures
+P110c | Y | flashback after discard
+P110d | Y | disturb after discard
+C110 | wrong: - | missing: -
+P111a | Y | self-mill five
+P111b | W | mills only on combat damage from an eight-drop
+P111c | Y | repeatable discard outlet
+P111d | Y | loot on landfall
+C111 | wrong: - | missing: -
+P112a | Y | Equipment modifies
+P112b | Y | Equipment modifies
+P112c | Y | +1/+1 counter modifies
+P112d | Y | +1/+1 counters modify
+C112 | wrong: - | missing: Auras
+P113a | N | makes the opponent discard
+P113b | Y | discard outlet bins it
+P113c | Y | self-mill
+P113d | Y | puts two cards in your graveyard
+C113 | wrong: - | missing: sacrifice outlets
+P114a | N | temporary artifact copy, not creatures
+P114b | Y | repeatable creature tokens
+C114 | wrong: - | missing: -
+P115a | W | needs a completed dungeon
+P115b | Y | tutor into graveyard and unearth
+P115c | Y | self-mill
+P115d | Y | surveil fills graveyard
+C115 | wrong: - | missing: -
+P116a | Y | X spell
+P116b | Y | X spell
+P116c | Y | mana value 5
+P116d | Y | mana value 5
+C116 | wrong: - | missing: -
+P117a | N | own creatures dying doesn't grow it
+P117b | N | own creatures dying doesn't grow it
+P117c | Y | kills opposing x/1s
+P117d | Y | kills opposing creatures
+C117 | wrong: sacrifice | missing: effects that make the opponent sacrifice
+P118a | Y | ETB to replay
+P118b | Y | strong ETB to replay
+C118 | wrong: - | missing: -
+P119a | Y | 2/6 survives the damage
+P119b | Y | 0/4 survives the damage
+C119 | wrong: - | missing: creatures that like being damaged (enrage)
+P120a | Y | instant to copy, adds oil
+P120b | Y | instant/sorcery to copy, adds oil
+C120 | wrong: - | missing: -

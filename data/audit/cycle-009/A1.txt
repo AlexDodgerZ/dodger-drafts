@@ -1,0 +1,317 @@
+P001a | Y | discard a fat creature, Saga returns it to play
+P001b | Y | cheap reanimation for the creature card you discarded
+P001c | W | returns from graveyard only when a Dragon enters
+P001d | Y | discard it, then unearth it for two
+C001 | wrong: - | missing: -
+P002a | Y | the named card the second ability needs
+P002c | Y | the named card the second ability fetches
+P002e | Y | the named card the second ability needs
+C002 | wrong: death-trigger, tokens | missing: -
+P003a | Y | tap ability worth untapping for an extra counter
+P003b | W | its tap ability only pumps Assembly-Workers
+P003c | Y | Gideon planeswalker turns the untap ability on
+P003d | Y | Gideon planeswalker turns the untap ability on
+C003 | wrong: - | missing: -
+P004a | Y | infect tokens add poison toward corrupted
+P004b | Y | toxic 3 gets corrupted online fast
+P004c | W | only gets counters from tokens entering
+P004d | W | one counter, once
+C004 | wrong: - | missing: -
+P005a | Y | two tokens to pump
+P005b | W | one conditional token, costs another permanent
+C005 | wrong: - | missing: -
+P006a | N | persist with a -1/-1 counter does not return; anti-synergy
+P006b | N | puts -1/-1 on a target; nothing this card wants
+P006c | W | token only after gaining life
+P006d | W | one 1/1 token, only if kicked
+C006 | wrong: minus-counters | missing: creatures with +1/+1 counters to absorb the cost; payoffs for -1/-1 counters on your creatures
+P007a | Y | one-mana spell to raise storm count
+P007b | Y | one-mana instant to raise storm count
+P007c | Y | sorcery cast before it adds a copy
+P007d | Y | sorcery, can be cast twice with jump-start
+C007 | wrong: - | missing: -
+P008a | Y | cheap enchantment triggers constellation and replaces itself
+P008b | Y | enchantment triggers constellation
+C008 | wrong: - | missing: Auras to put on your creatures
+P009a | W | steals Equipment only if attached to the target
+P009b | W | control ends at end of turn; does not stay
+C009 | wrong: - | missing: -
+P010a | W | tokens only on turns you gained life
+P010b | Y | makes two creature tokens to sacrifice
+P010c | Y | dies into a token
+P010d | Y | afterlife leaves a flier behind
+C010 | wrong: - | missing: -
+P011a | Y | multicolored spell triggers it
+P011b | Y | multicolored spell triggers it
+C011 | wrong: - | missing: -
+P012a | W | one proliferate, once
+P012b | W | proliferate only if you whiff on lands
+P012c | Y | puts +1/+1 counters, doubled by Samson
+P012d | W | counters only from loyalty counters; slow mana sink
+C012 | wrong: - | missing: -
+P013a | Y | another toxic creature to add poison
+P013b | Y | gives poison and a counter to proliferate
+P013c | Y | +1/+1 counters to proliferate, and a sac outlet
+P013d | Y | puts a +1/+1 counter, sacrifices itself
+P013e | Y | sacrifices the Rat for value
+P013f | Y | repeatable sacrifice outlet
+C013 | wrong: - | missing: -
+P014a | Y | mana creature worth untapping
+P014b | W | restricted colorless mana, poor untap target
+C014 | wrong: - | missing: ways to damage your own creature (pingers, fight)
+P015a | Y | creature with a +1/+1 counter to fight with
+P015b | Y | creature with +1/+1 counters to fight with
+C015 | wrong: - | missing: -
+P016a | W | flashback works but costs eight mana
+P016b | Y | discard it, flash it back later
+C016 | wrong: - | missing: -
+P017a | Y | repeatable proliferate adds quest counters
+P017b | W | one extra counter on one permanent, once
+C017 | wrong: - | missing: -
+P018a | Y | enchantment adds power
+P018b | Y | enchantment adds power
+P018c | Y | artifact adds power
+P018d | Y | artifact adds power
+C018 | wrong: - | missing: -
+P019a | Y | a battle to attack
+P019b | Y | a battle to attack
+C019 | wrong: - | missing: -
+P020a | Y | cheap instant for the opponent's turn
+P020b | Y | instant to cast on the opponent's turn
+C020 | wrong: - | missing: -
+P021a | Y | sacrifice outlet to cash in age counters
+P021b | Y | sacrifice outlet to cash in age counters
+P021c | W | flashback is nine mana
+P021d | Y | discard it to upkeep, escape it later
+C021 | wrong: - | missing: -
+P022a | Y | noncreature spell grows Vivi
+P022b | Y | noncreature spell grows Vivi
+C022 | wrong: - | missing: -
+P023a | W | expend 8 is hard to reach
+P023b | Y | suspend casts from exile
+P023c | Y | flashback casts from graveyard, triggers Nico
+P023d | Y | flashback casts from graveyard, also discard fodder
+C023 | wrong: - | missing: -
+P024a | Y | repeatable untap effect
+P024b | Y | repeatable untap of another permanent
+C024 | wrong: - | missing: -
+P025a | W | its payoff needs toxic; Skithiryx has infect
+P025b | Y | repeatable poison counter
+C025 | wrong: - | missing: pump spells for the infect creature
+P026a | Y | sorcery to return
+P026b | Y | instant to return
+C026 | wrong: - | missing: -
+P027a | Y | cheap instant to get back
+P027b | Y | instant to get back
+P027c | N | discard outlet; this card never discards
+P027d | N | discard payoff; nothing to do with this card
+P027e | W | can mill yourself, but exiles opponents' graveyards only
+P027f | Y | self-mill four puts spells in graveyard
+C027 | wrong: discard | missing: -
+P028a | Y | fear helps it connect and draw
+P028b | W | evasion costs three each turn
+P028c | Y | self-mill feeds the exile ability
+P028d | Y | self-mill four feeds the exile ability
+P028e | Y | mills and works from graveyard, good discard
+P028f | N | returns only when the Island dies, not when discarded
+C028 | wrong: - | missing: extra card draw to feed discards
+P029a | Y | cheap instant raises storm
+P029b | Y | cheap instant raises storm
+P029c | Y | discard it, flash it back
+P029d | Y | discard it, jump-start it
+P029e | Y | cheap instant raises storm
+P029f | Y | sorcery raises storm
+C029 | wrong: - | missing: high mana value cards to discard
+P030a | W | each player discards; one card to graveyard
+P030b | N | discards your whole hand; not a fit
+P030c | W | connive may put a creature in graveyard
+P030d | W | loot only on combat damage
+P030e | Y | self-mill finds creatures to return
+P030f | Y | self-mill finds creatures to return
+C030 | wrong: - | missing: -
+P031a | Y | proliferate adds oil, and it is noncreature
+P031b | N | proliferate payoff; does not proliferate
+P031c | Y | cheap noncreature spell adds oil
+P031d | Y | cheap noncreature spell adds oil
+C031 | wrong: - | missing: -
+P032a | Y | Human, a common type to share
+P032b | W | Dog rarely shares a type
+C032 | wrong: - | missing: changelings
+P033a | N | it does not want to be discarded
+P033b | N | it does not want to be discarded
+P033c | N | wants Wizard tokens, not Wizard cards
+P033d | N | Wizard card, not token; no player damage
+P033e | N | self-mill does nothing for it
+P033f | N | mill does nothing for it
+C033 | wrong: discard, mill | missing: pingers that hit the opponent each turn; other Wizard token makers
+P034a | Y | self-mill puts creatures in graveyard
+P034b | Y | self-mill puts creatures in graveyard
+P034c | W | forced discard, poor control over it
+P034d | W | one discard on death; Rogue itself
+P034e | Y | Rogue to get back
+P034f | Y | Ninja to get back
+C034 | wrong: - | missing: -
+P035a | Y | another toxic creature adds poison
+P035b | Y | toxic trick adds poison
+C035 | wrong: - | missing: -
+P036a | N | targets artifacts or enchantments, not creatures
+P036b | Y | Aura targets a creature
+P036c | Y | Aura targets a creature
+P036d | Y | targets creatures
+C036 | wrong: - | missing: -
+P037a | Y | cheap first spell
+P037b | Y | cheap first spell
+P037c | Y | cheap X spell for the turn
+P037d | W | five mana, too costly as first spell
+C037 | wrong: - | missing: -
+P038a | N | X/X token, not 1/1
+P038b | N | 3/1 tokens, not 1/1
+P038c | Y | repeatable looting to discard it
+P038d | W | discard only via paid mode
+P038e | Y | self-mill plus 1/1 Insect tokens
+P038f | W | needs snow, one-shot mill
+C038 | wrong: - | missing: -
+P039a | Y | life gain helps go above starting life
+P039b | Y | life gain helps go above starting life
+C039 | wrong: - | missing: -
+P040a | W | only stops counters on Dragons
+P040b | W | only stops counters on Dragons
+P040c | Y | instant to rebound
+P040d | Y | instant to rebound
+C040 | wrong: has:dragon | missing: -
+P041a | Y | cheap artifact plus maybe a Treasure
+P041b | Y | cheap artifact to tap
+C041 | wrong: - | missing: -
+P042a | W | sacrificing a real Equipment is poor fodder
+P042b | N | eight-mana artifact, not fodder
+P042c | W | discards only when attacking alone
+P042d | W | slow surveil
+P042e | Y | repeatable self-mill
+P042f | Y | self-mill two
+C042 | wrong: - | missing: cheap artifact tokens like Treasure or Clues
+P043a | W | damage depends on Vampires and life loss
+P043b | Y | kills an opponent creature to steal
+C043 | wrong: - | missing: -
+P044a | W | maybe one land
+P044b | Y | puts two lands onto the battlefield
+C044 | wrong: - | missing: -
+P045a | Y | makes the opponent discard two
+P045b | W | needs counters and combat damage
+C045 | wrong: - | missing: -
+P046a | W | one loot, small help to delirium
+P046b | W | discard adds one card type
+P046c | W | mills one card per attack
+P046d | Y | mills two, can add types
+C046 | wrong: - | missing: varied card types (artifacts, enchantments, lands) in graveyard
+P047a | Y | sacrifice the stolen creatures
+P047b | Y | sacrifice the stolen creatures
+C047 | wrong: - | missing: -
+P048a | N | buffs artifact creatures only
+P048b | W | +1 power, still short of 4
+P048c | Y | +2 power reaches 4
+P048d | W | +1 power, still short of 4
+C048 | wrong: - | missing: -
+P049a | N | not a creature card; cannot be discarded to it
+P049b | Y | creature that returns itself
+P049c | Y | self-mill finds creatures
+P049d | Y | self-mill finds creatures
+P049e | W | discards two, but sacrifices your board
+P049f | W | loot puts a card in graveyard
+C049 | wrong: - | missing: creatures with strong enters triggers
+P050a | Y | Spawn gives {C}
+P050b | Y | Scion gives {C}
+P050c | Y | sacrifice outlet for its death trigger
+P050d | Y | sacrifice outlet for its death trigger
+C050 | wrong: - | missing: -
+P051a | N | burn; nothing the steal needs
+P051b | N | nothing the steal needs
+P051c | Y | sacrifice the stolen creature
+P051d | Y | sacrifice the stolen creature
+C051 | wrong: interaction | missing: -
+P052a | Y | dies into a Treasure
+P052b | Y | makes Treasure twice
+P052c | Y | death trigger worth sacrificing
+P052d | Y | death trigger worth sacrificing
+P052e | Y | three tokens to sacrifice
+P052f | W | one token, only if kicked
+C052 | wrong: - | missing: -
+P053a | Y | returns it from graveyard and connects
+P053b | Y | combat damage payoff to give flying
+P053c | W | mills one card
+P053d | W | mills two, chance to hit it
+P053e | W | one connive to discard it
+P053f | W | one loot to discard it
+C053 | wrong: - | missing: -
+P054a | Y | expensive artifact to cheat in, enters trigger
+P054b | N | not an artifact
+P054c | W | artifact to bounce, little else
+P054d | W | artifact, wants legendary creature
+C054 | wrong: - | missing: expensive artifacts to put in free
+P055a | Y | tokens get the anthem and flying
+P055b | W | one token, only on death
+P055c | Y | Zombie that makes Zombie tokens
+P055d | Y | Zombie to buff
+P055e | Y | disturb leaves graveyard
+P055f | Y | flashback leaves graveyard
+C055 | wrong: - | missing: -
+P056a | Y | needs combat damage to a player, has no evasion
+P056b | N | already has flying
+C056 | wrong: - | missing: -
+P057a | Y | sorcery to fill graveyard
+P057b | Y | sorcery to fill graveyard
+P057c | W | mills only one card
+P057d | Y | mills seven
+C057 | wrong: - | missing: -
+P058a | W | slow mill, needs Villains
+P058b | Y | mill two can hit creatures
+P058c | Y | discard it, cast via mayhem
+P058d | Y | discard it, flash it back
+P058e | W | one card to graveyard per activation
+P058f | W | each player discards once
+C058 | wrong: - | missing: -
+P059a | Y | discard it, flash it back
+P059b | Y | discard it, embalm it
+C059 | wrong: - | missing: -
+P060a | Y | gives a poison counter
+P060b | Y | toxic adds poison
+C060 | wrong: - | missing: -
+P061a | Y | another plot card, noncreature
+P061b | Y | another plot card, noncreature
+P061c | Y | cheap noncreature spell
+P061d | Y | noncreature spell
+C061 | wrong: - | missing: -
+P062a | Y | repeatable self-mill
+P062b | Y | repeatable self-mill
+P062c | W | discard adds one card
+P062d | Y | repeatable looting fills graveyard
+C062 | wrong: - | missing: -
+P063a | Y | Equipment to fetch
+P063b | Y | Equipment to fetch
+P063c | Y | makes a creature a Samurai
+P063d | Y | Samurai to untap
+C063 | wrong: - | missing: -
+P064a | N | it already makes its own counters
+P064b | N | it already makes its own counters
+C064 | wrong: counters | missing: extra mana for multikicker
+P065a | W | buffs one creature
+P065b | W | pumps one creature
+C065 | wrong: - | missing: anthems that pump all creatures
+P066a | Y | fills graveyard fast
+P066b | Y | repeatable self-mill
+P066c | W | retrace needs a land to discard
+P066d | W | unearth costs seven
+P066e | Y | repeatable looting fills graveyard
+P066f | Y | can mill yourself five
+C066 | wrong: - | missing: -
+P067a | Y | attack trigger worth copying
+P067b | N | attack trigger is a drawback
+C067 | wrong: - | missing: -
+P068a | W | counter only when crewed and attacking
+P068b | Y | three +1/+1 counters
+C068 | wrong: - | missing: -
+P069a | Y | X spell to spend the burst
+P069b | Y | X spell to spend the burst
+C069 | wrong: - | missing: -
+P070a | Y | puts an extra land onto battlefield
+P070b | Y | puts an extra land onto battlefield
+C070 | wrong: - | missing: -
