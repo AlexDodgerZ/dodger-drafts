@@ -56,7 +56,7 @@ Spared cards (marked, or missing from his copy) go to `data/culls/keep.txt` and 
 
 ```
 sh tools/assemble_full.sh                 # prints how many cards were culled; examples must hold
-node engine/sim.mjs data/cards.json 60    # guardrails must hold; "cards ever offered" should not drop sharply
+node engine/sim.mjs data/cards.json 150   # guardrails must hold; "cards ever offered" should not drop sharply (at 60 drafts two guardrails sit on their limits by chance)
 node tools/tag_health.mjs                 # a cull can starve a need of its sources: check the starved list
 ```
 

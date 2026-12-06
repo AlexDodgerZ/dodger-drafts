@@ -171,6 +171,9 @@ const singular = (w, T) => [w, w.replace(/ves$/, "f"), w.replace(/ies$/, "y"), w
 const CREATURE_TYPES = new Set();
 export function prepareCards(raw) {
   for (const c of raw) if (c.creature) for (const t of c.subtypes || []) CREATURE_TYPES.add(t.toLowerCase());
+  // A type that exists only on tokens is a creature type too (Eldrazi Spawn: after Elder Spawn left the pool no creature
+  // card was a Spawn, and Broodwarden's want for Spawn turned into a type no card could meet).
+  for (const c of raw) for (const m of (c.text || "").matchAll(/creates? [^.\n(]*?((?:[A-Z][a-z']+ )+)(?:artifact |enchantment )*creature tokens?/g)) for (const t of m[1].trim().toLowerCase().split(" ")) CREATURE_TYPES.add(t);
   const TRIBES = raw.length && !raw[0].enables ? tribeWords(raw) : new Set();
   const PW = new Set(raw.filter((c) => /Planeswalker/.test(c.type || "")).flatMap((c) => c.subtypes || []));
   let names = null;

@@ -12,10 +12,14 @@ def color_hoser(c):
     """Noncreature cards whose whole effect depends on the opponent playing one color or basic land type."""
     t = body(c).lower()
     if c.get("creature") or c["pu"] > 2: return False
-    # an effect aimed at the opponent's cards of one color or land type (not your own cards of that color, not a pump with a rider)
-    hits = re.search(rf"\b(destroy|counter|exile|damage to|sacrifices?|tap)\b[^.]*\b{COLOR}( or {COLOR})? (creatures?|permanents?|spells?|sources?)\b", t) \
-        or re.search(rf"\b(destroy|damage to)\b[^.]*\b{BASIC}\b(?! card)", t) or "circle of protection" in c["name"].lower() or re.search(r"^rune of protection", c["name"].lower())
-    return bool(hits) and not re.search(r"you control|from your (hand|graveyard)|choose one|gets? \+", t)
+    # The card's main effect, its first sentence ("this spell can't be countered" aside), is aimed at the opponent's cards of
+    # one color or land type. Not your own cards of that color (a cost: "sacrifice a blue permanent"), not a rider on a general
+    # effect ("and 1 additional damage to each blue creature"), not a color you choose (narrowed after batch 006, cycle 008:
+    # Flare of Duplication, Abjure, Horror of Horrors, Tropical Storm, Kaervek's Hex, Ember Gale, Psychic Allergy, Desolation).
+    first = next((x for x in re.split(r"[.\n/]", t) if x.strip() and "can't be countered" not in x), "")
+    hits = re.search(rf"\b(destroy|counter|exile|damage to|sacrifices|tap)\b[^.]*\b{COLOR}( or {COLOR})? (creatures?|permanents?|spells?|sources?)\b", first) \
+        or re.search(rf"\b(destroy|damage to)\b[^.]*\b{BASIC}\b(?! card)", first) or "circle of protection" in c["name"].lower() or re.search(r"^rune of protection", c["name"].lower())
+    return bool(hits) and not re.search(r"you control|from your (hand|graveyard)|choose one|gets? \+|additional|as an additional cost|rather than pay|choose a color", t)
 
 MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense with several opponents
     ("goad", r"\bgoad(s|ed)?\b"), ("voting", r"\bvotes?\b|council's dilemma|will of the council|secret council"), ("monarch", r"\bmonarch\b"),
