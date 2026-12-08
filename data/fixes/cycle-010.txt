@@ -1,0 +1,80 @@
+# Cycle 010. Panel moves are appended by tools/rescore_apply.py.
+Finneas, Ace Archer | needs-=counters | audit cycle-010, three auditors: it hands out the counters; what it asks for is tokens and Rabbits to put them on
+Feed the Pack | needs-=tokens | audit cycle-010 (A3): "sacrifice a nontoken creature"; token makers do nothing for it
+Wick, the Whorled Mind | needs-=sacrifice | audit cycle-010 (A2): it sacrifices only Snails, which it makes itself
+Delraich | pu=3 ps=5 needs=tokens | panel: 3/4 3/5 3/5 (was 3/3); queued because: critic score finding, cycle 009
+Vampire Nocturnus | pu=5 ps=6 needs=devotion-B,tribe-vampire | panel: 4/7 5/7 3/6 (was 5/6); queued because: critic score finding, cycle 009
+Wildgrowth Walker | pu=2 ps=6 needs=explore | panel: 2/6 2/6 2/6 (was 1/3); queued because: critic score finding, cycle 009
+Willbreaker | pu=3 ps=7 needs=crime | panel: 3/7 2/6 4/7 (was 5/5); queued because: critic score finding, cycle 009
+Essence Flux | pu=2 ps=5 needs=etb,tribe-spirit | panel: 2/5 2/5 2/5 (was 2/2); queued because: critic score finding, cycle 009
+Cavern-Hoard Dragon | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: critic score finding, cycle 009
+Golgari Thug | pu=2 ps=4 needs=graveyard,sac-outlet | panel: 3/5 2/4 3/4 (was 2/2); queued because: critic score finding, cycle 009
+Burning Wish | pu=3 ps=3 | panel: 3/5 4/6 2/4 (was 1/1); queued because: Alex asked for it by name (8 Dec); a wish fetches from the sideboard, which here is the do
+Cunning Wish | pu=3 ps=3 | panel: 3/5 4/6 2/4 (was 1/1); queued because: Alex asked for it by name (8 Dec); a wish fetches from the sideboard, which here is the do
+Living Wish | pu=3 ps=3 | panel: 3/5 4/6 3/4 (was 1/1); queued because: Alex asked for it by name (8 Dec); a wish fetches from the sideboard, which here is the do
+Mox Jet | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Mox Pearl | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Mox Ruby | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Mox Sapphire | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Mox Emerald | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Mox Diamond | pu=4 ps=4 | panel: 3/3 4/4 4/4 (was 2/2); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Bazaar of Baghdad | pu=1 ps=3 needs=graveyard | panel: 1/4 1/4 1/5 (was 1/3); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Time Vault | pu=1 ps=6 needs=tap-ability | panel: 1/5 1/5 1/6 (was 1/6); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Yawgmoth's Will | pu=4 ps=6 needs=spells | panel: 4/6 4/5 4/6 (was 3/6); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Survival of the Fittest | pu=3 ps=6 needs=graveyard,reanimation | panel: 3/6 4/6 4/7 (was 3/6); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Recurring Nightmare | pu=4 ps=7 needs=etb,graveyard | panel: 4/7 4/7 4/7 (was 6/8); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Capsize | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 7/7); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Humility | pu=2 ps=5 needs=tokens | panel: 2/5 2/4 2/4 (was 4/5); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+The Abyss | pu=2 ps=6 needs=artifacts | panel: 2/6 2/7 2/6 (was 3/6); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Smokestack | pu=2 ps=5 needs=tokens | panel: 2/5 2/5 2/5 (was 2/4); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Fastbond | pu=1 ps=3 needs=landfall | panel: 2/4 1/3 1/3 (was 1/1); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Lion's Eye Diamond | pu=1 ps=3 needs=graveyard | panel: 1/3 1/3 1/3 (was 1/1); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Intruder Alarm | pu=1 ps=4 needs=tap-ability,tokens | panel: 1/5 1/3 1/4 (was 1/1); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Memory Jar | pu=4 ps=4 | panel: 4/4 3/3 5/5 (was 2/2); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Parallax Wave | pu=6 ps=7 needs=etb | panel: 6/7 7/7 6/7 (was 8/8); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Rofellos, Llanowar Emissary | pu=6 ps=8 needs=devotion-G | panel: 6/8 6/8 6/8 (was 6/7); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Yawgmoth's Bargain | pu=6 ps=6 needs=lifegain | panel: 4/6 5/6 5/6 (was 6/7); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Aluren | pu=2 ps=4 needs=creatures | panel: 2/4 2/4 2/4 (was 1/3); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Solitary Confinement | pu=2 ps=4 needs=card-draw | panel: 1/4 1/3 2/4 (was 2/2); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+The Tabernacle at Pendrell Vale | pu=1 ps=1 | panel: 1/1 1/1 1/3 (was 2/2); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Wake of Destruction | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 4/4); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Donate | pu=1 ps=3 needs=sacrifice | panel: 1/3 1/2 1/3 (was 1/1); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Fork | pu=2 ps=5 needs=spells | panel: 3/5 3/5 2/5 (was 2/4); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Kjeldoran Outpost | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 6/6); queued because: added to the pool on 8 Dec from Alex's old-border list; scored once by one annotator
+Decimate | pu=3 ps=3 | panel: 3/5 3/3 3/3 (was 2/3); queued because: discovery taggers disagree with the pipeline about the need 'artifacts'
+Overwhelming Encounter | pu=4 ps=6 needs=tokens | panel: 5/6 5/6 4/6 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Echoing Assault | pu=3 ps=5 needs=attack-trigger,etb | panel: 3/5 3/5 3/5 (was 3/5); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Tenth District Hero | pu=5 ps=6 needs=mill | panel: 4/6 5/6 4/6 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Emry, Lurker of the Loch | pu=2 ps=6 needs=artifacts | panel: 2/6 2/6 2/6 (was 3/6); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Chasm Skulker | pu=4 ps=6 needs=card-draw | panel: 4/6 4/6 4/6 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'sac-outlet'
+Gift of the Gargantuan | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Gavony Dawnguard | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 6/6); queued because: discovery taggers disagree with the pipeline about the need 'has:creature+mv<=3'
+Regisaur Alpha | pu=7 ps=8 needs=tribe-dinosaur | panel: 7/8 7/7 7/7 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Defiler of Vigor | pu=8 ps=9 needs=devotion-G | panel: 8/9 8/9 8/9 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Sun-Blessed Guardian // Furnace-Blessed Conqueror | pu=3 ps=3 | panel: 3/4 3/3 3/3 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Requiem Monolith | pu=2 ps=2 | panel: 2/4 2/3 2/4 (was 3/3); queued because: annotator marked low confidence
+Burning Wish | roles+=tutor | cycle 010: a wish fetches from the sideboard, the dozen drafted cards outside the deck; it is a tutor here
+Cunning Wish | roles+=tutor | cycle 010: as Burning Wish
+Living Wish | roles+=tutor | cycle 010: as Burning Wish
+Golden Wish | roles+=tutor | cycle 010: as Burning Wish; the panel split on it (3/5 4/6 3/4), so its score stays where the annotator left it until the next panel
+Death Wish | roles+=tutor | cycle 010: as Burning Wish
+Hush | roles-=sweeper roles-=removal | critic C01 cycle 010 (seed 733319): "destroy all enchantments" hits no creature
+Liliana of the Veil | roles-=sweeper | critic C01 cycle 010 (seed 733319): only the ultimate touches many permanents
+Munitions Enthusiast | roles-=removal | critic C02 cycle 010 (seed 998161): one damage when it dies is not removal
+Polygraph Orb | roles-=removal | critic C04 cycle 010 (seed 530664): the opponent chooses what they lose
+Kenku Artificer | needs-=artifacts needs+=has:artifact+noncreature | critic C02 cycle 010 (seed 998161): it animates only a noncreature artifact
+The Prima Vista | needs+=x-spells | critic C02 cycle 010 (seed 998161): "if at least four mana was spent to cast it"
+Crime Novelist | needs-=sacrifice needs+=artifacts | critic C02 cycle 010 (seed 962648): it triggers only when an artifact is sacrificed
+Tempest Djinn | ps=7 needs=devotion-U | critic C03 cycle 010 (seed 358978): +1/+0 for each basic Island; the annotator's own note says 7 in heavy blue
+Soldevi Machinist | needs-=artifacts needs+=has:artifact+activated-ability | critic C03 cycle 010 (seed 358978): its mana only pays for abilities of artifacts
+Earthcraft | needs-=tap-ability | critic C03 cycle 010 (seed 358978): it taps creatures itself; creatures with tap abilities compete with it
+Daring Sleuth // Bearer of Overwhelming Truths | needs-=artifacts needs+=clues | critic C04 cycle 010 (seed 187216): it turns only when a Clue is sacrificed
+Ghostflame Sliver | ps=2 needs-=tribe-sliver | critic C04 cycle 010 (seed 530664): "all Slivers are colorless" gives the others nothing here
+Hotheaded Giant | needs-=devotion-R needs+=second-spell | critic C04 cycle 010 (seed 530664): it asks for another red spell cast this turn
+Reidane, God of the Worthy // Valkmira, Protector's Shield | needs-=has:land+snow | critic C05 cycle 010 (seed 555342): it punishes the opponent's snow lands
+Irrigation Ditch | pu=2 ps=2 | critic C05 cycle 010 (seed 532203): makes its two other colors once, by sacrificing itself; below a tapped dual (3)
+Ancient Spring | pu=2 ps=2 | as Irrigation Ditch (same cycle of lands)
+Geothermal Crevice | pu=2 ps=2 | as Irrigation Ditch
+Sulfur Vent | pu=2 ps=2 | as Irrigation Ditch
+Tinder Farm | pu=2 ps=2 | as Irrigation Ditch
+Saltcrusted Steppe | pu=2 ps=2 | critic C05 cycle 010 (seed 555342): colored mana only by storing counters; below a tapped dual

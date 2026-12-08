@@ -1,0 +1,309 @@
+== Dragonfly Suit
+is: -
+needs: -
+why: A plain flying Vehicle; crew 1 is satisfied by almost any creature, so it asks nothing special of the deck.
+
+== Ghostly Pilferer
+is: card-advantage, discard, evasion
+needs: -
+why: Draws cards when it untaps and can make itself unblockable by discarding, so it is a discard outlet too. Pairs nicely with madness or graveyard cards that like being discarded.
+
+== Ice Over
+is: removal, interaction, auras
+needs: -
+why: A cheap lockdown Aura that neutralises an opposing creature or artifact once it is tapped.
+
+== Duty-Bound Dead
+is: activated-ability
+needs: -
+why: A cheap exalted body that regenerates; it is a blocker and a small boost to a deck that attacks with one creature. Exalted is a keyword, so the like-with-like link to other exalted cards should come from Scryfall.
+
+== Rootwise Survivor
+is: survival, buff
+needs: -
+new: survival = has a Survival trigger (does something in your second main phase if the creature is tapped); sources: text "Survival —"; use: like wants like, and survival cards want untap/vigilance-free attackers and tap-ability creatures
+why: Attack with it and it turns a land into a 3/3 hasty creature. Survival cards reward attacking or tapping, so they belong together.
+
+== Vizier of the True
+is: tapper, interaction, exert
+needs: exert
+new: exert = exerts creatures or pays off when you exert; sources: text "exert"; use: like wants like (Vizier triggers on any exerted creature), engine offers exert cards together
+why: Each exert taps down an opposing creature, so the more exert creatures in the deck, the more this taps.
+
+== Boots of Speed
+is: equipment, buff, haste-granting
+needs: -
+new: haste-granting = gives other creatures haste; sources: text "has haste"/"gain haste" aimed at other creatures; use: tap-ability, attack-trigger and survival creatures want it so they act the turn they land
+why: Cheap haste is best on creatures with tap abilities or attack triggers.
+
+== Abundant Harvest
+is: second-spell
+needs: -
+why: A one-mana card filter that finds a land or a spell; ordinary.
+
+== Sphinx Ambassador
+is: saboteur, steal
+needs: -
+why: A big flier that steals a creature from the opponent's library when it connects; a classic combat-damage payoff that likes evasion-granting.
+
+== Aphotic Wisps
+is: evasion-granting, card-advantage, second-spell, flash
+needs: -
+why: A cantrip that makes a creature nearly unblockable for a turn, which is exactly what saboteur creatures want.
+
+== Decimate
+is: removal, interaction, land-destruction
+needs: -
+new: land-destruction = destroys lands; sources: text "destroy target land" / "destroy all lands"; use: decks with it want mana rocks and ramp to stay ahead, and a deck wants only a few
+why: Four-for-one removal that needs every target type to exist; land-destruction is a niche plan worth knowing.
+
+== War Dance
+is: buff
+needs: -
+why: A slow-building one-shot pump; plain buff.
+
+== Brightglass Gearhulk
+is: tutor, card-advantage, etb
+needs: has:artifact+mv<=1, has:creature+mv<=1, has:enchantment+mv<=1
+why: Its value is entirely in fetching two permanents of mana value 1 or less, so it wants a deck with good one-drops (Trinket Mage pattern).
+
+== Archon of Absolution
+is: tax
+needs: -
+new: tax = makes the opponent pay extra for attacks, spells or abilities (Ghostly Prison, Thalia effects); sources: text "unless their controller pays", "cost {N} more"; use: like wants like for a defensive/prison plan; child of interaction
+why: An attack tax on a flier; collects with other tax and pillow-fort cards.
+
+== Elephant-Mandrill
+is: food, lifegain, etb
+needs: -
+why: Gives itself and the opponent a Food; the Food is sacrifice fodder and lifegain.
+
+== Volt Charge
+is: burn, removal, interaction, proliferate, flash
+needs: counters
+why: Burn spell whose bonus is proliferate, so it is better with +1/+1 counters, poison or planeswalkers.
+
+== Fallen Askari
+is: -
+needs: -
+why: A plain aggressive two-drop.
+
+== Shoot the Sheriff
+is: removal, interaction, flash, second-spell
+needs: -
+why: Cheap instant removal; only outlaws dodge it.
+
+== Sparkcaster
+is: etb, self-bounce
+needs: etb
+new: self-bounce = returns your own creature or permanent to hand; sources: text "return ... you control to its owner's hand"; use: the existing etb need asks for bounce-your-own, so this is the is-tag that answers it
+why: The bounce is a drawback unless you return a creature with a good enters trigger, so it wants etb creatures.
+
+== Darigaaz Reincarnated
+is: wincon, recursion
+needs: -
+why: Huge hasty flier that comes back after dying; a game-ending threat.
+
+== Ghostblade Eidolon
+is: buff, auras
+needs: big-creatures
+why: Double strike is best on a big or evasive creature; bestowed on a power-4 creature it ends games.
+
+== Tribal Unity
+is: buff, combat-trick, x-spells
+needs: tribal
+new: tribal = cares about many creatures sharing a creature type, any type (Tribal Unity, Coat of Arms, chosen-type lords); sources: text "creature type of your choice", "share a creature type"; use: need met by a deck heavy in any one tribe-<type>
+why: Only pumps one creature type, so it wants a deck built around one tribe.
+
+== Screamreach Brawler
+is: -
+needs: -
+why: A plain dash creature.
+
+== Bark-Knuckle Boxer
+is: expend
+needs: -
+new: expend = has an expend trigger (pays off when you spend your fourth/eighth mana in a turn); sources: text "expend"; use: like wants like, and expend decks want x-spells and mana-sinks to hit the threshold
+why: Cheap beater whose bonus turns on in big-mana turns.
+
+== Battle Menu
+is: removal, interaction, tokens, combat-trick, lifegain, flash
+needs: -
+why: A flexible instant: token, trick, removal for big creatures or life.
+
+== Coldsteel Heart
+is: ramp, fixing, snow
+needs: -
+why: Snow mana rock that taps for a chosen color; snow on the type line is not computed yet.
+
+== Overwhelming Encounter
+is: buff, counters, counter-giver, dice
+needs: creatures
+why: An Overrun for a go-wide board; the counters stick, so it wants lots of creatures or tokens.
+
+== Anointed Peacekeeper
+is: tax, interaction
+needs: -
+why: Taxes a named card after seeing the opponent's hand; a hate piece that fits tax decks.
+
+== Triumph of Cruelty
+is: opp-discard, interaction
+needs: big-creatures
+why: Only works if you control the biggest creature, so it wants power-4+ creatures.
+
+== Luxknight Breacher
+is: -
+needs: creatures, artifacts
+why: Enters bigger for each creature and artifact you already control; best in a wide board.
+
+== Gavony Dawnguard
+is: card-advantage, day-night
+needs: has:creature+mv<=3
+new: day-night = sets or cares about day/night (daybound, "day becomes night"); sources: text "day" and "night" / daybound; use: like wants like, these cards trigger off each other
+why: Digs for cheap creatures every time day and night switch, so it wants other day/night cards and creatures of mana value 3 or less.
+
+== Advancing the Spirit
+is: card-advantage, etb
+needs: power-up
+new: power-up = has a power-up ability or discounts it; sources: text "power-up"; use: Advancing the Spirit needs it; like wants like
+why: The discount does nothing without creatures that have power-up abilities.
+
+== Tenth District Hero
+is: activated-ability
+needs: graveyard
+why: Collect evidence wants a full graveyard; with one it becomes a 5/5 that makes your team indestructible.
+
+== Abandon Reason
+is: combat-trick, buff, flash
+needs: discard
+why: Madness card: best when a discard outlet lets you cast it cheap.
+
+== Knight of Infamy
+is: -
+needs: -
+why: A plain exalted two-drop; the exalted link is a keyword.
+
+== Heliod's Punishment
+is: removal, interaction, auras
+needs: -
+why: Temporary removal that also strips abilities.
+
+== Abiding Grace
+is: lifegain, reanimation, recursion
+needs: has:creature+mv<=1
+why: Brings back a creature with mana value 1 every turn, so it needs good one-drops, ideally ones that die well.
+
+== Daru Mender
+is: morph
+needs: -
+why: Morph with a small protective unmorph trigger.
+
+== Khârn the Betrayer
+is: card-advantage
+needs: burn
+why: Damaging it hands it to the opponent and draws you two; your own pingers turn that into a cheap card-draw engine.
+
+== Herald of Eternal Dawn
+is: flash
+needs: -
+why: Prevents losing while it lives; pairs with risky life costs, but needs nothing to be good.
+
+== Sagu Archer
+is: morph, high-toughness
+needs: -
+why: Defensive reach body with morph.
+
+== Skitterskin
+is: colorless
+needs: colorless
+why: Devoid creature whose regeneration only works with another colorless creature, so it wants the colorless (Eldrazi/devoid) deck.
+
+== Emry, Lurker of the Loch
+is: mill, graveyard, recursion, tap-ability
+needs: artifacts
+why: Cheap with artifacts out and recasts artifacts from the graveyard, so it is an artifact-deck card through and through.
+
+== Alchemist's Gambit
+is: -
+needs: -
+why: An extra turn that is mostly a desperation finisher unless cleaved; it likes attack triggers but needs nothing specific.
+
+== Herald of Serra
+is: -
+needs: -
+why: A plain flier with echo.
+
+== Praetor's Grasp
+is: cast-from-exile, opp-exile
+needs: -
+why: Steals the best card from the opponent's library and lets you play it.
+
+== Echoing Assault
+is: tokens, evasion-granting
+needs: etb, attack-trigger, death-trigger
+why: The 1/1 copies keep their enters, attack and death triggers, so it wants creatures with those; also gives tokens menace.
+
+== Desolation Angel
+is: land-destruction, kicker
+needs: -
+why: A flier that wipes lands; best when you have mana rocks to keep casting afterwards.
+
+== Fangkeeper's Familiar
+is: flash, lifegain, graveyard, removal, counterspell, interaction, etb
+needs: -
+why: A flexible flash creature: surveil, enchantment removal or a creature counterspell.
+
+== Triskelion
+is: burn, removal, interaction, counters
+needs: proliferate
+why: Shoots its counters off; proliferate and counter-givers reload it.
+
+== Idol of the Deep King // Sovereign's Macuahuitl
+is: burn, removal, interaction, flash, etb, equipment, transform
+needs: artifacts
+why: Flash Shock on an artifact; crafting into Equipment wants a second artifact.
+
+== Vision Skeins
+is: card-advantage, flash
+needs: -
+why: Symmetrical draw two; a card-draw source for "whenever you draw" payoffs.
+
+== Soltari Trooper
+is: attack-trigger
+needs: -
+why: Evasive shadow attacker that grows when it attacks.
+
+== Organic Avulsion Unit
+is: evasion-granting, activated-ability
+needs: has:artifact+creature
+why: Grants menace only to artifact creatures, so it wants many of them.
+
+== Academy Drake
+is: kicker, counters
+needs: -
+why: Flier with a late-game kicker mode; ordinary.
+
+== Daxos of Meletis
+is: saboteur, cast-from-exile, lifegain, evasion
+needs: -
+why: Hard to block, and each hit steals a card and gains life.
+
+== Chasm Skulker
+is: counters, death-trigger, tokens
+needs: card-draw
+why: Grows with every card drawn and leaves tokens when it dies, so it wants extra card draw.
+
+== Horned Helm
+is: equipment, buff, evasion-granting
+needs: -
+why: Cheap +1/+1 and trample Equipment.
+
+== Gift of the Gargantuan
+is: card-advantage
+needs: -
+why: Digs for a creature and a land; ordinary.
+
+== Ruthless Ripper
+is: morph, removal, interaction
+needs: -
+why: A deathtouch morph that trades with anything and drains on unmorph.

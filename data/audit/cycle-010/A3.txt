@@ -1,0 +1,301 @@
+P001a | Y | exile-from-graveyard ability; a strong card to discard while conniving
+P001b | Y | works from the graveyard after being discarded by connive
+C001 | wrong: - | missing: -
+P002a | Y | cycling card triggers the tap
+P002b | Y | cheap cycling triggers the tap
+C002 | wrong: - | missing: -
+P003a | Y | repeatable mill puts creature cards into graveyards to copy
+P003b | Y | mills every attack, filling graveyards with creatures to copy
+P003c | W | one Blood token is a single discard
+P003d | Y | repeatable free discard outlet to bin a creature to copy
+P003e | W | loots only when casting kicked spells
+P003f | Y | repeatable looter fills the graveyard
+C003 | wrong: - | missing: strong creatures worth copying (big bodies, good abilities)
+P004a | Y | mills three of your own cards, can bin cheap spells
+P004b | W | mills a single card; mostly a technicality
+P004c | W | counterspell recast on own turn at sorcery speed is nearly blank
+P004d | Y | cheap instant worth recasting from the graveyard
+C004 | wrong: - | missing: -
+P005a | W | two tokens only when behind on creatures
+P005b | W | copies tokens but needs tokens already in play
+C005 | wrong: - | missing: +1/+1 counter payoffs
+P006a | Y | flier survives its non-flier sweep ability
+P006b | Y | flier survives its non-flier sweep ability
+C006 | wrong: - | missing: -
+P007a | W | just a creature card for the graveyard; its ability is irrelevant
+P007b | W | just a creature card for the graveyard; its ability is irrelevant
+P007c | W | discard outlet at sorcery speed on equip, not creature-focused
+P007d | W | connives only when other Villains enter
+P007e | W | bins two cards but exiles a creature card the Troll needs
+P007f | Y | repeatable mill two puts creature cards in the graveyard
+C007 | wrong: graveyard-ability | missing: lots of creature cards to feed the graveyard each upkeep
+P008a | Y | connects for value; menace helps it through
+P008b | Y | combat damage payoff that wants to get through
+C008 | wrong: - | missing: -
+P009a | Y | Equipment entering makes an Ally token
+P009b | Y | Equipment entering makes an Ally plus a Germ
+P009c | Y | Ally triggers equipment attach
+P009d | Y | Ally triggers equipment attach
+C009 | wrong: - | missing: -
+P010a | N | supplies counters; Finneas already supplies them itself
+P010b | N | counter on itself does nothing for Finneas
+P010c | Y | two creature tokens to receive counters
+P010d | Y | repeatable Saproling tokens to grow
+P010e | Y | Rabbit gets counters
+P010f | Y | Rabbit gets counters
+C010 | wrong: counters | missing: +1/+1 counter payoffs
+P011a | Y | plot cards are cast from exile
+P011b | Y | plot cards are cast from exile
+P011c | Y | casts a whole hand's worth from exile
+P011d | Y | repeatable cast-from-exile engine
+P011e | Y | adventure creature is cast from exile
+P011f | Y | adventure creature is cast from exile
+C011 | wrong: - | missing: foretell, suspend and cascade cards
+P012c | Y | Hero gets the anthem
+P012d | Y | Hero gets the anthem
+P012e | Y | artifact creature gets the anthem
+P012f | Y | artifact creature gets the anthem
+C012 | wrong: - | missing: -
+P013a | Y | evasive body to choose for the draw-two
+P013b | Y | evasive body to choose for the draw-two
+P013c | Y | good discard; recast from the graveyard
+P013d | W | returns only if you have Food
+P013e | W | removes one blocker only with three attackers
+P013f | W | menace only for equipped attackers
+C013 | wrong: - | missing: madness and other payoffs for discarding
+P014a | W | already flies; doesn't need the granted flying
+P014b | W | already flies; doesn't need the granted flying
+P014c | Y | many tokens that gain flying when attacking
+P014d | Y | two tokens that fly when attacking
+C014 | wrong: - | missing: -
+P015a | Y | mills four, can hit spells in any graveyard
+P015b | W | mills only on second draw each turn
+P015c | Y | instant/sorcery to recast
+P015d | Y | instant to recast
+C015 | wrong: - | missing: -
+P016a | Y | repeatable discard outlet adds card types
+P016b | Y | repeatable discard outlet adds card types
+P016c | Y | repeatable mill three from a planeswalker
+P016d | Y | mills two and adds a sorcery to the yard
+P016e | Y | puts two cards in the graveyard
+P016f | Y | surveil 2, and an artifact creature card type
+C016 | wrong: - | missing: varied card types (artifacts, enchantments, lands) for delirium
+P017a | Y | two tokens at once turns on celebration
+P017b | W | slow expensive token per turn
+P017c | Y | spell that also makes two tokens
+P017d | W | five-mana sorcery is a poor second spell
+P017e | Y | one-mana instant for the second spell
+P017f | Y | cheap flexible second spell
+C017 | wrong: - | missing: cheap creatures and permanents to cast two a turn
+P018a | N | pings players; removes nothing from the battlefield
+P018b | W | steal only with five Vampires; nothing leaves the battlefield
+P018c | W | one small token as fodder; reanimation is beside the point
+P018d | Y | creature that dies well and comes back
+C018 | wrong: - | missing: sacrifice outlets or self-bounce; warp cards
+P019a | Y | power 2 creature
+P019b | Y | power 2 creature
+P019c | Y | 1/1 that may leave a 1/1 token
+P019d | W | makes small tokens only if other tokens enter
+C019 | wrong: - | missing: -
+P020a | Y | X creature tokens to tap
+P020b | W | one Thopter token
+C020 | wrong: - | missing: -
+P121a | Y | instant for the graveyard count
+P121b | Y | sorcery for the graveyard count
+P121c | W | fills graveyard, not specifically instants or sorceries
+P121d | Y | discards any number into the graveyard
+C121 | wrong: - | missing: -
+P122a | W | already flies; menace adds little
+P122b | Y | combat damage payoff that wants to connect
+C122 | wrong: - | missing: -
+P123a | W | counters on an Incubator that is not a creature until transformed
+P123b | Y | repeatable +1/+1 counters on creatures to remove
+C123 | wrong: - | missing: creatures that can absorb blight -1/-1 counters
+P124a | N | makes a token; Feed the Pack sacrifices nontoken creatures
+P124b | N | token maker; the card wants nontoken creatures
+P124c | Y | value when sacrificed
+P124d | Y | toughness 6 and value on death
+P124e | Y | toughness 3 for wolves, land creature returns
+P124f | W | toughness 2 makes only two wolves
+C124 | wrong: tokens | missing: -
+P125a | Y | two-drop creature
+P125b | Y | two-drop creature
+C125 | wrong: - | missing: -
+P126a | Y | grows when it connects
+P126b | Y | combat damage discard payoff
+P126c | W | one big token, not sacrifice fodder
+P126d | W | one small token
+C126 | wrong: - | missing: -
+P127a | Y | gives lasting flying
+P127b | W | one-shot flying
+C127 | wrong: - | missing: -
+P128a | Y | repeatable proliferate adds counters
+P128b | W | one-shot proliferate
+P128c | Y | repeatedly puts +1/+1 counters on itself
+P128d | Y | mentor puts a counter every attack
+C128 | wrong: - | missing: -
+P129a | Y | lasting flying to connect
+P129b | W | one-shot menace when kicked
+C129 | wrong: - | missing: cheap evasive attackers for sneak; big creatures to drop from hand
+P130a | Y | multicolored permanent
+P130b | Y | multicolored permanent
+C130 | wrong: - | missing: high-power creatures to station it
+P131a | Y | repeatable discard to bin creatures
+P131b | W | single discard on entering
+P131c | W | mills but returns creatures to hand
+P131d | Y | mills three
+C131 | wrong: - | missing: big creatures worth reanimating
+P132a | Y | colorless spell
+P132b | Y | colorless spell
+C132 | wrong: - | missing: -
+P133a | W | might bin it for harmonize; loose
+P133b | W | might bin it for harmonize; loose
+P133c | N | another discard outlet; the card is its own outlet
+P133d | N | discard outlet; the card already discards
+P133e | Y | flashback card is a great discard
+P133f | W | graveyard ability only at max speed
+C133 | wrong: discard | missing: high-power creatures to tap for harmonize; madness cards
+P134a | Y | attack trigger
+P134b | Y | attack trigger
+C134 | wrong: - | missing: -
+P135a | Y | sorcery to loot away and recast
+P135b | Y | instant to loot away and recast
+P135c | Y | jump-start works from graveyard
+P135d | W | graveyard ability unrelated to instants or sorceries
+C135 | wrong: - | missing: -
+P136a | W | manifests only when damaging blockers
+P136b | Y | morph creature turns face up
+C136 | wrong: - | missing: -
+P137a | Y | artifact for craft
+P137b | Y | artifact for craft
+P137c | W | discard outlet; not artifact-specific
+P137d | W | looter; not artifact-specific
+C137 | wrong: - | missing: double-faced artifacts
+P138a | Y | artifact creature for deathtouch and lifelink
+P138b | Y | noncreature artifact to animate as 4/4
+C138 | wrong: - | missing: -
+P139a | Y | free sacrifice outlet
+P139b | Y | free sacrifice outlet
+C139 | wrong: - | missing: -
+P140a | Y | noncreature spell
+P140b | Y | noncreature spell
+C140 | wrong: - | missing: -
+P141a | Y | Vehicle to animate
+P141b | Y | Vehicle to animate
+C141 | wrong: - | missing: -
+P142a | Y | repeatable energy
+P142b | Y | gives energy
+P142c | Y | unblockable
+P142d | Y | gives attackers flying
+C142 | wrong: - | missing: -
+P143a | Y | tempts the Ring
+P143b | W | tempts only on second resolution per turn
+C143 | wrong: - | missing: -
+P144a | Y | one-mana spell
+P144b | W | X spell cheap only at tiny X
+C144 | wrong: - | missing: -
+P145a | N | gains control; nothing enters the battlefield
+P145b | N | gains control; nothing enters the battlefield
+C145 | wrong: steal | missing: -
+P146a | W | tiny ETB to rebuy
+P146b | Y | bounce ETB worth rebuying
+P146c | Y | evasive attacker for ninjutsu
+P146d | Y | evasive attacker for ninjutsu
+C146 | wrong: - | missing: -
+P147a | Y | cheap second spell
+P147b | Y | cheap second spell
+C147 | wrong: - | missing: -
+P148a | Y | snow permanent
+P148b | Y | snow permanent
+P148e | Y | snow permanent
+P148f | Y | snow permanent
+C148 | wrong: - | missing: -
+P149a | Y | unearth from graveyard; good loot discard
+P149b | Y | renew from graveyard; good loot discard
+C149 | wrong: - | missing: evasive creatures that connect each turn
+P150a | N | eight-mana artifact is not bargain fodder
+P150b | Y | cheap artifact to bargain
+P150c | W | an Aura you'd rarely sacrifice
+P150d | W | enchantment but poor to sacrifice
+P150e | W | temporary token for bargain at high cost
+P150f | Y | cheap artifact that leaves a token
+C150 | wrong: - | missing: Treasure, Food and Clue tokens
+P151a | N | puts counters only on itself
+P151b | Y | puts counters on it when you lose life
+P151c | W | one-shot proliferate
+P151d | Y | proliferates twice
+C151 | wrong: - | missing: ways to remove its counters to adapt again
+P152a | Y | Aura
+P152b | Y | Aura
+C152 | wrong: - | missing: -
+P153a | N | also exiles from graveyard; competes
+P153b | W | Blood tokens discard occasionally
+P153c | W | bins two only on death
+P153d | W | mills two only from the crafted side
+C153 | wrong: - | missing: -
+P154a | Y | noncreature spell
+P154b | Y | noncreature spell
+C154 | wrong: - | missing: -
+P155a | Y | targets own creature
+P155b | Y | targets own creature
+C155 | wrong: - | missing: -
+P156a | Y | instant to copy
+P156b | Y | instant to copy
+P156c | Y | flashback; good loot discard
+P156d | Y | escape; good loot discard
+C156 | wrong: - | missing: pump spells to reach power 3
+P157a | Y | mills four and an extra card type
+P157b | Y | repeatable mill three
+C157 | wrong: - | missing: varied permanent card types for delirium
+P158a | Y | enchantment creature
+P158b | Y | enchantment creature
+C158 | wrong: - | missing: -
+P159a | Y | named partner
+P159b | Y | two +1/+1 counters
+P159c | W | counter only on a Zombie
+C159 | wrong: - | missing: -
+P160a | W | energy depends on opponent's nonbasic lands
+P160b | Y | energy each attack
+P160c | Y | artifact creature
+P160d | Y | artifact creature
+C160 | wrong: - | missing: -
+P161a | Y | enchantment with ETB draw to rebuy
+P161b | W | enchantment needs an artifact; value is on dying
+P161c | N | creature, not an enchantment Chimera can return
+P161d | N | creature, not an enchantment Chimera can return
+C161 | wrong: - | missing: enchantments with enters-the-battlefield effects
+P162a | W | toughness 2 draws two
+P162b | Y | toughness 4
+C162 | wrong: - | missing: big creatures to put into play from hand
+P163a | Y | repeatable mill
+P163b | Y | mills two
+P163c | Y | artifact to return
+P163d | Y | artifact creature to return
+P163e | W | single recruit discard
+P163f | W | expensive repeatable discard
+C163 | wrong: - | missing: -
+P164a | Y | landcycling triggers it; ETB to flicker
+P164b | Y | cheap cycling triggers it
+P164c | Y | ETB to flicker
+P164d | W | ETB needs another legendary permanent
+C164 | wrong: - | missing: -
+P165a | Y | repeatable dice roll
+P165b | N | modifies rolls; doesn't roll
+C165 | wrong: - | missing: -
+P166a | Y | gains life
+P166b | N | lifegain payoff, not a source
+C166 | wrong: - | missing: -
+P167a | N | random creature type; changeling wants type payoffs
+P167b | N | random creature type; changeling wants type payoffs
+C167 | wrong: tribe-any | missing: creature-type lords and tribal payoffs
+P168a | W | one-shot proliferate
+P168b | W | one-shot proliferate
+C168 | wrong: - | missing: -
+P169a | Y | tap ability to reuse
+P169b | Y | tap ability to reuse
+C169 | wrong: - | missing: -
+P170a | Y | mills five
+P170b | N | mills one then exiles one; net zero
+P170c | W | one instant that leaves via flashback
+P170d | Y | surveil 2 plus itself
+C170 | wrong: - | missing: -

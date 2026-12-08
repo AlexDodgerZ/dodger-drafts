@@ -25,9 +25,18 @@ for f in glob.glob(os.path.join(a.skip, "*.txt")):
 # First printing date per card, for era reporting.
 prints, _ = fetch("default_cards")
 first = {}
+# Scryfall's one-per-card file sometimes shows an online-only or collector printing of a card that also exists in ordinary
+# paper sets (about 1,050 old cards: Black Lotus, Capsize, the dual lands). Those were dropped by the checks below until
+# 8 Dec 2026. Keep the best ordinary paper printing of every card and use it when the shown one fails the checks.
+RANK = {"expansion": 5, "core": 5, "masters": 4, "draft_innovation": 4, "commander": 3, "starter": 3, "duel_deck": 3, "from_the_vault": 2, "box": 1, "promo": 0}
+paper = {}
 for p in prints:
     o = p.get("oracle_id") or (p.get("card_faces") or [{}])[0].get("oracle_id")
     if o and p.get("released_at") and (o not in first or p["released_at"] < first[o]): first[o] = p["released_at"]
+    if not o or p.get("layout") in SKIP_LAYOUTS or p.get("set_type") in SKIP_SET_TYPES or p.get("set_type") == "funny": continue
+    if "paper" not in (p.get("games") or []) or p.get("lang") != "en" or p.get("oversized"): continue
+    k = (RANK.get(p.get("set_type"), 2), p.get("border_color") == "black", not p.get("full_art"), p["released_at"])
+    if o not in paper or k > paper[o][0]: paper[o] = (k, p)
 del prints
 
 oracle, updated = fetch("oracle_cards")
@@ -35,6 +44,8 @@ def era(d):
     return "1993-2002" if d < "2003" else "2003-2008" if d < "2009" else "2009-2014" if d < "2015" else "2015-2020" if d < "2021" else "2021-2024" if d < "2025" else "2025+"
 cards, lands = [], []
 for c in oracle:
+    o0 = c.get("oracle_id") or (c.get("card_faces") or [{}])[0].get("oracle_id")
+    if (c.get("set_type") in SKIP_SET_TYPES or "paper" not in (c.get("games") or [])) and o0 in paper: c = paper[o0][1]
     if c.get("layout") in SKIP_LAYOUTS or c.get("set_type") in SKIP_SET_TYPES or c.get("set_type") == "funny": continue
     if "paper" not in (c.get("games") or []): continue
     ty = c.get("type_line", "")

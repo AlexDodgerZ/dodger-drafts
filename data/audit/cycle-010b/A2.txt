@@ -1,0 +1,296 @@
+P001a | Y | flashback card is a fine connive discard
+P001b | Y | disturb creature is a fine connive discard
+C001 | wrong: - | missing: -
+P002a | Y | cheap cycling card triggers the tap
+P002b | Y | cycling card triggers the tap
+C002 | wrong: - | missing: -
+P003a | Y | can mill self to stock creature cards to copy
+P003b | W | only fills graveyard if bargained
+P003c | Y | repeatable loot puts creatures in graveyard
+P003d | Y | discards every upkeep, fills graveyard
+C003 | wrong: - | missing: big creature cards to put in the graveyard
+P004a | W | counterspell recast on own turn usually has no target
+P004b | Y | cheap sorcery to recast
+P004c | Y | mills three of my own cards
+P004d | Y | can mill self every attack
+C004 | wrong: - | missing: -
+P005a | W | pays off tokens but makes none without them
+P005b | Y | two 2/2 tokens across the game widen the board
+C005 | wrong: - | missing: cheap creatures to go wide
+P006a | Y | flier survives the ground ping
+P006b | W | flier only if blue spent; ground snakes die to ping
+C006 | wrong: - | missing: -
+P007a | N | self-recursion does not feed creature cards to exile
+P007b | N | self-recursion does not feed creature cards to exile
+P007c | W | mills only when the vehicle connects
+P007d | Y | steady self-mill each turn
+C007 | wrong: graveyard-ability | missing: cheap creatures that die and refill the graveyard
+P008a | Y | menace helps it connect for venture
+P008b | Y | menace helps it connect for the trigger
+C008 | wrong: - | missing: -
+P009a | Y | Equipment to attach and trigger Ally token
+P009b | Y | Equipment to attach and trigger Ally token
+P009c | Y | Ally enters, triggers attach
+P009d | Y | changeling counts as Ally
+C009 | wrong: - | missing: -
+P010a | Y | changeling counts as Rabbit
+P010b | Y | Rabbit gets the counter
+P010c | W | once-per-turn thopter only with scry or surveil
+P010d | Y | Saproling each land drop
+C010 | wrong: - | missing: -
+P011a | Y | plays cards from exile
+P011b | Y | foretold card cast from exile
+P011c | Y | plotted card cast from exile
+P011d | Y | plots spells to cast from exile
+C011 | wrong: - | missing: -
+P012c | Y | artifact creature gets the anthem
+P012d | Y | artifact creature gets the anthem
+C012 | wrong: - | missing: -
+P013a | W | removes a blocker, gives no evasion itself
+P013b | Y | grants flying to chosen creature
+P013c | Y | flier to connect for two cards
+P013d | Y | flier to connect for two cards
+C013 | wrong: - | missing: madness or other good-to-discard cards
+P014a | W | one token copy after beating a hard battle
+P014b | Y | three tokens that fly when attacking
+P014c | Y | combat-damage payoff gains from granted flying
+P014d | W | already flies, gains nothing from the grant
+C014 | wrong: - | missing: -
+P015a | Y | sorcery to recast from graveyard
+P015b | W | counterspell recast at sorcery speed rarely has a target
+P015c | Y | dumps two cards into graveyard
+P015d | Y | kicked mills four
+C015 | wrong: - | missing: -
+P016a | Y | repeatable discard fills card types
+P016b | Y | discard outlet fills graveyard
+P016c | Y | mills three
+P016d | Y | mills two on death
+C016 | wrong: - | missing: varied card types (artifacts, enchantments, lands) in the graveyard
+P017a | Y | cheap instant for second spell
+P017b | Y | instant spell counts
+P017c | W | one slow token, no help with celebration
+P017d | W | token only when an egged creature dies
+C017 | wrong: - | missing: cheap permanents to cast two in a turn
+P018a | Y | free sac outlet makes a permanent leave
+P018b | W | sac outlet only with threshold
+P018c | Y | sacrifices itself and kills creatures
+P018d | Y | kills a creature so a permanent leaves
+C018 | wrong: - | missing: warp spells
+P019a | Y | two 1/1 tokens
+P019b | N | 7/1 token is the opposite of small power
+P019c | Y | 2-power creature
+P019d | Y | 2-power creature
+C019 | wrong: - | missing: -
+P020a | W | tokens only with artifact spells
+P020b | W | needs Elves to make many tokens
+C020 | wrong: - | missing: -
+P071a | Y | Vampire to reveal
+P071b | Y | changeling is a Vampire
+C071 | wrong: - | missing: -
+P072a | Y | grants flying to connect
+P072b | Y | grants flying to connect
+P072c | Y | evasive attacker to ninjutsu
+P072d | Y | evasive attacker to ninjutsu
+C072 | wrong: - | missing: -
+P073a | Y | snow permanent
+P073b | Y | snow permanent
+P073c | Y | snow permanent
+P073d | Y | snow permanent
+C073 | wrong: - | missing: snow-covered lands
+P074a | Y | mills two each attack
+P074b | Y | dumps three cards
+P074c | Y | dumps cards in graveyard
+P074d | Y | mills four
+C074 | wrong: - | missing: -
+P075a | Y | changeling is a Giant
+P075b | Y | changeling is a Giant
+C075 | wrong: - | missing: -
+P076a | Y | repeatable sac outlet
+P076b | W | one-shot sacrifice then transforms
+C076 | wrong: - | missing: tokens or chump creatures to sacrifice
+P077a | W | one expensive exile, once
+P077b | Y | exiles a permanent, gives counter
+C077 | wrong: - | missing: foretell or plot cards that exile from hand; blink effects
+P078a | Y | spell triggers it
+P078b | Y | spell triggers it
+P078c | Y | combat-damage payoff gains from granted flying
+P078d | W | already flies, gains nothing from the grant
+C078 | wrong: - | missing: -
+P079a | W | optional single rummage
+P079b | Y | surveil every upkeep
+P079c | Y | mills three
+P079d | Y | mills three
+C079 | wrong: - | missing: -
+P080a | Y | puts a +1/+1 counter on it
+P080b | Y | repeatable counters on it
+C080 | wrong: - | missing: creatures bigger than it to trigger evolve
+P081a | Y | Food to sacrifice so a permanent leaves
+P081b | Y | two Foods to sacrifice
+C081 | wrong: - | missing: other sacrificeable permanents (Clues, Treasure) or sac outlets
+P082a | Y | Rat triggers it
+P082b | Y | Rat triggers it
+C082 | wrong: - | missing: -
+P083a | W | slow random mill rarely finds Lessons
+P083b | W | random mill rarely finds Lessons
+P083c | Y | Lesson for the graveyard
+P083d | Y | Lesson for the graveyard
+C083 | wrong: - | missing: -
+P084a | W | already flies, menace adds little
+P084b | W | already flies, menace adds little
+P084c | Y | Equipment makes an equipped attacker
+P084d | Y | cheap Equipment
+C084 | wrong: - | missing: -
+P085a | Y | makes and sacrifices Food
+P085b | Y | makes a Food
+C085 | wrong: - | missing: -
+P086a | Y | repeatable discard outlet for madness
+P086b | W | one-shot discard at the right time only
+P086c | W | two colorless toward six needed
+P086d | N | mana cannot cast nonartifact spells
+C086 | wrong: - | missing: -
+P087a | Y | artifact spell grows it
+P087b | Y | artifact spell grows it
+P087c | Y | Lesson spell grows it
+P087d | Y | Lesson spell grows it
+C087 | wrong: - | missing: -
+P088a | Y | 5-power creature
+P088b | Y | 6-power creature
+C088 | wrong: - | missing: -
+P089a | Y | mills creature cards
+P089b | Y | dumps cards each turn
+P089c | Y | discard outlet
+P089d | Y | repeatable loot
+C089 | wrong: - | missing: -
+P090a | Y | flier gets the protection
+P090b | Y | flier gets the protection
+C090 | wrong: - | missing: -
+P091a | Y | X spell uses tripled mana
+P091b | Y | X spell uses tripled mana
+P091c | N | needs an Oko planeswalker
+P091d | Y | big mana sink
+C091 | wrong: - | missing: -
+P092a | W | sacrificing it frees their creature
+P092b | W | sacrificing it frees their creature
+P092c | Y | artifact to bargain
+P092d | Y | artifact to bargain
+C092 | wrong: - | missing: -
+P093a | Y | artifact for Powerstone mana
+P093b | Y | artifact for Powerstone mana
+P093c | Y | multicolored spell
+P093d | Y | hybrid is multicolored
+C093 | wrong: - | missing: -
+P094a | Y | flier to connect
+P094b | Y | flier to connect
+P094c | Y | reanimates discarded creature
+P094d | Y | reanimates discarded creature
+C094 | wrong: discard | missing: big creature cards worth discarding
+P095a | Y | enters trigger to reuse
+P095b | W | tutor for a duplicate, barely worth it
+C095 | wrong: - | missing: -
+P096a | Y | 1/4 becomes 4/1 attacker
+P096b | W | 1/2 becomes only 2/1
+P096c | Y | repeatable colorless mana
+P096d | W | one-shot colorless burst
+C096 | wrong: - | missing: -
+P097a | Y | changeling is Merfolk
+P097b | Y | Merfolk to tap
+C097 | wrong: - | missing: -
+P098a | W | random mill seldom hits vanilla creatures
+P098b | W | random mill seldom hits vanilla creatures
+C098 | wrong: - | missing: creatures with no abilities
+P099a | Y | Tezzeret planeswalker
+P099b | Y | Tezzeret planeswalker
+C099 | wrong: - | missing: -
+P100a | Y | enchantment entering
+P100b | Y | enchantment entering
+C100 | wrong: - | missing: -
+P101a | Y | Dinosaur
+P101b | Y | changeling is a Dinosaur
+C101 | wrong: - | missing: -
+P102a | Y | 2-power creature
+P102b | Y | 2-power creature
+P102c | W | one Army token at most
+P102d | W | tokens only after hard transform
+C102 | wrong: - | missing: -
+P103a | W | mills only after crafting
+P103b | Y | mills two
+P103c | Y | discards two
+P103d | Y | sacrifice and discard fill graveyards
+C103 | wrong: - | missing: creature cards with keywords to fill graveyards
+P104a | Y | flier gets the anthem
+P104b | Y | flier gets the anthem
+C104 | wrong: - | missing: -
+P105a | Y | cheap artifact to tap
+P105b | Y | artifact to tap
+P105c | Y | combat-damage payoff made unblockable
+P105d | Y | combat-damage payoff made unblockable
+C105 | wrong: - | missing: -
+P106a | W | rummage only on one mode
+P106b | Y | surveil every upkeep
+P106c | Y | mills X
+P106d | Y | repeatable mill
+C106 | wrong: graveyard-ability | missing: creatures with strong enters effects to recast
+P107a | Y | Aura to put out
+P107b | Y | Aura to put out
+P107c | Y | Equipment to put out
+P107d | Y | Equipment to put out
+C107 | wrong: - | missing: -
+P108a | Y | repeatable sac outlet
+P108b | Y | sacrifices it
+P108c | W | loot only when a creature dies
+P108d | Y | discard outlet
+C108 | wrong: - | missing: -
+P109a | Y | dies with value
+P109b | Y | persist returns it
+P109c | W | one thopter, once
+P109d | Y | token each attack
+C109 | wrong: - | missing: -
+P110a | Y | repeatable loot
+P110b | Y | discards each attack
+P110c | Y | each player mills three
+P110d | Y | mills three
+C110 | wrong: - | missing: -
+P111a | Y | cheap instant
+P111b | Y | instant
+C111 | wrong: - | missing: -
+P112a | Y | Vehicle
+P112b | Y | Vehicle
+C112 | wrong: - | missing: -
+P113a | Y | Equipment modifies it
+P113b | Y | Equipment modifies it
+P113c | Y | backup puts counter on it
+P113d | N | counter only on itself
+C113 | wrong: - | missing: -
+P114a | N | Nightmares are a drawback for it
+P114b | N | Nightmares are a drawback for it
+P114c | W | surveil rarely puts creature this turn
+P114d | W | surveil 1 rarely hits creature
+C114 | wrong: tribe-nightmare | missing: -
+P115a | W | mills only when vehicle connects
+P115b | Y | repeatable mill
+P115c | W | Blood tokens only after combat damage
+P115d | W | one recruit discard
+C115 | wrong: - | missing: -
+P116a | Y | good discard that returns
+P116b | Y | good discard to disturb
+P116c | Y | bounce replays hideaway
+P116d | Y | bounce replays draw
+C116 | wrong: - | missing: -
+P117a | Y | mills and exiles creature from graveyard
+P117b | Y | mills four
+P117c | Y | discard outlet
+P117d | W | optional single rummage
+C117 | wrong: - | missing: -
+P118a | W | tokens leave at end step, not around at enters
+P118b | Y | Servo tokens and sac outlet
+P118c | Y | dies with value
+P118d | Y | dies with value
+C118 | wrong: - | missing: -
+P119a | Y | suspend card with time counters
+P119b | Y | suspend card with time counters
+C119 | wrong: - | missing: -
+P120a | Y | Treefolk
+P120b | Y | Treefolk
+P120c | Y | gains life
+P120d | N | payoff, gains no life
+C120 | wrong: - | missing: -

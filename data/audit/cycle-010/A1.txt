@@ -1,0 +1,325 @@
+P001a | Y | its graveyard ability rewards being discarded by connive
+P001b | Y | exile-from-graveyard ability makes it a good connive discard
+C001 | wrong: - | missing: -
+P002a | Y | cycling card triggers the tap
+P002b | Y | cheap cycling triggers the tap
+C002 | wrong: - | missing: -
+P003a | Y | repeatable mill of any player puts creature cards in graveyards to copy
+P003b | Y | mills every attack, filling graveyards with creatures to copy
+P003c | W | one Blood token is a single discard
+P003d | Y | repeatable free discard outlet bins creature cards
+P003e | W | loots only when casting kicked spells
+P003f | Y | repeatable looter fills the graveyard
+C003 | wrong: - | missing: -
+P004a | Y | instant that mills three, itself a target to recast
+P004b | W | mills only one card
+P004c | W | recasting a counterspell on your own turn is nearly useless
+P004d | Y | cheap instant worth recasting for a free card and 3/3 fliers
+C004 | wrong: - | missing: -
+P005a | W | tokens only when behind on creatures
+P005b | W | copies tokens only if you already have one
+C005 | wrong: - | missing: payoffs for +1/+1 counters
+P006a | Y | flier dodges its damage-to-nonfliers ability
+P006b | Y | flier dodges its damage-to-nonfliers ability
+C006 | wrong: - | missing: -
+P007a | N | does not put creature cards in the graveyard; returns itself only off Vehicles
+P007b | W | a creature card to discard, but Troll exiles it from the graveyard
+P007c | W | discard outlet, but Troll already discards creatures itself
+P007d | W | connives only when other Villains enter
+P007e | W | bins two cards but exiles a creature card from a graveyard
+P007f | Y | repeatable self-mill feeds creature cards to the upkeep cost
+C007 | wrong: graveyard-ability | missing: -
+P008a | W | already flies; menace adds little
+P008b | W | already flies; menace adds little
+C008 | wrong: - | missing: many attacking creatures
+P009a | Y | Equipment entering makes an Ally token
+P009b | Y | Equipment entering makes an Ally token, plus a germ body
+P009c | Y | Ally triggers attach-Equipment
+P009d | Y | Ally triggers attach-Equipment
+C009 | wrong: - | missing: -
+P010a | W | Finneas supplies counters itself; this does not help tokens or Rabbits
+P010b | N | not a token or Rabbit; Finneas gives counters, does not want them
+P010c | Y | two creature tokens to receive counters
+P010d | Y | repeatable Saproling tokens to grow
+P010e | Y | Rabbit that gets the counters
+P010f | Y | Rabbit that gets the counters
+C010 | wrong: counters | missing: payoffs for +1/+1 counters
+P011a | Y | plotted card is cast from exile, gets copied
+P011b | Y | plotted card is cast from exile, gets copied
+P011c | Y | lets you play many cards from exile in one turn
+P011d | Y | repeatable cast from exile
+P011e | Y | creature half cast from exile
+P011f | Y | creature half cast from exile
+C011 | wrong: - | missing: -
+P012c | Y | Hero gets the bonus
+P012d | Y | Hero gets the bonus
+P012e | Y | artifact creature gets the bonus
+P012f | Y | artifact creature gets the bonus
+C012 | wrong: - | missing: -
+P013a | Y | evasive body to connect and draw two
+P013b | Y | evasive body to connect and draw two
+P013c | Y | discard it, then recast from graveyard
+P013d | W | returns only with Food sacrifice
+P013e | W | conditional, only stops one blocker
+P013f | W | needs an equipped creature
+C013 | wrong: - | missing: -
+P014a | W | already flies; doesn't need the granted flying
+P014b | W | already flies; doesn't need the granted flying
+P014c | Y | many tokens get flying when attacking
+P014d | Y | two tokens that attack in the air
+C014 | wrong: - | missing: -
+P015a | Y | mill four puts instants/sorceries in a graveyard
+P015b | W | mills only after drawing a second card
+P015c | Y | flexible split card worth recasting
+P015d | Y | bounce spell worth recasting
+C015 | wrong: - | missing: -
+P016a | Y | repeatable discard adds card types to graveyard
+P016b | Y | repeatable discard adds card types to graveyard
+P016c | Y | mill three, and is a planeswalker type itself
+P016d | Y | mill two and a sorcery card type
+P016e | Y | puts two cards in graveyard
+P016f | Y | surveil 2 plus an artifact creature body
+C016 | wrong: - | missing: cards of many types (artifacts, enchantments, instants)
+P017a | Y | several tokens enter for celebration
+P017b | W | expensive, one token per turn
+P017c | Y | two tokens entering trigger celebration
+P017d | W | mana ritual, not a cheap spell
+P017e | Y | one-mana second spell
+P017f | Y | scalable cheap spell
+C017 | wrong: - | missing: cheap permanents to play two per turn
+P018a | N | pings players; makes no permanent leave
+P018b | N | stealing does not make a permanent leave the battlefield
+P018c | N | returns creatures; nothing leaves the battlefield
+P018d | W | dies well, but needs a separate sacrifice outlet
+C018 | wrong: - | missing: sacrifice outlets or self-bounce to turn on Void
+P019a | Y | power 2 body
+P019b | Y | power 2 body
+P019c | Y | 1/1 that leaves a 1/1 token
+P019d | W | makes 1/1s only if tokens enter; itself power 3
+C019 | wrong: - | missing: -
+P020a | Y | many creature and Food tokens to tap
+P020b | W | a single Thopter token
+C020 | wrong: - | missing: noncreature tokens (Treasure, Food, Clues)
+P021a | W | one creature token toward battalion
+P021b | W | one small token
+C021 | wrong: - | missing: lots of cheap attackers
+P022a | W | one-shot bin of four cards
+P022b | W | mills one card per turn
+P022c | Y | discard your hand bins it
+P022d | Y | discard every end step bins it
+C022 | wrong: - | missing: -
+P023a | Y | face-down morph creature
+P023b | Y | face-down disguise creature
+C023 | wrong: - | missing: -
+P024a | Y | repeatable loot discards it
+P024b | W | one connive
+P024c | W | one-shot dig puts two in graveyard
+P024d | Y | mills four every attack
+C024 | wrong: - | missing: -
+P025a | Y | repeatable discard bins lands
+P025b | W | only Blood tokens give a discard
+P025c | W | one optional rummage
+P025d | Y | mills five repeatedly
+P025e | W | mills four but takes the lands
+P025f | Y | mills four
+C025 | wrong: - | missing: ways to put land cards in the graveyard
+P026a | Y | changeling is an Ally
+P026b | Y | Ally
+C026 | wrong: - | missing: -
+P027a | Y | Aura targets it
+P027b | Y | Aura targets it
+C027 | wrong: - | missing: -
+P028a | W | one discard as a cost
+P028b | Y | discard hand bins permanents
+P028c | Y | sacrifices itself into graveyard as a cheap artifact target
+P028d | Y | repeatable discard outlet
+P028e | Y | self-mill three
+P028f | N | mills the opponent, not you
+C028 | wrong: - | missing: enchantments and other noncreature permanents worth returning
+P029a | Y | cheap artifact to recast
+P029b | Y | artifact to recast
+P029c | Y | Human to recast
+P029d | Y | Human to recast
+P029e | Y | aftermath half rewards discarding
+P029f | W | needs scry and an Island
+C029 | wrong: - | missing: -
+P030a | Y | X spell uses its mana
+P030b | Y | X spell uses its mana
+P030c | Y | returns itself after being looted away
+P030d | Y | unearth after being looted away
+P030e | Y | mana value 6 uses its mana
+P030f | Y | mana value 6 uses its mana
+C030 | wrong: - | missing: -
+P031a | Y | connives every attack
+P031b | Y | repeatable looter
+P031c | Y | repeatable discard
+P031d | W | one-shot expensive discard
+P031e | Y | mill three
+P031f | Y | mill three
+C031 | wrong: - | missing: -
+P032a | Y | planeswalker
+P032b | Y | planeswalker
+C032 | wrong: - | missing: -
+P033a | W | one-shot sacrifice
+P033b | Y | repeatable free sac outlet
+P033c | Y | makes tokens off sacrifice
+P033d | Y | repeatable tokens
+P033e | W | shrinks attackers only
+P033f | W | edict may not hit a creature
+C033 | wrong: - | missing: -
+P034a | W | milling it saves casting it from hand
+P034b | W | mills a card per turn
+P034c | N | discard outlet; Oona is its own outlet and wants lands
+P034d | N | Oona does not want a discard outlet
+C034 | wrong: discard | missing: extra land cards to discard
+P035a | Y | produces energy
+P035b | Y | produces energy
+C035 | wrong: - | missing: -
+P036a | Y | Dragon
+P036b | Y | changeling card counts as a Dragon to reveal
+C036 | wrong: - | missing: -
+P037a | Y | nontoken creature that comes back
+P037b | Y | nontoken creature that leaves value
+P037c | N | tokens can't be sacrificed to it
+P037d | N | tokens can't be sacrificed to it
+C037 | wrong: tokens | missing: cheap nontoken creatures to sacrifice
+P038a | Y | enchantment
+P038b | Y | enchantment
+C038 | wrong: - | missing: big spells to spend the mana
+P039a | Y | repeatable mill
+P039b | W | one-shot mill two
+P039c | W | discard only after flipping
+P039d | Y | discard on every creature spell
+C039 | wrong: - | missing: -
+P040a | Y | mills three every attack
+P040b | W | mills only when creatures die
+P040c | Y | changeling is a Mount
+P040d | Y | Mount
+P040e | W | connives only when targeted
+P040f | Y | surveil every attack
+C040 | wrong: - | missing: -
+P041a | W | Helvault is not a flicker; needs Helvault to die
+P041b | W | Helvault is not a flicker; needs Helvault to die
+C041 | wrong: - | missing: ways to sacrifice or destroy your own artifact
+P042a | Y | repeatable sac outlet
+P042b | W | one-shot outlet on entering
+P042c | Y | puts counters to proliferate
+P042d | Y | counters on every creature
+C042 | wrong: - | missing: -
+P043a | Y | repeatable self-mill
+P043b | Y | repeatable discard outlet
+P043c | W | one-shot mill three
+P043d | Y | mills and makes fodder tokens
+P043e | W | one discard as a cost
+P043f | Y | repeatable discard
+C043 | wrong: - | missing: big creatures to reanimate
+P044a | Y | the named card
+P044c | Y | kicked tapping
+P044d | Y | taps a creature
+C044 | wrong: - | missing: -
+P045a | Y | dies into tokens
+P045b | Y | dies leaving a counter
+P045c | W | single Army token
+P045d | Y | two tokens to sacrifice
+C045 | wrong: - | missing: -
+P046a | Y | cycling card
+P046b | Y | cycling card
+P046c | Y | ETB to reuse
+P046d | Y | ETB makes two Food
+C046 | wrong: - | missing: -
+P047a | N | its text is a drawback against snow creatures
+P047b | N | its text is a drawback against snow creatures
+C047 | wrong: has:creature+snow | missing: -
+P048a | Y | sorcery
+P048b | Y | sorcery
+P048c | Y | mills every turn
+P048d | Y | sorcery that bins cards
+C048 | wrong: - | missing: -
+P049a | Y | pays off for hitting the player
+P049b | Y | pays off for hitting the player
+C049 | wrong: - | missing: -
+P050a | Y | power boost for trample
+P050b | Y | power boost for trample
+C050 | wrong: - | missing: big creatures to trample over
+P051a | W | one-shot unblockable
+P051b | W | one-shot team flying
+P051c | Y | flier
+P051d | Y | flier
+C051 | wrong: - | missing: -
+P052a | Y | mill four
+P052b | Y | wrath and mill fill graveyards with creatures
+C052 | wrong: - | missing: -
+P053a | W | already flies
+P053b | W | already flies
+C053 | wrong: - | missing: high-power creatures to cash in for cards
+P054a | Y | ETB creature
+P054b | W | partner fetch only works once
+C054 | wrong: - | missing: -
+P055a | Y | lifelink tokens
+P055b | Y | gains life on each creature
+C055 | wrong: - | missing: -
+P056a | Y | exiles a card
+P056b | W | exile only one mode
+C056 | wrong: - | missing: anything that exiles cards, including your own (flicker, adventure, plot)
+P057a | N | it is the mana sink; nothing asks for another
+P057b | N | it is the mana sink; nothing asks for another
+C057 | wrong: mana-sink | missing: mana fixing for three colors
+P058a | Y | repeatable outlet
+P058b | Y | repeatable outlet
+P058c | W | token death does not make a Rat
+P058d | Y | nontoken creature that dies well
+P058e | Y | Rat
+P058f | Y | Rat
+C058 | wrong: - | missing: -
+P059a | W | one-shot outlet on entering
+P059b | Y | repeatable outlet
+P059c | Y | Ring tempts
+P059d | Y | Ring tempts
+C059 | wrong: - | missing: -
+P060a | Y | colorless spell
+P060b | Y | colorless creature
+P060c | N | green artifact, not colorless
+P060d | Y | colorless creature
+P060e | Y | Spawn tokens make {C}
+P060f | W | usually on the opponent's permanent
+C060 | wrong: - | missing: -
+P061a | Y | carries counters
+P061b | Y | carries counters
+C061 | wrong: - | missing: -
+P062a | N | not an artifact; cannot be returned
+P062b | Y | artifact with ETB to rebuy
+P062c | W | artifact without ETB
+P062d | W | artifact without ETB
+C062 | wrong: - | missing: artifacts with enters triggers
+P063a | Y | artifact
+P063b | Y | artifact
+C063 | wrong: - | missing: -
+P064a | W | does not kill alone
+P064b | N | does not kill creatures
+C064 | wrong: - | missing: -
+P065a | Y | repeatable loot bins tribe creatures
+P065b | Y | repeatable discard outlet
+P065c | Y | mill ten
+P065d | Y | Vampire that mills
+P065e | Y | Vampire
+P065f | Y | Vampire
+C065 | wrong: - | missing: -
+P066a | Y | repeatable proliferate
+P066b | Y | proliferate
+C066 | wrong: - | missing: -
+P067a | N | creature ability, not an artifact's
+P067b | N | creature ability, not an artifact's
+P067c | N | no activated ability to fuel
+P067d | N | its ability costs no mana
+C067 | wrong: activated-ability | missing: artifacts with mana-costing activated abilities
+P068a | W | only -1/-1
+P068b | Y | edict kills an opponent creature
+P068c | N | nothing Istvan asks for
+P068d | N | nothing Istvan asks for
+C068 | wrong: sacrifice | missing: -
+P069a | Y | repeatable counters doubled
+P069b | Y | two counters doubled
+C069 | wrong: - | missing: -
+P070a | Y | mana value 5 creature
+P070b | Y | mana value 6
+C070 | wrong: - | missing: -

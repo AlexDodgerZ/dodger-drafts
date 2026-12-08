@@ -81,6 +81,7 @@ export const DEFAULT_CONFIG = {
   // gets the seat for certain next time (experiment 017; critic C02, cycle 007: nine Equipment cards and no Equipment bundle
   // for five picks, on a one-in-a-thousand run of draws).
   lightSupply: 0.4,         // experiment 021 (kept): weight of a light supplier (one small mill, one loot, one token) against a heavy one (0 = off)
+  removalSeat: { from: 2, until: 8, rate: 1 }, // experiment 023 (kept): { from, until, rate }: while the pool has no removal, one bundle of the offer carries a removal spell the pool can cast in place of its weakest filler
   removalEarly: { from: 2, boost: 2 }, // experiment 020 (kept): { from, boost }: a pool with no removal leans toward removal it can cast from this pick
   hungryFirst: 1,           // experiment 019 (kept): extra weight for a card that feeds a need the pool asks for more than it feeds (0 = off)
   threadBodies: { rate: 1.1, boost: 3 }, // experiment 018 (kept): a theme bundle brings a creature when the pool has fewer than rate x pick (null = off)
@@ -254,7 +255,10 @@ export function prepareCards(raw) {
     if (/Planeswalker/.test(ty)) is.add("planeswalkers");
     if (!c.creature && !c.land && c.cmc <= 2 && /Instant|Sorcery/.test(ty)) is.add("second-spell");
     // Making Eldrazi Spawn or Scions makes {C}; a card that only sacrifices them does not (Deathless Behemoth; critic, cycle 005).
-    if ((c.produced || []).includes("C") || /creates? [^.\n]*Eldrazi (Spawn|Scion)/.test(text)) is.add("colorless-mana");
+    // Powerstone mana, and mana that says "spend this mana only to cast artifact spells", cannot pay a {C} in a creature's or
+    // a spell's cost (audit, cycle 010: Emrakul was brought two Powerstone makers).
+    const cOwn = /\{C\}/.test(noRem.replace(/\{C\}[^.\n]*\.\s*Spend this mana only to (cast|activate)[^.\n]*artifact[^.\n]*/gi, ""));
+    if (((c.produced || []).includes("C") && (cOwn || !/Powerstone|Spend this mana only to (cast|activate)[^.\n]*artifact/.test(text))) || /creates? [^.\n]*Eldrazi (Spawn|Scion)/.test(text)) is.add("colorless-mana");
     if (c.creature && c.pt && +c.pt[1] > +c.pt[0] && (+c.pt[1] >= 4 || +c.pt[1] >= 2 * +c.pt[0])) is.add("high-toughness"); else is.delete("high-toughness"); // a real wall or backside: 1/4, 2/4, 0/3; not a 1/2 (audit, cycle 007)
     if (c.creature && kw.has("Flying")) is.add("fliers");
     // Mill, sentence by sentence: yours unless the sentence has the opponent doing it ("target opponent loses 2 life, then mills six").
@@ -325,6 +329,8 @@ export function prepareCards(raw) {
     if (!c.land && (makesTok("Treasure") || makesTok("Gold") || makesTok("Lander"))) { roles.add("fixing"); tokenFix = true; }
     if (makesTok("Lander") || makesTok("Powerstone")) roles.add("ramp");
     if (makesTok("Clue") || makesTok("Shard") || /\binvestigates?\b/i.test(bare)) roles.add("card-advantage");
+    const makesClue = makesTok("Clue") || bare.split(/[.\n]/).some((x) => /\binvestigates?\b/i.test(x) && !/whenever you investigate/i.test(x));
+    if (makesClue) is.add("clues"); // cycle 010: asked for by the few cards that want Clues or investigating without making them
     if (makesTok("Blood")) is.add("discard");
     if (makesTok("Mutagen") || makesTok("Map") || makesTok("Incubator")) is.add("counters");
     if (makesTok("Food")) is.add("lifegain");
@@ -366,6 +372,9 @@ export function prepareCards(raw) {
       return mv >= 5;
     })) is.add("mana-sink");
     const faceOnly = roles.has("burn") && /damage to (target|each|that) (player|opponent)|damage to the player or planeswalker/i.test(bare) && !/any target|any other target|target (creature(?! you control)|attacking|blocking|tapped|permanent|planeswalker|battle)|each (other )?creature|destroy|exile target|fights?\b|-\d+\/-\d+/i.test(bare);
+    // Damage that can only hit a player removes nothing: it is burn, not removal (critics C01, C02 and C04, cycle 010: three
+    // such cards made a pool count as holding removal, and the offers stopped bringing any).
+    if (faceOnly) roles.delete("removal");
     for (const t of [...roles, ...is]) if (PARENTS[t] && !(faceOnly && (t === "burn" || t === "removal"))) is.add(PARENTS[t]);
     const subj = [...new Set(["this creature", "this permanent", "this artifact", "this enchantment", "this vehicle", "this land", front, front.split(",")[0]])]
       .map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
@@ -665,6 +674,24 @@ export function prepareCards(raw) {
     if (has("Revolt")) swap("sacrifice", "sac-outlet");
     // Exploit and casualty sacrifice creatures: a Treasure is no use to them (C05: Skull Skaab).
     if (has("Exploit", "Casualty")) swap("sacrifice", "tokens");
+    // ---- cycle 010, from the critics ----
+    // A card that wants Clues or investigating and makes none itself wants Clue makers, not any artifact (C04: Daring Sleuth;
+    // C03, cycle 009: Erdwal Illuminator).
+    if (!is.has("clues") && /\bsacrifice (a|an|another|two) Clues?\b|\bwhenever you (investigate|sacrifice a Clue)|\bClues? you control\b|\bfor each Clue\b|\binvestigate for the first time\b/i.test(text.replace(/\([^)]*\)/g, ""))) { swap("artifacts", null); want("clues"); }
+    // Sacrificing a creature for its power (Thud, Fling) or one of a given size (Savage Order) wants big creatures, not tokens
+    // or creatures that die well (C02).
+    if (/\bsacrifice (a|an|another) (nontoken )?creature with power \d+ or greater|(equal to|where X is) (the sacrificed creature's|that creature's|its) power/i.test(bare) && /\bsacrific/i.test(bare)) { swap("tokens", null); swap("death-trigger", null); swap("sacrifice", null); want("big-creatures"); }
+    // ---- cycle 010, from the audit and tag discovery ----
+    // "If a creature died this turn" (morbid), "if a permanent left the battlefield this turn" (void, disappear, revolt's kin):
+    // the card wants something of yours to go on demand. An outlet does that; fodder alone does not (three auditors on
+    // Alpharael, Stonechosen; Abyssal Harvester, Istvan). 150-odd cards asked for fodder.
+    if (/\b(if|whenever|as long as) (a|another|one or more|two or more|three or more) (nontoken |non-\w+ )?(creatures?|permanents?|nonland permanents?) (you controlled? )?(died|left the battlefield)( under your control)? this turn|\bcreatures? that died (under your control )?this turn|\b(Morbid|Void|Disappear) —/i.test(bare)
+      && !/\bsacrifice (a|an|another|two|three|x|any number of) /i.test(bare)) swap("sacrifice", "sac-outlet");
+    // A card that rewards a keyword mechanic it does not itself have wants cards with it (three taggers each: exert, power-up,
+    // day and night). Keywords are read from Scryfall, so these are has: conditions, not tags.
+    if (!has("Exert") && /\bexert(s|ed)?\b/i.test(bare)) want("has:creature+exert");
+    if (!has("Power-up") && /\bpower-up\b/i.test(bare)) want("has:creature+power-up");
+    if (!has("Daybound", "Nightbound") && /\b(day becomes night|night becomes day|becomes (day|night)\b|it's (day|night)\b)/i.test(bare)) want("has:creature+daybound");
     // A card that makes the creature type it counts supplies itself (C02: Cloudgoat Ranger makes its three Kithkin), unless
     // it also rewards the rest of the tribe.
     // Time counters (cycle 008): a card that moves time counters on other things wants things that carry them.
@@ -1113,6 +1140,8 @@ export function buildIndex(allCards, cfg = DEFAULT_CONFIG) {
   ix = { pair: {}, mono: {}, strong: cards.filter((c) => !c.land && c.pu >= 5), fixers: cards.filter((c) => c.roles.includes("fixing")), theme: {}, sub: {}, changelings: [] };
   for (const pr of pairs) ix.pair[pr.join("")] = weightedEntry(cards.filter((c) => fits(c, pr)), cfg);
   ix.lands = cards.filter((c) => c.land && (c.roles.includes("fixing") || c.pu >= 4));
+  ix.removal = cards.filter((c) => !c.land && c.roles.includes("removal"));
+  ix.soft = cards.filter((c) => !c.land && !c.roles.includes("removal") && c.roles.some((x) => x === "bounce" || x === "tapper" || x === "steal"));
   ix.tri = cards.filter((c) => !c.land && !c.two && c.colors.length === 3);
   for (const k of COLORS) ix.mono[k] = weightedEntry(cards.filter((c) => !c.land && c.colors.length === 1 && c.colors[0] === k), cfg);
   for (const c of cards) {
@@ -1379,6 +1408,26 @@ function buildBundle(state, kind, p, opts = {}) {
       chosen[i] = was;
     }
   }
+  // The removal seat (experiment 023; critics in cycles 006, 008 and 009: green pools went four or five picks with no removal
+  // on offer, because a weight cannot bring what a color has little of). While the pool has none, this bundle carries a
+  // removal spell the pool's colors can cast in place of its weakest filler; where none is left unseen, the nearest thing
+  // (bounce, a tapper, theft).
+  if (opts.removal && kind !== "thread") {
+    const two = p.top.slice(0, 2);
+    const isRem = (c) => !c.land && c.roles.includes("removal") && fits(c, two);
+    if (two.length && !chosen.some(isRem)) {
+      const rw = (c) => nw(c) * (0.4 + c.pu / 5);
+      const rm = weightedPick(r, cached("rem:" + key(two), () => unseen(ix.removal).filter((c) => fits(c, two))).filter((c) => !chosen.includes(c)), rw)
+        || weightedPick(r, cached("soft:" + key(two), () => unseen(ix.soft).filter((c) => fits(c, two))).filter((c) => !chosen.includes(c)), rw);
+      const fixedR = (i) => mustHave(chosen[i]).length || chosen[i].land || (i === 0 && (style === "spike" || style === "flex" || style === "splash" || style === "tri")) || (i === 1 && (style === "splash" || style === "tri"));
+      for (const i of rm ? [0, 1, 2].filter((i) => chosen[i] && !fixedR(i)).sort((a, b) => chosen[a].pu - chosen[b].pu) : []) {
+        const was = chosen[i]; chosen[i] = rm;
+        if (!lonelyNeedy(chosen, p).alone.length && !needyUnsupported(chosen, null, cfg, p).length
+          && (kind !== "plan" || !cfg.planKeepsColor || !p.top[0] || chosen.some((c) => !c.land && c.colors.includes(p.top[0])))) break;
+        chosen[i] = was;
+      }
+    }
+  }
   // The land seat (Alex, 4 Dec 2026; experiment 013): this bundle carries a fixing land in place of its weakest filler card.
   // Which land: one for the bundle's own two colors first; one that also makes the bundle's off-color card or a color the
   // pool already has; an any-color land. Early on, when the pool has no colors to speak of, any land that makes a bundle color.
@@ -1518,13 +1567,19 @@ export function nextOffer(state) {
     const lw = { flex: 3, splash: 0, pivot: p.top.length === 2 && pick >= 3 ? 0.2 : 2, open: 2, spike: 1.5, toolkit: 2, plan: 2 };
     landSlot = weightedPick(r, template.map((k, i) => i).filter((i) => !threadPlan.some((x) => x.slot === i)), (i) => lw[template[i]] ?? 1) ?? -1;
   }
+  // The removal seat (experiment 023): while the pool has no removal, one ordinary bundle carries one it can cast.
+  let remSlot = -1;
+  if (cfg.removalSeat && p.removal < 1 && p.top.length && pick >= cfg.removalSeat.from && pick <= cfg.removalSeat.until && r() < cfg.removalSeat.rate) {
+    const rw = { plan: 3, toolkit: 3, flex: 2, spike: 1, open: 0.5, pivot: 0.1, splash: 0 };
+    remSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== landSlot && !threadPlan.some((x) => x.slot === i)), (i) => rw[template[i]] ?? 1) ?? -1;
+  }
   const nodFor = (slot) => { const free = template.map((k, i) => i).filter((i) => !threadPlan.some((x) => x.slot === i)); const n = free.indexOf(slot); return n >= 0 && nods[n] ? { nod: nods[n] } : {}; };
   const regular = (kind, slot = -1) => {
     let k = kind;
     const cands = [];
     for (let tries = 0; tries < 3 && !cands.length; tries++, k = fallback[k]) {
       for (let i = 0; i < cfg.maxAttemptsPerSlot && cands.length < cfg.candidatesPerSlot; i++) {
-        const b = buildBundle(state, k, p, { ...nodFor(slot), land: slot === landSlot });
+        const b = buildBundle(state, k, p, { ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot });
         if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
       }
     }

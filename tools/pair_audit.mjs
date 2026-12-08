@@ -27,6 +27,9 @@ const dir = root + "data/audit/" + run + "/";
 fs.mkdirSync(dir, { recursive: true });
 const GENERIC = new Set(["creatures", "lands", "ramp", "card-draw", "burn", "legendary", "multicolor", "big-creatures"]);
 
+// A fixed number in (0, 1) for a string (FNV-1a).
+function hash(s) { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return ((h >>> 0) + 0.5) / 4294967296; }
+
 if (cmd === "sheet") {
   const OWN = +(rest[0] || 50), SHARED = +(rest[1] || 20), K = +(rest[2] || 3);
   const cards = prepareCards(JSON.parse(fs.readFileSync(root + "data/cards.json", "utf8"))).filter((c) => !c.copyOf && !c.land);
@@ -63,7 +66,10 @@ if (cmd === "sheet") {
     // The tag the card was drawn for, then up to two more of its wants.
     const ws = wantsOf(c);
     const first = ws.find((t) => kind(t) === lead);
-    const list = [first, ...ws.filter((t) => t !== first).sort(() => r() - 0.5).slice(0, 2)].filter(Boolean);
+    // Which wants, and which suppliers for each, are fixed by the card and not by the run (cycle 010: with a fresh draw
+    // each time, 6 of 298 held-out pairs were the same before and after, and the measure moved nine points on an engine
+    // that had changed for under one card of the sample). A stable draw changes a pair only when the engine does.
+    const list = [first, ...ws.filter((t) => t !== first).sort((a, b) => hash(c.id + "|" + a) - hash(c.id + "|" + b)).slice(0, 2)].filter(Boolean);
     let out = `### C${id}\n${face(c)}\n\nThe engine says it looks for: ${ws.length ? ws.map((t) => "`" + t + "`").join(", ") : "nothing"}\n`;
     key["C" + id] = { card: c.name, wants: ws, pairs: {} };
     list.forEach((t, i) => {
@@ -71,8 +77,9 @@ if (cmd === "sheet") {
       const all = suppliers(t).filter((x) => x.id !== c.id);
       const near = all.filter((x) => t.startsWith("card:") || !c.colors.length || !x.colors.length || x.colors.some((y) => c.colors.includes(y)));
       const from = near.length >= 2 ? near : all;
-      const got = [];
-      for (let tries = 0; tries < 60 && got.length < Math.min(2, from.length); tries++) { const x = pick(from); if (!got.includes(x) && r() < (W[x.rarity] ?? 1) * supplyWeight(x, t)) got.push(x); } // light suppliers as rarely as the offers bring them
+      // Weighted without replacement, stable: each supplier's key is u^(1/w) with u fixed by (card, tag, supplier); the two
+      // largest keys win. Commoner cards more often, light suppliers as rarely as the offers bring them.
+      const got = from.map((x) => [x, Math.pow(hash(c.id + "|" + t + "|" + x.id), 1 / Math.max(1e-6, (W[x.rarity] ?? 1) * supplyWeight(x, t)))]).sort((a, b) => b[1] - a[1]).slice(0, 2).map((x) => x[0]);
       got.forEach((x, j) => {
         const pid = "P" + id + "abcdef"[i * 2 + j];
         key["C" + id].pairs[pid] = { tag: t, supplier: x.name };
@@ -127,7 +134,11 @@ if (cmd === "compare") {
   let out = `# Pairing audit ${run}\n\n${files.length} auditors. Per pair (a pair several auditors judged counts once):\n\n- all cards: **${pctLine(all)}**\n- the half read in detail below: ${pctLine(dev)}\n- the held-out half (numbers only; the measure of change): ${pctLine(held)}\n`;
   if (against) {
     const P = readRun(against);
-    out += `\n## Held-out cards, before and after\n\nThe same cards in ${against} and ${run}, with what the engine brought for them each time.\n\n- before (${against}): ${pctLine(P.tally(heldOut))}\n- after (${run}): ${pctLine(held)}\n`;
+    // A pair that is the same in both audits keeps its earlier verdicts, so only what the engine changed can move the number.
+    const prevBy = new Map(); let same = 0, total = 0;
+    for (const [cid, k] of Object.entries(P.key.cards)) for (const [pid, pr] of Object.entries(k.pairs)) prevBy.set(k.card + "|" + pr.tag + "|" + pr.supplier, P.pairs[pid]);
+    for (const [cid, k] of Object.entries(key.cards)) for (const [pid, pr] of Object.entries(k.pairs)) { if (heldOut(cid)) total++; const old = prevBy.get(k.card + "|" + pr.tag + "|" + pr.supplier); if (old) { pairs[pid] = old; if (heldOut(cid)) same++; } }
+    out += `\n## Held-out cards, before and after\n\nThe same cards in ${against} and ${run}, with what the engine brought for them each time. ${same} of ${total} held-out pairs are the same in both and keep their earlier verdict.\n\n- before (${against}): ${pctLine(P.tally(heldOut))}\n- after (${run}): ${pctLine(R.tally(heldOut))}\n`;
   }
   // Everything below is the read half only.
   const byTag = {}, bad = [];

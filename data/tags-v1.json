@@ -70,7 +70,8 @@
   "activated-ability": "A creature with an ability you pay mana to use (computed; not a mana ability).",
   "dice": "Rolls dice (computed).",
   "counter-giver": "Puts +1/+1 counters on creatures other than itself (computed): on target or each creature, support, bolster, mentor, graft, modular, proliferate, moving counters.",
-  "time-counters": "Carries time counters (computed): suspend, vanishing, fading, impending, or text that puts time counters on itself."
+  "time-counters": "Carries time counters (computed): suspend, vanishing, fading, impending, or text that puts time counters on itself.",
+  "clues": "Makes Clue tokens or investigates (computed)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -164,7 +165,8 @@
   "removal": "Removal that kills (\"whenever a creature an opponent controls dies\"); supplied by the removal role.",
   "noncreature": "Noncreature spells of any kind: instants, sorceries, Auras, Equipment, artifacts (prowess, \"whenever you cast a noncreature spell\"). A card that says \"instant or sorcery\" asks for `spells` instead.",
   "counter-giver": "Counters put on this card (\"whenever one or more +1/+1 counters are put on this creature\"). A creature that only grows itself does not help; `counters` is for cards that want creatures with counters on them.",
-  "time-counters": "Moves time counters on other things (Rift Elemental, Timecrafting, Jhoira's Timebug): wants cards that carry them."
+  "time-counters": "Moves time counters on other things (Rift Elemental, Timecrafting, Jhoira's Timebug): wants cards that carry them.",
+  "clues": "Wants Clues without making them: \"sacrifice a Clue\", \"whenever you investigate\" (Daring Sleuth, Erdwal Illuminator)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -312,7 +314,8 @@
   "dice",
   "graveyard",
   "counter-giver",
-  "time-counters"
+  "time-counters",
+  "clues"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -354,6 +357,7 @@
   "dice": "cycle 006: readers' idea \"dice rolling\" (8 cards); nothing else paired these",
   "noncreature": "cycle 007: the is-tag existed and nothing used it; critic C02, cycle 006 (268 prowess-style cards asked for `spells`, so Equipment and Auras never counted)",
   "counter-giver": "cycle 007: pairing audits 006 and 007 (counters put on the asking card were paired with creatures that grow only themselves: 46-50% no)",
-  "time-counters": "cycle 008: tag discovery (all three taggers, independently)"
+  "time-counters": "cycle 008: tag discovery (all three taggers, independently)",
+  "clues": "cycle 010: critics in cycles 009 and 010, and 11 readers' notes"
  }
 }

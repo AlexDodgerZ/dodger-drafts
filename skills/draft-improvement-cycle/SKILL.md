@@ -95,6 +95,8 @@ node tools/pair_audit.mjs compare cycle-NNNb --against cycle-NNN          # the 
 
 The held-out before-and-after line goes in the report. The next cycle draws new cards.
 
+Since cycle 010 the tool picks each card's wants and suppliers by a fixed draw, so a pair changes only when the engine changes what it would bring, and `compare --against` gives an unchanged pair its earlier verdict. Before that every pair was drawn afresh: in cycle 010 the held-out half read 66% and then 76% on an engine that had changed for less than one card of the sample, because 6 of 298 pairs were the same and the second auditors were milder. So read the result from the pairs that changed (the compare says how many stayed the same), and if almost none changed, say the audit could not see the cycle's work instead of reporting the two percentages as a gain.
+
 ### 3. Playtest
 
 Follow `skills/draft-playtest-critic/SKILL.md` as lead: 12 drafts by default, plus the seeds Alex flagged. Then `python3 tools/triage.py cycle-NNN`.
