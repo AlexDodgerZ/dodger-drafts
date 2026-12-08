@@ -99,6 +99,9 @@ def culled(cards):
     single = {p[0]: (p[1] if len(p) > 1 else "approved") for p in read_list("cards.txt")}
     out = []
     for c in cards:
+        # A card Alex cut by name himself ("Alex, ..." as the reason) goes even if he scored or spared it earlier:
+        # the protection exists to stop suggestions overriding him, not to stop him.
+        if c["name"] in single and single[c["name"]].startswith("Alex"): out.append((c, "card: " + single[c["name"]])); continue
         if protected(c, keep): continue
         if c["name"] in single: out.append((c, "card: " + single[c["name"]])); continue
         for cat in approved:

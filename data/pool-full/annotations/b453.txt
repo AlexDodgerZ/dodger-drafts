@@ -1,0 +1,58 @@
+31295 8 8   # temp-exiles five creatures; alpha-strike or blocker clearing
+31296 2 2 -p:sacrifice   # 2-mana 1/1 flier; buyback eats own lands
+31297 3 3
+31298 6 6   # 3/3 plus -3/-3 removal on demand
+31299 3 3 !low   # slow engine; exiles chunks of a 40-card library
+31300 3 3
+31301 3 4 r:sacrifice   # steals their worst creature; sac outlets cash it in
+31302 4 5 r:big-creatures   # cantrip forced block; kills with a big creature
+31303 4 6   # discard outlet pumps; graveyard fuels more
+31304 2 3
+31305 5 6 r:fliers
+31306 2 2
+31307 5 5   # 5/5 flier for 4 but costs two Mountains
+31308 6 8   # repeatable reanimation; wants fodder and creatures in yard
+31309 3 3 !low
+31310 3 3
+31311 4 4
+31312 2 5 r:tokens
+31313 4 4 -card-advantage   # instant bounce any permanent, cycling
+31314 5 5   # repeatable tapper
+31315 5 6   # edict-cost steal; tokens make the cost cheap
+31316 4 4
+31317 6 7 r:big-creatures !low   # explosive Forest ramp
+31318 2 2
+31319 3 3
+31320 5 6 r:sac-outlet !low   # burst of shrinking tokens; sac before they fade
+31321 4 4
+31322 3 4 -p:graveyard r:spells   # returns an instant
+31323 4 4   # repeatable ping late
+31324 2 2
+31325 4 4
+31326 3 3 -card-advantage   # cantrip evasion
+31327 4 4
+31328 6 6 -p:graveyard   # self-recursion; one-sided sweeper vs ground
+31329 2 2
+31330 5 7 r:etb   # 7/7 trample for 5; rebuy ETB creatures
+31331 4 4
+31332 5 5
+31333 3 3
+31334 2 2
+31335 4 4
+31336 9 9   # 7/7 for 5 that makes a token every 2 mana
+31337 4 4
+31338 2 4 r:tokens !low   # symmetric lock; tokens pay the soot
+31339 4 4 -p:sacrifice   # Island upgrade with scry
+31340 2 4 r:artifacts   # mana only for artifact abilities
+31341 2 2 !low   # damage lock costs a card per turn and your draws
+31342 5 6 r:creatures   # shadow attacker plus anthem on attack
+31343 4 4
+31344 7 7   # shadow attacker that doubles as repeatable removal
+31345 5 5
+31346 5 5
+31347 4 4
+31348 2 2 -p:enchantments   # symmetric 2 damage per spell
+31349 1 1
+31350 4 5 r:counters
+31351 3 4 r:tribe-sliver
+31352 4 4

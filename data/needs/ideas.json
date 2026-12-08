@@ -583,6 +583,14 @@
    "Rangers' Aetherhive",
    "Rangers' Refueler"
   ],
+  "ways to damage your own creatures": [
+   "Cacophodon",
+   "Frilled Deathspitter",
+   "Ill-Tempered Loner // Howlpack Avenger",
+   "Mogg Maniac",
+   "Raptor Hatchling",
+   "Siegehorn Ceratops"
+  ],
   "many of one creature type": [
    "Caller of the Hunt",
    "Door of Destinies",
@@ -627,13 +635,6 @@
    "Champion of the Hareish",
    "Crown of Vigor",
    "Mirror of the Forebears"
-  ],
-  "ways to damage your own creatures": [
-   "Cacophodon",
-   "Frilled Deathspitter",
-   "Ill-Tempered Loner // Howlpack Avenger",
-   "Raptor Hatchling",
-   "Siegehorn Ceratops"
   ],
   "ways to tap your own creatures": [
    "Encumbered Reejerey",
@@ -977,6 +978,11 @@
    "Obeka, Splitter of Seconds",
    "Paradox Haze",
    "The Ninth Doctor"
+  ],
+  "creatures that profit from being dealt damage": [
+   "Shaman en-Kor",
+   "Spirit en-Kor",
+   "Warrior en-Kor"
   ],
   "power-up abilities": [
    "Advancing the Spirit",
@@ -1592,6 +1598,9 @@
   "curses": [
    "Curse of Surveillance"
   ],
+  "few cards in hand": [
+   "Cursed Scroll"
+  ],
   "copies of the same creature": [
    "Cylian Sunsinger"
   ],
@@ -1651,6 +1660,9 @@
   ],
   "enchantment sacrifice outlets": [
    "Disturbing Mirth"
+  ],
+  "permanents with drawbacks to give away": [
+   "Donate"
   ],
   "spells that target you": [
    "Dormant Gomazoa"
@@ -2345,6 +2357,9 @@
   "heavy single color mana": [
    "Slaying Fire"
   ],
+  "artifacts with activated abilities": [
+   "Soldevi Machinist"
+  ],
   "permanents leaving the battlefield": [
    "Solemn Recruit"
   ],
@@ -2440,6 +2455,9 @@
   ],
   "blue or red permanents": [
    "Temur Runemark"
+  ],
+  "free mana and rituals": [
+   "Tendrils of Agony"
   ],
   "edict effects": [
    "Tergrid, God of Fright // Tergrid's Lantern"
@@ -2606,6 +2624,9 @@
   "power-up": [
    "Wonder Man, Hollywood Hero"
   ],
+  "duplicate creature names": [
+   "Wood Sage"
+  ],
   "spells both black and green": [
    "Woodlurker Mimic"
   ],
@@ -2626,114 +2647,11 @@
   ]
  },
  "unknown": {
-  "_Warden_of_Isengard": [
-   "Merry, Warden of Isengard",
-   "Pippin, Warden of Isengard"
-  ],
-  "_Valiant_Protector": [
-   "Ajani's Aid"
-  ],
-  "_Minotaur_Pirate": [
-   "Angrath's Fury"
-  ],
-  "_Sculptor_of_Fears": [
-   "Ashiok's Forerunner"
-  ],
-  "_Blade_of_Vengeance": [
-   "Auditore Ambush"
-  ],
-  "_Fist_of_Krosa": [
-   "Baru, Fist of Krosa"
-  ],
-  "_Devoted_Paladin": [
-   "Basri's Aegis"
-  ],
-  "_Mutant_Marauder": [
-   "Bebop, Skull & Crossbones"
-  ],
-  "_Raptor_Trainer": [
-   "Blue, Loyal Raptor"
-  ],
-  "_the_Skyshark": [
-   "Brallin, Skyshark Rider"
-  ],
-  "_the_Broken_Blade": [
-   "Bruna, the Fading Light"
-  ],
-  "_Stalking_Shadow": [
-   "Cazur, Ruthless Stalker"
-  ],
-  "_Flame's_Catalyst": [
-   "Chandra's Firemaw"
-  ],
-  "_Flame's_Fury": [
-   "Chandra's Flame Wave"
-  ],
-  "_Bold_Pyromancer": [
-   "Chandra's Outburst"
-  ],
   "coins and random effects": [
    "Chira, All In"
   ],
-  "_City_Smasher": [
-   "Domri's Nodorog"
-  ],
-  "_Architect_of_Law": [
-   "Dovin's Dismissal"
-  ],
-  "_Nature's_Avenger": [
-   "Ethereal Elk"
-  ],
-  "_Cheerful_l'Cie": [
-   "Fang, Fearless l'Cie"
-  ],
-  "_God_of_Battle": [
-   "Forging the Tyrite Sword"
-  ],
-  "_Galactus's_Herald": [
-   "Galactus, Devourer of Worlds"
-  ],
-  "_Savage_Herald": [
-   "Garruk's Warsteed"
-  ],
-  "_Martial_Paragon": [
-   "Gideon's Resolve"
-  ],
-  "_the_Fading_Light": [
-   "Gisela, the Broken Blade"
-  ],
   "black or red spells": [
    "God-Pharaoh's Faithful"
-  ],
-  "_Inspiring_Leader": [
-   "Goldmane Griffin"
-  ],
-  "_Ingenious_Mind-Mage": [
-   "Grasping Current"
-  ],
-  "_Arcane_Retriever": [
-   "Haldan, Avid Arcanist"
-  ],
-  "_Arcane_Strategist": [
-   "Jace's Ruse"
-  ],
-  "_the_Diversion": [
-   "Kamber, the Plunderer"
-  ],
-  "_Heir_to_Blackblade": [
-   "Korlash, Heir to Blackblade"
-  ],
-  "_the_Redeemer": [
-   "Krav, the Unredeemed"
-  ],
-  "_Pyrogenius": [
-   "Liberating Combustion"
-  ],
-  "_Death_Wielder": [
-   "Liliana's Influence"
-  ],
-  "_Death_Mage": [
-   "Liliana's Scorn"
   ],
   "hexproof": [
    "Mwonvuli Beast Tracker"
@@ -2741,128 +2659,11 @@
   "reach or trample": [
    "Mwonvuli Beast Tracker"
   ],
-  "_Timebender": [
-   "Niambi, Faithful Healer"
-  ],
-  "_Scavenging_Sentinel": [
-   "Nikara, Lair Scavenger"
-  ],
-  "_Genesis_Mage": [
-   "Nissa's Encouragement"
-  ],
-  "_Eye_of_Wisdom": [
-   "Okaun, Eye of Chaos"
-  ],
-  "_the_Trickster": [
-   "Oko's Hospitality"
-  ],
-  "_Samite_Guardian": [
-   "Oriss, Samite Guardian"
-  ],
-  "_Loyal_Raptor": [
-   "Owen Grady, Raptor Trainer"
-  ],
-  "_Loose_Leaf": [
-   "Page, Loose Leaf"
-  ],
-  "_Avid_Arcanist": [
-   "Pako, Arcane Retriever"
-  ],
   "vigilance or haste": [
    "Path of Mettle // Metzali, Tower of Triumph"
   ],
-  "_Caller_of_Storms": [
-   "Ral's Dispersal"
-  ],
-  "_Battle-Ready": [
-   "Raven Clan War-Axe"
-  ],
-  "_the_Unredeemed": [
-   "Regna, the Redeemer"
-  ],
-  "_Youthful_Geist": [
-   "Rhoda, Geist Avenger"
-  ],
-  "_Skull_&_Crossbones": [
-   "Rocksteady, Mutant Marauder"
-  ],
-  "_Fearless_Sparkmage": [
-   "Rowan's Stalwarts"
-  ],
-  "_Adventurous_Hobbit": [
-   "Sam, Loyal Attendant"
-  ],
-  "_the_Thrice-Called": [
-   "Say Its Name"
-  ],
-  "_Skyshark_Rider": [
-   "Shabraz, the Skyshark"
-  ],
-  "_Champion_of_Freedom": [
-   "Silvar, Devourer of the Free"
-  ],
-  "_Devourer_of_Worlds": [
-   "Silver Surfer, Galactus's Herald"
-  ],
-  "_Embermage": [
-   "Skoa, Embermage"
-  ],
-  "_Vampire_Lord": [
-   "Sorin's Guide"
-  ],
-  "_Dinosaur_Knight": [
-   "Sun-Blessed Mount"
-  ],
-  "_Timeless_Voyager": [
-   "Teferi's Wavecaster"
-  ],
-  "_Master_of_Metal": [
-   "Tezzeret's Betrayal"
-  ],
-  "_Cruel_Machinist": [
-   "Tezzeret's Simulacrum"
-  ],
   "toughness or mana value": [
    "The Fantastic Four"
-  ],
-  "_Lord_Protector": [
-   "The Mightstone and Weakstone"
-  ],
-  "_Geist_Avenger": [
-   "Timin, Youthful Geist"
-  ],
-  "_Sanctum_of_Nature": [
-   "Titania, Voice of Gaea"
-  ],
-  "_Imaginative_Rascal": [
-   "Toothy, Imaginary Friend"
-  ],
-  "_Devourer_of_the_Free": [
-   "Trynn, Champion of Freedom"
-  ],
-  "_Ruthless_Stalker": [
-   "Ukkima, Stalking Shadow"
-  ],
-  "_Fearless_l'Cie": [
-   "Vanille, Cheerful l'Cie"
-  ],
-  "_Nature's_Artisan": [
-   "Verdant Crescendo"
-  ],
-  "_the_Deceiver": [
-   "Visage of Bolas"
-  ],
-  "_Scheming_Gorgon": [
-   "Vraska's Scorn"
-  ],
-  "_Regal_Gorgon": [
-   "Vraska's Stoneglare"
-  ],
-  "_Celestial_Wind": [
-   "Yanling's Harbinger"
-  ],
-  "_Eye_of_Chaos": [
-   "Zndrsplt, Eye of Wisdom"
   ]
  }
 }
