@@ -21,3 +21,9 @@ More standing rules from Alex (3 Dec 2026): "Partner with X" cards stay and are 
 forever, Background and Doctor's companion card, and generally anything with "commander" in its reminder text, is suggested
 (category `commander-only`). Self-named cards (Accumulated Knowledge, Relentless Rats) are never suggested: the engine offers
 them in copies.
+
+Batch 008 (8 Dec 2026, Alex: "using my judgment ... which cards I decided to keep"): suggestions for cards first printed from
+Mirrodin to Journey into Nyx, from a model of his own keep-or-cut decisions on the 30 old sets (supported score and how much a
+card is played, relative to its era, carry most of it; it calls his old decisions right four times in five). A card is
+suggested when the model gives it under an even chance of being kept; "Confidence" says how far under. Fixing lands,
+self-named cards, and cards he scored or spared are left out. `tools/keep_model.py` holds the features and the check.

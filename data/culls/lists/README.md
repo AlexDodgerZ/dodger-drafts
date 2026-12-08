@@ -15,4 +15,6 @@ A list Alex hands over is his decision card by card, so it is applied without a 
   Not on the list and cut although he had spared or scored them before: Plague Rats, Goblin Artisans, Llanowar Sentinel,
   Skyshroud Sentinel, Tidal Influence, Howling Wolf, Screaming Seahawk (spared in batch 002), Orcish Farmer and Ancient
   Hydra (scored in his spot check). Deleting a card's line from `../cards.txt` brings it back.
-  Not touched: sets he did not list (Homelands, the Portal sets, Starter, Chronicles).
+  Not touched: sets he did not list (the Portal sets, Starter, Chronicles).
+- Homelands (Alex in conversation, 8 Dec 2026, "I forgot Homelands"): keep only Memory Lapse, Merchant Scroll, Torture and
+  Serrated Arrows. The other 64 Homelands cards in the pool were cut; 47 more had never been in it.
