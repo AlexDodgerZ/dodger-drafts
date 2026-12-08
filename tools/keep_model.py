@@ -1,13 +1,18 @@
-import json, collections, numpy as np, re
+"""The model behind cull batch 008: how well Alex's keep-or-cut decisions on the 30 old sets (Alpha to Scourge, Homelands) can
+be told from a card's scores, rarity, type, roles and how much it is played. Prints the cross-validated check.
+Usage: python3 tools/keep_model.py FIRST.json CARDS_BEFORE_THE_CULL.json
+  FIRST.json: from tools/first_set.py;  CARDS_BEFORE_THE_CULL.json: git show f91c70d:data/cards.json
+Needs numpy and scikit-learn. Batch 008 used the boosted model with play rank taken as a place within the card's own era."""
+import json, collections, numpy as np, re, sys, os
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import GradientBoostingClassifier
 from sklearn.model_selection import cross_val_predict, StratifiedKFold
 from sklearn.metrics import roc_auc_score, accuracy_score
-R='/home/claude/dodger-drafts/'
-first=json.load(open('first.json'))
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
+first=json.load(open(sys.argv[1]))
 SETS=set("lea leb 2ed arn atq leg drk fem ice all mir vis wth tmp sth exo usg ulg uds mmq nem pcy inv pls apc ody tor jud ons lgn scg hml".split())
 now={c['id']:c for c in json.load(open(R+'data/cards.json'))}
-old={c['id']:c for c in json.load(open('cards_before_cull.json'))}
+old={c['id']:c for c in json.load(open(sys.argv[2]))}
 seed={c['id']:c for c in json.load(open(R+'data/pool-full/new_seeded.json'))}
 kept=[c for o,c in now.items() if o in first and first[o]['set'] in SETS]
 cut=[c for o,c in old.items() if o in first and first[o]['set'] in SETS and o not in now]
