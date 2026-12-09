@@ -51,7 +51,7 @@ if (cmd === "sheet") {
     // whatever each card looks for now and suppliers drawn afresh.
     const prev = JSON.parse(fs.readFileSync(root + "data/audit/" + fromRun + "/key.json", "utf8"));
     const byName = new Map(cards.map((c) => [c.name, c]));
-    for (const k of Object.values(prev.cards)) { const c = byName.get(k.card); if (c) chosen.set(c.id, { c, lead: null, was: k.wants }); }
+    for (const k of Object.values(prev.cards)) { const c = byName.get(k.card); const p0 = Object.values(k.pairs)[0]; if (c) chosen.set(c.id, { c, lead: k.lead ?? (p0 ? kind(p0.tag) : null), was: k.wants }); } // the same lead want as before, so the same pairs unless the engine changed them
   }
   while (!fromRun && chosen.size < SHARED + OWN * K) { const t = drawTag(); const c = pick(byTag[t]); if (!chosen.has(c.id)) chosen.set(c.id, { c, lead: t }); }
   const sup = new Map();
@@ -69,9 +69,10 @@ if (cmd === "sheet") {
     // Which wants, and which suppliers for each, are fixed by the card and not by the run (cycle 010: with a fresh draw
     // each time, 6 of 298 held-out pairs were the same before and after, and the measure moved nine points on an engine
     // that had changed for under one card of the sample). A stable draw changes a pair only when the engine does.
-    const list = [first, ...ws.filter((t) => t !== first).sort((a, b) => hash(c.id + "|" + a) - hash(c.id + "|" + b)).slice(0, 2)].filter(Boolean);
+    const rest = ws.filter((t) => t !== first).sort((a, b) => hash(c.id + "|" + a) - hash(c.id + "|" + b));
+    const list = first ? [first, ...rest.slice(0, 2)] : rest.slice(0, 3); // a lead want the engine has since dropped gives its place to the next
     let out = `### C${id}\n${face(c)}\n\nThe engine says it looks for: ${ws.length ? ws.map((t) => "`" + t + "`").join(", ") : "nothing"}\n`;
-    key["C" + id] = { card: c.name, wants: ws, pairs: {} };
+    key["C" + id] = { card: c.name, lead, wants: ws, pairs: {} };
     list.forEach((t, i) => {
       // Two suppliers the way an offer would find them: the card's own colors first, commoner cards more often.
       const all = suppliers(t).filter((x) => x.id !== c.id);
@@ -96,6 +97,16 @@ if (cmd === "sheet") {
     fs.writeFileSync(dir + `sheet-A${a}.md`, head("A" + a) + mine.join("\n---\n\n"));
   }
   fs.writeFileSync(dir + "key.json", JSON.stringify({ shared: SHARED, own: OWN, auditors: K, cards: key }, null, 1));
+  if (fromRun) {
+    // With a stable draw most pairs are the same as in the earlier audit and keep their verdict. One auditor needs only the
+    // cards with a pair that changed: sheet-changed.md (its answers go to A1.txt as usual).
+    const prev = JSON.parse(fs.readFileSync(root + "data/audit/" + fromRun + "/key.json", "utf8")).cards, old = new Set();
+    for (const k of Object.values(prev)) for (const p of Object.values(k.pairs)) old.add(k.card + "|" + p.tag + "|" + p.supplier);
+    const changed = Object.entries(key).filter(([, k]) => Object.values(k.pairs).some((p) => !old.has(k.card + "|" + p.tag + "|" + p.supplier))).map(([cid]) => cid);
+    const ids = Object.keys(key);
+    fs.writeFileSync(dir + "sheet-changed.md", head("A1") + changed.map((cid) => blocks[ids.indexOf(cid)]).join("\n---\n\n"));
+    console.log(`${changed.length} cards have a pair that changed since ${fromRun} -> ${dir}sheet-changed.md`);
+  }
   console.log(`${chosen.size} cards, ${Object.values(key).reduce((a, k) => a + Object.keys(k.pairs).length, 0)} pairs -> ${dir}sheet-A1..A${K}.md`);
 }
 

@@ -54,7 +54,9 @@ When he says he is done, read the sheet back into a CSV with the same columns an
 python3 tools/cull_batch.py apply NAME EDITED.csv
 ```
 
-Spared cards (marked, or missing from his copy) go to `data/culls/keep.txt` and are never suggested again; the rest go to `data/culls/cards.txt`. If far more rows are missing than he described, ask before applying. Then rebuild and check:
+Spared cards (marked, or missing from his copy) go to `data/culls/keep.txt` and are never suggested again; the rest go to `data/culls/cards.txt`. Before applying a large batch, check which way he marked it: the marked cards should be the stronger ones (batch 008: "Yes" on 1,249 of 2,864, the higher-scored and less confident suggestions). A card he spares though it is scored 2 or less is evidence the score is too low: queue a sample of those for the next score panel (in cycle 011 the panel raised 31 of 60).
+
+A batch can also come from his own past decisions instead of a category (batch 008): `tools/keep_model.py` fits his keep-or-cut choices and the batch lists the cards it gives under an even chance, with a confidence column. Give such a sheet in set order with collector numbers, so he can follow along on Scryfall. When cards leave or join the pool, run `python3 tools/original_images.py` so the site's pictures stay complete. If far more rows are missing than he described, ask before applying. Then rebuild and check:
 
 ```
 sh tools/assemble_full.sh                 # prints how many cards were culled; examples must hold

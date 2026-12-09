@@ -1,0 +1,296 @@
+P001a | Y | Food tokens are artifacts, so each one drains and gains life
+P001b | Y | one burst of life the same turn enables the sacrifice drain
+P001c | Y | several Foods give later turns of life to cash in
+P001d | Y | Food on enter and death supplies life to gain
+C001 | wrong: - | missing: -
+P002a | Y | a planeswalker entering makes the Zombie
+P002b | Y | cheap planeswalker triggers the Zombie early
+C002 | wrong: - | missing: -
+P003a | Y | sorcery cast grants flying
+P003b | Y | instant cast grants flying
+P003c | Y | Wizard spell grants flying
+P003d | Y | cheap Wizard spell grants flying
+C003 | wrong: - | missing: -
+P004a | Y | another defender adds a mana
+P004b | Y | another defender adds a mana
+C004 | wrong: - | missing: expensive spells or mana sinks to use the extra mana
+P005a | Y | Equipment makes it modified and gets copied
+P005b | Y | Equipment makes it modified and gets copied
+P005c | Y | counter on itself makes it modified; counters double
+P005d | W | counters only arrive when fliers die, unreliable
+C005 | wrong: - | missing: Auras for your own creatures
+P006a | W | one-shot scry; Saheeli wants a scry every turn
+P006b | W | one-shot scry; Saheeli wants a scry every turn
+C006 | wrong: - | missing: surveil cards; repeatable scry or surveil
+P007a | N | not a sac outlet and not fodder
+P007b | Y | Treasures it makes are permanents to sacrifice
+P007c | Y | repeatable sacrifice outlet
+P007d | Y | repeatable sacrifice outlet
+C007 | wrong: - | missing: -
+P008a | Y | proliferates on enter, draws a card
+P008b | N | not the proliferate keyword, so Ezuri never draws
+P008c | Y | scavenge puts +1/+1 counters to proliferate
+P008d | W | gains counters only when others do; adds little
+C008 | wrong: - | missing: -
+P009a | Y | one-mana instant to tutor
+P009b | Y | MV 1 instant, fetchable
+P009c | Y | one-mana sorcery to tutor
+P009d | Y | two-mana instant to tutor
+C009 | wrong: - | missing: -
+P010a | Y | Warrior gets vigilance
+P010b | Y | changeling counts as Warrior and Klingon
+C010 | wrong: - | missing: high-power creatures to station it
+P011a | Y | Homer counts itself; mills you twice per land
+P011b | Y | dumps four cards of mixed types into graveyard
+P011c | W | surveil 1 once, very little
+P011d | Y | discards every upkeep and is an artifact creature itself
+P011e | Y | discarding a hand stocks many card types
+P011f | Y | loots every attack
+C011 | wrong: - | missing: artifacts, enchantments and other noncreature types to bin
+P012a | Y | zero-cost artifact discounts adapt
+P012b | Y | artifact discounts adapt
+C012 | wrong: - | missing: -
+P013a | Y | explores every combat, doubled
+P013b | N | explore payoff, does not explore itself
+C013 | wrong: - | missing: -
+P014a | Y | Dragon to fetch with Treasures
+P014b | Y | huge Dragon to cheat in
+P014c | Y | Dwarf gets the bonus and taps for Treasure
+P014d | Y | taps Dwarves repeatedly, making Treasures
+C014 | wrong: - | missing: expensive artifacts to fetch; ways to tap Dwarves like vehicles to crew
+P015a | N | unblockable ability only targets creature tokens
+P015b | N | unblockable ability only targets creature tokens
+P015c | Y | instant makes a Fractal
+P015d | Y | sorcery makes a 3-counter Fractal
+C015 | wrong: saboteur | missing: higher-cost instants and sorceries for bigger Fractals
+P016a | Y | spell targeting a creature
+P016b | Y | spell targeting a creature
+P016c | Y | spell targeting a creature
+P016d | N | ability, not a spell
+C016 | wrong: - | missing: -
+P017a | W | one lifelink 1/1 rarely reaches 4 life
+P017b | W | one turn of lifelink, conditional
+C017 | wrong: - | missing: lifegain in chunks of 4 or more
+P018a | Y | unearth card is fine to discard
+P018b | Y | jump-start card is fine to discard
+P018c | Y | another plot card
+P018d | Y | another plot card
+C018 | wrong: - | missing: -
+P019a | Y | dies with value, good to sacrifice
+P019b | Y | leaves Food when sacrificed
+P019c | Y | cheap token as fodder
+P019d | W | token only if a Human dies
+C019 | wrong: - | missing: -
+P020a | Y | repeatable mill on the opponent
+P020b | N | mills only you
+C020 | wrong: - | missing: -
+P121a | W | returns as an enchantment but makes zero tokens
+P121b | Y | enchantment with enter effect worth returning
+P121c | Y | artifact to bin and return as flier
+P121d | Y | artifact worth returning
+P121e | Y | puts cards into your graveyard
+P121f | Y | mills three
+C121 | wrong: - | missing: artifacts or enchantments with strong enter effects
+P122a | Y | discards two, binning it
+P122b | Y | discards hand each turn
+P122c | Y | enter trigger worth replaying
+P122d | W | gain 1 life is a tiny enter trigger
+P122e | Y | mills each upkeep
+P122f | Y | mills two each upkeep
+C122 | wrong: - | missing: -
+P123a | Y | Human entering triggers it
+P123b | Y | cheap Human
+C123 | wrong: - | missing: -
+P124a | Y | repeatable venture
+P124b | Y | repeatable venture
+C124 | wrong: - | missing: -
+P125a | Y | changeling is a Merfolk to reveal
+P125b | Y | Merfolk to reveal
+C125 | wrong: - | missing: -
+P126a | N | surveil is not permanents dying this turn
+P126b | N | self-sacrifice is incidental; not fodder or outlet
+P126c | Y | free outlet to sacrifice then return
+P126d | Y | sacrifice outlet
+P126e | N | tokens cannot be returned from the graveyard
+P126f | N | Clue tokens cannot be returned
+C126 | wrong: graveyard | missing: nontoken permanents that sacrifice themselves
+P127a | W | 4/4 cannot be mentored and carries no counter
+P127b | Y | mentored Scions sacrifice themselves and draw
+P127c | Y | enters with counters
+P127d | W | counters only if creatures died this turn
+C127 | wrong: - | missing: sacrifice outlets to cash in creatures with counters
+P128a | Y | exiles their creature
+P128b | Y | exiles their permanent
+C128 | wrong: - | missing: -
+P129a | W | small life trigger not worth copying
+P129b | Y | strong enter trigger to copy
+C129 | wrong: - | missing: a wide board of creatures to tap; strong attack or death triggers
+P130a | Y | repeatable venture
+P130b | Y | ventures and pays off completion
+C130 | wrong: - | missing: -
+P131a | W | one life per sacrifice
+P131b | Y | lifelink attacker before casting Licia
+C131 | wrong: - | missing: -
+P132a | Y | Vehicle to cast with its mana
+P132b | Y | expensive Vehicle to ramp into
+P132c | Y | Mount to cast
+P132d | W | Mount only via changeling technicality
+C132 | wrong: - | missing: -
+C133 | wrong: - | missing: -
+P134a | N | punishes the enchanted creature's controller
+P134b | Y | Aura for your attacker
+P134c | Y | Equipment
+P134d | Y | Equipment
+C134 | wrong: - | missing: -
+P135a | Y | Equipment to attach free
+P135b | Y | Equipment to attach free
+C135 | wrong: - | missing: -
+P136a | W | stolen creature goes to their graveyard once
+P136b | Y | puts cards in opponent's graveyard
+P136c | N | mills you, not the opponent
+P136d | N | mills you; ultimate unrealistic
+C136 | wrong: - | missing: -
+P137a | Y | cheap targeting spell
+P137b | Y | targets your creature
+C137 | wrong: - | missing: -
+P138a | Y | two-color noncreature, deals 2
+P138b | N | creature spell, no trigger
+P138c | Y | noncreature spell triggers
+P138d | Y | noncreature spell triggers
+C138 | wrong: - | missing: -
+P139a | Y | instant to discount
+P139b | Y | instant to discount
+C139 | wrong: - | missing: -
+P140a | Y | grants flying
+P140b | Y | grants flying
+C140 | wrong: - | missing: -
+P141a | Y | sorcery triggers magecraft
+P141b | Y | cheap instant triggers magecraft
+C141 | wrong: - | missing: -
+P142a | Y | artifact creature to pump
+P142b | Y | artifact creature to pump
+C142 | wrong: - | missing: -
+P143a | Y | fabricate retriggers on return
+P143b | W | returns at end step, team pump wasted
+C143 | wrong: - | missing: -
+P144a | Y | makes token creatures to die
+P144b | W | tokens only when modified creatures die
+P144c | Y | sacrifice outlet makes creatures die
+P144d | Y | free sacrifice outlet
+C144 | wrong: - | missing: -
+P145a | W | gained ability sacrifices Crawler itself
+P145b | Y | pump ability to absorb
+P145c | Y | discard outlet bins creature cards
+P145d | Y | connives every attack
+P145e | Y | bins two cards
+P145f | Y | repeatable loot
+C145 | wrong: - | missing: -
+P146a | W | no crew cost, gets only the anthem
+P146b | Y | Vehicle to crew for extra combat
+C146 | wrong: - | missing: -
+P147a | Y | Bird to attack with
+P147b | Y | changeling is a Bird
+P147c | Y | two lands enter
+P147d | W | one land, one-shot
+C147 | wrong: - | missing: -
+P148a | Y | free sacrifice outlet
+P148b | Y | sacrifice outlet
+C148 | wrong: - | missing: -
+P149a | Y | Merfolk to make unblockable
+P149b | Y | Merfolk to make unblockable
+C149 | wrong: - | missing: -
+P150a | Y | defender to buff
+P150b | Y | defender to buff
+C150 | wrong: - | missing: -
+P151a | W | mill only on an unrealistic ultimate
+P151b | Y | can mill yourself five
+P151c | Y | discard to bin it
+P151d | Y | discards your hand
+C151 | wrong: - | missing: -
+P152a | Y | flier to connect for ninjutsu
+P152b | Y | flier to connect for ninjutsu
+P152c | Y | Equipment to attach
+P152d | Y | Equipment to attach
+C152 | wrong: - | missing: -
+P153a | W | equip 7 on a nonlegend, heavy technicality
+P153b | N | grants menace only to artifact creatures
+C153 | wrong: - | missing: -
+P154a | Y | enter trigger plus flier copies
+P154b | Y | tutor on every token copy
+C154 | wrong: - | missing: -
+P155a | Y | Warrior for the party
+P155b | Y | changeling fills a party slot
+C155 | wrong: - | missing: -
+P156a | Y | targets their creature every attack
+P156b | Y | targets their creature
+C156 | wrong: - | missing: -
+P157a | Y | poisonous Snake payoff
+P157b | Y | toxic source
+C157 | wrong: - | missing: -
+P158a | Y | toxic 3 adds poison
+P158b | Y | toxic adds poison
+C158 | wrong: - | missing: pump spells to push infect damage
+P159a | Y | six-mana noncreature, draws
+P159b | Y | four-mana noncreature, draws
+C159 | wrong: - | missing: noncreature spells costing 4 or more
+P160a | Y | dies with value
+P160b | Y | dies with value
+P160c | Y | repeatable artifact tokens
+P160d | Y | repeatable tokens
+P160e | Y | artifact that makes tokens
+P160f | W | one Army token, then only grows it
+C160 | wrong: - | missing: -
+P161a | W | Mouse only via every-type technicality
+P161b | Y | Mouse lord
+P161c | Y | targets twice via rebound
+P161d | Y | Aura targets your creature
+C161 | wrong: - | missing: -
+P162a | Y | sacrifice for cards and Snakes
+P162b | Y | repeatable sacrifice outlet
+C162 | wrong: - | missing: -
+P163a | Y | grants flying
+P163b | W | flying only with a Wizard
+P163c | Y | fodder that drains on death
+P163d | W | Saproling fodder only the turn it enters
+P163e | Y | token fodder plus card
+P163f | Y | token from graveyard as fodder
+C163 | wrong: - | missing: -
+P164a | Y | repeatable outlet
+P164b | Y | outlet to recycle Bontu
+P164c | Y | three Foods to sacrifice
+P164d | Y | two tokens to sacrifice
+P164e | Y | strong death trigger
+P164f | Y | death trigger
+C164 | wrong: - | missing: -
+P165a | W | conditional small life gain
+P165b | Y | repeatable lifelink
+C165 | wrong: - | missing: -
+P166a | Y | returns a creature from graveyard
+P166b | W | needs a completed dungeon
+P166c | N | exiles from graveyard, no creature enters
+P166d | N | returns to hand, no creature enters
+C166 | wrong: - | missing: -
+P167a | Y | puts creatures into your graveyard
+P167b | Y | wrath fills your graveyard with creatures
+P167c | Y | Blood token discards
+P167d | W | discard only if you did not attack
+P167e | Y | mills and discards
+P167f | Y | bins two of your cards
+C167 | wrong: - | missing: big creatures worth returning
+P168a | Y | artifact to die plus token
+P168b | Y | artifact and artifact tokens to sacrifice
+P168c | W | artifact, but no way to send it to graveyard
+P168d | Y | recasts artifacts from graveyard
+P168e | Y | outlet making Treasures to sacrifice
+P168f | Y | sacrifice outlet for Servos
+C168 | wrong: - | missing: Treasure, Food or Clue makers; ways to pump its power
+P169a | Y | returns after sacrifice
+P169b | Y | big Army on death
+P169c | W | costly four-color activation for tokens
+P169d | Y | makes token fodder
+C169 | wrong: - | missing: -
+P170a | N | untap symbol needs ways to tap Bairn, not tap abilities
+P170b | N | untap symbol needs ways to tap Bairn, not tap abilities
+P170c | Y | counters to double
+P170d | Y | counters to double
+C170 | wrong: tap-ability | missing: ways to tap it like crewing vehicles; permanents carrying many counters

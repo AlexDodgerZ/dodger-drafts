@@ -81,6 +81,8 @@ export const DEFAULT_CONFIG = {
   // gets the seat for certain next time (experiment 017; critic C02, cycle 007: nine Equipment cards and no Equipment bundle
   // for five picks, on a one-in-a-thousand run of draws).
   lightSupply: 0.4,         // experiment 021 (kept): weight of a light supplier (one small mill, one loot, one token) against a heavy one (0 = off)
+  threadOwnColors: [0.3, 3, 12], // experiment 025 (kept): [none, one, both]: how much a thread bundle's color pair weighs by how many of the pool's two main colors it holds (default 1, 3, 5)
+  landEarlyOwn: true,       // experiment 024 (kept): at picks 2 and 3 the seat's land makes the pool's main color, and the seat prefers the in-color bundle
   removalSeat: { from: 2, until: 8, rate: 1 }, // experiment 023 (kept): { from, until, rate }: while the pool has no removal, one bundle of the offer carries a removal spell the pool can cast in place of its weakest filler
   removalEarly: { from: 2, boost: 2 }, // experiment 020 (kept): { from, boost }: a pool with no removal leans toward removal it can cast from this pick
   hungryFirst: 1,           // experiment 019 (kept): extra weight for a card that feeds a need the pool asks for more than it feeds (0 = off)
@@ -124,7 +126,7 @@ function matchHas(c, t) {
     // A color word is the card's color (has:creature+blue for "blue creatures you control"; cycle 007).
     if (f.k === "type" && HAS_COLOR[f.w]) return c.colors.includes(HAS_COLOR[f.w]);
     if (f.k === "type" && f.w.includes("|") && f.w.split("|").every((x) => HAS_COLOR[x])) return f.w.split("|").some((x) => c.colors.includes(HAS_COLOR[x]));
-    if (f.k === "type") return f.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : f.w === "card" ? !c.land : f.re.test(c.type) || (c.changeling && CREATURE_TYPES.has(f.w)) || (c.keywords || []).some((k) => k.toLowerCase() === f.w) || (c.enables || []).includes(f.w) || (c.roles || []).includes(f.w); // also an is-tag or a role (has:creature+ramp: a mana creature): has:creature+gold
+    if (f.k === "type") return f.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : f.w === "card" ? !c.land : f.re.test(c.type) || (c.changeling && CREATURE_TYPES.has(f.w)) || (c.keywords || []).some((k) => k.toLowerCase() === f.w) || (c.enables || []).includes(f.w) || (f.w.includes("|") && f.w.split("|").some((x) => (c.enables || []).includes(x))) || (c.roles || []).includes(f.w); // also an is-tag or a role (has:creature+ramp: a mana creature): has:creature+gold
     const v = f.k === "mv" ? c.cmc : c.pt ? +c.pt[f.k === "pow" ? 0 : 1] : NaN;
     return f.op === "<=" ? v <= f.n : f.op === ">=" ? v >= f.n : v === f.n;
   });
@@ -243,7 +245,7 @@ export function prepareCards(raw) {
     // An Aura meant for the opponent's creature (shrinks it, locks it down, takes it) is not one.
     const noRem = text.replace(/\([^)]*\)/g, "");
     const debuffAura = /Aura/.test(ty) && /enchanted (creature|permanent) (gets -(\d+|X)\/|is a colorless |loses all abilities|can't (attack|block)|doesn't untap|loses (all|flying)|is an? (\d+\/\d+|[A-Z][a-z]+ (creature )?with base)|becomes a )|you control enchanted (creature|permanent)|enchant (creature|permanent) (an opponent controls|you don't control)|damage that would be dealt by enchanted creature|enchanted (creature|permanent)'s controller|(destroy|exile|tap) enchanted (creature|permanent)|if enchanted creature has (flying|menace)/i.test(noRem) && !/enchanted creature gets \+|target creature you control/i.test(noRem);
-    if (/Instant|Sorcery|Aura/.test(ty) && !c.creature && !debuffAura && /target creature you control|enchant creature( you control)?\b|target creature gets \+/i.test(noRem.replace(/"[^"]*"/g, ""))) is.add("heroic"); // a spell or Aura, not a land's or artifact's ability (critic C01)
+    if (/Instant|Sorcery|Aura/.test(ty) && !c.creature && !debuffAura && /target creature you control|enchant creature( you control)?\b|target creature gets \+|untap target creature|target creature gains? (indestructible|hexproof|protection)/i.test(noRem.replace(/"[^"]*"/g, ""))) is.add("heroic"); // a spell or Aura, not a land's or artifact's ability (critic C01)
     if (text.split(/[.\n]/).some((x) => /gets? [^.\n]*\{E\}/i.test(x) && !/whenever you get/i.test(x))) is.add("energy"); else is.delete("energy"); // gives energy; a card that only spends it supplies none (audit, cycle 007)
     if (/Lesson/.test(ty)) is.add("lessons");
     if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
@@ -266,6 +268,8 @@ export function prepareCards(raw) {
     // Graveyard as a source: fills your own graveyard (mill, surveil, looting, cycling, dredge). The curated tag also sat on
     // cards that make the opponent discard and on graveyard hate (half of the audit's "graveyard" pairs were wrong).
     if (/(put|and) (the rest|them|those cards) into your graveyard/i.test(noRem) && /top \w+ cards? of your library/i.test(noRem)) is.add("mill"); // the rest of a look goes to the graveyard (Satyr Wayfinder)
+    // Milling the opponent (cycle 011): its own tag, asked for by cards that count an opponent's graveyard.
+    if (/(target (player|opponent)|each (player|opponent)|that player|defending player|its controller)[^.\n]{0,40}\bmills?\b|puts? the top [^.\n]* of (their|his or her|target player's|that player's|each opponent's) library into/i.test(noRem)) is.add("opp-mill");
     if (is.has("mill") || is.has("discard") || has("Surveil", "Dredge") || /\bsurveil (\d|X)/i.test(noRem)) is.add("graveyard");
     else if (is.has("graveyard") && !/into your graveyard|from your library into/i.test(noRem)) is.delete("graveyard");
     // Interaction and its kinds (roles removal / burn / counterspell / sweeper come from the data).
@@ -289,6 +293,8 @@ export function prepareCards(raw) {
     const outletCost = bare.match(/(?:^|\n|[,\u2014] ?)sacrifice (?:a|an|another|two|three|x|any number of) ([^:.\n]*?)(creature|artifact|permanent|token)s?[^:.\n]*:/i)
       || (/Equipment|Aura/.test(ty) && noRem.match(/(?:equipped|enchanted) creature [^"\n]{0,40}"[^"]*?sacrifice (?:a|an|another) ([^:."]*?)(creature|permanent)[^:."]*:/i))
       || bare.match(/as an additional cost to cast this spell, sacrifice (?:a|an|another|two|x) ([^.\n]*?)(creature|artifact|permanent)/i);
+    // "Sacrifice an artifact or creature" takes creatures too (critic C04, cycle 011: 45 cards were read as artifact-only).
+    if (outletCost && !/creature|permanent/i.test(outletCost[2]) && /\bsacrifice (a|an|another|two|x) (other )?(artifact or creature|creature or artifact)/i.test(bare)) outletCost[2] = "creature";
     if (outletCost && /creature|permanent/i.test(outletCost[2])) is.add("sac-outlet"); // an outlet for artifacts only does not kill your creature (pairing audit)
     // Graveyard-ability (Alex, Beetle example): the card does something from your own graveyard, whether it is cast from there
     // (flashback, escape, disturb), comes back by itself (unearth, embalm), or has an ability that works there.
@@ -329,6 +335,7 @@ export function prepareCards(raw) {
     if (!c.land && (makesTok("Treasure") || makesTok("Gold") || makesTok("Lander"))) { roles.add("fixing"); tokenFix = true; }
     if (makesTok("Lander") || makesTok("Powerstone")) roles.add("ramp");
     if (makesTok("Clue") || makesTok("Shard") || /\binvestigates?\b/i.test(bare)) roles.add("card-advantage");
+    if (/\bChoose (one|two|three|one or more|one or both|up to (one|two|three)|any number) (\u2014|—|-)|\bEscalate\b|\bSpree\b|\bEntwine\b|\bTiered\b/.test(noRem) && /Instant|Sorcery/.test(ty)) is.add("modal"); // cycle 011
     const makesClue = makesTok("Clue") || bare.split(/[.\n]/).some((x) => /\binvestigates?\b/i.test(x) && !/whenever you investigate/i.test(x));
     if (makesClue) is.add("clues"); // cycle 010: asked for by the few cards that want Clues or investigating without making them
     if (makesTok("Blood")) is.add("discard");
@@ -375,6 +382,8 @@ export function prepareCards(raw) {
     // Damage that can only hit a player removes nothing: it is burn, not removal (critics C01, C02 and C04, cycle 010: three
     // such cards made a pool count as holding removal, and the offers stopped bringing any).
     if (faceOnly) roles.delete("removal");
+    // An edict every player pays is not removal a creature deck can count on (critic C01, cycle 010: Rankle's Prank).
+    if (roles.has("removal") && /\beach player sacrifices\b/i.test(bare) && !/\b(destroy|exile) target|damage to (any target|target creature)|target (creature|permanent) gets -|each opponent sacrifices|target (player|opponent) sacrifices/i.test(bare)) roles.delete("removal");
     for (const t of [...roles, ...is]) if (PARENTS[t] && !(faceOnly && (t === "burn" || t === "removal"))) is.add(PARENTS[t]);
     const subj = [...new Set(["this creature", "this permanent", "this artifact", "this enchantment", "this vehicle", "this land", front, front.split(",")[0]])]
       .map((x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|");
@@ -597,7 +606,8 @@ export function prepareCards(raw) {
     // "Sacrifice an artifact": artifacts are the fodder, not creature tokens (Bullseye, Kuldotha Forgemaster).
     if (/\bsacrifice (a|an|another|two|three|x) (other )?(nontoken )?artifacts?\b(?! or |, | and )/i.test(bare) && !/\bsacrifice (a|an|another|two|three|x) (other )?(nontoken )?(creature|permanent)s?\b/i.test(bare)) { swap("sacrifice", needs.includes("artifacts") ? null : "artifacts"); swap("tokens", null); if (!/artifact creature/i.test(bare)) swap("death-trigger", null); }
     // A payoff for nontoken creatures dying does not want token makers (Gate to the Afterlife).
-    if (/nontoken creatures? you control dies?/i.test(bare) && !/\btokens?\b/i.test(bare.replace(/nontoken/gi, ""))) swap("tokens", null);
+    // (Critic C05, cycle 011: Sifter of Skulls makes a token itself, so the old test let token makers through; 38 cards.)
+    if (/nontoken creatures? you control dies?/i.test(bare) && !/\bsacrifice (a|an|another|two) (other )?(creature|token|permanent)/i.test(bare)) { swap("tokens", null); swap("sacrifice", "sac-outlet"); }
     // "Colorless creatures" are creatures.
     if (/colorless creatures?/i.test(bare) && !/colorless (spell|permanent|card|nonland)s?/i.test(bare)) swap("colorless", "has:creature+colorless");
     // Cycle 007. Prowess and "noncreature spell" count Auras, Equipment and artifacts too, not only instants and sorceries
@@ -674,6 +684,19 @@ export function prepareCards(raw) {
     if (has("Revolt")) swap("sacrifice", "sac-outlet");
     // Exploit and casualty sacrifice creatures: a Treasure is no use to them (C05: Skull Skaab).
     if (has("Exploit", "Casualty")) swap("sacrifice", "tokens");
+    // Modal spells (critics in cycles 008 and 011, the panel in 011): "you face a dilemma as you choose modes" cards want them.
+    if (/\bface (a|the) dilemma|dilemmas? you've faced|whenever you cast a modal spell/i.test(bare) && !is.has("modal")) want("modal");
+    // ---- cycle 011, from the audit (read half) ----
+    // A card that counts an opponent's graveyard and never its owner's wants the opponent milled, not its own library
+    // (three auditors: Expedition Lookout, Nihilith were brought self-mill).
+    if (/opponent'?s?'? graveyards?|target player's graveyard|(defending player|an opponent|that player|each opponent) has [^.\n]{0,30}cards? in (their|his or her) graveyard/i.test(bare) && !/\byour graveyard\b/i.test(bare)) { swap("mill", "opp-mill"); swap("graveyard", "opp-mill"); swap("discard", null); }
+    // Descend counts permanent cards reaching the graveyard: tokens never do (Child of the Volcano, Brought Back).
+    if (/\bdescend(ed)?\b|permanent cards? (is|was|were|are) put into your graveyard|permanent cards? [^.\n]*put into your graveyard from the battlefield this turn/i.test(bare)) { swap("tokens", null); swap("sacrifice", "mill"); }
+    // A card fed by artifacts going to the graveyard is fed best by the artifact tokens made to be spent (two auditors each
+    // on Molder Beast, Fangren Marauder, Marionette Master: "Treasure, Food or Clue makers").
+    if (/\bsacrifice (a|an|another|two) (other )?artifacts?\b|whenever an artifact (you control )?is put into (a|your) graveyard|whenever you sacrifice an artifact/i.test(bare)) want("has:card+treasure|food|clues");
+    // A card that makes mana by the handful wants somewhere to spend it (three auditors: Axebane Guardian).
+    if (!c.land && /\badd (X mana|an amount of|that much)|\badd \{[WUBRGC]\} for each|\badd [^.\n]{0,30}mana[^.\n]{0,24} for each/i.test(bare) && !is.has("mana-sink")) want("mana-sink");
     // ---- cycle 010, from the critics ----
     // A card that wants Clues or investigating and makes none itself wants Clue makers, not any artifact (C04: Daring Sleuth;
     // C03, cycle 009: Erdwal Illuminator).
@@ -1437,12 +1460,16 @@ function buildBundle(state, kind, p, opts = {}) {
     // any stray card of a color counted as "a color the pool has". The land is now for the deck being built: the pool's two
     // main colors once there are two, with the bundle's off-color card or a real third color as the only other color.)
     const offCol = splash, t3 = plan ? realThird(p, cfg) : null;
-    const T = plan && pick >= 3 ? plan : colors;
+    // Experiment 024 (critics C04 and C05, cycle 010: Creosote Heath to a red-black pool at pick 3, a green-blue land to a
+    // black one at pick 2): before the pool has two colors the land still has to make the color it has most of.
+    const early = cfg.landEarlyOwn && !(plan && pick >= 3) && p.top[0] ? p.top[0] : null;
+    const T = plan && pick >= 3 ? plan : early ? [...new Set([early, ...colors])] : colors;
     const lw = (l) => {
       const inT = l.colors.filter((x) => T.includes(x)).length, out = l.colors.filter((x) => !T.includes(x));
       let w;
       if (!l.roles.includes("fixing")) w = l.pu >= 4 && l.colors.length <= 1 && inT === l.colors.length ? 0.15 : 0; // a strong utility land in these colors
       else if (!l.colors.length) w = l.fix === "WUBRG" ? 1.2 : 0;
+      else if (early && !l.colors.includes(early)) w = 0;
       else if (!inT) w = 0;
       else if (!out.length) w = l.colors.length >= 2 ? 3 : l.fix === "WUBRG" ? 1.5 : 0.3;
       else if (out.every((x) => x === offCol || x === t3)) w = (inT >= 2 ? 1.5 : 1) * (out.includes(offCol) ? 4 : 2.5);
@@ -1533,7 +1560,8 @@ export function nextOffer(state) {
           if (plan && pick >= cfg.pivotUntil) return plan;
           const cols = [...new Set(owners(t).flatMap((c) => c.colors))];
           const opts = pairs.filter((pr) => (cols.length <= 2 ? cols.every((x) => pr.includes(x)) : pr.every((x) => cols.includes(x))) && !used.includes(pr.join("")));
-          return weightedPick(r, opts, (pr) => 1 + 2 * pr.filter((x) => p.top.includes(x)).length);
+          // Experiment 025 (critics C03 in cycles 009 and 010: cycling, then venture, continued only in colors the pool was not in).
+          return weightedPick(r, opts, (pr) => { const k = pr.filter((x) => p.top.includes(x)).length; return cfg.threadOwnColors && p.top.length ? cfg.threadOwnColors[k] : 1 + 2 * k; });
         };
         const colors = colorsFor(t, usedCols);
         if (!colors) continue;
@@ -1564,7 +1592,8 @@ export function nextOffer(state) {
   if (cfg.landSeat && pick >= 1 && r() < cfg.landSeat) {
     // Once the pool has two colors the land goes in a bundle of those colors, not in the pivot bundle (critic C05: an
     // on-color land came with two off-color cards).
-    const lw = { flex: 3, splash: 0, pivot: p.top.length === 2 && pick >= 3 ? 0.2 : 2, open: 2, spike: 1.5, toolkit: 2, plan: 2 };
+    const earlyOwn = cfg.landEarlyOwn && pick < 3 && p.top.length;
+    const lw = { flex: 3, splash: 0, pivot: p.top.length === 2 && pick >= 3 ? 0.2 : 2, open: earlyOwn ? 0.7 : 2, spike: 1.5, toolkit: 2, plan: earlyOwn ? 4 : 2 };
     landSlot = weightedPick(r, template.map((k, i) => i).filter((i) => !threadPlan.some((x) => x.slot === i)), (i) => lw[template[i]] ?? 1) ?? -1;
   }
   // The removal seat (experiment 023): while the pool has no removal, one ordinary bundle carries one it can cast.
