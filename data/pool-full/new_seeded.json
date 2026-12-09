@@ -1585511,5 +1585511,737 @@
 "enables": [],
 "payoffs": []
 }
+},
+{
+"name": "Ardent Recruit",
+"oracle_id": "9275108c-7eaf-4edd-aa6d-e5263d5ac7fd",
+"mana_cost": "{W}",
+"cmc": 1.0,
+"colors": [
+"W"
+],
+"color_identity": [
+"W"
+],
+"type_line": "Creature — Human Soldier",
+"oracle_text": "Metalcraft — This creature gets +2/+2 as long as you control three or more artifacts.",
+"power": "1",
+"toughness": "1",
+"keywords": [
+"Metalcraft"
+],
+"rarity": "common",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 25880,
+"scryfall_uri": "https://scryfall.com/card/mbs/2/ardent-recruit?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"pauper",
+"vintage",
+"commander",
+"oathbreaker",
+"paupercommander",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/6/9/69c42dac-f0b3-41aa-b3b2-f203e265131d.jpg?1783941394",
+"id": "9275108c-7eaf-4edd-aa6d-e5263d5ac7fd",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"cheap-creature"
+],
+"enables": [],
+"payoffs": []
+}
+},
+{
+"name": "Darksteel Sentinel",
+"oracle_id": "b91c8946-591b-4c0d-a37e-36803df40db7",
+"mana_cost": "{6}",
+"cmc": 6.0,
+"type_line": "Artifact Creature — Golem",
+"oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nVigilance\nIndestructible (Damage and effects that say \"destroy\" don't destroy this creature. If its toughness is 0 or less, it's still put into its owner's graveyard.)",
+"power": "3",
+"toughness": "3",
+"keywords": [
+"Indestructible",
+"Vigilance",
+"Flash"
+],
+"rarity": "uncommon",
+"set": "som",
+"set_name": "Scars of Mirrodin",
+"set_type": "expansion",
+"released_at": "2010-10-01",
+"layout": "normal",
+"edhrec_rank": 16316,
+"scryfall_uri": "https://scryfall.com/card/som/152/darksteel-sentinel?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/7/6/768e9dde-59e5-4b50-9b38-b46e2a593107.jpg?1783941710",
+"id": "b91c8946-591b-4c0d-a37e-36803df40db7",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"artifacts"
+],
+"payoffs": []
+}
+},
+{
+"name": "Flesh-Eater Imp",
+"oracle_id": "b1aae085-2dca-425c-911a-19a89a0a4993",
+"mana_cost": "{3}{B}",
+"cmc": 4.0,
+"colors": [
+"B"
+],
+"color_identity": [
+"B"
+],
+"type_line": "Creature — Phyrexian Imp",
+"oracle_text": "Flying\nInfect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nSacrifice a creature: This creature gets +1/+1 until end of turn.",
+"power": "2",
+"toughness": "2",
+"keywords": [
+"Flying",
+"Infect"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 11096,
+"scryfall_uri": "https://scryfall.com/card/mbs/42/flesh-eater-imp?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/6/d/6d5ee9f3-80fe-43b0-be5b-0c93103e1077.jpg?1783941384",
+"id": "b1aae085-2dca-425c-911a-19a89a0a4993",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"evasion"
+],
+"enables": [],
+"payoffs": [
+"sacrifice"
+]
+}
+},
+{
+"name": "Grafted Exoskeleton",
+"oracle_id": "f4350c4e-7e53-4401-b889-14bed27bee9c",
+"mana_cost": "{4}",
+"cmc": 4.0,
+"type_line": "Artifact — Equipment",
+"oracle_text": "Equipped creature gets +2/+2 and has infect. (It deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nWhenever this Equipment becomes unattached from a permanent, sacrifice that permanent.\nEquip {2}",
+"keywords": [
+"Equip"
+],
+"rarity": "uncommon",
+"set": "som",
+"set_name": "Scars of Mirrodin",
+"set_type": "expansion",
+"released_at": "2010-10-01",
+"layout": "normal",
+"edhrec_rank": 2321,
+"scryfall_uri": "https://scryfall.com/card/som/162/grafted-exoskeleton?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/9/a/9aa64374-0693-47c9-8b69-56def3817b14.jpg?1783941707",
+"id": "f4350c4e-7e53-4401-b889-14bed27bee9c",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"artifacts",
+"equipment"
+],
+"payoffs": []
+}
+},
+{
+"name": "Memnite",
+"oracle_id": "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+"mana_cost": "{0}",
+"cmc": 0.0,
+"type_line": "Artifact Creature — Construct",
+"power": "1",
+"toughness": "1",
+"rarity": "uncommon",
+"set": "som",
+"set_name": "Scars of Mirrodin",
+"set_type": "expansion",
+"released_at": "2010-10-01",
+"layout": "normal",
+"edhrec_rank": 2300,
+"scryfall_uri": "https://scryfall.com/card/som/174/memnite?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/4/6/469cc4e0-49c0-4009-97ea-28e44addec69.jpg?1783941703",
+"id": "7663ac7c-1de3-4250-b96a-fae9dbd66a27",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"cheap-creature"
+],
+"enables": [
+"artifacts"
+],
+"payoffs": []
+}
+},
+{
+"name": "Morbid Plunder",
+"oracle_id": "1bb7009b-aeb0-4545-be4c-c8c5d723bcf5",
+"mana_cost": "{1}{B}{B}",
+"cmc": 3.0,
+"colors": [
+"B"
+],
+"color_identity": [
+"B"
+],
+"type_line": "Sorcery",
+"oracle_text": "Return up to two target creature cards from your graveyard to your hand.",
+"rarity": "common",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 21802,
+"scryfall_uri": "https://scryfall.com/card/mbs/47/morbid-plunder?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"pauper",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"paupercommander",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/b/d/bd6a8817-05fc-400e-9464-b7d925c5c312.jpg?1783941384",
+"id": "1bb7009b-aeb0-4545-be4c-c8c5d723bcf5",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"card-advantage",
+"recursion"
+],
+"enables": [
+"spells"
+],
+"payoffs": [
+"graveyard"
+]
+}
+},
+{
+"name": "Phyrexian Juggernaut",
+"oracle_id": "009fcd1e-5c5f-435b-afc1-099f1622e45c",
+"mana_cost": "{6}",
+"cmc": 6.0,
+"type_line": "Artifact Creature — Phyrexian Juggernaut",
+"oracle_text": "Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nThis creature attacks each combat if able.",
+"power": "5",
+"toughness": "5",
+"keywords": [
+"Infect"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 14678,
+"scryfall_uri": "https://scryfall.com/card/mbs/121/phyrexian-juggernaut?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/a/9/a9f6ed6c-8095-4a81-b428-36b2916eec88.jpg?1783941366",
+"id": "009fcd1e-5c5f-435b-afc1-099f1622e45c",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"artifacts"
+],
+"payoffs": []
+}
+},
+{
+"name": "Plague Myr",
+"oracle_id": "2f328e05-5edf-4b21-9c2a-50dcf1e7b3ec",
+"mana_cost": "{2}",
+"cmc": 2.0,
+"type_line": "Artifact Creature — Phyrexian Myr",
+"oracle_text": "Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\n{T}: Add {C}.",
+"power": "1",
+"toughness": "1",
+"keywords": [
+"Infect"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 2159,
+"scryfall_uri": "https://scryfall.com/card/mbs/125/plague-myr?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/8/f/8f932690-9a38-4a3f-8805-a192208152a3.jpg?1783941365",
+"id": "2f328e05-5edf-4b21-9c2a-50dcf1e7b3ec",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"cheap-creature",
+"ramp"
+],
+"enables": [
+"artifacts"
+],
+"payoffs": []
+}
+},
+{
+"name": "Plaguemaw Beast",
+"oracle_id": "22252186-15d0-468f-8cab-c74db9b71439",
+"mana_cost": "{3}{G}{G}",
+"cmc": 5.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Creature — Phyrexian Beast",
+"oracle_text": "{T}, Sacrifice a creature: Proliferate. (Choose any number of permanents and/or players, then give each another counter of each kind already there.)",
+"power": "4",
+"toughness": "3",
+"keywords": [
+"Proliferate"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 13959,
+"scryfall_uri": "https://scryfall.com/card/mbs/87/plaguemaw-beast?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/5/2/52341830-8cea-421f-b901-9229004f2d45.jpg?1783941374",
+"id": "22252186-15d0-468f-8cab-c74db9b71439",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [],
+"payoffs": [
+"sacrifice"
+]
+}
+},
+{
+"name": "Pyrogoyf",
+"oracle_id": "7fd7457a-388d-4cca-a7cf-86b4ea922037",
+"mana_cost": "{3}{R}",
+"cmc": 4.0,
+"colors": [
+"R"
+],
+"color_identity": [
+"R"
+],
+"type_line": "Creature — Lhurgoyf",
+"oracle_text": "Pyrogoyf's power is equal to the number of card types among cards in all graveyards and its toughness is equal to that number plus 1.\nWhenever this creature or another Lhurgoyf creature you control enters, that creature deals damage equal to its power to any target.",
+"power": "*",
+"toughness": "1+*",
+"rarity": "rare",
+"set": "m3c",
+"set_name": "Modern Horizons 3 Commander",
+"set_type": "commander",
+"released_at": "2024-06-14",
+"layout": "normal",
+"edhrec_rank": 7103,
+"scryfall_uri": "https://scryfall.com/card/m3c/59/pyrogoyf?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel"
+],
+"image": "https://cards.scryfall.io/normal/front/f/6/f60be310-4461-4b84-95f0-b2095108bd79.jpg?1783911420",
+"id": "7fd7457a-388d-4cca-a7cf-86b4ea922037",
+"era": "2021-2024",
+"tags": {
+"roles": [
+"burn",
+"removal"
+],
+"enables": [],
+"payoffs": []
+}
+},
+{
+"name": "Rot Wolf",
+"oracle_id": "7409906d-7111-48fa-bfea-8b95e0fdb7dc",
+"mana_cost": "{2}{G}",
+"cmc": 3.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Creature — Phyrexian Wolf",
+"oracle_text": "Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nWhenever a creature dealt damage by Rot Wolf this turn dies, you may draw a card.",
+"power": "2",
+"toughness": "2",
+"keywords": [
+"Infect"
+],
+"rarity": "common",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 13509,
+"scryfall_uri": "https://scryfall.com/card/mbs/90/rot-wolf?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"pauper",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"paupercommander",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/7/a/7a81dfcf-a7c4-41a4-b1e9-b9e9c3f75742.jpg?1783941373",
+"id": "7409906d-7111-48fa-bfea-8b95e0fdb7dc",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"card-advantage"
+],
+"enables": [],
+"payoffs": [
+"sacrifice"
+]
+}
+},
+{
+"name": "Saw in Half",
+"oracle_id": "eea18c55-8695-4ba1-9b38-3e7638692f5f",
+"mana_cost": "{2}{B}",
+"cmc": 3.0,
+"colors": [
+"B"
+],
+"color_identity": [
+"B"
+],
+"type_line": "Instant",
+"oracle_text": "Destroy target creature. If that creature dies this way, its controller creates two tokens that are copies of that creature, except their power is half that creature's power and their toughness is half that creature's toughness. Round up each time.",
+"rarity": "rare",
+"set": "blc",
+"set_name": "Bloomburrow Commander",
+"set_type": "commander",
+"released_at": "2024-08-02",
+"layout": "normal",
+"edhrec_rank": 571,
+"scryfall_uri": "https://scryfall.com/card/blc/113/saw-in-half?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/9/0/90f8de01-c1bd-4533-9e98-61e7d25dcf88.jpg?1783910701",
+"id": "eea18c55-8695-4ba1-9b38-3e7638692f5f",
+"era": "2021-2024",
+"tags": {
+"roles": [
+"removal"
+],
+"enables": [
+"spells",
+"tokens"
+],
+"payoffs": []
+}
+},
+{
+"name": "Sylvan Tutor",
+"oracle_id": "935e0cac-51ee-4cb7-a209-f085e0f099ed",
+"mana_cost": "{G}",
+"cmc": 1.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Sorcery",
+"oracle_text": "Search your library for a creature card, reveal it, then shuffle and put that card on top.",
+"rarity": "rare",
+"set": "por",
+"set_name": "Portal",
+"set_type": "starter",
+"released_at": "1997-05-01",
+"layout": "normal",
+"edhrec_rank": 2744,
+"scryfall_uri": "https://scryfall.com/card/por/188/sylvan-tutor?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/2/8/287ba07e-6434-4850-940f-454fcab3f535.jpg?1783946801",
+"id": "935e0cac-51ee-4cb7-a209-f085e0f099ed",
+"era": "1993-2002",
+"tags": {
+"roles": [
+"tutor"
+],
+"enables": [
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Triumph of the Hordes",
+"oracle_id": "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e",
+"mana_cost": "{2}{G}{G}",
+"cmc": 4.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Sorcery",
+"oracle_text": "Until end of turn, creatures you control get +1/+1 and gain trample and infect. (Creatures with infect deal damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)",
+"rarity": "uncommon",
+"set": "nph",
+"set_name": "New Phyrexia",
+"set_type": "expansion",
+"released_at": "2011-05-13",
+"layout": "normal",
+"edhrec_rank": 1186,
+"scryfall_uri": "https://scryfall.com/card/nph/123/triumph-of-the-hordes?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/c/1/c16b90ff-d256-4ac6-b687-3430b8c80dd7.jpg?1783941300",
+"id": "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Viridian Claw",
+"oracle_id": "11ba27f4-decf-4447-9808-0d58844655cf",
+"mana_cost": "{2}",
+"cmc": 2.0,
+"type_line": "Artifact — Equipment",
+"oracle_text": "Equipped creature gets +1/+0 and has first strike.\nEquip {1}",
+"keywords": [
+"Equip"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 20321,
+"scryfall_uri": "https://scryfall.com/card/mbs/143/viridian-claw?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/2/1/2154e3c6-ab69-4661-b1ef-a50cc0f6f763.jpg?1783941360",
+"id": "11ba27f4-decf-4447-9808-0d58844655cf",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"artifacts",
+"equipment"
+],
+"payoffs": []
+}
+},
+{
+"name": "Viridian Corrupter",
+"oracle_id": "8ba5e97b-3eac-4291-8674-4b402a5554bc",
+"mana_cost": "{1}{G}{G}",
+"cmc": 3.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Creature — Phyrexian Elf Shaman",
+"oracle_text": "Infect (This creature deals damage to creatures in the form of -1/-1 counters and to players in the form of poison counters.)\nWhen this creature enters, destroy target artifact.",
+"power": "2",
+"toughness": "2",
+"keywords": [
+"Infect"
+],
+"rarity": "uncommon",
+"set": "mbs",
+"set_name": "Mirrodin Besieged",
+"set_type": "expansion",
+"released_at": "2011-02-04",
+"layout": "normal",
+"edhrec_rank": 6455,
+"scryfall_uri": "https://scryfall.com/card/mbs/94/viridian-corrupter?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/0/c/0cc13aee-5a74-4dab-a6af-7dc31255981d.jpg?1783941371",
+"id": "8ba5e97b-3eac-4291-8674-4b402a5554bc",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"removal"
+],
+"enables": [],
+"payoffs": []
+}
 }
 ]

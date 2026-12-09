@@ -1088,6 +1088,7 @@ Arden Angel | need: - | want: discard, mill | why: cycle-004/A030: returns itsel
 Ardent Dustspeaker | need: spells | want: - | why: cycle-004/A041: attack trigger needs an instant or sorcery card in graveyard
 Ardent Electromancer | need: - | want: tribe-cleric|rogue|warrior|wizard | why: cycle-004/A057: mana per party member
 Ardent Elementalist | need: spells | want: - | why: cycle-004/A035: returns instant or sorcery from your graveyard
+Ardent Recruit | need: artifacts | want: - | why: outside-pool-add/A001: metalcraft, a 1/1 without three artifacts
 Ardent Soldier | need: - | want: - | why: cycle-004/A005: self-contained kicker
 Ardenvale Paladin | need: - | want: - | why: cycle-004/A049: self-contained
 Ardenvale Tactician // Dizzying Swoop | need: - | want: - | why: cycle-004/A091: plain flier with tap adventure
@@ -8652,6 +8653,7 @@ Flesh Carver | need: - | want: death-trigger, tokens | why: cycle-004 pilot, 3 r
 Flesh Duplicate | need: - | want: etb | why: cycle-004/A019: copies a creature
 Flesh Reaver | need: - | want: - | why: cycle-004/A060: self-contained
 Flesh to Dust | need: - | want: - | why: cycle-004/A011: removal
+Flesh-Eater Imp | need: - | want: poison, tokens | why: outside-pool-add/A001: infect wants other poison; "sacrifice a creature" wants fodder
 Fleshbag Marauder | need: - | want: sacrifice, death-trigger | why: cycle-004/A040: each player sacrifices a creature
 Fleshformer | need: - | want: multicolor | why: cycle-004/A046: WUBRG activation
 Fleshgrafter | need: artifacts | want: - | why: cycle-004/A016: discard an artifact card to pump
@@ -10174,6 +10176,7 @@ Graf Rats | need: - | want: card:Midnight_Scavengers | why: cycle-004/A058: meld
 Graf Reaver | need: - | want: sacrifice, death-trigger | why: cycle-004/A065: exploit sacrifices a creature
 Graft Surgeon | need: - | want: counters | why: cycle-004/A010: moves its counters when it dies
 Grafted Butcher | need: tribe-phyrexian | want: discard, mill | why: cycle-004/A052: pumps other Phyrexians; returns itself from the graveyard
+Grafted Exoskeleton | need: - | want: poison | why: outside-pool-add/A001: gives infect; wants other poison
 Grafted Growth | need: - | want: - | why: cycle-004/A088: ramp Aura, self-contained
 Grafted Identity | need: - | want: sacrifice, death-trigger | why: cycle-004/A045: sacrifice a creature as cost
 Grafted Skullcap | need: - | want: graveyard-ability | why: cycle-004/A013: discards your hand each end step
@@ -15765,6 +15768,7 @@ Morbid Bloom | need: - | want: mill | why: cycle-004/A001: exiles a creature car
 Morbid Curiosity | need: - | want: sacrifice, death-trigger | why: cycle-004/A063: sacrifice artifact or creature, draws by mana value
 Morbid Hunger | need: - | want: discard, mill | why: cycle-004/A018: flashback from the graveyard
 Morbid Opportunist | need: - | want: sacrifice, sac-outlet | why: cycle-004/A013: draws when other creatures die
+Morbid Plunder | need: - | want: - | why: outside-pool-add/A001: returns creatures that died; any creature deck has them
 Morbius the Living Vampire | need: - | want: discard, mill | why: cycle-004/A058: ability exiles itself from graveyard
 Morcant's Eyes | need: tribe-elf | want: mill, discard | why: cycle-004/A076: Elf tokens per Elf card in graveyard
 Morcant's Loyalist | need: - | want: tribe-elf | why: cycle-004/A017: pumps Elves; returns an Elf card
@@ -17758,6 +17762,7 @@ Phyrexian Infiltrator | need: - | want: - | why: cycle-004/A036: exchanges itsel
 Phyrexian Ingester | need: - | want: - | why: cycle-004/A006: removal body
 Phyrexian Ironfoot | need: snow | want: - | why: cycle-004/A020: untap costs snow mana
 Phyrexian Ironworks | need: - | want: - | why: cycle-004/A020: makes and spends its own energy
+Phyrexian Juggernaut | need: - | want: poison | why: outside-pool-add/A001: infect wants other poison
 Phyrexian Lens | need: - | want: multicolor | why: cycle-004/A080: any color, fixes a whole mana base
 Phyrexian Marauder | need: - | want: ramp | why: cycle-004/A071: X creature scales with spare mana
 Phyrexian Metamorph | need: - | want: etb | why: cycle-004/A076: copies a creature or artifact
@@ -17920,6 +17925,7 @@ Plague Drone | need: - | want: - | why: cycle-004/A086: hoses opponent lifegain
 Plague Engineer | need: - | want: - | why: cycle-004/A023: hoses opponent's type
 Plague Fiend | need: - | want: - | why: cycle-004/A087: combat tax; self-contained
 Plague Mare | need: - | want: - | why: cycle-004/A071: self-contained
+Plague Myr | need: - | want: poison | why: outside-pool-add/A001: infect wants other poison
 Plague Nurse | need: - | want: poison | why: cycle-004/A040: grants toxic to other toxic creatures
 Plague of Vermin | need: - | want: lifegain | why: cycle-004/A044: pays life for Rat tokens
 Plague Rats | need: card:Plague_Rats | want: - | why: cycle-004/A070: size counts creatures named Plague Rats
@@ -17933,6 +17939,7 @@ Plague Witch | need: - | want: graveyard-ability | why: cycle-004/A040: discard 
 Plaguebearer | need: - | want: - | why: cycle-004/A078: removal on a body
 Plaguecrafter | need: - | want: sacrifice, death-trigger | why: cycle-004/A089: each player sacrifices a creature
 Plagued Rusalka | need: sacrifice | want: death-trigger | why: cycle-004/A021: sacrifice a creature as cost
+Plaguemaw Beast | need: - | want: counters, poison, tokens | why: outside-pool-add/A001: proliferate wants counters to add to; "sacrifice a creature" wants fodder
 Plain Walker | need: - | want: - | why: cycle-004/A086: landwalk depends on opponent
 Plan for All Outcomes | need: - | want: spells | why: cycle-004/A022: first noncreature spell each turn empowers Jace
 Plan the Heist | need: - | want: plot | why: cycle-004/A033: plot card; plot cards want each other
@@ -18579,6 +18586,7 @@ Pyroclast Consul | need: tribe-elemental|shaman | want: - | why: cycle-004/A062:
 Pyroclastic Elemental | need: - | want: - | why: cycle-004/A057: self-contained mana sink
 Pyroclastic Hellion | need: - | want: landfall | why: cycle-004/A064: returns a land to replay
 Pyroconvergence | need: ?multicolored spells | want: - | why: cycle-004/A045: triggers on multicolored spells
+Pyrogoyf | need: - | want: graveyard, tribe-lhurgoyf | why: outside-pool-add/A001: power counts card types in graveyards; "another Lhurgoyf creature you control" shoots too
 Pyrohemia | need: - | want: high-toughness | why: cycle-004/A077: damages each creature; tough bodies survive
 Pyrokinesis | need: - | want: - | why: cycle-004/A004: removal
 Pyromancer Ascension | need: spells | want: ?duplicate spells, mill | why: cycle-004/A068: instants or sorceries with same name as a graveyard card
@@ -20080,6 +20088,7 @@ Rosnakht, Heir of Rohgahh | need: - | want: heroic, creatures | why: cycle-004/A
 Rot Farm Mortipede | need: - | want: reanimation, ?creature cards leaving your graveyard | why: cycle-004/A017: triggers when creature cards leave your graveyard
 Rot Farm Skeleton | need: - | want: discard, mill | why: cycle-004/A069: returns itself from graveyard
 Rot Shambler | need: - | want: sac-outlet, sacrifice | why: cycle-004/A036: grows when another creature you control dies
+Rot Wolf | need: - | want: poison | why: outside-pool-add/A001: infect wants other poison
 Rot-Curse Rakshasa | need: - | want: - | why: cycle-004/A019: sacrifices itself into graveyard for renew
 Rot-Tide Gargantua | need: - | want: sacrifice, death-trigger | why: cycle-004/A082: Exploit "you may sacrifice a creature"
 Rotating Fireplace | need: - | want: ?suspend and time counters | why: cycle-004/A019: time travel adds time counters to suspended cards and permanents
@@ -20650,6 +20659,7 @@ Savvy Hunter | need: - | want: food | why: cycle-004/A089: sacrifice two Foods t
 Savvy Profiteer | need: - | want: - | why: cycle-004/A048: self-contained Treasure maker
 Savvy Trader | need: - | want: mill, discard | why: cycle-004/A055: plays a permanent card from your graveyard
 Saw | need: - | want: sacrifice, death-trigger | why: cycle-004/A006: sacrifices a permanent to draw when attacking
+Saw in Half | need: - | want: etb, death-trigger | why: outside-pool-add/A001: on your own creature it gives two copies: enters and dies abilities happen again
 Saw It Coming | need: - | want: - | why: cycle-004/A030: counterspell
 Sawback Manticore | need: - | want: - | why: cycle-004/A007: self-contained
 Sawblade Scamp | need: - | want: spells | why: cycle-004/A032: oil counters on noncreature spells
@@ -24001,6 +24011,7 @@ Sylvan Safekeeper | need: - | want: - | why: cycle-004/A024: sacrifices lands fo
 Sylvan Scavenging | need: - | want: big-creatures | why: cycle-004/A036: Raccoon only if you control power 4 or greater
 Sylvan Scrying | need: - | want: ?nonbasic lands | why: cycle-004/A090: tutors a land; matters only with special lands
 Sylvan Shepherd | need: - | want: - | why: cycle-004/A052: self-contained
+Sylvan Tutor | need: - | want: - | why: outside-pool-add/A001: finds any creature; nothing it counts
 Sylvan Yeti | need: - | want: card-draw | why: cycle-004/A068: power equals cards in your hand
 Sylvia Brightspear | need: - | want: tribe-dragon, card:Khorvath_Brightflame | why: cycle-004/A060: Dragons get double strike; partner with Khorvath
 Sylvia Tilly, Joy of Discovery | need: - | want: mill | why: cycle-004/A026: exiles a card from your graveyard each combat
@@ -25777,6 +25788,7 @@ Triumph of Cruelty | need: - | want: big-creatures | why: cycle-004/A066: needs 
 Triumph of Ferocity | need: big-creatures | want: - | why: cycle-004/A082: draws "if you control the creature with the greatest power"
 Triumph of Gerrard | need: - | want: - | why: cycle-004/A036: buffs your best creature on its own
 Triumph of Saint Katherine | need: - | want: - | why: cycle-004/A028: self-contained
+Triumph of the Hordes | need: - | want: tokens | why: outside-pool-add/A001: pumps and gives infect to every creature: a wide board ends the game
 Triumphant Adventurer | need: - | want: - | why: cycle-004/A035: ventures itself
 Triumphant Chomp | need: - | want: tribe-dinosaur | why: cycle-004/A052: damage equals greatest Dinosaur power
 Triumphant Reckoning | need: artifacts, enchantments | want: mill, discard | why: cycle-004/A056: returns artifact, enchantment, planeswalker cards from graveyard
@@ -26872,6 +26884,8 @@ Viral Spawning | need: - | want: poison | why: cycle-004/A005: flashback when an
 Viridescent Wisps | need: - | want: - | why: cycle-004/A072: cantrip
 Viridian Acolyte | need: - | want: - | why: cycle-004/A077: mana dork
 Viridian Betrayers | need: poison | want: - | why: cycle-004/A092: infect only while an opponent is poisoned
+Viridian Claw | need: - | want: - | why: outside-pool-add/A001: plain equipment
+Viridian Corrupter | need: - | want: poison | why: outside-pool-add/A001: infect wants other poison
 Viridian Emissary | need: - | want: sac-outlet | why: cycle-004/A085: dying ramps a land
 Viridian Harvest | need: artifacts | want: - | why: cycle-004/A015: enchant artifact
 Viridian Joiner | need: - | want: counters, buff | why: cycle-004/A048: mana equals its power
