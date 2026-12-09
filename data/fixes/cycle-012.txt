@@ -1,0 +1,83 @@
+# Cycle 012 card fixes. Format: Card Name | ops | evidence (see README.md).
+Firmament Sage | needs-=transform | auditor A2, cycle 012: it rewards day and night changing, which disturb and planeswalker flips do not do; has:creature+daybound stays
+Maw of Kozilek | needs-=colorless | auditor A2, cycle 012: "{C}: +2/-2" asks for colorless mana, not colorless cards
+Mirror Mockery | needs-=attack-trigger | auditor A2, cycle 012: the token copy enters during combat and is not attacking, so attack triggers do nothing; enters abilities do
+Knuckles the Echidna | needs-=artifacts | critic C01, cycle 012 (seed 882951): "thirty or more artifacts" never happens in a 40-card deck, and it makes its own Treasure
+Phage the Untouchable | needs-=graveyard | critic C02, cycle 012 (seed 540973): nothing in the text uses a graveyard, and reanimating it loses the game
+Chittering Skitterling | needs-=sacrifice | critic C02, cycle 012 (seed 540973): its only sacrifice ability is behind corrupted (three poison counters)
+General's Enforcer | needs-=legendary needs-=tribe-human needs+=has:legendary+human | critic C05, cycle 012 (seed 395026): "Legendary Humans you control" is one condition, not two
+Powerstone Fracture | pu=4 ps=6 needs=death-trigger,tokens | panel: 5/6 4/6 4/6 (was 4/4); queued because: critic C02: 'As an additional cost ... sacrifice an artifact or creature. Destroy target c
+Mari, the Killing Quill | pu=5 ps=7 needs=tribe-assassin,tribe-mercenary,tribe-rogue | panel: 5/7 5/7 5/7 (was 4/5); queued because: critic C02: Gap 4→5 is compressed: 'Assassins, Mercenaries, and Rogues you control have de
+Phyrexian Swarmlord | pu=3 ps=6 needs=poison | panel: 3/6 3/6 3/6 (was 2/2); queued because: critic C04: Scored 2 flat but tagged needs poison: alone it is a six-mana 4/4 infect, but 
+Boom Scholar | pu=4 ps=5 needs=has:card+exhaust | panel: 4/5 4/5 4/5 (was 5/5); all three named exhaust cards as the need, which the keyword condition says; critic C04, cycle 012
+Archaic's Agony | pu=2 ps=5 needs=multicolor | panel: 2/4 2/5 2/5 (was 5/5); queued because: critic C04: 'deals X damage to target creature, where X is the number of colors of mana sp
+Self-Assembler | pu=3 ps=6 needs=tribe-assembly-worker | panel: 3/6 3/6 3/5 (was 3/3); the panel wrote the need as copies of itself: it fetches any Assembly-Worker; critic C01, cycle 012
+Arbaaz Mir | pu=3 ps=5 needs=artifacts,legendary | panel: 3/5 3/5 3/5 (was 3/3); queued because: critic C01: Scored 3/3 with needs artifacts, legendary: no gap. 'Whenever Arbaaz Mir or an
+Faldorn, Dread Wolf Herald | pu=6 ps=7 needs=cast-from-exile | panel: 6/7 7/8 6/7 (was 4/5); queued because: critic C01: Scored 4->5, below Charging Strifeknight (5), a 3/3 haste looter. Faldorn is a
+Hazoret's Monument | pu=4 ps=5 needs=creatures | panel: 4/5 4/6 3/5 (was 2/3); queued because: critic C01: Scored 2->3 with has:creature+red. In a red creature deck it makes every red c
+Lightning Strike | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: critic C01: Lightning Strike is 6 while Searing Spear (seed 882951 pick 1) is 7 with ident
+Sky Cycle | pu=5 ps=6 needs=vehicles | panel: 5/6 5/7 5/6 (was 6/6); queued because: critic C05: "deals X damage ... where X is twice the number of Vehicles you control": alon
+Hidden Stockpile | pu=3 ps=6 needs=death-trigger,sacrifice,tokens | panel: 5/6 4/6 4/6 (was 3/4); queued because: critic C05: In a sacrifice deck, Revolt makes a Servo almost every end step and "{1}, Sacr
+Rhys the Redeemed | pu=4 ps=6 needs=tokens | panel: 4/6 4/6 4/6 (was 4/5); queued because: critic C03: Scored 4->5 with need tokens, but its second ability ("For each creature token
+Praetor's Counsel | pu=3 ps=5 needs=graveyard | panel: 3/5 4/6 3/5 (was 3/5); queued because: critic C03: Scored 3->5 with needs graveyard, ramp, card-draw, mill, but it costs {5}{G}{G
+Nimraiser Paladin | pu=5 ps=6 needs=poison | panel: 5/6 5/6 5/6 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'discard'
+Tainted Indulgence | pu=5 ps=6 needs=graveyard | panel: 5/6 5/6 5/6 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Professional Face-Breaker | pu=6 ps=6 | panel: 6/6 6/7 6/6 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'evasion-granting'
+Admonition Angel | pu=8 ps=9 needs=landfall | panel: 8/9 8/9 8/9 (was 7/9); queued because: discovery taggers disagree with the pipeline about the need 'sac-outlet'
+Doc Aurlock, Grizzled Genius | pu=3 ps=6 needs=cast-from-exile | panel: 3/6 3/6 3/6 (was 3/4); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Grimoire of the Dead | pu=3 ps=5 needs=graveyard,mill | panel: 3/6 3/5 3/6 (was 2/5); queued because: discovery taggers disagree with the pipeline about the need 'graveyard-ability'
+Strefan, Maurer Progenitor | pu=6 ps=7 needs=tribe-vampire | panel: 6/7 6/7 6/7 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'has:vampire'
+Convention Maro | pu=4 ps=6 needs=heroic | panel: 4/6 4/6 4/6 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'card-draw'
+Voice of the Vermin | pu=4 ps=5 needs=tokens | panel: 4/5 4/5 4/4 (was 3/3); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Rooftop Nuisance | pu=3 ps=4 needs=tokens | panel: 4/5 4/5 3/4 (was 3/4); queued because: discovery taggers disagree with the pipeline about the need 'death-trigger'
+Quicksmith Rebel | pu=2 ps=6 needs=artifacts | panel: 2/7 2/7 2/6 (was 3/6); queued because: discovery taggers disagree with the pipeline about the need 'has:artifact'
+Goblin Artillery | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 5/5); queued because: critic finding, cycle 011 (held for this panel)
+Bearded Axe | pu=2 ps=6 needs=equipment,tribe-dwarf,vehicles | panel: 2/6 2/5 2/6 (was 3/4); queued because: critic finding, cycle 011 (held for this panel)
+Unshakable Tail | pu=5 ps=6 needs=mill | panel: 5/6 5/6 5/6 (was 5/5); queued because: critic finding, cycle 011 (held for this panel)
+Pollywog Symbiote | pu=2 ps=5 needs=has:creature+mutate | panel: 2/5 2/5 2/5 (was 2/2); queued because: critic finding, cycle 011 (held for this panel)
+Patchwork Banner | pu=4 ps=6 needs=tribe-any | panel: 4/6 4/6 4/5 (was 4/4); queued because: critic finding, cycle 011 (held for this panel)
+Crown of Skemfar | pu=2 ps=6 needs=tribe-elf | panel: 2/6 2/6 2/6 (was 2/4); queued because: critic finding, cycle 011 (held for this panel)
+Ambush Commander | pu=6 ps=8 needs=devotion-G,tribe-elf | panel: 6/8 5/7 6/8 (was 4/5); queued because: critic finding, cycle 011 (held for this panel)
+Iraxxa, Empress of Mars | pu=6 ps=7 needs=cast-from-exile | panel: 6/7 6/7 6/7 (was 6/6); queued because: critic score finding, cycle 012
+Grafted Exoskeleton | pu=2 ps=6 needs=poison | panel: 2/5 3/6 3/6 (was 2/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Flesh-Eater Imp | pu=2 ps=6 needs=poison | panel: 3/6 4/6 3/6 (was 2/5); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Plaguemaw Beast | pu=3 ps=6 needs=counters,poison | panel: 4/6 4/6 3/5 (was 3/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Rot Wolf | pu=2 ps=5 needs=poison | panel: 2/5 3/5 3/5 (was 2/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Viridian Corrupter | pu=3 ps=5 needs=poison | panel: 3/5 3/5 3/5 (was 3/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Plague Myr | pu=5 ps=6 needs=poison | panel: 5/6 5/6 4/5 (was 3/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Viridian Claw | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Triumph of the Hordes | pu=3 ps=6 needs=creatures,poison | panel: 3/6 4/7 4/7 (was 3/6); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Saw in Half | pu=5 ps=6 needs=etb | panel: 5/6 5/6 4/6 (was 3/5); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Pyrogoyf | pu=6 ps=7 needs=graveyard | panel: 6/7 6/7 6/7 (was 5/7); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Heartbeat of Spring | pu=2 ps=3 needs=mana-sink,x-spells | panel: 2/4 2/4 2/3 (was 2/3); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Font of Mythos | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Quest for the Nihil Stone | pu=1 ps=4 needs=opp-discard | panel: 1/4 1/4 1/4 (was 1/3); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Harness Infinity | pu=1 ps=6 needs=graveyard,mill | panel: 2/6 3/6 2/5 (was 1/4); queued because: added to the pool by Alex on 9 Dec and scored in the main session, not by a panel
+Fencer's Magemark | pu=2 ps=5 needs=auras | panel: 3/5 2/5 3/5 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Oona's Grace | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Gibbering Descent | pu=2 ps=4 needs=discard | panel: 2/4 2/2 2/4 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Viscerid Deepwalker | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Courtly Provocateur | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Giant's Ire | pu=2 ps=4 needs=tribe-giant | panel: 2/4 2/4 2/4 (was 1/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Elder Mastery | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Mindstab | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Spell Snare | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Lumithread Field | pu=2 ps=2 | panel: 2/2 2/3 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Skullcage | pu=2 ps=4 needs=opp-discard | panel: 3/5 3/3 2/4 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Mortal Obstinacy | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Surging Might | pu=2 ps=5 needs=card:Surging_Might | panel: 3/5 3/5 2/4 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Carom | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Selhoff Occultist | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Dark Favor | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Daily Regimen | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Hedron Matrix | pu=3 ps=4 needs=big-creatures | panel: 3/3 3/5 3/4 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Empty the Catacombs | pu=2 ps=4 needs=mill | panel: 2/3 2/4 2/4 (was 1/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Pain Magnification | pu=2 ps=4 needs=big-creatures,burn | panel: 2/4 2/2 2/4 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Ensouled Scimitar | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Saving Grasp | pu=2 ps=4 needs=etb | panel: 2/3 2/4 2/4 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Peregrine Mask | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Junkyo Bell | pu=2 ps=4 needs=tokens | panel: 3/5 2/4 2/4 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Racecourse Fury | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Hissing Miasma | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Acolyte of Xathrid | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo
+Poison the Well | pu=1 ps=1 | panel: 1/1 1/1 1/1 (was 2/2); queued because: Alex spared it in batch 008 (8 Dec) though it is scored 2 or less: the score may be too lo

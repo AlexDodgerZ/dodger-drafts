@@ -1,0 +1,82 @@
+P004a | W | discard outlet only fills graveyard incidentally; card never asks to discard
+P004b | N | opponent discards; not a discard outlet for me
+P004c | Y | mills two, fuels escape's four-card exile
+P004d | Y | puts two cards in my graveyard for escape
+P004e | Y | sac fodder that leaves value when it dies
+P004f | Y | dies into a token, which is more sac fodder
+C004 | wrong: discard | missing: -
+P006a | Y | free repeatable sac outlet for the stolen creatures
+P006b | N | only sacrifices Eldrazi, not stolen creatures
+C006 | wrong: - | missing: -
+P008a | Y | enters with three +1/+1 counters to remove
+P008b | Y | puts a +1/+1 counter on each creature entering
+C008 | wrong: - | missing: -
+P012a | Y | taps for {C} every turn
+P012b | W | Spawn only when creatures die; one-shot {C}
+P012c | Y | colorless creature gets the +1/+1
+P012d | Y | colorless creature gets the +1/+1
+P012e | Y | colorless spell with mana value 7
+P012f | Y | colorless spell with mana value 7
+C012 | wrong: - | missing: -
+P024a | W | one-shot sacrifice as a spell cost
+P024b | W | outlet only on back face after transforming; costs mana
+P024c | Y | mills and wipes nonlegendary creatures into my graveyard
+P024d | Y | puts several cards into my graveyard
+P024e | Y | dies trigger that Drivnod doubles
+P024f | Y | dies trigger that Drivnod doubles
+C024 | wrong: - | missing: whenever-a-creature-dies payoffs (Blood Artist style)
+P030a | W | one extra counter once; Tablet charges itself anyway
+P030b | W | single proliferate adds one oil counter once
+C030 | wrong: - | missing: -
+P032a | Y | artifact with a repeatable non-mana activated ability to copy
+P032b | Y | artifact with a pump ability to copy
+P032c | Y | Clues and Journal have activated abilities to copy
+P032d | W | only equip to copy, which does little
+C032 | wrong: - | missing: -
+P042a | Y | another infect creature adds to the poison clock
+P042b | W | toxic 1 tokens only after creatures die
+C042 | wrong: - | missing: proliferate for poison counters
+P046a | W | one Blood token gives a single discard
+P046b | W | discard cost only usable when Ghoulsteed is in graveyard
+P046c | Y | mills four, can target myself
+P046d | Y | repeatable self-mill
+P046e | Y | repeatable discard puts creature cards in graveyard
+P046f | W | surveil 1 per attack, slight
+C046 | wrong: - | missing: big creatures worth reanimating
+P056a | Y | +1/+1 counter each attack draws a card
+P056b | Y | +1/+1 counter each attack draws a card
+P056c | Y | three-mana spell triggers increment
+P056d | Y | four-mana spell triggers increment
+C056 | wrong: - | missing: spells of any type costing more mana than its stats
+P065a | N | sorcery, can't be discarded to the creature-card cost
+P065b | Y | creature card to discard that works from graveyard
+P065c | Y | mills lands into graveyard to return
+P065d | Y | dumps lands into graveyard to return
+P065e | Y | puts land onto battlefield and mills lands
+P065f | Y | extra land drop triggers landfall
+C065 | wrong: discard | missing: creature cards worth discarding (reanimation, unearth)
+P073a | W | Incubator is only a creature after paying to transform
+P073b | Y | repeatable 1/1 tokens to sacrifice
+P073c | Y | sacrifices Cavalier for damage and its dies trigger
+P073d | N | only sacrifices Goblins
+P073e | Y | sac fodder with dies trigger, cheap to return
+P073f | Y | sac fodder that comes back transformed
+C073 | wrong: - | missing: good creatures with mana value 3 or less to return
+P103a | Y | planeswalker with loyalty ability to activate
+P103b | Y | planeswalker with loyalty ability to activate
+P103c | Y | combat damage trigger rewards unblockable
+P103d | W | already has shadow; unblockable adds little
+C103 | wrong: - | missing: -
+P107a | W | one proliferate only when it dies
+P107b | N | doubles proliferate but doesn't proliferate itself
+P107c | N | training counters go on itself, not Monoskelion
+P107d | Y | modular moves counters onto Monoskelion, an artifact creature
+C107 | wrong: counters | missing: ways to put +1/+1 counters on it
+P119a | Y | adds a charge counter on enter and again on death
+P119b | W | proliferates only when the opponent commits crimes
+C119 | wrong: - | missing: -
+P154a | Y | artifact for affinity and +2 count
+P154b | Y | artifact for affinity and +2 count
+P154c | W | looting fills graveyard but not with artifacts
+P154d | W | mills both players, not artifact-focused
+C154 | wrong: - | missing: -

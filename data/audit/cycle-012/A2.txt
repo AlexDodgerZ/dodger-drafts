@@ -1,0 +1,293 @@
+P001a | Y | Suspend card gives it time counters to remove
+P001b | N | Vanishing, not suspend; Amy only touches suspended cards
+P001c | Y | Makes a 2-power creature like Amy unblockable
+P001d | W | One-turn alpha strike, not repeatable evasion
+P001e | Y | Rory suspends himself with time counters; named partner
+C001 | wrong: - | missing: -
+P002a | Y | Repeatable reanimation makes creature cards leave the graveyard
+P002b | Y | Returns a creature card from graveyard, triggers end-step damage
+P002c | W | Incidental self-mill on an expensive vehicle
+P002d | W | Mills one card at a time, slow
+P002e | W | Single discard to bin a creature card
+P002f | W | Repeatable loot but needs another Ally
+C002 | wrong: - | missing: creatures that leave the graveyard on their own (escape, unearth)
+P003a | Y | Toxic adds poison alongside infect
+P003b | Y | Toxic adds poison alongside infect
+C003 | wrong: - | missing: evasive creatures to carry it; proliferate
+P004a | W | Discard outlet tied to transforming, used rarely
+P004b | N | Exiles discarded cards from graveyard, works against escape
+P004c | Y | Self-mill two fills graveyard for escape
+P004d | Y | Bins two cards for escape
+P004e | Y | Dies with value when sacrificed for scry
+P004f | Y | Leaves a token when sacrificed
+C004 | wrong: - | missing: -
+P005a | Y | Phyrexian to sacrifice
+P005b | Y | Phyrexian to sacrifice
+P005c | Y | Sacrifice it to trigger incubate and kill something
+P005d | Y | Repeatable outlet for its death trigger
+C005 | wrong: - | missing: -
+P006a | Y | Sacrifice the stolen creature for value
+P006b | Y | Fling the stolen creature
+C006 | wrong: - | missing: -
+P007a | Y | Cheap spell targeting own Spirit triggers phase out
+P007b | Y | Flash Aura targets own Spirit to phase it
+P007c | Y | Spirit
+P007d | W | Spirit token only after ghostformed creature dies
+C007 | wrong: - | missing: -
+P008a | Y | Three +1/+1 counters to remove
+P008b | Y | Dethrone adds counters every attack
+C008 | wrong: - | missing: -
+P009a | Y | Discard it, cast it later via harmonize
+P009b | Y | Loot it away, use from graveyard
+P009c | W | Bestow onto own creature for flying costs seven
+P009d | Y | Repeatable unblockable for the equipped creature
+C009 | wrong: - | missing: -
+P010a | Y | Sorcery triggers role
+P010b | Y | Instant triggers role, though costly
+C010 | wrong: - | missing: -
+P011a | W | Treasure only when a land card is exiled
+P011b | Y | Makes Treasure on enter and death
+C011 | wrong: - | missing: -
+P012a | Y | Produces {C} for its cost
+P012b | Y | Spawn tokens make {C}
+P012c | N | Green; discount is only for colorless spells
+P012d | N | Red; discount is only for colorless spells
+P012e | N | Colorless but not a creature nor seven mana
+P012f | Y | Colorless creature gets +1/+1
+C012 | wrong: - | missing: colorless spells with mana value 7 or more
+P013a | Y | Planeswalker to protect and recur
+P013b | Y | Planeswalker to protect and recur
+P013c | W | One-shot discard to bin a planeswalker
+P013d | Y | Repeatable loot to bin planeswalker or itself
+P013e | N | Mills the opponent, not you
+P013f | W | Self-mill on damage, incidental
+C013 | wrong: - | missing: -
+C014 | wrong: - | missing: -
+P015a | W | Energy only when attacked
+P015b | Y | Three energy to pay for indestructible
+C015 | wrong: - | missing: -
+P016a | Y | Can mill yourself to bin flashback card
+P016b | Y | Bins four cards including this
+P016c | Y | Repeatable discard to bin it
+P016d | Y | Discard cost bins it
+C016 | wrong: - | missing: -
+P017a | W | Must transform first before it can tap
+P017b | Y | Kicked, taps two creatures for exile
+C017 | wrong: - | missing: -
+P018a | Y | Kicker creature to copy
+P018b | Y | Kicker spell to copy
+C018 | wrong: - | missing: -
+P019a | N | Only grows itself, never the Gargoyle
+P019b | N | Counter goes on itself only
+P019c | Y | Equipment modifies it, grants flying
+P019d | Y | Equipment modifies it, grants flying
+P019e | Y | Sac outlet for persist
+P019f | Y | Sac outlet for persist
+C019 | wrong: - | missing: Auras; ways to put +1/+1 counters on another creature
+P020a | Y | Tempts on enter and leave
+P020b | Y | Tempts you
+C020 | wrong: - | missing: -
+P071a | N | Dragonshift removes all abilities, killing the trigger
+P071b | N | Dragonshift removes all abilities, killing the trigger
+C071 | wrong: saboteur | missing: a wide board of small creatures for overload
+P072a | Y | Artifact to recur
+P072b | Y | Artifact to recur
+C072 | wrong: - | missing: -
+P073a | W | Incubator is not a creature until paid
+P073b | Y | Repeatable token maker for fodder
+P073c | Y | Sacrifice Cavalier to trigger its return
+P073d | W | Must transform first to sacrifice
+P073e | Y | Value when sacrificed
+P073f | Y | Returns when it dies
+C073 | wrong: - | missing: creatures with mana value 3 or less to return
+P074a | Y | Repeated self-mill
+P074b | Y | Bins two cards on death
+P074c | Y | Repeatable loot
+P074d | Y | Repeatable discard outlet
+C074 | wrong: - | missing: legendary creatures
+P075a | N | Mayhem needs discarding, not piles
+P075b | Y | Aftermath half castable from graveyard
+C075 | wrong: - | missing: -
+P076a | Y | Repeatable sac outlet
+P076b | Y | Repeatable sac outlet
+P076c | W | One token
+P076d | Y | Makes and sacrifices each activation
+C076 | wrong: - | missing: creatures that leave value when they die
+P077c | N | Copies of Angel, not Gary Clones
+P077d | N | Vampires don't get the Gary bonus
+C077 | wrong: tokens | missing: ways to copy it (token copies keep the name)
+P078a | Y | Adventure creature
+P078b | Y | Adventure creature
+C078 | wrong: - | missing: -
+P079a | Y | Discard it, flashback later
+P079b | Y | Discard it, flashback later
+P079c | Y | Shrine
+P079d | Y | Shrine
+C079 | wrong: - | missing: -
+P080a | N | Discarded cards weren't from battlefield
+P080b | N | Cards go from exile, not battlefield
+P080c | Y | Sac outlet to kill things before Gerrard dies
+P080d | Y | Sac outlet at instant speed
+C080 | wrong: graveyard | missing: sweepers or trades that kill several of your creatures
+P081a | Y | Repeated self-mill
+P081b | Y | Self-mill four
+P081c | Y | Loot every attack
+P081d | Y | Repeatable loot
+P081e | W | Weak tap trigger, poor copy target
+P081f | W | One Treasure, poor copy target
+C081 | wrong: - | missing: big creatures worth copying
+P082a | Y | Connive can bin Adéwalé
+P082b | Y | Loot every attack
+P082c | Y | Vehicle
+P082d | Y | Vehicle
+P082e | Y | Self-mill four
+P082f | Y | Can mill yourself two
+C082 | wrong: - | missing: -
+P083a | Y | Doomed token to sacrifice
+P083b | Y | Scion token to sacrifice
+P083c | Y | Draws when sacrificed
+P083d | Y | Tokens when sacrificed
+C083 | wrong: - | missing: -
+P084a | Y | Flashback from graveyard
+P084b | Y | Mana from graveyard
+P084c | Y | Changeling Demon
+P084d | Y | Changeling Demon
+C084 | wrong: - | missing: -
+P085a | Y | Exiles a permanent
+P085b | Y | Exiles a permanent
+C085 | wrong: - | missing: cards that exile from your hand (foretell, plot); flicker effects
+C086 | wrong: - | missing: -
+P087a | Y | Discard outlet bins creatures
+P087b | Y | Discard outlet bins creatures
+P087c | Y | Bins two cards
+P087d | Y | Mills two each turn
+P087e | Y | Meld partner
+C087 | wrong: - | missing: creatures with mana value 3 or less to return
+P088a | Y | Partner, makes Human tokens
+P088c | Y | Human to sacrifice
+P088d | Y | Human to sacrifice
+C088 | wrong: - | missing: -
+P089a | Y | Liliana planeswalker
+P089b | Y | Liliana planeswalker
+C089 | wrong: - | missing: -
+P090a | Y | Always toughness greater than power
+P090b | Y | 3/4
+C090 | wrong: - | missing: -
+P091a | W | Any damage works; no evasion or real pull
+P091b | W | Any damage works; trigger irrelevant
+C091 | wrong: saboteur | missing: ways to make the opponent lose life each turn (drain, pingers)
+P092a | Y | Surveil fills graveyard each turn
+P092b | W | One loot mode
+P092c | Y | Bins three cards
+P092d | Y | Repeatable self-mill
+P092e | Y | Loot on damage
+P092f | W | Single loot
+C092 | wrong: - | missing: creatures with power 4 or more to exile
+P093a | Y | Makes {C}
+P093b | Y | Makes {C}
+C093 | wrong: - | missing: -
+P094a | N | Token copy isn't attacking, no attack trigger
+P094b | N | Token copy isn't attacking, no attack trigger
+P094c | Y | Enters trigger on each copy
+P094d | Y | Draws on each copy
+C094 | wrong: attack-trigger | missing: -
+P095a | W | One-shot life gain
+P095b | W | One-shot life gain
+C095 | wrong: - | missing: cards that draw extra cards
+P096a | Y | Flier triggers it
+P096b | Y | Flier triggers it
+C096 | wrong: - | missing: -
+P097a | W | One-shot life gain
+P097b | Y | Repeatable life gain
+P097c | W | Token only on death with counters
+P097d | Y | Two creatures entering
+C097 | wrong: - | missing: -
+P098a | N | Disturb doesn't change day or night
+P098b | N | Planeswalker transform doesn't change day or night
+P098c | Y | Daybound turns day/night
+P098d | Y | Daybound turns day/night
+C098 | wrong: transform | missing: -
+P099a | W | Minor enters trigger
+P099b | Y | Connive again on return
+C099 | wrong: - | missing: -
+P100a | W | Lone Dinosaur, no shared type
+P100b | W | Lone Beast, no shared type
+C100 | wrong: - | missing: -
+P101a | W | Tokens only when opposing creatures die
+P101b | Y | Adds creatures to count
+C101 | wrong: - | missing: -
+P102a | Y | Cat spell makes Food
+P102b | Y | Dog spell makes Food
+P102c | N | Needs a Yanggu planeswalker
+P102d | Y | Food gains life
+C102 | wrong: - | missing: -
+P103a | Y | Loyalty abilities enable untap
+P103b | Y | Loyalty abilities enable untap
+P103c | Y | Unblockable gets investigate
+P103d | W | Already flies, little added
+C103 | wrong: - | missing: -
+P104a | Y | Power 5
+P104b | Y | Power 5
+C104 | wrong: - | missing: -
+P105a | Y | Repeatable sac outlet
+P105b | Y | Repeatable sac outlet
+P105c | W | Plants only when cards leave graveyard
+P105d | Y | Two tokens to sacrifice
+C105 | wrong: - | missing: -
+P106a | Y | Surveils every attack
+P106b | W | One-shot surveil
+C106 | wrong: - | missing: -
+P107a | Y | Proliferates its counter
+P107b | N | Proliferate payoff, doesn't proliferate
+P107c | N | Counters only go on itself
+P107d | Y | Modular counters move onto it
+C107 | wrong: - | missing: -
+C108 | wrong: - | missing: -
+P109a | W | Sac outlet only after ten creatures
+P109b | Y | Sac outlet
+P109c | Y | Changeling Dinosaur
+P109d | Y | Dinosaur
+C109 | wrong: - | missing: -
+P110a | Y | Elf to behold
+P110b | Y | Elf to behold
+C110 | wrong: - | missing: -
+P111a | Y | Cheap instant for second spell
+P111b | Y | Cheap instant for second spell
+C111 | wrong: - | missing: -
+P112a | Y | Grows on combat damage
+P112b | Y | Card advantage on combat damage
+C112 | wrong: - | missing: -
+P113a | Y | Reanimation triggers attach
+P113b | Y | Reanimation triggers attach
+P113c | Y | Menace helps it connect
+P113d | Y | Menace helps it connect
+P113e | Y | Mills five
+P113f | W | Single loot
+C113 | wrong: - | missing: creatures that return themselves from the graveyard (unearth, persist)
+P114a | Y | Vehicle counts
+P114b | Y | Vehicle counts
+C114 | wrong: - | missing: -
+P115a | Y | Treasure for double strike
+P115b | Y | Treasure for double strike
+C115 | wrong: - | missing: -
+P116a | N | Text never asks for colorless cards
+P116b | N | Text never asks for colorless cards
+P116c | Y | Makes {C}
+P116d | Y | Makes {C}
+C116 | wrong: colorless | missing: -
+P117a | Y | Toxic enables corrupted
+P117b | Y | Infect enables corrupted
+P117c | Y | Counters to proliferate
+P117d | Y | Counters to proliferate
+C117 | wrong: - | missing: -
+P118a | W | Token needs seven mana
+P118b | Y | Makes a token
+C118 | wrong: - | missing: noncreature tokens like Treasure, Food or Clues
+P119a | Y | Adds another charge counter
+P119b | N | Proliferate payoff, doesn't proliferate
+C119 | wrong: - | missing: -
+P120a | N | Targets nothing
+P120b | Y | Targets an opponent
+P120c | Y | Targets an opponent
+P120d | N | Targets nothing
+C120 | wrong: - | missing: targeted removal and burn

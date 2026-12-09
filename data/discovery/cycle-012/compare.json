@@ -1,0 +1,298 @@
+{
+ "run": "cycle-012",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "clone",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Dack's Duplicate",
+    "Biovisionary (needs)"
+   ],
+   "defs": [
+    "T1: enters as a copy of a creature, or makes token copies of creatures; sources: text \"as a copy of\" / \"create a token that's a copy of\"; use: what etb creatures and legend-counting cards such as Biovisionary look for; Biovisionary-style cards need it",
+    "T2: enters as a copy of a creature or makes token copies of creatures; sources: text \"enter as a copy of\" / \"create a token that's a copy of\"; use: clones need strong etb or big creatures, and cards that want multiples of themselves (Biovisionary) need clones",
+    "T3: enters as a copy of a creature, or makes token copies of creatures; sources: text \"enter as a copy\" / \"create a token that's a copy\"; use: copy targets with enters triggers want it, and so do cards that need several copies of themselves (Biovisionary)"
+   ]
+  },
+  {
+   "tag": "shadow",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Soltari Trooper",
+    "Stronghold Overseer (needs)"
+   ],
+   "defs": [
+    "T1: a creature with shadow; sources: the Shadow keyword (computed); use: shadow lords such as Stronghold Overseer need it, and shadow creatures are like-with-like (a deck of them is unblockable together)",
+    "T3: creatures with shadow; sources: keyword Shadow; use: shadow payoffs such as Stronghold Overseer ask for it (a keyword can't go in has: yet)"
+   ]
+  },
+  {
+   "tag": "cost-reducer",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Cloud Key",
+    "Doc Aurlock, Grizzled Genius"
+   ],
+   "defs": [
+    "T2: makes some or all of your spells cost less; sources: text \"cost {N} less\" / \"costs {N} less to cast\" on a permanent; use: like with like and a pairing for decks casting many spells of one type (spells, artifacts, creatures), parent-ish sibling of ramp",
+    "T3: makes spells (of a type, from a zone, or generally) cost less; sources: text \"cost {N} less\" / \"costs {N} less to cast\"; use: like with like, and decks with many cheap or repeated spells want one"
+   ]
+  },
+  {
+   "tag": "prepare",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Quill-Blade Laureate // Twofold Intent"
+   ],
+   "defs": [
+    "T1: enters prepared and can cast a copy of its attached spell; sources: text \"enters prepared\" / \"prepared\"; use: like-with-like (prepare cards and prepared payoffs), and re-entering the battlefield re-prepares it, so it should link to flicker and bounce-your-own like etb does",
+    "T3: enters prepared, or lets you cast a copy of a card's spell half (adventure-like double use); sources: text \"prepared\"; use: like with like, and payoffs that care about preparing or casting copies want them"
+   ]
+  },
+  {
+   "tag": "blood",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Strefan, Maurer Progenitor"
+   ],
+   "defs": [
+    "T1: makes Blood tokens; sources: text \"create a Blood token\"; use: Blood tokens are artifacts, discard-and-draw rummaging and sacrifice fodder, and Blood payoffs (Strefan, vampires in Crimson Vow) need them; like-with-like",
+    "T2: creates Blood tokens or cares about them; sources: text \"Blood token\"; use: like with like (Blood makers and Blood payoffs), Blood also supplies discard and sacrifice fodder"
+   ]
+  },
+  {
+   "tag": "cost-reduction",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Cloud Key",
+    "Doc Aurlock, Grizzled Genius"
+   ],
+   "defs": [
+    "T1: makes your spells (or a kind of spell) cost less to cast; sources: text \"cost {N} less to cast\" on a permanent you control; use: a cousin of ramp that decks with many cheap spells or a single dominant card type want; the parent idea links Cloud Key, Doc Aurlock, Goblin Electromancer etc. so the engine can offer them together to spell-heavy or artifact-heavy decks"
+   ]
+  },
+  {
+   "tag": "drain",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Etched Host Doombringer",
+    "Strefan, Maurer Progenitor (needs)"
+   ],
+   "defs": [
+    "T3: makes an opponent lose life outside combat (often with matching lifegain); sources: text \"loses N life\" targeting opponents; use: payoffs that need an opponent to lose life (Strefan, Blood and bloodthirst-style cards) ask for it, and drain decks want several"
+   ]
+  },
+  {
+   "tag": "morbid",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Compy Swarm"
+   ],
+   "defs": [
+    "T1: does something if a creature died this turn; sources: text \"if a creature died this turn\" / \"creature died this turn\"; use: needs sac-outlet, death-trigger and tokens; morbid cards are like-with-like in a sacrifice deck"
+   ]
+  }
+ ],
+ "missIs": {
+  "ramp": [
+   "Cloud Key"
+  ],
+  "evasion-granting": [
+   "Bronzeplate Boar",
+   "Hunter's Axe",
+   "Questing Cosplayer"
+  ],
+  "death-trigger": [
+   "The Duras Sisters"
+  ],
+  "wincon": [
+   "Admonition Angel",
+   "Grimoire of the Dead",
+   "Stronghold Overseer",
+   "Biovisionary"
+  ],
+  "counter-giver": [
+   "Serpent-Blade Assailant",
+   "Guy in the Chair"
+  ],
+  "buff": [
+   "Serpent-Blade Assailant",
+   "Chainflail Centipede",
+   "Voice of the Vermin",
+   "Stronghold Overseer",
+   "Questing Cosplayer"
+  ],
+  "etb": [
+   "Bramble Armor",
+   "Turtle Blimp"
+  ],
+  "saboteur": [
+   "Thieving Magpie",
+   "Akroan Sergeant",
+   "Uninvited Geist // Unimpeded Trespasser"
+  ],
+  "attack-trigger": [
+   "Chainflail Centipede"
+  ],
+  "heroic": [
+   "Nyxborn Shieldmate",
+   "Quill-Blade Laureate // Twofold Intent"
+  ],
+  "auras": [
+   "Nyxborn Shieldmate",
+   "Ice Cage"
+  ],
+  "opp-exile": [
+   "Feed the Flames"
+  ],
+  "recursion": [
+   "Saffi Eriksdotter"
+  ],
+  "sac-outlet": [
+   "Saffi Eriksdotter"
+  ],
+  "card-advantage": [
+   "Land Tax"
+  ],
+  "counters": [
+   "Dack's Duplicate"
+  ],
+  "reanimation": [
+   "Grimoire of the Dead"
+  ],
+  "combat-trick": [
+   "Quill-Blade Laureate // Twofold Intent"
+  ],
+  "tap-ability": [
+   "Futurist Operative"
+  ]
+ },
+ "missNeed": {
+  "tribe-jace": [
+   "Fatehold Charm"
+  ],
+  "evasion": [
+   "Professional Face-Breaker"
+  ],
+  "creatures": [
+   "Luxknight Breacher",
+   "Voice of the Vermin",
+   "Loxodon Battle Priest"
+  ],
+  "discard": [
+   "Land Tax"
+  ],
+  "has:creature+mv=4": [
+   "Fleshwrither"
+  ],
+  "death-trigger": [
+   "Compy Swarm",
+   "Rooftop Nuisance"
+  ],
+  "removal": [
+   "Compy Swarm"
+  ],
+  "etb": [
+   "Dack's Duplicate"
+  ],
+  "evasion-granting": [
+   "Akroan Sergeant"
+  ],
+  "tribe-vampire": [
+   "Strefan, Maurer Progenitor"
+  ],
+  "burn": [
+   "Strefan, Maurer Progenitor"
+  ],
+  "has:artifact": [
+   "Quicksmith Rebel"
+  ]
+ },
+ "extraNeed": {
+  "discard": [
+   "Rite of the Moth",
+   "Nimraiser Paladin"
+  ],
+  "mill": [
+   "Rite of the Moth",
+   "Nimraiser Paladin",
+   "Tainted Indulgence"
+  ],
+  "evasion-granting": [
+   "Professional Face-Breaker"
+  ],
+  "sac-outlet": [
+   "Admonition Angel",
+   "Haywire Mite"
+  ],
+  "tokens": [
+   "Luxknight Breacher"
+  ],
+  "graveyard": [
+   "Doc Aurlock, Grizzled Genius"
+  ],
+  "poison": [
+   "Nimraiser Paladin"
+  ],
+  "graveyard-ability": [
+   "Grimoire of the Dead",
+   "Tainted Indulgence"
+  ],
+  "has:vampire": [
+   "Strefan, Maurer Progenitor"
+  ],
+  "card-draw": [
+   "Convention Maro"
+  ]
+ }
+}

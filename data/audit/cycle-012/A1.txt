@@ -1,0 +1,311 @@
+P001a | Y | suspend card; removing time counters speeds it up
+P001b | N | vanishing counters on a creature, not a suspended card
+P001c | Y | power 2 creature made unblockable, connects for the trigger
+P001d | W | one-turn no-blocks; card wants to connect every turn
+P001e | Y | named partner, and it gains suspend itself
+C001 | wrong: - | missing: -
+P002a | Y | repeatable return of a creature card from graveyard triggers it
+P002b | Y | creature card leaves graveyard, triggers the end-step damage
+P002c | W | only stocks the graveyard; needs something to take cards out
+P002d | W | one card per combat into graveyard; indirect step only
+P002e | W | puts cards in graveyard; nothing makes them leave
+P002f | W | discard outlet only stocks graveyard; indirect
+C002 | wrong: - | missing: creatures that return or cast themselves from the graveyard; sacrifice outlets for Phoenixes
+P003a | Y | another poison source alongside the infect carrier
+P003b | Y | toxic adds to the poison plan
+C003 | wrong: - | missing: evasive creatures to carry it
+P004a | Y | repeatable discard fills graveyard for escape
+P004b | N | exiles discarded cards from graveyard, starving escape
+P004c | Y | mills two, feeds escape
+P004d | Y | puts two cards in graveyard
+P004e | Y | dies with value when sacrificed for scry
+P004f | Y | leaves a token when sacrificed
+C004 | wrong: - | missing: -
+P005a | Y | Phyrexian to sacrifice
+P005b | Y | Phyrexian to sacrifice
+P005c | W | one-shot sacrifice to trigger incubate
+P005d | Y | repeatable sacrifice outlet cashes in its death trigger
+C005 | wrong: - | missing: -
+P006a | Y | sacrifice stolen creatures, repeatable
+P006b | Y | sacrifice a stolen creature for damage
+C006 | wrong: - | missing: -
+P007a | Y | cheap instant targeting own Spirit triggers phasing
+P007b | Y | flash Aura targets own Spirit
+P007c | Y | another Spirit
+P007d | W | only makes a Spirit token after a creature dies
+C007 | wrong: - | missing: -
+P008a | Y | enters with three +1/+1 counters to remove
+P008b | Y | puts +1/+1 counters on attackers repeatedly
+C008 | wrong: - | missing: -
+P009a | Y | discard it, then cast it from graveyard
+P009b | Y | discarded, its graveyard ability is still usable
+P009c | W | flying only via seven-mana bestow
+P009d | Y | repeatable unblockable to connect
+C009 | wrong: - | missing: madness or other cards that want discarding
+P010a | Y | sorcery cast twice via flashback
+P010b | Y | an instant, triggers the Role
+C010 | wrong: - | missing: -
+P011a | W | Treasure only when a land is exiled
+P011b | Y | makes Treasure on enter and death
+C011 | wrong: - | missing: -
+P012a | Y | taps for colorless mana for its cost
+P012b | Y | Spawn tokens make colorless mana and are colorless creatures
+P012c | N | green spell; no cost reduction from it
+P012d | N | red spell; card wants colorless big spells
+P012e | N | colorless but mana value 6 and not a creature
+P012f | Y | colorless creature gets +1/+1
+C012 | wrong: - | missing: colorless spells with mana value 7 or more
+P013a | Y | planeswalker to return
+P013b | Y | planeswalker to return
+P013c | W | discard could bin it or a walker; one-shot
+P013d | W | loot could bin a walker; indirect
+P013e | N | mills the opponent
+P013f | W | self-mill could hit a walker; incidental
+C013 | wrong: graveyard | missing: -
+C014 | wrong: - | missing: -
+P015a | W | energy only when being attacked
+P015b | Y | three energy to protect creatures
+C015 | wrong: - | missing: -
+P016a | W | can self-mill three; unlikely to hit it
+P016b | W | one mode bins four cards
+P016c | Y | repeatable discard puts it in graveyard
+P016d | Y | discard it directly to flash it back
+C016 | wrong: - | missing: -
+P017a | W | taps only after drawing and transforming
+P017b | Y | kicked, taps two creatures for it to exile
+C017 | wrong: - | missing: -
+P018a | Y | kicker spell to copy
+P018b | Y | kicker spell to copy
+C018 | wrong: - | missing: -
+P019a | N | counters go on itself, not the Gargoyle
+P019b | N | counter goes on itself, not the Gargoyle
+P019c | Y | cheap Equipment modifies it for flying
+P019d | Y | Equipment modifies it for flying
+P019e | Y | repeatable sacrifice outlet for persist
+P019f | Y | repeatable sacrifice outlet for persist
+C019 | wrong: - | missing: Auras to put on it; ways to put +1/+1 counters on another creature
+P020a | Y | tempts on enter and leave
+P020b | Y | the Ring tempts you
+C020 | wrong: - | missing: -
+P021a | Y | sorcery adds a charge counter
+P021b | Y | instant adds a charge counter
+C021 | wrong: - | missing: -
+P022a | Y | instant to tutor
+P022b | Y | flash card to tutor
+P022c | Y | instant to tutor
+P022d | Y | instant to tutor
+C022 | wrong: - | missing: -
+P023a | Y | noncreature spell triggers prowess
+P023b | Y | noncreature artifact spell triggers prowess
+C023 | wrong: - | missing: -
+P024a | W | one-shot sacrifice, mass deaths though
+P024b | W | sacrifice only after it transforms
+P024c | Y | dies with a trigger to double
+P024d | Y | tokens to sacrifice, Finish sacrifices one
+P024e | W | mill depends on Ring-bearer power; incidental
+P024f | Y | puts cards, often creatures, in graveyard
+C024 | wrong: - | missing: -
+P025a | Y | makes energy for mana
+P025b | Y | repeatable energy with artifacts
+C025 | wrong: - | missing: -
+P026a | Y | menace helps it connect
+P026b | Y | repeatable flying to connect
+P026c | W | stocks graveyard; needs mutate creatures specifically
+P026d | W | mill stock; needs mutate creatures specifically
+P026e | W | one loot; needs mutate creatures to discard
+P026f | W | discard outlet; only useful with mutate cards
+C026 | wrong: - | missing: other mutate creatures; non-Human creatures to mutate onto
+P027a | Y | discard it, flash it back
+P027b | Y | discard it, flash it back
+C027 | wrong: - | missing: -
+P028a | Y | noncreature artifact becomes a 4/4
+P028b | Y | Vehicle becomes a 4/4 flier
+P028c | Y | artifact creature gains flying
+P028d | Y | artifact creature
+C028 | wrong: - | missing: -
+P029a | Y | enchantment triggers constellation and enchants creature
+P029b | Y | Aura that rebuys itself for repeat constellation
+C029 | wrong: - | missing: -
+P030a | W | one-shot extra counter
+P030b | N | proliferate payoff, not a proliferator
+C030 | wrong: - | missing: -
+P031a | W | single life gain trigger
+P031b | Y | repeatable life gain
+C031 | wrong: - | missing: -
+P032a | N | creature, not an artifact
+P032b | N | creature, not an artifact
+P032c | Y | artifact with abilities, makes Clues to copy
+P032d | Y | equip is an artifact ability to copy
+C032 | wrong: activated-ability | missing: artifacts with non-mana activated abilities
+P033a | W | loot could bin it; indirect
+P033b | W | occasional loot; indirect
+P033c | W | can mill self; indirect
+P033d | W | bins two cards; indirect
+P033e | Y | Vehicle for the recast condition
+P033f | Y | Vehicle for the recast condition
+C033 | wrong: - | missing: creatures with power 3 or more to crew it
+P034a | W | connive could bin it; it bins itself anyway
+P034b | W | one discard; it bins itself anyway
+P034c | W | mill unneeded; card goes to graveyard after casting
+P034d | W | mill unneeded; card goes to graveyard after casting
+P034e | Y | great nonland discard that comes back
+P034f | Y | discard to deal 3, then retrace it
+C034 | wrong: - | missing: high-power creatures to tap for harmonize
+P035a | W | counters only via modal spells
+P035b | Y | collects +1/+1 counters to move
+C035 | wrong: - | missing: permanents that carry other counters (loyalty, lore, oil)
+P036a | W | toxic tokens only after deaths
+P036b | Y | infect creature
+C036 | wrong: - | missing: evasive creatures to enchant
+P037a | Y | snow creature
+P037b | Y | snow mana source
+P037e | Y | snow creature
+P037f | Y | snow creature
+C037 | wrong: - | missing: -
+P038a | Y | creature with Adventure
+P038b | Y | creature with Adventure
+C038 | wrong: - | missing: -
+P039a | Y | repeatable self-mill
+P039b | Y | mills three of your own
+P039c | W | optional discard; also exiles graveyards
+P039d | W | one discard
+P039e | Y | repeatable self-mill
+P039f | W | dumps hand once
+C039 | wrong: - | missing: -
+P040a | N | untaps creatures, not artifacts
+P040b | N | untaps equipped creature, not the Key
+P040c | Y | combat-damage payoff to make unblockable
+P040d | Y | combat-damage payoff to make unblockable
+P040e | Y | discard it, flash it back
+P040f | Y | discard it, flash it back
+C040 | wrong: - | missing: ways to untap an artifact
+P041a | Y | morph creature
+P041b | N | no face-down anything
+C041 | wrong: - | missing: -
+P042a | Y | another infect creature
+P042b | N | removes infect; opposite
+C042 | wrong: - | missing: -
+P043a | N | creature, mana value 6
+P043b | N | creature, mana value 6
+P043c | Y | cheap enchantment it can put in
+P043d | Y | cheap enchantment it can put in
+C043 | wrong: - | missing: cheap noncreature artifacts (mana value 3 or less)
+P044a | W | one Food, one gain
+P044b | Y | lifelink every turn
+C044 | wrong: - | missing: -
+P045a | Y | high toughness adds counters
+P045b | Y | toughness over power
+P045c | W | 0/1 tokens only after counters
+P045d | W | token needs Auras targeting it
+P045e | Y | defender to sacrifice, toughness 3
+P045f | Y | defender, toughness 7
+C045 | wrong: - | missing: -
+P046a | W | one Blood discard
+P046b | W | discard cost, mostly for itself
+P046c | Y | mills four creature candidates
+P046d | W | mill aimed at opponent; can self-target
+P046e | Y | repeatable discard bins a creature
+P046f | N | graveyard payoff, supplies nothing
+C046 | wrong: - | missing: big creatures worth returning
+P047a | Y | mills opponent each attack
+P047b | W | targets any player, usually yourself
+C047 | wrong: - | missing: -
+P048a | Y | explores
+P048b | W | one Map, one explore
+C048 | wrong: - | missing: -
+P049a | Y | 1/4
+P049b | Y | 3/4
+C049 | wrong: - | missing: -
+P050a | Y | Equipment, auto-attaches
+P050b | Y | Equipment, auto-attaches
+C050 | wrong: - | missing: -
+P051a | Y | creature Aura
+P051b | N | enchants a land
+C051 | wrong: - | missing: -
+P052a | W | one-shot flying
+P052b | N | needs proliferate and artifact creatures
+P052c | Y | evasive attacker for ninjutsu
+P052d | W | flier you give away
+P052e | N | no flicker on Shinobi
+P052f | N | no flicker on Shinobi
+C052 | wrong: etb | missing: -
+P053a | W | bins cards, may hit it
+P053b | W | bins cards, may hit it
+P053c | W | loot can bin it
+P053d | W | discard cost bins it once
+C053 | wrong: - | missing: landfall payoffs
+P054a | Y | Equipment for equipped count
+P054b | Y | Equipment for equipped count
+C054 | wrong: - | missing: -
+P055a | Y | disturb from graveyard
+P055b | Y | flashback, card types
+P055c | W | needs Allies to mill much
+P055d | Y | connive, landcycling adds land type
+P055e | Y | Crab
+P055f | Y | Crab
+C055 | wrong: - | missing: a mix of card types in the graveyard
+P056a | Y | puts a counter on it
+P056b | Y | puts a counter on it
+P056c | Y | a spell to increment
+P056d | Y | a spell to increment when hard-cast
+C056 | wrong: - | missing: spells costing 3 or more mana
+P057a | Y | extra land drops
+P057b | Y | extra land
+C057 | wrong: - | missing: -
+P058a | Y | extra land
+P058b | Y | extra land
+C058 | wrong: - | missing: -
+P059a | Y | Equipment modifies
+P059b | Y | Equipment modifies
+C059 | wrong: - | missing: Auras
+P060a | W | conditional token
+P060b | W | one late token
+C060 | wrong: - | missing: -
+P061a | Y | multicolored permanent
+P061b | N | instant; token is mono-green
+C061 | wrong: - | missing: -
+P062a | W | sorcery-speed sacrifice
+P062b | Y | tap ability
+C062 | wrong: - | missing: -
+P063a | W | loot only after flipping
+P063b | Y | repeatable loot adds types
+P063c | Y | mills three
+P063d | W | aimed at opponent
+P063e | Y | repeatable discard
+P063f | W | discard but exiles graveyard cards
+C063 | wrong: - | missing: a mix of card types in the graveyard
+P064a | Y | tempts
+P064b | Y | tempts
+C064 | wrong: - | missing: -
+P065a | N | sorcery; needs creature card to discard
+P065b | Y | creature card that returns from graveyard
+P065c | Y | puts land in, others to graveyard
+P065d | Y | extra land
+C065 | wrong: - | missing: lands in the graveyard
+P066a | Y | named card
+P066c | W | discard target with graveyard ability
+P066d | W | discard target with unearth
+P066e | Y | named card
+C066 | wrong: - | missing: -
+P067a | Y | +1/+1 counters on it
+P067b | Y | Equipment +1/+1
+P067c | Y | daybound
+P067d | Y | daybound
+P067e | Y | instant
+P067f | Y | instant
+C067 | wrong: - | missing: -
+P068a | Y | Lesson
+P068b | Y | Lesson
+P068c | Y | milled, then flashback
+P068d | Y | milled, then returned
+C068 | wrong: - | missing: -
+P069a | W | discard only helps with Dragons
+P069b | W | discard only helps with Dragons
+P069c | Y | changeling Dragon
+P069d | W | Dragon tokens, not cards to return
+C069 | wrong: - | missing: -
+P070a | Y | Lesson
+P070b | Y | Lesson
+P070c | Y | sacrifice outlet
+P070d | Y | sacrifice outlet
+C070 | wrong: - | missing: -

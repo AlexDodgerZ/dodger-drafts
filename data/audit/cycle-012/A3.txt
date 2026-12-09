@@ -1,0 +1,324 @@
+P001a | Y | suspend card: Amy removes its time counters
+P001b | N | vanishing counters on a permanent, not a suspended card
+P001c | Y | makes a power-2 creature like Amy unblockable
+P001d | W | one-turn can't-block effect, not repeatable evasion
+P001e | Y | named partner, and it suspends itself
+C001 | wrong: - | missing: -
+P002a | Y | returns a creature card from the graveyard, triggering Syrix
+P002b | Y | reanimates a creature card, a card leaving the graveyard
+P002c | W | mill only stocks the yard; nothing leaves it
+P002d | W | one card per combat, only stocks the yard
+P002e | W | discard stocks the yard but nothing leaves it
+P002f | W | rummage stocks the yard but nothing leaves it
+C002 | wrong: - | missing: creatures that return themselves from the graveyard
+P003a | Y | extra poison counters toward the infect kill
+P003b | Y | extra poison counters toward the infect kill
+C003 | wrong: - | missing: evasive creatures to carry it; proliferate
+P004a | W | repeatable but costly discard to stock the yard for escape
+P004b | N | exiles discarded cards from the graveyard, starving escape
+P004c | Y | mills two, feeding escape
+P004d | Y | puts two cards in the yard for escape
+P004e | Y | dies with value when sacrificed for scry
+P004f | Y | leaves a token when sacrificed, more fodder
+C004 | wrong: - | missing: -
+P005a | Y | a Phyrexian to sacrifice
+P005b | Y | a Phyrexian to sacrifice
+P005c | Y | sacrifices the Processor to get the incubate death trigger
+P005d | Y | repeatable sacrifice outlet for the Processor
+C005 | wrong: - | missing: -
+P006a | Y | sacrifices stolen creatures for damage
+P006b | Y | sacrifices a stolen creature for damage
+C006 | wrong: - | missing: -
+P007a | Y | cheap instant targeting my Spirit makes it phase and make a token
+P007b | W | Aura fizzles when the target phases out; card lost
+P007c | Y | a Spirit
+P007d | W | Spirit token only after a ghostformed creature dies
+C007 | wrong: - | missing: -
+P008a | Y | three +1/+1 counters to remove
+P008b | Y | dethrone puts counters on attackers
+C008 | wrong: - | missing: -
+P009a | Y | harmonize casts it from the graveyard after a loot discard
+P009b | Y | graveyard ability rewards discarding it
+P009c | Y | bestow gives flying to the equipped creature
+P009d | Y | repeatable unblockable for the equipped creature
+C009 | wrong: - | missing: creatures with evasion of their own to carry it
+P010a | Y | sorcery that can be cast twice
+P010b | Y | an instant, triggers the Role
+C010 | wrong: - | missing: -
+P011a | W | Treasure only when it exiles a land card
+P011b | Y | makes Treasure on enter and death
+C011 | wrong: - | missing: -
+P012a | Y | taps for {C} for its cost
+P012b | Y | Eldrazi Spawn give {C}
+P012c | N | green, not colorless; gets no discount
+P012d | N | red, not colorless; gets no discount
+P012e | N | colorless but neither a creature nor 7+ mana
+P012f | Y | colorless creature gets +1/+1
+C012 | wrong: has:card+mv>=7 | missing: colorless spells costing 7 or more
+P013a | Y | planeswalker to protect and return
+P013b | Y | planeswalker to protect and return
+P013c | W | can bin a planeswalker, but one-shot and incidental
+P013d | W | slow rummage can bin a planeswalker
+P013e | N | mills the opponent, not me
+P013f | W | self-mill only on combat damage from a six-drop
+C013 | wrong: graveyard | missing: -
+C014 | wrong: - | missing: -
+P015a | Y | produces energy to spend
+P015b | Y | three energy to spend
+C015 | wrong: - | missing: -
+P016a | Y | can mill myself to bin it for flashback
+P016b | Y | bins four cards, can include it
+P016c | Y | repeatable discard to bin it
+P016d | Y | discard it as the cost, flash it back
+C016 | wrong: - | missing: -
+P017a | W | tap only after flipping the book on a prior turn
+P017b | Y | kicked, taps two creatures to exile
+C017 | wrong: - | missing: -
+P018a | Y | kicker spell
+P018b | Y | kicker spell
+C018 | wrong: - | missing: -
+P019a | N | only counters itself, not the Gargoyle
+P019b | N | only counters itself, not the Gargoyle
+P019c | Y | Equipment modifies it, giving flying
+P019d | Y | Equipment modifies it, giving flying
+P019e | Y | repeatable outlet to use persist
+P019f | Y | repeatable outlet to use persist
+C019 | wrong: - | missing: Auras to put on it; cards that put +1/+1 counters on other creatures
+P020a | Y | tempts with the Ring twice
+P020b | Y | tempts with the Ring
+C020 | wrong: - | missing: -
+P121a | N | sink needs all five colors; Hierophants make only green
+P121b | W | sink only after the Aura transforms into a land
+C121 | wrong: - | missing: lots of cheap creatures; X spells
+P122a | Y | an artifact to enable the draw
+P122b | Y | an artifact to enable the draw
+P122c | W | another recursion card; discard bins only one card
+P122d | Y | puts creature cards in the yard
+P122e | W | slow discard to bin a creature
+P122f | Y | cycles a creature into the yard
+C122 | wrong: - | missing: -
+P123a | Y | +2 power reaches 4 for the draw
+P123b | W | counters only via slow suspend ticks
+C123 | wrong: - | missing: -
+P124a | Y | artifact to recast from the yard
+P124b | Y | artifact to recast from the yard
+P124c | Y | instant to recast from the yard
+P124d | Y | sorcery to recast from the yard
+P124e | Y | bins instants and sorceries to recast
+P124f | W | mills only one card
+C124 | wrong: - | missing: flashback and other cast-from-graveyard spells
+P125a | Y | mills four, can target either player
+P125b | W | mills only after drawing two cards in a turn
+P125c | Y | instant to recast
+P125d | Y | sorcery to recast, cycles into the yard
+C125 | wrong: - | missing: -
+P126a | Y | three energy to spend
+P126b | Y | produces energy
+C126 | wrong: - | missing: -
+P127a | Y | dies with value when sacrificed
+P127b | Y | dies with value when sacrificed
+P127c | W | tokens only if I discard
+P127d | Y | several Rat tokens to sacrifice
+P127e | Y | kills opposing creatures to grow Yahenni
+P127f | W | annihilator may not hit a creature
+C127 | wrong: - | missing: -
+P128a | W | mill four needs triple black; also reanimates one
+P128b | Y | repeatedly mills two
+P128c | Y | repeatable discard to bin creatures
+P128d | Y | repeated discard to bin creatures
+P128e | Y | every draw bins two cards
+P128f | Y | mills three
+C128 | wrong: - | missing: big creatures to bin; creatures with cycling
+P129a | Y | two tokens to enchant and sacrifice
+P129b | Y | Wolf token every turn as fodder
+P129c | Y | free repeatable sacrifice outlet
+P129d | Y | repeatable sacrifice outlet
+C129 | wrong: - | missing: big creatures to fetch
+P130a | Y | recurring Dog token to sacrifice
+P130b | Y | token and an artifact to sacrifice
+P130c | W | moves counters rather than adding them
+P130d | Y | puts +1/+1 counters on my creatures
+P130e | Y | flier token every turn to sacrifice
+P130f | Y | leaves a token, more fodder
+C130 | wrong: - | missing: -
+P131a | N | a lone Elder Dragon shares no type
+P131b | W | Phyrexian or Dinosaur, only slightly shared
+P131c | Y | makes several Wolves sharing a type
+P131d | W | one Zombie Giant token, slow
+C131 | wrong: - | missing: changelings
+P132a | Y | attack trigger, gets a second combat
+P132b | Y | attack trigger, gets a second combat
+C132 | wrong: - | missing: -
+P133a | Y | reanimates a creature Gifts binned
+P133b | W | reanimation only after transforming for seven mana
+P133c | Y | returns itself from the graveyard
+P133d | Y | harmonize casts it from the graveyard
+C133 | wrong: - | missing: -
+P134a | Y | repeatable tokens to sacrifice
+P134b | Y | many tokens to sacrifice
+P134c | Y | leaves two tokens when sacrificed
+P134d | Y | dies with value when sacrificed
+P134e | Y | changeling counts as an Angel
+P134f | Y | an Angel with toughness 5
+C134 | wrong: - | missing: -
+P135a | N | ability does not target
+P135b | N | exhaust ability does not target
+P135c | Y | targeted tap ability gets copied
+P135d | Y | targeted tap ability gets copied
+C135 | wrong: tap-ability | missing: Equipment (equip targets); activated abilities that target
+P136a | Y | a Soldier
+P136b | Y | makes Soldier tokens
+C136 | wrong: - | missing: -
+P137a | Y | token and artifact body to sacrifice
+P137b | Y | Goblin token each attack to sacrifice
+P137c | Y | high mana value and dies with value
+P137d | Y | high mana value and dies with value
+P137e | Y | artifact to sacrifice
+P137f | Y | artifact to sacrifice
+C137 | wrong: - | missing: -
+P138a | Y | enchantment spell makes a Faerie
+P138b | Y | enchantment spell makes a Faerie
+P138c | Y | flier gets +1/+0
+P138d | Y | flier gets +1/+0
+P138e | Y | artifact spell makes a Faerie
+P138f | Y | artifact spell makes a Faerie
+C138 | wrong: - | missing: -
+P139a | Y | the named card
+P139c | Y | Equipment to fetch
+P139d | Y | Equipment to fetch
+C139 | wrong: - | missing: -
+P140a | N | Treasures are not creatures to devour
+P140b | N | populate needs a token already
+P140c | Y | dies with value when devoured
+P140d | Y | leaves a Hydra token when devoured
+P140e | W | one small token for a devour card
+P140f | W | slow costly token
+C140 | wrong: - | missing: -
+P141a | Y | sacrifice outlet to use persist
+P141b | Y | sacrifice it, persist returns it
+C141 | wrong: - | missing: -
+P142a | Y | dies with damage when sacrificed
+P142b | Y | dies with value when sacrificed
+P142c | Y | leaves a token when sacrificed
+P142d | Y | remakes Voja after each sacrifice
+C142 | wrong: - | missing: -
+P143a | Y | another plot card
+P143b | Y | another plot card
+P143c | Y | noncreature spell for +2/+0
+P143d | Y | noncreature spell for +2/+0
+C143 | wrong: - | missing: -
+P144a | Y | puts oil counters on itself
+P144b | Y | enters with oil counters
+C144 | wrong: - | missing: -
+P145a | Y | nontoken Equipment gets copied
+P145b | Y | nontoken Equipment gets copied
+C145 | wrong: - | missing: -
+P146a | W | returns from the yard only via Vehicle damage
+P146b | Y | escape casts it after being looted away
+C146 | wrong: - | missing: -
+P147a | W | expensive, needs lands in the yard
+P147b | W | one token for six mana
+C147 | wrong: - | missing: lifegain payoffs; +1/+1 counter payoffs
+P148a | Y | artifact spell to cast with its mana
+P148b | Y | artifact spell to cast with its mana
+C148 | wrong: - | missing: activated abilities to spend its mana on
+P149a | W | can bin it to skip Cut, rarely wanted
+P149b | W | can bin it to skip Cut, rarely wanted
+P149c | W | might bin it; Cut usually gets there anyway
+P149d | W | might bin it; Cut usually gets there anyway
+C149 | wrong: - | missing: -
+P150a | Y | blue creature gets flying to connect and draw
+P150b | Y | blue creature gets flying to connect and draw
+C150 | wrong: - | missing: blue or green creatures
+P151a | Y | a Cat
+P151b | Y | a Cat that makes Cats
+P151c | Y | Equipment to attach
+P151d | Y | Equipment to attach
+C151 | wrong: - | missing: -
+P152a | W | Clue only when the Vehicle dies
+P152b | Y | Treasure to sacrifice on attack
+P152c | Y | artifact to sacrifice
+P152d | Y | artifact to sacrifice
+P152e | Y | discard it, use it from the graveyard
+P152f | Y | discard it, cast it from the graveyard
+C152 | wrong: - | missing: -
+P153a | Y | red creature
+P153b | Y | red creature
+P153c | Y | green creature
+P153d | Y | green creature
+C153 | wrong: - | missing: -
+P154a | Y | artifact
+P154b | Y | artifact
+P154c | W | loot rarely bins an artifact
+P154d | N | graveyard payoff, does not fill one
+C154 | wrong: graveyard | missing: -
+P155a | Y | sacrifices a creature to fire the death trigger
+P155b | Y | free repeatable sacrifice outlet
+P155c | W | one-shot 2 life
+P155d | Y | lifelink every turn
+C155 | wrong: - | missing: legendary creatures
+P156a | Y | Food to sacrifice
+P156b | Y | Food to sacrifice
+P156e | Y | Wolf token every turn to sacrifice
+P156f | Y | dies with value when sacrificed
+C156 | wrong: - | missing: -
+P157a | Y | black creature
+P157b | Y | black creature
+C157 | wrong: - | missing: -
+P158a | Y | cheap sorcery
+P158b | Y | instant
+C158 | wrong: - | missing: -
+P159a | W | surveil 1 is too slight to rebuy
+P159b | W | scry 2 is too slight to rebuy
+C159 | wrong: - | missing: -
+P160a | Y | cheap instant for a second spell
+P160b | Y | cheap instant for a second spell
+C160 | wrong: - | missing: -
+P161a | Y | instant within Loki's power
+P161b | Y | instant within Loki's power
+P161c | Y | instant within Loki's power
+P161d | Y | sorcery within Loki's power
+C161 | wrong: - | missing: -
+P162a | Y | another plot card
+P162b | Y | another plot card, sacrifices a creature
+P162c | W | sacrifice outlet only after transforming
+P162d | Y | sacrifice outlet
+C162 | wrong: - | missing: -
+P163a | Y | colorless spell
+P163b | Y | colorless spell
+C163 | wrong: - | missing: -
+P164a | Y | flier to ninjutsu off
+P164b | Y | flier to ninjutsu off
+P164c | W | mana value 4 is above its damage
+P164d | W | mana value 3 is above its damage
+P164e | Y | gives flying
+P164f | Y | gives flying
+C164 | wrong: - | missing: cheap artifacts (mana value 2 or less)
+P165a | Y | retrace casts from the graveyard
+P165b | Y | discover casts from exile
+P165c | Y | play from exile
+P165d | Y | play from exile, madness
+C165 | wrong: - | missing: -
+P166a | Y | can mill myself two each turn
+P166b | Y | repeatable self-mill
+P166c | W | discarding the hand is a one-shot
+P166d | W | one loot
+C166 | wrong: - | missing: -
+P167a | N | instant/sorcery, not a permanent spell
+P167b | N | sorcery, not a permanent spell
+C167 | wrong: - | missing: permanents with X in their cost; X activated abilities
+P168a | Y | changeling Spirit spell
+P168b | Y | Spirit spell
+P168c | Y | Arcane spell
+P168d | Y | Arcane spell
+C168 | wrong: - | missing: -
+P169a | W | connive only if a creature died this turn
+P169b | Y | repeatable loot to bin it
+P169c | Y | self-mill
+P169d | Y | mills three on death
+C169 | wrong: - | missing: -
+P170a | Y | extra land enters
+P170b | Y | extra land enters
+P170c | Y | mills four, can hit lands
+P170d | Y | mills two each upkeep
+C170 | wrong: - | missing: -

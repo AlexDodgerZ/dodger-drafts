@@ -1,0 +1,302 @@
+== Fatehold Charm
+is: bounce, interaction, card-advantage, combat-trick, modal
+needs: tribe-jace
+why: Flexible tempo charm. The Empower Jace mode only matters with a Jace planeswalker in the deck, so that is its one real need.
+
+== Cloud Key
+is: cost-reducer, ramp
+needs: -
+new: cost-reducer = makes some or all of your spells cost less; sources: text "cost {N} less" / "costs {N} less to cast" on a permanent; use: like with like and a pairing for decks casting many spells of one type (spells, artifacts, creatures), parent-ish sibling of ramp
+why: Pseudo-ramp that rewards a deck heavy in one card type; it fits whatever type the deck already leans on.
+
+== Cataclysmic Gearhulk
+is: sweeper, interaction, etb
+needs: -
+why: A one-sided-ish wipe of wide boards; best when you keep one strong permanent of each type and the opponent went wide.
+
+== Lone Rider // It That Rides as One
+is: transform, lifegain
+needs: lifegain
+why: Lifelink alone rarely gets 3 life in a turn early; it wants other life gain sources to flip into the 4/4.
+
+== Soul Summons
+is: morph
+needs: -
+why: A plain 2/2 body via manifest; counts as a face-down card for morph payoffs.
+
+== Rite of the Moth
+is: reanimation, graveyard-ability, recursion
+needs: graveyard, big-creatures
+why: Reanimation twice over (flashback); best with self-mill or discard that puts big creatures in the graveyard.
+
+== Bronzeplate Boar
+is: buff, evasion-granting
+needs: -
+why: Equipment creature; plays as a 3/2 trampler early and a big trample pump late.
+
+== Professional Face-Breaker
+is: treasure, cast-from-exile, card-advantage, ramp
+needs: evasion
+why: Converts combat damage into Treasure and then cards; wants creatures that reliably connect (evasive attackers, saboteur-style decks).
+
+== The Duras Sisters
+is: death-trigger, tokens
+needs: -
+why: Leaves a hasty 2/1 behind; good sacrifice fodder.
+
+== Admonition Angel
+is: removal, opp-exile, interaction, wincon
+needs: landfall
+why: Every land drop exiles something; extra land drops (fetch, land ramp) turn it into a repeatable removal engine.
+
+== Serpent-Blade Assailant
+is: counter-giver, counters
+needs: -
+why: Backup puts a +1/+1 counter and lends deathtouch; plain efficient creature.
+
+== Bramble Armor
+is: buff
+needs: -
+why: Auto-attaching equipment; plain stat boost.
+
+== Thieving Magpie
+is: card-advantage, saboteur
+needs: -
+why: Evasive card-draw engine on damage; exactly the kind of creature evasion-granting cards want to pair with.
+
+== Chainflail Centipede
+is: buff, attack-trigger
+needs: -
+why: Equipment creature that makes an attacker hit harder; aggressive filler.
+
+== Pulling Teeth
+is: opp-discard, interaction
+needs: -
+why: Plain discard; clash rewards a high curve slightly, not worth a need.
+
+== Nyxborn Shieldmate
+is: buff, heroic
+needs: -
+why: Bestow aura that pumps toughness, leaving a body behind; counts as an aura targeting your creature.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Grows with a wide board of creatures and artifacts; tokens and artifact tokens both feed it.
+
+== Hunter's Axe
+is: buff, evasion-granting
+needs: -
+why: Cheap equipment that gives trample or deathtouch on attack.
+
+== Soltari Trooper
+is: evasion, attack-trigger
+needs: -
+why: Shadow makes it effectively unblockable; aggressive 1/1 that hits for 2. Pairs with shadow payoffs like Stronghold Overseer.
+
+== Dragonstorm Globe
+is: ramp, fixing, counter-giver
+needs: tribe-dragon
+why: Any-color mana rock; the counter clause only matters in a Dragon deck.
+
+== Propagator Drone
+is: tokens, colorless-mana, counters
+needs: tokens
+why: Gives evolve to your tokens, so it wants a token deck with growing creature sizes; makes Spawn itself as a mana sink.
+
+== Abbot of the Sacred Meeple
+is: -
+needs: -
+why: Joke text with no in-game effect in Magic; a vanilla 2/2 for 2.
+
+== Haywire Mite
+is: removal, interaction, death-trigger, lifegain, sac-outlet
+needs: -
+why: Cheap answer to artifacts and enchantments that also gains life when it dies.
+
+== Voice of the Vermin
+is: buff, attack-trigger
+needs: creatures
+why: Turns a small creature into a 4/4 each attack; best with small utility creatures or tokens.
+
+== Loxodon Battle Priest
+is: counter-giver, counters, buff
+needs: creatures
+why: Grows another creature every turn; wants other bodies.
+
+== Feed the Flames
+is: removal, burn, opp-exile, interaction
+needs: -
+why: Expensive but clean exile-on-death removal.
+
+== Saffi Eriksdotter
+is: recursion, sac-outlet
+needs: etb, death-trigger
+why: Saves a creature from removal or sacrifice; best returning creatures with enters or death value.
+
+== Doc Aurlock, Grizzled Genius
+is: cost-reducer
+needs: graveyard-ability, cast-from-exile, plot
+why: Pure enabler for cards cast from graveyard or exile and plot cards; weak without them.
+
+== Etched Host Doombringer
+is: lifegain, etb
+needs: -
+why: Drain 2 on a 3/5; the battle mode rarely matters. Plain.
+
+== Land Tax
+is: card-advantage
+needs: discard
+why: Fills your hand with basics when behind on lands; pairs with discard outlets that turn extra lands into value.
+
+== Fleshwrither
+is: tutor, sac-outlet
+needs: has:creature+mv>=4+mv<=4, etb
+why: Transfigure fetches another 4-drop creature straight onto the battlefield; it needs good 4-mana creatures (ideally with enters triggers).
+
+== Cavern Crawler
+is: evasion
+needs: -
+why: Firebreathing-style pump with conditional landwalk; plain.
+
+== Thraben Watcher
+is: buff, fliers
+needs: creatures
+why: Anthem for nontoken creatures; wants a creature-heavy deck (not tokens).
+
+== Compy Swarm
+is: tokens
+needs: sac-outlet, removal, death-trigger
+why: Copies itself whenever any creature died this turn; wants reliable creature deaths each turn from removal or sacrifice.
+
+== Nimraiser Paladin
+is: poison, recursion, etb
+needs: -
+why: Returns a cheap creature to hand; poison is incidental.
+
+== Turtle Blimp
+is: tokens, etb
+needs: -
+why: Brings its own crew member; a flier with a body attached.
+
+== Rooftop Nuisance
+is: tapper, card-advantage, interaction
+needs: tokens, death-trigger
+why: Casualty doubles it when you have spare creatures to sacrifice.
+
+== Dack's Duplicate
+is: clone, counters
+needs: etb, big-creatures
+new: clone = enters as a copy of a creature or makes token copies of creatures; sources: text "enter as a copy of" / "create a token that's a copy of"; use: clones need strong etb or big creatures, and cards that want multiples of themselves (Biovisionary) need clones
+why: Copies the best creature on the battlefield with haste; better with enters triggers and big bodies to copy.
+
+== Guy in the Chair
+is: ramp, fixing, tap-ability, counter-giver
+needs: tribe-spider
+why: Mana dork with any-color fixing; the counter ability only works with Spiders.
+
+== Momentum Rumbler
+is: attack-trigger
+needs: -
+why: Grows into a double striker by attacking; plain aggressive body.
+
+== Wakandan Drone Flock
+is: scry, fliers, etb
+needs: -
+why: Plain evasive body with card selection.
+
+== Akroan Sergeant
+is: counters, saboteur
+needs: evasion-granting
+why: Renown is a combat-damage-to-player trigger; wants help getting through.
+
+== Grimoire of the Dead
+is: reanimation, discard, wincon
+needs: graveyard, mill, opp-mill
+why: Slow discard engine that ends with a mass reanimation of all graveyards; stronger the fuller the graveyards.
+
+== Goblin Guide
+is: -
+needs: -
+why: Efficient hasty aggressive one-drop; nothing to name beyond its stats.
+
+== Hinterland Hermit // Hinterland Scourge
+is: transform
+needs: -
+why: Werewolf day/night-style flip; the lure side is minor evasion for others.
+
+== Quill-Blade Laureate // Twofold Intent
+is: combat-trick
+needs: -
+why: Double strike creature that can also cast its own pump spell as a trick.
+
+== Ice Cage
+is: removal, interaction
+needs: -
+why: Cheap pacifism-style aura, fragile to targeting.
+
+== Strefan, Maurer Progenitor
+is: blood, discard
+needs: tribe-vampire, burn
+new: blood = creates Blood tokens or cares about them; sources: text "Blood token"; use: like with like (Blood makers and Blood payoffs), Blood also supplies discard and sacrifice fodder
+why: Makes Blood when players lose life (burn, pingers help) and spends Blood to cheat Vampires into play.
+
+== Quicksmith Rebel
+is: burn, removal, interaction, etb
+needs: artifacts
+why: Turns an artifact into a repeatable pinger; needs an artifact you control on the battlefield.
+
+== Stronghold Overseer
+is: buff, wincon
+needs: -
+why: Pumps shadow creatures and shrinks the opponent's; best with other shadow creatures (keyword need, can't be expressed in has:).
+
+== Abiding Grace
+is: lifegain, recursion, reanimation
+needs: has:creature+mv<=1
+why: Returns a 1-mana creature every turn; only does real work with good 1-drops (ideally ones with enters or death value).
+
+== Questing Cosplayer
+is: evasion-granting, buff, auras, etb
+needs: -
+why: Gives a creature the Questing Beast suite (haste, vigilance, deathtouch, small-creature evasion) via a Role.
+
+== Futurist Operative
+is: evasion, untap
+needs: -
+why: Becomes an unblockable 1/1 when tapped; plain ninja-style attacker.
+
+== Keen Duelist
+is: card-advantage
+needs: -
+why: Symmetric draw and life loss each upkeep; aggressive card advantage.
+
+== Biovisionary
+is: wincon
+needs: clone, card:Biovisionary
+why: Alternate win needs four copies, so it wants clone effects and token copies of itself.
+
+== Storm of Steel
+is: burn, removal, interaction
+needs: -
+why: Split 2 damage to one or two targets; plain removal.
+
+== Convention Maro
+is: tokens
+needs: -
+why: Un-card whose needs depend on a deck-time choice; plain token maker.
+
+== Uninvited Geist // Unimpeded Trespasser
+is: transform, saboteur, evasion
+needs: -
+why: Flips into an unblockable creature on combat damage.
+
+== Spectral Rider
+is: evasion
+needs: -
+why: Intimidate makes it hard to block; plain.
+
+== Tainted Indulgence
+is: card-advantage, discard
+needs: graveyard
+why: Draw two; becomes pure card advantage when the graveyard has five mana values, so self-mill helps.
