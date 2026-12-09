@@ -10,6 +10,7 @@ let len = 10;
 const originals = cards.filter((c) => !c.copyOf);
 while (new Set(originals.map((c) => c.id.slice(0, len))).size < originals.length) len += 2;
 const shortId = (c) => { const [base, copy] = c.id.split("_"); return base.slice(0, len) + (copy ? "_" + copy : ""); }; // copies of self-named cards keep their _2, _3 suffix
+const images = fs.existsSync("data/images.json") ? JSON.parse(fs.readFileSync("data/images.json", "utf8")) : {};
 const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "light", "copies", "copyOf", "pairWith", "hybrid", "strong", "two", "fix", "keywords"];
 const slim = cards.map((c) => {
   const o = { id: shortId(c) };
@@ -17,7 +18,11 @@ const slim = cards.map((c) => {
   for (const k of ["subtypes", "roles", "enables", "requires", "colors"]) o[k] ??= [];
   o.land ??= false; o.creature ??= false;
   if (o.gapNeeds && o.gapNeeds.length === o.requires.length) delete o.gapNeeds; // same as requires: the engine falls back to it
-  if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
+  // The picture: the card's basic printing in its original set, or a modern-border reprint of an old-border card
+  // (Alex, 8 Dec 2026; data/images.json from tools/original_images.py). Cards not listed there keep the picture they came with.
+  const pic = images[c.id.split("_")[0]];
+  if (pic) o.img = pic;
+  else if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
   return o;
 });
 const text = Object.fromEntries(originals.map((c) => [shortId(c), c.text || ""]));
