@@ -1,0 +1,12 @@
+# 10 cards the first annotators dropped (x) that Alex brought back on the "cards outside the pool" sheet, 9 Dec 2026.
+# Each is in the seeded list twice: the old index keeps its x, this one carries the scores. Scored in the main session against like cards.
+31423 2 2 -removal -sweeper   # Boom costs a land of your own; Bust is a 6-mana Armageddon (Armageddon 2, Raze 1)
+31424 1 1 -card-advantage   # both players draw two more (Howling Mine 1, Temple Bell 1)
+31425 1 4 r:graveyard   # BBBGGG to swap hand and graveyard: nothing without a full graveyard (Past in Flames 1/4)
+31426 2 3 r:x-spells   # both players' lands make double (Mana Flare 2/3)
+31427 1 1 -ramp -p:graveyard -p:sacrifice   # every chapter needs foretell cards; the gap is in data/fixes (has:card+foretell)
+31428 2 2   # counters only white or black spells (Mystical Dispute 2, Dovin's Veto 2)
+31429 1 3 r:opp-discard -e:graveyard -p:enchantments   # needs two discards by the opponent and their empty hand (Liliana's Caress 1/3)
+31430 2 2   # each player may discard and draw seven; 6 mana, or 3 with an unblocked attacker (Wheel of Fortune 3)
+31431 1 5 r:cast-from-exile   # copies one spell a turn cast from anywhere but the hand (Double Vision 2/5)
+31432 2 5 r:etb r:death-trigger   # creatures cost 2 less and each one cast becomes a 2/2 Zombie

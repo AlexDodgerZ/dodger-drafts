@@ -2724,6 +2724,7 @@ Book Burning | need: - | want: - | why: cycle-004/A036: punisher, nothing of you
 Book Devourer | need: - | want: graveyard-ability | why: cycle-004/A081: discards your hand
 Book of Mazarbul | need: - | want: - | why: cycle-004/A083: makes own Army
 Bookwurm | need: - | want: discard, mill | why: cycle-004/A034: returns itself from graveyard to library
+Boom // Bust | need: - | want: - | why: outside-pool-add-2/A001: land destruction; nothing of yours it counts
 Boom Box | need: - | want: - | why: cycle-004/A090: removal on a stick, needs nothing
 Boom Scholar | need: - | want: ?exhaust abilities, vehicles | why: cycle-004/A003: other exhaust abilities cost less; Vehicles gain trample
 Boomer Scrapper | need: - | want: tokens | why: cycle-004/A015: grows when your tokens leave
@@ -8793,6 +8794,7 @@ Font of Agonies | need: ?paying life | want: - | why: cycle-004/A014: counters o
 Font of Fertility | need: - | want: - | why: cycle-004/A073: land fetch
 Font of Fortunes | need: - | want: - | why: cycle-004/A089: self-contained
 Font of Ire | need: - | want: - | why: cycle-004/A081: plain burn
+Font of Mythos | need: - | want: - | why: outside-pool-add-2/A001: both players draw two more
 Font of Progress | need: - | want: proliferate, oil | why: cycle-004/A080: mills X, X is oil counters on it
 Font of Return | need: - | want: discard, mill | why: cycle-004/A039: returns up to three creature cards from your graveyard
 Font of Vigor | need: - | want: - | why: cycle-004/A005: lifegain
@@ -10785,6 +10787,7 @@ Harmonized Crescendo | need: creatures | want: tokens | why: cycle-004/A054: con
 Harmonized Trio // Brainstorm | need: - | want: creatures, tokens | why: cycle-004/A064: taps two other creatures
 Harmony of Nature | need: - | want: creatures | why: cycle-004/A005: life per creature tapped
 Harness by Force | need: - | want: sac-outlet | why: cycle-004/A040: temporary steal
+Harness Infinity | need: graveyard | want: mill, discard | why: outside-pool-add-2/A001: "exchange your hand and graveyard" is as good as the graveyard is full
 Harness the Storm | need: ?instants and sorceries with the same name | want: spells | why: cycle-004/A084: recasts same-named spell from graveyard
 Harnessed Lightning | need: - | want: energy | why: cycle-004/A093: spare energy adds damage
 Harnessed Snubhorn | need: - | want: evasion-granting, artifacts, enchantments | why: cycle-004/A085: combat damage to a player returns an artifact or enchantment
@@ -10931,6 +10934,7 @@ Heart Warden | need: - | want: - | why: cycle-004/A020: self-contained
 Heart Wolf | need: tribe-dwarf | want: - | why: cycle-004/A053: ability only targets Dwarf creatures
 Heart-Piercer Bow | need: - | want: - | why: cycle-004/A018: attack ping on any creature
 Heart-Piercer Manticore | need: - | want: sacrifice, death-trigger, mill | why: cycle-004/A042: sacrifices a creature for damage; embalm from graveyard
+Heartbeat of Spring | need: - | want: x-spells, mana-sink | why: outside-pool-add-2/A001: doubles every land's mana for both players; wants somewhere to put it first
 Heartfire | need: sacrifice | want: death-trigger | why: cycle-004/A013: sacrifice a creature or planeswalker as additional cost
 Heartfire Hero | need: - | want: heroic | why: cycle-004/A090: valiant on being targeted
 Heartfire Immolator | need: - | want: spells | why: cycle-004/A033: prowess on noncreature spells
@@ -16461,6 +16465,7 @@ Nihilith | need: - | want: mill, opp-discard | why: cycle-004/A024: cards enteri
 Nikara, Lair Scavenger | need: - | want: counters, sacrifice, card:Yannik,_Scavenging_Sentinel | why: cycle-004/A067: draws when creatures with counters leave; partner
 Nikko-Onna | need: - | want: tribe-spirit, ?Arcane spells | why: cycle-004/A044: returns to hand when you cast a Spirit or Arcane spell
 Niko Aris | need: - | want: ramp | why: cycle-004/A051: X Shards
+Niko Defies Destiny | need: has:card+foretell | want: - | why: outside-pool-add-2/A001: every chapter counts, pays for or returns cards with foretell
 Niko, Light of Hope | need: - | want: etb | why: cycle-004/A005: exiles and returns your creature
 Nikya of the Old Ways | need: - | want: mana-sink, x-spells | why: cycle-004/A075: doubles land mana with no noncreature spells
 Nils, Discipline Enforcer | need: - | want: - | why: cycle-004/A052: supplies its own counters
@@ -18145,6 +18150,7 @@ Preacher | need: - | want: sac-outlet | why: old-border-add/A001: steals a creat
 Preacher of the Schism | need: - | want: lifegain | why: cycle-004/A047: triggers when you have the most life
 Precinct Captain | need: - | want: evasion-granting | why: cycle-004/A037: makes Soldiers on combat damage to a player
 Precipitous Drop | need: - | want: venture | why: cycle-004/A058: -5/-5 once you've completed a dungeon
+Precise Redaction | need: - | want: - | why: outside-pool-add-2/A001: counters white or black spells only
 Precise Strike | need: - | want: - | why: cycle-004/A093: combat trick
 Precision Bolt | need: - | want: - | why: cycle-004/A001: burn
 Precognition | need: - | want: - | why: cycle-004/A092: self-contained
@@ -18666,6 +18672,7 @@ Quest for the Goblin Lord | need: tribe-goblin | want: creatures | why: cycle-00
 Quest for the Gravelord | need: - | want: sacrifice, sac-outlet | why: cycle-004/A045: counters whenever a creature dies
 Quest for the Holy Relic | need: equipment | want: creatures | why: cycle-004/A006: counters on creature spells; searches for Equipment
 Quest for the Necropolis | need: - | want: landfall, mill, discard | why: cycle-004/A041: landfall counters; reanimates a creature card
+Quest for the Nihil Stone | need: opp-discard | want: - | why: outside-pool-add-2/A001: "whenever an opponent discards a card" and their empty hand
 Quest for Ula's Temple | need: tribe-kraken|leviathan|octopus|serpent | want: - | why: cycle-004/A023: puts only those creature types onto the battlefield
 Questing Beast | need: - | want: - | why: cycle-004/A014: self-contained
 Questing Cosplayer | need: - | want: - | why: cycle-004/A027: role on any creature
@@ -18994,6 +19001,7 @@ Raphael, Ninja Destroyer | need: - | want: mana-sink | why: cycle-004/A077: make
 Raphael, Tag Team Tough | need: - | want: attack-trigger | why: cycle-004/A082: untaps attackers and adds a combat phase; attack triggers fire twice
 Raphael, the Nightwatcher | need: - | want: creatures | why: cycle-004/A062: attacking creatures have double strike
 Raphael, Tough Turtle | need: - | want: creatures, tokens | why: cycle-004/A064: pings when another creature enters
+Raphael's Technique | need: - | want: graveyard-ability, has:creature+flying | why: outside-pool-add-2/A001: each player may discard their hand; sneak wants an attacker that gets through
 Rapid Augmenter | need: - | want: tokens, reanimation | why: cycle-004/A070: grows when creatures enter without being cast
 Rapid Decay | need: - | want: - | why: cycle-004/A065: graveyard hate
 Rapid Fire | need: - | want: - | why: cycle-004/A091: plain trick
@@ -22797,6 +22805,7 @@ Spider-Sense | need: - | want: etb | why: cycle-004/A023: web-slinging returns y
 Spider-Slayer, Hatred Honed | need: - | want: discard, mill | why: cycle-004/A036: exiles itself from the graveyard for tokens
 Spider-Suit | need: - | want: - | why: cycle-004/A013: plain equipment
 Spider-UK | need: - | want: tokens, etb | why: cycle-004/A032: two creatures entering draws; web-slinging rebuys enters triggers
+Spider-Verse | need: cast-from-exile | want: has:card+flashback, tribe-spider | why: outside-pool-add-2/A001: copies a spell "cast from anywhere other than your hand"; legend rule off for Spiders
 Spider-Woman, Secret Agent | need: - | want: - | why: cycle-004/A022: tapper
 Spider-Woman, Stunning Savior | need: - | want: - | why: cycle-004/A040: self-contained
 Spiders-Man, Heroic Horde | need: - | want: etb | why: cycle-004/A030: web-slinging returns a tapped creature to hand; enters triggers reuse
@@ -24856,6 +24865,7 @@ The Seriema | need: has:legendary+creature | want: - | why: cycle-004/A088: tuto
 The Serpent Society | need: - | want: ?deathtouch creatures, sac-outlet | why: cycle-004/A062: your deathtouch creatures dying make opponent sacrifice
 The Seventh Doctor | need: - | want: artifacts | why: cycle-004/A042: guess compares mana value to your artifacts
 The Shattered States Era // Nameless Conqueror | need: - | want: sac-outlet | why: cycle-004/A015: temporary steal
+The Sibsig Ceremony | need: - | want: etb, death-trigger | why: outside-pool-add-2/A001: each creature you cast enters, is destroyed and leaves a 2/2: enters and dies abilities both happen
 The Sixth Doctor | need: artifacts, legendary | want: - | why: cycle-004/A071: copies historic spells: artifacts, legendaries, Sagas
 The Skullspore Nexus | need: - | want: big-creatures, sac-outlet | why: cycle-004/A050: cost reduced by greatest power; tokens when creatures die
 The Soul Stone | need: - | want: discard, mill | why: cycle-004/A038: returns creature card from graveyard each upkeep

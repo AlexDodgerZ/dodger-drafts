@@ -1586243,5 +1586243,530 @@
 "enables": [],
 "payoffs": []
 }
+},
+{
+"name": "Boom // Bust",
+"oracle_id": "514fdac0-95f4-4034-b891-283fe0fb6da6",
+"mana_cost": "{1}{R} // {5}{R}",
+"cmc": 8.0,
+"colors": [
+"R"
+],
+"color_identity": [
+"R"
+],
+"type_line": "Sorcery // Sorcery",
+"rarity": "rare",
+"set": "plc",
+"set_name": "Planar Chaos",
+"set_type": "expansion",
+"released_at": "2007-02-02",
+"layout": "split",
+"edhrec_rank": 13195,
+"scryfall_uri": "https://scryfall.com/card/plc/112/boom-bust?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/7/c/7ce986a4-5f82-4e7e-bef5-b49f05bf96a6.jpg?1783943145",
+"faces": [
+{
+"name": "Boom",
+"mana_cost": "{1}{R}",
+"type_line": "Sorcery",
+"oracle_text": "Destroy target land you control and target land you don't control.",
+"power": null,
+"toughness": null,
+"loyalty": null,
+"colors": null,
+"image": null
+},
+{
+"name": "Bust",
+"mana_cost": "{5}{R}",
+"type_line": "Sorcery",
+"oracle_text": "Destroy all lands.",
+"power": null,
+"toughness": null,
+"loyalty": null,
+"colors": null,
+"image": null
+}
+],
+"id": "514fdac0-95f4-4034-b891-283fe0fb6da6",
+"era": "2003-2008",
+"tags": {
+"roles": [
+"removal",
+"sweeper"
+],
+"enables": [
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Font of Mythos",
+"oracle_id": "7194a262-5e7a-4c12-b271-2bc5e0799477",
+"mana_cost": "{4}",
+"cmc": 4.0,
+"type_line": "Artifact",
+"oracle_text": "At the beginning of each player's draw step, that player draws two additional cards.",
+"rarity": "rare",
+"set": "con",
+"set_name": "Conflux",
+"set_type": "expansion",
+"released_at": "2009-02-06",
+"layout": "normal",
+"edhrec_rank": 2180,
+"scryfall_uri": "https://scryfall.com/card/con/136/font-of-mythos?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh"
+],
+"image": "https://cards.scryfall.io/normal/front/c/1/c198caf8-27ab-4300-841b-507e1b0ce9b3.jpg?1783942462",
+"id": "7194a262-5e7a-4c12-b271-2bc5e0799477",
+"era": "2009-2014",
+"tags": {
+"roles": [
+"card-advantage"
+],
+"enables": [
+"artifacts"
+],
+"payoffs": []
+}
+},
+{
+"name": "Harness Infinity",
+"oracle_id": "efd31076-2bbe-4c65-9166-19ec0e832b57",
+"mana_cost": "{1}{B}{B}{B}{G}{G}{G}",
+"cmc": 7.0,
+"colors": [
+"B",
+"G"
+],
+"color_identity": [
+"B",
+"G"
+],
+"type_line": "Instant",
+"oracle_text": "Exchange your hand and graveyard.\nExile Harness Infinity.",
+"rarity": "mythic",
+"set": "stx",
+"set_name": "Strixhaven: School of Mages",
+"set_type": "expansion",
+"released_at": "2021-04-23",
+"layout": "normal",
+"edhrec_rank": 19194,
+"scryfall_uri": "https://scryfall.com/card/stx/343/harness-infinity?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel"
+],
+"image": "https://cards.scryfall.io/normal/front/c/e/ce7b626d-8536-4c57-b075-8320fcf1cdec.jpg?1783927233",
+"id": "efd31076-2bbe-4c65-9166-19ec0e832b57",
+"era": "2021-2024",
+"tags": {
+"roles": [
+"card-advantage",
+"recursion"
+],
+"enables": [
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Heartbeat of Spring",
+"oracle_id": "f15911a5-f597-452e-a015-b115339f28fc",
+"mana_cost": "{2}{G}",
+"cmc": 3.0,
+"colors": [
+"G"
+],
+"color_identity": [
+"G"
+],
+"type_line": "Enchantment",
+"oracle_text": "Whenever a player taps a land for mana, that player adds one mana of any type that land produced.",
+"rarity": "rare",
+"set": "chk",
+"set_name": "Champions of Kamigawa",
+"set_type": "expansion",
+"released_at": "2004-10-01",
+"layout": "normal",
+"edhrec_rank": 4305,
+"scryfall_uri": "https://scryfall.com/card/chk/212/heartbeat-of-spring?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/6/b/6be3ba05-dce0-463b-bfe6-d51df63cc1a8.jpg?1783944290",
+"id": "f15911a5-f597-452e-a015-b115339f28fc",
+"era": "2003-2008",
+"tags": {
+"roles": [
+"ramp"
+],
+"enables": [
+"enchantments"
+],
+"payoffs": []
+}
+},
+{
+"name": "Niko Defies Destiny",
+"oracle_id": "e79bf038-071e-448e-ad95-234c207a9575",
+"mana_cost": "{1}{W}{U}",
+"cmc": 3.0,
+"colors": [
+"U",
+"W"
+],
+"color_identity": [
+"U",
+"W"
+],
+"type_line": "Enchantment — Saga",
+"oracle_text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — You gain 2 life for each foretold card you own in exile.\nII — Add {W}{U}. Spend this mana only to foretell cards or cast spells that have foretell.\nIII — Return target card with foretell from your graveyard to your hand.",
+"rarity": "uncommon",
+"set": "khm",
+"set_name": "Kaldheim",
+"set_type": "expansion",
+"released_at": "2021-02-05",
+"layout": "saga",
+"edhrec_rank": 21647,
+"scryfall_uri": "https://scryfall.com/card/khm/226/niko-defies-destiny?utm_source=api",
+"legal": [
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"brawl",
+"competitivebrawl",
+"duel",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/1/9/19312f53-5b9d-4e76-91e8-65f444bb68c9.jpg?1783928191",
+"id": "e79bf038-071e-448e-ad95-234c207a9575",
+"era": "2021-2024",
+"tags": {
+"roles": [
+"card-advantage",
+"ramp",
+"recursion"
+],
+"enables": [
+"enchantments",
+"lifegain"
+],
+"payoffs": [
+"graveyard",
+"sacrifice"
+]
+}
+},
+{
+"name": "Precise Redaction",
+"oracle_id": "c251b676-0e98-4047-bed1-d72c83aa8da0",
+"mana_cost": "{1}{U}",
+"cmc": 2.0,
+"colors": [
+"U"
+],
+"color_identity": [
+"U"
+],
+"type_line": "Instant",
+"oracle_text": "Counter target white or black spell.",
+"rarity": "uncommon",
+"set": "fra",
+"set_name": "Reality Fracture",
+"set_type": "expansion",
+"released_at": "2026-10-02",
+"layout": "normal",
+"edhrec_rank": 23365,
+"scryfall_uri": "https://scryfall.com/card/fra/36/precise-redaction?utm_source=api",
+"legal": [
+"standard",
+"future",
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"standardbrawl",
+"brawl",
+"competitivebrawl",
+"alchemy",
+"duel",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/9/2/9244efad-35ab-45c0-b173-4bc68276cb67.jpg?1789470790",
+"id": "c251b676-0e98-4047-bed1-d72c83aa8da0",
+"era": "2025+",
+"tags": {
+"roles": [
+"counterspell"
+],
+"enables": [
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Quest for the Nihil Stone",
+"oracle_id": "7f65178e-dd2e-44aa-a68f-f8694e0b250a",
+"mana_cost": "{B}",
+"cmc": 1.0,
+"colors": [
+"B"
+],
+"color_identity": [
+"B"
+],
+"type_line": "Enchantment",
+"oracle_text": "Whenever an opponent discards a card, you may put a quest counter on this enchantment.\nAt the beginning of each opponent's upkeep, if that player has no cards in hand and this enchantment has two or more quest counters on it, you may have that player lose 5 life.",
+"rarity": "rare",
+"set": "wwk",
+"set_name": "Worldwake",
+"set_type": "expansion",
+"released_at": "2010-02-05",
+"layout": "normal",
+"edhrec_rank": 10615,
+"scryfall_uri": "https://scryfall.com/card/wwk/64/quest-for-the-nihil-stone?utm_source=api",
+"legal": [
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"duel",
+"predh",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/c/6/c604a567-71dd-47d9-ae5d-b87b4db98df4.jpg?1783942055",
+"id": "7f65178e-dd2e-44aa-a68f-f8694e0b250a",
+"era": "2009-2014",
+"tags": {
+"roles": [],
+"enables": [
+"enchantments",
+"graveyard"
+],
+"payoffs": [
+"enchantments"
+]
+}
+},
+{
+"name": "Raphael's Technique",
+"oracle_id": "f58a5f8b-254c-4206-bdbe-55a23798ed2d",
+"mana_cost": "{4}{R}{R}",
+"cmc": 6.0,
+"colors": [
+"R"
+],
+"color_identity": [
+"R"
+],
+"type_line": "Instant",
+"oracle_text": "Sneak {2}{R} (You may cast this spell for {2}{R} if you also return an unblocked attacker you control to hand during the declare blockers step.)\nEach player may discard their hand and draw seven cards.",
+"keywords": [
+"Sneak"
+],
+"rarity": "rare",
+"set": "tmt",
+"set_name": "Teenage Mutant Ninja Turtles",
+"set_type": "expansion",
+"released_at": "2026-03-06",
+"layout": "normal",
+"edhrec_rank": 11045,
+"scryfall_uri": "https://scryfall.com/card/tmt/105/raphaels-technique?utm_source=api",
+"legal": [
+"standard",
+"future",
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"standardbrawl",
+"brawl",
+"competitivebrawl",
+"alchemy",
+"duel"
+],
+"image": "https://cards.scryfall.io/normal/front/7/c/7ce8b00f-5a4f-4206-8eb3-e79308e91f47.jpg?1783904092",
+"id": "f58a5f8b-254c-4206-bdbe-55a23798ed2d",
+"era": "2025+",
+"tags": {
+"roles": [
+"card-advantage"
+],
+"enables": [
+"graveyard",
+"spells"
+],
+"payoffs": []
+}
+},
+{
+"name": "Spider-Verse",
+"oracle_id": "7ef7d902-1f05-40b3-8997-dec197b0b678",
+"mana_cost": "{3}{R}{R}",
+"cmc": 5.0,
+"colors": [
+"R"
+],
+"color_identity": [
+"R"
+],
+"type_line": "Enchantment",
+"oracle_text": "The \"legend rule\" doesn't apply to Spiders you control.\nWhenever you cast a spell from anywhere other than your hand, you may copy it. If you do, you may choose new targets for the copy. If the copy is a permanent spell, it gains haste. Do this only once each turn.",
+"rarity": "mythic",
+"set": "spm",
+"set_name": "Marvel's Spider-Man",
+"set_type": "expansion",
+"released_at": "2025-09-26",
+"layout": "normal",
+"edhrec_rank": 7414,
+"scryfall_uri": "https://scryfall.com/card/spm/263/spider-verse?utm_source=api",
+"legal": [
+"standard",
+"future",
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"commander",
+"oathbreaker",
+"standardbrawl",
+"brawl",
+"competitivebrawl",
+"alchemy",
+"duel"
+],
+"image": "https://cards.scryfall.io/normal/front/5/e/5e85512d-0b46-48f9-a391-6ae6a1b7fb55.jpg?1783905269",
+"id": "7ef7d902-1f05-40b3-8997-dec197b0b678",
+"era": "2025+",
+"tags": {
+"roles": [],
+"enables": [
+"enchantments"
+],
+"payoffs": []
+}
+},
+{
+"name": "The Sibsig Ceremony",
+"oracle_id": "bbdb731d-c533-48ef-b82a-cf1a8ba36208",
+"mana_cost": "{B}{B}{B}",
+"cmc": 3.0,
+"colors": [
+"B"
+],
+"color_identity": [
+"B"
+],
+"type_line": "Legendary Enchantment",
+"oracle_text": "Creature spells you cast cost {2} less to cast.\nWhenever a creature you control enters, if you cast it, destroy that creature, then create a 2/2 black Zombie Druid creature token.",
+"rarity": "rare",
+"set": "tdm",
+"set_name": "Tarkir: Dragonstorm",
+"set_type": "expansion",
+"released_at": "2025-04-11",
+"layout": "normal",
+"edhrec_rank": 8363,
+"scryfall_uri": "https://scryfall.com/card/tdm/91/the-sibsig-ceremony?utm_source=api",
+"legal": [
+"standard",
+"future",
+"historic",
+"timeless",
+"gladiator",
+"pioneer",
+"modern",
+"legacy",
+"vintage",
+"penny",
+"commander",
+"oathbreaker",
+"standardbrawl",
+"brawl",
+"competitivebrawl",
+"alchemy",
+"duel",
+"tlr"
+],
+"image": "https://cards.scryfall.io/normal/front/5/a/5a9f2a62-1c61-4d2e-86d9-18cd84c31748.jpg?1783907369",
+"id": "bbdb731d-c533-48ef-b82a-cf1a8ba36208",
+"era": "2025+",
+"tags": {
+"roles": [],
+"enables": [
+"enchantments",
+"tokens"
+],
+"payoffs": []
+}
 }
 ]
