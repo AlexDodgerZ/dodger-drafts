@@ -1,0 +1,328 @@
+P001a | Y | an Advisor to tap for the twelve-card mill
+P001b | Y | an Advisor to tap for the twelve-card mill
+C001 | wrong: - | missing: -
+P002a | Y | dumps three cards, likely cheap creatures, into my graveyard
+P002b | N | eats my graveyard instead of filling it
+P002c | Y | mills two into my graveyard
+P002d | Y | bins several cards from my library
+P002e | W | one discard via echo, once only
+P002f | Y | discards two cards into my graveyard
+C002 | wrong: - | missing: creatures with mana value 3 or less worth returning
+P003a | Y | combat-damage payoff that loves menace
+P003b | Y | combat-damage payoff that loves menace
+C003 | wrong: - | missing: other amass cards to grow the Army
+P004a | Y | leaves two Zombies when sacrificed
+P004b | Y | dies with value
+P004c | Y | cheap fodder that leaves Squirrels
+P004d | Y | cheap fodder that leaves two Worms
+C004 | wrong: - | missing: -
+P005a | Y | another infect creature
+P005b | Y | toxic adds poison counters
+C005 | wrong: - | missing: pump spells for infect creatures
+P006a | Y | repeatable looting puts it in the graveyard
+P006b | Y | discard gets it into the graveyard
+P006c | Y | artifact pumps its power
+P006d | Y | artifact pumps its power
+P006e | W | mills only as its own recursion cost
+P006f | Y | repeatable self-mill on deaths
+C006 | wrong: - | missing: -
+P007a | W | Jace token surveil is a slow, small trickle
+P007b | N | does not fill graveyards; its ability is useless on Rex
+P007c | Y | gives flying so Rex connects
+P007d | Y | gives flying so Rex connects
+C007 | wrong: - | missing: creatures with strong activated abilities to exile
+P008a | Y | puts an extra land onto the battlefield
+P008b | Y | puts lands onto the battlefield
+P008c | Y | an Elf, and puts lands into play
+P008d | Y | an Elf to find
+C008 | wrong: - | missing: -
+P009a | Y | colorless artifact with a mana-hungry ability
+P009b | Y | expensive activated ability to spend the mana on
+P009c | Y | colorless artifact with abilities
+P009d | Y | colorless spell
+C009 | wrong: - | missing: -
+P010a | Y | value when discarded by conniving
+P010b | Y | disturb rewards discarding it
+C010 | wrong: - | missing: payoffs for discarding cards
+P011a | Y | combat-damage payoff for the Bird effect
+P011b | Y | combat-damage payoff for the Bird effect
+P011c | Y | repeatable venture
+P011d | Y | ventures on every hit
+C011 | wrong: - | missing: -
+P012a | Y | Aura targeting my creature
+P012b | Y | cheap spell targeting my creature
+P012c | Y | targets a creature I control
+P012d | N | no mode targets Feather usefully
+C012 | wrong: - | missing: -
+P013a | W | one surveil 2 on a death
+P013b | Y | repeatable looting
+P013c | Y | discard outlet
+P013d | Y | discard outlet
+P013e | Y | repeatable self-mill
+P013f | Y | bins two cards every turn
+C013 | wrong: - | missing: -
+P014a | Y | makes energy each attack
+P014b | Y | makes energy each attack
+C014 | wrong: - | missing: -
+P015a | Y | Clue is artifact fodder
+P015b | Y | Clue fodder and rewards sacrificing
+P015c | Y | draws when sacrificed
+P015d | Y | deals damage when sacrificed
+P015e | W | token only with duplicate names
+P015f | N | no creature token, makes a Curse
+C015 | wrong: - | missing: -
+P016a | Y | colorless spell made cheaper
+P016b | Y | colorless spell made cheaper
+P016c | N | blue artifact, not colorless
+P016d | Y | colorless spell made cheaper
+C016 | wrong: artifacts | missing: devoid and Eldrazi spells
+P017a | Y | sacrifice outlet triggers its leave ability
+P017b | Y | sacrifice outlet triggers its leave ability
+P017c | Y | power 2 creature with enters trigger
+P017d | N | power 3, cannot be returned
+P017e | Y | power 1 creature to return
+P017f | Y | power 2 creature to return
+C017 | wrong: - | missing: -
+P018a | W | discard only through an expensive ability
+P018b | Y | free discard outlet
+P018c | Y | mills four
+P018d | Y | bins three cards
+P018e | Y | mana value 1 creature to return
+P018f | Y | mana value 1 creature to return
+C018 | wrong: - | missing: -
+P019a | Y | dies with value
+P019b | Y | dies with value
+P019c | Y | two tokens to sacrifice
+P019d | W | tokens only on second draw each turn
+C019 | wrong: - | missing: -
+P020a | Y | sacrifice outlet triggers leave ability
+P020b | N | sacrifices Eldrazi only
+C020 | wrong: - | missing: flicker or bounce to retrigger it
+P121a | N | Wizard Soldier token is neither Dog nor Cat
+P121b | Y | Cat spell making Cat tokens
+P121c | Y | Dog spell
+P121d | Y | Dog spell
+C121 | wrong: tokens | missing: -
+P122a | Y | noncreature spell
+P122b | Y | noncreature spell
+C122 | wrong: - | missing: -
+P123a | Y | taps an opponent's creature
+P123b | Y | taps a creature twice with rebound
+C123 | wrong: - | missing: -
+P124a | W | token only when a modified creature dies
+P124b | Y | Treasure fodder plus a sacrifice on attack
+P124c | Y | sacrifice outlet
+P124d | Y | free sacrifice outlet
+C124 | wrong: - | missing: -
+P125a | Y | creature it can share a type with
+P125b | Y | creature it can share a type with
+C125 | wrong: - | missing: -
+P126a | W | tokens only from rare dilemma cards
+P126b | Y | creature tokens to populate
+C126 | wrong: - | missing: creatures with high toughness
+P127a | Y | makes energy
+P127b | Y | makes energy
+C127 | wrong: - | missing: -
+P128a | Y | repeatable Food maker
+P128b | Y | two Food artifacts to sacrifice
+P128c | N | no artifact to sacrifice
+P128d | N | creature tokens, not artifacts
+P128e | Y | Treasure to sacrifice
+P128f | W | Clue only on excess damage
+C128 | wrong: - | missing: ways to sacrifice artifacts
+P129a | W | discard is incidental to its upkeep
+P129b | W | optional discard, slight graveyard help
+P129c | W | self-mill helps chapter II only slightly
+P129d | W | mill helps chapter II only slightly
+P129e | Y | Zombie tokens to sacrifice
+P129f | W | tokens only when hit
+C129 | wrong: - | missing: creatures that die well
+P130a | Y | enters trigger worth copying
+P130b | Y | enters trigger worth copying
+C130 | wrong: - | missing: -
+P131a | Y | Equipment
+P131b | Y | Equipment
+C131 | wrong: - | missing: -
+P132a | N | no discard outlet
+P132b | Y | discard outlet bins it for flashback
+P132c | W | mill only after crafting
+P132d | Y | bins it for flashback
+C132 | wrong: - | missing: -
+P133a | Y | enchantment to return
+P133b | Y | enchantment to return
+P133c | Y | mills eight
+P133d | Y | repeatable self-mill
+P133e | Y | artifact to return
+P133f | Y | artifact to return
+C133 | wrong: - | missing: -
+P134a | N | copy enters attacking, attack trigger never fires
+P134b | N | copy enters attacking, attack trigger never fires
+P134c | Y | token copy re-triggers enters
+P134d | Y | token copy re-triggers enters
+P134e | Y | many tokens gaining menace
+P134f | W | one token only after trample damage
+C134 | wrong: attack-trigger | missing: -
+P135a | Y | mills it into the graveyard
+P135b | W | graveyard only for unplayed cards
+P135c | Y | cheap instant
+P135d | N | a battle, not an instant or sorcery
+P135e | Y | discard outlet bins it
+P135f | W | discards hand only once at a cost
+C135 | wrong: - | missing: -
+P136a | Y | artifact creature survives it
+P136b | Y | artifact creature survives it
+C136 | wrong: - | missing: -
+P137a | Y | enters trigger to flicker
+P137b | Y | enters trigger to flicker
+C137 | wrong: - | missing: -
+P138a | Y | discard outlet bins it for flashback
+P138b | W | loot only on creature deaths
+P138c | Y | sacrifice the token for value
+P138d | Y | sacrifice the token for value
+P138e | Y | repeatable self-mill
+P138f | Y | mills four
+C138 | wrong: - | missing: -
+P139a | Y | combat-damage payoff
+P139b | Y | combat-damage payoff
+C139 | wrong: - | missing: -
+P140a | Y | flashback-style card worth discarding
+P140b | Y | flashback card worth discarding
+C140 | wrong: - | missing: -
+P141a | Y | two creatures enter
+P141b | W | one token removes one counter
+P141c | Y | three creatures enter
+P141d | W | just one creature entering
+C141 | wrong: etb | missing: ways to remove -1/-1 counters
+P142a | Y | Warrior to put in
+P142b | Y | Warrior to put in
+C142 | wrong: - | missing: -
+P143a | Y | instant to cast free
+P143b | Y | sorcery to cast free
+C143 | wrong: - | missing: expensive instants and sorceries
+P144a | N | Dwarf tokens, not Goblins
+P144b | N | Treasure, not Goblins
+P144c | N | Officer tokens, not Goblins
+P144d | N | Elemental tokens, not Goblins
+P144e | Y | Goblin to sacrifice
+P144f | Y | Goblin to sacrifice
+C144 | wrong: sacrifice, tokens | missing: Goblin token makers
+P145a | Y | recover rewards discarding it
+P145b | Y | flashback rewards discarding it
+P145c | Y | mills it into the graveyard
+P145d | Y | mills four when kicked
+P145e | W | loot only on creature deaths
+P145f | Y | repeatable rummage
+C145 | wrong: - | missing: -
+P146a | Y | returns after being exploited
+P146b | Y | returns after being exploited
+P146c | W | token only when targeted
+P146d | Y | leaves three tokens
+P146e | Y | sacrifices the stolen creature
+P146f | W | sacrifices Goblins only
+C146 | wrong: - | missing: -
+P147a | Y | artifact to copy
+P147b | Y | artifact to copy
+P147c | Y | enters trigger worth copying
+P147d | Y | enters trigger worth copying
+C147 | wrong: - | missing: -
+P148a | Y | makes opponent discard
+P148b | Y | makes opponent discard two
+C148 | wrong: - | missing: -
+P149a | Y | flashback rewards discarding it
+P149b | Y | dredge rewards discarding it
+C149 | wrong: - | missing: -
+P150a | Y | disguise creature to flip
+P150b | W | one face-down creature, only when sacrificed
+C150 | wrong: - | missing: -
+P151a | Y | -1/-1 counters to proliferate
+P151b | Y | more counters to remove for value
+P151c | Y | +1/+1 counters to proliferate
+P151d | Y | +1/+1 counter to proliferate
+P151e | Y | toxic poison to proliferate
+P151f | Y | poison counter to proliferate
+C151 | wrong: - | missing: -
+P152a | W | returns only with four Merfolk
+P152b | W | returns only with a six-drop entering
+C152 | wrong: - | missing: many cheap attackers or token makers
+P153a | Y | defender creature
+P153b | Y | defender creature
+P153c | Y | cheap instant for second spell
+P153d | Y | cheap instant for second spell
+C153 | wrong: - | missing: -
+P154a | W | free tap ability, ignores the restricted mana
+P154b | W | free tap ability, ignores the restricted mana
+C154 | wrong: - | missing: creatures with mana-costing activated abilities
+P155a | W | only kills small blockers
+P155b | Y | kills an opponent's creature
+P155c | Y | instant to recast
+P155d | Y | instant to recast
+C155 | wrong: - | missing: -
+P156a | Y | proliferates its counters
+P156b | Y | repeatable proliferate
+P156c | N | counters only on itself
+P156d | N | counters only on itself
+C156 | wrong: - | missing: cards that put +1/+1 counters on another creature
+P157a | Y | white creature
+P157b | Y | white creature
+P157c | Y | sacrifice outlet
+P157d | Y | sacrifices another permanent
+C157 | wrong: - | missing: -
+P158a | Y | Treasure to sacrifice
+P158b | Y | Treasure to sacrifice
+P158c | Y | artifact that dies with value
+P158d | Y | artifact to sacrifice
+C158 | wrong: - | missing: -
+P159a | W | colorless mana only when it dies
+P159b | W | one-shot colorless via sorcery half
+C159 | wrong: - | missing: -
+P160a | Y | free sacrifice outlet
+P160b | Y | sacrifice outlet
+P160c | W | token only with duplicate names
+P160d | Y | tokens to die
+C160 | wrong: - | missing: -
+P161a | Y | artifact
+P161b | Y | artifact
+C161 | wrong: - | missing: -
+P162a | Y | ventures
+P162b | Y | ventures
+P162c | Y | gives flying
+P162d | Y | gives flying
+C162 | wrong: - | missing: -
+P163a | W | token only when a legend dies
+P163b | Y | makes flying tokens
+C163 | wrong: - | missing: -
+P164a | N | does not cast opponent's spells
+P164b | Y | steal then sacrifice to Nita
+P164c | Y | dies with value
+P164d | W | token only at power 3+
+P164e | W | token only when targeted
+P164f | Y | makes many tokens
+C164 | wrong: - | missing: instants and sorceries in opponent's graveyard
+P165a | Y | multicolored creature
+P165b | Y | multicolored creature
+C165 | wrong: - | missing: -
+P166a | W | red enchantment but no re-entry value
+P166b | Y | Saga worth replaying
+C166 | wrong: - | missing: -
+P167a | Y | snow permanent
+P167b | Y | snow permanent
+P167c | Y | enters trigger to flicker
+P167d | Y | enters trigger to flicker
+P167e | Y | snow permanent
+P167f | Y | snow permanent
+C167 | wrong: - | missing: -
+P168a | Y | empties opponent's hand
+P168b | Y | makes opponent discard
+C168 | wrong: - | missing: -
+P169a | Y | Aura to copy
+P169b | Y | Aura to copy
+P169c | Y | enchantment to copy
+P169d | Y | Aura copy can lock opposing creature
+C169 | wrong: - | missing: -
+P170a | Y | mills three
+P170b | Y | mills two
+P170c | Y | repeatable looting
+P170d | Y | repeatable discard
+P170e | Y | repeatable discard
+P170f | W | discard only at ultimate
+C170 | wrong: - | missing: -

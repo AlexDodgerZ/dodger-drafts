@@ -27,3 +27,8 @@ Mirrodin to Journey into Nyx, from a model of his own keep-or-cut decisions on t
 card is played, relative to its era, carry most of it; it calls his old decisions right four times in five). A card is
 suggested when the model gives it under an even chance of being kept; "Confidence" says how far under. Fixing lands,
 self-named cards, and cards he scored or spared are left out. `tools/keep_model.py` holds the features and the check.
+
+Assist and Encore (Alex, 10 Dec 2026: "remove cards that have the mechanics Assist and Encore from the pool"): the 41 cards with
+either keyword were cut, and the three that give one of them to other cards (Wire Surgeons, Graywater's Fixer, Yume,
+Chronicler of Valor). The multiplayer category now
+names both mechanics, so new cards with them are suggested in the next batch.

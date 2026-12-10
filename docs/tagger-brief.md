@@ -21,7 +21,7 @@ why: one or two sentences
 - Tags marked "(computed)" on the sheet are found by text rules. Still write them when they describe the card: your answers are how missing cases in those rules get noticed.
 - The same name can be an is-tag on one card and a need on another (`graveyard`, `artifacts`): that is how sources and payoffs meet.
 - `tribe-<type>` works for any subtype on the type line, not only creature types (`tribe-rune`, `tribe-gate`); party is `tribe-cleric|rogue|warrior|wizard`.
-- `has:` conditions are type-line words (including subtypes) and `mv`, `pow`, `tou` comparisons, joined with `+`: `has:creature+pow<=2`, `has:land+island`. Colors and keywords can't go in a `has:` yet; if a card needs one (a creature with reach, a red creature), write the need in words in `why:` or invent a tag for it.
+- `has:` conditions are type-line words (including subtypes) and `mv`, `pow`, `tou` comparisons, joined with `+`: `has:creature+pow<=2`, `has:land+island`. A keyword, a color word or an existing is-tag can go in too: `has:creature+deathtouch`, `has:creature+first_strike` (two-word keywords take an underscore), `has:creature+blue`, `has:creature+etb+mv<=3`. So a want that a keyword states (creatures with exert, with level up) is a `has:` condition, not a new tag.
 
 ## Inventing a tag
 

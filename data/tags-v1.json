@@ -75,7 +75,11 @@
   "blood": "Makes Blood tokens (computed).",
   "prepare": "A creature with a prepare spell: while it is prepared you may cast a copy of that spell (computed).",
   "opp-mill": "Mills an opponent (computed).",
-  "modal": "An instant or sorcery that has you choose modes (computed)."
+  "modal": "An instant or sorcery that has you choose modes (computed).",
+  "day-night": "Has daybound or nightbound, or turns day to night (computed). Several in one deck flip together.",
+  "attacks-alone": "Rewards a creature attacking alone: exalted and 'attacks alone' triggers (computed).",
+  "drain": "Makes an opponent lose life without an attack getting through: 'loses N life', damage aimed at a player (computed). One-shot effects are light suppliers.",
+  "top-manipulation": "Sets up the top of your library without drawing it: scry, surveil, 'in any order', a card put back from hand (computed). A single small scry is a light supplier."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -175,7 +179,11 @@
   "prepare": "Prepares other creatures, or copies prepared spells, and is no prepare creature itself (Skycoach Waypoint, Codie, Ravenous Codex).",
   "opp-mill": "Counts or uses an opponent's graveyard and not its own (Nihilith, Expedition Lookout, Geth).",
   "mana-sink": "Makes more mana than a hand can use and wants somewhere to put it (Axebane Guardian).",
-  "modal": "Rewards choosing modes: \"you face a dilemma as you choose modes\" (Captain Benjamin Sisko, Seven of Nine, Elim Garak)."
+  "modal": "Rewards choosing modes: \"you face a dilemma as you choose modes\" (Captain Benjamin Sisko, Seven of Nine, Elim Garak).",
+  "day-night": "Day and night cards: a card that asks whether it is day or night, and the daybound cards themselves (like with like).",
+  "attacks-alone": "More rewards for attacking alone (like with like: they all land on one attacker).",
+  "drain": "Ways to make the opponent lose life: cards that check whether an opponent lost life this turn (spectacle, bloodthirst, speed).",
+  "top-manipulation": "Ways to set up the top of your library: miracles, and cards that play or reveal the top card."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -328,7 +336,11 @@
   "blood",
   "prepare",
   "opp-mill",
-  "modal"
+  "modal",
+  "day-night",
+  "attacks-alone",
+  "drain",
+  "top-manipulation"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -375,6 +387,10 @@
   "blood": "cycle 012: two discovery taggers (Strefan); an open proposal since the full-pool pass",
   "prepare": "cycle 012: two discovery taggers (Quill-Blade Laureate)",
   "opp-mill": "cycle 011: pairing audit, three auditors on two cards; 42 cards asked for self-mill",
-  "modal": "cycle 011: critics in cycles 008 and 011 and the cycle-011 panel"
+  "modal": "cycle 011: critics in cycles 008 and 011 and the cycle-011 panel",
+  "day-night": "cycle 013 discovery, three taggers (Burly Breaker, Tireless Hauler, Wolfkin Outcast)",
+  "attacks-alone": "cycle 013 discovery, three taggers (Battlegrace Angel, Derelict Attic)",
+  "drain": "cycle 013 discovery, two taggers (Lion Vulture, Chancellor of the Dross); auditor A2 on Tsagan; also one tagger in cycle 012",
+  "top-manipulation": "cycle 013 discovery, three taggers under three names (The Lunar Whale, Dark Confidant, Djinn of Wishes); panelist P2 on Terminus"
  }
 }

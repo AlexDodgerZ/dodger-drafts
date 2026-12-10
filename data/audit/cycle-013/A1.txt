@@ -1,0 +1,324 @@
+P001a | Y | Advisor, counts toward tapping four Advisors
+P001b | Y | Advisor, counts toward tapping four Advisors
+C001 | wrong: - | missing: -
+P002a | Y | puts three cards into my graveyard, likely a cheap creature
+P002b | N | eats my graveyard instead of filling it
+P002c | Y | mills two, fills graveyard with targets
+P002d | Y | dumps several cards into my graveyard
+P002e | W | echo discard is a one-time single card
+P002f | Y | discard two puts creatures in the yard
+C002 | wrong: - | missing: creatures with mana value 3 or less worth returning
+P003a | W | already flies; menace adds little
+P003b | Y | ground saboteur that wants menace to connect
+C003 | wrong: - | missing: other amass cards to grow the Army
+P004a | Y | dies into two Zombies, great sacrifice
+P004b | Y | death trigger makes it free fodder
+P004c | Y | dies into Squirrel tokens to sacrifice
+P004d | Y | dies into two Worm tokens
+C004 | wrong: - | missing: -
+P005a | Y | infect creature adds poison
+P005b | Y | toxic adds poison counters
+C005 | wrong: - | missing: proliferate, pump spells to push poison
+P006a | Y | repeatable discard puts Devourer in graveyard
+P006b | Y | discards to bin Devourer
+P006c | Y | artifact counts for its power
+P006d | Y | artifact counts for its power
+P006e | Y | repeated self-mill can put Devourer in yard
+P006f | Y | mills two on each creature death
+C006 | wrong: - | missing: -
+P007a | W | only surveil 1 via Jace token
+P007b | W | discards three, but only on recursion
+P007c | W | flying for one turn only
+P007d | W | flying for one turn only
+C007 | wrong: - | missing: creatures with strong activated abilities to exile
+P008a | Y | puts an extra land onto the battlefield
+P008b | Y | extra land each face-down permanent
+P008c | Y | Elf, also ramps lands
+P008d | Y | Elf to find
+C008 | wrong: - | missing: -
+P009a | Y | colorless artifact with X activated ability
+P009b | Y | expensive activated ability to pour mana into
+P009c | Y | colorless with activated abilities
+P009d | Y | colorless spell
+C009 | wrong: - | missing: -
+P010a | Y | discard it, then use from graveyard
+P010b | Y | discard it, then cast with disturb
+C010 | wrong: - | missing: -
+P011a | N | already flies; becoming a 1/1 Bird gains nothing
+P011b | N | already flies; becoming a 1/1 Bird gains nothing
+P011c | Y | repeatable venture toward completing dungeon
+P011d | Y | ventures every hit
+C011 | wrong: - | missing: -
+P012a | Y | Aura targeting Feather, copies onto others
+P012b | Y | cheap targeted pump on Feather
+P012c | Y | targets my creature, copyable
+P012d | N | modes target opponent's stuff or nothing
+C012 | wrong: - | missing: -
+P013a | W | surveil 2 once, only after a death
+P013b | Y | repeated looting fills graveyard
+P013c | Y | free discard outlet
+P013d | Y | repeatable discard outlet
+P013e | Y | repeatable mill
+P013f | Y | bins two cards every upkeep
+C013 | wrong: - | missing: strong artifacts or creatures worth returning
+P014a | Y | spends and makes energy
+P014b | Y | spends and makes energy
+C014 | wrong: - | missing: -
+P015a | Y | Clue is an artifact to sacrifice
+P015b | Y | Clue fodder and rewards sacrificing
+P015c | Y | dies for a card
+P015d | Y | artifact creature that dies with value
+P015e | W | token only if you control duplicates
+P015f | N | leaves an Aura token, not fodder
+C015 | wrong: - | missing: -
+P016a | Y | colorless creature gets cheaper
+P016b | Y | colorless creature gets cheaper
+P016c | N | blue artifact, not colorless
+P016d | Y | colorless artifact gets cheaper
+C016 | wrong: - | missing: -
+P017a | Y | repeatable sac outlet
+P017b | Y | sac outlet for Reveillark
+P017c | Y | power 2 with enters trigger
+P017d | N | power 3, Reveillark cannot return it
+P017e | Y | power 1 creature to return
+P017f | Y | power 2 creature to return
+C017 | wrong: - | missing: flicker or bounce effects to trigger it again
+P018a | Y | discard outlet bins one-drops
+P018b | Y | free discard outlet
+P018c | Y | mills four
+P018d | Y | bins three cards
+P018e | Y | one-drop creature to return
+P018f | Y | one-drop creature to return
+C018 | wrong: - | missing: -
+P019a | Y | dies for 3 damage
+P019b | Y | dies and returns a spell
+P019c | Y | two tokens to devour
+P019d | W | tokens only on second draw
+C019 | wrong: - | missing: -
+P020a | Y | sac outlet for repeated Mutagen
+P020b | N | only sacrifices Eldrazi
+C020 | wrong: - | missing: flicker or bounce effects
+P021a | Y | enters prepared, copy its spell
+P021b | Y | enters prepared, copy its spell
+C021 | wrong: - | missing: -
+P022a | W | needs ki counters from Spirit/Arcane spells
+P022b | Y | taps a blocker every attack
+C022 | wrong: - | missing: -
+P023a | Y | flier unlocks flying
+P023b | Y | flier unlocks flying
+C023 | wrong: - | missing: creatures with deathtouch, lifelink, menace or trample
+P024a | N | text does not ask for tokens
+P024b | N | text does not ask for tokens
+P024c | Y | repeatable Food maker
+P024d | W | one Food only
+C024 | wrong: tokens | missing: -
+P025a | Y | Equipment it can find
+P025b | Y | Equipment it can find
+P025c | Y | Lesson it can find
+P025d | Y | Lesson it can find
+P025e | Y | Ally it can find
+P025f | Y | Ally it can find
+C025 | wrong: - | missing: -
+P026a | W | tokens only after nontoken deaths
+P026b | W | one land-sized token, poor to devour
+P026c | Y | dies with value
+P026d | Y | dies for life
+C026 | wrong: - | missing: -
+P027a | Y | repeatable untap
+P027b | W | one-shot untap
+C027 | wrong: - | missing: -
+P028a | Y | discards two cards
+P028b | Y | discards and sacrifices into the yard
+P028c | Y | mills three
+P028d | Y | mills two twice
+P028e | Y | bins two each upkeep
+P028f | W | surveil 2 once
+C028 | wrong: - | missing: creatures with good enters effects to rebuy
+P029a | Y | Equipment to equip it
+P029b | Y | Equipment to equip it
+C029 | wrong: - | missing: Auras to enchant it, ways to tap it besides attacking
+P030a | Y | repeatable token maker
+P030b | Y | free token each turn
+P030c | Y | dies into two tokens
+P030d | Y | dies with value
+C030 | wrong: - | missing: -
+P031a | Y | makes tokens on nontoken deaths
+P031b | W | one-shot recursion
+P031c | Y | sac outlet makes Rats
+P031d | Y | free sac outlet
+C031 | wrong: - | missing: -
+P032a | Y | two tokens
+P032b | Y | two tokens
+P032c | Y | afterlife makes three tokens
+P032d | Y | dies with value
+C032 | wrong: - | missing: -
+P033a | W | one artifact entering once
+P033b | W | artifact each turn only at seven mana
+C033 | wrong: - | missing: cards that make artifact tokens each turn
+P034a | Y | Ring tempts
+P034b | Y | Ring tempts
+C034 | wrong: - | missing: creatures with enters effects to rebuy
+P035a | W | returns only when a Ninja enters
+P035b | W | returns only on Vehicle damage
+C035 | wrong: - | missing: cards that count cards in my graveyard
+P036a | N | text does not care about saboteurs
+P036b | N | text does not care about saboteurs
+P036c | Y | instant targeting a creature
+P036d | N | targets a spell, not a creature
+C036 | wrong: saboteur | missing: -
+P037a | W | lets the returned land come back
+P037b | N | sacrifices lands; no synergy with returning one
+C037 | wrong: landfall | missing: landfall payoffs, lands with enters effects
+P038a | Y | cycling card, free with Gavi
+P038b | Y | cycling card, free with Gavi
+P038c | N | discards without drawing or cycling
+P038d | W | extra draw, not a discard outlet
+C038 | wrong: discard | missing: cheap card draw
+P039a | Y | mills four
+P039b | W | loot only on combat damage
+P039c | Y | Spacecraft to return
+P039d | Y | Spacecraft to return
+P039e | Y | uses itself from graveyard
+P039f | Y | uses itself from graveyard
+C039 | wrong: - | missing: -
+P040a | W | artifact creature only after craft
+P040b | Y | artifact creature
+P040c | Y | Vehicle, crew 2 anyway
+P040d | Y | crew 4 drops to 2
+C040 | wrong: - | missing: -
+P041a | Y | infect creature
+P041b | Y | infect creature
+C041 | wrong: - | missing: proliferate, pump spells
+P042a | Y | five tokens
+P042b | W | one token
+C042 | wrong: - | missing: -
+P043a | Y | discards many
+P043b | W | single discard
+P043c | Y | mills two
+P043d | Y | mills and discards
+P043e | Y | repeatable surveil
+P043f | W | single connive
+C043 | wrong: - | missing: -
+P044a | W | only cheap at useless X=0
+P044b | Y | two-mana spell to cast first
+C044 | wrong: - | missing: one-mana creatures and spells
+P045a | Y | strong enters trigger
+P045b | N | flickered, no mana spent, never triggers
+C045 | wrong: - | missing: -
+P046a | Y | repeatable discard outlet
+P046b | Y | repeated rummaging
+P046c | Y | mills two
+P046d | Y | can mill myself
+P046e | Y | discards a chosen creature
+P046f | Y | discards many cards
+C046 | wrong: - | missing: big creatures worth returning
+P047a | Y | scry sets up miracle
+P047b | Y | repeatable scry
+C047 | wrong: - | missing: -
+P048a | Y | modal spell
+P048b | Y | modal spell
+P048c | N | not modal
+P048d | N | not modal
+C048 | wrong: spells | missing: spells choosing several modes (spree, escalate)
+P049a | Y | dies with value
+P049b | Y | dies with value
+P049c | W | one 0/1 token
+P049d | Y | Demon token each turn
+C049 | wrong: - | missing: -
+P050a | Y | counter onto Star Pupil
+P050b | W | needs Spacecraft spells
+P050c | Y | sac outlet
+P050d | Y | sac outlet
+C050 | wrong: - | missing: -
+P051a | Y | free sac outlet
+P051b | Y | sac outlet
+C051 | wrong: - | missing: -
+P052a | W | mills only if bargained
+P052b | Y | mills every attack
+P052c | Y | repeatable discard
+P052d | W | single discard
+P052e | W | needs a Hero
+P052f | Y | repeatable discard outlet
+C052 | wrong: - | missing: big creatures worth reanimating
+P053a | Y | partner
+C053 | wrong: - | missing: -
+P054c | Y | named piece of the set
+C054 | wrong: - | missing: -
+P055a | Y | adds counter, doubles more
+P055b | Y | proliferate
+C055 | wrong: - | missing: -
+P056a | W | Blood discard is small
+P056b | W | discards only on combat damage
+P056c | Y | Clue fodder
+P056d | W | one Treasure
+P056e | Y | artifact to sacrifice
+P056f | Y | artifact to sacrifice
+C056 | wrong: - | missing: -
+P057a | Y | repeatable looting
+P057b | Y | discards two
+P057c | Y | bins three
+P057d | Y | mills three
+C057 | wrong: - | missing: -
+P058a | W | mentor needs a bigger attacker
+P058b | Y | counter every attack
+P058c | W | one lifegain
+P058d | W | one lifegain
+C058 | wrong: - | missing: -
+P059a | Y | leaves graveyard itself
+P059b | Y | disturb from graveyard
+P059c | W | connive needs targeting
+P059d | W | one Blood token
+P059e | Y | returns creature card
+P059f | Y | returns creature card
+C059 | wrong: - | missing: -
+P060a | Y | mills four
+P060b | Y | discards and sacrifices
+P060c | Y | repeatable mill
+P060d | Y | mills four
+C060 | wrong: - | missing: -
+P061a | W | already flies
+P061b | Y | ground saboteur gets flying
+C061 | wrong: - | missing: creatures with enters effects to airbend
+P062a | W | artifact does nothing in graveyard
+P062b | W | artifact does nothing in graveyard
+P062c | N | not an artifact
+P062d | N | not an artifact
+C062 | wrong: - | missing: artifacts that work from the graveyard, artifact reanimation
+P063a | Y | counters on it
+P063b | Y | repeatable counters
+C063 | wrong: - | missing: -
+P064a | W | rats only from exiled creatures
+P064b | Y | free token to sacrifice
+P064c | Y | dies for a card
+P064d | Y | dies for a card
+C064 | wrong: - | missing: -
+P065a | W | needs enchantments dying
+P065b | Y | makes token fodder
+P065c | Y | dies with value
+P065d | Y | dies with value
+P065e | Y | mills three
+P065f | Y | mills four
+C065 | wrong: - | missing: -
+P066a | W | needs a counter already
+P066b | W | needs a counter already
+P066c | N | counters only on itself
+P066d | Y | puts counter on Demon Wall
+C066 | wrong: - | missing: -
+P067a | Y | modal spell
+P067b | Y | modal spell
+P067c | W | needs Vampires
+P067d | Y | loot each attack
+P067e | W | mills only after craft
+P067f | Y | mills two
+C067 | wrong: - | missing: -
+P068a | N | text does not ask for Vehicles
+P068b | N | text does not ask for Vehicles
+P068c | Y | Assassin to crew
+P068d | Y | Assassin to crew
+C068 | wrong: vehicles | missing: -
+P069a | W | Treasure only on excess damage
+P069b | W | one Treasure
+C069 | wrong: - | missing: -
+P070a | Y | mills opponent
+P070b | Y | mills opponent
+C070 | wrong: - | missing: -

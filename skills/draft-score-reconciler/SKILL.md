@@ -22,6 +22,10 @@ The queue is ordered by strength of evidence: cards Alex flagged or sideboarded 
 
 Add cards by hand when you have a reason the tool can't see (Alex named a card in conversation; a cycle changed a rule and the cards that gained a need now deserve a gap; cards joined the pool outside a cycle and were scored by one agent in the main session; cards Alex spared in a cull batch at a score of 2 or less, about 50 a cycle while any are left: the panel has raised more than half of them). Keep a queue to about 120 cards: three panelists read it carefully at that size.
 
+**A second, aimed panel.** When Alex says a kind of card is scored wrong, or a pattern shows in what the panels move, build a second queue by hand of about 110 cards of that kind and run it as its own panel in its own folder (`data/rescore/cycle-NNNb/`). Add the lesson to "Habits to correct for" in `docs/panel-brief.md` first, with his own cards as the fixed points, so the panel knows what it is correcting (cycle 013: raw efficiency, with the Power Nine at 8 to 10).
+
+**Calibration cards.** Put about eight of Alex's own scored cards (`data/overrides/`, ones the docs do not quote) into each queue. `tools/rescore_sheet.py` lists them like any other card; strike the reference lines that show them with his scores before the panel reads the sheet. Afterwards compare the panel's medians with his numbers and report the average distance. Their fix lines are skipped on the rebuild, since his scores always win.
+
 ## 2. Make the sheet
 
 ```

@@ -1,0 +1,563 @@
+{
+ "run": "cycle-013",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "exert",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Vizier of the True",
+    "Vizier of the True (needs)"
+   ],
+   "defs": [
+    "T1: has an exert ability or rewards exerting; sources: text \"exert\"; use: like with like, since exert payoffs need other exert creatures.",
+    "T2: has exert or triggers when you exert creatures; sources: text \"exert\"; use: like with like, payoffs need several exert creatures",
+    "T3: exerts creatures or rewards exerting; sources: text \"exert\"; use: like with like, Vizier needs exert cards."
+   ]
+  },
+  {
+   "tag": "_the_oathsworn",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Gideon's Battle Cry (needs)"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "drain",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Etched Host Doombringer",
+    "Hierophant's Chalice",
+    "Chancellor of the Dross",
+    "Lion Vulture (needs)"
+   ],
+   "defs": [
+    "T1: makes an opponent lose life without dealing damage (drain, \"each opponent loses N life\"); sources: text \"opponent loses * life\" / \"each opponent loses\"; use: like with like in aristocrats/drain decks, and payoffs that care whether an opponent lost life (Lion Vulture) need it alongside burn and evasion.",
+    "T3: makes an opponent lose life directly (not combat damage), often gaining you that much; sources: text \"loses N life\" / \"each opponent loses\"; use: payoffs that ask \"if an opponent lost life this turn\" need it, and aristocrats/drain decks want several."
+   ]
+  },
+  {
+   "tag": "day-night",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Burly Breaker // Dire-Strain Demolisher",
+    "Tireless Hauler // Dire-Strain Brawler",
+    "Wolfkin Outcast // Wedding Crasher"
+   ],
+   "defs": [
+    "T1: has daybound/nightbound or cares whether it is day or night; sources: text \"Daybound\", \"Nightbound\", \"it becomes night/day\"; use: like with like, since one day/night card turns on the others' night sides and a deck wants several.",
+    "T2: has daybound/nightbound or cares whether it is day or night; sources: text \"daybound\", \"nightbound\", \"it becomes day/night\"; use: like with like, several day/night cards in one deck flip together and the deck learns to play around casting one spell a turn"
+   ]
+  },
+  {
+   "tag": "attacks-alone",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Derelict Attic // Widow's Walk",
+    "Battlegrace Angel"
+   ],
+   "defs": [
+    "T1: rewards a creature attacking alone (exalted, \"attacks alone\" triggers); sources: text \"attacks alone\", keyword exalted; use: like with like, so a deck wants several, and it pairs with evasive or big single threats.",
+    "T3: rewards a creature attacking alone (exalted, \"attacks alone\"); sources: text \"attacks alone\" / Exalted; use: like with like, they stack into a voltron plan; also pairs with evasive single threats."
+   ]
+  },
+  {
+   "tag": "delirium",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Resurrected Cultist",
+    "Resurrected Cultist (needs)"
+   ],
+   "defs": [
+    "T2: cares about four or more card types in your graveyard; sources: text \"delirium\", \"card types among cards in your graveyard\"; use: like with like, needs graveyard fillers and a mix of card types",
+    "T3: wants four or more card types in your graveyard; sources: text \"Delirium\" / \"card types among cards in your graveyard\"; use: needs graveyard fillers plus noncreature types (artifacts, enchantments, lands, instants); like with like."
+   ]
+  },
+  {
+   "tag": "extra-combat",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Hexplate Wallbreaker"
+   ],
+   "defs": [
+    "T1: grants an additional combat phase; sources: text \"additional combat phase\"; use: attack-trigger and saboteur creatures want it, since every combat retriggers them.",
+    "T2: gives you an additional combat phase; sources: text \"additional combat phase\"; use: makes attack-trigger and saboteur creatures twice as good, and those cards should look for it"
+   ]
+  },
+  {
+   "tag": "clone",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Dominion Saboteur"
+   ],
+   "defs": [
+    "T1: enters as a copy of a creature or artifact; sources: text \"enter as a copy of\"; use: like etb (it copies a strong ETB or a big creature), and etb cards name it as a need.",
+    "T2: enters as a copy of a creature or artifact; sources: text \"enter as a copy of\"; use: is-tag that etb and big-value cards look for (Alex: etb needs copy effects)"
+   ]
+  },
+  {
+   "tag": "forced-block",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "The Foretold Soldier",
+    "Brontotherium",
+    "Baleful Eidolon (needs)",
+    "Culvert Ambusher",
+    "Toxic Scorpion (needs)"
+   ],
+   "defs": [
+    "T2: makes an opposing creature block or must be blocked (lure, provoke, \"blocks this turn if able\"); sources: text \"must be blocked\", \"blocks this turn if able\", provoke; use: pairs with deathtouch and first strike to turn combat into removal, and the reverse: deathtouch-granting cards look for forced blocks"
+   ]
+  },
+  {
+   "tag": "deathtouch-granting",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "The Foretold Soldier (needs)",
+    "Derelict Attic // Widow's Walk",
+    "Baleful Eidolon",
+    "Culvert Ambusher (needs)",
+    "Toxic Scorpion"
+   ],
+   "defs": [
+    "T2: gives deathtouch to another creature; sources: text \"gains deathtouch\"/\"has deathtouch\" aimed at another or enchanted creature; use: pairs with forced-block and first strike; is-tag that forced-block cards look for"
+   ]
+  },
+  {
+   "tag": "protection",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Kosei, Penitent Warlord (needs)",
+    "Tundra Tank",
+    "Swashbuckling (needs)",
+    "Alseid of Life's Bounty"
+   ],
+   "defs": [
+    "T2: gives your own creature or permanent indestructible, hexproof, protection, regeneration or a similar shield at sorcery or ability speed (instant spells that do it are combat-trick); sources: text \"gains indestructible/hexproof/protection\" aimed at \"creature you control\"; use: voltron cards that pile Auras, Equipment and counters on one creature need it"
+   ]
+  },
+  {
+   "tag": "top-of-library",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "The Lunar Whale",
+    "Dark Confidant",
+    "Sage Aven",
+    "Djinn of Wishes"
+   ],
+   "defs": [
+    "T3: plays from, reveals or looks at the top card of your library as an ongoing effect (Future Sight style, Dark Confidant, Djinn of Wishes); sources: text \"top card of your library\" with \"play\"/\"cast\"/\"reveal ... put into your hand\"; use: these want scry, surveil and library ordering to set the top, and want each other's library manipulation."
+   ]
+  },
+  {
+   "tag": "top-manipulation",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "The Lunar Whale (needs)",
+    "Sage Aven",
+    "Djinn of Wishes (needs)"
+   ],
+   "defs": [
+    "T1: arranges or looks at the top of your library without drawing (scry, surveil, \"put them back in any order\", Brainstorm effects); sources: text \"top ... of your library ... in any order\", scry, surveil; use: parent of scry; top-of-library payoffs (play-from-top, reveal-top, miracle) need it."
+   ]
+  },
+  {
+   "tag": "stall",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Forbidding Spirit",
+    "Mouth of the Storm",
+    "Orzhov Advokist"
+   ],
+   "defs": [
+    "T1: slows the opponent's attacks without killing anything (attack taxes, can't-attack-you effects, fogs); sources: text \"can't attack you\", \"pays {N} for each\", \"prevent all combat damage\"; use: control decks with expensive wincons want a few, and it tells the engine a deck is going long."
+   ]
+  },
+  {
+   "tag": "daybound",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Burly Breaker // Dire-Strain Demolisher",
+    "Tireless Hauler // Dire-Strain Brawler",
+    "Wolfkin Outcast // Wedding Crasher"
+   ],
+   "defs": [
+    "T3: has daybound/nightbound, or cares whether it is day or night; sources: text \"Daybound\" / \"Nightbound\" / \"it becomes night\"; use: like with like, several day/night cards make the flips happen and each other's switch matter."
+   ]
+  },
+  {
+   "tag": "lure",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "The Foretold Soldier",
+    "Brontotherium",
+    "Culvert Ambusher"
+   ],
+   "defs": [
+    "T3: forces a creature or creatures to block (must be blocked if able, provoke, \"target creature blocks this turn if able\"); sources: text \"blocks ... if able\" / \"must be blocked\" / Provoke; use: pairs with deathtouch and first strike to become removal, and with granted evasion for the rest of the team."
+   ]
+  },
+  {
+   "tag": "play-from-top",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "The Lunar Whale",
+    "Djinn of Wishes"
+   ],
+   "defs": [
+    "T2: lets you look at and play the top card of your library; sources: text \"play the top card of your library\", \"look at the top card of your library any time\"; use: needs library manipulation (scry, surveil, top-of-library stacking) to make each top card a good one"
+   ]
+  },
+  {
+   "tag": "pillow-fort",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Forbidding Spirit",
+    "Orzhov Advokist"
+   ],
+   "defs": [
+    "T2: discourages or taxes attacks on you or stops them for a time; sources: text \"can't attack you\", \"unless their controller pays\"; use: like with like, control and lifegain decks want a few to buy time"
+   ]
+  },
+  {
+   "tag": "attack-alone",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Derelict Attic // Widow's Walk",
+    "Battlegrace Angel"
+   ],
+   "defs": [
+    "T2: rewards a creature attacking alone (exalted, \"attacks alone\"); sources: text \"attacks alone\", exalted; use: like with like (exalted stacks), wants evasive or large single threats"
+   ]
+  },
+  {
+   "tag": "land-destruction",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "White Orchid Phantom",
+    "Desolation Angel"
+   ],
+   "defs": [
+    "T3: destroys lands; sources: text \"destroy target ... land\" / \"destroy all lands\"; use: a child of interaction; also flags symmetric self-harm (Desolation Angel) the engine should not pair with ramp-heavy decks."
+   ]
+  },
+  {
+   "tag": "pillowfort",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Forbidding Spirit",
+    "Orzhov Advokist"
+   ],
+   "defs": [
+    "T3: discourages or taxes the opponent's attacks (\"can't attack you unless ... pays\", \"can't attack you\"); sources: text \"can't attack you\"; use: defensive decks want a few; pairs with slow wincons."
+   ]
+  },
+  {
+   "tag": "bounce-own",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Light the Way"
+   ],
+   "defs": [
+    "T1: returns your own permanent to hand so its ETB can be reused or it can be saved; sources: text \"return target permanent/creature you control to its owner's hand\"; use: the etb tag's need, alongside flicker."
+   ]
+  },
+  {
+   "tag": "haste",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Rootwise Survivor"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "free-cast",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: casts nonland cards without paying their mana cost (cascade, reveal-until, \"without paying its mana cost\"); sources: text \"without paying its mana cost\", keyword cascade; use: like with like for a value deck, and a deck with high-impact nonland cards gets more from it.",
+    "T2: casts cards without paying their mana cost (cascade, reveal-until, miracle {0}, \"without paying its mana cost\"); sources: text \"without paying its mana cost\", cascade; use: like with like is weak, but a deck with few lands and many high-impact nonland cards gets more from these",
+    "T3: casts cards without paying their mana cost (cascade, \"cast it without paying its mana cost\"); sources: text \"without paying its mana cost\" / Cascade; use: like with like for a value-chain deck; wants high-impact cards to hit and no dead lands."
+   ]
+  }
+ ],
+ "missIs": {
+  "buff": [
+   "Full Steam Ahead",
+   "Hildibrand Manderville // Gentleman's Rise",
+   "Ogre Battledriver"
+  ],
+  "evasion-granting": [
+   "Full Steam Ahead",
+   "Clandestine Meddler",
+   "Garruk's Uprising",
+   "Shadowspear",
+   "Bronzeplate Boar",
+   "Hanweir Lancer"
+  ],
+  "wincon": [
+   "Full Steam Ahead",
+   "Kosei, Penitent Warlord",
+   "Hexplate Wallbreaker",
+   "Archon of Valor's Reach"
+  ],
+  "cast-from-exile": [
+   "The Lunar Whale",
+   "Mind's Dilation",
+   "Cruelclaw's Heist",
+   "Molecule Man",
+   "Creative Technique",
+   "Heralds of Tzeentch",
+   "Djinn of Wishes",
+   "Treasure Keeper"
+  ],
+  "opp-exile": [
+   "Unlicensed Hearse",
+   "Cruelclaw's Heist",
+   "Farewell"
+  ],
+  "mana-sink": [
+   "Unlicensed Hearse",
+   "Djinn of Wishes",
+   "Vulshok Factory",
+   "Tasigur, the Golden Fang"
+  ],
+  "graveyard-ability": [
+   "Hildibrand Manderville // Gentleman's Rise"
+  ],
+  "removal": [
+   "Mercurial Transformation",
+   "White Orchid Phantom",
+   "Karona's Zealot"
+  ],
+  "interaction": [
+   "Mercurial Transformation",
+   "White Orchid Phantom",
+   "Archon of Valor's Reach",
+   "Turnabout",
+   "Crafty Cutpurse"
+  ],
+  "card-advantage": [
+   "Campus Crier",
+   "Plasmancer"
+  ],
+  "tap-ability": [
+   "Paradise Mantle",
+   "Turnabout",
+   "Light the Way"
+  ],
+  "ramp": [
+   "Tundra Tank"
+  ],
+  "combat-trick": [
+   "Tundra Tank",
+   "Alseid of Life's Bounty"
+  ],
+  "auras": [
+   "Baleful Eidolon",
+   "Frogify",
+   "Sleep Paralysis"
+  ],
+  "tutor": [
+   "Gideon's Battle Cry"
+  ],
+  "tapper": [
+   "Turnabout",
+   "Sleep Paralysis"
+  ],
+  "counter-giver": [
+   "Orzhov Advokist"
+  ],
+  "opp-mill": [
+   "Bloatfly Swarm"
+  ],
+  "etb": [
+   "Dovin's Acuity"
+  ],
+  "sac-outlet": [
+   "Alseid of Life's Bounty"
+  ],
+  "steal": [
+   "Crafty Cutpurse"
+  ]
+ },
+ "missNeed": {
+  "tokens": [
+   "Full Steam Ahead",
+   "Rowdy Research"
+  ],
+  "creatures": [
+   "Luxknight Breacher",
+   "Clandestine Meddler",
+   "Barkweave Crusher",
+   "Paradise Mantle",
+   "Tundra Tank",
+   "Keensight Mentor",
+   "Hanweir Lancer"
+  ],
+  "lands": [
+   "Rootwise Survivor"
+  ],
+  "tribe-elf": [
+   "Elderfang Ritualist"
+  ],
+  "death-trigger": [
+   "The Soul Stone"
+  ],
+  "card:Gideon": [
+   "Gideon's Battle Cry"
+  ],
+  "tribe-zombie": [
+   "Diregraf Colossus"
+  ],
+  "card-draw": [
+   "Molecule Man"
+  ],
+  "has:land+mountain": [
+   "Jaws of Stone"
+  ],
+  "has:land+forest": [
+   "Spiked Ripsaw"
+  ],
+  "high-toughness": [
+   "Deafening Clarion"
+  ],
+  "spells": [
+   "Dovin's Acuity"
+  ],
+  "tribe-wolf|werewolf": [
+   "Wolfkin Outcast // Wedding Crasher"
+  ]
+ },
+ "extraNeed": {
+  "tokens": [
+   "Luxknight Breacher",
+   "Gideon's Battle Cry"
+  ],
+  "sac-outlet": [
+   "Hildibrand Manderville // Gentleman's Rise"
+  ],
+  "has:elf": [
+   "Elderfang Ritualist"
+  ],
+  "discard": [
+   "Resurrected Cultist",
+   "The Soul Stone",
+   "Seasoned Pyromancer"
+  ],
+  "mill": [
+   "The Soul Stone",
+   "Diregraf Colossus",
+   "Seasoned Pyromancer",
+   "Tasigur, the Golden Fang"
+  ],
+  "card:Gideon,_the_Oathsworn": [
+   "Gideon's Battle Cry"
+  ],
+  "has:zombie": [
+   "Diregraf Colossus"
+  ],
+  "devotion-R": [
+   "Jaws of Stone"
+  ],
+  "graveyard-ability": [
+   "Seasoned Pyromancer"
+  ],
+  "has:creature+vigilance": [
+   "Keensight Mentor"
+  ],
+  "has:instant": [
+   "Dovin's Acuity"
+  ],
+  "tribe-werewolf|wolf": [
+   "Wolfkin Outcast // Wedding Crasher"
+  ],
+  "saboteur": [
+   "Lion Vulture"
+  ]
+ }
+}

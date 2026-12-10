@@ -85,6 +85,8 @@ All anchors are from the 498-card test pool. Where an anchor disagrees with your
 | 2 | Gogo, Master of Mimicry; Slick Imitator; Fungal Colossus |
 | 1 | Dracogenesis; Stolen Uniform |
 
+**Raw power (Alex, 10 Dec 2026).** The Power Nine are fixed points at the top: Ancestral Recall 10; Black Lotus, the five Moxen and Time Walk 9; Timetwister 8 (`data/overrides/alex-power-nine-2026-12-10.txt`; the first pass had them at 2 to 4, which he called way too low). A card whose whole text is free mana, cheap cards or a cheap extra turn is scored for what that does to a game, not marked down because it is not a creature or a removal spell. Place other fast mana, tutors and cheap card advantage against these, a step or more below as the card gets slower, narrower or costs a card.
+
 **Synergy gaps** (`pu` → `ps`, need):
 
 | Card | Scores | Need | Why |

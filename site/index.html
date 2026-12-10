@@ -105,7 +105,10 @@ button.flag[data-on=true]{color:var(--accent);border-color:var(--accent)}
 textarea{font:inherit;width:100%;min-height:84px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);resize:vertical}
 textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.pickflag{margin:0 0 14px}
+.pickflag{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
+.why{grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;font-size:14.5px;line-height:1.45}
+.why p{margin:0 0 8px}.why ul{margin:0;padding-left:18px}.why li{margin:0 0 5px}.why li b{font-weight:700}
+.pickflag .why{flex-basis:100%;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:14px}
 .fbp{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
 .fbl{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px;font-size:13px}
 .fbl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:6px 8px}
@@ -131,13 +134,13 @@ label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mut
   <aside><div id="pool"></div><div id="fb" class="fbp"></div></aside>
 </div>
 <script type="module">
-import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepareCards } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepareCards, explainOffer } from "./engine.js";
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false;
 let sortMode = "mv";
-let VER = "dev", flagOpen = null, fbMsg = "";
+let VER = "dev", flagOpen = null, fbMsg = "", whyOpen = new Set();
 const REPO = "AlexDodgerZ/dodger-drafts";
 try { sortMode = localStorage.getItem("bd-sort") || "mv"; } catch {}
 const imgUrl = (c) => c.img ? "https://cards.scryfall.io/normal/" + c.img : (c.image || "");
@@ -325,6 +328,8 @@ async function sendFeedback(copyOnly) {
   renderFeedback();
 }
 document.addEventListener("click", (e) => {
+  const wy = e.target.closest("[data-why]");
+  if (wy && st && !isDone(st)) { const k = wy.dataset.why === "pick" ? "pick" : +wy.dataset.why; whyOpen.has(k) ? whyOpen.delete(k) : whyOpen.add(k); renderOffer(); return; }
   const fl = e.target.closest("[data-flag]");
   if (fl && st) { const v = fl.dataset.flag; flagOpen = v === "pick" || v === "draft" ? { scope: v, i: null } : { scope: "bundle", i: +v }; rerender(); const ta = $("fbtext"); if (ta) ta.focus(); return; }
   const ch = e.target.closest("[data-chip]");
@@ -354,18 +359,27 @@ function renderPool() {
     <div class="bars">${curve.map((n, i) => `<div class="bar"><span>${i === 6 ? "6+" : i}</span><i style="width:${(100 * n) / cmax}%"></i><span>${n}</span></div>`).join("")}</div>`;
 }
 
+// "Why this?" (Alex, 10 Dec 2026): the engine's own account of an offer, built from what it recorded while making it.
+function whyBundle(x) {
+  return `<div class="why"><p>${esc(x.lead)}</p><ul>${x.cards.map((c) => `<li><b>${esc(c.name)}</b>: ${esc(c.why.join("; "))}.</li>`).join("")}</ul></div>`;
+}
 function renderOffer() {
   const offer = st.offers[st.offers.length - 1];
+  const why = whyOpen.size ? explainOffer(st, offer) : null;
   $("status").textContent = `Pick ${st.pick + 1} of ${st.cfg.picks} · seed ${st.seed}`;
   const flagged = new Set(notes().filter((n) => n.seed === st.seed && n.pick === st.pick + 1).map((n) => n.bundle || "pick"));
   $("main").innerHTML = offer.bundles.map((b, i) => `<section class="bundle" aria-label="Bundle ${i + 1}">
       <div><div class="cards">${b.cards.map((c) => card(c)).join("")}</div>
       ${$("scores").checked ? `<div class="note dbg">${esc(b.style)}${b.theme ? " · " + esc(b.theme) : ""}${b.splash ? " · off-color " + esc(b.splash) : ""} · value ${b.value.toFixed(0)}</div>` : ""}</div>
       <div class="side"><button class="take" data-take="${i}">Take these 3</button>
-        <button class="flag" data-flag="${i}" data-on="${flagged.has("ABC"[i])}">${flagged.has("ABC"[i]) ? "Flagged · edit" : "Flag"}</button></div>
+        <button class="flag" data-flag="${i}" data-on="${flagged.has("ABC"[i])}">${flagged.has("ABC"[i]) ? "Flagged · edit" : "Flag"}</button>
+        <button class="flag" data-why="${i}" aria-expanded="${whyOpen.has(i)}">${whyOpen.has(i) ? "Hide why" : "Why this?"}</button></div>
+      ${why && whyOpen.has(i) ? whyBundle(why.bundles[i]) : ""}
       ${flagOpen && flagOpen.scope === "bundle" && flagOpen.i === i ? flagForm("bundle", i) : ""}</section>`).join("") +
-    `<div class="pickflag">${flagOpen && flagOpen.scope === "pick" ? `<section class="bundle">${flagForm("pick", null)}</section>` : `<button class="flag" data-flag="pick" data-on="${flagged.has("pick")}">${flagged.has("pick") ? "Note on this pick · edit" : "Note on this whole pick"}</button>`}</div>` +
-    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
+    `<div class="pickflag">${flagOpen && flagOpen.scope === "pick" ? `<section class="bundle">${flagForm("pick", null)}</section>` : `<button class="flag" data-flag="pick" data-on="${flagged.has("pick")}">${flagged.has("pick") ? "Note on this pick · edit" : "Note on this whole pick"}</button>`}
+      <button class="flag" data-why="pick" aria-expanded="${whyOpen.has("pick")}">${whyOpen.has("pick") ? "Hide why" : "Why these three?"}</button>
+      ${why && whyOpen.has("pick") ? `<div class="why">${why.summary.map((x) => `<p>${esc(x)}</p>`).join("")}</div>` : ""}</div>` +
+    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design; "Why this?" gives the engine's reasons for a bundle and "Why these three?" for the pick as a whole. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
     `<section class="tracker" id="tracker"></section>`;
   renderTracker();
 }
@@ -390,7 +404,7 @@ function renderDeck() {
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
-  deck = null; side = new Set(); touched = false; flagOpen = null; fbMsg = "";
+  deck = null; side = new Set(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear();
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
   nextOffer(st); renderOffer(); renderPool();
@@ -406,7 +420,7 @@ function finish() {
 $("main").addEventListener("click", (e) => {
   const t = e.target.closest("[data-take]");
   if (t && st && !isDone(st)) {
-    pickBundle(st, +t.dataset.take); flagOpen = null; saveLog();
+    pickBundle(st, +t.dataset.take); flagOpen = null; whyOpen.clear(); saveLog();
     if (isDone(st)) finish(); else { nextOffer(st); renderOffer(); renderPool(); }
     scrollTo({ top: 0 });
     return;
