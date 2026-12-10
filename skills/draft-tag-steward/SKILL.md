@@ -59,6 +59,8 @@ Alex's own tags are adopted without this test. At most five new tags per cycle; 
 - **Unused is-tag**: find it a use from the list in step 2 or stop computing it. A tag nobody reads is noise for the next agent who has to learn the list.
 - **Possible duplicates**: read both definitions. Merge when they mean the same; make one the parent when one contains the other; leave them when the overlap is a coincidence of the current pool.
 
+**Family and words.** Tags that are faces of one thread (sacrifice outlets, fodder and death payoffs; mill, a full graveyard and graveyard abilities) are grouped in `FAMILIES` in `engine/engine.js`, so that a bundle woven from two of them is not counted as two synergies and a "fresh" thread is fresh. Put each adopted tag in its family if it has one, and give it a plain-words label in `tagWords`, which the site's "Why this?" panel reads. A tag that more than a few hundred cards supply is a faint link by itself (`specOf`): say in the report how many cards supply it.
+
 ## 5. Check and report
 
 ```

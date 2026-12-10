@@ -1,0 +1,305 @@
+== Kindle the Inner Flame
+is: tokens, graveyard-ability, flicker
+needs: etb, attack-trigger, tribe-elemental
+new: flicker = re-uses your own creatures' enters triggers: blink, copy-token of your creature, return-and-recast; sources: text "exile ... then return" on your creatures, "token that's a copy of target creature you control"; use: the etb tag already says it needs flicker, so this is the is-tag that answers it
+why: A hasty one-turn copy is best on a creature with a strong enters or attack trigger. Flashback only works with three Elementals around.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Grows with how wide the board already is, so it wants token makers and artifacts down before it.
+
+== Tolarian Contempt
+is: removal, interaction
+needs: -
+why: Slow but repeating removal that tucks a creature every turn. It's an enchantment, so that part is computed.
+
+== Surge Node
+is: -
+needs: charge-counters
+new: charge-counters = artifacts that use charge counters (spend them or grow on them); sources: text "charge counter"; use: Surge Node and charge-counter batteries want each other, and proliferate feeds them
+why: Does nothing alone. It moves charge counters onto other artifacts, so it needs artifacts that spend them.
+
+== Ironroot Warlord
+is: tokens, mana-sink, high-toughness
+needs: creatures
+why: Power counts your creatures, and its own token ability feeds that late. A */5 is a real backside even if the power rule misses it.
+
+== Mindslaver
+is: interaction
+needs: recursion
+why: One stolen turn is strong but costs 10 mana in total. Getting it back from the graveyard is what turns it into a lock.
+
+== Nevinyrral, Urborg Tyrant
+is: sweeper, death-trigger, tokens, etb
+needs: sac-outlet
+why: Its sweeper fires when it dies, so a sac outlet lets you wipe the board when you choose. Its enters trigger turns a turn of deaths into Zombies.
+
+== Aligned Hedron Network
+is: removal, sweeper, interaction
+needs: has:creature+pow<=4
+why: A one-sided wipe of big creatures, but only if your own creatures stay under power 5.
+
+== Shivan Wumpus
+is: -
+needs: -
+why: A cheap trampling 6/6 that the opponent can delay by giving up a land. It's a plain beater.
+
+== Rout
+is: sweeper, interaction, flash
+needs: -
+why: A wrath you can cast at instant speed. It suits controlling decks with few creatures, which the engine can see from creature count.
+
+== Chomping Kavu
+is: counter-giver, counters, buff, evasion-granting, etb
+needs: -
+why: Backup hands its can't-be-blocked-by-small ability and a counter to another attacker.
+
+== Shriekmaw
+is: removal, interaction, etb
+needs: -
+why: Removal on a body that you can evoke cheaply. It gets better with flicker, which the etb tag already covers.
+
+== Phyrexian Ingester
+is: removal, opp-exile, interaction, etb
+needs: -
+why: Exiles a creature and takes on its stats.
+
+== Blade of the Bloodchief
+is: dies-payoff, counters
+needs: sac-outlet, tokens, tribe-vampire
+new: dies-payoff = gets value whenever any creature dies or is sacrificed (aristocrats payoff); sources: text "whenever a creature dies", "whenever another creature you control dies", "whenever a player sacrifices"; use: needs sac-outlet/tokens/death-trigger, and like wants like in an aristocrats deck
+why: Counts every creature that dies, so it wants a stream of fodder and an outlet. Vampires double it.
+
+== Sting-Slinger
+is: drain, tap-ability, activated-ability, minus-counters
+needs: tokens
+why: Blight puts -1/-1 counters on your own creature each time, so it wants cheap tokens to soak them or creatures that like -1/-1 counters.
+
+== Guul Draz Mucklord
+is: death-trigger, counter-giver, counters
+needs: -
+why: Leaves a counter behind when it dies, which makes it good fodder for sacrifice.
+
+== Olinda the Oblivious
+is: drain, attack-trigger, etb
+needs: -
+why: Every enters and every attack marks a creature that drains its controller each upkeep.
+
+== Bothersome Noisemaker
+is: tokens, counters
+needs: noncreature, tribe-goblin
+why: Grows an Army with each noncreature spell. The Army is a Goblin, which goblin payoffs like.
+
+== T'Pol, Vulcan Representative
+is: tapper, lockdown, interaction, etb
+needs: -
+new: lockdown = keeps an opposing creature out of the game for more than a turn without killing it: stun counters, "doesn't untap", phasing it out; sources: text "stun counter", "doesn't untap", "phases out" on a target; use: a child of interaction stronger than tapper; aggro decks and racing plans want a few of these
+why: Two stun counters take a blocker out for two turns.
+
+== Lotleth Giant
+is: drain, burn, etb
+needs: graveyard, mill
+why: Damage scales with the creature cards in your graveyard, so self-mill makes it a finisher.
+
+== Dragon Turtle
+is: tapper, lockdown, interaction, flash, etb, high-toughness
+needs: -
+why: A flash 3/5 that freezes an opposing creature. It's also an etb to flicker.
+
+== Drifter il-Dal
+is: evasion
+needs: -
+why: A cheap shadow attacker with an upkeep tax.
+
+== Obstinate Baloth
+is: lifegain, etb
+needs: -
+why: A solid body that gains life. Its anti-discard clause only matters against the opponent.
+
+== Steel Wrecking Ball
+is: removal, interaction, etb
+needs: -
+why: Expensive removal on an artifact, or discard it to hit an artifact. That also drops it in the graveyard.
+
+== Nascent Metamorph
+is: attack-trigger
+needs: -
+why: Becomes a random creature from the opponent's deck each combat. It needs nothing from its own deck.
+
+== Foundation Breaker
+is: removal, interaction, etb
+needs: -
+why: Artifact and enchantment removal that you can evoke cheaply.
+
+== Diregraf Captain
+is: buff, drain, dies-payoff
+needs: tribe-zombie
+why: A Zombie lord that drains whenever another Zombie dies.
+
+== Berserkers' Onslaught
+is: buff
+needs: creatures
+why: Double strike for all attackers pays off a wide or big attacking board.
+
+== Xanathar, Guild Kingpin
+is: card-advantage, wincon
+needs: -
+why: Plays the opponent's top cards every turn and stops them casting spells on their turn. Left alone, it takes over the game.
+
+== Alchemax Slayer-Bots
+is: tapper, lockdown, interaction, etb
+needs: -
+why: A stun-counter tapper on an artifact body.
+
+== Abiding Grace
+is: lifegain, reanimation, recursion
+needs: has:creature+mv<=1
+why: Brings back one-drops every turn. With none in the deck it only gains 1 life.
+
+== Sword-Point Diplomacy
+is: card-advantage
+needs: -
+why: Either three cards or up to 9 life lost by the opponent, so it suits aggressive decks.
+
+== Twinblade Slasher
+is: minus-counters, activated-ability
+needs: -
+why: A one-drop with a pump and wither that leaves permanent damage on blockers.
+
+== Phantom Ninja
+is: evasion
+needs: -
+why: An unblockable body. It carries equipment and auras well and triggers saboteur effects.
+
+== Aether Spellbomb
+is: bounce, interaction, card-advantage
+needs: -
+why: Bounce or a cycle, and it sacrifices itself, which artifact-sacrifice payoffs like.
+
+== Memory Theft
+is: opp-discard, interaction
+needs: -
+why: Plain hand disruption. The Adventure clause rarely matters.
+
+== Singing Bell Strike
+is: tapper, lockdown, removal, interaction
+needs: -
+why: An aura that keeps a creature tapped until its controller pays 6.
+
+== Insolent Neonate
+is: discard, card-advantage
+needs: graveyard-ability
+why: A free discard outlet that wants flashback, madness or reanimation targets to throw away.
+
+== Dread Return
+is: reanimation, recursion, graveyard-ability
+needs: graveyard, tokens
+why: Reanimation wants a fatty already in the graveyard. Its flashback wants three spare creatures, such as tokens.
+
+== Ezio, Brash Novice
+is: counters, attack-trigger
+needs: -
+why: Grows each time it attacks. Other counter-givers turn on first strike sooner.
+
+== Perplexing Chimera
+is: steal, interaction
+needs: -
+why: Trades itself for the opponent's best spell.
+
+== Cursed Scroll
+is: burn, interaction
+needs: empty-hand
+new: empty-hand = wants your hand at zero or one card (hellbent); sources: text "no cards in hand", "number of cards in your hand" as a limit, random reveal from hand; is-side sources: cheap curves, discard outlets; use: a need that low-curve aggro and dump-your-hand cards meet, and like wants like
+why: Repeatable damage that only hits reliably with one card left in hand.
+
+== In the Presence of Ages
+is: card-advantage, graveyard, mill
+needs: -
+why: Finds a creature and a land and mills the rest, so it feeds graveyard decks.
+
+== Thopter Mechanic
+is: death-trigger, tokens, counters
+needs: card-draw
+why: Grows only on a second draw each turn. Leaves a flier when it dies.
+
+== Azorius Herald
+is: lifegain, evasion, etb
+needs: -
+why: An unblockable body that gains life. The blue-mana clause is met by a deck already in its colors.
+
+== Inspired Fire
+is: removal, burn, interaction, flash
+needs: card-draw
+why: Gets cheap when you've drawn extra cards that turn.
+
+== Merchant of Venom
+is: removal, interaction, etb, dies-payoff
+needs: tokens, death-trigger, sac-outlet
+why: An edict that grows on every sacrifice, so it wants tokens to sacrifice into its own trigger and other outlets.
+
+== Shimmering Efreet
+is: lockdown, interaction
+needs: -
+why: A flier that phases a creature out every other turn.
+
+== Trelane, Squire of Gothos
+is: evasion
+needs: -
+why: A hard-to-answer unblockable 4/5.
+
+== Ensnaring Bridge
+is: pillowfort
+needs: empty-hand
+new: pillowfort = stops or taxes creatures attacking you (Ensnaring Bridge, Propaganda, Ghostly Prison); sources: text "can't attack" without "you control", "can't attack you ... unless"; use: control decks with alternate wincons want a few; tells the engine a deck isn't racing
+why: Locks out attackers as long as your hand is small. Best with a near-empty hand and a win that doesn't come from creatures.
+
+== Chong and Lily, Nomads
+is: buff, attack-trigger
+needs: tribe-bard, tribe-saga
+why: Its trigger wants Bards attacking and Sagas to load with lore counters.
+
+== Thundering Chariot
+is: -
+needs: -
+why: Crew 1 is easy. A hasty first-strike trampler.
+
+== Inquisitor's Flail
+is: buff
+needs: evasion, has:creature+first_strike
+why: Doubling damage is best on an unblocked creature or one with first strike, which doesn't take the doubled damage back.
+
+== The Wind Crystal
+is: lifegain, evasion-granting, wincon
+needs: lifegain, creatures
+why: Doubles lifegain and grants a team flying-and-lifelink finisher.
+
+== Lace with Moonglove
+is: combat-trick, card-advantage, flash
+needs: -
+why: A cantrip deathtouch trick.
+
+== Juvenile Mist Dragon
+is: tapper, lockdown, interaction, etb
+needs: -
+why: Freezes a blocker. A strong etb to flicker.
+
+== Pack Hunt
+is: tutor, card-advantage
+needs: -
+why: Only good with duplicate creatures, which drafts rarely supply. Not worth a tag, since nearly nothing else asks for it.
+
+== Practiced Tactics
+is: removal, interaction, combat-trick
+needs: tribe-cleric|rogue|warrior|wizard
+why: Damage scales with your party.
+
+== Redeem the Lost
+is: combat-trick
+needs: -
+why: A protection trick that may return to hand on a clash win.
+
+== Boggart Birth Rite
+is: recursion
+needs: tribe-goblin
+why: Returns only Goblins.

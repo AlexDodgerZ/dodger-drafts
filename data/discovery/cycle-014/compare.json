@@ -1,0 +1,349 @@
+{
+ "run": "cycle-014",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "charge-counters",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Surge Node (needs)"
+   ],
+   "defs": [
+    "T1: artifacts that use charge counters (spend them or grow on them); sources: text \"charge counter\"; use: Surge Node and charge-counter batteries want each other, and proliferate feeds them",
+    "T2: artifacts that use charge counters, or cards that add them; sources: text \"charge counter\"; use: Surge Node-style cards need it, and charge-counter cards want each other",
+    "T3: artifacts that use charge counters (or other counters) as a resource; sources: text \"charge counter\"; use: Surge Node and similar cards need them; like with like, a few in an artifact deck"
+   ]
+  },
+  {
+   "tag": "death-payoff",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Nevinyrral, Urborg Tyrant",
+    "Blade of the Bloodchief",
+    "Diregraf Captain",
+    "Merchant of Venom"
+   ],
+   "defs": [
+    "T2: rewards creatures dying (any creature, or yours): \"whenever a creature dies\", counts creatures that died this turn; sources: text \"whenever (a|another) .*creature.* dies\", \"died this turn\"; use: the aristocrats payoff that sac-outlet, death-trigger and tokens feed; like wants like",
+    "T3: triggers when creatures die or are sacrificed (any creature, another creature, a player sacrifices); sources: text \"whenever (a|another|one or more) ... creature ... dies\" / \"whenever a player sacrifices\"; use: the aristocrats payoff that death-trigger, tokens and sac-outlet cards should be offered with; decks want several"
+   ]
+  },
+  {
+   "tag": "empty-hand",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Cursed Scroll (needs)",
+    "Ensnaring Bridge (needs)"
+   ],
+   "defs": [
+    "T1: wants your hand at zero or one card (hellbent); sources: text \"no cards in hand\", \"number of cards in your hand\" as a limit, random reveal from hand; is-side sources: cheap curves, discard outlets; use: a need that low-curve aggro and dump-your-hand cards meet, and like wants like",
+    "T3: cards that empty your hand fast (low curve, discard outlets, cheap spells); sources: judgment, discard tag, average mana value; use: hellbent cards like Cursed Scroll and Ensnaring Bridge need it"
+   ]
+  },
+  {
+   "tag": "lockdown",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "T'Pol, Vulcan Representative",
+    "Dragon Turtle",
+    "Alchemax Slayer-Bots",
+    "Singing Bell Strike",
+    "Shimmering Efreet",
+    "Juvenile Mist Dragon"
+   ],
+   "defs": [
+    "T1: keeps an opposing creature out of the game for more than a turn without killing it: stun counters, \"doesn't untap\", phasing it out; sources: text \"stun counter\", \"doesn't untap\", \"phases out\" on a target; use: a child of interaction stronger than tapper; aggro decks and racing plans want a few of these"
+   ]
+  },
+  {
+   "tag": "freeze",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "T'Pol, Vulcan Representative",
+    "Dragon Turtle",
+    "Alchemax Slayer-Bots",
+    "Singing Bell Strike",
+    "Shimmering Efreet",
+    "Juvenile Mist Dragon"
+   ],
+   "defs": [
+    "T2: takes an opposing creature out of the game for a turn or more without killing it: tap plus doesn't untap, stun counters, phasing out; sources: text \"stun counter\", \"doesn't untap during\", \"phases out\" aimed at opponents; use: child of interaction, separate from one-shot tappers; tempo aggro decks want several"
+   ]
+  },
+  {
+   "tag": "etb-reuse",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Kindle the Inner Flame",
+    "Shriekmaw (needs)",
+    "Phyrexian Ingester (needs)",
+    "T'Pol, Vulcan Representative (needs)",
+    "Foundation Breaker (needs)"
+   ],
+   "defs": [
+    "T2: copies, flickers or re-buys a creature so its enters trigger happens again; sources: text \"token that's a copy of\", \"exile ... then return it\", \"return target creature you control to its owner's hand\"; use: the supplier that etb cards already name as their need (\"flicker, bounce-your-own and copy effects\") but nothing is tagged with"
+   ]
+  },
+  {
+   "tag": "dies-payoff",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Blade of the Bloodchief",
+    "Diregraf Captain",
+    "Merchant of Venom"
+   ],
+   "defs": [
+    "T1: gets value whenever any creature dies or is sacrificed (aristocrats payoff); sources: text \"whenever a creature dies\", \"whenever another creature you control dies\", \"whenever a player sacrifices\"; use: needs sac-outlet/tokens/death-trigger, and like wants like in an aristocrats deck"
+   ]
+  },
+  {
+   "tag": "hellbent",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Cursed Scroll (needs)",
+    "Ensnaring Bridge (needs)"
+   ],
+   "defs": [
+    "T2: wants a small or empty hand; sources: text \"no cards in hand\", \"number of cards in your hand\", \"random from your hand\" as need, suppliers by judgment (low curves, discard outlets); use: need that low-curve dump-the-hand aggro decks satisfy"
+   ]
+  },
+  {
+   "tag": "prison",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Xanathar, Guild Kingpin",
+    "Ensnaring Bridge"
+   ],
+   "defs": [
+    "T3: stops opponents from attacking or casting spells across the board (Ensnaring Bridge, \"can't cast spells\", \"can't attack\"); sources: judgment, text \"can't attack\" / \"can't cast spells\" on opponents; use: pairs with non-combat wincons (drain, opp-mill) and defenders; decks want a few"
+   ]
+  },
+  {
+   "tag": "pillowfort",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Ensnaring Bridge"
+   ],
+   "defs": [
+    "T1: stops or taxes creatures attacking you (Ensnaring Bridge, Propaganda, Ghostly Prison); sources: text \"can't attack\" without \"you control\", \"can't attack you ... unless\"; use: control decks with alternate wincons want a few; tells the engine a deck isn't racing"
+   ]
+  },
+  {
+   "tag": "pillow-fort",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Ensnaring Bridge"
+   ],
+   "defs": [
+    "T2: stops or taxes opposing attacks without removing creatures (Bridge, Propaganda, Ghostly Prison); sources: text \"can't attack\", \"can't attack you unless\"; use: decks want a few, and it pairs with drain and alternate wincons"
+   ]
+  },
+  {
+   "tag": "copy-effect",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Kindle the Inner Flame"
+   ],
+   "defs": [
+    "T3: makes a copy of a creature or permanent you control (token copies, clones, Rite of Replication); sources: text \"token that's a copy of\" / \"copy of target creature\"; use: the etb tag says it needs copy effects but nothing supplies the word, so etb and death-trigger creatures should pull these in"
+   ]
+  },
+  {
+   "tag": "flicker",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: re-uses your own creatures' enters triggers: blink, copy-token of your creature, return-and-recast; sources: text \"exile ... then return\" on your creatures, \"token that's a copy of target creature you control\"; use: the etb tag already says it needs flicker, so this is the is-tag that answers it"
+   ]
+  }
+ ],
+ "missIs": {
+  "tokens": [
+   "Ironroot Warlord"
+  ],
+  "interaction": [
+   "Mindslaver",
+   "Dragon Turtle",
+   "Merchant of Venom",
+   "Shimmering Efreet"
+  ],
+  "flash": [
+   "Rout"
+  ],
+  "counter-giver": [
+   "Chomping Kavu"
+  ],
+  "buff": [
+   "Chomping Kavu",
+   "Berserkers' Onslaught",
+   "Inquisitor's Flail"
+  ],
+  "evasion-granting": [
+   "Chomping Kavu"
+  ],
+  "opp-exile": [
+   "Phyrexian Ingester"
+  ],
+  "drain": [
+   "Olinda the Oblivious"
+  ],
+  "attack-trigger": [
+   "Olinda the Oblivious"
+  ],
+  "etb": [
+   "Olinda the Oblivious",
+   "Steel Wrecking Ball"
+  ],
+  "tapper": [
+   "Dragon Turtle",
+   "Singing Bell Strike"
+  ],
+  "wincon": [
+   "Berserkers' Onslaught"
+  ],
+  "card-advantage": [
+   "Xanathar, Guild Kingpin",
+   "Pack Hunt"
+  ],
+  "minus-counters": [
+   "Twinblade Slasher"
+  ],
+  "removal": [
+   "Merchant of Venom"
+  ],
+  "tutor": [
+   "Pack Hunt"
+  ]
+ },
+ "missNeed": {
+  "creatures": [
+   "Luxknight Breacher"
+  ],
+  "recursion": [
+   "Mindslaver"
+  ],
+  "sac-outlet": [
+   "Blade of the Bloodchief"
+  ],
+  "tokens": [
+   "Blade of the Bloodchief"
+  ],
+  "card-draw": [
+   "Thopter Mechanic",
+   "Inspired Fire"
+  ],
+  "tribe-saga": [
+   "Chong and Lily, Nomads"
+  ],
+  "has:creature+first_strike": [
+   "Inquisitor's Flail"
+  ],
+  "tribe-goblin": [
+   "Boggart Birth Rite"
+  ]
+ },
+ "extraNeed": {
+  "discard": [
+   "Kindle the Inner Flame",
+   "Lotleth Giant",
+   "Dread Return",
+   "Boggart Birth Rite"
+  ],
+  "mill": [
+   "Kindle the Inner Flame",
+   "Dread Return",
+   "Boggart Birth Rite"
+  ],
+  "tokens": [
+   "Luxknight Breacher",
+   "Ironroot Warlord"
+  ],
+  "sac-outlet": [
+   "Guul Draz Mucklord",
+   "Thopter Mechanic"
+  ],
+  "big-creatures": [
+   "Dread Return"
+  ],
+  "graveyard-ability": [
+   "In the Presence of Ages"
+  ],
+  "extra-draw": [
+   "Thopter Mechanic",
+   "Inspired Fire"
+  ],
+  "card-draw": [
+   "Ensnaring Bridge"
+  ],
+  "enchantments": [
+   "Chong and Lily, Nomads"
+  ],
+  "has:saga": [
+   "Chong and Lily, Nomads"
+  ],
+  "saboteur": [
+   "The Wind Crystal"
+  ],
+  "graveyard": [
+   "Boggart Birth Rite"
+  ],
+  "has:goblin": [
+   "Boggart Birth Rite"
+  ]
+ }
+}

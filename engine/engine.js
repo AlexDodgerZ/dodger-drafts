@@ -36,7 +36,7 @@ export const DEFAULT_CONFIG = {
   ],
   needBoost: { fixing: 3, enabler: 2, payoff: 1, cheap: 1.5, removal: 1.5, bridge: 0.6, bridge2: 0.5, like: 0.6, rampForTop: 1, topForRamp: 0.5 },
   // Like wants like: a second crime card, another infect creature, a second mana dork (tag: copies after which it stops).
-  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-ability": 4, speed: 6, plot: 4, proliferate: 3, ring: 4, "day-night": 5, "attacks-alone": 4 },
+  likeWithLike: { ramp: 4, crime: 5, poison: 8, energy: 6, venture: 5, oil: 5, morph: 6, lessons: 4, "graveyard-ability": 4, speed: 6, plot: 4, proliferate: 3, ring: 4, "day-night": 5, "attacks-alone": 4, "charge-counters": 4 },
   // Experiments: offer-logic changes live behind a setting until an A/B run (tools/ab.mjs) earns them a default.
   latePackageLive: true,    // after the pivot window, build package bundles only around themes the pool already has (experiment 001, kept)
   maxNeedBoost: 6,          // cap on stacked need boosts for one card
@@ -70,9 +70,11 @@ export const DEFAULT_CONFIG = {
   // Colors (Alex, 4 Dec 2026: "might be pigeonholing into 2-color strategies very slightly"; experiment 014).
   flexKeep: 0.4,            // how often a flex bundle (two cards in your colors, one from outside) keeps its seat when the pool has a thread
   thirdColor: 0.5,          // when the pool has a real third color, how often the late toolkit bundle is in a main color plus that one
-  threadWeave: { rate: 0.5, three: 0.25, both: 0.5 }, // experiment 028 (Alex, 10 Dec 2026): { rate, three, both }: how often the main thread comes woven into two or three bundles instead of one bundle of three
-  landPace: [0.15, 0.35, 0.6, 0.9], // the land seat's chance by offers since a fixing land was last on offer: none, one, two, three or more (experiment 027, kept; null goes back to a flat landSeat)
-  thirdSeat: 0.7,           // from pivotUntil on, how often one ordinary bundle carries a card of the pool's third color (experiment 026, kept)
+  threadFamilies: true,     // cycle 014: tags of one family (sacrifice, graveyard, artifacts...) are one thread for "just started" and for a woven bundle's second thread
+  pickyLinks: { floor: 0.3, multi: 0.35 }, // experiment 029 (Alex, 10 Dec 2026): { floor, multi }: a link counts for as much as it is specific, and a card with several real links to the pool is preferred
+  threadWeave: { rate: 0.75, three: 0.25, both: 0.5 }, // experiment 028 (Alex, 10 Dec 2026): { rate, three, both }: how often the main thread comes woven into two or three bundles instead of one bundle of three
+  landPace: [0.2, 0.42, 0.7, 1], // the land seat's chance by offers since a fixing land was last on offer: none, one, two, three or more (experiment 027, kept; null goes back to a flat landSeat)
+  thirdSeat: 0.85,           // from pivotUntil on, how often one ordinary bundle carries a card of the pool's third color (experiment 026, kept)
   thirdStick: true,         // three nonland cards of a third color keep it the pool's third color whatever its share (experiment 026, kept)
   thirdShare: 0.4,          // a third color is real at this share of the second color's weight, with at least two cards
   triOpen: 0.1,             // how often an early open or pivot bundle is a three-color card with a land for it
@@ -98,7 +100,7 @@ export const DEFAULT_CONFIG = {
 
 const COLORS = ["W", "U", "B", "R", "G"];
 // Is-tags that describe common card properties: they support needs, but holding a few of them is not a theme.
-const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall", "interaction", "etb", "fliers", "high-toughness", "second-spell", "scry", "top-manipulation", "drain",
+const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall", "interaction", "etb", "fliers", "high-toughness", "second-spell", "scry", "top-manipulation", "drain", "extra-draw",
   "kicker", "tap-ability", "attack-trigger", "transform", "x-spells", "mill", "colorless-mana", "heroic", "discard", "bounce", "tapper", "opp-discard"]);
 // Parent tags: a card with the child tag also has the parent (see data/tags-v1.json "parents").
 export const PARENTS = { removal: "interaction", burn: "interaction", counterspell: "interaction", sweeper: "interaction", bounce: "interaction", tapper: "interaction", "opp-discard": "interaction", steal: "interaction" };
@@ -226,7 +228,7 @@ export function prepareCards(raw) {
     // Sentence by sentence (second audit): not a sentence that has a player or opponent discard, not a payoff ("whenever you
     // discard a card"), and not a cost that only takes a land ("discard a Forest card").
     if (dtext.split(/[.\n]/).some((x) => (/\bdiscard (a|one|two|three|x|that|your hand|any number)/i.test(x)
-      && !/(target|each|that|chosen|defending) (player|opponent)s? discards?|opponents? discards?|unless (they|that player) [^.]*discards?|its controller [^.]*discards?|players? each discard|whenever you (cycle or )?discard|whenever (one or more|a|an) (players?|opponents?) discards?|(each|an|target|that) opponent (may )?[^.]*\bor discards? a card|discard another card named|discard an? (Plains|Island|Swamp|Mountain|Forest|land|creature|historic|legendary|artifact|enchantment|instant|sorcery|noncreature|nonland) card/i.test(x))
+      && !/(target|each|that|chosen|defending) (player|opponent)s? (each )?discards?|opponents? (each )?discards?|opponents? who (didn't|did not) discard|unless (they|that player) [^.]*discards?|its controller [^.]*discards?|players? each discard|whenever you (cycle or )?discard|whenever (one or more|a|an) (players?|opponents?) discards?|(each|an|target|that) opponent (may )?[^.]*\bor discards? a card|discard another card named|discard an? (Plains|Island|Swamp|Mountain|Forest|land|creature|historic|legendary|artifact|enchantment|instant|sorcery|noncreature|nonland) card/i.test(x))
       || /(each player|target player) draws [^.]*then discards|each player discards/i.test(x))) is.add("discard");
     // A card that exiles what you discard fills no graveyard and takes the card from anything that wanted it there (three
     // auditors, cycle 012: Toluz brought for Woe Strider's escape; Bag of Holding, Necropotence).
@@ -310,7 +312,7 @@ export function prepareCards(raw) {
       const t = singular(m[1], TRIBES);
       // Not when it asks for two or for another one and makes none itself: it cannot pay alone (three auditors, cycle 013: Eldrazi Ravager).
       const selfPays = !/[Ss]acrifice (another|two)\b/.test(m[0]);
-      if (t && (((c.subtypes || []).some((x) => x.toLowerCase() === t.toLowerCase()) && selfPays) || new RegExp("\\b" + t + "\\b[^.\\n]{0,40}creature tokens?", "i").test(bare))) is.add("sac-outlet");
+      if (t && (((c.subtypes || []).some((x) => x.toLowerCase() === t.toLowerCase()) && selfPays) || new RegExp("\\b" + t + "\\b[^.\\n]{0,40}creature tokens?", "i").test(bare))) typedOutlets.add(c), is.add("sac-outlet");
     }
     // Graveyard-ability (Alex, Beetle example): the card does something from your own graveyard, whether it is cast from there
     // (flashback, escape, disturb), comes back by itself (unearth, embalm), or has an ability that works there.
@@ -340,7 +342,8 @@ export function prepareCards(raw) {
     if (has("Plot") || /\bplot(ted)?\b/i.test(bare)) is.add("plot");
     if (/\bAura\b/.test(ty) && !debuffAura) is.add("auras"); // a removal Aura goes on the opponent's creature (second audit)
     if (has("Cycling", "Landcycling", "Basic landcycling", "Typecycling") || /\b[a-z]*cycling \{/i.test(noRem)) is.add("cycling");
-    if (/creates? [^.\n]*\bTreasure tokens?/i.test(bare)) is.add("treasure");
+    // Not Treasure the opponent is handed (critic C04, cycle 014: Wanted Scoundrels).
+    if (bare.split(/[.\n]/).some((x) => /\bcreates? [^.]*\bTreasure tokens?/i.test(x) && !/\b(opponents?|each other player|that player) creates?\b/i.test(x))) is.add("treasure");
     // What a token does, its maker does (Alex, 4 Dec 2026: "Every Treasure maker should count as fixing. Same thing for Clues
     // and card draw, Blood and rummaging, Mutagen tokens and counters"). The rest of the list is the same reasoning applied
     // to the other tokens that do something: Gold and Landers fix, Food gains life, Maps and Incubators make counters,
@@ -795,6 +798,37 @@ export function prepareCards(raw) {
     if (/\bwhenever you exert a creature\b/i.test(bare)) want("has:creature+exert");
     if (/\badditional combat phase\b/i.test(bare)) want("attack-trigger");
     if (!c.creature && /(enchanted|equipped|target) creature[^.\n]{0,80}(must be blocked|all creatures able to block (it|enchanted creature|equipped creature|target creature) do so)/i.test(bare)) want("has:creature+deathtouch");
+    // ---- Cycle 014 (Alex's flag, 10 Dec 2026: Thopter Mechanic "cares about drawing extra cards", and Lace with Moonglove
+    // "draws extra cards", but neither was said). card-draw as a need is generic: every deck draws a card a turn. A card
+    // that counts the cards drawn in one turn asks for draws beyond that one, which is a thing a deck is built around.
+    if (/\bdraws? (a|an additional|two|three|four|X|that many|\d+) cards?\b|\bdraw cards equal\b/i.test(bare) && !/^(?:[^.\n]*\b(target|each) opponent draws?[^.\n]*\.?\s*)+$/i.test(bare)) is.add("extra-draw");
+    if (/\bsecond card each turn\b|\bdrawn (two or more|a second|your second) cards? this turn\b|\bcards? you've drawn this turn\b|\bwhenever you draw (a card|one or more cards|your)\b|\bif you've drawn (two|three) or more cards this turn\b/i.test(bare)) { swap("card-draw", null); want("extra-draw"); }
+    // charge-counters (three taggers, cycle 014; the panel on Surge Node in cycle 013): artifacts that run on charge
+    // counters. The few cards that put charge counters on other things ask for them; all of them like proliferate.
+    if (/\bcharge counters?\b/i.test(bare)) { is.add("charge-counters"); want("proliferate"); }
+    if (/charge counters? on (target|another|each|an) (artifact|permanent|noncreature)|remove (a|X|\w+) charge counters? from (an|target|another) (artifact|permanent)|\bfor each charge counter\b/i.test(bare)) want("charge-counters");
+    // death-payoff (three taggers, cycle 014): rewards creatures dying, whoever they are. A sacrifice outlet asks for one,
+    // as it already asks for things worth sacrificing.
+    if (/whenever (this creature or )?(another |a |one or more )(other )?(nontoken )?creatures? (you control )?(dies|die)\b|whenever a player sacrifices|whenever you sacrifice (a|an|another|one or more) (other )?(creature|permanent)/i.test(bare)) is.add("death-payoff");
+    else if (is.has("sac-outlet")) want("death-payoff");
+    // Freeze effects tap (two taggers under two names, cycle 014: Dragon Turtle, Singing Bell Strike).
+    if (/\btap (it and |this creature and )?(up to (one|two|three) )?(other )?target (creature|permanent|artifact)s?( an opponent controls)?[^.\n]*\.\s*(It|They|That creature|Those creatures) (doesn't|don't) untap|\bstun counters? on (up to (one|two) )?(other )?(target|each) (creature|permanent|artifact)|\b[Ee]nchanted (creature|permanent) doesn't untap during its controller's untap step/i.test(bare) && !/\bstun counters? on (target )?(creature|permanent) you control/i.test(bare)) { is.add("tapper"); is.add("interaction"); }
+    // An empty hand (three taggers and the panel, cycle 014: Cursed Scroll, Ensnaring Bridge) is reached with ways to discard.
+    if (/\bhellbent\b|\bno cards in (your )?hand\b|\bone or fewer cards in (your )?hand\b/i.test(bare)) want("discard");
+    // Critics, cycle 014. "{T}: Target creature can't attack or block this turn" shuts a creature off every turn (C02:
+    // Thundersong Trumpeter). A creature that triggers when it becomes tapped wants ways to tap it: crew, mostly (C05).
+    if (/:\s*Target creature can't (attack or block|block) this turn/i.test(bare)) { is.add("tapper"); is.add("interaction"); }
+    if (c.creature && /\bwhenever (this creature|it) becomes tapped\b/i.test(bare)) want("vehicles");
+    // ---- Pairing audit, cycle 014 ----
+    // A steal that lasts does not need a sacrifice outlet; only a borrowed creature does (three auditors: Treachery).
+    if (is.has("steal") && !/until end of turn|until your next turn|for as long as/i.test(bare)) swap("sac-outlet", null);
+    else if (/\byou control enchanted (creature|permanent)\b/i.test(bare)) swap("sac-outlet", null);
+    // A card that casts or returns other cards from the graveyard wants the graveyard filled, not cards that leave it on
+    // their own (auditors A1 and A3: Banon, Vanille, Kardur's Vicious Return).
+    if (needs.includes("graveyard-ability") && !/\b(leaves?|left) your graveyard\b/i.test(bare) && /\b(cast|play) [^.\n]{0,50}from (among cards in )?your graveyard|\breturn [^.\n]{0,60}cards? from your graveyard to (your hand|the battlefield)/i.test(bare.replace(new RegExp("return (this card|" + c.name.split(",")[0].replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")[^.\\n]*from your graveyard", "ig"), ""))) swap("graveyard-ability", needs.includes("graveyard") || needs.includes("mill") ? null : "mill");
+    // Reanimation with no limit on what comes back wants something big to bring back (auditors in cycles 013 and 014:
+    // Vigor Mortis, Writ of Return, Wake to Slaughter, Apprentice Necromancer).
+    if (/\breturn (target|up to one target|a) creature card from (your|a) graveyard to the battlefield\b/i.test(bare) && !/mana value \d+ or less/i.test(bare)) want("has:creature+mv>=5");
     // ---- Pairing audit, cycle 013 ----
     // Bringing back a creature of mana value N or less wants creatures that small (three auditors: Emptiness, which the
     // older rule missed; the plain condition is the one Alex's Abiding Grace example gives).
@@ -907,6 +941,9 @@ export function prepareCards(raw) {
       // a miracle"): a drain or a look at the top that happens once is light; one that keeps happening is not.
       if (is.has("drain") && !sents.some((x) => /loses? (\d+|X|that much|one|two|three|four|five) life|damage to (each opponent|target opponent|target player|any target|each player)/i.test(x) && recurs(x))) light.push("drain");
       if (is.has("top-manipulation")) { const topP = power((x) => /\bscry\b|\bsurveils?\b|in any order|on top of your library/i.test(x), (x) => amt(x, /(?:scry|surveils?) (\w+)/i) || 2); if (topP < 3) light.push("top-manipulation"); }
+      if (typedOutlets.has(c)) light.push("sac-outlet");
+      // Cycle 014: a draw that happens once is a light source of extra draws; one that keeps happening is not.
+      if (is.has("extra-draw") && !sents.some((x) => /\bdraws? (a|an additional|two|three|four|X|that many|\d+) cards?\b|\bdraw cards equal\b/i.test(x) && recurs(x))) light.push("extra-draw");
       if (light.length) out.light = light; }
     return out;
   });
@@ -950,6 +987,43 @@ for (let i = 0; i < 5; i++) for (let j = i + 1; j < 5; j++) pairs.push([COLORS[i
 // A hybrid card ({W/B}{W/B}{W/B}) fits a deck that has either of its colors.
 // A colorless three-color mana rock (Obelisk of Bant) fits a deck that has two of its colors.
 // A light supplier (one small mill, one loot, one token) is brought less often than one that keeps doing it (cycle 009).
+// Tags a player would call one theme (critics, cycle 014: "almost every bundle was a sacrifice bundle (engine themes
+// death-trigger, sacrifice, death-payoff, sac-outlet)"; a woven bundle whose second thread was the first one under
+// another name). A new tag of a family the pool is already in is not a new thread, and a woven bundle's second thread
+// comes from outside the family of its first.
+const FAMILIES = [["sacrifice", "sac-outlet", "death-trigger", "death-payoff"], ["graveyard", "mill", "discard", "graveyard-ability", "reanimation"],
+  ["counters", "counter-giver", "proliferate"], ["spells", "noncreature", "second-spell", "flash", "modal", "x-spells"],
+  ["artifacts", "treasure", "food", "clues", "equipment", "vehicles", "charge-counters", "colorless"], ["enchantments", "auras"],
+  ["extra-draw", "card-draw"], ["scry", "top-manipulation"], ["tapper", "tap-ability", "untap"], ["drain", "burn", "speed"], ["etb", "bounce"]];
+const FAMILY = Object.fromEntries(FAMILIES.flatMap((f) => f.map((t) => [t, f[0]])));
+export const familyOf = (t) => FAMILY[t] || (/^has:(artifact|equipment|vehicle)\b/.test(t) ? "artifacts" : t);
+// Outlets that take one creature type only (Kykar: "Sacrifice a Spirit"). They are outlets for a deck of that type and
+// light ones for everything else (three auditors, cycle 014).
+const typedOutlets = new WeakSet();
+// How specific a link through tag t is (Alex, 10 Dec 2026: "there are a lot of noncreature spells"). A tag a few hundred
+// cards supply is a real reason to put two cards together; one that a third of the pool supplies is a faint one.
+export function specOf(ix, t) {
+  if (GENERIC.has(t)) return 0.15;
+  const sp = (ix.spec ||= {});
+  if (sp[t] === undefined) { const n = themeCards(ix, t).reduce((k, c) => k + (!c.copyOf && contributes(c, t) ? 1 : 0), 0); sp[t] = clamp(800 / Math.max(1, n), 0.15, 1); }
+  return sp[t];
+}
+// Every way a card and a pool touch, as one number: what the card supplies that pool cards ask for (as much as the
+// link is specific and the supply is strong) plus what it asks for that the pool supplies. Two or more is a card
+// tied into the pool more than one way.
+export function linkScore(c, p, cfg, ix) {
+  const cache = (p.linkCache ||= new Map());
+  let s = cache.get(c.id);
+  if (s !== undefined) return s;
+  s = 0;
+  const asked = (p.asked ||= Object.keys(p.payoffs).filter((t) => !GENERIC.has(t) && !t.startsWith("devotion-")));
+  // A plain tag is supplied by the cards that carry it; only the others (has:, tribe-, card:, computed ones) need the full check.
+  const plain = (p.askedPlain ||= asked.map((t) => PLAIN_TAG(t)));
+  for (let i = 0; i < asked.length; i++) { const t = asked[i]; if (plain[i] ? c.enables.includes(t) : contributes(c, t)) s += specOf(ix, t) * supplyWeight(c, t, cfg); }
+  for (const t of c.requires) if (!GENERIC.has(t) && !t.startsWith("devotion-")) { const sup = supportFor(t, p); if (sup >= 1) s += sup >= threshold(t) * 0.5 ? 1 : 0.5; }
+  cache.set(c.id, s);
+  return s;
+}
 export function supplyWeight(c, t, cfg = DEFAULT_CONFIG) { return cfg.lightSupply && c.light && c.light.includes(t) ? cfg.lightSupply : 1; }
 export function fits(card, colors) { return card.hybrid ? card.hybrid.some((c) => colors.includes(c)) : card.two ? card.colors.filter((c) => colors.includes(c)).length >= 2 : card.colors.every((c) => colors.includes(c)); }
 function isRare(c) { return c.rarity === "rare" || c.rarity === "mythic"; }
@@ -1050,6 +1124,9 @@ function supportFor(t, p) {
   }
 }
 
+const NOT_PLAIN = new Set(["multicolor", "creatures", "big-creatures", "card-draw", "burn", "lands", "ramp", "legendary", "removal", "counterspell", "sweeper", "combat-trick", "recursion", "tutor", "fixing"]);
+// True for a tag that `contributes` answers from the card's own tag list and nothing else.
+const PLAIN_TAG = (t) => !NOT_PLAIN.has(t) && !/^(card:|has:|devotion-|tribe-)/.test(t);
 // Does card c help satisfy requirement t?
 export function contributes(c, t) {
   if (t.startsWith("card:")) return nameKey(c) === t.slice(5);
@@ -1202,7 +1279,10 @@ function needWeight(c, p, pick, cfg) {
   // not enablers", 40 offered cards that wanted mill and 4 that milled). A need the pool asks for more often than it feeds is
   // hungry: a card that feeds it gets more, and a card that only asks for it again gets nothing for sharing the need.
   const hungry = cfg.hungryFirst ? (t) => (p.hungry[t] ??= (p.payoffs[t] || 0) >= 1 && supportFor(t, p) < (p.payoffs[t] || 0)) : () => false;
-  for (const t of c.enables) { const sw = supplyWeight(c, t, cfg); if (p.demand[t]) b += nb.enabler * Math.min(1, p.demand[t] / 4) * sw; if (hungry(t)) b += cfg.hungryFirst * sw; }
+  // Experiment 029: with pickyLinks, feeding a need counts for as much as the link is specific (a noncreature spell
+  // for a card that wants noncreature spells is a faint reason; a sacrifice outlet for a card that wants one is a real one).
+  const pk = cfg.pickyLinks && p.ix ? cfg.pickyLinks : null;
+  for (const t of c.enables) { const sw = supplyWeight(c, t, cfg) * (pk ? Math.max(pk.floor, specOf(p.ix, t)) : 1); if (p.demand[t]) b += nb.enabler * Math.min(1, p.demand[t] / 4) * sw; if (hungry(t)) b += cfg.hungryFirst * sw; }
   for (const t of c.requires) if (supportFor(t, p) >= threshold(t) * 0.5) b += nb.payoff;
   if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) b += nb.cheap;
   if (pick >= 5 && c.roles.includes("removal") && !c.paperRem && p.removal < 3) b += nb.removal;
@@ -1223,6 +1303,8 @@ function needWeight(c, p, pick, cfg) {
   const touches = new Set([...c.enables.filter((t) => !BROAD_SOURCES.has(t)), ...c.requires.filter((t) => !hungry(t))].filter((t) => p.themes.has(t))).size;
   // Touching more than two themes doesn't make a card better; without the cap, cards with many tags crowd out the rest.
   let m = 1 + nb.bridge * Math.min(touches, 2) + (touches >= 2 ? nb.bridge2 : 0);
+  // ... and a card tied into the pool more than one way is preferred (capped, so cards with many tags do not crowd out the rest).
+  if (pk) m *= 1 + pk.multi * clamp(linkScore(c, p, cfg, p.ix) - 1, 0, 2);
   // Curve, creature count and rares, for cards in the player's colors.
   if (pick >= 3 && p.top.length === 2 && !c.land && fits(c, p.top)) {
     const prog = (pick / cfg.picks) * 1.3;
@@ -1350,6 +1432,7 @@ function buildBundle(state, kind, p, opts = {}) {
   const pick = state.pick;
   const plan = p.top.length === 2 ? p.top : null;
   const ix = state.ix;
+  p.ix = ix;
   const wcache = state.wcache;
   // Full weight = static part (for drawn cards, corrected for how likely they were to be drawn) x the pool-dependent part.
   const nw = (c) => {
@@ -1484,14 +1567,14 @@ function buildBundle(state, kind, p, opts = {}) {
     // card of the other thread (form W2).
     if (opts.weave && kind === "thread" && !theme.startsWith("card:")) {
       const inTh = (c) => isEnabler(c) || isPayoff(c);
-      const okTag = (t) => t !== theme && !GENERIC.has(t) && !t.startsWith("devotion-") && !t.startsWith("card:");
+      const okTag = (t) => t !== theme && !GENERIC.has(t) && !t.startsWith("devotion-") && !t.startsWith("card:") && !(cfg.threadFamilies && familyOf(t) === familyOf(theme));
       const bridges = (a) => cached("weave:" + a.id + ":" + theme + ":" + key(colors), () => {
         const out = [];
-        const take = (t, dir, list) => { let l = unseen(list).filter((c) => c !== a && !c.land && !inTh(c) && fits(c, colors)); if (l.length > 40) l = shuffle(r, l).slice(0, 40); if (l.length) out.push({ t, dir, list: l }); };
+        const take = (t, dir, list) => { let l = list.filter((c) => c !== a && !c.land && !state.seen.has(c.id) && fits(c, colors) && !inTh(c)); if (l.length > 40) l = shuffle(r, l).slice(0, 40); if (l.length) out.push({ t, dir, list: l }); };
         // What this card asks for besides the thread: cards that supply it.
-        for (const t of a.requires) if (okTag(t)) take(t, "asks", themeCards(ix, t).filter((c) => contributes(c, t)));
+        for (const t of a.requires) if (okTag(t)) take(t, "asks", ((ix.sup ||= {})[t] ||= themeCards(ix, t).filter((c) => contributes(c, t))));
         // What this card supplies besides the thread (its creature types too): cards that ask for it.
-        for (const t of new Set([...a.enables, ...(a.creature ? a.subtypes.map((x) => "tribe-" + x.toLowerCase()) : [])])) if (okTag(t) && !BROAD_SOURCES.has(t)) take(t, "feeds", (ix.theme[t] || []).filter((c) => c.requires.includes(t)));
+        for (const t of new Set([...a.enables, ...(a.creature ? a.subtypes.map((x) => "tribe-" + x.toLowerCase()) : [])])) if (okTag(t) && !BROAD_SOURCES.has(t)) take(t, "feeds", ((ix.ask ||= {})[t] ||= (ix.theme[t] || []).filter((c) => c.requires.includes(t))));
         return out;
       });
       const lead = lists.enablers.concat(lists.payoffs).filter((c) => !c.land && !state.seen.has(c.id));
@@ -1721,7 +1804,9 @@ export function nextOffer(state) {
     const owners = (t) => state.pool.filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t) || ((t.startsWith("tribe-") || isTypeWant(t)) && c.requires.includes(t)));
     // After the pivot window a thread whose cards are outside the player's two colors has been left behind.
     const th = [...seatThreads(state.pool, cfg, true)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
-    const fresh = th.filter((t) => !(state.threadsSeen || new Set()).has(t));
+    // A thread is fresh when the pool has just started on it, and a tag of a family the pool already follows is not that.
+    const seenFam = new Set([...(state.threadsSeen || new Set())].map(familyOf));
+    const fresh = th.filter((t) => !(state.threadsSeen || new Set()).has(t) && !(cfg.threadFamilies && seenFam.has(familyOf(t))));
     state.threadsSeen = new Set(th);
     if (th.length) {
       // Give up the slot that does least for the deck being built: an off-plan one first, the on-plan bundle last.
@@ -1784,6 +1869,11 @@ export function nextOffer(state) {
     }
   }
   // The land seat: one bundle of this offer, not a thread bundle, carries a fixing land.
+  // A slot can carry a seat (land, removal, third color, a nod) unless a full thread bundle has it. When every slot of
+  // the offer is woven, the first woven bundle carries seats too (cycle 014: with more weaving, drafts that saw a fixing
+  // land in two or fewer offers rose to 8% for one drafter and the removal seat began to miss).
+  const anyFree = template.some((k, i) => !threadPlan.some((x) => x.slot === i && !x.extra));
+  const seatOk = (i) => (anyFree ? !threadPlan.some((x) => x.slot === i && !x.extra) : threadPlan.some((x) => x.slot === i && x.weave));
   let landSlot = -1;
   // Experiment 027: the seat's chance goes by how long ago a fixing land was last on offer, so lands come evenly.
   if (cfg.landSeat && pick >= 1 && r() < (cfg.landPace ? cfg.landPace[Math.min(state.sinceLand ?? 1, cfg.landPace.length - 1)] : cfg.landSeat)) {
@@ -1791,22 +1881,22 @@ export function nextOffer(state) {
     // on-color land came with two off-color cards).
     const earlyOwn = cfg.landEarlyOwn && pick < 3 && p.top.length;
     const lw = { flex: 3, splash: 0, pivot: p.top.length === 2 && pick >= 3 ? 0.2 : 2, open: earlyOwn ? 0.7 : 2, spike: 1.5, toolkit: 2, plan: earlyOwn ? 4 : 2 };
-    landSlot = weightedPick(r, template.map((k, i) => i).filter((i) => !threadPlan.some((x) => x.slot === i && !x.extra)), (i) => lw[template[i]] ?? 1) ?? -1;
+    landSlot = weightedPick(r, template.map((k, i) => i).filter((i) => seatOk(i)), (i) => lw[template[i]] ?? 1) ?? -1;
   }
   // The removal seat (experiment 023): while the pool has no removal, one ordinary bundle carries one it can cast.
   let remSlot = -1;
   if (cfg.removalSeat && p.removal < 1 && p.top.length && pick >= cfg.removalSeat.from && pick <= cfg.removalSeat.until && r() < cfg.removalSeat.rate) {
     const rw = { plan: 3, toolkit: 3, flex: 2, spike: 1, open: 0.5, pivot: 0.1, splash: 0 };
-    remSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== landSlot && !threadPlan.some((x) => x.slot === i && !x.extra)), (i) => rw[template[i]] ?? 1) ?? -1;
+    remSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== landSlot && seatOk(i)), (i) => rw[template[i]] ?? 1) ?? -1;
   }
   // The third-color seat (experiment 026): from the pivot window on, a pool with a real third color sees a card of it.
   let thirdSlot = -1;
   const t3o = cfg.thirdSeat && p.top.length === 2 && pick >= cfg.pivotUntil ? realThird(p, cfg) : null;
   if (t3o && r() < cfg.thirdSeat) {
     const tw = { plan: 1, toolkit: 3, flex: 3, spike: 2, splash: 0 };
-    thirdSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== remSlot && !threadPlan.some((x) => x.slot === i && !x.extra)), (i) => tw[template[i]] ?? 1) ?? -1;
+    thirdSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== remSlot && seatOk(i)), (i) => tw[template[i]] ?? 1) ?? -1;
   }
-  const nodFor = (slot) => { const free = template.map((k, i) => i).filter((i) => !threadPlan.some((x) => x.slot === i && !x.extra)); const n = free.indexOf(slot); return n >= 0 && nods[n] ? { nod: nods[n] } : {}; };
+  const nodFor = (slot) => { const free = template.map((k, i) => i).filter((i) => seatOk(i)); const n = free.indexOf(slot); return n >= 0 && nods[n] ? { nod: nods[n] } : {}; };
   const regular = (kind, slot = -1) => {
     let k = kind;
     const cands = [];
@@ -1825,7 +1915,7 @@ export function nextOffer(state) {
       for (const use of alt ? [alt] : tp.others()) {
         for (let i = 0; i < cfg.maxAttemptsPerSlot && cands.length < cfg.candidatesPerSlot; i++) {
           // A woven bundle that took an ordinary slot still carries that slot's seats: its third card gives way to them.
-          const b = buildBundle(state, "thread", p, use.extra ? { ...use, ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null } : use);
+          const b = buildBundle(state, "thread", p, use.extra || (use.weave && !anyFree) ? { ...use, ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null } : use);
           if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
         }
         if (cands.length) break;
@@ -1888,10 +1978,11 @@ const TAG_WORDS = { spells: "instants and sorceries", tokens: "creature tokens",
   defender: "defenders", colorless: "colorless cards", untap: "untap effects", "activated-ability": "activated abilities", noncreature: "noncreature spells",
   "counter-giver": "ways to put counters on things", "time-counters": "time counters", clues: "Clues", blood: "Blood tokens", "opp-mill": "milling the opponent",
   "mana-sink": "places to spend extra mana", modal: "modal spells", "graveyard-ability": "abilities that work from the graveyard", buff: "pump effects",
-  tapper: "ways to tap creatures", ring: "the Ring", "day-night": "day and night cards", "attacks-alone": "rewards for attacking alone", drain: "ways to make the opponent lose life", "top-manipulation": "ways to set up the top of your library", fliers: "fliers", "tribe-any": "creatures of one type" };
+  tapper: "ways to tap creatures", ring: "the Ring", "extra-draw": "extra card draw", "charge-counters": "charge counters", "death-payoff": "rewards for creatures dying", "day-night": "day and night cards", "attacks-alone": "rewards for attacking alone", drain: "ways to make the opponent lose life", "top-manipulation": "ways to set up the top of your library", fliers: "fliers", "tribe-any": "creatures of one type" };
 const COLOR_WORD = { W: "white", U: "blue", B: "black", R: "red", G: "green" };
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const listWords = (a) => (a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+const nameList = (l) => (l.length <= 2 ? l.map((x) => x.name).join(" and ") : l[0].name + ", " + l[1].name + " and " + (l.length - 2) + " more");
 const colorWords = (cols) => (cols && cols.length ? cols.map((x) => COLOR_WORD[x] || x).join("-") : "colorless");
 export function tagWords(t) {
   if (TAG_WORDS[t]) return TAG_WORDS[t];
@@ -1900,67 +1991,101 @@ export function tagWords(t) {
   if (t.startsWith("tribe-")) return t.slice(6).split("|").map((k) => cap(k) + "s").join(" or ");
   if (t.startsWith("has:")) {
     const f = parseHas(t), cmp = { "<=": " or less", ">=": " or more", "=": "" }, what = { mv: "mana value", pow: "power", tou: "toughness" };
-    const types = f.filter((x) => x.k === "type" && x.w !== "card").map((x) => x.w.split("|").map((w) => (CREATURE_TYPES.has(w) || /^(treasure|food|clues?|blood)$/.test(w) ? cap(w) : w)).join(" or "));
+    const types = f.filter((x) => x.k === "type" && x.w !== "card").map((x) => { const alt = x.w.split("|").map((w) => (CREATURE_TYPES.has(w) || /^(treasure|food|clues?|blood|plains|island|swamp|mountain|forest)$/.test(w) ? cap(w) : w)); return alt.length > 2 ? alt.slice(0, -1).join(", ") + " or " + alt[alt.length - 1] : alt.join(" or "); });
     const nums = f.filter((x) => x.k !== "type").map((x) => what[x.k] + " " + x.n + cmp[x.op]);
     return (types.length ? types.join(" ") + " cards" : "cards") + (nums.length ? " with " + nums.join(" and ") : "");
   }
   return t.replace(/-/g, " ");
 }
 
-// Why one card sits in its bundle, as short clauses, strongest reason first.
-function cardWhy(c, b, pool, p, pick, cfg) {
-  const out = [], names = (l) => listWords(l.slice(0, 2).map((x) => x.name)) + (l.length > 2 ? " and " + (l.length - 2) + " more" : "");
-  const sx = b.seats || {}, real = (t) => !GENERIC.has(t) && !t.startsWith("devotion-");
-  const seen = new Set();
-  const say = (t, text) => { if (!seen.has(t)) { seen.add(t); out.push(text); } };
-  if (sx.land && sx.land.id === c.id) out.push("the land seat: one bundle carries a fixing land when none has been on offer for a pick or two");
-  if (sx.removal && sx.removal.id === c.id) out.push("the removal seat: your pool has no removal yet, so one bundle carries a removal spell you can cast");
-  if (sx.third && sx.third.id === c.id) out.push("the third-color seat: your pool already holds " + (p.colorN[sx.third.color] || 0) + " " + COLOR_WORD[sx.third.color] + " cards, so one bundle carries another");
-  if (sx.color && sx.color.id === c.id) out.push("swapped in so this bundle has a card of your main color, " + COLOR_WORD[p.top[0]]);
+// Every point of contact between one card and a pool, in words (Alex, 10 Dec 2026: "the engine notes as many potential
+// points of synergy with what's already in the pool as possible ... it should at least be tracked when I click 'why
+// this'"). links: what it supplies that pool cards ask for and what it asks for that the pool supplies, most specific
+// first, broad ones (any noncreature spell) marked as such. opens: what it asks for that nothing in the pool supplies
+// yet, which is a thread it could start.
+export function poolLinks(c, pool, p, cfg, ix) {
+  const names = nameList;
+  const real = (t) => !GENERIC.has(t) && !t.startsWith("devotion-");
+  const links = [], opens = [];
+  for (const t of new Set(pool.flatMap((x) => x.requires))) {
+    if (!real(t) || !contributes(c, t)) continue;
+    const askers = pool.filter((x) => x.requires.includes(t)), sp = ix ? specOf(ix, t) : 1, lt = c.light && c.light.includes(t);
+    links.push({ t, w: sp < 0.5 ? sp : sp * (lt ? 0.4 : 1) + 1, text: (sp < 0.5 ? "also counts as " + tagWords(t) + " for " + names(askers) + " (a broad link: many cards do)" : "supplies " + tagWords(t) + " for " + names(askers) + (lt ? " (a small or one-off source)" : "")) });
+  }
+  // A generic want (big creatures, extra mana, legendary cards) is one most decks meet by accident, so it starts no
+  // thread; but when a card in the pool is scored on it, a card that meets it is still a point of synergy worth saying.
+  for (const t of ["big-creatures", "ramp", "legendary", "burn", "card-draw"]) {
+    const askers = pool.filter((x) => x !== c && x.ps > x.pu && (x.gapNeeds || x.requires).includes(t));
+    if (askers.length && contributes(c, t)) links.push({ t, w: 0.6, text: "supplies " + tagWords(t) + " for " + names(askers) });
+  }
+  for (const t of c.requires) {
+    if (t.startsWith("devotion-")) continue;
+    const have = pool.filter((x) => contributes(x, t)), same = pool.filter((x) => x.requires.includes(t));
+    if (GENERIC.has(t)) { if (have.length >= 3 && t !== "lands") links.push({ t, w: 0.2, text: "asks for " + tagWords(t) + ": your pool has " + have.length }); continue; }
+    if (have.length) links.push({ t, w: 1 + Math.min(1, have.length / 3), text: "asks for " + tagWords(t) + ": you have " + names(have) });
+    else if (same.length) links.push({ t, w: 0.9, text: "asks for " + tagWords(t) + ", as " + names(same) + " " + (same.length === 1 ? "does" : "do") + " (nothing in your pool supplies it yet)" });
+    else if (!(t.startsWith("card:") && contributes(c, t))) opens.push("asks for " + tagWords(t));
+  }
+  for (const t in cfg.likeWithLike) {
+    if (t === "ramp" || !c.enables.includes(t) || links.some((l) => l.t === t)) continue;
+    const like = pool.filter((x) => x.enables.includes(t));
+    if (like.length) links.push({ t, w: 0.8, text: "another of your " + tagWords(t) + " cards, beside " + names(like) });
+  }
+  links.sort((a, b) => b.w - a.w);
+  return { links, opens };
+}
+
+// Why one card sits in its bundle: how it got its seat (why), every link it has with the pool (links), and the threads it
+// could start (opens).
+function cardWhy(c, b, pool, p, pick, cfg, ix) {
+  const why = [], sx = b.seats || {}, used = new Set();
+  const real = (t) => !GENERIC.has(t) && !t.startsWith("devotion-");
+  const names = nameList;
+  if (sx.land && sx.land.id === c.id) why.push("the land seat: one bundle carries a fixing land when none has been on offer for a pick or two");
+  if (sx.removal && sx.removal.id === c.id) why.push("the removal seat: your pool has no removal yet, so one bundle carries a removal spell you can cast");
+  if (sx.third && sx.third.id === c.id) why.push("the third-color seat: your pool already holds " + (p.colorN[sx.third.color] || 0) + " " + COLOR_WORD[sx.third.color] + " cards, so one bundle carries another");
+  if (sx.color && sx.color.id === c.id) why.push("swapped in so this bundle has a card of your main color, " + COLOR_WORD[p.top[0]]);
   if (sx.nod && sx.nod.id === c.id) {
     const asker = pool.find((x) => x.requires.includes(sx.nod.tag));
-    say(sx.nod.tag, "a nod to " + (asker ? asker.name : "a card you took") + ", which asks for " + tagWords(sx.nod.tag) + " and had nothing for it yet");
+    why.push("brought for " + (asker ? asker.name : "a card you took") + ", which asks for " + tagWords(sx.nod.tag) + " and had nothing for it yet"); used.add(sx.nod.tag);
   }
   for (const s of sx.support || []) if (s.id === c.id) {
     const lead = b.cards.find((x) => x.id === s.for), t = lead && mustHave(lead).find((m) => contributes(c, m));
-    if (lead) say(t || "sup:" + lead.id, "comes with " + lead.name + (t ? ", which needs " + tagWords(t) : "") + ": a build-around is never offered alone");
+    if (lead) why.push("comes with " + lead.name + (t ? ", which needs " + tagWords(t) : "") + ": a build-around is never offered alone");
   }
   if (b.weave && b.weave.with === c.id) {
     const lead = b.cards.find((x) => x.id === b.weave.lead);
-    say(b.weave.tag, b.weave.dir === "feeds" ? "the second thread: " + (lead ? lead.name : "the card beside it") + " supplies " + tagWords(b.weave.tag) + ", which this card asks for"
-      : "the second thread: it supplies " + tagWords(b.weave.tag) + ", which " + (lead ? lead.name : "the card beside it") + " asks for");
+    why.push(b.weave.dir === "feeds" ? "the second thread of this bundle: " + (lead ? lead.name : "the card beside it") + " supplies " + tagWords(b.weave.tag) + ", which this card asks for"
+      : "the second thread of this bundle: it supplies " + tagWords(b.weave.tag) + ", which " + (lead ? lead.name : "the card beside it") + " asks for");
   }
-  if (b.theme && real(b.theme)) {
-    const th = tagWords(b.theme);
-    if (b.theme.startsWith("card:")) { if (contributes(c, b.theme)) say(b.theme, "another copy for the set you started"); }
-    else if (c.requires.includes(b.theme)) say(b.theme, "asks for " + th + (b.kind === "thread" ? ", your pool's thread" : ", this bundle's theme"));
-    else if (contributes(c, b.theme)) say(b.theme, "supplies " + th + (b.kind === "thread" ? ", your pool's thread" : ", this bundle's theme"));
+  if (b.theme && real(b.theme) && !(b.weave && b.weave.with === c.id)) {
+    const th = tagWords(b.theme), where = b.kind === "thread" ? "your pool's thread" : "this bundle's theme";
+    if (b.theme.startsWith("card:")) { if (contributes(c, b.theme)) why.push("another copy for the set you started"); }
+    else if (c.requires.includes(b.theme)) { why.push("on " + where + ": it asks for " + th); used.add(b.theme); }
+    else if (contributes(c, b.theme)) { why.push("on " + where + ": it supplies " + th); }
   }
-  // What it does for cards already drafted, and what the pool already does for it.
-  for (const t of new Set(pool.flatMap((x) => x.requires))) {
-    if (!real(t) || !contributes(c, t)) continue;
-    say(t, "supplies " + tagWords(t) + " for " + names(pool.filter((x) => x.requires.includes(t))));
-    if (out.length >= 4) break;
-  }
-  for (const t of c.requires) {
-    if (!real(t)) continue;
-    const have = pool.filter((x) => contributes(x, t));
-    if (have.length) say(t, "asks for " + tagWords(t) + ", and your pool has " + names(have));
-    else if (b.cards.some((x) => x !== c && contributes(x, t))) say(t, "asks for " + tagWords(t) + ", which " + names(b.cards.filter((x) => x !== c && contributes(x, t))) + " in this bundle supplies");
-  }
-  for (const x of b.cards) if (x !== c) for (const t of x.requires) if (real(t) && contributes(c, t)) say(t, "supplies " + tagWords(t) + " for " + x.name + " in this bundle");
-  if (c.copies && !seen.has(b.theme)) out.push("a card that wants copies of itself, so it comes as a set");
+  const mates = {};
+  for (const x of b.cards) if (x !== c && x.name !== c.name) for (const t of x.requires) if (real(t) && contributes(c, t) && !(b.weave && b.weave.with === c.id && b.weave.tag === t) && t !== b.theme && (!ix || specOf(ix, t) >= 0.5)) (mates[t] ||= []).push(x);
+  for (const t in mates) why.push("supplies " + tagWords(t) + " for " + nameList(mates[t]) + " in this bundle");
+  for (const t of c.requires) if (real(t) && t !== b.theme && !t.startsWith("card:") && !pool.some((x) => contributes(x, t)) && b.cards.some((x) => x !== c && contributes(x, t))) why.push("asks for " + tagWords(t) + ", which " + names(b.cards.filter((x) => x !== c && contributes(x, t))) + " in this bundle supplies");
+  if (c.copies && !(b.theme || "").startsWith("card:")) why.push("a card that wants copies of itself, so it comes as a set");
   // Deck-shape reasons, the same ones that raise a card's weight when the bundle is filled.
-  if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) out.push("your pool has only " + p.cheap + " cheap creature" + (p.cheap === 1 ? "" : "s"));
-  if (pick >= 5 && c.roles.includes("removal") && !c.paperRem && p.removal < 3 && !(sx.removal && sx.removal.id === c.id)) out.push("your pool has only " + p.removal + " removal spell" + (p.removal === 1 ? "" : "s"));
-  if (c.roles.includes("ramp") && p.topEnd >= 2 && p.ramp < 3) out.push("mana for your " + p.topEnd + " expensive cards");
-  if (pick >= 3 && p.top.length === 2 && c.creature && fits(c, p.top) && p.planCreatures < cfg.creatureTarget * (pick / cfg.picks) * 1.3 - 1) out.push("your deck is short of creatures (" + p.planCreatures + " so far)");
-  if (c.land && c.roles.includes("fixing") && !(sx.land && sx.land.id === c.id)) out.push(p.top.length === 2 && c.colors.length === 2 && fits(c, p.top) ? "a land in exactly your two colors" : "a land that helps cast more than one color");
+  if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) why.push("your pool has only " + p.cheap + " cheap creature" + (p.cheap === 1 ? "" : "s"));
+  if (pick >= 5 && c.roles.includes("removal") && !c.paperRem && p.removal < 3 && !(sx.removal && sx.removal.id === c.id)) why.push("your pool has only " + p.removal + " removal spell" + (p.removal === 1 ? "" : "s"));
+  if (c.roles.includes("ramp") && p.topEnd >= 2 && p.ramp < 3) why.push("mana for your " + p.topEnd + " expensive cards");
+  if (pick >= 3 && p.top.length === 2 && c.creature && fits(c, p.top) && p.planCreatures < cfg.creatureTarget * (pick / cfg.picks) * 1.3 - 1) why.push("your deck is short of creatures (" + p.planCreatures + " so far)");
+  if (c.land && c.roles.includes("fixing") && !(sx.land && sx.land.id === c.id)) why.push(p.top.length === 2 && c.colors.length === 2 && fits(c, p.top) ? "a land in exactly your two colors" : "a land that helps cast more than one color");
   const off = p.top.length === 2 && !c.land && c.colors.length && !fits(c, p.top);
-  if (off && !(sx.third && sx.third.id === c.id)) out.push(b.splash && c.colors.includes(b.splash) ? "the card from outside your colors that this bundle is built to offer" : "outside your two main colors");
-  if (!out.length) out.push(c.pu >= 6 ? "strong on its own (the engine scores it " + c.pu + " of 10)" : c.pu >= 4 ? "a sound card" + (p.top.length && fits(c, p.top) ? " in your colors" : " in this bundle's colors") + " (scored " + c.pu + " of 10)" : "fills the last seat" + (p.top.length && fits(c, p.top) ? " in your colors" : "") + " (scored " + c.pu + " of 10)");
-  else if (c.pu >= 7) out.push("strong on its own (scored " + c.pu + " of 10)");
-  return out.slice(0, 3);
+  if (off && !(sx.third && sx.third.id === c.id)) why.push(b.splash && c.colors.includes(b.splash) ? "the card from outside your colors that this bundle is built to offer" : "outside your two main colors");
+  const inCol = p.top.length && fits(c, p.top) ? " in your colors" : "";
+  // With nothing else to say, the reason is the weight the card drew with: its ties to the pool, or its score.
+  const ls = pool.length && ix ? linkScore(c, p, cfg, ix) : 0;
+  if (!why.length) why.push(c.pu >= 6 ? "picked on strength: the engine scores it " + c.pu + " of 10" : ls >= 2 ? "picked for its ties to your pool, listed below (scored " + c.pu + " of 10 alone)" : ls >= 1 ? "a fit for your pool, see below (scored " + c.pu + " of 10 alone)"
+    : c.pu >= 4 ? "a sound card" + inCol + " (scored " + c.pu + " of 10)" : "fills the last seat" + inCol + " (scored " + c.pu + " of 10)");
+  else if (c.pu >= 7) why.push("strong on its own (scored " + c.pu + " of 10)");
+  const pl = pool.length ? poolLinks(c, pool, p, cfg, ix) : { links: [], opens: [] };
+  const links = pl.links.filter((l) => !used.has(l.t)).map((l) => l.text);
+  return { why: why.slice(0, 4), links: links.length > 6 ? links.slice(0, 5).concat((links.length - 5) + " more links") : links, opens: pl.opens.slice(0, 3) };
 }
 
 // The first sentence for a bundle: what kind of bundle the engine set out to build, and why that kind.
@@ -1997,7 +2122,24 @@ function bundleLead(b, pool, p, pick, cfg, why) {
 }
 const third = (b, p) => (p.top.length === 2 && b.splash && !p.top.includes(b.splash) && b.colors.includes(b.splash) ? b.splash : null);
 
-// explainOffer(state): { summary: [sentences about the pick as a whole], bundles: [{ lead, cards: [{ name, why: [clauses] }] }] }
+// What the pool is asking for, thread by thread: every want a card in the pool states, who states it, and what the pool
+// already holds for it (Alex, 10 Dec 2026: "many different potential threads are being tracked simultaneously").
+export function poolThreads(pool, p, cfg, ix, given = []) {
+  const names = nameList;
+  const rows = [];
+  for (const t of new Set(pool.flatMap((x) => x.requires))) {
+    if (GENERIC.has(t) || t.startsWith("devotion-")) continue;
+    const askers = pool.filter((x) => x.requires.includes(t)), have = pool.filter((x) => contributes(x, t) && !(askers.length === 1 && askers[0] === x));
+    const sp = ix ? specOf(ix, t) : 1;
+    rows.push({ t, w: (given.includes(t) ? 10 : 0) + askers.length * (0.5 + sp) + (askers.some((x) => x.ps > x.pu && (x.gapNeeds || x.requires).includes(t)) ? 1 : 0),
+      text: cap(tagWords(t)) + ": asked for by " + names(askers) + "; " + (have.length ? "your pool has " + have.length + " (" + names(have) + ")" : "nothing in your pool yet") + (given.includes(t) ? ". A bundle of this pick follows it" : "") + "." });
+  }
+  rows.sort((a, b) => b.w - a.w);
+  return rows.slice(0, 8).map((x) => x.text).concat(rows.length > 8 ? ["And " + (rows.length - 8) + " smaller ones."] : []);
+}
+
+// explainOffer(state): { summary: [sentences about the pick as a whole], threads: [one line per thing the pool asks for],
+//   bundles: [{ lead, cards: [{ name, why: [how it got its seat], links: [every link with the pool], opens: [threads it could start] }] }] }
 export function explainOffer(state, offer = state.offers[state.offers.length - 1]) {
   const cfg = state.cfg, pick = offer.pick, pool = state.pool.slice(0, pick * 3), p = profile(pool), why = offer.why || { threads: [], nods: [] };
   const summary = [];
@@ -2017,8 +2159,9 @@ export function explainOffer(state, offer = state.offers[state.offers.length - 1
     if (why.landSlot >= 0) summary.push("One bundle was given a fixing land; they come every few picks.");
   }
   summary.push("The engine built several candidates for each of the three slots and offered the three whose overall value sat closest together" + (why.combos ? " (out of " + why.combos + " combinations)" : "") + ", so no bundle is the obvious take.");
-  const bundles = offer.bundles.map((b) => ({ lead: bundleLead(b, pool, p, pick, cfg, why), cards: b.cards.map((c) => ({ name: c.name, why: cardWhy(c, b, pool, p, pick, cfg) })) }));
-  return { summary, bundles };
+  const bundles = offer.bundles.map((b) => ({ lead: bundleLead(b, pool, p, pick, cfg, why), cards: b.cards.map((c) => ({ name: c.name, ...cardWhy(c, b, pool, p, pick, cfg, state.ix) })) }));
+  const given = [...new Set([...offer.bundles.filter((b) => b.kind === "thread").map((b) => b.theme), ...offer.bundles.filter((b) => b.weave).map((b) => b.weave.tag)])];
+  return { summary, threads: pool.length ? poolThreads(pool, p, cfg, state.ix, given) : [], bundles };
 }
 
 // ---------- deckbuilding ----------

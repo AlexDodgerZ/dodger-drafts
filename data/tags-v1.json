@@ -79,7 +79,10 @@
   "day-night": "Has daybound or nightbound, or turns day to night (computed). Several in one deck flip together.",
   "attacks-alone": "Rewards a creature attacking alone: exalted and 'attacks alone' triggers (computed).",
   "drain": "Makes an opponent lose life without an attack getting through: 'loses N life', damage aimed at a player (computed). One-shot effects are light suppliers.",
-  "top-manipulation": "Sets up the top of your library without drawing it: scry, surveil, 'in any order', a card put back from hand (computed). A single small scry is a light supplier."
+  "top-manipulation": "Sets up the top of your library without drawing it: scry, surveil, 'in any order', a card put back from hand (computed). A single small scry is a light supplier.",
+  "extra-draw": "Draws you cards beyond the one each turn gives (computed from 'draw a card' and the like). A draw that happens once is a light supplier; one that repeats is a full one.",
+  "charge-counters": "An artifact that runs on charge counters (computed from the words).",
+  "death-payoff": "Rewards creatures dying or being sacrificed, whoever they are ('whenever a creature dies', 'whenever you sacrifice a creature'; computed)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -183,7 +186,10 @@
   "day-night": "Day and night cards: a card that asks whether it is day or night, and the daybound cards themselves (like with like).",
   "attacks-alone": "More rewards for attacking alone (like with like: they all land on one attacker).",
   "drain": "Ways to make the opponent lose life: cards that check whether an opponent lost life this turn (spectacle, bloodthirst, speed).",
-  "top-manipulation": "Ways to set up the top of your library: miracles, and cards that play or reveal the top card."
+  "top-manipulation": "Ways to set up the top of your library: miracles, and cards that play or reveal the top card.",
+  "extra-draw": "Extra card draw: cards that count the cards drawn in a turn ('your second card each turn', 'for each card you've drawn this turn', 'whenever you draw a card'). Plain card-draw stays a generic want.",
+  "charge-counters": "Charge counters: the few cards that put charge counters on other things or count them; all charge-counter cards also like proliferate.",
+  "death-payoff": "Rewards for creatures dying: asked for by sacrifice outlets, which already ask for things worth sacrificing."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -340,7 +346,10 @@
   "day-night",
   "attacks-alone",
   "drain",
-  "top-manipulation"
+  "top-manipulation",
+  "extra-draw",
+  "charge-counters",
+  "death-payoff"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -391,6 +400,9 @@
   "day-night": "cycle 013 discovery, three taggers (Burly Breaker, Tireless Hauler, Wolfkin Outcast)",
   "attacks-alone": "cycle 013 discovery, three taggers (Battlegrace Angel, Derelict Attic)",
   "drain": "cycle 013 discovery, two taggers (Lion Vulture, Chancellor of the Dross); auditor A2 on Tsagan; also one tagger in cycle 012",
-  "top-manipulation": "cycle 013 discovery, three taggers under three names (The Lunar Whale, Dark Confidant, Djinn of Wishes); panelist P2 on Terminus"
+  "top-manipulation": "cycle 013 discovery, three taggers under three names (The Lunar Whale, Dark Confidant, Djinn of Wishes); panelist P2 on Terminus",
+  "extra-draw": "Alex's flag, 10 Dec 2026 (Thopter Mechanic 'cares about drawing extra cards', Lace with Moonglove 'draws extra cards'); two taggers gave Thopter Mechanic and Inspired Fire card-draw in cycle 014",
+  "charge-counters": "cycle 014 discovery, three taggers under one name (Surge Node); the panel in cycle 013",
+  "death-payoff": "cycle 014 discovery, three taggers (Blade of the Bloodchief, Diregraf Captain, Merchant of Venom)"
  }
 }

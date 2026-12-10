@@ -1,0 +1,304 @@
+P001a | W | pays off on combat damage but already flies, so the evasion adds little
+P001b | Y | combat-damage payoff with no evasion of its own
+C001 | wrong: - | missing: -
+P002a | Y | a Dragon that triggers the attack pump
+P002b | Y | a Dragon that triggers the attack pump
+C002 | wrong: - | missing: a wide board of attackers for the +1/+0
+P003a | Y | attack trigger fires again in the extra combat
+P003b | Y | attack trigger fires again in the extra combat
+P003c | N | retrace wants spare lands in hand, not a discard outlet
+P003d | N | retrace wants spare lands in hand, not a discard outlet
+P003e | W | could bin this card early, but it reaches the graveyard by being cast anyway
+P003f | W | could bin this card early, but it reaches the graveyard by being cast anyway
+C003 | wrong: discard, mill | missing: spare land cards to retrace with; creatures with combat-damage triggers
+P004a | Y | repeatable ping to the opponent raises speed
+P004b | Y | +2 pings the opponent every turn
+C004 | wrong: - | missing: other start-your-engines cards
+P005a | Y | changeling is a Rat to offer
+P005b | Y | a Rat to offer
+C005 | wrong: - | missing: -
+P006a | Y | taps a blocker each attack, setting up the kill
+P006b | Y | repeatable tapper
+C006 | wrong: - | missing: -
+C007 | wrong: - | missing: -
+P008a | Y | X spell the trigger can find
+P008b | Y | X spell the trigger can find
+C008 | wrong: - | missing: -
+P009a | Y | Lesson to fetch
+P009b | Y | Lesson to fetch
+C009 | wrong: - | missing: cards that are good to discard (madness, flashback)
+P010a | W | works only because it is a creature entering, not as an artifact
+P010b | N | noncreature artifact never triggers the Tomb
+P010c | Y | creature token per spell triggers the Tomb repeatedly
+P010d | Y | two creatures entering
+C010 | wrong: artifacts | missing: -
+P011a | Y | a free token every attack to sacrifice
+P011b | N | another sacrifice outlet, eats creatures rather than feeding them
+P011c | Y | death trigger rewards being sacrificed
+P011d | Y | artifact creature that draws when sacrificed
+P011e | Y | Clue is an artifact to sacrifice
+P011f | Y | repeatable Clues to sacrifice
+C011 | wrong: - | missing: -
+P012a | N | sacrifices only a legendary creature as a spell cost
+P012b | W | Treachery keeps the creature forever, so no outlet is needed
+C012 | wrong: sac-outlet | missing: instants or flash cards to use the untapped lands
+P013a | Y | shrinks the board, kills X/1s
+P013b | Y | repeatable destroy
+C013 | wrong: - | missing: -
+P014a | Y | colorless creature for the Drone's mana
+P014b | Y | colorless creature for the Drone's mana
+C014 | wrong: - | missing: cards with {C} in their cost
+P015a | N | ramp, not a reward for replaying the returned land
+P015b | N | ramp, not a reward for replaying the returned land
+C015 | wrong: landfall | missing: landfall payoffs that reward replaying the land
+P016a | Y | partner it tutors
+P016c | Y | skulk on a 1-power creature is near-unblockable
+P016d | Y | flying gets it through
+C016 | wrong: - | missing: -
+P017a | Y | sacrifices the unearthed Onulet for value and life
+P017b | Y | sacrifices the artifact creature, gains extra life
+P017c | W | Blood tokens are a slow one-shot discard outlet
+P017d | W | one-shot discard on entry
+P017e | W | mills one card per turn, slow to find it
+P017f | Y | mills three every attack
+C017 | wrong: - | missing: -
+P018a | Y | attack trigger fires again in the extra combat
+P018b | W | attack trigger needs a Desert
+C018 | wrong: - | missing: -
+P019a | Y | a Food every turn to devour
+P019b | Y | makes a Food to devour
+P019c | N | not a Food
+P019d | N | not a Food
+C019 | wrong: artifacts | missing: -
+P020a | Y | noncreature spell triggers prowess
+P020b | Y | noncreature spell triggers prowess
+P020c | Y | sacrifices it to fire the death trigger
+P020d | N | sacrifices only Spirits
+C020 | wrong: - | missing: -
+P071a | Y | repeatable surveil sets the top card
+P071b | W | surveil only if a Dragon is beheld
+C071 | wrong: - | missing: a creature-heavy deck to cast off the top
+P072a | N | another speed card, but it does not make the opponent lose life
+P072b | N | another speed card, but it does not make the opponent lose life
+P072c | W | one-shot drain, Mentor wants life loss every turn
+P072d | W | one-shot damage on chapter III
+C072 | wrong: speed | missing: repeatable pings or evasive attackers to make the opponent lose life each turn
+P073a | Y | enters trigger worth copying or replaying
+P073b | Y | enters trigger worth copying or replaying
+C073 | wrong: - | missing: -
+P074a | Y | flashback card worth looting away
+P074b | Y | disturb card worth looting away
+C074 | wrong: - | missing: -
+P075a | Y | unblockable
+P075b | Y | menace
+P075c | Y | disturb card worth discarding
+P075d | Y | unearth card worth discarding
+C075 | wrong: - | missing: permanents of many colors
+P076a | Y | mills four, fills the graveyard
+P076b | Y | repeatable discard puts creatures in the graveyard
+P076c | W | one-shot discard on entry
+P076d | Y | repeatable discard outlet
+P076e | Y | mills four
+P076f | Y | mills two
+C076 | wrong: - | missing: big creatures worth reanimating
+P077a | Y | death trigger rewards the sacrifice
+P077b | Y | death trigger rewards the sacrifice
+P077c | W | Treasure only when an outlaw is sacrificed
+P077d | W | Treasure needs counters to remove
+P077e | Y | Pest token to sacrifice
+P077f | Y | leaves two Zombie tokens
+C077 | wrong: - | missing: -
+P078a | W | only Samurai or Warriors get the bonus
+P078b | Y | rewards attacking alone
+C078 | wrong: - | missing: -
+P079a | Y | Pirate is an outlaw
+P079b | Y | Rogue is an outlaw
+C079 | wrong: - | missing: -
+P080a | Y | a Mouse
+P080b | Y | changeling is a Mouse
+C080 | wrong: - | missing: creatures that reward being targeted (valiant, heroic)
+P081a | Y | token to devour
+P081b | W | token copy needs six mana and monstrosity
+P081c | Y | death trigger when devoured
+P081d | Y | death trigger when devoured
+C081 | wrong: - | missing: -
+P082a | Y | plays cards from exile
+P082b | Y | plot casts from exile
+P082c | Y | flashback casts from graveyard
+P082d | Y | exiles itself from the graveyard
+C082 | wrong: - | missing: -
+P083a | Y | sacrifices it for the Thopter
+P083b | Y | repeatable sacrifice outlet
+P083c | W | needs a Pirate and a Vehicle attacking
+P083d | W | draw only at max speed from the graveyard
+C083 | wrong: - | missing: -
+P084a | Y | Lesson for the graveyard count
+P084b | Y | Lesson for the graveyard count
+C084 | wrong: - | missing: -
+P085a | N | +0/+3 adds no power
+P085b | Y | +1/+1 raises power
+P085c | Y | discards permanents into the graveyard
+P085d | Y | repeatable discard
+P085e | Y | repeatable mill
+P085f | Y | repeatable discard
+C085 | wrong: - | missing: cheap permanents worth returning
+P086a | Y | enters trigger to repeat
+P086b | Y | enters trigger, revolt helped by deaths
+P086c | Y | repeatable sacrifice outlet
+P086d | Y | sacrifice outlet
+C086 | wrong: - | missing: -
+P087a | N | untaps creatures only, not the artifact
+P087b | N | untaps creatures only, not the artifact
+P087c | N | nothing on the Rod wants tap-ability creatures
+P087d | N | nothing on the Rod wants tap-ability creatures
+C087 | wrong: tap-ability | missing: ways to untap artifacts; dungeon payoffs
+P088a | Y | three tokens to sacrifice
+P088b | Y | two tokens to sacrifice
+P088c | Y | death trigger rewards the sacrifice
+P088d | Y | death trigger rewards the sacrifice
+C088 | wrong: - | missing: -
+P089a | W | one scry on entry
+P089b | Y | repeatable scry
+C089 | wrong: - | missing: -
+P090a | W | already flies, gains only the counter
+P090b | W | already flies, gains only the counter
+C090 | wrong: - | missing: creatures that care about +1/+1 counters
+P091a | Y | menace gets it through
+P091b | N | a flier itself, grants nothing
+C091 | wrong: - | missing: -
+P092a | Y | can discard a creature card
+P092b | Y | repeatable discard
+P092c | Y | mills two
+P092d | Y | repeatable mill
+P092e | Y | repeatable loot
+P092f | Y | repeatable loot
+C092 | wrong: - | missing: -
+P093a | Y | repeatable mill puts creatures in graveyard
+P093b | W | one-shot discard
+P093c | Y | an artifact
+P093d | Y | an artifact
+C093 | wrong: - | missing: -
+P094a | Y | enchantment to bargain
+P094b | Y | cheap enchantment to bargain
+P094c | Y | artifact to bargain
+P094d | Y | cheap artifact to bargain
+P094e | Y | token every attack to bargain
+P094f | Y | token to bargain
+C094 | wrong: - | missing: -
+P095a | Y | planeswalker
+P095b | Y | planeswalker
+C095 | wrong: - | missing: -
+P096a | Y | artifact to sacrifice, leaves a body
+P096b | Y | artifact to sacrifice
+P096c | Y | Treasure to sacrifice
+P096d | W | Treasure only if you descended
+C096 | wrong: - | missing: -
+P097a | N | you draw, not the opponent
+P097b | N | you draw, not the opponent
+C097 | wrong: extra-draw | missing: effects that make the opponent draw
+P098a | Y | mills two
+P098b | Y | puts two cards in the graveyard
+P098c | Y | repeatable discard
+P098d | W | one Blood token, one discard
+P098e | W | one-shot hand discard
+P098f | W | one loot on entry
+C098 | wrong: - | missing: -
+P099a | Y | two creature tokens
+P099b | Y | repeatable creature tokens
+C099 | wrong: - | missing: -
+P100a | Y | repeatable loot puts creatures in graveyard
+P100b | Y | surveil 2
+P100c | Y | puts several cards in the graveyard
+P100d | Y | mills three
+P100e | W | one-shot discard on entry
+P100f | W | one-shot loot on entry
+C100 | wrong: - | missing: -
+P101a | Y | escape card worth discarding
+P101b | Y | unearth card worth discarding
+C101 | wrong: - | missing: mana fixing for many colors
+P102a | Y | leaves two tokens to sacrifice
+P102b | Y | Servo to sacrifice
+P102c | Y | mills every upkeep
+P102d | Y | can mill yourself four
+P102e | Y | repeatable discard
+P102f | Y | repeatable discard
+C102 | wrong: - | missing: -
+P103a | Y | repeatable venture
+P103b | Y | venture every hit
+C103 | wrong: - | missing: dungeon-completion payoffs
+P104a | Y | changeling is a Human
+P104b | Y | a Human
+P104c | Y | changeling counts as a Doctor
+P104d | W | changeling artifact counts as a Doctor, a technicality
+C104 | wrong: - | missing: -
+P105a | Y | free sacrifice outlet
+P105b | Y | sacrifice outlet
+C105 | wrong: - | missing: -
+P106a | Y | grants flying to an attacker
+P106b | Y | grants flying
+P106c | W | castable from graveyard only at max speed
+P106d | Y | flashback card worth discarding
+C106 | wrong: - | missing: blue or red permanents
+P107a | W | one-shot sacrifice
+P107b | Y | repeatable sacrifice outlet
+C107 | wrong: - | missing: tokens to sacrifice; lands that sacrifice themselves
+P108a | Y | daybound card
+P108b | Y | day-night card
+P108c | Y | sorcery
+P108d | Y | sorcery
+C108 | wrong: - | missing: -
+P109a | Y | repeatable venture
+P109b | Y | repeatable venture
+C109 | wrong: - | missing: -
+P110a | Y | enters trigger to flicker
+P110b | Y | enters trigger to flicker
+P110c | Y | instant that targets creatures
+P110d | N | targets a player, not a creature
+C110 | wrong: - | missing: -
+P111a | Y | menace
+P111b | Y | flying
+P111c | W | tokens need lands in graveyard and lots of mana
+P111d | Y | several tokens to sacrifice
+P111e | Y | comes back after being sacrificed
+P111f | Y | death trigger when sacrificed
+C111 | wrong: - | missing: -
+P112a | Y | targeted spell
+P112b | Y | targeted Aura
+P112c | Y | targeted instant
+P112d | Y | targeted instant
+C112 | wrong: - | missing: -
+P113a | Y | mills four
+P113b | Y | mills four repeatedly
+P113c | Y | mills two
+P113d | W | mill needs Zombie combat damage
+P113e | Y | recover from graveyard
+P113f | Y | flashback from graveyard
+C113 | wrong: - | missing: -
+P114a | Y | toughness greater than power
+P114b | Y | toughness greater than power
+C114 | wrong: - | missing: cheap spells to trigger extort
+P115a | Y | a Sliver
+P115b | Y | changeling is a Sliver
+P115c | Y | repeatable discard
+P115d | Y | repeatable loot
+P115e | Y | mills three
+P115f | Y | puts four cards in graveyard
+C115 | wrong: - | missing: -
+P116a | W | extra land drop is conditional and helps the opponent too
+P116b | Y | extra land drop
+C116 | wrong: - | missing: -
+P117a | Y | plot card, rewards being cast free
+P117b | Y | plot card
+C117 | wrong: - | missing: -
+P118a | Y | repeatable discard
+P118b | Y | repeatable discard and mill
+P118c | Y | mills two every attack
+P118d | Y | repeatable discard
+P118e | Y | mills three
+P118f | Y | mills four
+C118 | wrong: - | missing: big creatures worth returning; evasive creatures to carry the cipher
+P119c | Y | the named piece it needs
+C119 | wrong: - | missing: -
+P120a | Y | makes it night
+P120b | Y | daybound card
+C120 | wrong: - | missing: -

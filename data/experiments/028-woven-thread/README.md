@@ -78,3 +78,30 @@ offers, a bundle of three in under 62%.
 What it does not do yet: the second link is whatever the lead card's tags give, weighted toward links the pool already
 has, so it is only as good as the tags. A weak link (a broad one such as "instants and sorceries") makes a bundle that
 reads as one thread card and two strangers.
+
+## Addendum, cycle 014
+
+Alex, 10 Dec 2026: "Maybe a little more weaving? Like 60-40", and "I don't think there needs to be a hard cap. You don't
+always need to have a thread that's completely about something else."
+
+- `threadWeave.rate` 0.5 -> 0.75. No cap on how many bundles the thread may touch.
+- Tags of one family are one thread (`FAMILIES`, `familyOf` in the engine; setting `threadFamilies`): a woven bundle's
+  second link has to be outside the thread's family, and a "fresh" bundle is fresh by family. Before this a sacrifice
+  thread was "woven" with death triggers and counted as two synergies.
+- When every slot is woven, the first woven bundle carries the seats (land, removal, third color). Without this a rate
+  of 0.8 broke the guardrail on drafts that see a fixing land in two or fewer offers (8% for the random drafter).
+  A fired land seat still ends with a fixing land in only 69% of ordinary bundles and 56% of woven ones, so
+  `landPace` went to `[0.2, 0.42, 0.7, 1]` and `thirdSeat` to 0.85 to make up for it. Mending the swap itself is on
+  the backlog and comes before any further rise in the rate.
+
+300 drafts per drafter (power / synergy / loyal / random), cycle 013's final engine against cycle 014's:
+
+| Measure | Cycle 013 | Cycle 014 |
+| --- | --- | --- |
+| Thread spread over two or three bundles, no bundle of three | 33.4 / 29.4 / 29.4 / 28.3% | 41.3 / 37.9 / 37.1 / 37.8% |
+| A bundle of three of the main thread | 51.8 / 55.3 / 55.1 / 56.2% | 42.5 / 50.5 / 48.3 / 46.7% |
+| Partly-on-thread bundles that hold a second synergy | about 71% | 79-80% |
+| Drafts that see a fixing land in two or fewer offers | 3.3 / 4.0 / 0.7 / 4.0% | 2.7 / 5.3 / 1.7 / 2.7% |
+
+By family the picture is less woven than by tag: a bundle of three cards of the main thread's family is on offer in
+52-57% of offers, two such bundles in 11-13%. That is about 45-55, not yet the 60-40 he asked for.

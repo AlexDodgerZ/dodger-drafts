@@ -1,0 +1,314 @@
+P001a | Y | combat damage trigger on an attacker; protection from creatures makes it connect
+P001b | Y | combat damage token trigger rewards an unblockable attacker
+C001 | wrong: - | missing: -
+P002a | Y | it is a Dragon, triggers the attack pump
+P002b | Y | it is a Dragon
+C002 | wrong: - | missing: -
+P003a | Y | attack trigger fires again in the extra combat
+P003b | Y | attack trigger fires again in the extra combat
+P003c | N | looter does not supply land cards for retrace; card discards itself via retrace
+P003d | N | one optional rummage; retrace already is the discard
+P003e | W | could bin Waves early, but casting it already puts it there
+P003f | W | could bin Waves early, but casting it already puts it there
+C003 | wrong: discard, mill | missing: extra land cards to discard for retrace; combat damage triggers
+P004a | Y | repeatable ping makes the opponent lose life each turn
+P004b | Y | +2 burns the opponent every turn
+C004 | wrong: - | missing: -
+P005a | Y | changeling is a Rat for the offering
+P005b | Y | Rat to sacrifice for the offering
+C005 | wrong: - | missing: -
+P006a | Y | taps a blocker every attack, setting up the destroy
+P006b | Y | repeatable tapper sets up the destroy
+C006 | wrong: - | missing: -
+C007 | wrong: - | missing: -
+P008a | Y | X spell the Surveyor can find
+P008b | Y | X spell the Surveyor can find
+C008 | wrong: - | missing: -
+P009a | Y | Lesson to fetch with learn
+P009b | Y | Lesson to fetch with learn
+C009 | wrong: - | missing: -
+P010a | N | card does not care about artifacts
+P010b | N | card does not care about artifacts
+P010c | Y | creature entering every spell turn animates the Tomb
+P010d | W | one-turn double entry; Tomb wants a creature entering each turn
+C010 | wrong: artifacts | missing: cheap creatures to cast each turn
+P011a | Y | free attacking token each combat to sacrifice before it vanishes
+P011b | N | competing sacrifice effect, makes one token
+P011c | Y | dies with value when sacrificed
+P011d | Y | artifact creature that draws on death
+P011e | W | one Clue, one sacrifice
+P011f | Y | repeatable Clue maker feeds the outlet
+C011 | wrong: - | missing: -
+P012a | N | counterspell, not a creature sacrifice outlet
+P012b | W | is an outlet, but a permanent steal barely needs one
+C012 | wrong: sac-outlet | missing: instants or flash spells to use the untapped mana
+P013a | Y | kills opponent X/1s, triggering counters
+P013b | Y | repeatable destroy triggers counters
+C013 | wrong: - | missing: -
+P014a | Y | colorless spell for its mana
+P014b | Y | colorless spell for its mana
+C014 | wrong: - | missing: cards with {C} in their costs
+P015a | N | Zendikon makes no use of extra lands entering
+P015b | N | Zendikon makes no use of extra lands entering
+C015 | wrong: landfall | missing: landfall payoffs for the replayed land; Aura payoffs
+P016a | Y | its named partner
+P016b | Y | skulk makes a 1/1 deathtouch nearly unblockable
+P016c | Y | flying gets Virtus to the player
+C016 | wrong: - | missing: -
+P017a | W | one-shot sacrifice, decent with unearthed Onulet
+P017b | Y | sacrifice an artifact for 4 life plus Onulet's 2
+P017c | W | a few Blood tokens can discard it
+P017d | W | one optional discard
+P017e | Y | repeatable self-mill can bin Onulet
+P017f | Y | mills three each attack
+C017 | wrong: - | missing: -
+P018a | Y | mentor fires each combat
+P018b | W | attack trigger needs a Desert
+C018 | wrong: - | missing: -
+P019a | Y | Food every turn
+P019b | Y | Food to devour
+P019c | N | card wants Food, not any artifact
+P019d | N | card wants Food, not any artifact
+C019 | wrong: artifacts | missing: -
+P020a | Y | noncreature spell triggers prowess
+P020b | Y | noncreature spell triggers prowess and grows death damage
+P020c | Y | outlet triggers the death damage on demand
+P020d | N | only sacrifices Spirits
+C020 | wrong: - | missing: -
+P121a | Y | poison counters to proliferate
+P121b | Y | poison counter to proliferate
+P121c | Y | grows with +1/+1 counters to proliferate
+P121d | Y | +1/+1 counter to proliferate
+P121e | Y | -1/-1 counters on enemies to proliferate
+P121f | W | proliferating its -1/-1 counters shrinks or kills it
+C121 | wrong: - | missing: -
+P122a | Y | colorless mana for the activation
+P122b | Y | colorless mana for the activation
+P122c | N | enter trigger needs kicker; flicker is not kicked
+P122d | Y | small but real enters trigger
+C122 | wrong: - | missing: -
+P123a | Y | small enters trigger to reuse
+P123b | Y | discard enters trigger to reuse
+C123 | wrong: - | missing: -
+P124a | Y | named meld partner
+P124c | N | not a permanent card; Vanille returns permanents
+P124d | W | a permanent to return, but its unearth is not what Vanille wants
+P124e | W | one rummage puts permanents in the yard
+P124f | W | discard outlet fills the yard slowly
+C124 | wrong: graveyard-ability | missing: -
+P125a | Y | noncreature spell adds lore counter
+P125b | Y | noncreature spell adds lore counter
+C125 | wrong: - | missing: -
+P126a | Y | mills three, likely creatures
+P126b | Y | mills three
+P126c | W | one optional rummage on death
+P126d | Y | dredge fills the graveyard
+P126e | N | only opponents can activate the discard
+P126f | Y | discard a creature every upkeep
+C126 | wrong: - | missing: big creatures worth returning
+P127a | Y | Aura targeting your creature triggers heroic
+P127b | Y | targets own creature, triggers heroic
+C127 | wrong: - | missing: -
+P128a | W | makes a creature die well, not a sacrifice
+P128b | N | payoff, not fodder
+P128c | Y | repeatable sacrifice outlet
+P128d | Y | repeatable sacrifice outlet
+C128 | wrong: - | missing: -
+P129a | Y | cheap spell before storm
+P129b | Y | cheap spell before storm
+C129 | wrong: - | missing: -
+P130a | Y | mills five, can bin the Shaman
+P130b | Y | mills two every turn
+P130c | Y | repeatable discard to bin the Shaman
+P130d | W | one hand dump
+C130 | wrong: - | missing: -
+P131a | Y | Aura targeting your creature triggers heroic
+P131b | Y | Aura targeting your creature triggers heroic
+C131 | wrong: - | missing: -
+P132a | Y | targets an opponent's creature every attack
+P132b | Y | targets an opponent's creature
+C132 | wrong: - | missing: landfall payoffs
+P133a | Y | five-mana sorcery makes a 5/5
+P133b | Y | sorcery triggers it, small token
+C133 | wrong: - | missing: expensive instants and sorceries
+P134a | Y | black creature that comes back after sacrifice
+P134b | W | a black creature, nothing more
+P134c | Y | artifact creature, extra mana on death
+P134d | Y | artifact creature, extra mana on death
+P134e | Y | big activated ability to spend the mana
+P134f | Y | X pump absorbs all the mana
+C134 | wrong: - | missing: high-mana-value black or artifact creatures
+P135a | Y | surveils permanents into the yard
+P135b | Y | big discard fills the yard
+P135c | Y | draws and returns to hand on Revenant's surveil
+P135d | Y | extra draw
+P135e | Y | discard outlet fills the yard
+P135f | Y | Blood token lets you discard and draw
+C135 | wrong: - | missing: -
+P136a | Y | taps opponent's creature
+P136b | Y | repeatable tapper
+P136c | Y | named partner, taps each combat
+C136 | wrong: - | missing: -
+P137a | Y | infect creature
+P137b | Y | toxic and corrupted payoff
+C137 | wrong: - | missing: pump spells
+P138a | W | sorcery-speed outlet only from the graveyard
+P138b | Y | repeatable creature sacrifice
+C138 | wrong: - | missing: -
+P139a | N | Gavi does not want discard costs
+P139b | N | Gavi does not want discard outlets
+P139c | Y | cycling card for free cycling
+P139d | Y | cycling card for free cycling
+P139e | Y | draws two cards
+P139f | Y | extra draw on entering
+C139 | wrong: discard | missing: -
+P140a | W | surveil one
+P140b | Y | bins two cards
+P140c | Y | repeatable looting
+P140d | Y | discards a hand into the yard
+P140e | Y | repeatable self-mill
+P140f | Y | mills three
+C140 | wrong: - | missing: -
+P141a | Y | plays cards from exile
+P141b | Y | plays cards from exile
+P141c | Y | repeatable mana sink
+P141d | Y | repeatable mana sink
+P141e | Y | flashback from graveyard
+P141f | Y | returns from graveyard for mana
+C141 | wrong: - | missing: -
+P142a | Y | surveils and returns itself from graveyard
+P142b | Y | exiles graveyard cards repeatedly
+P142c | Y | cast from graveyard, card leaves it
+P142d | Y | returns itself from graveyard
+P142e | Y | discard outlet fills the yard
+P142f | Y | discard outlet fills the yard
+C142 | wrong: - | missing: cheap creatures with enters triggers
+P143a | Y | gets +1/+1 counter to grow further
+P143b | Y | starts with a counter
+P143c | Y | Equipment for the equipped mode
+P143d | Y | Equipment for the equipped mode
+P143e | N | pump spell, not an Aura; no lasting enchant
+P143f | N | pump spell, not an Aura
+C143 | wrong: heroic | missing: Auras
+P144a | Y | Vehicle
+P144b | Y | Vehicle
+C144 | wrong: - | missing: -
+P145a | Y | enchantment entering triggers eerie
+P145b | Y | enchantment entering triggers eerie
+P145c | Y | Room to unlock
+P145d | Y | Room to unlock
+C145 | wrong: - | missing: -
+P146a | Y | Vehicle to return
+P146b | Y | Vehicle to return
+P146c | Y | repeatable looting
+P146d | Y | repeatable discard
+P146e | W | expensive surveil one
+P146f | W | discard is a cost, slight
+C146 | wrong: - | missing: creatures with no abilities; Mounts
+P147a | Y | planeswalker with loyalty counters
+P147b | Y | planeswalker with plus ability
+C147 | wrong: - | missing: proliferate
+P148a | Y | tap ability to reuse
+P148b | Y | tap ability to reuse
+C148 | wrong: - | missing: -
+P149a | Y | sacrifice outlet triggers drains
+P149b | Y | sacrifice outlet triggers drains
+P149c | Y | repeatable token maker
+P149d | W | tokens depend on multicolored permanents
+C149 | wrong: - | missing: -
+P150a | Y | named card it fetches
+C150 | wrong: - | missing: -
+P151a | Y | mills two
+P151b | Y | mills four
+P151c | Y | repeated looting
+P151d | Y | discards two each use
+C151 | wrong: - | missing: -
+P152a | Y | makes many Treasures
+P152b | Y | makes Treasures
+C152 | wrong: - | missing: -
+P153a | N | Saga is not a creature; nothing to equip
+P153b | Y | transforming creature
+P153c | Y | transforming creature
+P153d | N | Incubator is not a creature until transformed
+C153 | wrong: - | missing: -
+P154a | W | discard is exiled once Festival is out
+P154b | W | discard is exiled once Festival is out
+P154c | W | mill is exiled once Festival is out
+P154d | W | binned cards exiled once Festival is out
+P154e | Y | cheap sorcery to recast
+P154f | Y | sorcery to recast
+C154 | wrong: - | missing: -
+P155a | Y | Equipment spell draws
+P155b | Y | Equipment spell draws
+P155c | Y | Aura targeting your creature draws
+P155d | Y | targets your creature, draws
+C155 | wrong: - | missing: -
+P156a | Y | bins Scourge
+P156b | Y | mills three
+P156c | W | tokens on attack, expensive
+P156d | W | makes tokens but competes for sacrifice
+P156e | Y | discards Scourge into the yard
+P156f | N | connive only for Villains
+C156 | wrong: sacrifice | missing: creatures that die with value
+P157a | Y | puts +1/+1 counters on it
+P157b | Y | puts counters on it
+P157c | Y | proliferate adds counters
+P157d | Y | proliferate using Spawn as fodder
+C157 | wrong: - | missing: -
+P158a | Y | changeling is a Horror
+P158b | Y | Horror
+C158 | wrong: - | missing: -
+P159a | Y | combat damage payoff
+P159b | Y | combat damage payoff
+C159 | wrong: - | missing: -
+P160a | Y | cheap spell enables surge
+P160b | Y | cheap spell enables surge
+C160 | wrong: - | missing: -
+P161a | Y | combat damage payoff gains menace
+P161b | Y | combat damage payoff
+P161c | W | conditional counters
+P161d | W | gets counters but already has menace
+C161 | wrong: - | missing: -
+P162a | W | one-shot untap
+P162b | W | conditional untap
+P162c | Y | strong enters trigger to copy
+P162d | Y | strong enters trigger to copy
+C162 | wrong: - | missing: -
+P163a | Y | repeatable unblockable
+P163b | W | one-shot unblockable
+P163c | Y | Wolf
+P163d | Y | Wolf
+C163 | wrong: - | missing: -
+P164a | Y | self-mill four
+P164b | Y | repeatable self-mill
+P164c | W | random hand dump
+P164d | Y | Blood tokens let you discard
+P164e | Y | repeatable loot
+P164f | Y | loots on damage
+C164 | wrong: - | missing: sacrifice outlets to trigger recover
+P165a | W | toughness 2 draws two
+P165b | Y | toughness 5
+C165 | wrong: - | missing: creatures with toughness 5 or more
+P166a | Y | enters trigger to copy
+P166b | Y | enters trigger to copy
+C166 | wrong: - | missing: big creatures worth copying
+P167a | N | returns under opponent's control
+P167b | Y | death trigger removal
+P167c | Y | Clue and tokens to sacrifice
+P167d | Y | free token each attack
+P167e | W | an artifact, nothing extra
+P167f | W | an artifact, nothing extra
+C167 | wrong: - | missing: -
+P168a | Y | death trigger doubled
+P168b | Y | death trigger doubled
+P168c | W | one-shot outlet
+P168d | W | outlet only on the transformed side
+P168e | Y | mills creatures into the yard
+P168f | Y | bins cards
+C168 | wrong: - | missing: -
+P169a | Y | makes opponent discard
+P169b | Y | makes opponent discard
+C169 | wrong: - | missing: high-power creatures to station it
+P170a | N | it needs ways to tap itself, not tap creatures
+P170b | N | it needs ways to tap itself, not tap creatures
+C170 | wrong: tap-ability | missing: ways to tap it each turn (crew, station, convoke)

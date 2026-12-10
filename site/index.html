@@ -107,7 +107,7 @@ textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .pickflag{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:8px}
 .why{grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;font-size:14.5px;line-height:1.45}
-.why p{margin:0 0 8px}.why ul{margin:0;padding-left:18px}.why li{margin:0 0 5px}.why li b{font-weight:700}
+.why p{margin:0 0 8px}.why ul{margin:0 0 8px;padding-left:18px}.why li{margin:0 0 6px}.why li b{font-weight:700}.why .wl{margin:2px 0 0;opacity:.85}.why .wl i{font-style:normal;font-weight:600}
 .pickflag .why{flex-basis:100%;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:14px}
 .fbp{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
 .fbl{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px;font-size:13px}
@@ -361,7 +361,8 @@ function renderPool() {
 
 // "Why this?" (Alex, 10 Dec 2026): the engine's own account of an offer, built from what it recorded while making it.
 function whyBundle(x) {
-  return `<div class="why"><p>${esc(x.lead)}</p><ul>${x.cards.map((c) => `<li><b>${esc(c.name)}</b>: ${esc(c.why.join("; "))}.</li>`).join("")}</ul></div>`;
+  const more = (label, list) => (list && list.length ? `<div class="wl"><i>${label}</i> ${esc(list.join("; "))}.</div>` : "");
+  return `<div class="why"><p>${esc(x.lead)}</p><ul>${x.cards.map((c) => `<li><b>${esc(c.name)}</b>: ${esc(c.why.join("; "))}.${more("With your pool:", c.links)}${more("Could start a thread:", c.opens)}</li>`).join("")}</ul></div>`;
 }
 function renderOffer() {
   const offer = st.offers[st.offers.length - 1];
@@ -378,7 +379,7 @@ function renderOffer() {
       ${flagOpen && flagOpen.scope === "bundle" && flagOpen.i === i ? flagForm("bundle", i) : ""}</section>`).join("") +
     `<div class="pickflag">${flagOpen && flagOpen.scope === "pick" ? `<section class="bundle">${flagForm("pick", null)}</section>` : `<button class="flag" data-flag="pick" data-on="${flagged.has("pick")}">${flagged.has("pick") ? "Note on this pick · edit" : "Note on this whole pick"}</button>`}
       <button class="flag" data-why="pick" aria-expanded="${whyOpen.has("pick")}">${whyOpen.has("pick") ? "Hide why" : "Why these three?"}</button>
-      ${why && whyOpen.has("pick") ? `<div class="why">${why.summary.map((x) => `<p>${esc(x)}</p>`).join("")}</div>` : ""}</div>` +
+      ${why && whyOpen.has("pick") ? `<div class="why">${why.summary.map((x) => `<p>${esc(x)}</p>`).join("")}${why.threads.length ? `<p><b>What your pool is asking for</b> (every want the engine is tracking, biggest first):</p><ul>${why.threads.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>` : ""}</div>` +
     `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design; "Why this?" gives the engine's reasons for a bundle and "Why these three?" for the pick as a whole. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
     `<section class="tracker" id="tracker"></section>`;
   renderTracker();
