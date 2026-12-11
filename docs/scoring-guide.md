@@ -43,6 +43,7 @@ Work through these quickly, then place the card against the anchors in section 6
 1. **Body (creatures):** vanilla test. A playable vanilla creature has power + toughness ≈ 2 × mana value: 2-mana 2/2, 3-mana 3/3, 4-mana 4/4 or 3/3 flier, 5-mana 5/5. A good evergreen keyword is worth about a mana.
 2. **Effect:** what does it do beyond the body? Removal, card advantage, evasion, tempo.
 3. **Removal:** good removal costs 3 or less. Unconditional beats conditional. Bite beats fight. Exile and "can't attack or block" answer bombs; damage may not.
+   **Cost decides the score as much as the effect does** (Alex, 11 Dec 2026: "in the 7s we have cards like Feed the Serpent, Extended Absence. This is too high- a 7 for 'efficient removal' is cards like Doom Blade, Heartless Act, etc. Doom Blade and Feed the Serpent should not be judged the same just because they both can destroy creatures, the relative cost matters a lot"). Two mana or less, instant, kills nearly anything: 7. Three mana for the same clean effect: 6, or 7 as an instant with nothing holding it back. Four mana: 5 to 6. Five: 4 to 5. Six or more: 3 to 4. A point up for what the card does beyond killing one creature, a point or more down for sorcery speed, a narrow condition, damage that misses big creatures, needing a creature of your own, or an Aura. At four mana and up, 7 is for cards that do much more than remove one creature.
 4. **Card advantage:** two-for-ones and ETB value are the backbone of strong commons.
 5. **Cost and timing:** instant speed, flash, cycling and modal choices add flexibility. Sorcery speed, symmetric drawbacks and conditions subtract.
 6. **Weak patterns:** walls and purely defensive creatures, 1-mana 1/1s, counterspells, Auras that only help on your turn, 3-mana mana rocks with no upside, narrow sideboard cards.
@@ -77,8 +78,8 @@ All anchors are from the 498-card test pool. Where an anchor disagrees with your
 | 10 | None in the test pool. Historical examples: Pack Rat, Elspeth, Sun's Champion, Grave Titan. |
 | 9 | The Coming of Galactus |
 | 8 | Debris Beetle; Smaug, Wicked Worm; Beorn the Fierce; Red Hulk |
-| 7 | Stormplain Detainment; Salt Road Skirmish; Gurmag Rakshasa; Warden of the Grove |
-| 6 | Crash and Burn; Ride's End; Fuel the Flames; Riling Dawnbreaker |
+| 7 | Heartless Act and Doom Blade (Alex's fixed points for removal); Stormplain Detainment; Gurmag Rakshasa; Warden of the Grove |
+| 6 | Feed the Serpent; Extended Absence; Salt Road Skirmish (7 until the removal panel of 11 Dec 2026); Crash and Burn; Ride's End; Fuel the Flames; Riling Dawnbreaker |
 | 5 | Streaking Oilgorger; Trip Up; Sagu Pummeler; Adorned Crocodile |
 | 4 | Engine Rat; Risky Shortcut; Grim Javelineer; Clamorous Ironclad; Maximum Overdrive |
 | 3 | Pothole Mole; Mardu Devotee; Heritage Reclamation; Wingspan Stride |

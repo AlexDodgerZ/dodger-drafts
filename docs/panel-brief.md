@@ -29,6 +29,15 @@ Alex's spot-check of agent scores found three:
 
 - **Raw efficiency is underrated.** Alex, 10 Dec 2026: the Power Nine had been scored 2 to 4, and he called that way too low. Mana that costs nothing (the Moxen, Black Lotus, Sol Ring), cards for almost no mana (Ancestral Recall is a 10), an extra turn for two mana, and cheap tutors and cheap answers are strong in a 40-card deck too. A card that "does nothing by itself" but puts you a turn ahead on mana or two cards ahead is not a low score: the first-pass scorers marked such cards as if only creatures and removal counted. The sheet's references now carry the Power Nine as fixed points (Moxen and Black Lotus 9, Time Walk 9, Timetwister 8); place fast mana, tutors and card advantage against them, a step or more below where the card is slower, narrower or costs a card.
 
+- **Removal is scored by what it costs, not only by what it kills.** Alex, 11 Dec 2026: removal at four mana had been scored 7 beside removal at two, and he called that too high: "the relative cost matters a lot". His fixed points: **7 is efficient removal, Doom Blade and Heartless Act** ({1}{B}, instant, kills nearly anything). Feed the Serpent ({2}{B}{B}, instant, exile a creature or planeswalker) and Extended Absence at 7 were too high; the panel of that day put them at 6. Place every removal spell against that:
+  - two mana or less, instant, kills nearly anything: 7. Far more efficient still, or with real upside at that cost: 8.
+  - three mana for the same clean effect: 6, or 7 when it is an instant with nothing to hold it back.
+  - four mana: 5 to 6. Five mana: 4 to 5. Six or more: 3 to 4.
+  - a point up for what the card does beyond killing one creature: exile where it matters, also hits other permanent types, leaves a body or a card behind, two targets. A sweeper is a different card: judge it as a sweeper.
+  - a point or more down for sorcery speed, a condition that misses many creatures, damage that cannot kill big ones, needing a creature of your own (fight, bite), or an Aura that can be undone.
+  - 7 or more at four mana and up is for cards that do much more than remove one creature. Removal at 6 or more at four mana and up was re-read on 11 Dec 2026; removal at three mana scored 6, and cheaper removal, was not.
+  - Planeswalkers, Sagas and other permanents with a removal mode are scored as whole cards, not on this ladder. A removal spell with a discount is placed at what it usually costs.
+
 **Colors are not a need.** Score every card for a deck that is already in all of the card's colors, including three-color cards and cards with off-color activation costs (Alex's ruling). Cruel Ultimatum is a flat 7, not 3 rising to 7. Use `multicolor` only when the text itself asks for many colors (domain, converge) or the card fixes a whole mana base.
 
 **Cards that count one basic land type** ("for each Mountain you control") want a deck heavy in that color: give the gap and write the need as the matching `devotion-` tag. **A {C} in the cost** is a real need: use `colorless-mana`.

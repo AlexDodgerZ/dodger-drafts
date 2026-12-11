@@ -78,6 +78,7 @@ export const DEFAULT_CONFIG = {
   // it like Savage Swipe"). { at, spec }: a card worth `at` or less to this pool is offered only beside a bundle-mate or a
   // pool card it is specifically tied to; a tie through a plain tag counts when its specificity is `spec` or more. null = off.
   weakNeedsReason: { at: 3, spec: 0.25 },
+  companions: { need: 24, bundles: 2 }, // experiment 033 (kept; Alex, 11 Dec 2026): { need, bundles }: a companion is offered only while a deck that follows its rule can still be drafted (cards of the pool that follow it, plus three a pick to come, reach `need`), and once one is in the pool `bundles` bundles of each offer are made wholly of cards that follow it
   seatKept: true,           // experiment 031 (kept): among a slot's candidates, those that hold the slot's seat card are the ones offered, and the slot builds until it has a full set of them
   landPace: [0.12, 0.28, 0.5, 0.8], // the land seat's chance by offers since a fixing land was last on offer: none, one, two, three or more (experiment 027, kept; null goes back to a flat landSeat)
   thirdSeat: 0.7,           // from pivotUntil on, how often one ordinary bundle carries a card of the pool's third color (experiment 026, kept)
@@ -952,6 +953,14 @@ export function prepareCards(raw) {
     if (fix !== undefined) out.fix = fix;
     if (strong.length) out.strong = strong;
     if (copies) out.copies = copies;
+    // A companion's deckbuilding rule (Alex, 11 Dec 2026: "The engine does need to be aware that companions have very strict
+    // deckbuilding requirements"). The rule is kept as its own words; followsCompanion reads it.
+    { const cm = text.match(/Companion — ([^(\n]*)/); if (cm) out.companion = cm[1].trim(); }
+    // An activated ability of the card's own (Zirda's rule): a cost and a colon outside reminder text and quotes, a
+    // loyalty ability, or a keyword that is one (equip, crew, cycling). Mana abilities count. Known misses: abilities
+    // a card only grants to itself in quotes.
+    if (/^[^:"\n]*(\{[^}]+\}|\b(Sacrifice|Discard|Pay|Exile|Remove|Tap|Return|Reveal)\b)[^:"\n]*:/m.test(text.replace(/\([^)]*\)/g, "")) || /Planeswalker/.test(ty)
+      || (c.keywords || []).some((k) => /^(Equip|Crew|Cycling|\w+cycling|Level Up|Outlast|Fortify|Reconfigure|Unearth|Ninjutsu|Scavenge|Embalm|Eternalize|Encore|Channel|Boast|Bloodrush|Transmute|Forecast|Reinforce|Transfigure|Craft|Station|Saddle|Adapt|Monstrosity|Exhaust)$/i.test(k))) out.act = true;
     if (pw) out.pairWith = "card:" + pw[1].trim().replace(/ /g, "_");
     if (changeling) out.changeling = true;
     if (makes.length) out.makes = makes;
@@ -1126,6 +1135,36 @@ export function bareWeak(c, bundle, p, cfg, ix, wk = cfg.weakNeedsReason || WEAK
   if (c.land || (sx.land && sx.land.id === c.id) || (sx.removal && sx.removal.id === c.id) || (sx.third && sx.third.id === c.id)) return false;
   return isWeak(c, p, cfg, wk) && !weakReason(c, bundle.cards, p, cfg, ix, wk);
 }
+// ---- Companions (experiment 033) ----
+// Does a card follow a companion's deckbuilding rule? `rule` is the companion's own sentence; `pool` matters only for the
+// rules that depend on the rest of the deck (one shared card type, different names).
+const COMPANION_TYPES = ["cat", "elemental", "nightmare", "dinosaur", "beast"];
+const frontType = (c) => (c.type || "").split(" // ")[0];
+const isPerm = (c) => !/Instant|Sorcery/.test(frontType(c));
+export function sharedType(pool) {
+  const n = {};
+  for (const c of pool) if (!c.land && !c.companion) for (const t of ["Creature", "Artifact", "Enchantment", "Instant", "Sorcery", "Planeswalker"]) if (frontType(c).includes(t)) n[t] = (n[t] || 0) + 1;
+  return Object.keys(n).sort((a, b) => n[b] - n[a])[0] || "Creature";
+}
+export function followsCompanion(rule, c, pool = []) {
+  if (c.companion === rule) return true;
+  if (/Cat, Elemental, Nightmare, Dinosaur, or Beast/.test(rule)) return !c.creature || !!c.changeling || (c.subtypes || []).some((t) => COMPANION_TYPES.includes(t.toLowerCase()));
+  if (/more than one of the same mana symbol/.test(rule)) { const sy = (c.cost || "").split(" // ")[0].match(/\{[^}]+\}/g) || []; return new Set(sy).size === sy.length; }
+  if (/mana value 3 or greater/.test(rule)) return !!c.land || c.cmc >= 3;
+  if (/odd mana values/.test(rule)) return !!c.land || c.cmc % 2 === 1;
+  if (/even mana values/.test(rule)) return c.cmc % 2 === 0;
+  if (/shares a card type/.test(rule)) return !!c.land || frontType(c).includes(sharedType(pool));
+  if (/expansion symbol/.test(rule)) return c.rarity === "common";
+  if (/permanent card[^.]*mana value 2 or less/.test(rule)) return !isPerm(c) || c.cmc <= 2;
+  if (/permanent card[^.]*activated ability/.test(rule)) return !isPerm(c) || !!c.act || !!c.land;
+  if (/different name/.test(rule)) return !c.copyOf && !pool.some((x) => x !== c && x.id !== c.id && x.name === c.name);
+  return true; // twenty cards over the minimum: any card follows it
+}
+export const companionWords = (rule) => rule.replace(/^(Each|No|Your) /, (m) => m.toLowerCase()).replace(/ in your starting deck/, "").replace(/your starting deck contains /, "the deck holds ").replace(/\.$/, "");
+// How many nonland cards of the pool follow the rule, and whether a deck that follows it can still be drafted: those
+// cards plus three for every pick to come (one bundle a pick) have to reach cfg.companions.need.
+export function companionFit(rule, pool) { return pool.filter((c) => !c.land && c.companion !== rule && followsCompanion(rule, c, pool)).length; }
+export function companionOpen(rule, pool, picksLeft, cfg = DEFAULT_CONFIG) { return companionFit(rule, pool) + 3 * picksLeft >= ((cfg.companions && cfg.companions.need) || 24); }
 export function fits(card, colors) { return card.hybrid ? card.hybrid.some((c) => colors.includes(c)) : card.two ? card.colors.filter((c) => colors.includes(c)).length >= 2 : card.colors.every((c) => colors.includes(c)); }
 function isRare(c) { return c.rarity === "rare" || c.rarity === "mythic"; }
 function pipsOf(c, color) { return ((c.cost || "").split(" // ")[0].match(new RegExp(`\\{[^}]*${color}[^}]*\\}`, "g")) || []).length; }
@@ -1878,6 +1917,34 @@ function buildBundle(state, kind, p, opts = {}) {
   // most thread bundles woven, offers continuing the main thread fell to the 80% guardrail).
   // (Not when the swap was a seat's: when every slot is woven this bundle is where the land or removal spell goes.)
   if (weave && weave.form === "W1" && !opts.extra && theme && !(seats.land || seats.removal || seats.third) && !continuesThread(chosen, theme)) return null;
+  // Experiment 033: companions. A companion is offered only while its rule can still be followed. A bundle that holds an
+  // open companion, or that this offer builds for a pool that holds one (opts.comp), is made of cards that follow the rule:
+  // each card that does not gives its place to one of the same kind, as near in cost as the rule allows and no rarer.
+  let compRule = null, compOk = false;
+  if (cfg.companions) {
+    const fresh = chosen.find((c) => c.companion && !state.pool.includes(c));
+    if (fresh && !companionOpen(fresh.companion, state.pool, cfg.picks - pick - 1, cfg)) return null;
+    compRule = opts.comp ? opts.comp.companion : fresh ? fresh.companion : null;
+    if (compRule) {
+      const cpool = [...state.pool, ...(fresh ? [fresh] : [])];
+      const ok = (x, rest) => followsCompanion(compRule, x, [...cpool, ...rest]);
+      for (let i = 0; i < chosen.length; i++) {
+        const was = chosen[i];
+        const rest = chosen.filter((x) => x !== was);
+        if (ok(was, rest) || was === fresh) continue;
+        const from = was.land ? cached("lands", () => unseen(ix.lands)).filter((l) => l.roles.includes("fixing") === was.roles.includes("fixing") && (!l.colors.length || l.colors.every((x) => colors.includes(x)))) : inColors(colors).filter((x) => !x.land && x.creature === was.creature);
+        const list = from.filter((x) => !chosen.includes(x) && !x.companion && (!isRare(x) || isRare(was)) && ok(x, rest)
+          && !mustHave(x).some((m) => supportFor(m, p) === 0 && !rest.some((o) => contributes(o, m))));
+        const sw = weightedPick(r, list, (x) => (x.land ? 1 : nw(x)) / (1 + Math.abs(x.cmc - was.cmc)));
+        if (!sw) continue;
+        chosen[i] = sw;
+        if (lonelyNeedy(chosen, p).alone.length || needyUnsupported(chosen, null, cfg, p).length || (kind === "thread" && !weave && !continuesThread(chosen, theme))
+          || (weave && (was.id === weave.lead || was.id === weave.with))
+          || ["land", "removal", "third", "nod"].some((k) => seats[k] && seats[k].id === was.id)) chosen[i] = was;
+      }
+      compOk = chosen.every((x, i) => ok(x, chosen.filter((y) => y !== x)));
+    }
+  }
   // Experiment 032: a weak card with nothing that specifically works with it gives its place to a card of the same kind
   // and about the same cost that is either not weak or has such a tie ("a 2 drop with abilities" in place of Grizzly Bears).
   // The card that comes instead is no rarer than the one it replaces: without that the synergy drafter's decks with 2 to 5
@@ -1890,7 +1957,7 @@ function buildBundle(state, kind, p, opts = {}) {
       const was = chosen[i];
       if (!bare(was, chosen) || (seats.nod && seats.nod.id === was.id)) continue; // a nod answers what a just-taken card points at: it stays
       const rest = chosen.filter((x) => x !== was);
-      const list = inColors(colors).filter((x) => !x.land && !chosen.includes(x) && x.creature === was.creature && Math.abs(x.cmc - was.cmc) <= 1 && (cfg.weakNeedsReason.rarer || !isRare(x) || isRare(was)) && !bare(x, [...rest, x])
+      const list = inColors(colors).filter((x) => !x.land && !chosen.includes(x) && x.creature === was.creature && Math.abs(x.cmc - was.cmc) <= 1 && (cfg.weakNeedsReason.rarer || !isRare(x) || isRare(was)) && (!compRule || followsCompanion(compRule, x, [...state.pool, ...rest])) && !bare(x, [...rest, x])
         && !mustHave(x).some((m) => supportFor(m, p) === 0 && !rest.some((o) => contributes(o, m))));
       const sw = weightedPick(r, list, (x) => nw(x) / (1 + Math.abs(x.cmc - was.cmc)));
       if (sw) {
@@ -1904,6 +1971,7 @@ function buildBundle(state, kind, p, opts = {}) {
   }
   const built = { kind, style, colors, splash, theme, cards: chosen };
   if (cfg.weakNeedsReason) built.bare = bareN;
+  if (compRule) built.comp = { rule: compRule, ok: compOk && chosen.every((x) => followsCompanion(compRule, x, [...state.pool, ...chosen.filter((y) => y !== x)])) };
   const here = (x) => x && chosen.some((c) => c.id === x.id);
   built.seats = { support: (seats.support || []).filter(here), nod: here(seats.nod) ? seats.nod : null, color: here(seats.color) ? seats.color : null, removal: here(seats.removal) ? seats.removal : null, third: here(seats.third) ? seats.third : null, land: here(seats.land) ? seats.land : null };
   if (weave) { if (!chosen.some((c) => c.id === weave.lead) || !chosen.some((c) => c.id === weave.with)) return null; built.weave = weave; } // a later swap took the pair apart
@@ -2051,13 +2119,25 @@ export function nextOffer(state) {
     const tw = { plan: 1, toolkit: 3, flex: 3, spike: 2, splash: 0 };
     thirdSlot = weightedPick(r, template.map((k, i) => i).filter((i) => i !== remSlot && seatOk(i)), (i) => tw[template[i]] ?? 1) ?? -1;
   }
+  // Companions (experiment 033): while the pool holds a companion whose rule can still be followed, some bundles of the
+  // offer are made wholly of cards that follow it, so the drafter can keep to it for the rest of the draft if they want to.
+  let comp = null, compSlots = [];
+  if (cfg.companions) {
+    comp = state.pool.find((c) => c.companion && companionOpen(c.companion, state.pool, cfg.picks - pick, cfg)) || null;
+    if (comp) {
+      const cw = { plan: 6, toolkit: 5, spike: 4, flex: 2, open: 1, splash: 0.5, pivot: 0 };
+      compSlots = template.map((k, i) => i).sort((a, b) => (cw[template[b]] ?? 1) - (cw[template[a]] ?? 1) || a - b).slice(0, cfg.companions.bundles ?? 2);
+    }
+  }
+  const withComp = (o, slot) => (comp && compSlots.includes(slot) ? { ...o, comp } : o);
+  const compHeld = (cands, slot) => { if (!comp || !compSlots.includes(slot)) return cands; const h = cands.filter((b) => b.comp && b.comp.ok); return h.length ? h : cands; };
   const nodFor = (slot) => { const free = template.map((k, i) => i).filter((i) => seatOk(i)); const n = free.indexOf(slot); return n >= 0 && nods[n] ? { nod: nods[n] } : {}; };
   const regular = (kind, slot = -1) => {
     let k = kind;
     const cands = [];
     for (let tries = 0; tries < 3 && !cands.length; tries++, k = fallback[k]) {
       for (let i = 0; i < cfg.maxAttemptsPerSlot && heldCount(cands, slot) < cfg.candidatesPerSlot; i++) {
-        const b = buildBundle(state, k, p, { ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null });
+        const b = buildBundle(state, k, p, withComp({ ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null }, slot));
         if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
       }
     }
@@ -2084,7 +2164,7 @@ export function nextOffer(state) {
       for (const use of alt ? [alt] : tp.others()) {
         for (let i = 0; i < cfg.maxAttemptsPerSlot && heldCount(cands, slot) < cfg.candidatesPerSlot; i++) {
           // A woven bundle that took an ordinary slot still carries that slot's seats: its third card gives way to them.
-          const b = buildBundle(state, "thread", p, use.extra || (use.weave && !anyFree) ? { ...use, ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null } : use);
+          const b = buildBundle(state, "thread", p, withComp(use.extra || (use.weave && !anyFree) ? { ...use, ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null } : use, slot));
           if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
         }
         if (cands.length) break;
@@ -2093,8 +2173,9 @@ export function nextOffer(state) {
     }
     const kept = keepSeats(cands.length ? cands : regular(kind, slot), slot);
     // Experiment 032: when any candidate has no bare weak card, only those are offered.
-    const clean = cfg.weakNeedsReason ? kept.filter((b) => !b.bare) : kept;
-    return clean.length ? clean : kept;
+    const held = compHeld(kept, slot);
+    const clean = cfg.weakNeedsReason ? held.filter((b) => !b.bare) : held;
+    return clean.length ? clean : held;
   });
   const combine = () => {
     const out = [];
@@ -2115,7 +2196,7 @@ export function nextOffer(state) {
   // Thread bundles draw on a small set of cards and can collide with each other: give the slots back, last first, until an offer exists.
   for (const tp of threadPlan.slice().reverse()) {
     if (combos.length) break;
-    slots[tp.slot] = keepSeats(regular(template[tp.slot], tp.slot), tp.slot);
+    slots[tp.slot] = compHeld(keepSeats(regular(template[tp.slot], tp.slot), tp.slot), tp.slot);
     combos = combine();
   }
   if (!combos.length) throw new Error("could not build an offer at pick " + pick);
@@ -2126,7 +2207,7 @@ export function nextOffer(state) {
   for (const n of nods) if (chosen.bundles.some((b) => b.cards.some((c) => contributes(c, n.tag)))) state.nodded.add(n.tag);
   const offer = { pick, template, bundles: chosen.bundles, spread: chosen.spread };
   // What decided this offer, kept for explainOffer (the site's "Why this?").
-  offer.why = { threads: threadPlan.map((x) => ({ slot: x.slot, theme: x.theme, weave: x.weave || null })), nods: nods.map((n) => n.tag), landSlot, remSlot, thirdSlot, third: t3o, combos: combos.length, close: ok.length };
+  offer.why = { threads: threadPlan.map((x) => ({ slot: x.slot, theme: x.theme, weave: x.weave || null })), nods: nods.map((n) => n.tag), landSlot, remSlot, thirdSlot, third: t3o, combos: combos.length, close: ok.length, companion: comp ? { id: comp.id, name: comp.name, slots: compSlots } : null };
   for (const b of chosen.bundles) if (b.weave) state.wovenTags = [...(state.wovenTags || []), b.weave.tag].slice(-4); // the last few second threads, so the next woven bundles try others
   state.sinceLand = chosen.bundles.some((b) => b.cards.some((c) => c.land && c.roles.includes("fixing"))) ? 0 : (state.sinceLand ?? 1) + 1;
   state.offers.push(offer);
@@ -2321,6 +2402,16 @@ export function poolThreads(pool, p, cfg, ix, given = []) {
 
 // explainOffer(state): { summary: [sentences about the pick as a whole], threads: [one line per thing the pool asks for],
 //   bundles: [{ lead, cards: [{ name, why: [how it got its seat], links: [every link with the pool], opens: [threads it could start] }] }] }
+// What a bundle has to do with a companion: it follows the rule of one the pool holds, or it brings one.
+const followsAll = (rule, b, pool) => b.cards.every((c) => followsCompanion(rule, c, [...pool, ...b.cards.filter((x) => x !== c)]));
+function compLead(b, pool, pick, cfg, why) {
+  const held = why.companion ? pool.find((c) => c.id === why.companion.id) : null;
+  if (held && followsAll(held.companion, b, pool)) return " Every card in it follows " + held.name + "'s rule (" + companionWords(held.companion) + ").";
+  if (!b.comp) return "";
+  const fresh = b.cards.find((c) => c.companion === b.comp.rule && !pool.includes(c));
+  if (fresh) return " " + fresh.name + " is a companion: " + companionWords(fresh.companion) + ". " + companionFit(fresh.companion, pool) + " of your " + pool.filter((c) => !c.land).length + " cards follow that, and with " + (cfg.picks - pick - 1) + " picks to come a deck that follows it can still be drafted" + (b.comp.ok ? "; the cards beside it follow it too." : ".");
+  return "";
+}
 export function explainOffer(state, offer = state.offers[state.offers.length - 1]) {
   const cfg = state.cfg, pick = offer.pick, pool = state.pool.slice(0, pick * 3), p = profile(pool), why = offer.why || { threads: [], nods: [] };
   const summary = [];
@@ -2339,9 +2430,13 @@ export function explainOffer(state, offer = state.offers[state.offers.length - 1
     if (why.remSlot >= 0) summary.push("Your pool has no removal, so one bundle was given a removal spell.");
     if (why.thirdSlot >= 0 && why.third) summary.push("Your pool has real " + COLOR_WORD[why.third] + " cards beside its two main colors, so one bundle carries another.");
     if (why.landSlot >= 0) summary.push("One bundle was given a fixing land; they come every few picks.");
+    if (why.companion) {
+      const cc = pool.find((x) => x.id === why.companion.id), n = cc ? offer.bundles.filter((b) => followsAll(cc.companion, b, pool)).length : 0;
+      if (cc) summary.push("You hold " + cc.name + ", a companion: " + companionWords(cc.companion) + ". " + companionFit(cc.companion, pool) + " of your cards follow that so far. " + (n ? (n === 1 ? "One bundle" : n + " bundles") + " this pick " + (n === 1 ? "is" : "are") + " made only of cards that follow it, so you can keep to it if you want to; the rest go where the pool points." : "No bundle that follows it could be built this pick."));
+    }
   }
   summary.push("The engine built several candidates for each of the three slots and offered the three whose overall value sat closest together" + (why.combos ? " (out of " + why.combos + " combinations)" : "") + ", so no bundle is the obvious take.");
-  const bundles = offer.bundles.map((b) => ({ lead: bundleLead(b, pool, p, pick, cfg, why), cards: b.cards.map((c) => ({ name: c.name, ...cardWhy(c, b, pool, p, pick, cfg, state.ix) })) }));
+  const bundles = offer.bundles.map((b) => ({ lead: bundleLead(b, pool, p, pick, cfg, why) + compLead(b, pool, pick, cfg, why), cards: b.cards.map((c) => ({ name: c.name, ...cardWhy(c, b, pool, p, pick, cfg, state.ix) })) }));
   const given = [...new Set([...offer.bundles.filter((b) => b.kind === "thread").map((b) => b.theme), ...offer.bundles.filter((b) => b.weave).map((b) => b.weave.tag)])];
   return { summary, threads: pool.length ? poolThreads(pool, p, cfg, state.ix, given) : [], bundles };
 }
