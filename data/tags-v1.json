@@ -82,7 +82,8 @@
   "top-manipulation": "Sets up the top of your library without drawing it: scry, surveil, 'in any order', a card put back from hand (computed). A single small scry is a light supplier.",
   "extra-draw": "Draws you cards beyond the one each turn gives (computed from 'draw a card' and the like). A draw that happens once is a light supplier; one that repeats is a full one.",
   "charge-counters": "An artifact that runs on charge counters (computed from the words).",
-  "death-payoff": "Rewards creatures dying or being sacrificed, whoever they are ('whenever a creature dies', 'whenever you sacrifice a creature'; computed)."
+  "death-payoff": "Rewards creatures dying or being sacrificed, whoever they are ('whenever a creature dies', 'whenever you sacrifice a creature'; computed).",
+  "empty-hand": "Wants your hand empty or nearly so: hellbent, \"no cards in hand\" (computed from the words). Like with like."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -349,7 +350,8 @@
   "top-manipulation",
   "extra-draw",
   "charge-counters",
-  "death-payoff"
+  "death-payoff",
+  "empty-hand"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -403,6 +405,7 @@
   "top-manipulation": "cycle 013 discovery, three taggers under three names (The Lunar Whale, Dark Confidant, Djinn of Wishes); panelist P2 on Terminus",
   "extra-draw": "Alex's flag, 10 Dec 2026 (Thopter Mechanic 'cares about drawing extra cards', Lace with Moonglove 'draws extra cards'); two taggers gave Thopter Mechanic and Inspired Fire card-draw in cycle 014",
   "charge-counters": "cycle 014 discovery, three taggers under one name (Surge Node); the panel in cycle 013",
-  "death-payoff": "cycle 014 discovery, three taggers (Blade of the Bloodchief, Diregraf Captain, Merchant of Venom)"
+  "death-payoff": "cycle 014 discovery, three taggers (Blade of the Bloodchief, Diregraf Captain, Merchant of Venom)",
+  "empty-hand": "cycles 014 and 015 discovery, all three taggers both times (hellbent cards)"
  }
 }

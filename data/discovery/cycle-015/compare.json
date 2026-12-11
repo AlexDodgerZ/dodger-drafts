@@ -1,0 +1,369 @@
+{
+ "run": "cycle-015",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 2,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "firebreathing",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Fearless Pup",
+    "Slithering Shade",
+    "Lightning Berserker",
+    "Miner's Bane"
+   ],
+   "defs": [
+    "T1: a creature that pumps itself repeatedly for mana ({R}: +1/+0, boast pump, {B}: +1/+1); sources: activated \"this creature gets +N/+N\" with a mana cost; use: decks want a few as late-game mana sinks, best in heavy single-color decks",
+    "T3: a creature with a repeatable, uncapped mana pump on itself (\"{R}: gets +1/+0\"); sources: text \"{cost}: this creature gets +N/+\" with no once-per-turn limit; use: child of mana-sink, decks want a couple to spend spare mana"
+   ]
+  },
+  {
+   "tag": "any-counters",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Gilded Scuttler",
+    "Rhox Pummeler",
+    "Skyship Plunderer (needs)",
+    "T'Pol, Vulcan Representative",
+    "Haphazard Bombardment"
+   ],
+   "defs": [
+    "T3: puts counters other than +1/+1 counters (stun, shield, aim, energy, oil, loyalty, lore...); sources: text \"put a ... counter\" where it isn't +1/+1, plus shield/stun/aim words; use: proliferate and counter-doubling cards (Skyship Plunderer) need it, so it's the supply side of proliferate"
+   ]
+  },
+  {
+   "tag": "misc-counters",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Gilded Scuttler",
+    "Rhox Pummeler",
+    "Skyship Plunderer (needs)",
+    "T'Pol, Vulcan Representative"
+   ],
+   "defs": [
+    "T2: puts or carries counters other than +1/+1 or -1/-1 that matter in play (shield, stun, aim, lore, ice...); sources: text \"<word> counter\" where the word is not +1/+1, -1/-1, loyalty, energy or poison; use: what proliferate and counter-copying cards like Skyship Plunderer need, and a supplier for them"
+   ]
+  },
+  {
+   "tag": "use-opp-cards",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Ashiok, Nightmare Weaver",
+    "Hedonist's Trove",
+    "Draugr Necromancer"
+   ],
+   "defs": [
+    "T1: lets you cast, play or put onto the battlefield cards your opponent owns (Ashiok, Hedonist's Trove, Draugr Necromancer, Theft of Dreams effects); sources: text \"cards your opponents own\", \"exiled with\" + opponent's library/graveyard + cast/put onto the battlefield; use: like with like, and it pairs with opp-mill/opp-exile suppliers that feed it"
+   ]
+  },
+  {
+   "tag": "stall",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Gisela, Blade of Goldnight",
+    "Forbidding Spirit",
+    "Crystal Barricade"
+   ],
+   "defs": [
+    "T1: slows the opponent's attacks to buy time: attack taxes, fogs, big walls, damage prevention; sources: text \"can't attack you unless\", \"prevent all combat damage\", defender with high toughness; use: big-creature/late-game decks want a few; the \"ways to delay the game\" Alex mentioned"
+   ]
+  },
+  {
+   "tag": "attack-wide",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Meddling Youths"
+   ],
+   "defs": [
+    "T1: rewards attacking with several creatures at once (battalion, \"attack with three or more creatures\", \"whenever you attack\" counts); sources: text \"attack with two/three or more creatures\", battalion; use: needs tokens/creatures, and like wants like in an aggressive go-wide deck"
+   ]
+  },
+  {
+   "tag": "play-from-top",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Johann, Apprentice Sorcerer"
+   ],
+   "defs": [
+    "T1: lets you play or cast cards from the top of your library (Johann, Future Sight, Bolas's Citadel, Garruk's Horde); sources: text \"from the top of your library\" + cast/play; use: needs top-manipulation, and needs a high density of the castable card type"
+   ]
+  },
+  {
+   "tag": "damage-amplifier",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Gisela, Blade of Goldnight"
+   ],
+   "defs": [
+    "T1: doubles or adds to damage you deal (Gisela, Torbran, Fiery Emancipation, Furnace of Rath); sources: text \"deals double that damage\", \"that much damage plus\"; use: needs burn/drain sources, decks want one or two"
+   ]
+  },
+  {
+   "tag": "hideaway",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Smuggler's Buggy"
+   ],
+   "defs": [
+    "T3: exiles a card face down and casts it free later under a condition (hideaway keyword, \"exile one face down ... cast the exiled card\"); sources: text \"Hideaway\"; use: hideaway cards want each other's enablers and decks with expensive spells to hit"
+   ]
+  },
+  {
+   "tag": "cast-from-top",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Johann, Apprentice Sorcerer"
+   ],
+   "defs": [
+    "T3: lets you play cards from the top of your library (Johann, Future Sight, Bolas's Citadel, Courser); sources: text \"from the top of your library\" with cast/play; use: needs top-manipulation, and these cards like each other"
+   ]
+  },
+  {
+   "tag": "cascade",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Violent Outburst"
+   ],
+   "defs": [
+    "T3: casts a free cheaper spell from the library on cast (cascade, discover); sources: text \"Cascade\" / \"Discover\"; use: like with like, and decks with a higher share of cheap good spells"
+   ]
+  },
+  {
+   "tag": "damage-doubler",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Gisela, Blade of Goldnight"
+   ],
+   "defs": [
+    "T3: doubles damage dealt to opponents or their permanents (Gisela, Fiery Emancipation, Torbran); sources: text \"deals double that damage\"; use: burn and drain cards need it, and it makes any creature deck lethal fast"
+   ]
+  },
+  {
+   "tag": "edict",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Chittering Harvester"
+   ],
+   "defs": [
+    "T3: makes an opponent sacrifice a creature (edict effects); sources: text \"each opponent sacrifices\" / \"target player sacrifices\"; use: a child of removal that gets around hexproof and indestructible"
+   ]
+  },
+  {
+   "tag": "empty-hand",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: rewards you having few or no cards in hand (hellbent, \"if you have no cards in hand\"); sources: text \"no cards in hand\", hellbent; use: like with like in low-curve dump-the-hand decks, needs discard outlets",
+    "T2: rewards having no or few cards in your hand (hellbent, \"no cards in hand\", \"one or fewer cards in hand\"); sources: those text patterns; use: like with like in low-curve dump-your-hand decks, and these cards need discard outlets and a cheap curve",
+    "T3: rewards having no or few cards in hand (hellbent, \"no cards in hand\"); sources: text \"no cards in hand\" / Hellbent; use: like with like, wants low curve and discard outlets"
+   ]
+  },
+  {
+   "tag": "free-cast",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: casts a spell without paying its mana cost (cascade, hideaway, discover, \"cast ... without paying its mana cost\"); sources: that text pattern plus the cascade/hideaway/discover keywords; use: like with like, and a deck of free-cast cards prefers expensive spells over cheap filler, so the engine can tilt its curve choices"
+   ]
+  },
+  {
+   "tag": "graveyard-hate",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: exiles cards from any graveyard on demand (Rest in Peace, Pharika, Scavenging Ooze); sources: text \"exile target card from a graveyard\" / \"exile ... graveyards\"; use: a child of interaction, and the counter to graveyard decks"
+   ]
+  }
+ ],
+ "missIs": {
+  "opp-mill": [
+   "Ashiok, Nightmare Weaver"
+  ],
+  "opp-exile": [
+   "Ashiok, Nightmare Weaver",
+   "Draugr Necromancer"
+  ],
+  "wincon": [
+   "Ashiok, Nightmare Weaver",
+   "Gisela, Blade of Goldnight",
+   "Spawn of Mayhem"
+  ],
+  "cast-from-exile": [
+   "Smuggler's Buggy",
+   "Hedonist's Trove",
+   "Draugr Necromancer"
+  ],
+  "card-advantage": [
+   "Smuggler's Buggy",
+   "Hedonist's Trove"
+  ],
+  "saboteur": [
+   "Smuggler's Buggy",
+   "Pharika's Disciple",
+   "Akroan Sergeant"
+  ],
+  "interaction": [
+   "Shimmering Efreet",
+   "Harbinger of the Seas"
+  ],
+  "counters": [
+   "Dire Fleet Interloper"
+  ],
+  "death-payoff": [
+   "Ravenous Squirrel"
+  ],
+  "counter-giver": [
+   "Seismic Tutelage"
+  ],
+  "buff": [
+   "Seismic Tutelage",
+   "Squealing Devil"
+  ],
+  "tap-ability": [
+   "Refocus"
+  ],
+  "drain": [
+   "Hellfire Mongrel"
+  ],
+  "tokens": [
+   "Pharika, God of Affliction"
+  ],
+  "auras": [
+   "Suppression Bonds"
+  ],
+  "recursion": [
+   "Cauldron Haze"
+  ]
+ },
+ "missNeed": {
+  "creatures": [
+   "Luxknight Breacher",
+   "Serra's Guardian",
+   "Gravelgill Scoundrel",
+   "Chittering Harvester"
+  ],
+  "evasion-granting": [
+   "Smuggler's Buggy",
+   "Pharika's Disciple",
+   "Akroan Sergeant"
+  ],
+  "tokens": [
+   "Borrowed Grace"
+  ],
+  "sacrifice": [
+   "Ravenous Squirrel"
+  ],
+  "evasion": [
+   "Seismic Tutelage"
+  ],
+  "devotion-b": [
+   "Slithering Shade",
+   "Pharika, God of Affliction"
+  ],
+  "buff": [
+   "Bolrac-Clan Basher"
+  ],
+  "opp-mill": [
+   "Hedonist's Trove"
+  ],
+  "burn": [
+   "Gisela, Blade of Goldnight"
+  ],
+  "drain": [
+   "Gisela, Blade of Goldnight"
+  ],
+  "devotion-g": [
+   "Pharika, God of Affliction"
+  ],
+  "graveyard": [
+   "Pharika, God of Affliction"
+  ],
+  "has:land+forest": [
+   "Awakener Druid"
+  ],
+  "noncreature": [
+   "Alicia Masters, Skilled Sculptor"
+  ],
+  "removal": [
+   "Draugr Necromancer"
+  ]
+ },
+ "extraNeed": {
+  "graveyard-ability": [
+   "Blanchwood Prowler",
+   "Smuggler's Copter"
+  ],
+  "has:card+treasure|food|clues": [
+   "Ravenous Squirrel"
+  ],
+  "death-payoff": [
+   "Ravenous Squirrel"
+  ],
+  "ramp": [
+   "Condescend",
+   "Heaven // Earth"
+  ],
+  "devotion-B": [
+   "Pharika, God of Affliction"
+  ],
+  "devotion-G": [
+   "Pharika, God of Affliction"
+  ],
+  "spells": [
+   "Alicia Masters, Skilled Sculptor"
+  ]
+ }
+}

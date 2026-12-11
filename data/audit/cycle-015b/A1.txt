@@ -1,0 +1,36 @@
+P001a | Y | permanent +1/+1 counter raises power, so more Squirrels on death
+P001b | W | one-shot +1 power; indestructible works against it dying
+P001c | Y | repeatable sacrifice outlet for the death trigger
+P001d | W | one-shot sacrifice as a spell cost
+C001 | wrong: - | missing: -
+P002a | Y | five-mana sorcery gets the discount
+P002b | Y | four-mana sorcery gets the discount
+P002c | W | two-mana spell gets no discount; only temporarily pumps power
+P002d | N | one-mana spell gets no discount from her
+C002 | wrong: - | missing: ways to raise her power (pump, +1/+1 counters)
+P032a | Y | X in its cost triggers charge counters and uses the mana
+P032b | Y | X spell triggers counters and spends the mana
+P032c | W | one-shot proliferate adds a single charge counter
+P032d | W | one-shot proliferate adds a single charge counter
+P032e | N | charge mana only pays X costs; colored pump cannot use it
+P032f | N | no X in the cost; charge mana cannot pay it
+C032 | wrong: mana-sink | missing: -
+P066a | Y | +2/+2 raises the damage and it returns it when it dies
+P066b | Y | repeatable +1/+1 counters and a sac outlet
+P066c | Y | its named partner
+P066e | Y | repeatable sacrifice outlet triggers the leave ability
+P066f | W | one-shot sacrifice as a spell cost
+C066 | wrong: - | missing: flicker or self-bounce to retrigger it
+P096a | N | ability needs red mana; Trilobite makes only colorless
+P096b | Y | colorless pays most of the generic activation cost
+C096 | wrong: - | missing: equipment with equip costs to spend the colorless on
+P142a | W | a lone Dog; one creature of a type makes one Treasure
+P142b | W | Human gives a little type overlap, nothing more
+P142c | Y | flier carries the Sword past blockers
+P142d | Y | evasive body to connect with the equipment
+C142 | wrong: - | missing: -
+P154a | Y | enters trigger repeats when the Sword flickers it
+P154b | Y | enters trigger repeats when flickered
+P154c | Y | flier connects to trigger the Sword
+P154d | Y | flier connects and its reanimation enters trigger repeats
+C154 | wrong: - | missing: landfall cards for the extra land

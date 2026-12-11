@@ -1,0 +1,306 @@
+== No-Regrets Egret
+is: fliers
+needs: -
+why: A cheap flier; the mulligan peek is a minor information effect, not real top-of-library setup.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv<=1, sac-outlet
+why: Each turn it brings back a one-drop, so it wants several good 1-mana creatures and a way to sacrifice them for value. Otherwise it gains 1 life a turn.
+
+== Deadly Riposte
+is: removal, burn, lifegain, interaction
+needs: tapper
+why: It only hits tapped creatures, so tappers (and opponents who attack) make it reliable.
+
+== Grizzled Outcasts // Krallenhorde Wantons
+is: transform, day-night
+needs: -
+why: An old-style werewolf flips on the same condition as day/night, so it belongs with day-night cards that flip together.
+
+== Luxknight Breacher
+is: -
+needs: creatures, artifacts
+why: It grows with the number of creatures and artifacts already on board, so it wants a wide board with token or artifact makers.
+
+== Huatli's Snubhorn
+is: -
+needs: -
+why: Plain vanilla-ish two-drop.
+
+== Meddling Youths
+is: clues, artifacts, card-advantage, attack-wide
+needs: creatures, tokens
+new: attack-wide = rewards attacking with several creatures at once (battalion, "attack with three or more creatures", "whenever you attack" counts); sources: text "attack with two/three or more creatures", battalion; use: needs tokens/creatures, and like wants like in an aggressive go-wide deck
+why: It only investigates when three or more creatures attack, so it is a go-wide attack payoff.
+
+== Ashiok, Nightmare Weaver
+is: opp-mill, opp-exile, use-opp-cards, wincon
+needs: -
+new: use-opp-cards = lets you cast, play or put onto the battlefield cards your opponent owns (Ashiok, Hedonist's Trove, Draugr Necromancer, Theft of Dreams effects); sources: text "cards your opponents own", "exiled with" + opponent's library/graveyard + cast/put onto the battlefield; use: like with like, and it pairs with opp-mill/opp-exile suppliers that feed it
+why: It exiles the opponent's library and then puts their creatures into play for you, and the ultimate exiles hands and graveyards. Left alone it takes over the game.
+
+== Smuggler's Buggy
+is: cast-from-exile, card-advantage, etb, saboteur
+needs: evasion-granting, has:creature+pow>=2
+why: Hideaway pays off when the vehicle connects, so it wants crew bodies of power 2 and a way past blockers. Returning to hand re-runs the hideaway.
+
+== Fearless Pup
+is: firebreathing
+needs: -
+new: firebreathing = a creature that pumps itself repeatedly for mana ({R}: +1/+0, boast pump, {B}: +1/+1); sources: activated "this creature gets +N/+N" with a mana cost; use: decks want a few as late-game mana sinks, best in heavy single-color decks
+why: A one-drop first striker with a mana pump on attack.
+
+== Alexios, Deimos of Kosmos
+is: -
+needs: -
+why: A trample 4/4 that changes hands every upkeep and grows. It is odd but needs nothing in particular.
+
+== Gilded Scuttler
+is: tapper, evasion, etb, interaction
+needs: buff
+why: An unblockable body that taps down a blocker on entry. It wants pump or counters to make the evasion count.
+
+== Rhox Pummeler
+is: -
+needs: -
+why: A big trampling body protected by a shield counter. Plain top-end.
+
+== Borrowed Grace
+is: buff, combat-trick, modal
+needs: creatures, tokens
+why: A team pump, as offense or defense, that scales with board width.
+
+== Johann, Apprentice Sorcerer
+is: play-from-top, card-advantage
+needs: spells, top-manipulation
+new: play-from-top = lets you play or cast cards from the top of your library (Johann, Future Sight, Bolas's Citadel, Garruk's Horde); sources: text "from the top of your library" + cast/play; use: needs top-manipulation, and needs a high density of the castable card type
+why: Every instant or sorcery on top becomes an extra card. It wants a spell-heavy deck and scry/surveil to set the top up.
+
+== Blanchwood Prowler
+is: mill, graveyard, etb
+needs: -
+why: Self-mill three that either finds a land or grows. It supplies the graveyard.
+
+== Shimmering Efreet
+is: fliers, interaction
+needs: -
+why: Each time it phases in, it phases out a blocker or attacker: repeated temporary removal on a flier.
+
+== Dire Fleet Interloper
+is: explore, etb
+needs: -
+why: Explore body with menace.
+
+== Ravenous Squirrel
+is: sac-outlet, death-payoff, card-advantage, lifegain, counters
+needs: sacrifice, tokens, death-trigger
+why: It grows whenever you sacrifice and has its own outlet that draws, so it wants fodder: tokens, Treasure, Food and creatures that die well.
+
+== Seismic Tutelage
+is: auras, heroic, counter-giver, counters
+needs: counter-giver, evasion-granting
+why: Doubling counters each attack snowballs on a creature that already has counters and can get through.
+
+== Skyship Plunderer
+is: fliers, saboteur, proliferate
+needs: counters
+why: Each hit adds a counter of every kind on a target: +1/+1, poison, loyalty, or a stun on an opponent. It is a proliferate engine that needs counters already in play.
+
+== T'Pol, Vulcan Representative
+is: tapper, etb, interaction
+needs: -
+why: A body that locks down a creature for two turns on entry.
+
+== Pharika's Disciple
+is: saboteur
+needs: evasion-granting
+why: Renown is a deals-combat-damage-to-a-player payoff. A deathtouch body wants help getting through.
+
+== Hightide Hermit
+is: energy, defender, etb
+needs: -
+why: Its energy lets it attack twice. It also supplies energy to other energy cards.
+
+== Gatstaf Shepherd // Gatstaf Howler
+is: transform, day-night
+needs: -
+why: An old werewolf on the day/night flip condition.
+
+== Slithering Shade
+is: firebreathing, empty-hand
+needs: discard, devotion-B
+new: empty-hand = rewards you having few or no cards in hand (hellbent, "if you have no cards in hand"); sources: text "no cards in hand", hellbent; use: like with like in low-curve dump-the-hand decks, needs discard outlets
+why: It is only an attacker once your hand is empty, then it pumps on black mana. It wants a deck that empties its hand fast and has lots of black.
+
+== Bolrac-Clan Basher
+is: morph
+needs: buff
+why: Double strike plus trample doubles every pump.
+
+== Refocus
+is: untap, extra-draw, card-advantage, flash, second-spell
+needs: tap-ability
+why: It untaps a creature with a tap ability for a second use and replaces itself.
+
+== Mardu Scout
+is: -
+needs: -
+why: Aggressive two-drop with dash.
+
+== Hedonist's Trove
+is: opp-exile, use-opp-cards, card-advantage
+needs: opp-mill
+why: It exiles the opponent's graveyard and lets you play from it. It is far better once the opponent's graveyard has been filled.
+
+== Lightning Berserker
+is: firebreathing
+needs: devotion-R
+why: A one-drop that pumps on red mana. It wants a lot of red.
+
+== Hellfire Mongrel
+is: drain
+needs: opp-discard
+why: It pings only when the opponent is low on cards, so hand attack turns it on.
+
+== Condescend
+is: counterspell, x-spells, scry, top-manipulation, interaction
+needs: -
+why: A soft counter with a scry.
+
+== Smuggler's Copter
+is: discard, graveyard, card-advantage, evasion
+needs: has:creature+mv<=2
+why: A flying looter that crews with any small creature. It wants cheap bodies to crew it early.
+
+== Squealing Devil
+is: buff, etb
+needs: -
+why: Its enters trigger is a pump for any amount of mana. It stays if black was spent.
+
+== Blurry Visionary
+is: card-advantage, etb
+needs: -
+why: Its enters trigger adds a two-faced card to your hand: card advantage on a body.
+
+== Violent Outburst
+is: buff, combat-trick, card-advantage
+needs: creatures
+why: Cascade gives a free card, and the team pump wants a wide board.
+
+== Skyclave Plunder
+is: card-advantage
+needs: tribe-cleric|rogue|warrior|wizard
+why: Party size widens the dig.
+
+== Serra's Guardian
+is: fliers
+needs: creatures
+why: A big flier that gives the team vigilance. It is better with many creatures attacking.
+
+== Gisela, Blade of Goldnight
+is: wincon, damage-amplifier, stall
+needs: burn, drain
+new: damage-amplifier = doubles or adds to damage you deal (Gisela, Torbran, Fiery Emancipation, Furnace of Rath); sources: text "deals double that damage", "that much damage plus"; use: needs burn/drain sources, decks want one or two
+why: It doubles all your damage and halves damage to you. Burn and pingers get twice as good.
+
+== Pharika, God of Affliction
+is: opp-exile, tokens, interaction
+needs: devotion-B, devotion-G, graveyard
+why: It turns creature cards in graveyards into deathtouch snakes. It is a creature only with heavy black-green devotion.
+
+== Forbidding Spirit
+is: etb, stall
+needs: -
+new: stall = slows the opponent's attacks to buy time: attack taxes, fogs, big walls, damage prevention; sources: text "can't attack you unless", "prevent all combat damage", defender with high toughness; use: big-creature/late-game decks want a few; the "ways to delay the game" Alex mentioned
+why: A 3/3 that taxes attacks for a turn cycle. It buys time.
+
+== Awakener Druid
+is: etb
+needs: has:land+forest
+why: It needs a Forest to animate into a 4/5.
+
+== Thrun, the Last Troll
+is: -
+needs: auras, equipment
+why: A hexproof, regenerating threat is the classic body to stack Auras and Equipment on.
+
+== Alicia Masters, Skilled Sculptor
+is: treasure, artifacts, ramp
+needs: noncreature
+why: It makes a Treasure on turns you have cast a noncreature spell.
+
+== Gravelgill Scoundrel
+is: evasion
+needs: creatures
+why: It taps another creature to become unblockable, so it wants spare bodies.
+
+== Chittering Harvester
+is: removal, interaction
+needs: -
+why: Mutate onto any non-Human for an edict.
+
+== Miner's Bane
+is: firebreathing, evasion
+needs: -
+why: A big body with a mana pump that adds trample.
+
+== Akroan Sergeant
+is: saboteur
+needs: evasion-granting
+why: Renown wants combat damage to a player.
+
+== Harbinger of the Seas
+is: interaction
+needs: -
+why: A land hoser that turns nonbasics into Islands. Against fixing-heavy decks it is interaction.
+
+== Rune Snag
+is: counterspell, interaction
+needs: card:Rune_Snag
+why: Each copy in a graveyard makes it stronger, so it wants more of itself.
+
+== Crystal Barricade
+is: defender, high-toughness, stall
+needs: -
+why: A wall that also protects your face and your team from burn.
+
+== Haphazard Bombardment
+is: removal, interaction
+needs: -
+why: Slow, random removal of two permanents.
+
+== Suppression Bonds
+is: removal, auras, interaction
+needs: -
+why: Pacifism plus a lock on activated abilities, for any nonland permanent.
+
+== Draugr Necromancer
+is: snow, opp-exile, use-opp-cards
+needs: removal, snow
+why: It exiles opposing creatures that die, and you cast them with snow mana. It wants removal to make kills and snow sources to cast them.
+
+== Grotesque Demise
+is: removal, opp-exile, interaction
+needs: -
+why: Cheap exile removal.
+
+== Eager Trufflesnout
+is: saboteur, food, artifacts, lifegain
+needs: evasion-granting
+why: A trampler that makes Food on combat damage to a player.
+
+== Heaven // Earth
+is: sweeper, burn, x-spells, graveyard-ability, interaction
+needs: -
+why: A one-sided sweeper split between fliers and ground creatures. Earth is cast from the graveyard.
+
+== Spawn of Mayhem
+is: wincon, drain
+needs: drain
+why: Spectacle wants an opponent to have lost life this turn, so early pingers and drain turn on its cheap cost. Then it is a fast evasive clock.
+
+== Cauldron Haze
+is: combat-trick, recursion
+needs: etb, death-trigger
+why: Persist on many creatures brings them back, so it re-triggers enters and dies effects.

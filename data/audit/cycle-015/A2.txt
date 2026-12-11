@@ -1,0 +1,309 @@
+P001a | N | buffs Goblins only; Shambler is a Zombie
+P001b | Y | permanent +1/+1 counter raises power, so more Squirrels
+P001c | Y | repeatable sacrifice outlet cashes in the death trigger
+P001d | W | one-shot sacrifice as a spell cost
+C001 | wrong: - | missing: -
+P002a | N | a creature; the discount applies only to instants and sorceries
+P002b | N | a creature; gets no discount
+P002c | W | cheap instant, no discount; pump could lower a later spell's cost
+P002d | N | one-mana sorcery gets no discount
+C002 | wrong: has:card+mv>=4 | missing: instants and sorceries with mana value 4 or more; ways to raise its power
+P003a | Y | repeatable discard outlet to trigger madness on Vampires
+P003b | Y | discard outlet every combat when you have a big creature
+P003c | Y | Vampire creature card gains madness
+P003d | Y | Vampire, and its Blood tokens are discard outlets
+C003 | wrong: - | missing: -
+P004a | W | already has shadow; unblockable adds little
+P004b | Y | draws on hitting; unblockable lets it connect
+P004c | Y | artifact for the dig
+P004d | Y | artifact for the dig
+C004 | wrong: - | missing: -
+P005a | Y | repeatedly exiles cards from graveyards, including the opponent's
+P005b | Y | exiles an opponent's creature
+C005 | wrong: - | missing: -
+P006a | Y | instant to cast on the opponent's turn
+P006b | Y | flash creature cast on the opponent's turn
+C006 | wrong: - | missing: -
+P007a | Y | makes an Ally token to tap for cohort
+P007b | W | changeling Ally, but a 7-drop you would not tap for cohort
+C007 | wrong: - | missing: -
+P008a | Y | taps a creature every attack, enabling the discount
+P008b | Y | repeatable tapper
+C008 | wrong: - | missing: -
+P009a | Y | crew taps Herbalist for life and scry
+P009b | Y | crew 2 taps Herbalist alone
+C009 | wrong: - | missing: convoke spells or other costs that tap your creatures
+P010a | Y | life gain raises life total above starting
+P010b | Y | team lifelink gains a chunk of life
+C010 | wrong: - | missing: -
+P011a | Y | two-mana instant for a second spell
+P011b | Y | two-mana instant for a second spell
+C011 | wrong: - | missing: -
+P012a | W | only Samurai or Warriors attacking alone benefit
+P012b | Y | exalted stacks on the lone attacker
+C012 | wrong: - | missing: -
+P013a | W | loot on hit fills graveyard only slightly
+P013b | Y | repeatable self-mill puts creature cards in graveyard
+P013c | Y | big self-mill fills graveyard with creatures
+P013d | Y | mills two and is a creature card itself
+P013e | W | discard outlet only indirectly fills graveyard
+P013f | W | one connive discards a single card
+C013 | wrong: discard | missing: -
+P014a | W | life loss only if opponent declines to sacrifice or discard
+P014b | N | five-colour activation, one-shot; not steady life loss
+C014 | wrong: - | missing: -
+P015a | Y | mana value 5 creature to reanimate
+P015b | Y | mana value 7 creature to reanimate
+P015c | W | occasional loot after combat damage
+P015d | N | only opponents may discard to it
+P015e | Y | makes a flying token every turn to sacrifice
+P015f | Y | token to sacrifice
+C015 | wrong: - | missing: -
+P016a | W | slow random self-mill one card at a time
+P016b | Y | loots every attack, discarding instants and sorceries
+P016c | Y | sorcery that ends up in the graveyard
+P016d | Y | sorcery that ends up in the graveyard
+P016e | W | occasional random mill three
+P016f | Y | instant that also puts three cards in graveyard
+C016 | wrong: - | missing: -
+P017a | W | exiles only one card from a graveyard
+P017b | Y | exiles an opponent's creature
+P017c | Y | changeling counts as Horror and triggers
+P017d | Y | Horror triggers the exile and grows Umbris
+C017 | wrong: - | missing: -
+P018a | Y | repeatable draw for a second card each turn
+P018b | Y | instant draw adds a second card
+C018 | wrong: - | missing: -
+P019a | Y | makes a Food to sacrifice
+P019b | Y | makes a Food to sacrifice
+C019 | wrong: - | missing: -
+P020a | Y | noncreature spell removes a counter
+P020b | Y | noncreature spell removes a counter
+C020 | wrong: - | missing: -
+P071a | Y | the named Equipment it puts onto the battlefield
+P071c | Y | Equipment to tutor and trigger taps
+P071d | Y | Equipment to tutor and trigger taps
+C071 | wrong: - | missing: -
+P072a | Y | castable from graveyard after discarding
+P072b | Y | recover returns itself from graveyard
+P072c | W | one-shot mill; card does not need it
+P072d | W | mill; card does not need it
+P072e | W | symmetrical discard; card does not need it
+P072f | W | discard outlet; card does not need it
+C072 | wrong: discard, mill | missing: -
+P073a | Y | repeatable creature kill triggers lifegain and Blood
+P073b | Y | damage mode kills creatures
+C073 | wrong: - | missing: -
+P074a | Y | self-mill four
+P074b | W | needs snow permanents to mill
+P074c | Y | repeatable loot fills graveyard
+P074d | Y | connives every attack, filling graveyard
+C074 | wrong: - | missing: -
+P075a | Y | suspend casts it from exile
+P075b | W | Junk tokens only if it gets counters and dies
+C075 | wrong: - | missing: many creatures to tap for convoke
+P076a | Y | big creature to reanimate
+P076b | Y | big creature with enters trigger to reanimate
+P076c | N | exiles the graveyard rather than filling it
+P076d | Y | dredge self-mills and it is sacrifice fodder
+P076e | W | connives only when Villains enter
+P076f | Y | dumps hand into graveyard and makes fodder tokens
+C076 | wrong: - | missing: -
+P077a | N | surveil; nothing cast from graveyard
+P077b | N | surveil; nothing cast from graveyard
+P077c | Y | sacrificed Spirits drain the opponent
+P077d | W | death payoff only at max speed
+C077 | wrong: graveyard | missing: spells you can cast from your graveyard (flashback, etc.)
+P078a | W | one Spawn for a single colorless mana
+P078b | W | colorless mana needs counters on artifacts
+C078 | wrong: - | missing: cards with {C} in their costs
+P079a | Y | hybrid card is a multicolored permanent
+P079b | Y | hybrid card is a multicolored permanent
+C079 | wrong: - | missing: -
+P080a | Y | spends energy and can earn more
+P080b | Y | adds energy and spends it
+C080 | wrong: - | missing: -
+P081a | Y | attack trigger gets doubled
+P081b | Y | attack trigger gets doubled
+C081 | wrong: - | missing: -
+P082a | Y | artifact adds power
+P082b | Y | artifact adds power
+P082c | Y | sorcery makes a Treasure
+P082d | Y | instant makes a Treasure
+C082 | wrong: - | missing: -
+P083a | W | one-shot surveil two
+P083b | W | conditional surveil one
+P083c | Y | repeatable looting discards creatures
+P083d | Y | repeatable looting discards creatures
+P083e | Y | mills every turn
+P083f | W | one-shot mill three
+C083 | wrong: - | missing: -
+P084a | W | five-colour activation, counters once
+P084b | W | maybe one counter from connive
+C084 | wrong: - | missing: -
+P085a | Y | enters trigger fetches Equipment again
+P085b | Y | enters trigger draws again
+C085 | wrong: - | missing: -
+P086a | W | dying wipes the board, including your own
+P086b | Y | leaves a Clue when exploited
+P086c | W | Incubator only if opponent pays
+P086d | Y | makes several tokens to exploit
+C086 | wrong: - | missing: -
+P087a | Y | artifact
+P087b | Y | artifact
+P087c | Y | enchantment you control
+P087d | Y | enchantment
+C087 | wrong: - | missing: -
+P088a | W | mills one card per hit
+P088b | W | mill three only on a kinship hit
+C088 | wrong: - | missing: cards that mill the opponent
+P089a | W | ramps lands back, but card wants replayed lands to matter
+P089b | Y | extra land drop replays bounced lands
+C089 | wrong: - | missing: landfall payoffs for replaying the lands
+P090a | Y | Adventure spell draws a card
+P090b | Y | Adventure spell draws a card
+C090 | wrong: - | missing: -
+P091a | Y | Equipment makes a modified attacker
+P091b | Y | Equipment makes a modified attacker
+P091c | Y | carries counters, so it is modified
+P091d | Y | carries counters, so it is modified
+C091 | wrong: - | missing: Auras to put on your creatures
+P092a | Y | adds three bodies to pump
+P092b | W | only one token
+C092 | wrong: - | missing: -
+P093a | Y | puts counters on two creatures to proliferate
+P093b | Y | puts a counter on a creature to proliferate
+C093 | wrong: - | missing: -
+P094a | N | land bounce is not about enters triggers
+P094b | N | land bounce is not about enters triggers
+P094c | Y | discarded, it can be flashed back
+P094d | Y | discarded, its aftermath half is castable
+C094 | wrong: etb | missing: -
+P095a | Y | enters with counters, so modified
+P095b | Y | puts counters on your creatures
+P095c | Y | Equipment modifies a creature
+P095d | Y | Equipment comes with its own Germ to modify
+C095 | wrong: - | missing: Auras to put on your creatures
+P096a | Y | big activated ability to spend its mana on
+P096b | Y | big activated ability to spend its mana on
+C096 | wrong: - | missing: -
+P097a | Y | discarded, aftermath half is castable
+P097b | Y | discarded, flashback is castable
+P097c | Y | another way to play cards from exile
+P097d | Y | another way to play cards from exile
+P097e | Y | noncreature spell
+P097f | Y | noncreature spell
+C097 | wrong: - | missing: -
+P098a | Y | flier gives it flying
+P098b | Y | flier gives it flying
+C098 | wrong: - | missing: creatures with first strike, deathtouch, lifelink, trample and similar keywords
+P099a | Y | sorcery ends in graveyard
+P099b | Y | sorcery ends in graveyard
+P099c | W | one loot
+P099d | W | random discard, small
+P099e | Y | repeatable self-mill three
+P099f | W | one-shot four cards to graveyard
+C099 | wrong: - | missing: -
+P100a | Y | mills two each attack
+P100b | W | mills only when Insects die
+P100c | W | discards only lands
+P100d | Y | loots every turn
+C100 | wrong: - | missing: -
+P101a | Y | free repeatable sacrifice outlet
+P101b | W | expensive sacrifice of suspected creatures only
+P101c | Y | Zombie card to return
+P101d | Y | Zombie card to return
+C101 | wrong: - | missing: -
+P102a | N | Scion is not a land tapping for colorless
+P102b | N | not a land; one-shot sacrifice
+C102 | wrong: - | missing: lands that tap for colorless; mana sinks for the extra mana
+P103a | N | mill does not use Aquamoeba's discards
+P103b | N | another discard outlet, nothing to discard
+P103c | Y | discarded, it makes a Treasure from graveyard
+P103d | Y | discarded, it unearths
+C103 | wrong: graveyard | missing: madness cards
+P104a | W | one-shot land, more with face-down cards
+P104b | W | one land onto battlefield once
+P104c | Y | mills four, putting lands in graveyard
+P104d | Y | repeatable mill three
+C104 | wrong: - | missing: landfall payoffs to double
+P105a | N | card does not care about lifegain
+P105b | N | card does not care about lifegain
+P105c | Y | two permanents toward ascend
+P105d | Y | repeatable token permanents toward ascend
+C105 | wrong: lifegain | missing: -
+P106a | Y | dies into a token
+P106b | W | one big token you would not sacrifice
+P106c | W | death payoff only feeds planeswalkers
+P106d | Y | moves counters when it dies
+P106e | Y | leaves a Zombie token
+P106f | Y | returns exiled creatures on death
+C106 | wrong: - | missing: -
+P107a | Y | repeatable colorless mana
+P107b | W | one Scion for a single use
+C107 | wrong: - | missing: -
+P108a | Y | big creature to reanimate
+P108b | Y | five-drop creature to reanimate
+P108c | Y | self-mill four or eight
+P108d | W | one-shot mill three
+P108e | Y | self-mill four
+P108f | Y | loots every attack
+C108 | wrong: - | missing: -
+P109a | Y | Aura targeting own creature copies it
+P109b | Y | Aura targeting own creature copies it
+P109c | Y | copy draws cards again
+P109d | Y | copy detains again
+C109 | wrong: - | missing: -
+P110a | Y | artifact spell for its mana
+P110b | Y | artifact spell for its mana
+C110 | wrong: - | missing: activated abilities to spend its mana on
+P111a | W | already flies; removing a blocker adds little
+P111b | Y | rewards connecting once a blocker is removed
+C111 | wrong: - | missing: -
+P112a | Y | puts several lands in at once
+P112b | Y | extra land drop
+C112 | wrong: - | missing: -
+P113a | Y | fight puts two counters, becomes three
+P113b | W | one counter at seven mana, once
+C113 | wrong: - | missing: -
+P114a | Y | rewards sacrificed creatures
+P114b | Y | rewards creatures dying
+P114c | Y | self-mill four
+P114d | Y | self-mill two twice
+P114e | Y | self-mill four
+P114f | Y | mills when its Insect tokens die
+C114 | wrong: - | missing: -
+P115a | Y | one-mana spell for a second spell
+P115b | Y | one-mana spell for a second spell
+P115c | Y | sorcery
+P115d | Y | instant
+C115 | wrong: - | missing: -
+P116a | Y | can mill yourself four
+P116b | Y | mills two repeatedly
+P116c | Y | surveil puts it into graveyard from library
+P116d | Y | kicked, mills four
+C116 | wrong: graveyard | missing: -
+P117a | Y | undying returns after sacrifice
+P117b | Y | death trigger reanimates
+P117c | Y | rewards creatures dying
+P117d | Y | grows on sacrifice
+P117e | Y | two tokens every upkeep
+P117f | W | needs Villains to copy; token dies anyway
+C117 | wrong: - | missing: -
+P118a | Y | makes a Clue
+P118b | Y | makes a Clue
+P118c | W | one-shot mill three
+P118d | Y | mills five repeatedly
+P118e | W | one discard
+P118f | W | one discard mode
+C118 | wrong: - | missing: -
+P119a | W | returns only when a six-drop enters
+P119b | Y | flashback from graveyard
+P119c | Y | repeatable proliferate adds oil
+P119d | W | one proliferate on death
+C119 | wrong: - | missing: -
+P120a | Y | discards every attack
+P120b | W | one-shot hand discard
+P120c | Y | self-mill five
+P120d | Y | puts four cards in graveyard
+C120 | wrong: - | missing: -
