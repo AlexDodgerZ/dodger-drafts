@@ -1,0 +1,320 @@
+P001a | Y | evasive flier gets through unblocked to enable ninjutsu
+P001b | Y | flier, likely unblocked attacker to swap for ninjutsu
+C001 | wrong: - | missing: cheap unblockable or menace attackers
+P002a | Y | Equipment that attaches itself, turns on flying
+P002b | Y | cheap Equipment to switch on flying
+C002 | wrong: - | missing: -
+P003a | Y | makes a Clue that becomes a 6/6
+P003b | Y | repeatable Clues from combat damage
+C003 | wrong: - | missing: -
+P004a | Y | flier gets in unblocked for ninjutsu
+P004b | Y | flier gets in unblocked for ninjutsu
+P004c | Y | Equipment to attach on entry
+P004d | Y | Equipment to attach on entry
+C004 | wrong: - | missing: -
+P005a | Y | exiles top cards and lets you cast creatures from exile
+P005b | N | plotted card is a sorcery; discount only for creature spells
+P005c | Y | mills creature cards for Retrieve Prey
+P005d | Y | mills three, fills graveyard with creature cards
+P005e | Y | repeatable looting bins creature cards
+P005f | Y | mills two into the graveyard
+C005 | wrong: - | missing: big creatures worth recasting; creatures with plot/foretell to cast from exile
+P006a | Y | cheap instant targeting own creature triggers heroic
+P006b | Y | targets own creature, twice with flashback
+C006 | wrong: - | missing: -
+P007a | W | one scry on entry only
+P007b | Y | repeatable scry every turn
+C007 | wrong: - | missing: -
+P008a | W | one Treasure, only when it dies
+P008b | Y | makes a Treasure to sacrifice on attack
+C008 | wrong: - | missing: -
+P009a | Y | escape/landcycling card happy to be discarded at random
+P009b | Y | flashback card fine to discard
+P009c | N | another discard effect; Ravings is already the outlet
+P009d | N | discard outlet; Ravings does its own discarding
+P009e | N | milling does nothing for Ravings
+P009f | N | milling does nothing for Ravings
+C009 | wrong: discard, mill | missing: madness and other cards that like being discarded
+P010a | Y | attack drain makes the opponent lose life
+P010b | Y | activated life loss turns on the condition
+P010c | Y | Vampire to get counters
+P010d | Y | Vampire to get counters
+C010 | wrong: - | missing: -
+P011a | Y | another daybound card
+P011b | Y | another daybound card
+C011 | wrong: - | missing: -
+P012a | Y | three energy pays one replicate
+P012b | W | two energy, short of one replicate
+C012 | wrong: - | missing: -
+P013a | Y | repeatable 1/1 tokens to feed the end-step sacrifice
+P013b | Y | multiple token copies as sacrifice fodder
+P013c | Y | leaves a Zombie when sacrificed
+P013d | Y | leaves a Mite when sacrificed
+C013 | wrong: - | missing: cards that like being discarded (madness, flashback); payoffs for your creatures dying
+P014a | Y | big combat-damage payoff, unblockable makes it land
+P014b | Y | combat-damage trigger to make unblockable
+C014 | wrong: - | missing: -
+P015a | Y | grows whenever a player sacrifices
+P015b | Y | grows when you sacrifice
+P015c | W | 3/3 fliers are poor fodder for a one-shot sacrifice
+P015d | Y | repeatable 1/1 fodder
+P015e | Y | dies for damage when sacrificed
+P015f | Y | dies-trigger gives a card when sacrificed
+C015 | wrong: - | missing: -
+P016a | Y | six-power creature to reanimate
+P016b | Y | five-drop creature worth returning
+P016c | W | surveil 1 once
+P016d | Y | surveils each attack, and is a 5-drop target
+P016e | Y | discards hand and is a fatty target itself
+P016f | Y | connive bins a fatty
+C016 | wrong: - | missing: -
+P017a | Y | repeatable proliferate adds charge counters
+P017b | N | rewards proliferate, does not proliferate
+C017 | wrong: - | missing: -
+P018a | Y | Zombie tokens each attack
+P018b | Y | several Squirrel tokens
+C018 | wrong: - | missing: evasive creature tokens (fliers)
+P019a | Y | recover returns it from graveyard after discard
+P019b | Y | flashback card fine to discard
+C019 | wrong: - | missing: madness cards; reanimation for discarded creatures
+P020a | W | Karai is white-black, not blue: no unblockable
+P020b | Y | blue saboteur becomes unblockable, draws cards
+C020 | wrong: - | missing: blue creatures with hit triggers
+P121a | Y | sacrifice outlet makes creatures die on demand
+P121b | Y | sacrifice outlet makes creatures die on demand
+P121c | Y | three tokens to die and grow it
+P121d | Y | two Rabbit tokens to die
+C121 | wrong: - | missing: -
+P122a | Y | puts a +1/+1 counter on it
+P122b | Y | moves counters onto it
+P122c | Y | mana-hungry token ability soaks up green mana
+P122d | Y | expensive repeatable activation for spare mana
+C122 | wrong: - | missing: proliferate
+P123a | Y | mills four on hits
+P123b | W | mills one card once
+P123c | Y | discards two cards into the graveyard
+P123d | Y | repeatable discard fills the graveyard
+P123e | Y | repeatable surveil fills the graveyard
+P123f | Y | repeatable rummage fills the graveyard
+C123 | wrong: - | missing: -
+P124a | W | removal needs an Assassin card in your graveyard
+P124b | Y | burn kills opposing creatures
+C124 | wrong: - | missing: Laurine, the Diversion (partner)
+P125a | Y | modal spell faces a dilemma
+P125b | Y | modal spell faces a dilemma
+C125 | wrong: - | missing: -
+P126a | Y | flier connects to draw cards
+P126b | Y | flier connects to draw cards
+C126 | wrong: - | missing: legendary creatures
+P127a | W | tap ability becomes an Aura; untapping adds little
+P127b | Y | tap-to-draw ability worth untapping
+P127c | Y | defender with toughness to attack with
+P127d | Y | defender that can attack for 4
+P127e | Y | toughness above power deals more damage
+P127f | Y | toughness above power deals more damage
+C127 | wrong: - | missing: -
+P128a | Y | poison counters for proliferate to grow
+P128b | Y | gives a poison counter to proliferate
+P128c | W | counter only on itself, conditionally
+P128d | W | counters only on itself, conditionally
+P128e | Y | free sacrifice outlet triggers proliferate
+P128f | Y | sacrifice outlet triggers proliferate
+C128 | wrong: - | missing: -
+C129 | wrong: - | missing: self-mill or discard to stock copies in the graveyard
+P130a | Y | rewards creatures dying
+P130b | Y | gains life when a creature dies
+P130c | Y | drains when sacrificed
+P130d | Y | leaves a Spirit when sacrificed
+P130e | Y | three Servo tokens as fodder
+P130f | Y | a token every turn as fodder
+C130 | wrong: - | missing: -
+P131a | Y | dies trigger doubled
+P131b | Y | dies trigger doubled, three tokens
+P131c | Y | repeatable Spirit tokens get lifelink
+P131d | W | one Thopter token
+C131 | wrong: - | missing: sacrifice outlets; payoffs that trigger when creatures die
+P132a | Y | dredge mills permanents repeatedly
+P132b | Y | puts nonland cards in graveyard
+P132c | W | mills two once
+P132d | Y | mills three
+C132 | wrong: - | missing: lots of mana for the {8} ability
+P133a | Y | crafts into a non-Human creature
+P133b | N | transforms into an Equipment, not a creature
+C133 | wrong: - | missing: Human werewolves (daybound)
+P134a | Y | four toughness sets X
+P134b | Y | five toughness sets X
+C134 | wrong: - | missing: -
+P135a | N | colorless mana only for X costs
+P135b | N | mana only for colorless spells or activated abilities, not this trigger
+P135c | W | already flies; granted flying wasted
+P135d | W | already unblockable; granted flying wasted
+C135 | wrong: - | missing: Eldrazi Scion/Spawn token makers
+P136a | W | discard outlet; loose way to bin creatures
+P136b | W | discard outlet; loose way to bin creatures
+P136c | Y | flash lifegain before casting it
+P136d | Y | combat lifegain before second-main cast
+C136 | wrong: - | missing: cheap creatures with strong enters effects to return
+P137a | W | slow, conditional Rogue token
+P137b | W | tokens only on second draw
+P137c | Y | rewards creatures dying
+P137d | Y | scry when creatures die
+P137e | Y | death trigger kills a creature
+P137f | Y | death trigger shrinks a creature
+C137 | wrong: - | missing: -
+P138a | Y | mills four, can target either graveyard
+P138b | Y | mills five
+P138c | W | connive only for Heroes
+P138d | Y | discards and sacrifices creatures into graveyard
+P138e | Y | discards whole hand each turn
+P138f | W | discards only one card once
+C138 | wrong: - | missing: creatures with strong activated abilities
+P139a | Y | four power, dies trigger
+P139b | Y | dies trigger moves counters
+P139c | Y | draws when nontoken creatures die
+P139d | N | only creatures attacking or blocking alone
+P139e | W | 1/1 tokens make only 1/1 Oozes
+P139f | Y | 3/3 tokens make 3/3 Oozes
+C139 | wrong: - | missing: high-power creatures to sacrifice
+P140a | Y | loots creatures into graveyard
+P140b | N | opponent discards, not you
+P140c | Y | repeatable looting bins creatures
+P140d | Y | discard outlet bins creatures
+P140e | Y | repeatable self-mill
+P140f | Y | mills four
+C140 | wrong: - | missing: flicker to reuse its enters trigger
+P141a | Y | evasion from smaller blockers
+P141b | Y | grants flying
+C141 | wrong: - | missing: -
+P142a | W | one blocker can't block, needs three attackers
+P142b | W | unblockable once on entry
+P142c | W | discards one but refills hand
+P142d | W | learn discard, one-shot
+P142e | Y | flashback card worth discarding
+P142f | Y | graveyard ability after discard
+C142 | wrong: - | missing: ways to empty your hand; madness cards
+P143a | Y | colorless creature costs less
+P143b | Y | colorless creature costs less
+C143 | wrong: - | missing: -
+P144a | Y | death trigger when sacrificed
+P144b | Y | death trigger when sacrificed
+P144c | Y | rewards sacrificing
+P144d | Y | rewards nontoken creature dying
+P144e | Y | many tokens to sacrifice
+P144f | Y | repeatable tokens to sacrifice
+C144 | wrong: - | missing: -
+P145a | Y | plays cards from exile
+P145b | Y | plays from exile; madness too
+P145c | Y | cast from graveyard repeatedly
+P145d | Y | discover casts from exile
+C145 | wrong: - | missing: -
+P146a | Y | repeatable surveil sets top card
+P146b | W | scry 2 once
+P146c | Y | Merfolk
+P146d | Y | Merfolk lord
+C146 | wrong: - | missing: -
+P147a | Y | crewing taps it for its trigger
+P147b | Y | crewing taps it for its trigger
+C147 | wrong: - | missing: convoke or other tap-cost uses; untap effects
+P148a | Y | changeling counts as Dinosaur
+P148b | Y | Dinosaur
+C148 | wrong: - | missing: -
+P149a | Y | noncreature spell
+P149b | Y | noncreature spell
+C149 | wrong: - | missing: -
+P150a | N | another enabler, not a payoff
+P150b | N | opponent's discard ability
+P150c | Y | graveyard ability to bin with surveil
+P150d | Y | flashback card to bin with surveil
+P150e | N | another self-mill enabler
+P150f | N | another mill enabler
+C150 | wrong: discard, mill | missing: payoffs for a full graveyard (delve, threshold)
+C151 | wrong: - | missing: -
+P152a | Y | blue creature with enters trigger to replay
+P152b | Y | white creature with enters trigger to replay
+P152c | W | white creature but no enters value
+P152d | Y | white creature with enters token
+C152 | wrong: - | missing: -
+P153a | Y | Dragon to tutor
+P153b | Y | Dragon to tutor
+P153c | W | sacrifice only after ten creatures flip it
+P153d | Y | sacrifice as cast cost
+C153 | wrong: - | missing: -
+P154a | W | single creature, no shared type
+P154b | W | single creature, no shared type
+P154c | Y | firebreathing soaks mana
+P154d | Y | expensive pump soaks mana
+C154 | wrong: - | missing: -
+P155a | Y | grows when creatures die
+P155b | W | narrow payoff, nontoken only
+P155c | W | tokens only when casting from elsewhere
+P155d | Y | temporary tokens perfect to sacrifice
+P155e | Y | death trigger
+P155f | Y | death trigger with tokens
+C155 | wrong: - | missing: -
+P156a | Y | puts a +1/+1 counter on it
+P156b | N | rewards proliferate, gives no counters
+P156c | W | needs a counter already there
+P156d | W | needs a counter already there
+C156 | wrong: - | missing: -
+P157a | Y | Human
+P157b | Y | Human
+C157 | wrong: - | missing: -
+P158a | Y | repeatable discard bins red cards
+P158b | Y | discards two on hits
+P158c | Y | repeatable discard
+P158d | Y | discards two
+P158e | Y | mills five
+P158f | Y | mills two each turn
+C158 | wrong: - | missing: cheap red spells to fill the graveyard
+P159a | Y | enchantment
+P159b | Y | enchantment
+C159 | wrong: - | missing: -
+P160a | Y | repeatable untap
+P160b | Y | untap
+P160c | Y | recover returns after discard
+P160d | Y | mayhem casts after discard
+C160 | wrong: - | missing: madness cards
+P161a | Y | Goblin
+P161b | Y | Goblin
+P161c | Y | pings when sacrificed Goblins die
+P161d | Y | charge counters when creatures die
+C161 | wrong: - | missing: -
+P162a | Y | enchantment
+P162b | Y | enchantment
+C162 | wrong: - | missing: -
+P163a | N | Sentry needs WUBRG to return; milling unwanted
+P163b | N | Sentry needs WUBRG to return; milling unwanted
+P163c | N | discard outlet; Sentry wants colored mana not discard
+P163d | N | Blood discard; Sentry wants colored mana not discard
+C163 | wrong: discard, mill | missing: mana fixing for more colors
+P164a | Y | repeatable proliferate
+P164b | Y | proliferate adds charge counter
+C164 | wrong: - | missing: -
+P165a | Y | cast from exile
+P165b | Y | plot casts from exile
+P165c | Y | cheap instant turns on level 2
+P165d | Y | spell turns on level 2
+P165e | W | surveil only with empty hand
+P165f | W | scry only for Dragon spells
+C165 | wrong: - | missing: -
+P166a | Y | sacrifice stolen creature
+P166b | Y | sacrifice stolen creature
+C166 | wrong: - | missing: -
+P167a | Y | rewards sacrificing
+P167b | Y | token when nontoken dies
+P167c | W | one token from a 9-mana spell
+P167d | Y | two bodies to sacrifice
+P167e | Y | death trigger
+P167f | Y | death trigger
+C167 | wrong: - | missing: -
+P168a | N | untaps outside untap step; no trigger
+P168b | W | can tap it so it untaps
+C168 | wrong: untap | missing: upkeep-trigger cards; ways to tap it (crew, tap abilities)
+P169a | Y | defender
+P169b | Y | defender
+C169 | wrong: - | missing: -
+P170a | W | discard, not from library
+P170b | W | discard, not from library
+P170c | W | mills only when Insects die
+P170d | Y | repeatable mill
+C170 | wrong: - | missing: big creatures to mill

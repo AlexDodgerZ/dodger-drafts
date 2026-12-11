@@ -83,7 +83,9 @@
   "extra-draw": "Draws you cards beyond the one each turn gives (computed from 'draw a card' and the like). A draw that happens once is a light supplier; one that repeats is a full one.",
   "charge-counters": "An artifact that runs on charge counters (computed from the words).",
   "death-payoff": "Rewards creatures dying or being sacrificed, whoever they are ('whenever a creature dies', 'whenever you sacrifice a creature'; computed).",
-  "empty-hand": "Wants your hand empty or nearly so: hellbent, \"no cards in hand\" (computed from the words). Like with like."
+  "empty-hand": "Wants your hand empty or nearly so: hellbent, \"no cards in hand\" (computed from the words). Like with like.",
+  "artifact-tokens": "Makes artifact tokens: Treasure, Food, Clues, Blood, Maps, Powerstones and the like, or any token that is an artifact (computed). Not a token handed to the opponent.",
+  "lands-in-graveyard": "Puts your own lands into your graveyard: sacrifices or discards a land, or is a land that cycles or sacrifices itself (computed)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -190,7 +192,9 @@
   "top-manipulation": "Ways to set up the top of your library: miracles, and cards that play or reveal the top card.",
   "extra-draw": "Extra card draw: cards that count the cards drawn in a turn ('your second card each turn', 'for each card you've drawn this turn', 'whenever you draw a card'). Plain card-draw stays a generic want.",
   "charge-counters": "Charge counters: the few cards that put charge counters on other things or count them; all charge-counter cards also like proliferate.",
-  "death-payoff": "Rewards for creatures dying: asked for by sacrifice outlets, which already ask for things worth sacrificing."
+  "death-payoff": "Rewards for creatures dying: asked for by sacrifice outlets, which already ask for things worth sacrificing.",
+  "artifact-tokens": "Cards that make artifact tokens (for cards that count or reward artifact tokens, not artifacts in general).",
+  "lands-in-graveyard": "Ways to put your own lands into the graveyard (for cards that count, return or reward land cards there)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -351,7 +355,9 @@
   "extra-draw",
   "charge-counters",
   "death-payoff",
-  "empty-hand"
+  "empty-hand",
+  "artifact-tokens",
+  "lands-in-graveyard"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -406,6 +412,8 @@
   "extra-draw": "Alex's flag, 10 Dec 2026 (Thopter Mechanic 'cares about drawing extra cards', Lace with Moonglove 'draws extra cards'); two taggers gave Thopter Mechanic and Inspired Fire card-draw in cycle 014",
   "charge-counters": "cycle 014 discovery, three taggers under one name (Surge Node); the panel in cycle 013",
   "death-payoff": "cycle 014 discovery, three taggers (Blade of the Bloodchief, Diregraf Captain, Merchant of Venom)",
-  "empty-hand": "cycles 014 and 015 discovery, all three taggers both times (hellbent cards)"
+  "empty-hand": "cycles 014 and 015 discovery, all three taggers both times (hellbent cards)",
+  "artifact-tokens": "cycle 016: Alex's flag #10 (Sandsteppe War Riders \"cares about artifact TOKENS, not artifacts generically\"); two taggers gave it treasure, clues and blood",
+  "lands-in-graveyard": "cycle 016: critics C03 and C05 (Titania, Voice of Gaea; Harvest Wurm); critics C01 and C04 in cycles 008 and 012; auditor A2 on Titania, Protector of Argoth"
  }
 }

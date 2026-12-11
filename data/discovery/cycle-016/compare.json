@@ -1,0 +1,325 @@
+{
+ "run": "cycle-016",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 2,
+   "isAll": 3,
+   "needOk": 1,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "wheel",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Lutri, Pauper Otter",
+    "Tolarian Winds"
+   ],
+   "defs": [
+    "T1: discards (or shuffles) your hand and draws a fresh one; sources: text \"discard your hand, then draw\" / \"discard all the cards in your hand, then draw\"; use: supplies graveyard and discard payoffs (madness, threshold, reanimation) and pairs with empty-hand decks that dump their hand first",
+    "T3: discards your hand and draws a fresh one (Tolarian Winds, Lutri, Wheel effects); sources: text \"discard your hand\" / \"discard all the cards in your hand\" followed by draw; use: like with like, and graveyard/madness/empty-hand decks want it"
+   ]
+  },
+  {
+   "tag": "stax",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Loxodon Gatekeeper"
+   ],
+   "defs": [
+    "T1: slows the opponent's development or tempo by symmetric or one-sided rules (enters tapped, taxes, can't untap); sources: text \"your opponents control enter tapped\", \"cost {N} more\", \"don't untap\"; use: a kind of interaction for aggressive/tempo decks, decks want one or two and it pairs with fast clocks",
+    "T2: slows the opponent's development or actions without removing anything: their permanents enter tapped, their spells cost more, their things don't untap; sources: text patterns like \"your opponents control enter tapped\", \"cost {N} more\", \"don't untap\" on opposing permanents; use: like with like in tempo/prison decks, and a hint that the deck wants to be the aggressor or the controller"
+   ]
+  },
+  {
+   "tag": "play-from-top",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Realmwalker"
+   ],
+   "defs": [
+    "T1: lets you play or cast cards from the top of your library; sources: text \"cast ... from the top of your library\", \"play lands from the top\"; use: it needs top-manipulation, and decks with several of these and scry/surveil chain value"
+   ]
+  },
+  {
+   "tag": "fight",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Savage Swipe"
+   ],
+   "defs": [
+    "T2: removal that uses your own creature's power (fight, \"deals damage equal to its power to\"); sources: text \"fights\" / \"damage equal to its power\"; use: such cards need big-creatures or high-power creatures in the deck; like with like in green decks without other removal"
+   ]
+  },
+  {
+   "tag": "chosen-type",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Realmwalker"
+   ],
+   "defs": [
+    "T2: cards that name a creature type and reward that type (Realmwalker, Vanquisher's Banner, Cavern-like effects); sources: text \"choose a creature type\"; use: needs the deck's most common creature subtype, so the engine should read which tribe the deck already leans on and treat changelings as wild cards"
+   ]
+  },
+  {
+   "tag": "taxing",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Loxodon Gatekeeper"
+   ],
+   "defs": [
+    "T3: slows or taxes the opponent's own plays (enter-tapped, cost increases, can't-untap, \"spells cost more\"); sources: text patterns like \"your opponents control enter tapped\", \"cost {N} more\"; use: aggressive and tempo decks want a few, like with like"
+   ]
+  },
+  {
+   "tag": "cheat-into-play",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier"
+   ],
+   "defs": [
+    "T3: puts creature cards from hand onto the battlefield without casting them (Sneak Attack, Elvish Piper, Ultra Magnus); sources: text \"put a creature card from your hand onto the battlefield\"; use: the card needs big creatures, and big creatures should seek it"
+   ]
+  },
+  {
+   "tag": "edict",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Warren Weirding"
+   ],
+   "defs": [
+    "T3: forces a player to sacrifice a creature of their choice; sources: text \"sacrifices a creature\"; use: a kind of removal (interaction child) that gets past hexproof and indestructible, better against decks with few creatures"
+   ]
+  },
+  {
+   "tag": "tribal",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: cares about one chosen creature type (changelings, \"choose a creature type\" lords and card advantage); sources: text \"choose a creature type\", changeling; use: decks heavy in any one creature type want it, and it is the generic side of tribe-<type>"
+   ]
+  }
+ ],
+ "missIs": {
+  "counter-giver": [
+   "Command the Stage",
+   "Sandsteppe War Riders",
+   "Earthen Arms"
+  ],
+  "interaction": [
+   "Loxodon Gatekeeper",
+   "Shimmering Efreet",
+   "Muraganda Eldrazi"
+  ],
+  "saboteur": [
+   "Prosperous Thief"
+  ],
+  "wincon": [
+   "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier",
+   "Gideon Jura",
+   "Call the Skybreaker",
+   "Giant Space Amoeba",
+   "Vorpal Sword"
+  ],
+  "transform": [
+   "Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier"
+  ],
+  "card-advantage": [
+   "Sinuous Benthisaur",
+   "Nyota Uhura, Communications"
+  ],
+  "steal": [
+   "Coffin Queen"
+  ],
+  "cast-from-exile": [
+   "Ethereal Valkyrie"
+  ],
+  "death-payoff": [
+   "Hunger of the Howlpack",
+   "Tragic Banshee"
+  ],
+  "death-trigger": [
+   "Bone Shredder"
+  ],
+  "auras": [
+   "Nylea's Emissary"
+  ],
+  "heroic": [
+   "Nylea's Emissary"
+  ],
+  "evasion-granting": [
+   "Nylea's Emissary"
+  ],
+  "tokens": [
+   "Hexgold Halberd",
+   "Giant Space Amoeba"
+  ],
+  "removal": [
+   "Shimmering Efreet"
+  ],
+  "combat-trick": [
+   "Everybody Lives!"
+  ],
+  "etb": [
+   "Trial of Knowledge"
+  ],
+  "tapper": [
+   "Kashi-Tribe Reaver"
+  ],
+  "counters": [
+   "Phantom Flock"
+  ]
+ },
+ "missNeed": {
+  "drain": [
+   "Command the Stage"
+  ],
+  "treasure": [
+   "Sandsteppe War Riders"
+  ],
+  "clues": [
+   "Sandsteppe War Riders"
+  ],
+  "blood": [
+   "Sandsteppe War Riders"
+  ],
+  "evasion": [
+   "Prosperous Thief",
+   "Moon-Circuit Hacker",
+   "Vorpal Sword"
+  ],
+  "tribe-cave": [
+   "Sinuous Benthisaur"
+  ],
+  "buff": [
+   "Casey Jones, Asphalt Hooligan"
+  ],
+  "evasion-granting": [
+   "Casey Jones, Asphalt Hooligan",
+   "Vorpal Sword"
+  ],
+  "creatures": [
+   "Luxknight Breacher",
+   "Hexbane Tortoise",
+   "Realmwalker"
+  ],
+  "opp-mill": [
+   "Coffin Queen"
+  ],
+  "removal": [
+   "Hunger of the Howlpack",
+   "Tragic Banshee"
+  ],
+  "has:creature+evasion": [
+   "Sea-Dasher Octopus"
+  ],
+  "tokens": [
+   "Family Reunion"
+  ],
+  "tribe-otter": [
+   "Alania, Divergent Storm"
+  ],
+  "tribe-cartouche": [
+   "Trial of Knowledge"
+  ],
+  "sac-outlet": [
+   "Tragic Banshee"
+  ],
+  "has:creature+dash": [
+   "Warbringer"
+  ],
+  "counter-giver": [
+   "Phantom Flock"
+  ],
+  "proliferate": [
+   "Phantom Flock"
+  ]
+ },
+ "extraNeed": {
+  "discard": [
+   "Command the Stage",
+   "Nimble Mongoose",
+   "Call the Skybreaker",
+   "Thwart the Grave"
+  ],
+  "mill": [
+   "Command the Stage",
+   "Call the Skybreaker",
+   "Thwart the Grave"
+  ],
+  "ring": [
+   "Soothing of Sméagol"
+  ],
+  "evasion-granting": [
+   "Prosperous Thief",
+   "Sea-Dasher Octopus",
+   "Moon-Circuit Hacker"
+  ],
+  "graveyard-ability": [
+   "Lutri, Pauper Otter",
+   "Tolarian Winds",
+   "Trial of Knowledge"
+  ],
+  "has:cave": [
+   "Sinuous Benthisaur"
+  ],
+  "sac-outlet": [
+   "Runewing",
+   "Coffin Queen"
+  ],
+  "has:otter": [
+   "Alania, Divergent Storm"
+  ],
+  "has:cartouche": [
+   "Trial of Knowledge"
+  ],
+  "multicolor": [
+   "Letter of Acceptance"
+  ],
+  "tribe-any": [
+   "Realmwalker"
+  ],
+  "ramp": [
+   "Vorpal Sword"
+  ]
+ }
+}

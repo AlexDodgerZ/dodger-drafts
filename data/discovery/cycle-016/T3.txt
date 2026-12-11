@@ -1,0 +1,304 @@
+== Command the Stage
+is: tokens, counter-giver, graveyard-ability, recursion
+needs: drain, burn, tribe-wizard
+why: Comes back to hand every turn after noncombat damage, so it wants pingers and burn. The counter half only matters with other Wizard tokens (more copies of itself).
+
+== Loxodon Gatekeeper
+is: taxing, interaction
+needs: -
+new: taxing = slows or taxes the opponent's own plays (enter-tapped, cost increases, can't-untap, "spells cost more"); sources: text patterns like "your opponents control enter tapped", "cost {N} more"; use: aggressive and tempo decks want a few, like with like
+why: Opposing creatures and lands entering tapped buys a turn against blockers and haste. A passive hatebear effect the tag list has no word for.
+
+== Sandsteppe War Riders
+is: counter-giver, buff
+needs: artifacts, treasure, clues, food, blood
+why: Bolster scales with differently named artifact tokens, so it wants a spread of token kinds rather than many of one.
+
+== Soothing of Sméagol
+is: bounce, ring
+needs: -
+why: Cheap tempo bounce that also tempts with the Ring; Ring cards want each other.
+
+== Prosperous Thief
+is: saboteur, treasure, artifacts
+needs: tribe-ninja|rogue, evasion, fliers
+why: Ninjutsu needs an unblocked attacker to swap with, and the Treasure trigger counts every Ninja or Rogue that connects.
+
+== Ultra Magnus, Tactician // Ultra Magnus, Armored Carrier
+is: cheat-into-play, wincon, vehicles, transform
+needs: has:artifact+creature+mv>=5, big-creatures
+new: cheat-into-play = puts creature cards from hand onto the battlefield without casting them (Sneak Attack, Elvish Piper, Ultra Magnus); sources: text "put a creature card from your hand onto the battlefield"; use: the card needs big creatures, and big creatures should seek it
+why: Its attack trigger drops an artifact creature from hand for free, best with an expensive one. The other side wants a team with 8 total power.
+
+== Lutri, Pauper Otter
+is: wheel, card-advantage, etb
+needs: -
+new: wheel = discards your hand and draws a fresh one (Tolarian Winds, Lutri, Wheel effects); sources: text "discard your hand" / "discard all the cards in your hand" followed by draw; use: like with like, and graveyard/madness/empty-hand decks want it
+why: Discard-then-draw-three is a small wheel. It fills the graveyard and refills a spent hand.
+
+== Thran War Machine
+is: -
+needs: -
+why: A colorless body that must attack. Echo is read from Scryfall.
+
+== Sinuous Benthisaur
+is: card-advantage, etb
+needs: tribe-cave
+why: Draws nothing without Caves on the battlefield or in the graveyard. Cave lands are its exact need.
+
+== Nyota Uhura, Communications
+is: card-advantage, high-toughness
+needs: -
+why: Draws when opponents cast a spell of the chosen mana value: incidental card advantage on a defensive body.
+
+== Casey Jones, Asphalt Hooligan
+is: -
+needs: buff, evasion-granting
+why: Double strike doubles every pump and evasion grant. Its own pump is something any player can activate, so it is not a reliable mana sink.
+
+== Sheltered by Ghosts
+is: removal, opp-exile, buff, lifegain, auras, heroic
+needs: -
+why: O-Ring removal on an Aura that also protects and grants lifelink to your creature.
+
+== Luxknight Breacher
+is: -
+needs: creatures, artifacts, tokens
+why: Grows with every creature and artifact already on board, so it is best in wide token or artifact decks.
+
+== Gideon Jura
+is: removal, planeswalkers, wincon
+needs: -
+why: Kills tapped creatures, forces bad attacks into him and turns into a 6/6 that is hard to deal with. It takes over a board by itself.
+
+== Runewing
+is: death-trigger, extra-draw, fliers
+needs: -
+why: A flier that draws a card when it dies, so it is good to sacrifice.
+
+== Coffin Queen
+is: reanimation, recursion, tap-ability, activated-ability, steal
+needs: graveyard, opp-mill
+why: Reanimates from any graveyard, so self-mill and opponent mill both feed it. The creature stays only while the Queen stays tapped.
+
+== Grizzly Bears
+is: -
+needs: -
+why: Vanilla 2/2.
+
+== Ethereal Valkyrie
+is: card-advantage, extra-draw, cast-from-exile, etb, attack-trigger, discard
+needs: -
+why: Draws on enters and on attack, and foretells a card that can be cast cheaper later. A repeatable value engine in the air.
+
+== War-Name Aspirant
+is: evasion
+needs: -
+why: An aggressive two-drop. Raid is satisfied by attacking at all.
+
+== Arashin War Beast
+is: morph
+needs: -
+why: Manifests when it hits blockers. A big body with a face-down rider.
+
+== Savage Swipe
+is: removal, buff, interaction
+needs: has:creature+pow<=2
+why: A one-mana fight that is much better with a 2-power creature, so it wants a deck of two-power creatures.
+
+== Hunger of the Howlpack
+is: counters, counter-giver, combat-trick
+needs: sac-outlet
+why: Morbid triples the counters if something died this turn. Sac outlets and trades turn it on.
+
+== Nimble Mongoose
+is: -
+needs: graveyard
+why: Threshold needs seven cards in your graveyard, so self-mill and looting decks want it.
+
+== Bone Shredder
+is: removal, etb, death-trigger
+needs: -
+why: ETB removal on an echo body. Skipping echo makes it free sacrifice fodder, and it is good with flicker.
+
+== Raised by Wolves
+is: tokens, buff, auras
+needs: tribe-wolf
+why: Two Wolves on entry. The anthem on the enchanted creature grows with every other Wolf.
+
+== Chaos Wand
+is: card-advantage, cast-from-exile
+needs: -
+why: Repeatedly casts the opponent's instants and sorceries for free: slow card advantage for long games.
+
+== Nylea's Emissary
+is: buff, evasion-granting, auras, heroic
+needs: -
+why: Bestow makes it either a trampler or a +3/+3 trample Aura that leaves a body behind.
+
+== Hexbane Tortoise
+is: -
+needs: creatures
+why: Enlist wants spare creatures to tap. Otherwise a warded 3/2.
+
+== Azorius Herald
+is: evasion, lifegain, etb
+needs: -
+why: An unblockable attacker with lifegain on entry. Read for a deck that is already white-blue.
+
+== Hexgold Halberd
+is: tokens, equipment
+needs: -
+why: Comes with its own Rebel token, so it is never a dead equipment.
+
+== Call the Skybreaker
+is: tokens, graveyard-ability, wincon
+needs: -
+why: A 5/5 flier every time you have a spare land to discard. A late-game engine that ends games.
+
+== Shimmering Efreet
+is: interaction, removal, fliers
+needs: -
+why: Phases out a blocker or attacker every other turn. Recurring tempo removal on a flier.
+
+== Desolation Prowler
+is: -
+needs: -
+why: A two-drop that pumps by paying life. Plain aggression.
+
+== Sea-Dasher Octopus
+is: saboteur, extra-draw, flash
+needs: has:creature+evasion
+why: Draws on combat damage. Mutate onto an evasive non-Human gives it a way to connect.
+
+== Family Reunion
+is: buff, combat-trick, modal
+needs: creatures, tokens
+why: Team pump or team hexproof. Better the wider the board.
+
+== Alania, Divergent Storm
+is: spells
+needs: spells, tribe-otter
+why: Copies the first instant, sorcery or Otter spell each turn, so it wants a spells deck with an Otter or two.
+
+== Everybody Lives!
+is: combat-trick
+needs: -
+why: Mass protection and a one-turn safety net. Situational.
+
+== Tolarian Winds
+is: wheel, discard, graveyard
+needs: -
+why: Discards a full hand and draws as many: fills the graveyard for threshold, delve and reanimation.
+
+== Trial of Knowledge
+is: card-advantage, extra-draw, discard
+needs: tribe-cartouche
+why: Draw three, discard one. It comes back to hand whenever a Cartouche enters.
+
+== Tragic Banshee
+is: removal, etb
+needs: sac-outlet
+why: Morbid turns a -1/-1 into a kill. A sac outlet or an earlier trade on the same turn turns it on.
+
+== Ascending Aven
+is: morph, fliers
+needs: -
+why: A morph flier that can only block fliers.
+
+== Letter of Acceptance
+is: ramp, fixing, extra-draw
+needs: -
+why: A mana rock that fixes and later cashes in for a card. Also artifact sacrifice fodder.
+
+== Warren Weirding
+is: removal, edict, interaction
+needs: -
+new: edict = forces a player to sacrifice a creature of their choice; sources: text "sacrifices a creature"; use: a kind of removal (interaction child) that gets past hexproof and indestructible, better against decks with few creatures
+why: An edict that can also target yourself with a Goblin to make two hasty tokens.
+
+== Earthen Arms
+is: counters, counter-giver
+needs: -
+why: Two counters early, or awaken late to make a land a 4/4 haste creature.
+
+== Muraganda Eldrazi
+is: interaction, colorless
+needs: -
+why: The cast trigger strips all abilities from a target creature, so it is neutralization on a big body. It is not an ETB, so flicker does nothing.
+
+== Giant Space Amoeba
+is: tokens, attack-trigger, fliers, wincon
+needs: -
+why: Copies itself each attack and weakens a blocker. Snowballs fliers if left alone.
+
+== Pestilent Kathari
+is: fliers
+needs: -
+why: A deathtouch flier that blocks well. Plain.
+
+== Warbringer
+is: -
+needs: has:creature+dash
+why: Makes other dash creatures cheaper, so it wants a few of them.
+
+== Yargle, Glutton of Urborg
+is: -
+needs: -
+why: A vanilla 9/3.
+
+== Albino Troll
+is: -
+needs: -
+why: An efficient regenerating beater.
+
+== Kashi-Tribe Reaver
+is: tapper
+needs: -
+why: Locks down creatures it fights in combat. Regeneration makes it safe to block with.
+
+== Lotus Cobra
+is: ramp, fixing
+needs: landfall
+why: Every land drop or fetch adds mana, so extra land drops and fetchlands make it explosive.
+
+== Abiding Grace
+is: lifegain, recursion, reanimation
+needs: has:creature+mv<=1
+why: Returns a one-drop every end step, so it wants one-mana creatures that are good to sacrifice.
+
+== Realmwalker
+is: card-advantage, tribal
+needs: creatures
+new: tribal = cares about one chosen creature type (changelings, "choose a creature type" lords and card advantage); sources: text "choose a creature type", changeling; use: decks heavy in any one creature type want it, and it is the generic side of tribe-<type>
+why: Casts creatures of the chosen type off the top. Only good in a deck with many creatures that share a type.
+
+== Moon-Circuit Hacker
+is: saboteur, extra-draw, discard
+needs: evasion, fliers
+why: Ninjutsu wants unblocked attackers to swap in, and it loots on damage.
+
+== Dread Fugue
+is: opp-discard
+needs: -
+why: Cheap hand disruption that cleaves into a full Thoughtseize-style effect.
+
+== Phantom Flock
+is: fliers, counters
+needs: counter-giver, proliferate
+why: Every damage prevented costs it a counter, so counter givers and proliferate keep it alive.
+
+== Vorpal Sword
+is: equipment, buff, wincon, mana-sink
+needs: evasion-granting, evasion
+why: A cheap deathtouch equipment that, with eight mana, turns any connecting hit into a win. It wants evasive carriers.
+
+== Thwart the Grave
+is: reanimation, recursion
+needs: tribe-cleric|rogue|warrior|wizard
+why: Party lowers its cost and fills its second target. Two creatures back for one card.
+
+== Swampbenders
+is: -
+needs: -
+why: Makes your lands Swamps and counts them, so it is big alone. Swamp payoffs (has:land+swamp) get your whole mana base through it.

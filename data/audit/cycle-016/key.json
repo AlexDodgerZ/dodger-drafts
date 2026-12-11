@@ -1,0 +1,4065 @@
+{
+ "shared": 20,
+ "own": 50,
+ "auditors": 3,
+ "cards": {
+  "C001": {
+   "card": "Ninja of the New Moon",
+   "lead": "fliers",
+   "wants": [
+    "fliers"
+   ],
+   "pairs": {
+    "P001a": {
+     "tag": "fliers",
+     "supplier": "Demonic Taskmaster"
+    },
+    "P001b": {
+     "tag": "fliers",
+     "supplier": "Cloud of Darkness"
+    }
+   }
+  },
+  "C002": {
+   "card": "Skyhunter Cub",
+   "lead": "equipment",
+   "wants": [
+    "equipment"
+   ],
+   "pairs": {
+    "P002a": {
+     "tag": "equipment",
+     "supplier": "Conductive Machete"
+    },
+    "P002b": {
+     "tag": "equipment",
+     "supplier": "Bloodforged Battle-Axe"
+    }
+   }
+  },
+  "C003": {
+   "card": "Tangletrove Kelp",
+   "lead": "clues",
+   "wants": [
+    "clues"
+   ],
+   "pairs": {
+    "P003a": {
+     "tag": "clues",
+     "supplier": "Forecasting Fortune Teller"
+    },
+    "P003b": {
+     "tag": "clues",
+     "supplier": "Inquisitor Eisenhorn"
+    }
+   }
+  },
+  "C004": {
+   "card": "Yuffie, Materia Hunter",
+   "lead": "fliers",
+   "wants": [
+    "fliers",
+    "equipment"
+   ],
+   "pairs": {
+    "P004a": {
+     "tag": "fliers",
+     "supplier": "Glorybringer"
+    },
+    "P004b": {
+     "tag": "fliers",
+     "supplier": "Kulrath Knight"
+    },
+    "P004c": {
+     "tag": "equipment",
+     "supplier": "Conformer Shuriken"
+    },
+    "P004d": {
+     "tag": "equipment",
+     "supplier": "Deathrender"
+    }
+   }
+  },
+  "C005": {
+   "card": "Tlincalli Hunter // Retrieve Prey",
+   "lead": "cast-from-exile",
+   "wants": [
+    "graveyard",
+    "cast-from-exile",
+    "mill"
+   ],
+   "pairs": {
+    "P005a": {
+     "tag": "cast-from-exile",
+     "supplier": "Annie Flash, the Veteran"
+    },
+    "P005b": {
+     "tag": "cast-from-exile",
+     "supplier": "Tumbleweed Rising"
+    },
+    "P005c": {
+     "tag": "mill",
+     "supplier": "First Contact"
+    },
+    "P005d": {
+     "tag": "mill",
+     "supplier": "Leaves from the Vine"
+    },
+    "P005e": {
+     "tag": "graveyard",
+     "supplier": "Adventurer's Airship"
+    },
+    "P005f": {
+     "tag": "graveyard",
+     "supplier": "Seed of Hope"
+    }
+   }
+  },
+  "C006": {
+   "card": "Artisan of Forms",
+   "lead": "heroic",
+   "wants": [
+    "heroic"
+   ],
+   "pairs": {
+    "P006a": {
+     "tag": "heroic",
+     "supplier": "Dance of the Skywise"
+    },
+    "P006b": {
+     "tag": "heroic",
+     "supplier": "Cackling Counterpart"
+    }
+   }
+  },
+  "C007": {
+   "card": "Glorfindel, Dauntless Rescuer",
+   "lead": "scry",
+   "wants": [
+    "scry"
+   ],
+   "pairs": {
+    "P007a": {
+     "tag": "scry",
+     "supplier": "Mana Geode"
+    },
+    "P007b": {
+     "tag": "scry",
+     "supplier": "Crystal Ball"
+    }
+   }
+  },
+  "C008": {
+   "card": "Swashbuckler Extraordinaire",
+   "lead": "treasure",
+   "wants": [
+    "treasure"
+   ],
+   "pairs": {
+    "P008a": {
+     "tag": "treasure",
+     "supplier": "Piggy Bank"
+    },
+    "P008b": {
+     "tag": "treasure",
+     "supplier": "Goblin Glasswright // Craft with Pride"
+    }
+   }
+  },
+  "C009": {
+   "card": "Desperate Ravings",
+   "lead": "graveyard-ability",
+   "wants": [
+    "discard",
+    "mill",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P009a": {
+     "tag": "graveyard-ability",
+     "supplier": "Lunar Hatchling"
+    },
+    "P009b": {
+     "tag": "graveyard-ability",
+     "supplier": "Forbidden Alchemy"
+    },
+    "P009c": {
+     "tag": "discard",
+     "supplier": "Tainted Indulgence"
+    },
+    "P009d": {
+     "tag": "discard",
+     "supplier": "Elaborate Firecannon"
+    },
+    "P009e": {
+     "tag": "mill",
+     "supplier": "Inverted Iceberg // Iceberg Titan"
+    },
+    "P009f": {
+     "tag": "mill",
+     "supplier": "Compelling Argument"
+    }
+   }
+  },
+  "C010": {
+   "card": "Vampire Socialite",
+   "lead": "drain",
+   "wants": [
+    "tribe-vampire",
+    "drain"
+   ],
+   "pairs": {
+    "P010a": {
+     "tag": "drain",
+     "supplier": "Tenured Inkcaster"
+    },
+    "P010b": {
+     "tag": "drain",
+     "supplier": "Rotwidow Pack"
+    },
+    "P010c": {
+     "tag": "tribe-vampire",
+     "supplier": "Bat Whisperer"
+    },
+    "P010d": {
+     "tag": "tribe-vampire",
+     "supplier": "Bloodmad Vampire"
+    }
+   }
+  },
+  "C011": {
+   "card": "Tireless Hauler // Dire-Strain Brawler",
+   "lead": "day-night",
+   "wants": [
+    "day-night"
+   ],
+   "pairs": {
+    "P011a": {
+     "tag": "day-night",
+     "supplier": "Child of the Pack // Savage Packmate"
+    },
+    "P011b": {
+     "tag": "day-night",
+     "supplier": "Oakshade Stalker // Moonlit Ambusher"
+    }
+   }
+  },
+  "C012": {
+   "card": "Reiterating Bolt",
+   "lead": "energy",
+   "wants": [
+    "energy"
+   ],
+   "pairs": {
+    "P012a": {
+     "tag": "energy",
+     "supplier": "Thriving Skyclaw"
+    },
+    "P012b": {
+     "tag": "energy",
+     "supplier": "T-45 Power Armor"
+    }
+   }
+  },
+  "C013": {
+   "card": "Greed's Gambit",
+   "lead": "tokens",
+   "wants": [
+    "tokens",
+    "death-trigger"
+   ],
+   "pairs": {
+    "P013a": {
+     "tag": "tokens",
+     "supplier": "Staff of Titania"
+    },
+    "P013b": {
+     "tag": "tokens",
+     "supplier": "Ruthless Radrat"
+    },
+    "P013c": {
+     "tag": "death-trigger",
+     "supplier": "Doomed Dissenter"
+    },
+    "P013d": {
+     "tag": "death-trigger",
+     "supplier": "Stinging Hivemaster"
+    }
+   }
+  },
+  "C014": {
+   "card": "Whispersilk Cloak",
+   "lead": "saboteur",
+   "wants": [
+    "saboteur"
+   ],
+   "pairs": {
+    "P014a": {
+     "tag": "saboteur",
+     "supplier": "Incinerator of the Guilty"
+    },
+    "P014b": {
+     "tag": "saboteur",
+     "supplier": "Scream Puff"
+    }
+   }
+  },
+  "C015": {
+   "card": "Fiery Conclusion",
+   "lead": "death-payoff",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P015a": {
+     "tag": "death-payoff",
+     "supplier": "Thraximundar"
+    },
+    "P015b": {
+     "tag": "death-payoff",
+     "supplier": "Juri, Master of the Revue"
+    },
+    "P015c": {
+     "tag": "tokens",
+     "supplier": "Visionary's Dance"
+    },
+    "P015d": {
+     "tag": "tokens",
+     "supplier": "Staff of Titania"
+    },
+    "P015e": {
+     "tag": "death-trigger",
+     "supplier": "Moonveil Regent"
+    },
+    "P015f": {
+     "tag": "death-trigger",
+     "supplier": "Flameskull"
+    }
+   }
+  },
+  "C016": {
+   "card": "Charnel Serenade",
+   "lead": "has:*",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard",
+    "has:creature+mv>=5"
+   ],
+   "pairs": {
+    "P016a": {
+     "tag": "has:creature+mv>=5",
+     "supplier": "Prizefighter Construct"
+    },
+    "P016b": {
+     "tag": "has:creature+mv>=5",
+     "supplier": "Green Goblin, Revenant"
+    },
+    "P016c": {
+     "tag": "graveyard",
+     "supplier": "Foraging Wickermaw"
+    },
+    "P016d": {
+     "tag": "graveyard",
+     "supplier": "Boulderborn Dragon"
+    },
+    "P016e": {
+     "tag": "discard",
+     "supplier": "Malfegor"
+    },
+    "P016f": {
+     "tag": "discard",
+     "supplier": "Red Room Recruit"
+    }
+   }
+  },
+  "C017": {
+   "card": "Transmogrifying Wand",
+   "lead": "proliferate",
+   "wants": [
+    "proliferate"
+   ],
+   "pairs": {
+    "P017a": {
+     "tag": "proliferate",
+     "supplier": "Evolution Sage"
+    },
+    "P017b": {
+     "tag": "proliferate",
+     "supplier": "Voidwing Hybrid"
+    }
+   }
+  },
+  "C018": {
+   "card": "Soundwave, Sonic Spy // Soundwave, Superior Captain",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P018a": {
+     "tag": "tokens",
+     "supplier": "Curse of Shallow Graves"
+    },
+    "P018b": {
+     "tag": "tokens",
+     "supplier": "Underworld Hermit"
+    }
+   }
+  },
+  "C019": {
+   "card": "Ancient Excavation",
+   "lead": "graveyard-ability",
+   "wants": [
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P019a": {
+     "tag": "graveyard-ability",
+     "supplier": "Garza's Assassin"
+    },
+    "P019b": {
+     "tag": "graveyard-ability",
+     "supplier": "Strangling Soot"
+    }
+   }
+  },
+  "C020": {
+   "card": "Steel of the Godhead",
+   "lead": "saboteur",
+   "wants": [
+    "saboteur"
+   ],
+   "pairs": {
+    "P020a": {
+     "tag": "saboteur",
+     "supplier": "Karai, Future of the Foot"
+    },
+    "P020b": {
+     "tag": "saboteur",
+     "supplier": "Vedalken Heretic"
+    }
+   }
+  },
+  "C021": {
+   "card": "Localized Destruction",
+   "lead": "energy",
+   "wants": [
+    "energy"
+   ],
+   "pairs": {
+    "P021a": {
+     "tag": "energy",
+     "supplier": "Sentry Bot"
+    },
+    "P021b": {
+     "tag": "energy",
+     "supplier": "Reservoir Walker"
+    }
+   }
+  },
+  "C022": {
+   "card": "Skrelv, Defector Mite",
+   "lead": "poison",
+   "wants": [
+    "poison",
+    "saboteur"
+   ],
+   "pairs": {
+    "P022a": {
+     "tag": "poison",
+     "supplier": "Shriek Raptor"
+    },
+    "P022b": {
+     "tag": "poison",
+     "supplier": "Plague Myr"
+    },
+    "P022c": {
+     "tag": "saboteur",
+     "supplier": "Teneb, the Harvester"
+    },
+    "P022d": {
+     "tag": "saboteur",
+     "supplier": "Soltari Visionary"
+    }
+   }
+  },
+  "C023": {
+   "card": "Dreamstealer",
+   "lead": "mill",
+   "wants": [
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P023a": {
+     "tag": "mill",
+     "supplier": "Lluwen, Imperfect Naturalist"
+    },
+    "P023b": {
+     "tag": "mill",
+     "supplier": "Funeral Rites"
+    },
+    "P023c": {
+     "tag": "discard",
+     "supplier": "Bloodtithe Harvester"
+    },
+    "P023d": {
+     "tag": "discard",
+     "supplier": "Relic of Sauron"
+    }
+   }
+  },
+  "C024": {
+   "card": "Mu Yanling, Wind Rider",
+   "lead": "vehicles",
+   "wants": [
+    "vehicles",
+    "fliers"
+   ],
+   "pairs": {
+    "P024a": {
+     "tag": "vehicles",
+     "supplier": "Cosima, God of the Voyage // The Omenkeel"
+    },
+    "P024b": {
+     "tag": "vehicles",
+     "supplier": "Sidequest: Card Collection // Magicked Card"
+    },
+    "P024c": {
+     "tag": "fliers",
+     "supplier": "Saheeli's Silverwing"
+    },
+    "P024d": {
+     "tag": "fliers",
+     "supplier": "Oboro Breezecaller"
+    }
+   }
+  },
+  "C025": {
+   "card": "Savvy Hunter",
+   "lead": "food",
+   "wants": [
+    "food"
+   ],
+   "pairs": {
+    "P025a": {
+     "tag": "food",
+     "supplier": "Return from the Wilds"
+    },
+    "P025b": {
+     "tag": "food",
+     "supplier": "Cirith Ungol Patrol"
+    }
+   }
+  },
+  "C026": {
+   "card": "Imperial Cosmographer",
+   "lead": "bounce",
+   "wants": [
+    "bounce",
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P026a": {
+     "tag": "bounce",
+     "supplier": "This Town Ain't Big Enough"
+    },
+    "P026b": {
+     "tag": "bounce",
+     "supplier": "Hibernation Sliver"
+    },
+    "P026c": {
+     "tag": "sac-outlet",
+     "supplier": "The Golden Throne"
+    },
+    "P026d": {
+     "tag": "sac-outlet",
+     "supplier": "Blasting Station"
+    }
+   }
+  },
+  "C027": {
+   "card": "Mouse Trapper",
+   "lead": "heroic",
+   "wants": [
+    "heroic"
+   ],
+   "pairs": {
+    "P027a": {
+     "tag": "heroic",
+     "supplier": "Raffine's Guidance"
+    },
+    "P027b": {
+     "tag": "heroic",
+     "supplier": "Interjection"
+    }
+   }
+  },
+  "C028": {
+   "card": "Tresserhorn's Lord, Returned",
+   "lead": "sac-outlet",
+   "wants": [
+    "tokens",
+    "sac-outlet",
+    "death-trigger"
+   ],
+   "pairs": {
+    "P028a": {
+     "tag": "sac-outlet",
+     "supplier": "Elder Arthur Maxson"
+    },
+    "P028b": {
+     "tag": "sac-outlet",
+     "supplier": "Old Flitterfang"
+    },
+    "P028c": {
+     "tag": "death-trigger",
+     "supplier": "Adorned Crocodile"
+    },
+    "P028d": {
+     "tag": "death-trigger",
+     "supplier": "Harvest Hand // Scrounged Scythe"
+    },
+    "P028e": {
+     "tag": "tokens",
+     "supplier": "Lullmage Mentor"
+    },
+    "P028f": {
+     "tag": "tokens",
+     "supplier": "Skywise Teachings"
+    }
+   }
+  },
+  "C029": {
+   "card": "Sephiroth, Fallen Hero",
+   "lead": "death-payoff",
+   "wants": [
+    "counters",
+    "death-trigger",
+    "discard",
+    "mill",
+    "tokens",
+    "equipment",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P029a": {
+     "tag": "death-payoff",
+     "supplier": "Abzan Ascendancy"
+    },
+    "P029b": {
+     "tag": "death-payoff",
+     "supplier": "Garna, Bloodfist of Keld"
+    },
+    "P029c": {
+     "tag": "mill",
+     "supplier": "Random Encounter"
+    },
+    "P029d": {
+     "tag": "mill",
+     "supplier": "Excavated Wall"
+    },
+    "P029e": {
+     "tag": "counters",
+     "supplier": "Last Night Together"
+    },
+    "P029f": {
+     "tag": "counters",
+     "supplier": "Sentry Bot"
+    }
+   }
+  },
+  "C030": {
+   "card": "Bottle Golems",
+   "lead": "sac-outlet",
+   "wants": [
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P030a": {
+     "tag": "sac-outlet",
+     "supplier": "Skophos Warleader"
+    },
+    "P030b": {
+     "tag": "sac-outlet",
+     "supplier": "Relic Vial"
+    }
+   }
+  },
+  "C031": {
+   "card": "Magnus the Red",
+   "lead": "spells",
+   "wants": [
+    "spells",
+    "tokens"
+   ],
+   "pairs": {
+    "P031a": {
+     "tag": "spells",
+     "supplier": "Konstrari Improviser // Soul Tether"
+    },
+    "P031b": {
+     "tag": "spells",
+     "supplier": "Foreshadow"
+    },
+    "P031c": {
+     "tag": "tokens",
+     "supplier": "Cori-Steel Cutter"
+    },
+    "P031d": {
+     "tag": "tokens",
+     "supplier": "Daring Piracy"
+    }
+   }
+  },
+  "C032": {
+   "card": "Carnivorous Cultivator // Enroot",
+   "lead": "mill",
+   "wants": [
+    "evasion-granting",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P032a": {
+     "tag": "mill",
+     "supplier": "Flotsam // Jetsam"
+    },
+    "P032b": {
+     "tag": "mill",
+     "supplier": "Skola Grovedancer"
+    },
+    "P032c": {
+     "tag": "discard",
+     "supplier": "Deepwood Drummer"
+    },
+    "P032d": {
+     "tag": "discard",
+     "supplier": "Fodder Tosser"
+    },
+    "P032e": {
+     "tag": "evasion-granting",
+     "supplier": "Mechanical Glider"
+    },
+    "P032f": {
+     "tag": "evasion-granting",
+     "supplier": "Predator, Flagship"
+    }
+   }
+  },
+  "C033": {
+   "card": "Renegade Reaper",
+   "lead": "graveyard-ability",
+   "wants": [
+    "has:angel",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P033a": {
+     "tag": "graveyard-ability",
+     "supplier": "Shambling Cie'th"
+    },
+    "P033b": {
+     "tag": "graveyard-ability",
+     "supplier": "Curious Cadaver"
+    },
+    "P033c": {
+     "tag": "has:angel",
+     "supplier": "Changeling Outcast"
+    },
+    "P033d": {
+     "tag": "has:angel",
+     "supplier": "Graveshifter"
+    }
+   }
+  },
+  "C034": {
+   "card": "Invasion of Tolvada // The Broken Sky",
+   "lead": "discard",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard",
+    "tokens"
+   ],
+   "pairs": {
+    "P034a": {
+     "tag": "discard",
+     "supplier": "Study Break"
+    },
+    "P034b": {
+     "tag": "discard",
+     "supplier": "Hellcarver Demon"
+    },
+    "P034c": {
+     "tag": "tokens",
+     "supplier": "Path to Redemption"
+    },
+    "P034d": {
+     "tag": "tokens",
+     "supplier": "Falconer Adept"
+    },
+    "P034e": {
+     "tag": "graveyard",
+     "supplier": "Victor, Valgavoth's Seneschal"
+    },
+    "P034f": {
+     "tag": "graveyard",
+     "supplier": "Queen Kayla bin-Kroog"
+    }
+   }
+  },
+  "C035": {
+   "card": "Breeches, the Blastmaker",
+   "lead": "has:*",
+   "wants": [
+    "artifacts",
+    "second-spell",
+    "has:card+treasure|food|clues"
+   ],
+   "pairs": {
+    "P035a": {
+     "tag": "has:card+treasure|food|clues",
+     "supplier": "Innocent Bystander"
+    },
+    "P035b": {
+     "tag": "has:card+treasure|food|clues",
+     "supplier": "Kalain, Reclusive Painter"
+    },
+    "P035c": {
+     "tag": "second-spell",
+     "supplier": "Spitting Earth"
+    },
+    "P035d": {
+     "tag": "second-spell",
+     "supplier": "Dimir Charm"
+    },
+    "P035e": {
+     "tag": "artifacts",
+     "supplier": "Short Sword"
+    },
+    "P035f": {
+     "tag": "artifacts",
+     "supplier": "Pierce Strider"
+    }
+   }
+  },
+  "C036": {
+   "card": "Cavern Lampad",
+   "lead": "saboteur",
+   "wants": [
+    "saboteur"
+   ],
+   "pairs": {
+    "P036a": {
+     "tag": "saboteur",
+     "supplier": "Dreadhorde Butcher"
+    },
+    "P036b": {
+     "tag": "saboteur",
+     "supplier": "Lathril, Blade of the Elves"
+    }
+   }
+  },
+  "C037": {
+   "card": "Biblioplex Tomekeeper",
+   "lead": "prepare",
+   "wants": [
+    "prepare"
+   ],
+   "pairs": {
+    "P037a": {
+     "tag": "prepare",
+     "supplier": "Emeritus of Truce // Swords to Plowshares"
+    },
+    "P037b": {
+     "tag": "prepare",
+     "supplier": "Vigorbloom Vanguard // Seed Suture"
+    }
+   }
+  },
+  "C038": {
+   "card": "Xande, Dark Mage",
+   "lead": "spells",
+   "wants": [
+    "graveyard",
+    "spells",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P038a": {
+     "tag": "spells",
+     "supplier": "Witness the Future"
+    },
+    "P038b": {
+     "tag": "spells",
+     "supplier": "Veil of Secrecy"
+    },
+    "P038c": {
+     "tag": "discard",
+     "supplier": "Looter il-Kor"
+    },
+    "P038d": {
+     "tag": "discard",
+     "supplier": "Undertaker"
+    },
+    "P038e": {
+     "tag": "mill",
+     "supplier": "Master's Councillors"
+    },
+    "P038f": {
+     "tag": "mill",
+     "supplier": "Towering-Wave Mystic"
+    }
+   }
+  },
+  "C039": {
+   "card": "Ioreth of the Healing House",
+   "lead": "tap-ability",
+   "wants": [
+    "tap-ability"
+   ],
+   "pairs": {
+    "P039a": {
+     "tag": "tap-ability",
+     "supplier": "Loki, Lord of Misrule"
+    },
+    "P039b": {
+     "tag": "tap-ability",
+     "supplier": "Pippin, Guard of the Citadel"
+    }
+   }
+  },
+  "C040": {
+   "card": "Chorus of the Tides",
+   "lead": "heroic",
+   "wants": [
+    "heroic"
+   ],
+   "pairs": {
+    "P040a": {
+     "tag": "heroic",
+     "supplier": "Ocular Halo"
+    },
+    "P040b": {
+     "tag": "heroic",
+     "supplier": "Ember Island Production"
+    }
+   }
+  },
+  "C041": {
+   "card": "Fossil Find",
+   "lead": "mill",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P041a": {
+     "tag": "mill",
+     "supplier": "Primal Witchstalker"
+    },
+    "P041b": {
+     "tag": "mill",
+     "supplier": "Summons of Saruman"
+    },
+    "P041c": {
+     "tag": "discard",
+     "supplier": "Colossus of the Blood Age"
+    },
+    "P041d": {
+     "tag": "discard",
+     "supplier": "Whiskerquill Scribe"
+    },
+    "P041e": {
+     "tag": "graveyard",
+     "supplier": "Sanguine Statuette"
+    },
+    "P041f": {
+     "tag": "graveyard",
+     "supplier": "Giott, King of the Dwarves"
+    }
+   }
+  },
+  "C042": {
+   "card": "Reaper of Night // Harvest Fear",
+   "lead": "opp-discard",
+   "wants": [
+    "opp-discard"
+   ],
+   "pairs": {
+    "P042a": {
+     "tag": "opp-discard",
+     "supplier": "Diplomacy of the Wastes"
+    },
+    "P042b": {
+     "tag": "opp-discard",
+     "supplier": "Deadbridge Shaman"
+    }
+   }
+  },
+  "C043": {
+   "card": "Pixie Guide",
+   "lead": "dice",
+   "wants": [
+    "dice"
+   ],
+   "pairs": {
+    "P043a": {
+     "tag": "dice",
+     "supplier": "Netherese Puzzle-Ward"
+    },
+    "P043b": {
+     "tag": "dice",
+     "supplier": "Djinni Windseer"
+    }
+   }
+  },
+  "C044": {
+   "card": "Herald of Secret Streams",
+   "lead": "counters",
+   "wants": [
+    "counters"
+   ],
+   "pairs": {
+    "P044a": {
+     "tag": "counters",
+     "supplier": "Denzilore Fatehold"
+    },
+    "P044b": {
+     "tag": "counters",
+     "supplier": "Extruder"
+    }
+   }
+  },
+  "C045": {
+   "card": "Exuberant Wolfbear",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-human"
+   ],
+   "pairs": {
+    "P045a": {
+     "tag": "tribe-human",
+     "supplier": "Reclusive Taxidermist"
+    },
+    "P045b": {
+     "tag": "tribe-human",
+     "supplier": "Coram, the Undertaker"
+    }
+   }
+  },
+  "C046": {
+   "card": "Experimental Frenzy",
+   "lead": "top-manipulation",
+   "wants": [
+    "top-manipulation"
+   ],
+   "pairs": {
+    "P046a": {
+     "tag": "top-manipulation",
+     "supplier": "Fuss // Bother"
+    },
+    "P046b": {
+     "tag": "top-manipulation",
+     "supplier": "Boulderborn Dragon"
+    }
+   }
+  },
+  "C047": {
+   "card": "The Rack",
+   "lead": "opp-discard",
+   "wants": [
+    "opp-discard"
+   ],
+   "pairs": {
+    "P047a": {
+     "tag": "opp-discard",
+     "supplier": "Disrupting Scepter"
+    },
+    "P047b": {
+     "tag": "opp-discard",
+     "supplier": "Entomber Exarch"
+    }
+   }
+  },
+  "C048": {
+   "card": "Flitterstep Eidolon",
+   "lead": "saboteur",
+   "wants": [
+    "saboteur"
+   ],
+   "pairs": {
+    "P048a": {
+     "tag": "saboteur",
+     "supplier": "Surge Mare"
+    },
+    "P048b": {
+     "tag": "saboteur",
+     "supplier": "Niv-Mizzet, Dracogenius"
+    }
+   }
+  },
+  "C049": {
+   "card": "Nadaar, Selfless Paladin",
+   "lead": "venture",
+   "wants": [
+    "venture"
+   ],
+   "pairs": {
+    "P049a": {
+     "tag": "venture",
+     "supplier": "Planar Ally"
+    },
+    "P049b": {
+     "tag": "venture",
+     "supplier": "Cloister Gargoyle"
+    }
+   }
+  },
+  "C050": {
+   "card": "Nazgûl",
+   "lead": "tribe-*",
+   "wants": [
+    "card:Nazgûl",
+    "tribe-wraith",
+    "ring"
+   ],
+   "pairs": {
+    "P050a": {
+     "tag": "tribe-wraith",
+     "supplier": "Changeling Outcast"
+    },
+    "P050b": {
+     "tag": "tribe-wraith",
+     "supplier": "Amorphous Axe"
+    },
+    "P050e": {
+     "tag": "ring",
+     "supplier": "Sauron's Ransom"
+    },
+    "P050f": {
+     "tag": "ring",
+     "supplier": "Uruk-hai Berserker"
+    }
+   }
+  },
+  "C051": {
+   "card": "Freed from the Real",
+   "lead": "tap-ability",
+   "wants": [
+    "tap-ability"
+   ],
+   "pairs": {
+    "P051a": {
+     "tag": "tap-ability",
+     "supplier": "Senate Guildmage"
+    },
+    "P051b": {
+     "tag": "tap-ability",
+     "supplier": "Zephyr Scribe"
+    }
+   }
+  },
+  "C052": {
+   "card": "Salvation Colossus",
+   "lead": "energy",
+   "wants": [
+    "discard",
+    "mill",
+    "energy"
+   ],
+   "pairs": {
+    "P052a": {
+     "tag": "energy",
+     "supplier": "Solar Transformer"
+    },
+    "P052b": {
+     "tag": "energy",
+     "supplier": "Sphinx of the Revelation"
+    },
+    "P052c": {
+     "tag": "discard",
+     "supplier": "Stern Constable"
+    },
+    "P052d": {
+     "tag": "discard",
+     "supplier": "Blood Servitor"
+    },
+    "P052e": {
+     "tag": "mill",
+     "supplier": "Lorehold Excavation"
+    },
+    "P052f": {
+     "tag": "mill",
+     "supplier": "Codex Shredder"
+    }
+   }
+  },
+  "C053": {
+   "card": "Sevinne, the Chronoclasm",
+   "lead": "graveyard",
+   "wants": [
+    "graveyard",
+    "spells",
+    "discard"
+   ],
+   "pairs": {
+    "P053a": {
+     "tag": "graveyard",
+     "supplier": "Heightened Awareness"
+    },
+    "P053b": {
+     "tag": "graveyard",
+     "supplier": "Compelling Argument"
+    },
+    "P053c": {
+     "tag": "discard",
+     "supplier": "Glint-Horn Buccaneer"
+    },
+    "P053d": {
+     "tag": "discard",
+     "supplier": "Nivix Guildmage"
+    },
+    "P053e": {
+     "tag": "spells",
+     "supplier": "Arcane Denial"
+    },
+    "P053f": {
+     "tag": "spells",
+     "supplier": "Picnic Ruiner // Stolen Goodies"
+    }
+   }
+  },
+  "C054": {
+   "card": "Aethersquall Ancient",
+   "lead": "etb",
+   "wants": [
+    "etb"
+   ],
+   "pairs": {
+    "P054a": {
+     "tag": "etb",
+     "supplier": "Biblioplex Tomekeeper"
+    },
+    "P054b": {
+     "tag": "etb",
+     "supplier": "Izzet Chronarch"
+    }
+   }
+  },
+  "C055": {
+   "card": "Robot Domination",
+   "lead": "sacrifice",
+   "wants": [
+    "sacrifice",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P055a": {
+     "tag": "sacrifice",
+     "supplier": "Gleaming Barrier"
+    },
+    "P055b": {
+     "tag": "sacrifice",
+     "supplier": "Myr Turbine"
+    },
+    "P055c": {
+     "tag": "discard",
+     "supplier": "The Underworld Cookbook"
+    },
+    "P055d": {
+     "tag": "discard",
+     "supplier": "Drastic Revelation"
+    },
+    "P055e": {
+     "tag": "mill",
+     "supplier": "Sidisi, Brood Tyrant"
+    },
+    "P055f": {
+     "tag": "mill",
+     "supplier": "Gurmag Nightwatch"
+    }
+   }
+  },
+  "C056": {
+   "card": "Flamewright",
+   "lead": "death-payoff",
+   "wants": [
+    "death-trigger",
+    "tokens",
+    "defender",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P056a": {
+     "tag": "death-payoff",
+     "supplier": "Waltz of Rage"
+    },
+    "P056b": {
+     "tag": "death-payoff",
+     "supplier": "Spiteful Prankster"
+    },
+    "P056c": {
+     "tag": "death-trigger",
+     "supplier": "Jet, Freedom Fighter"
+    },
+    "P056d": {
+     "tag": "death-trigger",
+     "supplier": "Selenia, the Cursed Heart"
+    },
+    "P056e": {
+     "tag": "tokens",
+     "supplier": "Suki, Kyoshi Warrior"
+    },
+    "P056f": {
+     "tag": "tokens",
+     "supplier": "Exhibition Magician"
+    }
+   }
+  },
+  "C057": {
+   "card": "Bannerhide Krushok",
+   "lead": "mill",
+   "wants": [
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P057a": {
+     "tag": "mill",
+     "supplier": "Platypus-Bear"
+    },
+    "P057b": {
+     "tag": "mill",
+     "supplier": "The Binding of the Titans"
+    },
+    "P057c": {
+     "tag": "discard",
+     "supplier": "Oblivious Bookworm"
+    },
+    "P057d": {
+     "tag": "discard",
+     "supplier": "Urza's Tome"
+    }
+   }
+  },
+  "C058": {
+   "card": "Rankle and Torbran",
+   "lead": "death-trigger",
+   "wants": [
+    "tokens",
+    "death-trigger"
+   ],
+   "pairs": {
+    "P058a": {
+     "tag": "death-trigger",
+     "supplier": "Common Crook"
+    },
+    "P058b": {
+     "tag": "death-trigger",
+     "supplier": "Persistent Constrictor"
+    },
+    "P058c": {
+     "tag": "tokens",
+     "supplier": "Scurry of Gremlins"
+    },
+    "P058d": {
+     "tag": "tokens",
+     "supplier": "Convention Maro"
+    }
+   }
+  },
+  "C059": {
+   "card": "Melek, Izzet Paragon",
+   "lead": "top-manipulation",
+   "wants": [
+    "spells",
+    "top-manipulation"
+   ],
+   "pairs": {
+    "P059a": {
+     "tag": "top-manipulation",
+     "supplier": "Coming In Hot"
+    },
+    "P059b": {
+     "tag": "top-manipulation",
+     "supplier": "Stitched Assistant"
+    },
+    "P059c": {
+     "tag": "spells",
+     "supplier": "Artistic Refusal"
+    },
+    "P059d": {
+     "tag": "spells",
+     "supplier": "Lost Days"
+    }
+   }
+  },
+  "C060": {
+   "card": "Bond of Revival",
+   "lead": "graveyard",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard",
+    "has:creature+mv>=5"
+   ],
+   "pairs": {
+    "P060a": {
+     "tag": "graveyard",
+     "supplier": "Hunt for Specimens"
+    },
+    "P060b": {
+     "tag": "graveyard",
+     "supplier": "Azra Oddsmaker"
+    },
+    "P060c": {
+     "tag": "mill",
+     "supplier": "Rejoin the Fight"
+    },
+    "P060d": {
+     "tag": "mill",
+     "supplier": "Altar of the Wretched // Wretched Bonemass"
+    },
+    "P060e": {
+     "tag": "has:creature+mv>=5",
+     "supplier": "Madame Masque"
+    },
+    "P060f": {
+     "tag": "has:creature+mv>=5",
+     "supplier": "Ankle Shanker"
+    }
+   }
+  },
+  "C061": {
+   "card": "Icon of Ancestry",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-any"
+   ],
+   "pairs": {
+    "P061a": {
+     "tag": "tribe-any",
+     "supplier": "Kavaron Turbodrone"
+    },
+    "P061b": {
+     "tag": "tribe-any",
+     "supplier": "Savage Ventmaw"
+    }
+   }
+  },
+  "C062": {
+   "card": "Rhox Charger",
+   "lead": "attacks-alone",
+   "wants": [
+    "attacks-alone"
+   ],
+   "pairs": {
+    "P062a": {
+     "tag": "attacks-alone",
+     "supplier": "Waveskimmer Aven"
+    },
+    "P062b": {
+     "tag": "attacks-alone",
+     "supplier": "Sigil of Valor"
+    }
+   }
+  },
+  "C063": {
+   "card": "Shabraz, the Skyshark",
+   "lead": "extra-draw",
+   "wants": [
+    "card:Brallin,_Skyshark_Rider",
+    "tribe-human",
+    "extra-draw"
+   ],
+   "pairs": {
+    "P063a": {
+     "tag": "extra-draw",
+     "supplier": "Library Larcenist"
+    },
+    "P063b": {
+     "tag": "extra-draw",
+     "supplier": "Dress Down"
+    },
+    "P063c": {
+     "tag": "tribe-human",
+     "supplier": "Riddlesmith"
+    },
+    "P063d": {
+     "tag": "tribe-human",
+     "supplier": "Moonblade Shinobi"
+    },
+    "P063e": {
+     "tag": "card:Brallin,_Skyshark_Rider",
+     "supplier": "Brallin, Skyshark Rider"
+    }
+   }
+  },
+  "C064": {
+   "card": "Locutus, the One Who Speaks",
+   "lead": "has:*",
+   "wants": [
+    "has:artifact+creature"
+   ],
+   "pairs": {
+    "P064a": {
+     "tag": "has:artifact+creature",
+     "supplier": "Spire Golem"
+    },
+    "P064b": {
+     "tag": "has:artifact+creature",
+     "supplier": "Myr Scrapling"
+    }
+   }
+  },
+  "C065": {
+   "card": "Shadewing Laureate",
+   "lead": "fliers",
+   "wants": [
+    "fliers",
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P065a": {
+     "tag": "fliers",
+     "supplier": "Vampire Sovereign"
+    },
+    "P065b": {
+     "tag": "fliers",
+     "supplier": "Emissary of the Sleepless"
+    },
+    "P065c": {
+     "tag": "sac-outlet",
+     "supplier": "Dockside Chef"
+    },
+    "P065d": {
+     "tag": "sac-outlet",
+     "supplier": "Culling Dais"
+    }
+   }
+  },
+  "C066": {
+   "card": "Sokka, Tenacious Tactician",
+   "lead": "noncreature",
+   "wants": [
+    "noncreature"
+   ],
+   "pairs": {
+    "P066a": {
+     "tag": "noncreature",
+     "supplier": "Riverguard's Reflexes"
+    },
+    "P066b": {
+     "tag": "noncreature",
+     "supplier": "Artful Dodge"
+    }
+   }
+  },
+  "C067": {
+   "card": "Ringwraiths",
+   "lead": "ring",
+   "wants": [
+    "discard",
+    "mill",
+    "ring"
+   ],
+   "pairs": {
+    "P067a": {
+     "tag": "ring",
+     "supplier": "Gollum's Bite"
+    },
+    "P067b": {
+     "tag": "ring",
+     "supplier": "Gollum, Patient Plotter"
+    },
+    "P067c": {
+     "tag": "mill",
+     "supplier": "Corpse Appraiser"
+    },
+    "P067d": {
+     "tag": "mill",
+     "supplier": "Renegade Reaper"
+    },
+    "P067e": {
+     "tag": "discard",
+     "supplier": "Putrid Imp"
+    },
+    "P067f": {
+     "tag": "discard",
+     "supplier": "Katara, Seeking Revenge"
+    }
+   }
+  },
+  "C068": {
+   "card": "Ambush Paratrooper",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P068a": {
+     "tag": "tokens",
+     "supplier": "Angel of Invention"
+    },
+    "P068b": {
+     "tag": "tokens",
+     "supplier": "Sunspire Gatekeepers"
+    }
+   }
+  },
+  "C069": {
+   "card": "Lost in Memories",
+   "lead": "spells",
+   "wants": [
+    "spells"
+   ],
+   "pairs": {
+    "P069a": {
+     "tag": "spells",
+     "supplier": "Twinferno"
+    },
+    "P069b": {
+     "tag": "spells",
+     "supplier": "Infuriate"
+    }
+   }
+  },
+  "C070": {
+   "card": "Unctus, Grand Metatect",
+   "lead": "has:*",
+   "wants": [
+    "artifacts",
+    "has:creature+blue",
+    "has:artifact+creature",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P070a": {
+     "tag": "has:creature+blue",
+     "supplier": "Benthic Criminologists"
+    },
+    "P070b": {
+     "tag": "has:creature+blue",
+     "supplier": "Zur, Eternal Schemer"
+    },
+    "P070c": {
+     "tag": "graveyard-ability",
+     "supplier": "Beetle, Legacy Criminal"
+    },
+    "P070d": {
+     "tag": "graveyard-ability",
+     "supplier": "Mystic Retrieval"
+    },
+    "P070e": {
+     "tag": "artifacts",
+     "supplier": "Invasion of Ravnica // Guildpact Paragon"
+    },
+    "P070f": {
+     "tag": "artifacts",
+     "supplier": "Wizard's Spellbook"
+    }
+   }
+  },
+  "C071": {
+   "card": "Twins of Maurer Estate",
+   "lead": "discard",
+   "wants": [
+    "discard"
+   ],
+   "pairs": {
+    "P071a": {
+     "tag": "discard",
+     "supplier": "Urza's Tome"
+    },
+    "P071b": {
+     "tag": "discard",
+     "supplier": "Sinister Concoction"
+    }
+   }
+  },
+  "C072": {
+   "card": "Belle of the Brawl",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-knight"
+   ],
+   "pairs": {
+    "P072a": {
+     "tag": "tribe-knight",
+     "supplier": "Order of the Ebon Hand"
+    },
+    "P072b": {
+     "tag": "tribe-knight",
+     "supplier": "Vito's Inquisitor"
+    }
+   }
+  },
+  "C073": {
+   "card": "Hope Against Hope",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-human"
+   ],
+   "pairs": {
+    "P073a": {
+     "tag": "tribe-human",
+     "supplier": "Freewind Equenaut"
+    },
+    "P073b": {
+     "tag": "tribe-human",
+     "supplier": "Daru Sanctifier"
+    }
+   }
+  },
+  "C074": {
+   "card": "Scute Swarm",
+   "lead": "landfall",
+   "wants": [
+    "landfall"
+   ],
+   "pairs": {
+    "P074a": {
+     "tag": "landfall",
+     "supplier": "Nicanzil, Current Conductor"
+    },
+    "P074b": {
+     "tag": "landfall",
+     "supplier": "Edge of Autumn"
+    }
+   }
+  },
+  "C075": {
+   "card": "Bumi, King of Three Trials",
+   "lead": "lessons",
+   "wants": [
+    "lessons",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P075a": {
+     "tag": "lessons",
+     "supplier": "Cracked Earth Technique"
+    },
+    "P075b": {
+     "tag": "lessons",
+     "supplier": "Germination Practicum"
+    },
+    "P075c": {
+     "tag": "discard",
+     "supplier": "Gate to the Afterlife"
+    },
+    "P075d": {
+     "tag": "discard",
+     "supplier": "Gert and Old Lace, Runaways"
+    },
+    "P075e": {
+     "tag": "mill",
+     "supplier": "Temporal Conqueror"
+    },
+    "P075f": {
+     "tag": "mill",
+     "supplier": "Drown in Filth"
+    }
+   }
+  },
+  "C076": {
+   "card": "Sibsig Host",
+   "lead": "graveyard-ability",
+   "wants": [
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P076a": {
+     "tag": "graveyard-ability",
+     "supplier": "Eerie Soultender"
+    },
+    "P076b": {
+     "tag": "graveyard-ability",
+     "supplier": "Woe Strider"
+    }
+   }
+  },
+  "C077": {
+   "card": "Squadron Hawk",
+   "lead": "card:*",
+   "wants": [
+    "card:Squadron_Hawk"
+   ],
+   "pairs": {}
+  },
+  "C078": {
+   "card": "Pious Evangel // Wayward Disciple",
+   "lead": "sacrifice",
+   "wants": [
+    "sacrifice",
+    "death-trigger",
+    "tokens"
+   ],
+   "pairs": {
+    "P078a": {
+     "tag": "sacrifice",
+     "supplier": "Angelic Accord"
+    },
+    "P078b": {
+     "tag": "sacrifice",
+     "supplier": "Junk Diver"
+    },
+    "P078c": {
+     "tag": "death-trigger",
+     "supplier": "Selfless Police Captain"
+    },
+    "P078d": {
+     "tag": "death-trigger",
+     "supplier": "Kithkin Spellduster"
+    },
+    "P078e": {
+     "tag": "tokens",
+     "supplier": "Honored Knight-Captain"
+    },
+    "P078f": {
+     "tag": "tokens",
+     "supplier": "Selesnya Charm"
+    }
+   }
+  },
+  "C079": {
+   "card": "Supreme Phantom",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-spirit"
+   ],
+   "pairs": {
+    "P079a": {
+     "tag": "tribe-spirit",
+     "supplier": "Turtleshell Changeling"
+    },
+    "P079b": {
+     "tag": "tribe-spirit",
+     "supplier": "Vassal Soul"
+    }
+   }
+  },
+  "C080": {
+   "card": "Mayor of Avabruck // Howlpack Alpha",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-human",
+    "tribe-wolf|werewolf"
+   ],
+   "pairs": {
+    "P080a": {
+     "tag": "tribe-human",
+     "supplier": "Bear's Companion"
+    },
+    "P080b": {
+     "tag": "tribe-human",
+     "supplier": "Diligent Zookeeper"
+    },
+    "P080c": {
+     "tag": "tribe-wolf|werewolf",
+     "supplier": "Three Tree Mascot"
+    },
+    "P080d": {
+     "tag": "tribe-wolf|werewolf",
+     "supplier": "Oakshade Stalker // Moonlit Ambusher"
+    }
+   }
+  },
+  "C081": {
+   "card": "Harmonious Archon",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P081a": {
+     "tag": "tokens",
+     "supplier": "Jeskai Monument"
+    },
+    "P081b": {
+     "tag": "tokens",
+     "supplier": "Scurry of Gremlins"
+    }
+   }
+  },
+  "C082": {
+   "card": "Angel of Salvation",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P082a": {
+     "tag": "tokens",
+     "supplier": "Skycat Sovereign"
+    },
+    "P082b": {
+     "tag": "tokens",
+     "supplier": "You're Confronted by Robbers"
+    }
+   }
+  },
+  "C083": {
+   "card": "Ellivere of the Wild Court",
+   "lead": "enchantments",
+   "wants": [
+    "enchantments",
+    "evasion-granting",
+    "heroic"
+   ],
+   "pairs": {
+    "P083a": {
+     "tag": "enchantments",
+     "supplier": "Font of Fertility"
+    },
+    "P083b": {
+     "tag": "enchantments",
+     "supplier": "Nissa's Zendikon"
+    },
+    "P083c": {
+     "tag": "heroic",
+     "supplier": "Mythic Proportions"
+    },
+    "P083d": {
+     "tag": "heroic",
+     "supplier": "Collective Resistance"
+    },
+    "P083e": {
+     "tag": "evasion-granting",
+     "supplier": "Triumph of Gerrard"
+    },
+    "P083f": {
+     "tag": "evasion-granting",
+     "supplier": "Hedgewitch's Mask"
+    }
+   }
+  },
+  "C084": {
+   "card": "Barrage Tyrant",
+   "lead": "artifacts",
+   "wants": [
+    "artifacts",
+    "sacrifice",
+    "death-trigger",
+    "tokens",
+    "has:creature+colorless",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P084a": {
+     "tag": "artifacts",
+     "supplier": "Darksteel Brute"
+    },
+    "P084b": {
+     "tag": "artifacts",
+     "supplier": "Kavaron Turbodrone"
+    },
+    "P084c": {
+     "tag": "sacrifice",
+     "supplier": "Visionary's Dance"
+    },
+    "P084d": {
+     "tag": "sacrifice",
+     "supplier": "Seize the Storm"
+    },
+    "P084e": {
+     "tag": "has:creature+colorless",
+     "supplier": "Manakin"
+    },
+    "P084f": {
+     "tag": "has:creature+colorless",
+     "supplier": "Yotian Soldier"
+    }
+   }
+  },
+  "C085": {
+   "card": "Freestrider Commando",
+   "lead": "plot",
+   "wants": [
+    "plot"
+   ],
+   "pairs": {
+    "P085a": {
+     "tag": "plot",
+     "supplier": "Make Your Own Luck"
+    },
+    "P085b": {
+     "tag": "plot",
+     "supplier": "Spinewoods Paladin"
+    }
+   }
+  },
+  "C086": {
+   "card": "Spontaneous Mutation",
+   "lead": "mill",
+   "wants": [
+    "graveyard",
+    "mill"
+   ],
+   "pairs": {
+    "P086a": {
+     "tag": "mill",
+     "supplier": "Picklock Prankster // Free the Fae"
+    },
+    "P086b": {
+     "tag": "mill",
+     "supplier": "Covenant of Minds"
+    },
+    "P086c": {
+     "tag": "graveyard",
+     "supplier": "Collector's Vault"
+    },
+    "P086d": {
+     "tag": "graveyard",
+     "supplier": "Doc Ock's Henchmen"
+    }
+   }
+  },
+  "C087": {
+   "card": "The Caretaker",
+   "lead": "modal",
+   "wants": [
+    "modal"
+   ],
+   "pairs": {
+    "P087a": {
+     "tag": "modal",
+     "supplier": "Null Elemental Blast"
+    },
+    "P087b": {
+     "tag": "modal",
+     "supplier": "Brutal Expulsion"
+    }
+   }
+  },
+  "C088": {
+   "card": "Heroic Feast",
+   "lead": "lifegain",
+   "wants": [
+    "lifegain"
+   ],
+   "pairs": {
+    "P088a": {
+     "tag": "lifegain",
+     "supplier": "Nutrient Block"
+    },
+    "P088b": {
+     "tag": "lifegain",
+     "supplier": "Brandywine Farmer"
+    }
+   }
+  },
+  "C089": {
+   "card": "Surging Sentinels",
+   "lead": "card:*",
+   "wants": [
+    "card:Surging_Sentinels"
+   ],
+   "pairs": {}
+  },
+  "C090": {
+   "card": "Michelangelo, Improviser",
+   "lead": "evasion-granting",
+   "wants": [
+    "evasion-granting"
+   ],
+   "pairs": {
+    "P090a": {
+     "tag": "evasion-granting",
+     "supplier": "Ebony Fly"
+    },
+    "P090b": {
+     "tag": "evasion-granting",
+     "supplier": "Vorrac Battlehorns"
+    }
+   }
+  },
+  "C091": {
+   "card": "Grafted Identity",
+   "lead": "death-payoff",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P091a": {
+     "tag": "death-payoff",
+     "supplier": "Ruthless Deathfang"
+    },
+    "P091b": {
+     "tag": "death-payoff",
+     "supplier": "Jar of Eyeballs"
+    },
+    "P091c": {
+     "tag": "tokens",
+     "supplier": "Ojutai's Summons"
+    },
+    "P091d": {
+     "tag": "tokens",
+     "supplier": "Flurry of Wings"
+    },
+    "P091e": {
+     "tag": "death-trigger",
+     "supplier": "Myr Sire"
+    },
+    "P091f": {
+     "tag": "death-trigger",
+     "supplier": "Buzz Bots"
+    }
+   }
+  },
+  "C092": {
+   "card": "Aven Squire",
+   "lead": "attacks-alone",
+   "wants": [
+    "attacks-alone"
+   ],
+   "pairs": {
+    "P092a": {
+     "tag": "attacks-alone",
+     "supplier": "Akrasan Squire"
+    },
+    "P092b": {
+     "tag": "attacks-alone",
+     "supplier": "Qasali Pridemage"
+    }
+   }
+  },
+  "C093": {
+   "card": "Artisan of Kozilek",
+   "lead": "discard",
+   "wants": [
+    "graveyard",
+    "discard",
+    "mill",
+    "has:creature+mv>=5"
+   ],
+   "pairs": {
+    "P093a": {
+     "tag": "discard",
+     "supplier": "Heir of Falkenrath // Heir to the Night"
+    },
+    "P093b": {
+     "tag": "discard",
+     "supplier": "Gert and Old Lace, Runaways"
+    },
+    "P093c": {
+     "tag": "graveyard",
+     "supplier": "The Underworld Cookbook"
+    },
+    "P093d": {
+     "tag": "graveyard",
+     "supplier": "Shard of Broken Glass"
+    },
+    "P093e": {
+     "tag": "mill",
+     "supplier": "Screeching Skaab"
+    },
+    "P093f": {
+     "tag": "mill",
+     "supplier": "Blossoming Tortoise"
+    }
+   }
+  },
+  "C094": {
+   "card": "Hancock, Ghoulish Mayor",
+   "lead": "counters",
+   "wants": [
+    "tribe-zombie|mutant",
+    "sac-outlet",
+    "counters",
+    "proliferate"
+   ],
+   "pairs": {
+    "P094a": {
+     "tag": "counters",
+     "supplier": "Ulamog's Despoiler"
+    },
+    "P094b": {
+     "tag": "counters",
+     "supplier": "Lazotep Chancellor"
+    },
+    "P094c": {
+     "tag": "tribe-zombie|mutant",
+     "supplier": "Adorned Crocodile"
+    },
+    "P094d": {
+     "tag": "tribe-zombie|mutant",
+     "supplier": "Infesting Radroach"
+    },
+    "P094e": {
+     "tag": "sac-outlet",
+     "supplier": "Body Dropper"
+    },
+    "P094f": {
+     "tag": "sac-outlet",
+     "supplier": "Vito's Inquisitor"
+    }
+   }
+  },
+  "C095": {
+   "card": "Ajani, Strength of the Pride",
+   "lead": "lifegain",
+   "wants": [
+    "lifegain"
+   ],
+   "pairs": {
+    "P095a": {
+     "tag": "lifegain",
+     "supplier": "Seraph of Dawn"
+    },
+    "P095b": {
+     "tag": "lifegain",
+     "supplier": "Basri's Acolyte"
+    }
+   }
+  },
+  "C096": {
+   "card": "Deathbloom Ritualist",
+   "lead": "mana-sink",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard",
+    "mana-sink"
+   ],
+   "pairs": {
+    "P096a": {
+     "tag": "mana-sink",
+     "supplier": "Atarka Monument"
+    },
+    "P096b": {
+     "tag": "mana-sink",
+     "supplier": "Predator, Flagship"
+    },
+    "P096c": {
+     "tag": "graveyard",
+     "supplier": "Monstrous War-Leech"
+    },
+    "P096d": {
+     "tag": "graveyard",
+     "supplier": "Keeper of the Quiet Hour"
+    },
+    "P096e": {
+     "tag": "mill",
+     "supplier": "Grapple with the Past"
+    },
+    "P096f": {
+     "tag": "mill",
+     "supplier": "Windgrace Acolyte"
+    }
+   }
+  },
+  "C097": {
+   "card": "Steel Overseer",
+   "lead": "has:*",
+   "wants": [
+    "has:artifact+creature"
+   ],
+   "pairs": {
+    "P097a": {
+     "tag": "has:artifact+creature",
+     "supplier": "Crackdown Construct"
+    },
+    "P097b": {
+     "tag": "has:artifact+creature",
+     "supplier": "Cartographer's Companion"
+    }
+   }
+  },
+  "C098": {
+   "card": "Cackling Flames",
+   "lead": "discard",
+   "wants": [
+    "discard"
+   ],
+   "pairs": {
+    "P098a": {
+     "tag": "discard",
+     "supplier": "Akki Ronin"
+    },
+    "P098b": {
+     "tag": "discard",
+     "supplier": "Fateful Showdown"
+    }
+   }
+  },
+  "C099": {
+   "card": "Domineering Will",
+   "lead": "sac-outlet",
+   "wants": [
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P099a": {
+     "tag": "sac-outlet",
+     "supplier": "Xavier Sal, Infested Captain"
+    },
+    "P099b": {
+     "tag": "sac-outlet",
+     "supplier": "Drowned Rusalka"
+    }
+   }
+  },
+  "C100": {
+   "card": "Sneak Attack",
+   "lead": "etb",
+   "wants": [
+    "etb"
+   ],
+   "pairs": {
+    "P100a": {
+     "tag": "etb",
+     "supplier": "Storm Herald"
+    },
+    "P100b": {
+     "tag": "etb",
+     "supplier": "Blisterstick Shaman"
+    }
+   }
+  },
+  "C101": {
+   "card": "Zephyrim",
+   "lead": "top-manipulation",
+   "wants": [
+    "top-manipulation"
+   ],
+   "pairs": {
+    "P101a": {
+     "tag": "top-manipulation",
+     "supplier": "Samite Herbalist"
+    },
+    "P101b": {
+     "tag": "top-manipulation",
+     "supplier": "Bronze Walrus"
+    }
+   }
+  },
+  "C102": {
+   "card": "Never // Return",
+   "lead": "mill",
+   "wants": [
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P102a": {
+     "tag": "mill",
+     "supplier": "Extractor Demon"
+    },
+    "P102b": {
+     "tag": "mill",
+     "supplier": "Dawnhand Eulogist"
+    },
+    "P102c": {
+     "tag": "discard",
+     "supplier": "Rakdos Guildmage"
+    },
+    "P102d": {
+     "tag": "discard",
+     "supplier": "Pumpkin Bombardment"
+    }
+   }
+  },
+  "C103": {
+   "card": "Arbiter of the Ideal",
+   "lead": "untap",
+   "wants": [
+    "untap"
+   ],
+   "pairs": {
+    "P103a": {
+     "tag": "untap",
+     "supplier": "High Alert"
+    },
+    "P103b": {
+     "tag": "untap",
+     "supplier": "Pemmin's Aura"
+    }
+   }
+  },
+  "C104": {
+   "card": "Hulk, Strongest There Is",
+   "lead": "proliferate",
+   "wants": [
+    "counters",
+    "tribe-gamma",
+    "proliferate"
+   ],
+   "pairs": {
+    "P104a": {
+     "tag": "proliferate",
+     "supplier": "Copper Longlegs"
+    },
+    "P104b": {
+     "tag": "proliferate",
+     "supplier": "Bloom Hulk"
+    },
+    "P104c": {
+     "tag": "tribe-gamma",
+     "supplier": "Chameleon Colossus"
+    },
+    "P104d": {
+     "tag": "tribe-gamma",
+     "supplier": "Brawn, Amadeus Cho"
+    },
+    "P104e": {
+     "tag": "counters",
+     "supplier": "Cackling Prowler"
+    },
+    "P104f": {
+     "tag": "counters",
+     "supplier": "Malamet Battle Glyph"
+    }
+   }
+  },
+  "C105": {
+   "card": "Vengeful Rebel",
+   "lead": "food",
+   "wants": [
+    "sac-outlet",
+    "food"
+   ],
+   "pairs": {
+    "P105a": {
+     "tag": "food",
+     "supplier": "Gumdrop Poisoner // Tempt with Treats"
+    },
+    "P105b": {
+     "tag": "food",
+     "supplier": "Old Flitterfang"
+    },
+    "P105c": {
+     "tag": "sac-outlet",
+     "supplier": "Dross Hopper"
+    },
+    "P105d": {
+     "tag": "sac-outlet",
+     "supplier": "Bloodflow Connoisseur"
+    }
+   }
+  },
+  "C106": {
+   "card": "Transcendent Message",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P106a": {
+     "tag": "tokens",
+     "supplier": "Kykar, Wind's Fury"
+    },
+    "P106b": {
+     "tag": "tokens",
+     "supplier": "Gemini Engine"
+    }
+   }
+  },
+  "C107": {
+   "card": "Obsidian Order Operative",
+   "lead": "modal",
+   "wants": [
+    "modal"
+   ],
+   "pairs": {
+    "P107a": {
+     "tag": "modal",
+     "supplier": "Poison the Waters"
+    },
+    "P107b": {
+     "tag": "modal",
+     "supplier": "Gravedig"
+    }
+   }
+  },
+  "C108": {
+   "card": "Titania, Protector of Argoth",
+   "lead": "discard",
+   "wants": [
+    "landfall",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P108a": {
+     "tag": "discard",
+     "supplier": "Skeleton Key"
+    },
+    "P108b": {
+     "tag": "discard",
+     "supplier": "Dawnstrider"
+    },
+    "P108c": {
+     "tag": "mill",
+     "supplier": "Hit It!"
+    },
+    "P108d": {
+     "tag": "mill",
+     "supplier": "Drown in Filth"
+    },
+    "P108e": {
+     "tag": "landfall",
+     "supplier": "Heaped Harvest"
+    },
+    "P108f": {
+     "tag": "landfall",
+     "supplier": "Oracle of Mul Daya"
+    }
+   }
+  },
+  "C109": {
+   "card": "Fire Nation Engineer",
+   "lead": "vehicles",
+   "wants": [
+    "vehicles"
+   ],
+   "pairs": {
+    "P109a": {
+     "tag": "vehicles",
+     "supplier": "Nautiloid Ship"
+    },
+    "P109b": {
+     "tag": "vehicles",
+     "supplier": "Careening Mine Cart"
+    }
+   }
+  },
+  "C110": {
+   "card": "Tallowisp",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-spirit|arcane",
+    "auras"
+   ],
+   "pairs": {
+    "P110a": {
+     "tag": "tribe-spirit|arcane",
+     "supplier": "Kami of Ancient Law"
+    },
+    "P110b": {
+     "tag": "tribe-spirit|arcane",
+     "supplier": "Celestial Crusader"
+    },
+    "P110c": {
+     "tag": "auras",
+     "supplier": "Eland Umbra"
+    },
+    "P110d": {
+     "tag": "auras",
+     "supplier": "Unquestioned Authority"
+    }
+   }
+  },
+  "C111": {
+   "card": "Social Climber",
+   "lead": "tokens",
+   "wants": [
+    "tokens"
+   ],
+   "pairs": {
+    "P111a": {
+     "tag": "tokens",
+     "supplier": "Sporeweb Weaver"
+    },
+    "P111b": {
+     "tag": "tokens",
+     "supplier": "Crawling Sensation"
+    }
+   }
+  },
+  "C112": {
+   "card": "Nicanzil, Current Conductor",
+   "lead": "explore",
+   "wants": [
+    "explore"
+   ],
+   "pairs": {
+    "P112a": {
+     "tag": "explore",
+     "supplier": "Subterranean Schooner"
+    },
+    "P112b": {
+     "tag": "explore",
+     "supplier": "Merfolk Branchwalker"
+    }
+   }
+  },
+  "C113": {
+   "card": "Furtive Courier",
+   "lead": "graveyard-ability",
+   "wants": [
+    "sacrifice",
+    "artifacts",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P113a": {
+     "tag": "graveyard-ability",
+     "supplier": "Jack-o'-Lantern"
+    },
+    "P113b": {
+     "tag": "graveyard-ability",
+     "supplier": "Covetous Castaway // Ghostly Castigator"
+    },
+    "P113c": {
+     "tag": "sacrifice",
+     "supplier": "Turn into a Pumpkin"
+    },
+    "P113d": {
+     "tag": "sacrifice",
+     "supplier": "Kozilek's Unsealing"
+    },
+    "P113e": {
+     "tag": "artifacts",
+     "supplier": "Banshee's Blade"
+    },
+    "P113f": {
+     "tag": "artifacts",
+     "supplier": "Eye of Malcator"
+    }
+   }
+  },
+  "C114": {
+   "card": "Esper Stormblade",
+   "lead": "gold",
+   "wants": [
+    "gold"
+   ],
+   "pairs": {
+    "P114a": {
+     "tag": "gold",
+     "supplier": "Adeliz, the Cinder Wind"
+    },
+    "P114b": {
+     "tag": "gold",
+     "supplier": "Galloping Lizrog"
+    }
+   }
+  },
+  "C115": {
+   "card": "Galadriel of Lothlórien",
+   "lead": "ring",
+   "wants": [
+    "scry",
+    "ring"
+   ],
+   "pairs": {
+    "P115a": {
+     "tag": "ring",
+     "supplier": "Dreadful as the Storm"
+    },
+    "P115b": {
+     "tag": "ring",
+     "supplier": "Dúnedain Rangers"
+    },
+    "P115c": {
+     "tag": "scry",
+     "supplier": "Octoprophet"
+    },
+    "P115d": {
+     "tag": "scry",
+     "supplier": "So Shiny"
+    }
+   }
+  },
+  "C116": {
+   "card": "Auriok Sunchaser",
+   "lead": "artifacts",
+   "wants": [
+    "artifacts"
+   ],
+   "pairs": {
+    "P116a": {
+     "tag": "artifacts",
+     "supplier": "Universal Solvent"
+    },
+    "P116b": {
+     "tag": "artifacts",
+     "supplier": "Boros Signet"
+    }
+   }
+  },
+  "C117": {
+   "card": "Lucky the Pizza Dog",
+   "lead": "lifegain",
+   "wants": [
+    "lifegain",
+    "tribe-cat|dog|hero"
+   ],
+   "pairs": {
+    "P117a": {
+     "tag": "lifegain",
+     "supplier": "Sacred White Deer"
+    },
+    "P117b": {
+     "tag": "lifegain",
+     "supplier": "Witch's Oven"
+    },
+    "P117c": {
+     "tag": "tribe-cat|dog|hero",
+     "supplier": "Knight of Wundagore"
+    },
+    "P117d": {
+     "tag": "tribe-cat|dog|hero",
+     "supplier": "Long-Bodied Grey Dog"
+    }
+   }
+  },
+  "C118": {
+   "card": "Vexing Puzzlebox",
+   "lead": "dice",
+   "wants": [
+    "dice",
+    "artifacts",
+    "proliferate"
+   ],
+   "pairs": {
+    "P118a": {
+     "tag": "dice",
+     "supplier": "Pokey, the Scallywagg"
+    },
+    "P118b": {
+     "tag": "dice",
+     "supplier": "Contraband Livestock"
+    },
+    "P118c": {
+     "tag": "proliferate",
+     "supplier": "Atomize"
+    },
+    "P118d": {
+     "tag": "proliferate",
+     "supplier": "Dramatist's Puppet"
+    },
+    "P118e": {
+     "tag": "artifacts",
+     "supplier": "Dromoka Monument"
+    },
+    "P118f": {
+     "tag": "artifacts",
+     "supplier": "Self-Assembler"
+    }
+   }
+  },
+  "C119": {
+   "card": "Vulturous Zombie",
+   "lead": "opp-mill",
+   "wants": [
+    "opp-mill",
+    "opp-discard"
+   ],
+   "pairs": {
+    "P119a": {
+     "tag": "opp-mill",
+     "supplier": "Screaming Shield"
+    },
+    "P119b": {
+     "tag": "opp-mill",
+     "supplier": "Pestilent Cauldron // Restorative Burst"
+    },
+    "P119c": {
+     "tag": "opp-discard",
+     "supplier": "Harsh Scrutiny"
+    },
+    "P119d": {
+     "tag": "opp-discard",
+     "supplier": "Rotting Rats"
+    }
+   }
+  },
+  "C120": {
+   "card": "Blizzard Strix",
+   "lead": "snow",
+   "wants": [
+    "snow",
+    "has:permanent+snow",
+    "etb"
+   ],
+   "pairs": {
+    "P120a": {
+     "tag": "snow",
+     "supplier": "Replicating Ring"
+    },
+    "P120b": {
+     "tag": "snow",
+     "supplier": "Frost Raptor"
+    },
+    "P120c": {
+     "tag": "etb",
+     "supplier": "Skyskipper Duo"
+    },
+    "P120d": {
+     "tag": "etb",
+     "supplier": "Wormfang Drake"
+    },
+    "P120e": {
+     "tag": "has:permanent+snow",
+     "supplier": "Pilfering Hawk"
+    },
+    "P120f": {
+     "tag": "has:permanent+snow",
+     "supplier": "Winter's Rest"
+    }
+   }
+  },
+  "C121": {
+   "card": "Vengeful Townsfolk",
+   "lead": "sac-outlet",
+   "wants": [
+    "sac-outlet",
+    "tokens"
+   ],
+   "pairs": {
+    "P121a": {
+     "tag": "sac-outlet",
+     "supplier": "Blasting Station"
+    },
+    "P121b": {
+     "tag": "sac-outlet",
+     "supplier": "Commissar Severina Raine"
+    },
+    "P121c": {
+     "tag": "tokens",
+     "supplier": "Imperial Oath"
+    },
+    "P121d": {
+     "tag": "tokens",
+     "supplier": "Carrot Cake"
+    }
+   }
+  },
+  "C122": {
+   "card": "Gyre Sage",
+   "lead": "counters",
+   "wants": [
+    "counters",
+    "mana-sink"
+   ],
+   "pairs": {
+    "P122a": {
+     "tag": "counters",
+     "supplier": "Guardian Gladewalker"
+    },
+    "P122b": {
+     "tag": "counters",
+     "supplier": "Spike Feeder"
+    },
+    "P122c": {
+     "tag": "mana-sink",
+     "supplier": "Ledev Champion"
+    },
+    "P122d": {
+     "tag": "mana-sink",
+     "supplier": "Arwen Undómiel"
+    }
+   }
+  },
+  "C123": {
+   "card": "Phlage, Titan of Fire's Fury",
+   "lead": "mill",
+   "wants": [
+    "graveyard",
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P123a": {
+     "tag": "mill",
+     "supplier": "Mole Module"
+    },
+    "P123b": {
+     "tag": "mill",
+     "supplier": "Kirol, History Buff // Pack a Punch"
+    },
+    "P123c": {
+     "tag": "discard",
+     "supplier": "Mageta the Lion"
+    },
+    "P123d": {
+     "tag": "discard",
+     "supplier": "Mercurial Chemister"
+    },
+    "P123e": {
+     "tag": "graveyard",
+     "supplier": "Coastal Bulwark"
+    },
+    "P123f": {
+     "tag": "graveyard",
+     "supplier": "Rummaging Goblin"
+    }
+   }
+  },
+  "C124": {
+   "card": "Kamber, the Plunderer",
+   "lead": "removal",
+   "wants": [
+    "removal"
+   ],
+   "pairs": {
+    "P124a": {
+     "tag": "removal",
+     "supplier": "Scarblade Elite"
+    },
+    "P124b": {
+     "tag": "removal",
+     "supplier": "Darigaaz's Charm"
+    }
+   }
+  },
+  "C125": {
+   "card": "Elim Garak, Simple Tailor",
+   "lead": "modal",
+   "wants": [
+    "modal"
+   ],
+   "pairs": {
+    "P125a": {
+     "tag": "modal",
+     "supplier": "Archenemy's Charm"
+    },
+    "P125b": {
+     "tag": "modal",
+     "supplier": "Dromar's Charm"
+    }
+   }
+  },
+  "C126": {
+   "card": "Combat Research",
+   "lead": "fliers",
+   "wants": [
+    "fliers"
+   ],
+   "pairs": {
+    "P126a": {
+     "tag": "fliers",
+     "supplier": "Threnody Singer"
+    },
+    "P126b": {
+     "tag": "fliers",
+     "supplier": "Pseudodragon Familiar"
+    }
+   }
+  },
+  "C127": {
+   "card": "High Alert",
+   "lead": "tap-ability",
+   "wants": [
+    "defender",
+    "high-toughness",
+    "tap-ability"
+   ],
+   "pairs": {
+    "P127a": {
+     "tag": "tap-ability",
+     "supplier": "Gliding Licid"
+    },
+    "P127b": {
+     "tag": "tap-ability",
+     "supplier": "Towashi Guide-Bot"
+    },
+    "P127c": {
+     "tag": "defender",
+     "supplier": "Pride Guardian"
+    },
+    "P127d": {
+     "tag": "defender",
+     "supplier": "Hightide Hermit"
+    },
+    "P127e": {
+     "tag": "high-toughness",
+     "supplier": "Wispdrinker Vampire"
+    },
+    "P127f": {
+     "tag": "high-toughness",
+     "supplier": "Ledev Guardian"
+    }
+   }
+  },
+  "C128": {
+   "card": "Core Prowler",
+   "lead": "poison",
+   "wants": [
+    "poison",
+    "sac-outlet",
+    "counters",
+    "buff"
+   ],
+   "pairs": {
+    "P128a": {
+     "tag": "poison",
+     "supplier": "Flensing Raptor"
+    },
+    "P128b": {
+     "tag": "poison",
+     "supplier": "Infectious Bite"
+    },
+    "P128c": {
+     "tag": "counters",
+     "supplier": "Memory Worm"
+    },
+    "P128d": {
+     "tag": "counters",
+     "supplier": "Cuboid Colony"
+    },
+    "P128e": {
+     "tag": "sac-outlet",
+     "supplier": "Bartolomé del Presidio"
+    },
+    "P128f": {
+     "tag": "sac-outlet",
+     "supplier": "Unrooted Ancestor"
+    }
+   }
+  },
+  "C129": {
+   "card": "Undead Servant",
+   "lead": "card:*",
+   "wants": [
+    "card:Undead_Servant"
+   ],
+   "pairs": {}
+  },
+  "C130": {
+   "card": "Arbiter of Woe",
+   "lead": "death-payoff",
+   "wants": [
+    "death-trigger",
+    "tokens",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P130a": {
+     "tag": "death-payoff",
+     "supplier": "Garna, Bloodfist of Keld"
+    },
+    "P130b": {
+     "tag": "death-payoff",
+     "supplier": "Dross Harvester"
+    },
+    "P130c": {
+     "tag": "death-trigger",
+     "supplier": "Nocturnal Feeder"
+    },
+    "P130d": {
+     "tag": "death-trigger",
+     "supplier": "Imperious Oligarch"
+    },
+    "P130e": {
+     "tag": "tokens",
+     "supplier": "Marionette Master"
+    },
+    "P130f": {
+     "tag": "tokens",
+     "supplier": "Bitterblossom"
+    }
+   }
+  },
+  "C131": {
+   "card": "Teysa Karlov",
+   "lead": "death-trigger",
+   "wants": [
+    "tokens",
+    "death-trigger"
+   ],
+   "pairs": {
+    "P131a": {
+     "tag": "death-trigger",
+     "supplier": "Steadfast Sentry"
+    },
+    "P131b": {
+     "tag": "death-trigger",
+     "supplier": "Eyeblight Cullers"
+    },
+    "P131c": {
+     "tag": "tokens",
+     "supplier": "Kykar, Wind's Fury"
+    },
+    "P131d": {
+     "tag": "tokens",
+     "supplier": "Broadcast Rambler"
+    }
+   }
+  },
+  "C132": {
+   "card": "Gran Pulse Ochu",
+   "lead": "graveyard",
+   "wants": [
+    "graveyard",
+    "mill"
+   ],
+   "pairs": {
+    "P132a": {
+     "tag": "graveyard",
+     "supplier": "Greater Mossdog"
+    },
+    "P132b": {
+     "tag": "graveyard",
+     "supplier": "Mulch"
+    },
+    "P132c": {
+     "tag": "mill",
+     "supplier": "Watcher of the Wayside"
+    },
+    "P132d": {
+     "tag": "mill",
+     "supplier": "Ostrich-Horse"
+    }
+   }
+  },
+  "C133": {
+   "card": "Cult of the Waxing Moon",
+   "lead": "transform",
+   "wants": [
+    "transform"
+   ],
+   "pairs": {
+    "P133a": {
+     "tag": "transform",
+     "supplier": "Jade Seedstones // Jadeheart Attendant"
+    },
+    "P133b": {
+     "tag": "transform",
+     "supplier": "Harvest Hand // Scrounged Scythe"
+    }
+   }
+  },
+  "C134": {
+   "card": "Abzan Monument",
+   "lead": "high-toughness",
+   "wants": [
+    "high-toughness"
+   ],
+   "pairs": {
+    "P134a": {
+     "tag": "high-toughness",
+     "supplier": "Zhao, Ruthless Admiral"
+    },
+    "P134b": {
+     "tag": "high-toughness",
+     "supplier": "Loxodon Battle Priest"
+    }
+   }
+  },
+  "C135": {
+   "card": "Gravity Negator",
+   "lead": "colorless-mana",
+   "wants": [
+    "colorless-mana",
+    "saboteur"
+   ],
+   "pairs": {
+    "P135a": {
+     "tag": "colorless-mana",
+     "supplier": "Elementalist's Palette"
+    },
+    "P135b": {
+     "tag": "colorless-mana",
+     "supplier": "Sage of the Unknowable"
+    },
+    "P135c": {
+     "tag": "saboteur",
+     "supplier": "Thrummingbird"
+    },
+    "P135d": {
+     "tag": "saboteur",
+     "supplier": "Bilbo, Luckwearer // Burglar's Plot"
+    }
+   }
+  },
+  "C136": {
+   "card": "Doctor Jane Foster",
+   "lead": "graveyard",
+   "wants": [
+    "graveyard",
+    "lifegain"
+   ],
+   "pairs": {
+    "P136a": {
+     "tag": "graveyard",
+     "supplier": "Phantatog"
+    },
+    "P136b": {
+     "tag": "graveyard",
+     "supplier": "Seasoned Hallowblade"
+    },
+    "P136c": {
+     "tag": "lifegain",
+     "supplier": "Prayer of Binding"
+    },
+    "P136d": {
+     "tag": "lifegain",
+     "supplier": "Jeskai Shrinekeeper"
+    }
+   }
+  },
+  "C137": {
+   "card": "Immersturm Predator",
+   "lead": "tokens",
+   "wants": [
+    "death-trigger",
+    "tokens",
+    "death-payoff",
+    "vehicles"
+   ],
+   "pairs": {
+    "P137a": {
+     "tag": "tokens",
+     "supplier": "Currency Converter"
+    },
+    "P137b": {
+     "tag": "tokens",
+     "supplier": "Foggy Swamp Spirit Keeper"
+    },
+    "P137c": {
+     "tag": "death-payoff",
+     "supplier": "Sarcophagus, Ship of the Dead"
+    },
+    "P137d": {
+     "tag": "death-payoff",
+     "supplier": "Reaper of the Wilds"
+    },
+    "P137e": {
+     "tag": "death-trigger",
+     "supplier": "Noxious Dragon"
+    },
+    "P137f": {
+     "tag": "death-trigger",
+     "supplier": "Raffine's Silencer"
+    }
+   }
+  },
+  "C138": {
+   "card": "Havengul Lich",
+   "lead": "mill",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P138a": {
+     "tag": "mill",
+     "supplier": "Merfolk Secretkeeper // Venture Deeper"
+    },
+    "P138b": {
+     "tag": "mill",
+     "supplier": "Incarnation Technique"
+    },
+    "P138c": {
+     "tag": "discard",
+     "supplier": "Valentina Allegra de Fontaine"
+    },
+    "P138d": {
+     "tag": "discard",
+     "supplier": "Bloodsoaked Altar"
+    },
+    "P138e": {
+     "tag": "graveyard",
+     "supplier": "Grafted Skullcap"
+    },
+    "P138f": {
+     "tag": "graveyard",
+     "supplier": "Enhanced Awareness"
+    }
+   }
+  },
+  "C139": {
+   "card": "Ooze Garden",
+   "lead": "death-trigger",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "sacrifice",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P139a": {
+     "tag": "death-trigger",
+     "supplier": "Canopy Stalker"
+    },
+    "P139b": {
+     "tag": "death-trigger",
+     "supplier": "Servant of the Scale"
+    },
+    "P139c": {
+     "tag": "death-payoff",
+     "supplier": "Gate to the Afterlife"
+    },
+    "P139d": {
+     "tag": "death-payoff",
+     "supplier": "Thijarian Witness"
+    },
+    "P139e": {
+     "tag": "tokens",
+     "supplier": "Scout the Wilderness"
+    },
+    "P139f": {
+     "tag": "tokens",
+     "supplier": "Selvala's Charge"
+    }
+   }
+  },
+  "C140": {
+   "card": "Entomber Exarch",
+   "lead": "discard",
+   "wants": [
+    "graveyard",
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P140a": {
+     "tag": "discard",
+     "supplier": "Abomination of Gudul"
+    },
+    "P140b": {
+     "tag": "discard",
+     "supplier": "Doom Foretold"
+    },
+    "P140c": {
+     "tag": "graveyard",
+     "supplier": "Grixis Battlemage"
+    },
+    "P140d": {
+     "tag": "graveyard",
+     "supplier": "Necromancer's Familiar"
+    },
+    "P140e": {
+     "tag": "mill",
+     "supplier": "Tasigur, the Golden Fang"
+    },
+    "P140f": {
+     "tag": "mill",
+     "supplier": "Gray Slaad // Entropic Decay"
+    }
+   }
+  },
+  "C141": {
+   "card": "Spawnwrithe",
+   "lead": "evasion-granting",
+   "wants": [
+    "evasion-granting"
+   ],
+   "pairs": {
+    "P141a": {
+     "tag": "evasion-granting",
+     "supplier": "Saddle of the Cavalier"
+    },
+    "P141b": {
+     "tag": "evasion-granting",
+     "supplier": "Ana Disciple"
+    }
+   }
+  },
+  "C142": {
+   "card": "Jagged Poppet",
+   "lead": "evasion-granting",
+   "wants": [
+    "evasion-granting",
+    "discard",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P142a": {
+     "tag": "evasion-granting",
+     "supplier": "Firefist Striker"
+    },
+    "P142b": {
+     "tag": "evasion-granting",
+     "supplier": "Lore, Positronic Provocateur"
+    },
+    "P142c": {
+     "tag": "discard",
+     "supplier": "Seize the Spoils"
+    },
+    "P142d": {
+     "tag": "discard",
+     "supplier": "Rise of Extus"
+    },
+    "P142e": {
+     "tag": "graveyard-ability",
+     "supplier": "Electric Revelation"
+    },
+    "P142f": {
+     "tag": "graveyard-ability",
+     "supplier": "Leering Onlooker"
+    }
+   }
+  },
+  "C143": {
+   "card": "Herald of Kozilek",
+   "lead": "colorless",
+   "wants": [
+    "colorless"
+   ],
+   "pairs": {
+    "P143a": {
+     "tag": "colorless",
+     "supplier": "Soultether Golem"
+    },
+    "P143b": {
+     "tag": "colorless",
+     "supplier": "Halo Scarab"
+    }
+   }
+  },
+  "C144": {
+   "card": "Village Rites",
+   "lead": "death-trigger",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P144a": {
+     "tag": "death-trigger",
+     "supplier": "Soulcage Fiend"
+    },
+    "P144b": {
+     "tag": "death-trigger",
+     "supplier": "Festering Newt"
+    },
+    "P144c": {
+     "tag": "death-payoff",
+     "supplier": "Zhao, Ruthless Admiral"
+    },
+    "P144d": {
+     "tag": "death-payoff",
+     "supplier": "Bane, Lord of Darkness"
+    },
+    "P144e": {
+     "tag": "tokens",
+     "supplier": "Josu Vess, Lich Knight"
+    },
+    "P144f": {
+     "tag": "tokens",
+     "supplier": "Birthing Boughs"
+    }
+   }
+  },
+  "C145": {
+   "card": "Keeper of Secrets",
+   "lead": "cast-from-exile",
+   "wants": [
+    "cast-from-exile",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P145a": {
+     "tag": "cast-from-exile",
+     "supplier": "Magmatic Channeler"
+    },
+    "P145b": {
+     "tag": "cast-from-exile",
+     "supplier": "Stromkirk Occultist"
+    },
+    "P145c": {
+     "tag": "graveyard-ability",
+     "supplier": "Decaying Time Loop"
+    },
+    "P145d": {
+     "tag": "graveyard-ability",
+     "supplier": "Buried Treasure"
+    }
+   }
+  },
+  "C146": {
+   "card": "Emperor Mihail II",
+   "lead": "top-manipulation",
+   "wants": [
+    "tribe-merfolk",
+    "top-manipulation"
+   ],
+   "pairs": {
+    "P146a": {
+     "tag": "top-manipulation",
+     "supplier": "Emergent Haunting"
+    },
+    "P146b": {
+     "tag": "top-manipulation",
+     "supplier": "Introduction to Prophecy"
+    },
+    "P146c": {
+     "tag": "tribe-merfolk",
+     "supplier": "Tazeem Roilmage"
+    },
+    "P146d": {
+     "tag": "tribe-merfolk",
+     "supplier": "Vodalian Hexcatcher"
+    }
+   }
+  },
+  "C147": {
+   "card": "Samite Herbalist",
+   "lead": "vehicles",
+   "wants": [
+    "vehicles"
+   ],
+   "pairs": {
+    "P147a": {
+     "tag": "vehicles",
+     "supplier": "Raiders' Karve"
+    },
+    "P147b": {
+     "tag": "vehicles",
+     "supplier": "Guidelight Pathmaker"
+    }
+   }
+  },
+  "C148": {
+   "card": "Thrash of Raptors",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-dinosaur"
+   ],
+   "pairs": {
+    "P148a": {
+     "tag": "tribe-dinosaur",
+     "supplier": "Fire-Belly Changeling"
+    },
+    "P148b": {
+     "tag": "tribe-dinosaur",
+     "supplier": "Pyroceratops"
+    }
+   }
+  },
+  "C149": {
+   "card": "Cetacean Ops",
+   "lead": "noncreature",
+   "wants": [
+    "noncreature"
+   ],
+   "pairs": {
+    "P149a": {
+     "tag": "noncreature",
+     "supplier": "Adverse Conditions"
+    },
+    "P149b": {
+     "tag": "noncreature",
+     "supplier": "Detective's Satchel"
+    }
+   }
+  },
+  "C150": {
+   "card": "Otherworldly Gaze",
+   "lead": "discard",
+   "wants": [
+    "discard",
+    "mill",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P150a": {
+     "tag": "discard",
+     "supplier": "Seven of Nine, Tertiary Adjunct"
+    },
+    "P150b": {
+     "tag": "discard",
+     "supplier": "Soul Ransom"
+    },
+    "P150c": {
+     "tag": "graveyard-ability",
+     "supplier": "Halo Scarab"
+    },
+    "P150d": {
+     "tag": "graveyard-ability",
+     "supplier": "Temporal Tribulation"
+    },
+    "P150e": {
+     "tag": "mill",
+     "supplier": "Picklock Prankster // Free the Fae"
+    },
+    "P150f": {
+     "tag": "mill",
+     "supplier": "Sage's Row Denizen"
+    }
+   }
+  },
+  "C151": {
+   "card": "Avarax",
+   "lead": "card:*",
+   "wants": [
+    "card:Avarax"
+   ],
+   "pairs": {}
+  },
+  "C152": {
+   "card": "Silver Drake",
+   "lead": "etb",
+   "wants": [
+    "etb",
+    "has:creature+white|blue"
+   ],
+   "pairs": {
+    "P152a": {
+     "tag": "etb",
+     "supplier": "Pondering Mage"
+    },
+    "P152b": {
+     "tag": "etb",
+     "supplier": "Aether Inspector"
+    },
+    "P152c": {
+     "tag": "has:creature+white|blue",
+     "supplier": "Cleric of Life's Bond"
+    },
+    "P152d": {
+     "tag": "has:creature+white|blue",
+     "supplier": "A Girl and Her Dogs"
+    }
+   }
+  },
+  "C153": {
+   "card": "Draconic Muralists",
+   "lead": "has:*",
+   "wants": [
+    "has:dragon",
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P153a": {
+     "tag": "has:dragon",
+     "supplier": "Wandering Troubadour"
+    },
+    "P153b": {
+     "tag": "has:dragon",
+     "supplier": "Palladia-Mors, the Ruiner"
+    },
+    "P153c": {
+     "tag": "sac-outlet",
+     "supplier": "Orochi Eggwatcher // Shidako, Broodmistress"
+    },
+    "P153d": {
+     "tag": "sac-outlet",
+     "supplier": "Bayou Groff"
+    }
+   }
+  },
+  "C154": {
+   "card": "White Lotus Tile",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-any",
+    "mana-sink"
+   ],
+   "pairs": {
+    "P154a": {
+     "tag": "tribe-any",
+     "supplier": "Battlefly Swarm"
+    },
+    "P154b": {
+     "tag": "tribe-any",
+     "supplier": "Wingcrafter"
+    },
+    "P154c": {
+     "tag": "mana-sink",
+     "supplier": "Pyre Charger"
+    },
+    "P154d": {
+     "tag": "mana-sink",
+     "supplier": "Pia, Determined Rebuilder"
+    }
+   }
+  },
+  "C155": {
+   "card": "Brawl-Bash Ogre",
+   "lead": "death-payoff",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P155a": {
+     "tag": "death-payoff",
+     "supplier": "Blade of the Bloodchief"
+    },
+    "P155b": {
+     "tag": "death-payoff",
+     "supplier": "Koh, the Face Stealer"
+    },
+    "P155c": {
+     "tag": "tokens",
+     "supplier": "Iraxxa, Empress of Mars"
+    },
+    "P155d": {
+     "tag": "tokens",
+     "supplier": "Salt Road Skirmish"
+    },
+    "P155e": {
+     "tag": "death-trigger",
+     "supplier": "Festering Mummy"
+    },
+    "P155f": {
+     "tag": "death-trigger",
+     "supplier": "Big Mother Mouser"
+    }
+   }
+  },
+  "C156": {
+   "card": "Demon Wall",
+   "lead": "counter-giver",
+   "wants": [
+    "counter-giver",
+    "proliferate"
+   ],
+   "pairs": {
+    "P156a": {
+     "tag": "counter-giver",
+     "supplier": "Aron, Benalia's Ruin"
+    },
+    "P156b": {
+     "tag": "counter-giver",
+     "supplier": "Voidwing Hybrid"
+    },
+    "P156c": {
+     "tag": "proliferate",
+     "supplier": "Vat Emergence"
+    },
+    "P156d": {
+     "tag": "proliferate",
+     "supplier": "Dramatist's Puppet"
+    }
+   }
+  },
+  "C157": {
+   "card": "Beregond of the Guard",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-human"
+   ],
+   "pairs": {
+    "P157a": {
+     "tag": "tribe-human",
+     "supplier": "Chaplain of Alms // Chapel Shieldgeist"
+    },
+    "P157b": {
+     "tag": "tribe-human",
+     "supplier": "Sigurd, Jarl of Ravensthorpe"
+    }
+   }
+  },
+  "C158": {
+   "card": "Bolshack Dragon",
+   "lead": "discard",
+   "wants": [
+    "graveyard",
+    "mill",
+    "discard"
+   ],
+   "pairs": {
+    "P158a": {
+     "tag": "discard",
+     "supplier": "Famished Foragers"
+    },
+    "P158b": {
+     "tag": "discard",
+     "supplier": "Arm-Mounted Anchor"
+    },
+    "P158c": {
+     "tag": "graveyard",
+     "supplier": "Fodder Tosser"
+    },
+    "P158d": {
+     "tag": "graveyard",
+     "supplier": "Avatar of Discord"
+    },
+    "P158e": {
+     "tag": "mill",
+     "supplier": "Wreck and Rebuild"
+    },
+    "P158f": {
+     "tag": "mill",
+     "supplier": "Terra, Herald of Hope"
+    }
+   }
+  },
+  "C159": {
+   "card": "Yavimaya Enchantress",
+   "lead": "enchantments",
+   "wants": [
+    "enchantments"
+   ],
+   "pairs": {
+    "P159a": {
+     "tag": "enchantments",
+     "supplier": "Seton's Desire"
+    },
+    "P159b": {
+     "tag": "enchantments",
+     "supplier": "Nyxborn Wolf"
+    }
+   }
+  },
+  "C160": {
+   "card": "Ghostly Pilferer",
+   "lead": "untap",
+   "wants": [
+    "untap",
+    "graveyard-ability"
+   ],
+   "pairs": {
+    "P160a": {
+     "tag": "untap",
+     "supplier": "Second Wind"
+    },
+    "P160b": {
+     "tag": "untap",
+     "supplier": "Refocus"
+    },
+    "P160c": {
+     "tag": "graveyard-ability",
+     "supplier": "Controvert"
+    },
+    "P160d": {
+     "tag": "graveyard-ability",
+     "supplier": "Chameleon, Master of Disguise"
+    }
+   }
+  },
+  "C161": {
+   "card": "Siege-Gang Commander",
+   "lead": "tribe-*",
+   "wants": [
+    "tribe-goblin",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P161a": {
+     "tag": "tribe-goblin",
+     "supplier": "Oxidda Daredevil"
+    },
+    "P161b": {
+     "tag": "tribe-goblin",
+     "supplier": "Goblin Tomb Raider"
+    },
+    "P161c": {
+     "tag": "death-payoff",
+     "supplier": "Spiteful Prankster"
+    },
+    "P161d": {
+     "tag": "death-payoff",
+     "supplier": "Sarcophagus, Ship of the Dead"
+    }
+   }
+  },
+  "C162": {
+   "card": "Daxos the Returned",
+   "lead": "enchantments",
+   "wants": [
+    "enchantments"
+   ],
+   "pairs": {
+    "P162a": {
+     "tag": "enchantments",
+     "supplier": "Glaring Aegis"
+    },
+    "P162b": {
+     "tag": "enchantments",
+     "supplier": "Eland Umbra"
+    }
+   }
+  },
+  "C163": {
+   "card": "Chamber Sentry",
+   "lead": "mill",
+   "wants": [
+    "discard",
+    "mill"
+   ],
+   "pairs": {
+    "P163a": {
+     "tag": "mill",
+     "supplier": "Leyline Dowser"
+    },
+    "P163b": {
+     "tag": "mill",
+     "supplier": "Resentful Revelation"
+    },
+    "P163c": {
+     "tag": "discard",
+     "supplier": "Heir of Falkenrath // Heir to the Night"
+    },
+    "P163d": {
+     "tag": "discard",
+     "supplier": "Olivia's Attendants"
+    }
+   }
+  },
+  "C164": {
+   "card": "Tumble Magnet",
+   "lead": "proliferate",
+   "wants": [
+    "proliferate"
+   ],
+   "pairs": {
+    "P164a": {
+     "tag": "proliferate",
+     "supplier": "Flux Channeler"
+    },
+    "P164b": {
+     "tag": "proliferate",
+     "supplier": "Experimental Augury"
+    }
+   }
+  },
+  "C165": {
+   "card": "Fortune Teller's Talent",
+   "lead": "cast-from-exile",
+   "wants": [
+    "cast-from-exile",
+    "spells",
+    "top-manipulation"
+   ],
+   "pairs": {
+    "P165a": {
+     "tag": "cast-from-exile",
+     "supplier": "Covetous Urge"
+    },
+    "P165b": {
+     "tag": "cast-from-exile",
+     "supplier": "Plan the Heist"
+    },
+    "P165c": {
+     "tag": "spells",
+     "supplier": "Predict"
+    },
+    "P165d": {
+     "tag": "spells",
+     "supplier": "Kiss of the Amesha"
+    },
+    "P165e": {
+     "tag": "top-manipulation",
+     "supplier": "Plan the Heist"
+    },
+    "P165f": {
+     "tag": "top-manipulation",
+     "supplier": "Lapis Orb of Dragonkind"
+    }
+   }
+  },
+  "C166": {
+   "card": "Keldon Overseer",
+   "lead": "sac-outlet",
+   "wants": [
+    "sac-outlet"
+   ],
+   "pairs": {
+    "P166a": {
+     "tag": "sac-outlet",
+     "supplier": "Makeshift Munitions"
+    },
+    "P166b": {
+     "tag": "sac-outlet",
+     "supplier": "Blasting Station"
+    }
+   }
+  },
+  "C167": {
+   "card": "Corpse Traders",
+   "lead": "death-payoff",
+   "wants": [
+    "tokens",
+    "death-trigger",
+    "death-payoff"
+   ],
+   "pairs": {
+    "P167a": {
+     "tag": "death-payoff",
+     "supplier": "Body Dropper"
+    },
+    "P167b": {
+     "tag": "death-payoff",
+     "supplier": "Golgari Germination"
+    },
+    "P167c": {
+     "tag": "tokens",
+     "supplier": "Profane Transfusion"
+    },
+    "P167d": {
+     "tag": "tokens",
+     "supplier": "Searchlight Companion"
+    },
+    "P167e": {
+     "tag": "death-trigger",
+     "supplier": "Returned Reveler"
+    },
+    "P167f": {
+     "tag": "death-trigger",
+     "supplier": "Festering Newt"
+    }
+   }
+  },
+  "C168": {
+   "card": "The Ninth Doctor",
+   "lead": "untap",
+   "wants": [
+    "untap"
+   ],
+   "pairs": {
+    "P168a": {
+     "tag": "untap",
+     "supplier": "Crab Umbra"
+    },
+    "P168b": {
+     "tag": "untap",
+     "supplier": "Puppet Strings"
+    }
+   }
+  },
+  "C169": {
+   "card": "Wakestone Gargoyle",
+   "lead": "defender",
+   "wants": [
+    "defender"
+   ],
+   "pairs": {
+    "P169a": {
+     "tag": "defender",
+     "supplier": "Guardians of Akrasa"
+    },
+    "P169b": {
+     "tag": "defender",
+     "supplier": "Weathered Sentinels"
+    }
+   }
+  },
+  "C170": {
+   "card": "Coram, the Undertaker",
+   "lead": "graveyard",
+   "wants": [
+    "graveyard",
+    "mill"
+   ],
+   "pairs": {
+    "P170a": {
+     "tag": "graveyard",
+     "supplier": "Silverglade Pathfinder"
+    },
+    "P170b": {
+     "tag": "graveyard",
+     "supplier": "Irreverent Gremlin"
+    },
+    "P170c": {
+     "tag": "mill",
+     "supplier": "Zask, Skittering Swarmlord"
+    },
+    "P170d": {
+     "tag": "mill",
+     "supplier": "Duskmantle Guildmage"
+    }
+   }
+  }
+ }
+}

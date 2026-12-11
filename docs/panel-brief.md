@@ -4,6 +4,8 @@ You are one of three panelists scoring the same cards independently. Your sheet 
 
 ## Before you start
 
+Load the `mtg-design-principles` skill (Skill tool, `anthropic-skills:mtg-design-principles`; if you have no Skill tool, read the file your prompt names) and use its section 3, "Limited card evaluation heuristics", as your reasoning method (Alex, 11 Dec 2026: scores are to be made with the skill, not from a summary of it). Start your answer file with a comment line saying how you loaded it.
+
 Read `docs/scoring-guide.md` sections 1, 2, 6 and 10, and "Principles Alex has stated" in `docs/improvement-process.md`. The format is a solo draft: 36-card pool, 40-card deck, usually two colors, one-on-one games.
 
 ## The two scores

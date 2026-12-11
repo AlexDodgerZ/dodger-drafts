@@ -31,7 +31,8 @@ def sturdy(c):
 
 MULTI = [  # (what it is, pattern) - mechanics and wording that only make sense with several opponents
     ("goad", r"\bgoad(s|ed)?\b"), ("voting", r"\bvotes?\b|council's dilemma|will of the council|secret council"), ("monarch", r"\bmonarch\b"),
-    ("assist", r"\bassist\b"), ("encore", r"\bencore\b"),                                       # Alex, 10 Dec 2026: "remove cards that have the mechanics Assist and Encore"
+    ("assist", r"\bassist\b"), ("encore", r"\bencore\b"), ("demonstrate", r"\bdemonstrate\b"), ("opponents' land count", r"unless your opponents control \w+ or more lands"),  # Alex, flags #6 and #7, cycle 016
+                                          # Alex, 10 Dec 2026: "remove cards that have the mechanics Assist and Encore"
     ("myriad", r"\bmyriad\b"), ("melee", r"\bmelee\b"), ("undaunted", r"\bundaunted\b"), ("tempting offer", r"tempting offer"), ("join forces", r"join forces"),
     ("commander", r"\bcommanders?\b|command zone|lieutenant"),
     ("needs more than one opponent", r"two or more opponents|three or more opponents|more than one opponent"),   # Alex flagged Nemesis Phoenix (issue #2)

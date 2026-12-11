@@ -514,6 +514,7 @@ function drawDetail() {
   if (c.pairWith) treat.push(`Only ever offered together with ${esc(tagWords(c.pairWith).replace(/^the card /, ""))}.`);
   else if (c.copies) treat.push(`A self-named card: offered as a set of copies (up to ${c.copies}), then one more at a time until the pool has them all.`);
   else if (must.length) treat.push(`<b>Never offered alone:</b> it comes in a bundle with a card that supplies ${esc(list(must.map(tagWords)))}, unless your pool already does.`);
+  if (CFG.weakNeedsReason && !c.land && c.pu <= CFG.weakNeedsReason.at) treat.push(`<b>Weak alone (${CFG.weakNeedsReason.at} or less), so it needs a reason to be offered:</b> ${c.ps > c.pu || c.requires.some((t) => /^(card:|tribe-|has:)/.test(t)) ? "what it asks for by name has to be in its bundle or your pool, from a real source" : "a bundle-mate or a pool card has to work with it specifically (one asks for what the other is; a broad tag such as any noncreature spell does not count)"}. Otherwise a card of the same kind and cost takes its place.`);
   const threadTags = c.requires.filter((t) => t.startsWith("tribe-") && t !== "tribe-any");
   if (threadTags.length) treat.push(`Names a creature type, so taking it starts a thread: ${esc(list(threadTags.map(tagWords)))} follow${c.ps === c.pu ? " even though it is fine alone" : ""}.`);
   const like = c.enables.filter((t) => A.like[t]);
