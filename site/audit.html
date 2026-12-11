@@ -336,6 +336,7 @@ function viewCards() {
           <label>Marked<select id="flag">${FLAGS.map(([v, l]) => opt(v, l, "")).join("")}</select></label>
           <label>Sort<select id="sort">${opt("", "Default", "")}${Object.entries(SORTS).map(([v, l]) => opt(v, l, "")).join("")}</select></label>
           <button id="clear">Clear</button>
+          <button data-random title="Open a random card from the list below (the whole pool when nothing is filtered)">Random card</button>
         </div>
         <datalist id="suplist">${tags.map((t) => `<option value="${esc(t)}">`).join("")}</datalist>
         <datalist id="asklist">${Object.keys(A.needs).sort().map((t) => `<option value="${esc(t)}">`).join("")}</datalist>
@@ -425,6 +426,15 @@ function moreRows() {
 }
 new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && $("morebtn")) moreRows(); }, { rootMargin: "600px" }).observe(document.body.appendChild(Object.assign(document.createElement("div"), { id: "sentinel" })));
 document.addEventListener("click", (e) => { if (e.target.id === "morebtn") moreRows(); });
+// "Random card" (Alex, 11 Dec 2026): a random card of the current list (the whole pool when nothing is filtered), never
+// the one already open. It opens like a click on its row, so the back button returns to the card before. On a narrow
+// screen an open card hides the list, so the card panel carries the button too.
+document.addEventListener("click", (e) => {
+  if (!e.target.closest("[data-random]") || !rows.length) return;
+  const pick = rows.length > 1 ? rows.filter((c) => c.id !== FS.card) : rows, c = pick[Math.floor(Math.random() * pick.length)];
+  location.hash = cardsLink({ ...where().p, card: c.id });
+  scrollTo(0, 0);
+});
 document.addEventListener("scroll", () => { const b = $("morebtn"); if (b && b.getBoundingClientRect().top < innerHeight + 600) moreRows(); }, { passive: true });
 
 // The tag a list is filtered on, explained above the list.
@@ -527,7 +537,7 @@ function drawDetail() {
   const note = noteFor(c.id) || {};
   const chip = (l) => `<button type="button" class="chip" data-reason aria-pressed="${(note.reasons || []).includes(l)}">${esc(l)}</button>`;
   const sel = (id, cur) => `<select id="${id}"><option value="">—</option>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${String(cur) === String(n) ? " selected" : ""}>${n}</option>`).join("")}</select>`;
-  el.innerHTML = `<a class="back" href="${cardsLink({ ...p, card: "" })}">← Back to the list</a>
+  el.innerHTML = `<a class="back" href="${cardsLink({ ...p, card: "" })}">← Back to the list</a> <button class="back" data-random style="margin-left:12px">Random card</button>
     <div class="cardtop ${c.img ? "" : "noimg"}" style="--f:var(--${frame(c)})">
       ${c.img ? `<img class="art" src="https://cards.scryfall.io/normal/${esc(c.img)}" alt="" loading="lazy">` : ""}
       <div><div class="cname">${esc(c.name)} <span class="cost">${pips(c.cost)}</span></div>
