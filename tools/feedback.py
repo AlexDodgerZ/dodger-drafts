@@ -36,12 +36,16 @@ for issue in issues:
     for block in re.split(r"^### ", body.split("<details>")[0], flags=re.M)[1:]:
         head, *rest = block.strip().split("\n")
         m = re.match(r"Seed (\d+) · (whole draft|pick (\d+)(?: · bundle ([ABC]))?)", head)
-        if not m: continue
-        n = {"seed": int(m.group(1)), "pick": int(m.group(3)) if m.group(3) else 0, "bundle": m.group(4),
-             "scope": "draft" if m.group(2) == "whole draft" else "bundle" if m.group(4) else "pick"}
+        # A note left on one card from the audit page (site/audit.html): "### Card · Name", with what the card stood at
+        # ("Now"), the scores he would give ("Should be") and his reasons. No draft goes with it.
+        k = re.match(r"Card · (.+)$", head)
+        if not m and not k: continue
+        n = ({"scope": "card", "card": k.group(1).strip(), "about": [k.group(1).strip()], "seed": 0, "pick": 0, "bundle": None} if k else
+             {"seed": int(m.group(1)), "pick": int(m.group(3)) if m.group(3) else 0, "bundle": m.group(4),
+              "scope": "draft" if m.group(2) == "whole draft" else "bundle" if m.group(4) else "pick"})
         text = []
         for line in rest:
-            f = re.match(r"\*\*(Cards|About|Reasons|Pool then|Engine|A|B|C):\*\* (.*)", line)
+            f = re.match(r"\*\*(Cards|About|Reasons|Pool then|Engine|Now|Should be|A|B|C):\*\* (.*)", line)
             if f:
                 k, v = f.groups()
                 if k in ("Cards", "About"): n[k.lower()] = [x.strip() for x in v.split(" · ")]
@@ -58,4 +62,7 @@ print(f"{len(out)} unprocessed feedback issue(s), {sum(len(i['notes']) for i in 
 for i in out:
     for n in i["notes"]:
         where = "draft" if n["scope"] == "draft" else f"pick {n['pick']}" + (f" {n['bundle']}" if n["bundle"] else "")
+        if n["scope"] == "card":
+            print(f"  #{i['issue']} [{i['from']}] card {n['card']} (now {n.get('now', '?').split(' · ')[0]}{', should be ' + n['should_be'] if n.get('should_be') else ''}): {'; '.join(n.get('reasons', []))} {('— ' + n['text'][:100]) if n['text'] else ''}")
+            continue
         print(f"  #{i['issue']} [{i['from']}] seed {n['seed']} {where}: {'; '.join(n.get('reasons', []))} {('— ' + n['text'][:100]) if n['text'] else ''}")

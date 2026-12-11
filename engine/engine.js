@@ -972,7 +972,7 @@ export function prepareCards(raw) {
   if (raw.length && !raw[0].enables) for (const c of prepared.slice()) for (let n = 2; n <= (c.copies || 0); n++) prepared.push({ ...c, id: c.id + "_" + n, copyOf: c.id });
   return prepared;
 }
-const GENERIC = new Set(["tribe-any", "creatures", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
+export const GENERIC = new Set(["tribe-any", "creatures", "lands", "big-creatures", "card-draw", "burn", "multicolor", "ramp", "legendary"]);
 const clamp = (x, lo, hi) => Math.max(lo, Math.min(hi, x));
 
 export function rng(seed) {
@@ -1121,7 +1121,7 @@ export function profile(cards) {
 
 function isPermanent(c) { return !c.land && !/Instant|Sorcery/.test(c.type.split(" // ")[0]); }
 
-function threshold(t, cfg = DEFAULT_CONFIG) {
+export function threshold(t, cfg = DEFAULT_CONFIG) {
   if (isStructured(t)) return 1;
   if (t.startsWith("tribe-")) return 4;
   if (t.startsWith("devotion-")) return 7;
@@ -1354,7 +1354,7 @@ function needWeight(c, p, pick, cfg) {
 }
 
 // Weight that doesn't depend on the player's pool: rarity, color breadth, rough quality, outliers.
-function staticWeight(c, cfg) {
+export function staticWeight(c, cfg = DEFAULT_CONFIG) {
   let w = (cfg.rarityWeight[c.rarity] ?? 1) * (c.land ? cfg.landWeight : (cfg.colorBreadthWeight[Math.min(3, c.colors.length)] ?? 1));
   if (!c.land) w *= cfg.qualityWeight[clamp(Math.round((c.pu + c.ps) / 2), 1, 4)];
   else if (c.pu <= 2) w *= cfg.qualityWeight[clamp(Math.round(c.pu), 1, 4)]; // a land scored 1 or 2 is not filler for a bundle (critic C01: Sequestered Stash)

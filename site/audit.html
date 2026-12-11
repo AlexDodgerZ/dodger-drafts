@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card audit · Bucket Draft</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* The audit desk for the bucket draft: same table, same type as the draft page (index.html); here the numbers are the show.
+   LAYOUT: a ledger of cards on the left, one card's file on the right; stacks under 1000px.
+   The page reads cards.json and engine.js (what the drafter runs) and audit.json (who set each score and tag, and why). */
+:root{color-scheme:light dark;
+  --bg:light-dark(#e9e6df,#15171c);--panel:light-dark(#fbfaf7,#1e2128);--ink:light-dark(#1d1c1a,#ece8df);--mute:light-dark(#5f5a52,#a8a296);
+  --line:light-dark(#d6d0c4,#30343d);--accent:light-dark(#8a5a12,#e0b25c);--accent-ink:light-dark(#fff,#1a1406);
+  --W:light-dark(#f3ecd6,#e9e0c4);--U:light-dark(#cfe0f3,#2b5a8f);--B:light-dark(#d6d0d8,#3b3540);--R:light-dark(#f4d2c6,#8f3424);--G:light-dark(#cfe5d4,#2d6142);
+  --M:light-dark(#efe0b0,#7a6424);--C:light-dark(#e2e3e5,#4b4f57);--L:light-dark(#e7dccb,#5a4a36);
+  --soft:light-dark(#f1eee7,#252932);--good:light-dark(#2f6b3f,#86c79a);--warn:light-dark(#9a4a12,#e8a36b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Cinzel,Georgia,serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(26px,3.6vw,36px)}h2{font-size:20px}h3{font-size:15px}
+a{color:var(--accent)}
+button,input,select,textarea{font:inherit;font-size:16px;color:var(--ink)}
+button,select,input{min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--panel)}
+button{padding:0 14px;cursor:pointer;font-weight:600}
+button.take{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+input,select{padding:0 10px}
+textarea{width:100%;min-height:84px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);resize:vertical}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.top{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding:18px max(3vw,14px) 6px}
+.status{color:var(--mute);font-size:14px}
+.nav{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--panel)}
+.nav a{padding:9px 16px;font-weight:600;color:var(--ink);text-decoration:none}
+.nav a[aria-current=page]{background:var(--accent);color:var(--accent-ink)}
+main{padding:10px max(3vw,14px) 60px;max-width:1700px;margin:0 auto}
+.note{font-size:13.5px;color:var(--mute)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:18px;align-items:start}
+.two>.detail{position:sticky;top:10px;max-height:calc(100vh - 20px);overflow:auto}
+.filters{display:grid;gap:8px;margin-bottom:10px}
+.filters .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.filters label{font-size:13px;color:var(--mute);display:inline-flex;flex-direction:column;gap:2px}
+.filters label.in{flex-direction:row;align-items:center;gap:6px;min-height:40px}
+.filters input[type=search]{flex:1 1 240px;min-height:44px}
+.filters select,.filters input[list]{min-height:36px;font-size:15px}
+.cchips{display:inline-flex;gap:4px}
+.cchip{width:36px;min-height:36px;padding:0;border-radius:50%;font-size:13px;font-weight:700;background:var(--f);color:var(--ink)}
+.cchip[aria-pressed=true]{outline:3px solid var(--accent);outline-offset:1px}
+.count{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between;margin:6px 2px}
+.taghead{margin-bottom:10px}
+.taghead h2 span{font:600 14px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-left:8px}
+.taghead p{margin:6px 0 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-top:8px}
+.seg a{padding:7px 12px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+.seg a[aria-current=true]{background:var(--accent);color:var(--accent-ink)}
+.list{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--panel)}
+.lrow{display:grid;grid-template-columns:6px minmax(0,2.2fr) 92px minmax(0,1.5fr) 40px 40px minmax(0,1.6fr);gap:8px;align-items:center;padding:6px 10px 6px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14.5px;min-height:38px}
+.lrow:last-child{border-bottom:0}
+.lrow:hover{background:var(--soft)}
+.lrow[aria-current=true]{background:color-mix(in srgb,var(--accent) 16%,var(--panel))}
+.lrow.head{font-size:12.5px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;position:sticky;top:0;background:var(--panel);z-index:2;min-height:30px}
+.lrow .fr{align-self:stretch;background:var(--f)}
+.lrow .nm{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lrow .ty,.lrow .nd{color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13.5px}
+.lrow .sc{font-weight:700;text-align:center;font-variant-numeric:tabular-nums}
+.lrow .sc.up{color:var(--good)}
+.cost{display:inline-flex;gap:2px;flex:none;vertical-align:middle}
+.pip{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-size:10.5px;font-weight:700;background:#cfcac0;color:#222;border:1px solid #0004}
+.pip.W{background:#f8f2d8}.pip.U{background:#a9cdef}.pip.B{background:#a69ea8}.pip.R{background:#f0a487}.pip.G{background:#9fd2ab}
+.more{padding:12px;text-align:center}
+.empty{padding:22px;color:var(--mute);text-align:center}
+/* one card's file */
+.detail .cardtop{display:grid;grid-template-columns:200px minmax(0,1fr);gap:14px;align-items:start}
+.detail .art{display:block;width:100%;aspect-ratio:488/680;border-radius:4.75%/3.5%;background:var(--line)}
+.detail .art.gone{display:none}
+.detail .cardtop.noimg{grid-template-columns:minmax(0,1fr)}
+.detail .ctext{font-size:14.5px;white-space:pre-line;background:var(--f);border:2px solid color-mix(in srgb,var(--f) 70%,#000);border-radius:10px;padding:8px 10px;margin:8px 0 0}
+.detail .cname{font:700 20px/1.15 Cinzel,Georgia,serif}
+.detail .cmeta{font-size:14px;color:var(--mute);margin-top:2px}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0 4px}
+.scores div{border:1px solid var(--line);border-radius:12px;padding:8px 10px;background:var(--soft)}
+.scores b{font:700 30px/1 Cinzel,Georgia,serif;display:block}
+.scores span{font-size:12.5px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;font-weight:700}
+.scores em{display:block;font-style:normal;font-size:13.5px;margin-top:4px}
+.sec{margin-top:16px}
+.sec>h3{margin-bottom:6px;color:var(--mute);font:700 13px "Source Sans 3",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.blurb{font-size:15.5px;margin:8px 0 0}
+.blurb q{font-style:italic}
+table.t{width:100%;border-collapse:collapse;font-size:14px}
+table.t th{white-space:nowrap;text-align:left;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em;padding:4px 8px 4px 0;border-bottom:1px solid var(--line)}
+table.t td{padding:6px 8px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}
+table.t tr:last-child td{border-bottom:0}
+table.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tg{display:inline-block;padding:1px 8px;border-radius:12px;border:1px solid var(--line);background:var(--soft);font-weight:600;font-size:13.5px;text-decoration:none;color:var(--ink);white-space:nowrap}
+.tg:hover{border-color:var(--accent)}
+.tg.off{text-decoration:line-through;opacity:.7}
+.sub{display:block;font-size:12.5px;color:var(--mute)}
+ol.hist{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+ol.hist li{padding:0 0 10px 12px;position:relative;font-size:14.5px}
+ol.hist li::before{content:"";position:absolute;left:-6px;top:6px;width:10px;height:10px;border-radius:50%;background:var(--line)}
+ol.hist li.now::before{background:var(--accent)}
+ol.hist .who{font-weight:700}
+ol.hist .num{font-weight:700;font-variant-numeric:tabular-nums}
+ol.hist .why{display:block;color:var(--mute)}
+ol.hist li.skip{opacity:.65}
+ul.plain{margin:0;padding-left:18px;font-size:14.5px}ul.plain li{margin-bottom:4px}
+.flags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.flag{font-size:12.5px;font-weight:700;padding:2px 8px;border-radius:6px;background:color-mix(in srgb,var(--warn) 18%,var(--panel));color:var(--warn);border:1px solid color-mix(in srgb,var(--warn) 40%,transparent)}
+.flag.ok{background:color-mix(in srgb,var(--good) 16%,var(--panel));color:var(--good);border-color:color-mix(in srgb,var(--good) 40%,transparent)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{min-height:34px;padding:0 10px;border-radius:18px;font-size:13.5px}
+.chip[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.noteform{display:grid;gap:8px}
+.noteform .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.noteform label{font-size:13.5px;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
+.back{display:none;margin-bottom:10px}
+/* scores view */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-bottom:18px}
+.bars a{display:grid;grid-template-columns:2em minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:5px 6px;border-radius:8px;color:var(--ink);text-decoration:none}
+.bars a:hover{background:var(--soft)}
+.bars b{font:700 18px Cinzel,Georgia,serif;text-align:center}
+.bars .track{display:block}
+.bars i{display:block;height:10px;border-radius:5px;background:var(--accent);min-width:2px}
+.bars .lab{font-size:13px;color:var(--mute);display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars .num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.matrix{border-collapse:separate;border-spacing:3px;font-variant-numeric:tabular-nums;font-size:13.5px}
+.matrix th{font-size:12.5px;color:var(--mute);font-weight:700;padding:2px 6px}
+.matrix td{padding:0}
+.matrix td a,.matrix td span{display:block;min-width:52px;padding:7px 4px;text-align:center;border-radius:6px;text-decoration:none;color:var(--ink)}
+.matrix td a{background:color-mix(in srgb,var(--accent) calc(var(--h)*1%),var(--soft));font-weight:600}
+.matrix td a:hover{outline:2px solid var(--accent)}
+.matrix td span{color:var(--line)}
+.scroll{overflow-x:auto}
+/* tags view */
+.tagtable td:first-child{white-space:nowrap}
+.tagtable th button{min-height:0;border:0;background:none;padding:0;font:inherit;color:inherit;text-transform:inherit;letter-spacing:inherit;cursor:pointer}
+details.grp{margin-top:14px}
+details.grp summary{cursor:pointer;font-weight:700;padding:6px 0}
+.fbl{list-style:none;margin:8px 0;padding:0;display:grid;gap:8px}
+.fbl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.fbl li.sent{opacity:.55}
+@media(max-width:1000px){.two{grid-template-columns:minmax(0,1fr)}.two>.detail{position:static;max-height:none}
+  .two.open>.listcol{display:none}.two:not(.open)>.detail{display:none}.back{display:inline-flex;align-items:center}}
+@media(max-width:700px){.lrow{grid-template-columns:6px minmax(0,1fr) 34px 34px}.lrow .ty,.lrow .nd,.lrow .cs{display:none}.detail .cardtop{grid-template-columns:120px minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="top">
+  <div><h1>Card audit</h1><div class="status" id="status">Loading cards…</div></div>
+  <nav class="nav" id="nav" aria-label="Views">
+    <a href="#cards" data-v="cards">Cards</a><a href="#scores" data-v="scores">Scores</a><a href="#tags" data-v="tags">Tags</a><a href="#notes" data-v="notes">My notes</a>
+  </nav>
+  <a href="./">Back to the draft</a>
+</div>
+<main id="main"><p class="empty">Loading…</p></main>
+<script type="module">
+// The audit page (Alex, 11 Dec 2026): look up any card and see its two scores, its tags, who set each of them and why, and
+// how the engine treats it; browse every card at a score; browse the tags. It runs the site's own engine.js on the site's
+// own cards.json, so what it shows is what the drafter uses. audit.json (tools/build_audit.mjs) adds the paper trail.
+import { prepareCards, contributes, tagWords, staticWeight, threshold, GENERIC, DEFAULT_CONFIG as CFG } from "./engine.js";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+const REPO = "AlexDodgerZ/dodger-drafts";
+const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+const clamp = (x, a, b) => Math.max(a, Math.min(b, x));
+const fmt = (n) => n.toLocaleString("en-US");
+const plural = (n, w, ws = w + "s") => `${fmt(n)} ${n === 1 ? w : ws}`;
+const list = (a) => (a.length <= 1 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1]);
+let CARDS = [], BY = new Map(), A = null, TEXT = null, VER = "dev";
+
+// ---------- where we are: #view?key=value&... ----------
+function where() {
+  const h = location.hash.slice(1); // values are decoded by URLSearchParams ("has:creature+mv<=1" keeps its plus)
+  const i = h.indexOf("?");
+  const p = Object.fromEntries(new URLSearchParams(i < 0 ? "" : h.slice(i + 1)));
+  const view = (i < 0 ? h : h.slice(0, i)) || "cards";
+  return { view: ["cards", "scores", "tags", "notes"].includes(view) ? view : "cards", p };
+}
+const link = (view, p = {}) => { const q = new URLSearchParams(Object.entries(p).filter(([, v]) => v !== "" && v != null)).toString(); return "#" + view + (q ? "?" + q : ""); };
+const cardsLink = (p) => link("cards", p);
+
+// ---------- words ----------
+const frame = (c) => (c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]);
+const pips = (cost) => ((cost || "").match(/\{[^}]+\}/g) || []).map((t) => { const s = t.slice(1, -1); const k = s.length === 1 && "WUBRG".includes(s) ? s : ""; return `<span class="pip ${k}">${esc(s.replace("/", ""))}</span>`; }).join("");
+const cycleName = (f) => { const m = f.match(/^cycle-(\d+)/); return m ? "cycle " + m[1] : f.replace(/-/g, " "); };
+const AGENT = (by) => (!by ? "an annotator" : by === "main session" ? "the main session (scored in chat with Alex)" : by[0] === "O" ? `Opus agent ${by}` : by[0] === "S" ? `Sonnet agent ${by}` : by[0] === "F" ? `first-pass agent ${by}` : `annotator ${by}`);
+const ORIGIN = {
+  s: "Seed pass (Scryfall's tagger or a seed text rule); the annotator let it stand",
+  a: "Added by the annotator", d: "Card data", x: "Alex's example", o: "Alex's score file",
+  rn: "A reader of the text: clearly worse without it", rw: "A reader of the text: fine alone, but the text points here",
+};
+const originWords = (o) => (!o ? "Engine rule, read from the card's text or type" : o.startsWith("f:") ? `Fix in ${cycleName(o.slice(2))}` : ORIGIN[o] || o);
+const meaning = (n) => (A.scale[n] ? A.scale[n][0] : "");
+const tagDef = (t) => A.vocab.is[t] || A.vocab.needs[t] || A.vocab.roles[t] || A.vocab.computed[t + " (is)"] || A.vocab.computed[t + " (role)"] || "";
+const isStructured = (t) => /^(card:|has:|tribe-|devotion-)/.test(t);
+const tagChip = (t, mode = "sup", cls = "") => `<a class="tg ${cls}" href="${cardsLink({ [mode]: t })}" title="${esc(tagDef(t) || tagWords(t))}">${esc(t)}</a>`;
+// How much a tie through a tag counts (engine specOf): 800 over the number of suppliers, between 0.15 and 1.
+const spec = (t) => (GENERIC.has(t) ? 0.15 : clamp(800 / Math.max(1, (A.needs[t] || [0, 0, 0])[2] || (A.supply[t] || [0])[0]), 0.15, 1));
+const specWords = (s) => (s >= 0.8 ? "a specific tie" : s > 0.3 ? "a middling tie" : "a faint tie");
+
+// ---------- per card ----------
+const gapNeeds = (c) => (c.ps > c.pu ? c.gapNeeds || c.requires : []);
+const file = (c) => A.cards[c.id] || { h: [] };
+// Who last set the two scores.
+function scoreSource(c) {
+  let src = { k: "none" };
+  for (const e of file(c).h) {
+    if (e.k === "a") src = { k: "ann", by: e.by, e };
+    else if (e.k === "l") src = { k: "land", e };
+    else if (e.k === "o") src = { k: "alex", e };
+    else if (e.k === "f" && !e.skip && /\b(pu|ps)=/.test(e.ops)) src = { k: /^panel:/.test(e.n || "") ? "panel" : "fix", e };
+    else if (e.k === "x" && (e.pu || e.ps)) src = { k: "alex", e };
+    else if (e.k === "r" && e.why !== "promoted") src = { k: "rule", e, before: src };
+  }
+  return src;
+}
+const SRC_LABEL = { alex: "Alex", panel: "Re-score panel", fix: "Cycle fix", rule: "Pipeline rule", land: "Land rule", none: "Unknown" };
+const srcLabel = (s) => (s.k === "ann" ? (!s.by ? "Annotator" : s.by[0] === "O" ? "Opus annotator" : s.by[0] === "S" ? "Sonnet annotator" : s.by[0] === "F" ? "First-pass annotator" : s.by === "main session" ? "Main session" : "Annotator") : SRC_LABEL[s.k]);
+const srcKey = (s) => (s.k === "ann" ? "ann-" + (!s.by ? "?" : s.by === "main session" ? "main" : "OSF".includes(s.by[0]) ? s.by[0] : "?") : s.k);
+// The needs a card must find in its bundle or the pool before it is offered (engine mustHave, with needs read from the text).
+function mustHave(c) {
+  if (c.pairWith) return [c.pairWith];
+  if (c.copies) return c.requires.filter((t) => t.startsWith("card:"));
+  const gap = gapNeeds(c).filter((t) => !GENERIC.has(t));
+  return [...new Set([...gap, ...(CFG.strongNeeds && c.strong ? c.strong.filter((t) => !GENERIC.has(t) && !t.startsWith("devotion-")) : [])])];
+}
+function weightParts(c) {
+  const parts = [[c.rarity, CFG.rarityWeight[c.rarity] ?? 1]];
+  if (c.land) parts.push(["a land", CFG.landWeight]);
+  else parts.push([c.colors.length === 0 ? "colorless (fits every deck)" : c.colors.length === 1 ? "one color" : `${c.colors.length} colors (fits fewer decks)`, CFG.colorBreadthWeight[Math.min(3, c.colors.length)] ?? 1]);
+  if (!c.land) { const q = clamp(Math.round((c.pu + c.ps) / 2), 1, 4); parts.push([q === 4 ? "quality 4 or better (the two scores, averaged and rounded)" : `quality ${q} (the two scores, averaged and rounded)`, CFG.qualityWeight[q]]); }
+  else if (c.pu <= 2) parts.push(["a land scored 2 or less", CFG.qualityWeight[clamp(Math.round(c.pu), 1, 4)]]);
+  if (c.pu >= CFG.outlierPu) parts.push([`power outlier (${CFG.outlierPu} or more alone)`, CFG.outlierWeight]);
+  if (CFG.mvWeight && !c.land) { const m = CFG.mvWeight[clamp(Math.round(c.cmc), 0, 7)] ?? 1; parts.push([`mana value ${c.cmc}`, CFG.mvGapSoften && c.ps - c.pu >= 2 ? Math.sqrt(m) : m]); }
+  if (c.hybrid) parts.push(["all-hybrid cost (fits more color pairs)", CFG.hybridWeight]);
+  return parts;
+}
+
+// ---------- the blurb: why the card is scored the way it is, from what is on record ----------
+function panelParts(n) {
+  const m = (n || "").match(/^panel: ((?:\d+\/\d+ ?)+)\(was (\d+)\/(\d+)\); queued because: (.*)$/s);
+  return m ? { votes: m[1].trim().split(/\s+/), was: [+m[2], +m[3]], why: m[4].trim() } : null;
+}
+const cut = (s) => (/[.!?…)"]$/.test(s) ? s : s + (s.replace(/^.*queued because: /s, "").length >= 88 ? "…" : ".")); // older fix lines clip a long reason at 90 characters
+// A panel's reason for looking at the card: the critic's finding in full when the playtest run still has it.
+const queuedWhy = (e, p) => (e.full ? `critic ${(p.why.match(/^critic (C\d+)/) || [])[1] || ""} (${e.at[0].replace(/-/g, " ")}, seed ${e.at[1]}${e.at[2] ? ", pick " + e.at[2] : ""}): ${e.full}` : cut(p.why));
+function blurb(c) {
+  const d = file(c), src = scoreSource(c), out = [];
+  const gap = c.ps - c.pu, needs = gapNeeds(c);
+  if (gap === 0) out.push(`Scored <b>${c.pu}</b> whether or not the deck is built around it (${esc(meaning(c.pu).split(":")[0].toLowerCase())}).`);
+  else out.push(`Scored <b>${c.pu}</b> in a deck that does nothing for it and <b>${c.ps}</b> once the deck supplies ${esc(list(needs.map(tagWords)))}.` + (gap >= CFG.needyGap ? ` A gap of ${gap} makes it a build-around.` : " A gap of 1 is a light preference."));
+  const who = (x, alone) => {
+    const e = x.e || {};
+    if (x.k === "alex") return e.k === "x" ? "These are the numbers from Alex's own example." : `These are Alex's own numbers (${esc(e.f)}).`;
+    if (x.k === "panel") { const p = panelParts(e.n); return p ? `Last set by the ${cycleName(e.f)} re-score panel: three agents placed it against reference cards with the old score hidden and said ${esc(list(p.votes))} (it was ${p.was[0]}/${p.was[1]}). It was queued because: ${esc(queuedWhy(e, p))}` : `Last set by the ${cycleName(e.f)} re-score panel. ${esc(e.n || "")}`; }
+    if (x.k === "fix") return `Last changed in ${cycleName(e.f)}: ${esc(cut(e.n || "no reason recorded"))}`;
+    if (x.k === "land") return "A multicolor land, scored by the land rule rather than by a reader: a tapped dual is 3, an untapped one 4, a land that becomes a creature 5.";
+    if (x.k === "ann") return `First scored by ${esc(AGENT(e.by))}${e.n ? `, who noted: <q>${esc(e.n)}</q>` : ", who left no note"}.` + (alone ? " Nothing has revisited the score since." : "");
+    return "";
+  };
+  if (src.k === "rule") out.push(who(src.before || {}, false), RULE_WHY[src.e.why](src.e, c));
+  else out.push(who(src, true));
+  if (d.rd && d.rd.n && (c.strong || Object.values(d.nt || {}).some((o) => o === "rn" || o === "rw"))) out.push(`A reader, going by the text alone, wrote of what it looks for: <q>${esc(d.rd.n)}</q>`);
+  return out.join(" ");
+}
+const RULE_WHY = {
+  ramp: (e) => `The annotator's ${e.from[0]}/${e.from[1]} rested on "needs ramp"; a pipeline rule took that off (the engine reads mana value and adds the ramp bonus itself), which closed the gap.`,
+  colors: (e) => `The annotator's ${e.from[0]}/${e.from[1]} rested on being in its own colors; Alex's rule that a card is scored in a deck of its colors made the supported number the only one.`,
+  nogap: (e, c) => { const f = [...file(c).h].reverse().find((x) => x.k === "f" && /\bneeds(-=|=)/.test(x.ops)); return `It was ${e.from[0]}/${e.from[1]}; ${f ? `${cycleName(f.f)} took the need under that gap off (${esc(cut(f.n || "no reason recorded")).replace(/[.…]$/, "")})` : "the last need under that gap was taken off"}, so the pipeline closed the gap.`; },
+  promoted: () => "",
+  other: (e) => `It stood at ${e.from[0]}/${e.from[1]} on the record; the pipeline's data rules (tools/apply_rules.py) moved it to where it is now.`,
+};
+
+// ---------- loading ----------
+async function boot() {
+  try {
+    const [cards, audit] = await Promise.all([fetch("./cards.json").then((r) => r.json()), fetch("./audit.json").then((r) => r.json())]);
+    A = audit; VER = audit.sha;
+    CARDS = prepareCards(cards).filter((c) => !c.copyOf);
+    for (const c of CARDS) { BY.set(c.id, c); c._n = c.name.toLowerCase(); c._src = scoreSource(c); c._sk = srcKey(c._src); c._w = staticWeight(c, CFG); }
+    $("status").textContent = `${fmt(CARDS.length)} cards · data ${audit.sha} · built ${audit.built}`;
+    window.addEventListener("hashchange", render);
+    render();
+    fetch("./cards-text.json").then((r) => r.json()).then((t) => { TEXT = t; if (where().view === "cards" && $("list")) { drawDetail(); if (FS.text) drawList(); } }).catch(() => {});
+  } catch (err) {
+    $("main").innerHTML = `<p class="empty">Couldn't load the card data (${esc(err.message)}). Reload to try again.</p>`;
+  }
+}
+function render() {
+  const { view } = where();
+  for (const a of $("nav").querySelectorAll("a")) a.toggleAttribute("aria-current", false), a.dataset.v === view && a.setAttribute("aria-current", "page");
+  const n = notes().filter((x) => !x.sent).length;
+  $("nav").querySelector("[data-v=notes]").textContent = "My notes" + (n ? ` · ${n}` : "");
+  ({ cards: viewCards, scores: viewScores, tags: viewTags, notes: viewNotes })[view]();
+}
+
+// ---------- Cards: the ledger and one card's file ----------
+const TYPES = ["Creature", "Instant", "Sorcery", "Artifact", "Enchantment", "Planeswalker", "Battle", "Land"];
+const SORTS = { name: "Name", pu: "Alone, high first", ps: "Supported, high first", gap: "Gap, wide first", mv: "Mana value", w: "Drawn most often" };
+const SOURCES = [["", "anyone"], ["alex", "Alex"], ["panel", "a re-score panel"], ["fix", "a cycle fix (critic, audit)"], ["rule", "a pipeline rule"], ["ann", "the first annotator only"], ["ann-O", "· Opus annotator"], ["ann-S", "· Sonnet annotator"], ["ann-F", "· first-pass annotator"], ["ann-main", "· main session"], ["ann-?", "· other annotator"], ["land", "the land rule"]];
+const FLAGS = [["", "—"], ["low", "annotator unsure"], ["nonote", "no reason on record"], ["keep", "Alex kept it"], ["must", "never offered alone"], ["gone", "engine overrode a tag"], ["noted", "has my note"]];
+let FS = {}, shown = 0, rows = [], built = false, lastKey = null, supOk = true;
+function viewCards() {
+  const { p } = where();
+  FS = { q: p.q || "", text: p.text === "1", col: p.col || "", type: p.type || "", rar: p.rar || "", u: p.u || "", s: p.s || "", gap: p.gap || "", sup: p.sup || "", ask: p.ask || "", by: p.by || "", flag: p.flag || "", sort: p.sort || "", card: p.card || "" };
+  if (!built || !$("flt")) {
+    const opt = (v, l, cur) => `<option value="${esc(v)}"${v === cur ? " selected" : ""}>${esc(l)}</option>`;
+    const nums = (cur) => opt("", "any", cur) + [10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map((n) => opt(String(n), String(n), cur)).join("");
+    const tags = [...new Set([...Object.keys(A.supply).map((t) => t.replace(/^role:/, "")), ...Object.keys(A.vocab.roles)])].sort();
+    $("main").innerHTML = `<div class="two" id="two"><div class="listcol">
+      <div class="filters" id="flt">
+        <div class="row"><input type="search" id="q" placeholder="Look up a card by name" aria-label="Card name" autocomplete="off">
+          <label class="in"><input type="checkbox" id="text" style="min-height:0"> also search rules text</label></div>
+        <div class="row">
+          <span class="cchips" role="group" aria-label="Color">${["W", "U", "B", "R", "G", "C"].map((k) => `<button class="cchip" data-col="${k}" style="--f:var(--${k})" aria-pressed="false" title="${{ W: "White", U: "Blue", B: "Black", R: "Red", G: "Green", C: "Colorless" }[k]}">${k}</button>`).join("")}</span>
+          <label>Type<select id="type">${opt("", "any", "")}${TYPES.map((t) => opt(t, t, "")).join("")}</select></label>
+          <label>Rarity<select id="rar">${opt("", "any", "")}${["common", "uncommon", "rare", "mythic"].map((t) => opt(t, t, "")).join("")}</select></label>
+          <label>Alone<select id="u">${nums("")}</select></label>
+          <label>Supported<select id="s">${nums("")}</select></label>
+          <label>Gap<select id="gap">${opt("", "any", "")}${opt("0", "none", "")}${opt("1", "1", "")}${opt("2+", "2 or more", "")}${opt("3+", "3 or more", "")}</select></label>
+        </div>
+        <div class="row">
+          <label>Provides<input id="sup" list="suplist" placeholder="any tag" size="14"></label>
+          <label>Asks for<input id="ask" list="asklist" placeholder="any need" size="14"></label>
+          <label>Score set by<select id="by">${SOURCES.map(([v, l]) => opt(v, l, "")).join("")}</select></label>
+          <label>Marked<select id="flag">${FLAGS.map(([v, l]) => opt(v, l, "")).join("")}</select></label>
+          <label>Sort<select id="sort">${opt("", "Default", "")}${Object.entries(SORTS).map(([v, l]) => opt(v, l, "")).join("")}</select></label>
+          <button id="clear">Clear</button>
+        </div>
+        <datalist id="suplist">${tags.map((t) => `<option value="${esc(t)}">`).join("")}</datalist>
+        <datalist id="asklist">${Object.keys(A.needs).sort().map((t) => `<option value="${esc(t)}">`).join("")}</datalist>
+      </div>
+      <div id="taghead"></div>
+      <div class="count"><b id="count"></b><span class="note" id="hint"></span></div>
+      <div class="list" id="list"></div><div class="more" id="more"></div>
+    </div><div class="detail panel" id="detail"></div></div>`;
+    built = true; lastKey = null;
+    const push = () => {
+      const p2 = { q: $("q").value.trim(), text: $("text").checked ? "1" : "", col: [...document.querySelectorAll(".cchip[aria-pressed=true]")].map((b) => b.dataset.col).join(""),
+        type: $("type").value, rar: $("rar").value, u: $("u").value, s: $("s").value, gap: $("gap").value, sup: $("sup").value.trim(), ask: $("ask").value.trim(), by: $("by").value, flag: $("flag").value, sort: $("sort").value, card: FS.card };
+      history.replaceState(null, "", cardsLink(p2)); // typing does not fill the back button
+      viewCards();
+    };
+    let timer = 0;
+    $("flt").addEventListener("input", (e) => { clearTimeout(timer); timer = setTimeout(push, e.target.id === "q" ? 120 : 0); });
+    $("flt").addEventListener("click", (e) => {
+      const b = e.target.closest(".cchip");
+      if (b) { b.setAttribute("aria-pressed", b.getAttribute("aria-pressed") === "true" ? "false" : "true"); push(); }
+      if (e.target.id === "clear") { history.replaceState(null, "", cardsLink({ card: FS.card })); built = false; viewCards(); $("q").focus(); }
+    });
+  }
+  // The form follows the address (a tag link, the back button).
+  const set = (id, v) => { const el = $(id); if (el !== document.activeElement && el.value !== v) el.value = v; };
+  for (const k of ["q", "type", "rar", "u", "s", "gap", "sup", "ask", "by", "flag", "sort"]) set(k, FS[k]);
+  $("text").checked = FS.text;
+  for (const b of document.querySelectorAll(".cchip")) b.setAttribute("aria-pressed", FS.col.includes(b.dataset.col) ? "true" : "false");
+  const key = JSON.stringify({ ...FS, card: "" });
+  if (key !== lastKey) { lastKey = key; drawTagHead(); drawList(); } // opening a card leaves the list where it is
+  drawDetail();
+}
+function cardMatches(c) {
+  const f = FS;
+  if (f.col) { const cs = c.colors.length ? c.colors : c.land ? [] : ["C"]; if (![...f.col].some((k) => cs.includes(k))) return false; }
+  if (f.type && !c.type.split(" // ").some((t) => t.split(" — ")[0].includes(f.type))) return false;
+  if (f.rar && c.rarity !== f.rar) return false;
+  if (f.u && c.pu !== +f.u) return false;
+  if (f.s && c.ps !== +f.s) return false;
+  if (f.gap) { const g = c.ps - c.pu; if (f.gap === "0" ? g !== 0 : f.gap === "1" ? g !== 1 : g < parseInt(f.gap)) return false; }
+  if (f.sup && !(c.enables.includes(f.sup) || c.roles.includes(f.sup) || (supOk && contributes(c, f.sup)))) return false;
+  if (f.ask && !c.requires.includes(f.ask)) return false;
+  if (f.by && !(f.by === "ann" ? c._sk.startsWith("ann") : c._sk === f.by)) return false;
+  if (f.flag) {
+    const d = file(c);
+    if (f.flag === "low" && !(d.low && /^(ann|rule)/.test(c._sk))) return false;
+    if (f.flag === "keep" && !d.keep) return false;
+    if (f.flag === "gone" && !d.gone) return false;
+    if (f.flag === "must" && !mustHave(c).length) return false;
+    if (f.flag === "nonote" && (d.h.some((e) => e.n) || c._src.k === "alex")) return false;
+    if (f.flag === "noted" && !noteFor(c.id)) return false;
+  }
+  return true;
+}
+function drawList() {
+  const q = FS.q.toLowerCase();
+  try { supOk = true; if (FS.sup) contributes(CARDS[0], FS.sup); } catch { supOk = false; } // a half-typed has: condition
+  let hits = CARDS.filter(cardMatches);
+  if (q) {
+    const inText = FS.text && TEXT;
+    hits = hits.filter((c) => c._n.includes(q) || (inText && (TEXT[c.id] || "").toLowerCase().includes(q)));
+  }
+  const rank = (c) => (c._n === q ? 0 : c._n.startsWith(q) ? 1 : c._n.includes(q) ? 2 : 3);
+  const by = { name: (a, b) => a._n.localeCompare(b._n), pu: (a, b) => b.pu - a.pu || b.ps - a.ps, ps: (a, b) => b.ps - a.ps || b.pu - a.pu, gap: (a, b) => b.ps - b.pu - (a.ps - a.pu) || b.ps - a.ps, mv: (a, b) => a.cmc - b.cmc, w: (a, b) => b._w - a._w };
+  const sort = FS.sort || (q ? "" : FS.sup || FS.ask ? "ps" : "name");
+  hits.sort((a, b) => (q && !FS.sort ? rank(a) - rank(b) : 0) || (by[sort] ? by[sort](a, b) : 0) || a._n.localeCompare(b._n));
+  rows = hits; shown = 0;
+  $("count").textContent = plural(hits.length, "card");
+  $("hint").textContent = FS.text && !TEXT ? "Rules text is still loading…" : "Alone → supported, on the 1 to 10 scale";
+  $("list").innerHTML = hits.length ? `<div class="lrow head"><span></span><span>Card</span><span class="cs">Cost</span><span class="ty">Type</span><span class="sc" title="Unsupported">Alone</span><span class="sc" title="Supported">Supp.</span><span class="nd">Asks for</span></div>` : `<p class="empty">No card matches. Loosen a filter, or clear them.</p>`;
+  moreRows();
+}
+function moreRows() {
+  const { p } = where();
+  const next = rows.slice(shown, shown + 200);
+  $("list").insertAdjacentHTML("beforeend", next.map((c) => {
+    const gap = gapNeeds(c), needs = c.requires;
+    return `<a class="lrow" href="${cardsLink({ ...p, card: c.id })}" data-id="${esc(c.id)}"${c.id === FS.card ? ' aria-current="true"' : ""} style="--f:var(--${frame(c)})"><span class="fr"></span>
+      <span class="nm">${esc(c.name)}</span><span class="cs"><span class="cost">${pips((c.cost || "").split(" // ")[0])}</span></span><span class="ty">${esc(c.type)}</span>
+      <span class="sc">${c.pu}</span><span class="sc ${c.ps > c.pu ? "up" : ""}">${c.ps}</span>
+      <span class="nd">${needs.length ? esc(needs.map((t) => (gap.includes(t) ? t : `(${t})`)).join(", ")) : ""}</span></a>`;
+  }).join(""));
+  shown += next.length;
+  $("more").innerHTML = shown < rows.length ? `<button id="morebtn">Show more (${fmt(rows.length - shown)} left)</button>` : "";
+}
+new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && $("morebtn")) moreRows(); }, { rootMargin: "600px" }).observe(document.body.appendChild(Object.assign(document.createElement("div"), { id: "sentinel" })));
+document.addEventListener("click", (e) => { if (e.target.id === "morebtn") moreRows(); });
+document.addEventListener("scroll", () => { const b = $("morebtn"); if (b && b.getBoundingClientRect().top < innerHeight + 600) moreRows(); }, { passive: true });
+
+// The tag a list is filtered on, explained above the list.
+function drawTagHead() {
+  const t = FS.sup || FS.ask;
+  if (!t) { $("taghead").innerHTML = ""; return; }
+  const mode = FS.sup ? "sup" : "ask";
+  const nd = A.needs[t] || [0, 0, 0, 0], sp = A.supply[t] || A.supply["role:" + t] || [nd[2], nd[3]];
+  const v = A.vocab, bits = [];
+  const def = tagDef(t);
+  if (v.computedIs.includes(t) || v.computedRoles.includes(t)) bits.push("The engine reads it from the card's text or type; it is never hand-tagged.");
+  else if (v.is[t] || v.roles[t]) bits.push("Curated: annotators, cycle fixes and Alex's examples put it on cards.");
+  if (v.parents[t]) bits.push(`A kind of ${v.parents[t]}: a card with it also provides ${v.parents[t]}.`);
+  const kids = Object.keys(v.parents).filter((k) => v.parents[k] === t);
+  if (kids.length) bits.push(`Parent of ${list(kids)}.`);
+  if (v.family[t]) bits.push(`One thread with ${list(Object.keys(v.family).filter((k) => v.family[k] === v.family[t] && k !== t))} (the ${v.family[t]} family).`);
+  if (A.like[t]) bits.push(`Like wants like: after one, more follow until the pool has ${A.like[t]}.`);
+  const al = Object.keys(v.aliases).filter((k) => v.aliases[k] === t);
+  if (al.length) bits.push(`Also accepted as ${list(al)}.`);
+  if (v.origins[t]) bits.push(`Where it came from: ${v.origins[t]}.`);
+  const asked = nd[0] + nd[1];
+  if (asked) bits.push(`A card that asks for it counts as supported at ${threshold(t, CFG)} in the pool; a tie through it is ${specWords(spec(t))} (${spec(t).toFixed(2)}).`);
+  const keep = (m) => cardsLink({ [m]: t });
+  $("taghead").innerHTML = `<div class="panel taghead"><h2>${esc(t)}<span>${esc(tagWords(t))}</span></h2>
+    ${def ? `<p>${esc(def)}</p>` : ""}<p class="note">${esc(bits.join(" "))}</p>
+    <div class="seg"><a href="${keep("sup")}" aria-current="${mode === "sup"}">Provide it · ${fmt(sp[0])}${sp[1] ? ` (${fmt(sp[1])} lightly)` : ""}</a><a href="${keep("ask")}" aria-current="${mode === "ask"}">Ask for it · ${fmt(asked)}${asked ? ` (${fmt(nd[0])} with a gap on it)` : ""}</a></div></div>`;
+}
+
+function drawDetail() {
+  const el = $("detail"), two = $("two");
+  if (!el) return;
+  const c = BY.get(FS.card);
+  two.classList.toggle("open", !!c);
+  for (const r of document.querySelectorAll(".lrow[aria-current]")) r.removeAttribute("aria-current");
+  if (!c) { el.innerHTML = `<p class="empty">Pick a card to see its two scores, who set them and why, every tag and where it came from, and how the engine treats it.</p>`; return; }
+  const row = document.querySelector(`.lrow[data-id="${CSS.escape(c.id)}"]`);
+  if (row) row.setAttribute("aria-current", "true");
+  const d = file(c), { p } = where();
+  const gap = gapNeeds(c), must = mustHave(c);
+  const pt = c.pt && c.pt[0] != null ? ` · ${c.pt[0]}/${c.pt[1]}` : "";
+  const text = TEXT ? TEXT[c.id] || "" : null;
+  const sf = "https://scryfall.com/search?q=" + encodeURIComponent('!"' + c.name.split(" // ")[0] + '"');
+  // flags
+  const flags = [];
+  if (c._src.k === "alex") flags.push(["Alex's score", 1]);
+  if (d.keep) flags.push(["Kept: " + d.keep, 1]);
+  if (d.low && /^(ann|rule)/.test(c._sk)) flags.push(["The annotator marked this score low-confidence"]);
+  if (d.prop) flags.push([`Annotator proposed a tag that is not in the list: ${d.prop.join(", ")}` + (d.psP ? ` (supported would be ${d.psP})` : "")]);
+  if (c.paperRem) flags.push(["Removal on paper: keeps the role, not counted as the pool's removal"]);
+  // provides
+  const prov = [...c.enables.map((t) => [t, "is"]), ...c.roles.map((t) => [t, "role"])].map(([t, kind]) => {
+    const o = kind === "is" ? (d.it || {})[t] : (d.rt || {})[t];
+    const parent = !o && Object.keys(A.vocab.parents).some((k) => A.vocab.parents[k] === t && (c.enables.includes(k) || c.roles.includes(k)));
+    const light = (c.light || []).includes(t);
+    return `<tr><td>${tagChip(t)}<span class="sub">${esc(kind === "role" ? "role" : tagWords(t))}</span></td><td>${esc(parent ? `Engine rule: it has ${Object.keys(A.vocab.parents).filter((k) => A.vocab.parents[k] === t && (c.enables.includes(k) || c.roles.includes(k))).join(", ")}` : originWords(o))}${light ? `<span class="sub">Light supplier: does it once and small, so it counts ${CFG.lightSupply} where support is brought</span>` : ""}</td></tr>`;
+  });
+  const goneP = [...((d.gone || {}).is || []), ...((d.gone || {}).roles || [])].map((t) => `<tr><td><span class="tg off">${esc(t)}</span></td><td>In the card's data, taken off by an engine rule that reads the text</td></tr>`);
+  // asks for
+  const asks = c.requires.map((t) => {
+    const nd = A.needs[t] || [0, 0, 0, 0], o = (d.nt || {})[t];
+    const counts = gap.includes(t) ? `<b>The gap rests on it</b><span class="sub">met at ${threshold(t, CFG)} in the pool</span>` : (c.strong || []).includes(t) ? `<b>Comes with it</b><span class="sub">a reader says it is clearly worse without</span>` : `Pairing only<span class="sub">decides what it is offered with, not its score</span>`;
+    return `<tr><td>${tagChip(t, "ask")}<span class="sub">${esc(tagWords(t))}</span></td><td>${counts}</td><td>${esc(originWords(o))}</td><td class="n"><a href="${cardsLink({ sup: t })}">${fmt(nd[2])}</a><span class="sub">${GENERIC.has(t) || t.startsWith("devotion-") ? "too broad to be a tie" : specWords(spec(t))}</span></td></tr>`;
+  });
+  const goneN = ((d.gone || {}).needs || []).map(([t, how, from]) => `<tr><td><span class="tg off">${esc(t)}</span></td><td colspan="3">${esc(from === "d" ? "In the card's data" : from === "rn" ? "A reader said it needs this" : "A reader said the text points here")}; ${how === "h" ? "taken off by hand in a cycle fix, and kept off" : "dropped or swapped for something more exact by an engine rule"}</td></tr>`);
+  for (const t of d.off || []) if (!c.requires.includes(t) && !((d.gone || {}).needs || []).some(([x]) => x === t)) goneN.push(`<tr><td><span class="tg off">${esc(t)}</span></td><td colspan="3">Taken off by hand in a cycle fix, and kept off: no reader or text rule puts it back</td></tr>`);
+  // history
+  const hist = d.h.map((e, i) => {
+    const last = i === d.h.length - 1;
+    const sc = e.pu != null ? `<span class="num">${e.pu} → ${e.ps ?? e.pu}</span> ` : "";
+    let who = "", body = "";
+    if (e.k === "a") { who = cap(AGENT(e.by)); body = `${sc}${e.ops ? `<code>${esc(e.ops)}</code> ` : ""}<span class="why">${e.n ? esc(e.n) : "No note."} · ${esc(e.f)}.txt</span>`; }
+    else if (e.k === "l") { who = "Land rule"; body = `<span class="why">${esc(e.n)}</span>`; }
+    else if (e.k === "o") { who = "Alex"; body = `${sc}${e.needs ? `<code>needs ${esc(e.needs)}</code> ` : ""}<span class="why">${esc(A.files[e.f] || "")} · ${esc(e.f)}.txt</span>`; }
+    else if (e.k === "f") { const pp = panelParts(e.n); who = (pp ? "Re-score panel, " : "Fix, ") + cycleName(e.f); body = `<code>${esc(e.ops)}</code><span class="why">${e.skip ? "On file but not applied: Alex scored this card himself. " : ""}${esc(pp ? `Votes ${pp.votes.join(", ")}; it was ${pp.was[0]}/${pp.was[1]}. Queued because: ${queuedWhy(e, pp)}` : cut(e.n || "No reason recorded."))}</span>`; }
+    else if (e.k === "x") { who = "Alex's example"; body = `${sc}<code>is: ${esc(e.is || "-")} · needs: ${esc(e.needs || "-")}</code><span class="why">${esc(e.n)}${e.split === "test" ? " (held out: used only to measure the pipeline)" : ""}</span>`; }
+    else if (e.k === "r") { who = e.why === "promoted" ? "Pipeline: proposed tag adopted" : "Pipeline rule"; body = `${sc}<span class="why">${e.why === "promoted" ? "The annotator proposed a tag that has since joined the list, with the supported score from their note." : esc(RULE_WHY[e.why](e, c))}</span>`; }
+    return `<li class="${last ? "now" : ""} ${e.skip ? "skip" : ""}"><span class="who">${esc(who)}</span> ${body}</li>`;
+  });
+  // engine treatment
+  const parts = weightParts(c), prod = parts.reduce((x, [, w]) => x * w, 1);
+  const treat = [];
+  treat.push(`<b>How often it is drawn</b> before your pool is looked at: ${parts.map(([l, w]) => `${esc(l)} ×${+w.toFixed(2)}`).join(", ")} = <b>${(Math.abs(prod - c._w) < 1e-9 ? prod : c._w).toFixed(3)}</b> (a common one-color card scored 4 or better at three mana is ${(CFG.mvWeight ? CFG.mvWeight[3] : 1).toFixed(2)}).`);
+  if (!c.land) treat.push(c.ps > c.pu ? `<b>What it is worth to a pool:</b> ${c.pu}, rising to ${c.ps} as the pool fills ${esc(list(gap.map(tagWords)))}${gap.length > 1 ? " (each counts for an equal share)" : ""}.` : `<b>What it is worth to a pool:</b> ${c.pu}, whatever the pool holds.`);
+  if (!c.land && c.cmc >= CFG.topEndMv && !c.requires.includes("ramp")) treat.push(`Costs ${CFG.topEndMv} or more: worth up to ${CFG.rampTopEnd} more in a pool with three ramp cards (read from mana value, never tagged).`);
+  if (c.pairWith) treat.push(`Only ever offered together with ${esc(tagWords(c.pairWith).replace(/^the card /, ""))}.`);
+  else if (c.copies) treat.push(`A self-named card: offered as a set of copies (up to ${c.copies}), then one more at a time until the pool has them all.`);
+  else if (must.length) treat.push(`<b>Never offered alone:</b> it comes in a bundle with a card that supplies ${esc(list(must.map(tagWords)))}, unless your pool already does.`);
+  const threadTags = c.requires.filter((t) => t.startsWith("tribe-") && t !== "tribe-any");
+  if (threadTags.length) treat.push(`Names a creature type, so taking it starts a thread: ${esc(list(threadTags.map(tagWords)))} follow${c.ps === c.pu ? " even though it is fine alone" : ""}.`);
+  const like = c.enables.filter((t) => A.like[t]);
+  if (like.length) treat.push(`Like wants like: after you take it, more ${esc(list(like))} cards follow.`);
+  if (c.pu >= CFG.splashMinPu && !c.land) treat.push(`Strong enough (${CFG.splashMinPu} or more alone) to be the off-color card in a splash bundle.`);
+  treat.push(`Fits a deck ${c.land && !c.colors.length ? "of any colors" : c.hybrid ? `with ${c.hybrid.join(" or ")} (all-hybrid cost)` : c.two ? `with any two of ${c.colors.join("")}` : c.colors.length ? `with ${c.colors.join("")}` : "of any colors"}.` + (c.fix ? ` Fixes for ${c.fixAny ? "any color" : c.fix}.` : ""));
+  if (c.changeling) treat.push("A changeling: counts as every creature type.");
+  if (c.makes) treat.push(`Makes ${esc(list(c.makes.map((k) => k[0].toUpperCase() + k.slice(1))))} tokens, so it counts as a card of ${c.makes.length > 1 ? "those types" : "that type"}.`);
+  const note = noteFor(c.id) || {};
+  const chip = (l) => `<button type="button" class="chip" data-reason aria-pressed="${(note.reasons || []).includes(l)}">${esc(l)}</button>`;
+  const sel = (id, cur) => `<select id="${id}"><option value="">—</option>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => `<option${String(cur) === String(n) ? " selected" : ""}>${n}</option>`).join("")}</select>`;
+  el.innerHTML = `<a class="back" href="${cardsLink({ ...p, card: "" })}">← Back to the list</a>
+    <div class="cardtop ${c.img ? "" : "noimg"}" style="--f:var(--${frame(c)})">
+      ${c.img ? `<img class="art" src="https://cards.scryfall.io/normal/${esc(c.img)}" alt="" loading="lazy">` : ""}
+      <div><div class="cname">${esc(c.name)} <span class="cost">${pips(c.cost)}</span></div>
+        <div class="cmeta">${esc(c.type)}${esc(pt)} · ${esc(c.rarity)} · <a href="${sf}" target="_blank" rel="noopener">Scryfall</a></div>
+        <div class="ctext">${text == null ? "Loading rules text…" : esc(text) || "(no rules text)"}</div>
+        <div class="scores"><div><span>Alone</span><b>${c.pu}</b><em>${esc(meaning(c.pu))}</em></div><div><span>Supported</span><b>${c.ps}</b><em>${c.ps > c.pu ? esc(meaning(c.ps)) : "Same: it works on its own"}</em></div></div>
+      </div></div>
+    <p class="blurb">${blurb(c)}</p>
+    ${flags.length ? `<div class="flags">${flags.map(([f, ok]) => `<span class="flag ${ok ? "ok" : ""}">${esc(f)}</span>`).join("")}</div>` : ""}
+    <div class="sec"><h3>The score's record</h3><ol class="hist">${hist.join("") || "<li>No record.</li>"}</ol></div>
+    <div class="sec"><h3>Asks for</h3>${asks.length + goneN.length ? `<table class="t"><tr><th>Need</th><th>Counts as</th><th>Who says so</th><th style="text-align:right">Supplied by</th></tr>${asks.join("")}${goneN.join("")}</table>` : `<p class="note">Nothing: no need on record and no text rule found one.</p>`}</div>
+    <div class="sec"><h3>Provides</h3><table class="t"><tr><th>Tag</th><th>Where it came from</th></tr>${prov.join("")}${goneP.join("")}</table></div>
+    <div class="sec"><h3>How the engine treats it</h3><ul class="plain">${treat.map((t) => `<li>${t}</li>`).join("")}</ul></div>
+    <div class="sec"><h3>My note on this card</h3><div class="noteform" id="noteform" data-id="${esc(c.id)}">
+      <div class="row"><label>Alone should be ${sel("nu", note.pu)}</label><label>Supported should be ${sel("ns", note.ps)}</label></div>
+      <div class="chips">${["Score too low", "Score too high", "Missing a tag", "Wrong tag", "Missing a need", "Wrong need", "Shouldn't be in the pool"].map(chip).join("")}</div>
+      <textarea id="ntext" aria-label="Your note" placeholder="What is off, and how would you read this card? Tags you would give it, what it needs, your reasoning.">${esc(note.text || "")}</textarea>
+      <div class="row"><button class="take" id="nsave">Save note</button>${note.id ? `<button id="ndel">Delete note</button>` : ""}<span class="note" id="nmsg" role="status">${note.id ? (note.sent ? "Saved and sent." : "Saved. Send it from My notes.") : "Notes stay in this browser until you send them from My notes."}</span></div>
+    </div></div>`;
+  el.scrollTop = 0;
+}
+const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
+document.addEventListener("error", (e) => { if (e.target.classList && e.target.classList.contains("art")) { e.target.classList.add("gone"); e.target.closest(".cardtop").classList.add("noimg"); } }, true);
+
+// ---------- Scores: every card at a score ----------
+function viewScores() {
+  built = false;
+  const pu = Array(11).fill(0), ps = Array(11).fill(0), m = {}, src = {};
+  for (const c of CARDS) { pu[c.pu]++; ps[c.ps]++; m[c.pu + "," + c.ps] = (m[c.pu + "," + c.ps] || 0) + 1; src[c._sk] = (src[c._sk] || 0) + 1; }
+  const bars = (arr, key) => { const max = Math.max(...arr); return [10, 9, 8, 7, 6, 5, 4, 3, 2, 1].map((n) => `<a href="${cardsLink({ [key]: n, sort: key === "u" ? "ps" : "pu" })}"><b>${n}</b><span><span class="track"><i style="width:${(arr[n] / max) * 100}%"></i></span><span class="lab">${esc(meaning(n))}</span></span><span class="num">${fmt(arr[n])}</span></a>`).join(""); };
+  const maxCell = Math.max(...Object.values(m));
+  const matrix = `<table class="matrix"><tr><th></th>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((s) => `<th>${s}</th>`).join("")}</tr>` +
+    [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((u) => `<tr><th>${u}</th>${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((s) => { const n = m[u + "," + s]; return `<td>${n ? `<a href="${cardsLink({ u, s })}" style="--h:${Math.round(8 + 62 * Math.sqrt(n / maxCell))}" title="${u} alone, ${s} supported">${fmt(n)}</a>` : `<span>${s < u ? "" : "·"}</span>`}</td>`; }).join("")}</tr>`).join("") + `</table>`;
+  const srcRows = SOURCES.filter(([k]) => k && k !== "ann").map(([k, l]) => [k, l.replace(/^· /, ""), src[k] || 0]).filter((x) => x[2]).sort((a, b) => b[2] - a[2]);
+  const gapN = CARDS.filter((c) => c.ps > c.pu).length;
+  $("main").innerHTML = `<p>Every card has two scores on one 1 to 10 scale: <b>alone</b> (in a deck that does nothing special for it) and <b>supported</b> (once the deck supplies what it asks for). ${fmt(gapN)} of ${fmt(CARDS.length)} cards have a gap between them. Pick a score to see every card at it.</p>
+    <div class="cols"><div class="panel"><h2>Alone</h2><div class="bars">${bars(pu, "u")}</div></div><div class="panel"><h2>Supported</h2><div class="bars">${bars(ps, "s")}</div></div></div>
+    <div class="cols"><div class="panel"><h2>Both at once</h2><p class="note">Rows are the score alone, columns the supported score. The diagonal is cards that work on their own.</p><div class="scroll">${matrix}</div></div>
+    <div class="panel"><h2>Who set the current scores</h2><p class="note">The last hand on each card's two numbers. "First annotator only" means nobody has looked again since the first pass.</p>
+      <table class="t">${srcRows.map(([k, l, n]) => `<tr><td><a href="${cardsLink({ by: k })}">${esc(cap(l))}</a></td><td class="n">${fmt(n)}</td><td class="n">${((n / CARDS.length) * 100).toFixed(1)}%</td></tr>`).join("")}</table>
+      <p class="note" style="margin-top:10px">How the numbers are used: a score of 4 or more is drawn at full rate, 3 at ${CFG.qualityWeight[3]}, 2 at ${CFG.qualityWeight[2]}, 1 at ${CFG.qualityWeight[1]}; above 4 the score changes what a bundle is worth (score to the power ${CFG.valueExp}), which the three bundles are balanced on. A gap of ${CFG.needyGap} or more means the card only comes with support. ${CFG.outlierPu} or more alone is a power outlier, drawn at ${CFG.outlierWeight}.</p></div></div>`;
+}
+
+// ---------- Tags ----------
+let tagSort = "tag", tagQ = "";
+function viewTags() {
+  built = false;
+  const v = A.vocab;
+  const plain = [...new Set([...Object.keys(v.is), ...Object.keys(v.needs).filter((t) => !isStructured(t)), ...Object.keys(A.supply).filter((t) => !t.startsWith("role:")), ...Object.keys(A.needs).filter((t) => !isStructured(t))])].filter((t) => !v.roles[t] && !v.computedRoles.includes(t));
+  const roles = [...new Set([...Object.keys(v.roles), ...v.computedRoles])];
+  const row = (t, role) => { const nd = A.needs[t] || [0, 0, 0, 0], sp = A.supply[(role ? "role:" : "") + t] || [nd[2], nd[3]]; return { t, role, def: tagDef(t), sup: sp[0], light: sp[1], hard: nd[0], want: nd[1], computed: v.computedIs.includes(t) || v.computedRoles.includes(t), spec: nd[0] + nd[1] ? spec(t) : null }; };
+  const table = (items, id) => {
+    const q = tagQ.toLowerCase();
+    const rowsT = items.filter((r) => !q || r.t.includes(q) || tagWords(r.t).toLowerCase().includes(q) || r.def.toLowerCase().includes(q));
+    rowsT.sort(tagSort === "sup" ? (a, b) => b.sup - a.sup : tagSort === "ask" ? (a, b) => b.hard + b.want - a.hard - a.want : (a, b) => a.t.localeCompare(b.t));
+    return `<table class="t tagtable" id="${id}"><tr><th><button data-tsort="tag">Tag</button></th><th>What it means</th><th style="text-align:right"><button data-tsort="sup">Provide it</button></th><th style="text-align:right"><button data-tsort="ask">Ask for it</button></th><th>Found by</th></tr>` +
+      rowsT.map((r) => `<tr><td>${tagChip(r.t)}${v.parents[r.t] ? `<span class="sub">a kind of ${esc(v.parents[r.t])}</span>` : ""}</td>
+        <td>${esc(r.def || cap(tagWords(r.t)) + ".")}${v.family[r.t] && v.family[r.t] !== r.t ? `<span class="sub">${esc(v.family[r.t])} family</span>` : ""}</td>
+        <td class="n"><a href="${cardsLink({ sup: r.t })}">${fmt(r.sup)}</a>${r.light ? `<span class="sub">${fmt(r.light)} lightly</span>` : ""}</td>
+        <td class="n">${r.hard + r.want ? `<a href="${cardsLink({ ask: r.t })}">${fmt(r.hard + r.want)}</a><span class="sub">${fmt(r.hard)} with a gap · ${specWords(r.spec)}</span>` : "—"}</td>
+        <td style="white-space:nowrap">${r.computed || !(v.is[r.t] || v.roles[r.t]) ? "Engine rule" : "Curated"}</td></tr>`).join("") + `</table>`;
+  };
+  const struct = (prefix, title, blurbText) => {
+    const items = Object.keys(A.needs).filter((t) => t.startsWith(prefix)).map((t) => ({ t, n: A.needs[t] })).sort((a, b) => b.n[0] + b.n[1] - a.n[0] - a.n[1] || a.t.localeCompare(b.t));
+    const q = tagQ.toLowerCase(), shownItems = items.filter((x) => !q || x.t.toLowerCase().includes(q));
+    return `<details class="grp"${q && shownItems.length ? " open" : ""}><summary>${esc(title)} · ${fmt(shownItems.length)}</summary><p class="note">${esc(blurbText)}</p>
+      <table class="t"><tr><th>Need</th><th>In words</th><th style="text-align:right">Ask for it</th><th style="text-align:right">Cards that meet it</th></tr>${shownItems.map((x) => `<tr><td>${tagChip(x.t, "ask")}</td><td>${esc(cap(tagWords(x.t)))}</td><td class="n"><a href="${cardsLink({ ask: x.t })}">${fmt(x.n[0] + x.n[1])}</a></td><td class="n"><a href="${cardsLink({ sup: x.t })}">${fmt(x.n[2])}</a></td></tr>`).join("")}</table></details>`;
+  };
+  $("main").innerHTML = `<p>A card <b>provides</b> things (is-tags and roles) and <b>asks for</b> things (needs). The engine pairs the two. Counts are cards in the pool; pick a count to list them, or a tag for both sides.</p>
+    <div class="row" style="display:flex;gap:8px;margin-bottom:10px"><input type="search" id="tagq" placeholder="Filter tags" aria-label="Filter tags" value="${esc(tagQ)}" style="flex:0 1 320px"></div>
+    <div class="panel"><h2>Tags</h2><div class="scroll">${table(plain.map((t) => row(t, false)), "tt1")}</div></div>
+    <div class="panel" style="margin-top:14px"><h2>Roles</h2><p class="note">Jobs in a deck. The pool's removal, fixing and ramp are counted from these.</p><div class="scroll">${table(roles.map((t) => row(t, true)), "tt2")}</div></div>
+    <div class="panel" style="margin-top:14px"><h2>Exact needs</h2><p class="note">Needs that are not tags: the engine checks each card against the condition.</p>
+      ${struct("tribe-", "Creature types", "A card that speaks of a creature type wants cards of it: printed subtypes, changelings, and cards that make tokens of the type.")}
+      ${struct("has:", "Conditions", "Any card that matches every part: type words, keywords, tags, colors, mana value, power or toughness.")}
+      ${struct("card:", "Named cards", "One specific card: partners, meld pairs, cards that name another, and copies of self-named cards.")}
+      ${struct("devotion-", "Heavy in one color", "Cards that count a basic land type or devotion want a deck heavy in that color.")}</div>`;
+  const tq = $("tagq");
+  tq.addEventListener("input", () => { tagQ = tq.value; const at = tq.selectionStart; viewTags(); $("tagq").focus(); $("tagq").setSelectionRange(at, at); });
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-tsort]"); if (b) { tagSort = b.dataset.tsort; viewTags(); } });
+
+// ---------- My notes: kept in this browser, sent as one GitHub issue the next improvement cycle reads ----------
+const notes = () => store.get("bd-audit-notes", []);
+const noteFor = (id) => notes().find((n) => n.card === id);
+function saveNote() {
+  const f = $("noteform"), c = BY.get(f.dataset.id);
+  const n = { card: c.id, name: c.name, now: `${c.pu} → ${c.ps} · is: ${[...c.enables, ...c.roles].join(", ") || "-"} · needs: ${c.requires.join(", ") || "-"}`,
+    pu: $("nu").value, ps: $("ns").value, reasons: [...f.querySelectorAll("[data-reason][aria-pressed=true]")].map((x) => x.textContent), text: $("ntext").value.trim(), ver: VER };
+  if (!n.pu && !n.ps && !n.reasons.length && !n.text) { $("ntext").focus(); $("nmsg").textContent = "Nothing to save yet."; return; }
+  n.id = Date.now().toString(36) + Math.floor(Math.random() * 1e4).toString(36);
+  store.set("bd-audit-notes", [...notes().filter((x) => x.card !== c.id), n]);
+  render();
+}
+const should = (n) => [n.pu ? `alone ${n.pu}` : "", n.ps ? `supported ${n.ps}` : ""].filter(Boolean).join(", ");
+function noteMd(n) {
+  const L = [`### Card · ${n.name}`, `**Now:** ${n.now}`];
+  if (n.pu || n.ps) L.push(`**Should be:** ${should(n)}`);
+  if (n.reasons.length) L.push(`**Reasons:** ${n.reasons.join("; ")}`);
+  if (n.text) L.push("", n.text.split("\n").map((x) => "> " + x).join("\n"));
+  return L.join("\n");
+}
+let noteMsg = "";
+function viewNotes() {
+  built = false;
+  const all = notes(), open = all.filter((n) => !n.sent);
+  $("main").innerHTML = `<div class="panel" style="max-width:900px"><h2>My notes${open.length ? " · " + open.length : ""}</h2>
+    <p class="note">Notes you leave on cards. They stay in this browser until you send them; sending opens one GitHub issue, which the next improvement cycle reads the same way it reads flags from the draft page. Copy puts the same text on your clipboard, to paste into a chat instead.</p>
+    ${all.length ? `<ul class="fbl">${all.map((n) => `<li class="${n.sent ? "sent" : ""}"><span><a href="${cardsLink({ card: n.card })}"><b>${esc(n.name)}</b></a>${n.sent ? " · sent" : ""}<span class="sub">Now ${esc(n.now.split(" · ")[0])}${n.pu || n.ps ? ` · should be ${esc(should(n))}` : ""}${n.reasons.length ? " · " + esc(n.reasons.join(", ")) : ""}</span>${n.text ? esc(n.text) : ""}</span><button data-ndel="${esc(n.id)}">Delete</button></li>`).join("")}</ul>` : `<p class="empty">No notes yet. Open a card and use "My note on this card".</p>`}
+    <div class="row" style="display:flex;flex-wrap:wrap;gap:8px"><button class="take" id="nsend"${open.length ? "" : " disabled"}>Send ${open.length || ""} to GitHub</button><button id="ncopy"${open.length ? "" : " disabled"}>Copy</button>${all.some((n) => n.sent) ? `<button id="nclear">Clear sent</button>` : ""}</div>
+    <p class="note" role="status">${esc(noteMsg)}</p></div>`;
+}
+async function sendNotes(copyOnly) {
+  const open = notes().filter((n) => !n.sent);
+  if (!open.length) return;
+  const title = `[flag] ${open.length} card note${open.length > 1 ? "s" : ""} from the audit page`;
+  const body = [`Site version ${VER}`, "", ...open.map(noteMd).flatMap((x) => [x, ""])].join("\n");
+  let url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+  let copied = false;
+  if (copyOnly || url.length > 7500) { try { await navigator.clipboard.writeText(body); copied = true; } catch {} }
+  if (copyOnly) { noteMsg = copied ? "Copied." : "Couldn't copy from this browser."; viewNotes(); return; }
+  if (url.length > 7500) url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent("(Paste the copied notes here.)")}`;
+  window.open(url, "_blank", "noopener");
+  store.set("bd-audit-notes", notes().map((n) => ({ ...n, sent: true })));
+  noteMsg = `Opened GitHub with ${open.length} note${open.length > 1 ? "s" : ""}. Submit the issue there.` + (copied ? " It was too long for a link, so the text is on your clipboard: paste it into the issue." : "");
+  render();
+}
+document.addEventListener("click", (e) => {
+  const r = e.target.closest("[data-reason]");
+  if (r) { r.setAttribute("aria-pressed", r.getAttribute("aria-pressed") === "true" ? "false" : "true"); return; }
+  if (e.target.id === "nsave") return saveNote();
+  if (e.target.id === "ndel") { store.set("bd-audit-notes", notes().filter((n) => n.card !== $("noteform").dataset.id)); return render(); }
+  const del = e.target.closest("[data-ndel]");
+  if (del) { store.set("bd-audit-notes", notes().filter((n) => n.id !== del.dataset.ndel)); return render(); }
+  if (e.target.id === "nsend") return sendNotes(false);
+  if (e.target.id === "ncopy") return sendNotes(true);
+  if (e.target.id === "nclear") { store.set("bd-audit-notes", notes().filter((n) => !n.sent)); return render(); }
+});
+
+// For the build check: cards whose listed draw factors do not multiply out to the engine's own weight (should be none).
+window.auditCheck = () => CARDS.filter((c) => Math.abs(weightParts(c).reduce((x, [, w]) => x * w, 1) - c._w) > 1e-9).map((c) => c.name);
+boot();
+</script>
+</body>
+</html>

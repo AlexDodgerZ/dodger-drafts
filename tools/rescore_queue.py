@@ -37,7 +37,8 @@ if os.path.exists(inbox):
     for issue in json.load(open(inbox)):
         if issue["from"] != "alex": continue
         for n in issue["notes"]:
-            if set(n.get("reasons", [])) & {"Too weak", "Too strong", "Wrong tags or score"}:
+            if n.get("should_be"): continue  # he gave the numbers himself (audit page): they go in data/overrides/, not to a panel
+            if set(n.get("reasons", [])) & {"Too weak", "Too strong", "Wrong tags or score", "Score too low", "Score too high"}:
                 for name in n.get("about") or n.get("cards", []): add(name, f"Alex flagged (#{issue['issue']}): {', '.join(n['reasons'])}")
         for log in issue.get("logs", []):
             side = log.split("~S")[-1].split(".")[1:] if "~S" in log else []
@@ -51,7 +52,7 @@ if run:
             try: f = json.loads(raw)
             except ValueError: continue
             if f.get("type") == "score":
-                for name in f.get("cards", []): add(name, f"critic {f.get('critic')}: {f.get('claim', '')[:120]}")
+                for name in f.get("cards", []): add(name, f"critic {f.get('critic')}: {f.get('claim', '')[:400]}")  # kept whole enough to read on the audit page
     cmp_path = os.path.join(ROOT, "data", "discovery", run, "compare.json")
     if os.path.exists(cmp_path):
         d = json.load(open(cmp_path))

@@ -51,6 +51,10 @@ if bad: L += ["## Rejected lines (fix or drop)", ""] + [f"- {b}" for b in bad] +
 L += ["## From Alex (site flags): always act or answer", ""]
 for i in inbox:
     for n in i["notes"]:
+        if n["scope"] == "card":  # a note on one card from the audit page: what it stood at, and the scores he would give if he gave any
+            L.append(f"- #{i['issue']} [{i['from']}] card **{n['card']}** (now {n.get('now', '?')}"
+                     + (f"; he would score it {n['should_be']}" if n.get("should_be") else "") + f"): **{'; '.join(n.get('reasons', [])) or 'note'}**" + (f" — \"{n['text']}\"" if n.get("text") else ""))
+            continue
         where = "whole draft" if n["scope"] == "draft" else f"pick {n['pick']}" + (f" bundle {n['bundle']}" if n.get("bundle") else "")
         L.append(f"- #{i['issue']} [{i['from']}] seed {n['seed']}, {where}: **{'; '.join(n.get('reasons', [])) or 'note'}**"
                  + (f" — about {', '.join(n['about'])}" if n.get("about") else "") + (f" — cards: {', '.join(n['cards'])}" if n.get("cards") else "")

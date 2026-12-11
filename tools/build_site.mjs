@@ -3,8 +3,10 @@
 import fs from "node:fs";
 import { execSync } from "node:child_process";
 import { prepareCards } from "../engine/engine.js";
+import { buildAudit } from "./build_audit.mjs";
 const src = process.argv[2] || "data/cards.json";
-const cards = prepareCards(JSON.parse(fs.readFileSync(src, "utf8")));
+const raw = JSON.parse(fs.readFileSync(src, "utf8"));
+const cards = prepareCards(raw);
 // Short ids: the first 10 characters of the Scryfall oracle id, lengthened if two collide.
 let len = 10;
 const originals = cards.filter((c) => !c.copyOf);
@@ -32,6 +34,9 @@ fs.writeFileSync("site/cards-text.json", JSON.stringify(text));
 // Version stamp shown on the site and attached to feedback, so a flagged draft can be matched to the data it ran on.
 let sha = "dev";
 try { sha = execSync("git rev-parse --short HEAD", { encoding: "utf8" }).trim(); } catch {}
-fs.writeFileSync("site/version.json", JSON.stringify({ sha, built: new Date().toISOString().slice(0, 10), cards: slim.length }));
+const built = new Date().toISOString().slice(0, 10);
+fs.writeFileSync("site/version.json", JSON.stringify({ sha, built, cards: slim.length }));
+// The audit page (site/audit.html) reads the same cards.json and engine.js, plus the record of who set each score and tag.
+buildAudit(raw, cards, shortId, { sha, built });
 const kb = (f) => (fs.statSync(f).size / 1024).toFixed(0) + " KB";
-console.log(`site/ built: ${slim.length} cards; cards.json ${kb("site/cards.json")}, cards-text.json ${kb("site/cards-text.json")}`);
+console.log(`site/ built: ${slim.length} cards; cards.json ${kb("site/cards.json")}, cards-text.json ${kb("site/cards-text.json")}, audit.json ${kb("site/audit.json")}`);

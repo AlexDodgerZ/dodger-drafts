@@ -60,7 +60,7 @@ for name, cur in key.items():
     if ps > pu and not needs: ps = pu          # a gap nobody could name a reason for is not a gap
     if (pu, ps) == (cur["pu"], cur["ps"]) and (set(needs) == set(cur.get("needs", [])) or ps == pu): same += 1; continue
     ops = [f"pu={pu}", f"ps={ps}"] + ([f"needs={','.join(sorted(needs))}"] if ps > pu or needs else [])
-    reason = f"panel: {' '.join(f'{a}/{b}' for a, b, _ in v)} (was {cur['pu']}/{cur['ps']})" + (f"; queued because: {why[name][:90]}" if name in why else "")
+    reason = f"panel: {' '.join(f'{a}/{b}' for a, b, _ in v)} (was {cur['pu']}/{cur['ps']})" + (f"; queued because: {why[name][:400].replace(' | ', ' / ').replace('#', 'no. ')}" if name in why else "")
     lines.append(f"{name} | {' '.join(ops)} | {reason}")
 text = "".join(l + "\n" for l in lines)
 if out:

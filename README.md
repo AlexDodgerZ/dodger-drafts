@@ -1,6 +1,6 @@
 # Dodger Drafts
 
-**Play it:** https://alexdodgerz.github.io/dodger-drafts/
+**Play it:** https://alexdodgerz.github.io/dodger-drafts/ · **Audit the card scores:** https://alexdodgerz.github.io/dodger-drafts/audit.html
 
 Solo, Arena-style custom draft formats over the whole Magic: The Gathering card pool. The first format is the **3×3 bucket draft**: 12 picks, each a choice between three bundles of three cards, ending in a 36-card pool and a 40-card deck.
 
@@ -13,7 +13,8 @@ An offer engine builds each pick from annotated card data. AI does its work offl
 | `engine/engine.js` | The offer engine and deckbuilder. One ES module, used by both the site and the simulator. |
 | `engine/sim.mjs` | Headless simulator: simulated drafters, auto-deckbuilding, metrics. |
 | `engine/diag.mjs` | Which bundle types win, and how lopsided offers are, by draft phase. |
-| `site/` | The static website. `engine.js` and `cards.json` are generated into it by `npm run build`. |
+| `site/` | The static website. `engine.js`, `cards.json` and `audit.json` are generated into it by `npm run build`. |
+| `site/audit.html` | The card audit: any card's scores, tags, who set them and why; every card at a score; every tag. `tools/build_audit.mjs` builds its paper trail. |
 | `data/cards.json` | The card database: Scryfall facts plus judgment data (two power scores, roles, "is" and "needs" tags). Computed tags are derived by `prepareCards()` in the engine. |
 | `data/tags-v1.json` | Tag vocabulary v1: allowed "is" tags, roles and needs, plus the rules for computed tags. |
 | `docs/scoring-guide.md` | How to give a card its two power scores. Annotators (people and agents) follow it. |

@@ -4,13 +4,33 @@ How the card data and the offer engine get better without Alex grading cards.
 
 ## The loop (one cycle)
 
-1. **Collect.** Pull Alex's site flags (`tools/feedback.py`), read new examples in `data/examples/`, read `docs/backlog.md`.
+1. **Collect.** Pull Alex's site flags and his card notes from the audit page (`tools/feedback.py`), read new examples in `data/examples/`, read `docs/backlog.md`.
 2. **Teach and discover.** Turn each new example into rules or targeted passes (skill: draft-teach-by-example). Then three agents tag a sample of cards from scratch the way Alex does, free to invent tags (`tools/discover.mjs`, `docs/tagger-brief.md`); ideas two of them reach independently become candidate tags.
 3. **Playtest.** Agents draft real seeds from card text alone, then compare with what the engine believed (skill: draft-playtest-critic).
 4. **Triage.** `tools/triage.py RUN` merges critic findings and Alex's flags into one worklist.
 5. **Fix.** Card-level fixes go to `data/fixes/cycle-NNN.txt`; rule fixes go to `engine/engine.js` `prepareCards`; offer-logic ideas become experiments.
 6. **Check.** `sh tools/assemble_full.sh` (rebuild + example check), `node engine/sim.mjs data/cards.json 60` (guardrails), browser smoke test.
 7. **Ship and report.** Commit, push, verify the deploy, write `docs/cycles/NNN.md` with the numbers and the decisions Alex needs to make.
+
+## The audit page
+
+`site/audit.html` (live at `/audit.html`; Alex, 11 Dec 2026: "auditability into the card scores in an easy to browse way") shows, for any
+card, its two scores, who last set them and why, every tag and where it came from, what the engine took off or swapped, and how the
+engine treats the card. It lists every card at a score and every card that provides or asks for a tag. It runs the site's own
+`engine.js` on the site's own `cards.json`; `tools/build_audit.mjs` (called by `tools/build_site.mjs`) adds `site/audit.json`, the
+paper trail read from the annotation files, `data/overrides/`, `data/fixes/`, `data/examples/`, `data/needs/read.txt` and
+`data/culls/keep.txt`. Nothing in it is written at build time: a card with no recorded reason shows as having none.
+
+So the page stays useful, keep writing reasons where it reads them: a fix line's third field, an annotation's `#` comment, the
+comment lines at the top of an overrides file. Fix lines up to cycle 015 clip a panel's "queued because" at 90 characters; the
+page fills in the critic's whole finding from `data/playtests/RUN/*.findings.jsonl` when the run still has it, and from cycle 016
+the reason is kept to 400 characters (`tools/rescore_queue.py`, `tools/rescore_apply.py`). A panel records its three votes and no
+reasoning: about nine scores in ten are still the first annotator's, half of them with no note.
+
+Notes Alex leaves on a card there arrive like flags: one GitHub issue titled `[flag] ...`, each note headed `### Card · Name`
+with **Now**, **Should be** (when he gave numbers) and **Reasons**. `tools/feedback.py` reads them as notes of scope `card`.
+Numbers he gives are his scores and go in `data/overrides/`; a note without numbers ("Score too low") queues the card for a panel;
+what he writes about tags or needs is an example in the making (skill: draft-teach-by-example).
 
 ## Skills
 
