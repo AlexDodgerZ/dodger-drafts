@@ -101,6 +101,7 @@ Card data and images come from [Scryfall](https://scryfall.com). Per Scryfall's 
 | `tools/feedback.py` | Pull site flags from GitHub issues. |
 | `tools/triage.py RUN` | Merge critic findings and flags into one worklist. |
 | `tools/rescore_queue.py`, `rescore_sheet.py`, `rescore_apply.py` | Re-scoring: queue suspect cards by evidence, build a comparison sheet with scores hidden, apply what a three-agent panel agrees on. |
+| `tools/pool_audit.py` | Whole-pool score audit: blind sheets for auditors using the mtg-design-principles skill, a second read where they differ, the middle of three votes applied (`docs/pool-audit-brief.md`, `docs/cycles/pool-audit-001.md`). |
 | `tools/tag_health.mjs`, `rule_sample.mjs` | Vocabulary health report; random matches and near-misses for checking a text rule. |
 | `tools/cull_report.py`, `cull_rules.py` | Cull categories and what each would remove (applied only when approved in `data/culls/`). |
 | `tools/ab.mjs` | A/B an offer-logic change: the simulator on the same seeds, and fresh offers for a playtest pool. |

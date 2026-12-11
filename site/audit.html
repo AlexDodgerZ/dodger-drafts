@@ -185,7 +185,10 @@ const cardsLink = (p) => link("cards", p);
 // ---------- words ----------
 const frame = (c) => (c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]);
 const pips = (cost) => ((cost || "").match(/\{[^}]+\}/g) || []).map((t) => { const s = t.slice(1, -1); const k = s.length === 1 && "WUBRG".includes(s) ? s : ""; return `<span class="pip ${k}">${esc(s.replace("/", ""))}</span>`; }).join("");
-const cycleName = (f) => { const m = f.match(/^cycle-(\d+)/); return m ? "cycle " + m[1] : f.replace(/-/g, " "); };
+// "cycle-015" is cycle 015; a file named for what it was ("cycle-015b-pool-audit") is called that.
+const cycleName = (f) => { const m = f.match(/^cycle-(\d+)[a-z]?(?:-(.+))?$/); return !m ? f.replace(/-/g, " ") : m[2] ? m[2].replace(/-\d+$/, "").replace(/-/g, " ") : "cycle " + m[1]; };
+// A whole-pool audit's fix line: "audit: 3/5 3/5 (was 2/2); the auditor's reason".
+const auditParts = (n) => { const m = (n || "").match(/^audit: ((?:\d+\/\d+ ?)+)\(was (\d+)\/(\d+)\); (.*)$/s); return m ? { votes: m[1].trim().split(/\s+/), was: [+m[2], +m[3]], why: m[4].trim() } : null; };
 const AGENT = (by) => (!by ? "an annotator" : by === "main session" ? "the main session (scored in chat with Alex)" : by[0] === "O" ? `Opus agent ${by}` : by[0] === "S" ? `Sonnet agent ${by}` : by[0] === "F" ? `first-pass agent ${by}` : `annotator ${by}`);
 const ORIGIN = {
   s: "Seed pass (Scryfall's tagger or a seed text rule); the annotator let it stand",
@@ -211,13 +214,14 @@ function scoreSource(c) {
     if (e.k === "a") src = { k: "ann", by: e.by, e };
     else if (e.k === "l") src = { k: "land", e };
     else if (e.k === "o") src = { k: "alex", e };
-    else if (e.k === "f" && !e.skip && /\b(pu|ps)=/.test(e.ops)) src = { k: /^panel:/.test(e.n || "") ? "panel" : "fix", e };
+    else if (e.k === "f" && !e.skip && /\b(pu|ps)=/.test(e.ops)) src = { k: /^panel:/.test(e.n || "") ? "panel" : /^audit:/.test(e.n || "") ? "audit" : "fix", e };
+    else if (e.k === "c") src = { ...src, seen: e }; // an audit read it and left it
     else if (e.k === "x" && (e.pu || e.ps)) src = { k: "alex", e };
     else if (e.k === "r" && e.why !== "promoted") src = { k: "rule", e, before: src };
   }
   return src;
 }
-const SRC_LABEL = { alex: "Alex", panel: "Re-score panel", fix: "Cycle fix", rule: "Pipeline rule", land: "Land rule", none: "Unknown" };
+const SRC_LABEL = { audit: "Pool audit", alex: "Alex", panel: "Re-score panel", fix: "Cycle fix", rule: "Pipeline rule", land: "Land rule", none: "Unknown" };
 const srcLabel = (s) => (s.k === "ann" ? (!s.by ? "Annotator" : s.by[0] === "O" ? "Opus annotator" : s.by[0] === "S" ? "Sonnet annotator" : s.by[0] === "F" ? "First-pass annotator" : s.by === "main session" ? "Main session" : "Annotator") : SRC_LABEL[s.k]);
 const srcKey = (s) => (s.k === "ann" ? "ann-" + (!s.by ? "?" : s.by === "main session" ? "main" : "OSF".includes(s.by[0]) ? s.by[0] : "?") : s.k);
 // The needs a card must find in its bundle or the pool before it is offered (engine mustHave, with needs read from the text).
@@ -256,13 +260,16 @@ function blurb(c) {
     const e = x.e || {};
     if (x.k === "alex") return e.k === "x" ? "These are the numbers from Alex's own example." : `These are Alex's own numbers (${esc(e.f)}).`;
     if (x.k === "panel") { const p = panelParts(e.n); return p ? `Last set by the ${cycleName(e.f)} re-score panel: three agents placed it against reference cards with the old score hidden and said ${esc(list(p.votes))} (it was ${p.was[0]}/${p.was[1]}). It was queued because: ${esc(queuedWhy(e, p))}` : `Last set by the ${cycleName(e.f)} re-score panel. ${esc(e.n || "")}`; }
+    if (x.k === "audit") { const p = auditParts(e.n); return p ? `Re-scored by the pool audit: two auditors read it blind with the design-principles skill and said ${esc(list(p.votes))}; with the old ${p.was[0]}/${p.was[1]} as the third vote, each score is the middle one. The auditor's reason: <q>${esc(p.why)}</q>` : `Re-scored by the pool audit. ${esc(e.n || "")}`; }
     if (x.k === "fix") return `Last changed in ${cycleName(e.f)}: ${esc(cut(e.n || "no reason recorded"))}`;
     if (x.k === "land") return "A multicolor land, scored by the land rule rather than by a reader: a tapped dual is 3, an untapped one 4, a land that becomes a creature 5.";
-    if (x.k === "ann") return `First scored by ${esc(AGENT(e.by))}${e.n ? `, who noted: <q>${esc(e.n)}</q>` : ", who left no note"}.` + (alone ? " Nothing has revisited the score since." : "");
+    if (x.k === "ann") return `First scored by ${esc(AGENT(e.by))}${e.n ? `, who noted: <q>${esc(e.n)}</q>` : ", who left no note"}.` + (alone && !x.seen ? " Nothing has revisited the score since." : "");
     return "";
   };
   if (src.k === "rule") out.push(who(src.before || {}, false), RULE_WHY[src.e.why](src.e, c));
   else out.push(who(src, true));
+  if (src.seen && src.k !== "alex") out.push(`The pool audit read it blind and left it there: <q>${esc(src.seen.n)}</q>`);
+  else if (src.seen) out.push(`The pool audit, not shown his numbers, said ${src.seen.pu}/${src.seen.ps}.`);
   if (d.rd && d.rd.n && (c.strong || Object.values(d.nt || {}).some((o) => o === "rn" || o === "rw"))) out.push(`A reader, going by the text alone, wrote of what it looks for: <q>${esc(d.rd.n)}</q>`);
   return out.join(" ");
 }
@@ -300,8 +307,8 @@ function render() {
 // ---------- Cards: the ledger and one card's file ----------
 const TYPES = ["Creature", "Instant", "Sorcery", "Artifact", "Enchantment", "Planeswalker", "Battle", "Land"];
 const SORTS = { name: "Name", pu: "Alone, high first", ps: "Supported, high first", gap: "Gap, wide first", mv: "Mana value", w: "Drawn most often" };
-const SOURCES = [["", "anyone"], ["alex", "Alex"], ["panel", "a re-score panel"], ["fix", "a cycle fix (critic, audit)"], ["rule", "a pipeline rule"], ["ann", "the first annotator only"], ["ann-O", "· Opus annotator"], ["ann-S", "· Sonnet annotator"], ["ann-F", "· first-pass annotator"], ["ann-main", "· main session"], ["ann-?", "· other annotator"], ["land", "the land rule"]];
-const FLAGS = [["", "—"], ["low", "annotator unsure"], ["nonote", "no reason on record"], ["keep", "Alex kept it"], ["must", "never offered alone"], ["gone", "engine overrode a tag"], ["noted", "has my note"]];
+const SOURCES = [["", "anyone"], ["audit", "the pool audit"], ["alex", "Alex"], ["panel", "a re-score panel"], ["fix", "a cycle fix (critic, audit)"], ["rule", "a pipeline rule"], ["ann", "the first annotator only"], ["ann-O", "· Opus annotator"], ["ann-S", "· Sonnet annotator"], ["ann-F", "· first-pass annotator"], ["ann-main", "· main session"], ["ann-?", "· other annotator"], ["land", "the land rule"]];
+const FLAGS = [["", "—"], ["low", "annotator unsure"], ["nonote", "no reason on record"], ["keep", "Alex kept it"], ["must", "never offered alone"], ["gone", "engine overrode a tag"], ["seen", "pool audit agreed"], ["big", "pool audit moved it 2 or more"], ["noted", "has my note"]];
 let FS = {}, shown = 0, rows = [], built = false, lastKey = null, supOk = true;
 function viewCards() {
   const { p } = where();
@@ -380,6 +387,8 @@ function cardMatches(c) {
     if (f.flag === "must" && !mustHave(c).length) return false;
     if (f.flag === "nonote" && (d.h.some((e) => e.n) || c._src.k === "alex")) return false;
     if (f.flag === "noted" && !noteFor(c.id)) return false;
+    if (f.flag === "seen" && !(c._src.seen && c._src.k !== "audit")) return false;
+    if (f.flag === "big") { const p = c._src.k === "audit" && auditParts(c._src.e.n); if (!p || (Math.abs(p.was[0] - c.pu) < 2 && Math.abs(p.was[1] - c.ps) < 2)) return false; }
   }
   return true;
 }
@@ -489,6 +498,8 @@ function drawDetail() {
     if (e.k === "a") { who = cap(AGENT(e.by)); body = `${sc}${e.ops ? `<code>${esc(e.ops)}</code> ` : ""}<span class="why">${e.n ? esc(e.n) : "No note."} · ${esc(e.f)}.txt</span>`; }
     else if (e.k === "l") { who = "Land rule"; body = `<span class="why">${esc(e.n)}</span>`; }
     else if (e.k === "o") { who = "Alex"; body = `${sc}${e.needs ? `<code>needs ${esc(e.needs)}</code> ` : ""}<span class="why">${esc(A.files[e.f] || "")} · ${esc(e.f)}.txt</span>`; }
+    else if (e.k === "c") { who = "Pool audit: left as it was"; body = `<span class="why">${esc(e.n)}</span>`; }
+    else if (e.k === "f" && auditParts(e.n)) { const ap = auditParts(e.n); who = "Pool audit: re-scored"; body = `<code>${esc(e.ops)}</code><span class="why">${e.skip ? "On file but not applied: Alex scored this card himself. " : ""}Auditors ${esc(ap.votes.join(", "))}; it was ${ap.was[0]}/${ap.was[1]}. ${esc(ap.why)}</span>`; }
     else if (e.k === "f") { const pp = panelParts(e.n); who = (pp ? "Re-score panel, " : "Fix, ") + cycleName(e.f); body = `<code>${esc(e.ops)}</code><span class="why">${e.skip ? "On file but not applied: Alex scored this card himself. " : ""}${esc(pp ? `Votes ${pp.votes.join(", ")}; it was ${pp.was[0]}/${pp.was[1]}. Queued because: ${queuedWhy(e, pp)}` : cut(e.n || "No reason recorded."))}</span>`; }
     else if (e.k === "x") { who = "Alex's example"; body = `${sc}<code>is: ${esc(e.is || "-")} · needs: ${esc(e.needs || "-")}</code><span class="why">${esc(e.n)}${e.split === "test" ? " (held out: used only to measure the pipeline)" : ""}</span>`; }
     else if (e.k === "r") { who = e.why === "promoted" ? "Pipeline: proposed tag adopted" : "Pipeline rule"; body = `${sc}<span class="why">${e.why === "promoted" ? "The annotator proposed a tag that has since joined the list, with the supported score from their note." : esc(RULE_WHY[e.why](e, c))}</span>`; }

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C128-001 | 2 5 | spells | 3-mana enchantment reducing instant and sorcery costs; does nothing alone, solving four spells in a turn is hard in Limited
+C128-002 | 4 4 | - | 4-mana instant bounce of any nonland permanent plus a card; solid tempo two-for-one-ish
+C128-003 | 3 3 | - | 4-mana 3/2 lifelink; below-rate body
+C128-004 | 2 2 | - | any-color land that gives the opponent a 1/1 each tap; fixing at a real cost in a 1v1 game
+C128-005 | 2 2 | - | 3-mana any-color mana rock with no upside; rarely makes decks
+C128-006 | 2 4 | has:creature+level_up | 3-mana 2/2; level-up creatures are rare, otherwise a bear for three
+C128-007 | 5 6 | second-spell | 5-mana one-sided sweep with cascade, usually 2 damage to each enemy creature; strong 2-for-1 or better
+C128-008 | 2 5 | tribe-faerie | flash 4/4 flier that needs another Faerie to champion; useless alone, strong tempo with faeries
+C128-009 | 4 4 | - | 4-mana 2/3 flier with optional lifelink; fair evasive common
+C128-010 | 4 4 | - | 2-mana counter plus freeze, with flashback; two cheap tempo plays in one card
+C128-011 | 2 3 | mill | 3-mana 6/6 that cannot attack or block until the opponent has eight cards in the yard; slow self-enabling
+C128-012 | 3 6 | graveyard | 1-mana 1/1 that repeatedly shocks with graveyard fuel; strong with a stocked yard
+C128-013 | 3 4 | tribe-sliver | 5-mana 3/3 making tokens on combat damage, symmetric for slivers; below rate alone
+C128-014 | 4 5 | etb | 6-mana enchantment copying creatures that connect; slow, needs evasive attackers
+C128-015 | 3 4 | ramp | 5-mana enchantment: two Treasures and one cascade; ramp effect, weak board impact
+C128-016 | 4 5 | artifacts | 4-mana 2/4, a 4/4 flier with an artifact; strong when enabled
+C128-017 | 3 4 | artifacts | 3 mana for two 1/1 artifact tokens and 3 life later; filler that feeds artifact and sacrifice decks
+C128-018 | 3 3 | - | 6-mana instant reanimation, often 4 on a defensive turn; fine late-game recursion
+C128-019 | 2 5 | sacrifice, death-trigger | sac-outlet enchantment pinging for 1; with fodder a repeatable damage engine
+C128-020 | 2 4 | extra-draw | 2-mana 2/1 occasionally getting first strike; needs a second draw each turn
+C128-021 | 4 5 | tokens | 4 mana for two 2/2s, or emerge for many tokens off a high-toughness creature; solid value
+C128-022 | 5 5 | - | 5-mana artifact making a 4/4 Golem, crafting later into a token engine; fair rate with upside
+C128-023 | 3 5 | graveyard | 8 mana with delve, reanimating the best creature in each yard; strong late if delve is fueled
+C128-024 | 7 7 | - | 4-mana walker that makes chump blockers, bounces, and draws extra cards each turn; strong card advantage
+C128-025 | 3 5 | sac-outlet | 3-mana threaten effect; with a sac outlet it becomes removal
+C128-026 | 6 7 | tokens | 3-mana 3/3 drains on every death and loots via sacrifice; strong alone, bomb with fodder
+C128-027 | 3 3 | - | 2-mana 1/2 tapper for {1}{U}; useful tempo but costs mana each turn
+C128-028 | 5 6 | sacrifice | 3-mana 2/2 double strike that grows with revolt; very strong attacker on its own
+C128-029 | 2 3 | tribe-dragon | 3-mana any-color rock; dragon draws rarely matter
+C128-030 | 2 4 | tokens, death-trigger | 2-mana 2/2 that sacrifices to explore; needs fodder
+C128-031 | 5 5 | - | 3-mana 4/3 trample with protection-by-card-draw; above-rate efficient threat
+C128-032 | 1 4 | tribe-ally | 5-mana 1/3 drawing one per Ally; poor without allies
+C128-033 | 3 3 | - | 3-mana 3/2 vanilla; filler
+C128-034 | 2 5 | big-creatures | 3-mana enchantment drawing each upkeep with a 4-power creature; wants many big bodies
+C128-035 | 5 5 | - | 6-mana flash clone that can kill the copied creature; usually removal plus a body
+C128-036 | 3 3 | - | 2-mana equipment +1/+2 and hexproof; protection with an expensive equip
+C128-037 | 4 4 | - | 3-mana saga exiling a blocker for two turns plus a flying pump; tempo removal
+C128-038 | 2 4 | tribe-zombie | 4-mana */* counting zombies; often small without zombies
+C128-039 | 1 1 | - | 1-mana forced block with learn; weak trick
+C128-040 | 5 5 | - | 6-mana 6/6 flier with ward 3, or suspend for 2; strong top end
+C128-041 | 2 3 | tribe-ally | 2-mana 2/1 with minor ally first strike; filler
+C128-042 | 3 3 | - | 2-mana instant damage based on revealed mana value after scry 3; unreliable combat removal
+C128-043 | 3 5 | tribe-vampire | 3-mana 2/2 lifelink lord with convoke and madness; fine alone, good in vampires
+C128-044 | 5 5 | - | 6-mana 4/6 flier with ward 2 and scry; durable top end
+C128-045 | 2 2 | - | 4-mana 1/4 mill engine; defensive body, slow mill wincon
+C128-046 | 4 5 | counters | 4-mana enchantment adding a counter each combat with trample; steady growth
+C128-047 | 3 4 | high-toughness | 4-mana 2/4 any-color dork; big mana with high-toughness creatures
+C128-048 | 5 5 | - | 3-mana walker making thopters and gaining life; steady value
+C128-049 | 3 4 | tribe-spirit | 5-mana 3/3 flier; spirit pump minor
+C128-050 | 4 4 | - | 4-mana 2/3 flier with a mill ETB; fair evasive body
+C128-051 | 3 5 | discard | 3-mana 5/3 flier costing two cards; with discard value it is strong
+C128-052 | 4 4 | - | 2-mana 2/1 that returns later as a 1/1 flier; two bodies from one card
+C128-053 | 4 4 | - | 3-mana 2/2 trample haste ramping on hits; aggressive value
+C128-054 | 1 1 | - | 3-mana artifact preventing 2 damage repeatedly; weak defensive effect
+C128-055 | 1 2 | - | 1-mana enchantment dumping lands and discarding hand; rarely useful
+C128-056 | 4 5 | spells | 5-mana three-color 3/3 prowess playing spells off the top; card advantage, hard to cast
+C128-057 | 3 3 | - | 2-mana +2/+0 equipment auto-attaching; filler aggression
+C128-058 | 7 7 | - | 4-mana 4/3 flying lifelink with edict boast; bomb-level threat
+C128-059 | 3 3 | - | 5-mana 3/4 tapping a blocker on entry; filler
+C128-060 | 4 4 | - | 4-mana 4/4 with expensive monstrous destroy-a-permanent; mana sink removal late
+C128-061 | 3 3 | - | 4-mana 3/2 first strike with situational artifact kill; mediocre rate
+C128-062 | 2 2 | - | 5-mana aura giving mana and cascade each turn; slow, no board impact
+C128-063 | 2 5 | artifacts | 2-mana 5 damage needing an artifact to sacrifice
+C128-064 | 4 4 | - | 3-mana instant shock with flashback; two removal spells in one
+C128-065 | 3 3 | - | 3-mana 3/2 fetching lands when attacking; filler with flood/screw help
+C128-066 | 5 6 | landfall | 4-mana 3/3 flier making birds on land drops; strong rare
+C128-067 | 3 3 | - | 2-mana 1/3 flier; good defensive blocker of fliers
+C128-068 | 2 3 | etb | 4-mana 1/1 bounce engine returning itself; slow tempo
+C128-069 | 5 6 | artifacts | 4-mana 4/4 vigilance; good body, artifact copy value with support
+C128-070 | 5 5 | - | 5-mana 4/3 flier; above-rate evasive top end
+C128-071 | 2 4 | big-creatures | 4-mana equipment adding mana value; slow and needs expensive creatures
+C128-072 | 3 4 | etb | 4-mana 5/3 that bounces your own creature; tempo loss unless an ETB is rebought
+C128-073 | 1 2 | colorless | 8-mana indestructible artifact for free colorless spells; too slow
+C128-074 | 3 4 | tokens | 2-mana 2/2 gaining protection via sacrifice; fine early body
+C128-075 | 3 3 | - | X-instant artifact/enchantment removal or lifegain; flexible sideboard-ish
+C128-076 | 4 5 | snow | 1-mana instant 2 damage, 3 with snow; efficient removal
+C128-077 | 5 5 | - | 3-mana instant 3 damage to any target; reliable removal
+C128-078 | 2 2 | - | 3-mana rock cycling later; filler fixing
+C128-079 | 3 3 | - | 2-mana ping plus draw; kills X/1s, cantrip
+C128-080 | 6 6 | - | 2-mana exile any creature with a small blight cost, or 5 mana flat; premium removal
+C128-081 | 3 3 | - | 2-mana instant pumping two creatures +2/+1; combat trick
+C128-082 | 6 6 | - | 5-mana 4/4 flier with discard ward that grows on hits; strong threat
+C128-083 | 3 5 | lifegain | 2-mana 2/2 growing with lifegain; vanilla bear alone
+C128-084 | 4 4 | - | 2-mana raise dead two creatures and discard; card advantage
+C128-085 | 5 6 | sacrifice | 4-mana 4/1 flying haste with sac indestructible; aggressive and resilient
+C128-086 | 2 2 | - | 2-mana 2/2 with rare trigger; bear
+C128-087 | 2 5 | sacrifice, sac-outlet | 4-mana instant making 3/3s per creature died; needs deaths
+C128-088 | 4 5 | counters | 3-mana 2/2 distributing counters and taxing attacks; defensive value
+C128-089 | 3 3 | - | 1-mana ping with buyback; repeatable late-game pinger
+C128-090 | 1 3 | tribe-spirit | 2-mana 1/1 needing Spirit or Arcane spells
+C128-091 | 4 5 | sacrifice | 3-mana 2/2 flying deathtouch; good body with sac-draw
+C128-092 | 6 6 | - | 3-mana MDFC walker; Will side shrinks threats and draws two; strong value
+C128-093 | 3 3 | - | 3-mana 2/2 that prevents damage twice; sticky blocker
+C128-094 | 4 4 | - | 5-mana 3/4 flier; fair evasive filler
+C128-095 | 3 4 | equipment | 3-mana 3/3 haste; mana restrictions narrow
+C128-096 | 2 3 | spells | 5-mana 2/4 untapper; poor alone
+C128-097 | 4 4 | - | 4-mana 1/3 that forces sacrifices or becomes a 3/3 flier; good value
+C128-098 | 5 5 | - | 2-mana 3/3 reach or cycle for artifact/enchantment removal; efficient
+C128-099 | 5 6 | counters | 3-mana saga: dork, two counters, then a flying counter engine; strong value
+C128-100 | 4 6 | heroic | 3-mana 3/2 deathtouch with heroic edicts; good with targeting spells

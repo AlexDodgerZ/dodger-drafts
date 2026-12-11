@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B161-001 | 2 5 | devotion-B | Draws by devotion to black; little without black permanents
+B161-002 | 4 6 | graveyard | Flexible edicts, draws and drain; scales with creature cards in graveyard
+B161-003 | 1 2 | card:Secret_Salvage | Finds extra copies of a card; nearly nothing in a singleton-ish deck
+B161-004 | 5 5 | - | 5-mana kill nonblack plus life
+B161-005 | 2 4 | evasion-granting | 3 life loss for 5; cipher repeats it on an evasive creature
+B161-006 | 4 4 | - | Exile sweep of small creatures and planeswalkers; symmetric
+B161-007 | 6 6 | - | 5-mana kill creature or enchantment plus a Wicked Role
+B161-008 | 5 5 | - | 5-mana unconditional kill with proliferate
+B161-009 | 1 1 | - | Name-based exile; pointless in a singleton-ish draft
+B161-010 | 3 5 | graveyard | Mill three and reanimate; random target alone
+B161-011 | 2 5 | tribe-insect|rat|spider|squirrel | Two Squirrels and a small one-sided sweep; big with those tribes
+B161-012 | 5 5 | - | 5-mana instant -6/-6 plus life
+B161-013 | 3 5 | tokens | Symmetric double edict at instant speed; good with tokens
+B161-014 | 3 4 | multicolor | Symmetric sweep sized by differently named lands; small in two colors
+B161-015 | 1 5 | tribe-warrior|klingon | Mass reanimation of Warriors only; nothing without them
+B161-016 | 3 3 | - | Three-card discard for 5
+B161-017 | 3 5 | sac-outlet | Instant steal of all creatures that died this turn; great after a wipe or combat
+B161-018 | 5 5 | - | 5-mana instant -4/-4
+B161-019 | 6 6 | - | 5-mana instant unconditional kill
+B161-020 | 2 5 | sac-outlet | Temporary steal from their hand; sacrifice outlet makes it a removal effect
+B161-021 | 3 5 | graveyard | 5-mana reanimate with lifelink
+B161-022 | 6 6 | - | 5-mana instant unconditional kill
+B161-023 | 4 5 | creatures | Instant regrow two creatures, cheaper with convoke
+B161-024 | 5 5 | - | Return two creatures and draw a card; three-for-one
+B161-025 | 4 4 | - | 5-mana reanimate from any graveyard
+B161-026 | 5 6 | tribe-villain | 5-mana kill, cheap with a Villain
+B161-027 | 6 6 | - | Wrath with a drain per their creatures
+B161-028 | 6 6 | - | 5-mana instant kill nonblack plus a 1/1 flier
+B161-029 | 3 4 | multicolor | Discard two in a two-color deck; more with domain
+B161-030 | 5 5 | - | 5-mana unconditional kill with a possible life bonus
+B161-031 | 7 7 | - | Instant three modes: draw, shrink, regrow; flexible card advantage
+B161-032 | 3 5 | evasion-granting | Reanimate; cipher on an evasive creature repeats it
+B161-033 | 2 7 | legendary | Needs a legend; then reanimate plus kill in one card
+B161-034 | 5 5 | - | Reanimate up to three creatures from any graveyard with -1/-1 counters
+B161-035 | 5 5 | - | 6-mana kill plus a discard
+B161-036 | 4 4 | - | Draw two and opponent discards two; expensive card advantage
+B161-037 | 4 4 | - | 6-mana-ish tutor; flexible late
+B161-038 | 5 5 | - | 6-mana instant kill or reanimate; entwine is too costly
+B161-039 | 2 4 | tribe-vampire | Half their life for 6; lifegain with Vampires
+B161-040 | 6 7 | snow | 6-mana Wrath; snow mana reanimates a creature after
+B161-041 | 5 5 | - | 6-mana kill plus drain 2
+B161-042 | 4 5 | graveyard | Reanimate after surveil, or suspend for 3
+B161-043 | 4 4 | - | Opponent picks least damaging number; flexible punisher
+B161-044 | 6 6 | - | Reanimate many creatures from all graveyards for life
+B161-045 | 5 5 | - | 6-mana kill plus 2 damage
+B161-046 | 3 6 | devotion-B | Drain sized by Swamps; huge in heavy black
+B161-047 | 5 5 | - | 6-mana kill nonblack plus life
+B161-048 | 5 6 | discard | 6-mana instant kill nonblack; one mana with madness
+B161-049 | 6 6 | - | Wrath with symmetric life loss per creature
+B161-050 | 5 7 | graveyard | Instant kill nongreen, cheap with delve
+B161-051 | 4 5 | creatures | Reanimate from any graveyard, convoke discount
+B161-052 | 5 6 | graveyard | Return two creatures to the battlefield
+B161-053 | 6 6 | - | Wrath of nonenchantment creatures
+B161-054 | 5 5 | - | 6-mana instant kills anything
+B161-055 | 6 6 | - | Wrath with extra modes
+B161-056 | 5 5 | - | Regrow plus an edict; two-for-one
+B161-057 | 5 5 | - | 6-mana instant exile creature plus a land
+B161-058 | 6 6 | - | 6-mana kill creature or planeswalker plus two Blood
+B161-059 | 4 4 | - | Instant or main-phase four-card discard; heavy hand damage late
+B161-060 | 3 6 | tribe-any | Return two creatures of one type, all if foretold
+B161-061 | 1 3 | creatures | Needs six targets, so it only works on full boards; kills yours if needed
+B161-062 | 3 3 | - | 6-mana drain 4
+B161-063 | 6 6 | - | Wrath plus mill their best creatures
+B161-064 | 5 5 | - | -1/-1 counter on every opposing creature; one-sided small sweep
+B161-065 | 7 7 | - | 6-mana instant exile any creature plus a 3/3 Incubator
+B161-066 | 3 3 | - | Three-card discard or suspend for B
+B161-067 | 4 4 | - | 6-mana instant exile an attacker; cheap against white
+B161-068 | 6 6 | - | Exile all creatures plus a Jace token
+B161-069 | 5 5 | - | 6-mana kill nonblack plus life
+B161-070 | 6 6 | - | 6-mana instant kill plus team shrink; often a blowout
+B161-071 | 4 4 | - | Symmetric edict that makes a big flying Demon
+B161-072 | 3 5 | graveyard | Mill three; opponent picks which creature returns
+B161-073 | 5 5 | - | 6-mana unconditional kill
+B161-074 | 3 3 | - | Cast their dead creatures; 6 mana for situational value
+B161-075 | 5 5 | - | Three 2/2s for 6 or cycle into a 2/2
+B161-076 | 2 4 | graveyard | Two-card discard, cheap with delve
+B161-077 | 3 5 | tokens | Symmetric triple edict; one-sided with tokens
+B161-078 | 6 6 | - | Wrath that leaves you three 1/1 fliers
+B161-079 | 6 6 | - | Wrath of nonartifact creatures
+B161-080 | 2 2 | - | Exiles their noncreature cards; narrow
+B161-081 | 4 5 | graveyard | Return two creatures, cheaper with party
+B161-082 | 2 4 | graveyard | Symmetric mass reanimation
+B161-083 | 4 5 | evasion-granting | Life, discard and sacrifice; cipher repeats it
+B161-084 | 5 5 | - | 6-mana instant 5 damage to any target plus life
+B161-085 | 2 3 | tokens | Cast their top card for life; random value
+B161-086 | 4 4 | - | Drain 4 or a land; never dead
+B161-087 | 1 5 | tribe-zombie | Mass Zombie reanimation only with Zombies
+B161-088 | 3 3 | - | Drain 4 for 7 or landcycle
+B161-089 | 3 3 | - | Discard hand to tutor three; fine late
+B161-090 | 3 6 | graveyard | Return up to six creatures; game-winning with a full graveyard
+B161-091 | 6 6 | - | 7-mana Wrath plus Treasures
+B161-092 | 3 5 | graveyard | Pile-split reanimation; opponent splits five creatures
+B161-093 | 5 5 | - | Mill ten each and steal the best from each graveyard
+B161-094 | 4 5 | creatures | 4 damage to any target plus life, cheaper with convoke
+B161-095 | 2 5 | graveyard | Draw by graveyard size for 7; needs a large graveyard
+B161-096 | 6 6 | - | Instant reanimate the best creature from any graveyard with indestructible
+B161-097 | 3 5 | graveyard | Manifest creature cards from a graveyard as 2/2s
+B161-098 | 6 6 | - | Instant reanimate with counters plus drain; big swing
+B161-099 | 4 6 | tribe-any | Wrath sparing one type; one-sided with a tribe
+B161-100 | 7 7 | - | Wrath that steals the best creature

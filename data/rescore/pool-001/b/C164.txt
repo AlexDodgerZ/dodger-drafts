@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C164-001 | 4 5 | tribe-any | X-cost creature tutor; with two of a type it puts the creature straight into play
+C164-002 | 3 3 | - | 4-mana 2/2 that ramps a Plains: small body, mild value
+C164-003 | 2 2 | - | 3-mana enchantment, 5 mana per card while opponent gains 3: too slow
+C164-004 | 3 5 | tribe-vampire | 3-mana 2/2 first strike; lord needs Vampires
+C164-005 | 3 3 | - | 1-mana artifact that cantrips and later fixes: minor value
+C164-006 | 7 7 | - | 2-mana repeatable card selection or draw for life: strong card advantage engine
+C164-007 | 2 4 | etb | Flicker multiple of your creatures; tempo-neutral without enters triggers
+C164-008 | 2 4 | bounce, etb | 3-mana 1/1; draws only when your permanents return to hand
+C164-009 | 4 5 | graveyard | 2-mana 2/2 flier, good rate; draws with graveyard recursion
+C164-010 | 4 4 | - | Five-color sorcery with value from basics; in a five-color deck it is a big multi-mode spell
+C164-011 | 6 6 | - | 4-mana 4/4 that turns all creatures into mana and draws: strong ramp engine
+C164-012 | 3 3 | - | 2-mana 1/1 regenerator: sticky blocker
+C164-013 | 3 3 | - | 3-mana indestructible fixing rock: fixing only
+C164-014 | 5 6 | noncreature | 4-mana 4/4 flier: great rate; copy trigger adds with spells
+C164-015 | 3 4 | landfall | 2-mana 2/1 trample that grows on land drops
+C164-016 | 3 3 | - | 1-mana +1/+3 Aura with a tap: a defensive or tempo boost, Aura risk
+C164-017 | 5 5 | - | 6-mana 3/3 that kills a nonblack creature: two-for-one, expensive
+C164-018 | 1 2 | tribe-griffin | Colorless land untapping Griffins: worse than basic without Griffins
+C164-019 | 3 4 | equipment | 2-mana equip 2 flying: evasion for a big creature
+C164-020 | 5 5 | - | 3-mana-ish sorcery 4 damage plus 2 life: efficient removal in its colors
+C164-021 | 5 5 | - | 2-mana instant bounce any nonland, kicked draws: flexible tempo
+C164-022 | 4 4 | - | 3-mana 0/4 vigilance that attacks with three 1/1s each turn: good pressure and defense
+C164-023 | 4 4 | - | Checklands: near-untapped dual
+C164-024 | 4 4 | - | 2-mana 2/3 loot: solid efficient body
+C164-025 | 4 4 | - | 5-mana 3/5 flier with landcycling: flexible and evasive
+C164-026 | 2 3 | tribe-faerie|elf | 2-mana 1/1 flier; lifelink ability needs Faeries or Elves
+C164-027 | 2 4 | spells | 3-mana enchantment that pings 2 per spell: needs many spells
+C164-028 | 3 3 | - | Fog-plus-protection trick, free with a sacrifice: narrow defensive
+C164-029 | 2 5 | tribe-goblin | 2-mana 1/1 lord with Goblin card advantage: nothing without Goblins
+C164-030 | 3 3 | - | 3-mana sorcery two discard: modest card advantage
+C164-031 | 4 5 | counters | 5-mana 5/7 three colors: big body; untap trick wants counters
+C164-032 | 7 7 | - | 6-mana 4/4 flier menace firebreathing: evasive bomb finisher
+C164-033 | 5 5 | - | 6-mana 5/5 that stuns, or warp for 3 to stun twice: strong tempo
+C164-034 | 4 5 | spells | 3-mana 3/3 prowess plus a ritual copy: good body
+C164-035 | 3 5 | noncreature | 3-mana 3/2 prowess; double strike engine wants many spells
+C164-036 | 2 4 | has:creature+pow>=5 | 3-mana 2/2 that ramps only with big creatures in hand
+C164-037 | 4 5 | creatures | 6-mana flier vigilance that scales with board and makes a 2/2 per attack
+C164-038 | 2 4 | counters | 3-mana 1/4 counter doubler: needs counters
+C164-039 | 3 4 | day-night | 2-mana instant -2/-2: cheap small removal; huge at night
+C164-040 | 1 3 | spells | 4-mana random instant regrowth twice: weak without instants
+C164-041 | 3 3 | - | 1-mana 1/1 flier tapper with loot: useful tempo
+C164-042 | 3 3 | - | 2-mana scry 3 with likely draw: card selection
+C164-043 | 3 5 | burn | 3-mana 3/3; draws on excess damage with burn
+C164-044 | 4 4 | - | 4-mana 3/3 with artifact or enchantment removal attached
+C164-045 | 2 4 | tribe-wolf|werewolf, heroic | 3-mana 2/2 trample; tokens need targeting spells on wolves
+C164-046 | 4 5 | creatures | Adventure X soldiers then equipment scaling with creatures
+C164-047 | 5 6 | tribe-frog | 4-mana bite at instant speed for double power: strong removal
+C164-048 | 3 3 | - | 4-mana 2/2 flier with firebreathing: filler
+C164-049 | 5 6 | death-trigger | 6-mana 3/7 reach vigilance with recursion on deaths: grindy value
+C164-050 | 5 6 | graveyard | 5-mana edicts plus draws and drain; flexible
+C164-051 | 2 4 | graveyard, tokens | 3-mana -2/4 that deals combat damage as 2: oddball; threshold sac pumps
+C164-052 | 5 6 | tribe-insect | 5-mana 5/5 that replays lands from graveyard: good body
+C164-053 | 5 6 | tribe-dragon | 5-color 4/4 flier; copies Dragons with Dragons in deck
+C164-054 | 3 5 | big-creatures | 5-mana instant to flash in a creature: needs big green creatures
+C164-055 | 4 4 | - | 5-mana 5/4 with a mana sink to ping players
+C164-056 | 6 7 | tokens | 5-mana 5/6 menace that turns permanents into cards and recurs: bomb-ish
+C164-057 | 4 4 | - | 5-mana 3/2 effectively unblockable: steady evasive clock
+C164-058 | 3 5 | graveyard | 4-mana reanimation of two small creatures, cheaper with sneak
+C164-059 | 2 4 | landfall | 2-mana 0/4 reach wall; attacks only with landfall
+C164-060 | 7 7 | - | 4-mana 3/3 flier haste that reanimates small things each attack: strong value
+C164-061 | 4 4 | - | 4-mana instant bounce plus draw: tempo two-for-one
+C164-062 | 1 4 | card-draw | 5-mana enchantment that pumps only on draw-heavy turns
+C164-063 | 6 6 | - | 2-mana instant 3 damage: efficient removal
+C164-064 | 1 4 | snow | 2-mana 1/2; tap ability needs snow
+C164-065 | 3 3 | - | 3-mana 2/1 flier that grants flying: decent filler
+C164-066 | 6 7 | creatures | 3-mana 3/3 anthem: great in creature decks, WWW
+C164-067 | 7 7 | - | 5-mana 3/3 flier repeatable pinger: dominates small creatures
+C164-068 | 3 4 | interaction | 3-mana 3/3 reach; ramps when you target opponents
+C164-069 | 2 4 | lifegain | 2-mana 2/2 tapped; recursive with lifegain
+C164-070 | 4 4 | - | 6-mana 4/5 trample with hand refresh: decent top end
+C164-071 | 4 5 | graveyard | 3-mana reanimation, needs targets in graveyard
+C164-072 | 3 3 | - | Instant 4/4 flier transform; trick or overload finisher
+C164-073 | 1 4 | auras | 5-mana tutor for three Auras: needs good Auras
+C164-074 | 6 6 | - | 5-mana 4/5 flier tapping with land drops: strong evasive body
+C164-075 | 1 5 | legendary | Wrath that needs a legend in play to cast
+C164-076 | 4 4 | - | Checkland: near-untapped dual
+C164-077 | 3 3 | - | 3-mana 2/2 that fetches a land: filler
+C164-078 | 4 4 | - | 4-mana 2/2 flier that grows when held back: decent
+C164-079 | 3 4 | sacrifice | 3-mana 2/2 deathtouch; grows with sacrifice
+C164-080 | 5 5 | - | 5-mana 2/2 flier that sweeps ground and recurs: strong vs go-wide
+C164-081 | 3 3 | - | Symmetrical wipe keeping up to four creatures: situational
+C164-082 | 4 5 | equipment | 3-mana +3/+3 ward 1, equip 3: strong pump
+C164-083 | 6 6 | - | 3-mana 3/3 shade, BBB: dominant pump sink in black
+C164-084 | 4 4 | - | 3-mana 2/2 tapper or pump: useful utility
+C164-085 | 3 4 | interaction | 2-mana 1/1 that grows with crimes; drain sink
+C164-086 | 4 4 | - | 2-mana 2/2 or mutate team pump: solid aggressive
+C164-087 | 3 3 | - | 5-mana 3/3 flier with loot: filler
+C164-088 | 3 4 | graveyard | 3-mana 4/1 with a later regrowth
+C164-089 | 4 4 | - | 4-mana 2/4 flier that grants flying: good evasion enabler
+C164-090 | 5 5 | - | 3-mana instant 3 to any target: efficient removal
+C164-091 | 2 4 | tokens | 4-mana 2/4; ability needs a wide board
+C164-092 | 3 5 | creatures | 6-mana enchantment: each creature becomes a burn spell
+C164-093 | 4 4 | - | 3-mana 1/1 repeatable bounce, UUU: powerful lock with blue
+C164-094 | 6 6 | - | 4-mana saga: 4 damage, two menace tokens, more tokens: strong two-for-one
+C164-095 | 3 3 | - | 3-mana 3/3; plant tokens need land in graveyard
+C164-096 | 1 3 | activated-ability | 1-mana enchantment that only reduces activated abilities
+C164-097 | 3 3 | - | 2-mana mill plus Clue; jetsam late is a free spell
+C164-098 | 3 4 | tribe-zombie | 3-mana saga with two Zombie tokens and scry
+C164-099 | 4 4 | - | 6-mana 6/6 trampler: solid top-end vanilla
+C164-100 | 4 4 | - | Fastland: untapped early dual

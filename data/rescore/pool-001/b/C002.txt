@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C002-001 | 3 4 | tribe-citizen | 2-mana 2/3 on rate; Citizen tap adds lifelink and power
+C002-002 | 1 4 | enchantments | 3-mana copy of your own enchantment; blank with none, value with good ones
+C002-003 | 3 4 | creatures | Enchantment granting a 5-mana extra combat each turn; slow but a mana sink that wins boards
+C002-004 | 2 4 | discard | 2-mana 2/1 that replays discarded cards; needs discard outlets
+C002-005 | 3 3 | - | 4-mana two-land ramp sorcery with scry; fixing but card-neutral
+C002-006 | 4 4 | - | 5-mana 4/5 reach with a sorcery-speed rummage; solid body
+C002-007 | 2 5 | graveyard | 2-mana symmetric Elephant sized by creature cards in graveyard; needs self-fill
+C002-008 | 5 5 | - | 2-mana mana fixer that eats graveyard cards and becomes a 3/3
+C002-009 | 4 6 | artifacts | 4-mana 4/4 on rate; 8/8 trample with three artifacts
+C002-010 | 4 4 | - | 2-mana instant +2/+2 with untap: decent trick, pseudo-vigilance
+C002-011 | 7 7 | - | 3-mana legend making a growing number of Goblins each attack; snowballing threat
+C002-012 | 5 5 | - | 6-mana +4/+4 first strike lure with umbra armor: sweeps blockers, resilient but expensive
+C002-013 | 2 5 | lifegain | 2-mana 2/2 turning life gain into counters
+C002-014 | 4 5 | counters | 5-mana 4/4 that adapts to 6/6 drawing two; solid, counters retrigger the draw
+C002-015 | 3 3 | - | 4-mana instant Disenchant with 4 life; sideboard-ish but hits bomb artifacts and Auras
+C002-016 | 4 4 | - | 3-mana ramp plus a Clue: mana and a card
+C002-017 | 5 5 | - | 2-mana unblockable 2/2 granting card draw on hits; transform option protects creatures
+C002-018 | 2 4 | vehicles | 4-mana sorcery +2/+0 team, animates Vehicles; weak finisher alone
+C002-019 | 4 4 | - | 3-mana 1/2 plus a 1/1 flying Thopter: two bodies
+C002-020 | 5 5 | - | 2-mana repeatable pinger; opponent's ping is symmetrical but still kills X/1s
+C002-021 | 2 4 | tokens | 5-mana 4/4 defender; sac fodder for life gain
+C002-022 | 5 5 | - | 3-mana 4/4 vigilance; copy ability mostly cosmetic but body above rate
+C002-023 | 4 4 | - | 3-mana two Clues that double as +2/+0 Equipment: card advantage over time
+C002-024 | 6 6 | - | 7-mana 7/5 that keeps dead creatures as enchantment copies; big body plus value
+C002-025 | 4 5 | discard | 4-mana 2/1 first strike with a -X/-X based on black cards; madness for 2
+C002-026 | 2 5 | spells | 4-mana body sized by instants and sorceries in graveyards; small without spells
+C002-027 | 6 6 | - | 6-mana epic: repeated random burn each upkeep; strong once cast but locks you out of spells
+C002-028 | 4 4 | - | 4-mana 3/4 giving indestructible to attackers twice
+C002-029 | 3 4 | big-creatures | Tapped Swamp; station needs heavy tapping, draw engine late
+C002-030 | 4 4 | - | 3-mana 1/1 token wearing +3/+0; equip for life: aggressive body plus Equipment
+C002-031 | 4 4 | - | 2-mana 2/1 that makes 2/1s after attacking; good aggressive mana sink
+C002-032 | 3 4 | crime | 3-mana 1/3 card drawer unblockable after targeting opponents
+C002-033 | 3 3 | - | 3-mana 2/1 flier that saves itself by bouncing
+C002-034 | 4 4 | - | 6-mana 4/4 leaving a 2/2, unearth for more: good value, expensive
+C002-035 | 6 6 | - | 3-mana 4/3 flying Vehicle crew 2 that reanimates and returns itself: efficient, recursive
+C002-036 | 7 7 | - | 2-mana instant kills any nonblack creature
+C002-037 | 2 4 | tribe-ally | 3-mana 1/1 flier growing with Allies
+C002-038 | 2 3 | attacks-alone | Unblockable-alone Aura with connive; small payoff
+C002-039 | 6 6 | - | 5-mana 5/5 whose hits halve the opponent's life: big threat
+C002-040 | 4 4 | - | 2-mana instant: Disenchant or protect a creature; modal, never dead
+C002-041 | 6 6 | - | 5-mana 4/5 flier drawing a card each hit; Bird modes add more
+C002-042 | 2 3 | creatures | Soft counter scaling with creatures; counters weak here
+C002-043 | 1 3 | artifacts | 2-mana 1/1 regenerating artifact creatures; needs artifact creatures
+C002-044 | 3 3 | - | 5-mana 9/3 vanilla; hits hard, trades with anything
+C002-045 | 6 7 | tribe-merfolk | 3-mana 3/4 drawing a card each attack; indestructible with Merfolk
+C002-046 | 6 6 | - | 3-mana 3/3 making a Saproling on entry and attack, late recursion
+C002-047 | 4 4 | - | 5-mana 5/4 leaving a 2/2 behind: sticky
+C002-048 | 1 4 | spells | Copy instant/sorcery; dead without spells, decent with burn and removal
+C002-049 | 3 4 | tribe-knight | 3-mana 2/2 flier; grants flying to Knights
+C002-050 | 4 4 | - | 3-mana regrowth of creature and enchantment: card advantage
+C002-051 | 4 4 | - | 3-mana 2/3 reach deathtouch: excellent blocker
+C002-052 | 4 4 | - | 3-mana 3/3 trample with a counter sink
+C002-053 | 3 3 | - | 1-mana surveil 2 Room, then 4-mana 3/3 manifest; flexible but weak
+C002-054 | 4 6 | tokens | 4-mana 4/3 that flings fodder for 1 damage; wants tokens
+C002-055 | 4 4 | - | 2-mana 2/1 with a 4-mana draw sink: flood insurance
+C002-056 | 2 4 | graveyard | Symmetric mass reanimation; needs your graveyard fuller
+C002-057 | 4 4 | - | 4-mana Aura +2/+2 with card draw on hits for blue-black creatures
+C002-058 | 3 3 | - | 2-mana 2/2 giving deathtouch or surveil on attack
+C002-059 | 3 5 | creatures | 4-mana enchantment: every creature explores; value with many creatures
+C002-060 | 4 5 | colorless-mana | 3-mana enchantment making a Spawn each turn: chump blockers and ramp
+C002-061 | 4 5 | graveyard | 5-mana 4/5 that stores creature cards and returns them on death
+C002-062 | 2 2 | - | 2-mana 2/1; Clue rarely triggers
+C002-063 | 4 5 | tribe-villain | 3-mana 4/2 reach; steals noncreature permanents on Villain hits
+C002-064 | 3 3 | - | 2-mana 2/3 with surveil and land recursion on hit
+C002-065 | 4 4 | - | 4-mana repeatable Vindicate every three turns; slow but answers anything
+C002-066 | 2 2 | - | Colorless land with nonbasic hate; mostly a Wastes
+C002-067 | 5 6 | creatures | 2-mana 3/2 building a Jace each attack; card advantage engine
+C002-068 | 7 7 | - | 6-mana walker: draw two, or +2 to build loyalty: strong value
+C002-069 | 5 5 | - | 5-mana 5-damage removal or artifact kill; flexible, costly
+C002-070 | 3 5 | devotion-G | 4-mana 1/4 mana creature scaling with green devotion
+C002-071 | 2 2 | - | 3-mana 1/4 blocker; mill-on-attack is not a win here
+C002-072 | 6 7 | tribe-mouse | 3-mana 3/3 plus a strong Equipment token: two threats
+C002-073 | 3 5 | artifacts | 5-mana 4/4 making Robots per artifact entry
+C002-074 | 6 6 | - | 3-mana instant exile creature or planeswalker, or regrow two; BBB cost
+C002-075 | 5 5 | - | 6-mana 7/7 trample: big finisher
+C002-076 | 5 6 | ramp | X burn: 4 damage to each of X targets; at 5 mana a two-for-one, better with mana
+C002-077 | 4 4 | - | 4-mana 4/5 reach trample: above rate
+C002-078 | 5 5 | - | 4-mana 5/4 reach with small lifegain
+C002-079 | 4 5 | cast-from-exile | 3-mana 3/1 deathtouch; recursion needs casting from outside hand
+C002-080 | 2 2 | - | 2-mana 1/3 flier: defensive
+C002-081 | 4 5 | creatures | 5-mana 4/5 digging X cards; fine value
+C002-082 | 3 5 | tribe-sliver | 4-mana 3/3 that pumps per Sliver
+C002-083 | 4 4 | - | 3-mana 2/2 cantrip
+C002-084 | 6 6 | - | 4-mana 3/3 flier lifelink making Treasures for team counters: strong
+C002-085 | 4 4 | - | 5-mana 3/2 hexproof flier; resilient but small
+C002-086 | 2 2 | - | Colorless land with flash for creatures; costs mana
+C002-087 | 2 4 | enchantments | 2-mana 1/3 ramp with enchantments
+C002-088 | 1 1 | - | 5-mana upkeep 1 damage curse; very slow
+C002-089 | 3 4 | vehicles | 2-mana 2/2 making lifelink tokens when tapped; attacks or crews for value
+C002-090 | 4 5 | evasion-granting | 2-mana 1/3 drawing on hits; copy ability needs artifact creatures
+C002-091 | 1 1 | - | 4-mana cantrip graveyard shuffle; does nothing
+C002-092 | 4 4 | - | 4-mana 3/3 that casts a free card on death: two-for-one
+C002-093 | 2 4 | spells | 4-mana 3/2 flash recasting an instant or sorcery from graveyards
+C002-094 | 7 7 | - | 5-mana 10/8; fight trigger is symmetrical but enormous body
+C002-095 | 4 4 | - | 2-mana dig four for a creature or land; up to two with lifegain
+C002-096 | 5 5 | - | 4-mana instant tuck of creature or artifact: answers anything
+C002-097 | 2 4 | sac-outlet | Threaten on a land; needs a sacrifice outlet to profit
+C002-098 | 1 4 | tribe-any | 6-mana copy a tribe for a hasty attack; needs a tribal board
+C002-099 | 2 3 | enchantments | 3-mana 1/4 reach; constellation lifegain
+C002-100 | 3 3 | - | 3-mana mana rock with an expensive draw sink

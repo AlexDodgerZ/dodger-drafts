@@ -32,6 +32,22 @@ with **Now**, **Should be** (when he gave numbers) and **Reasons**. `tools/feedb
 Numbers he gives are his scores and go in `data/overrides/`; a note without numbers ("Score too low") queues the card for a panel;
 what he writes about tags or needs is an example in the making (skill: draft-teach-by-example).
 
+## The whole-pool audit
+
+`tools/pool_audit.py` (Alex, 11 Dec 2026) has every card's two scores read again, blind, by auditors who load the
+`mtg-design-principles` skill (`docs/pool-audit-brief.md`): `sheets RUN` writes sheets of 100 cards, like next to like, with no
+scores; one agent takes several sheets and writes `ID | pu ps | needs | why` for each card; `second RUN A_DIR` makes sheets of the
+cards the first auditor scored differently for a second auditor; `apply RUN A_DIR B_DIR --out data/fixes/cycle-NNNb-pool-audit.txt`
+makes each score the middle of three votes (old score, two auditors) and writes the reason for every card it left alone to
+`data/rescore/RUN/confirmed.txt`. Alex's own scores go through unmarked as the measure and never change. `compare` reports every
+set of answers against today's scores, against his, and against each other. Run it on Opus: in the pilot Fable was no closer to
+him, ran high and took 2.7 times as long. Tell each agent to read with the Read tool and to stop if it cannot read the scoring
+guide (two did not, and scored without it). First run: `docs/cycles/pool-audit-001.md`.
+
+The run's scale is the auditors', which came out a quarter point under the old one. The simulator's counts against a fixed score
+(decks with 18 cards at 4.5 or better) and the engine's fixed points (`qualityWeight`, `splashMinPu`, `outlierPu`) do not move
+with it: Alex decides whether they should.
+
 ## Skills
 
 | Skill | What it does | Alex's part |

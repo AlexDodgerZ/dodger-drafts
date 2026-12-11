@@ -148,6 +148,29 @@ function loadFindings() {
   return by;
 }
 
+// Cards a whole-pool audit read and left as they were, with the auditor's reason (tools/pool_audit.py apply):
+// data/rescore/RUN/confirmed.txt, "Card | pu ps | why", headed "# as of: <the fix file the audit wrote>".
+function loadConfirmed() {
+  const by = new Map();
+  if (!exists("data/rescore")) return by;
+  for (const run of fs.readdirSync(P("data/rescore")).sort()) {
+    const f = "data/rescore/" + run + "/confirmed.txt";
+    if (!exists(f)) continue;
+    let asOf = "";
+    for (const line of lines(f)) {
+      const m = line.match(/^# as of: (\S+)/);
+      if (m) { asOf = m[1]; continue; }
+      if (!line.trim() || line.startsWith("#")) continue;
+      const p = line.split(" | ");
+      const sc = (p[1] || "").trim().split(/\s+/).map(Number);
+      if (p.length < 3 || sc.length < 2) continue;
+      if (!by.has(p[0])) by.set(p[0], []);
+      by.get(p[0]).push({ k: "c", f: run, asOf, pu: sc[0], ps: sc[1], n: p.slice(2).join(" | ").trim() });
+    }
+  }
+  return by;
+}
+
 // The scoring guide's own table of what each score means (docs/scoring-guide.md, section 1).
 function loadScale() {
   const out = {};
@@ -169,7 +192,7 @@ export function buildAudit(raw, prepared, shortId, meta = {}) {
   const agents = {};
   for (const f of ["data/pool-full/agent_map_all.json", "data/pool-full/agent_map.json"]) if (exists(f)) Object.assign(agents, JSON.parse(read(f)));
   const files = {};
-  const ann = loadAnnotations(), overrides = loadOverrides(files), fixes = loadFixes(), examples = loadExamples(), reads = loadReads(), keep = loadKeep(), findings = loadFindings();
+  const ann = loadAnnotations(), overrides = loadOverrides(files), fixes = loadFixes(), examples = loadExamples(), reads = loadReads(), keep = loadKeep(), findings = loadFindings(), confirmed = loadConfirmed();
   const rawById = new Map(raw.map((c) => [c.id, c]));
   const originals = prepared.filter((c) => !c.copyOf);
   const cards = {};
@@ -197,6 +220,11 @@ export function buildAudit(raw, prepared, shortId, meta = {}) {
         if (hit && hit.claim.length > q[2].trim().length) { ev.full = hit.claim; ev.at = [hit.run, hit.seed, hit.pick]; stats.full = (stats.full || 0) + 1; }
       }
       h.push(ev);
+    }
+    // An audit that left the card alone goes where it happened: before the first fix made after it.
+    for (const cf of confirmed.get(c.name) || []) {
+      const at = h.findIndex((e) => e.k === "f" && cf.asOf && e.f > cf.asOf);
+      h.splice(at < 0 ? h.length : at, 0, cf);
     }
     const ex = examples.get(c.name);
     if (ex) h.push({ k: "x", ...(ex.pu ? { pu: +ex.pu } : {}), ...(ex.ps ? { ps: +ex.ps } : {}), is: ex.is || "", needs: ex.needs || "", split: ex.split, n: ex.why.trim() });

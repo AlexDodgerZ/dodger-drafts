@@ -9,3 +9,6 @@ site/version.json
 site/audit.json
 data/feedback/inbox.json
 data/.prepared.json
+# whole-pool audit sheets: rebuilt by tools/pool_audit.py; the keys and answers are kept
+data/rescore/*/sheets/
+data/rescore/*/sheets2/
