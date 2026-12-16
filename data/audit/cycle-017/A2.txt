@@ -1,0 +1,332 @@
+P001a | W | one extra oil counter once; Tablet already charges itself every turn
+P001b | W | one extra oil counter on entering; saves a single turn of charging
+C001 | wrong: - | missing: -
+P002a | Y | sacrifices itself, putting an artifact card in the graveyard
+P002b | Y | cheap artifact that sacrifices itself into the graveyard
+P002c | W | ten-mana discard outlet; rarely fills the graveyard in practice
+P002d | W | one optional discard on a minus ability
+P002e | W | one rummage; might bin a creature or artifact
+P002f | Y | discards several cards at once, filling the graveyard
+C002 | wrong: - | missing: ways to sacrifice your own creatures and artifacts; a strong creature or artifact worth copying
+P003a | W | Incubator token is bargain fodder, but it is worth keeping
+P003b | W | an enchantment you would never sacrifice; technicality
+P003c | W | a seven-mana artifact nobody bargains away
+P003d | Y | cheap Clue artifact, ideal disposable bargain fodder
+P003e | W | Devil tokens only on turns a creature card hit the graveyard
+P003f | W | five mana per token; slow trickle of fodder
+C003 | wrong: graveyard-ability | missing: Treasure, Food or Clue tokens to bargain away; cards that like a full graveyard
+P004a | Y | targets your creature, twice thanks to rebound
+P004b | Y | Aura targets your creature, triggers valiant
+P004c | W | makes one equipped creature a Mouse; slow and single
+P004d | Y | a Mouse and a Mouse lord
+C004 | wrong: - | missing: cheap Equipment to re-equip for valiant triggers
+P005a | W | toughness 3 only makes a 3/3; wants bigger toughness
+P005b | W | toughness 3 only makes a 3/3; wants bigger toughness
+C005 | wrong: - | missing: creatures with toughness 5 or more (walls, defenders)
+P006a | W | toughness 3 gives three mana; modest
+P006b | Y | toughness 5 makes Adherent tap for five
+P006c | Y | repeatable pump soaks up the extra mana
+P006d | Y | repeatable activations use big mana
+C006 | wrong: - | missing: creatures with toughness 5 or more
+P007a | Y | draws a card whenever the Ring tempts you
+P007b | N | cares about opposing Ring-bearers, not about being tempted
+C007 | wrong: - | missing: ways to sacrifice the stolen creature; flicker or bounce to reuse the enters trigger
+P008a | Y | combat-damage trigger; flying gets it through
+P008b | Y | combat-damage card draw; flying gets it through
+C008 | wrong: - | missing: creatures with hexproof or ward to carry the Aura safely
+P009a | W | +0/+2 adds no poison for an infect creature
+P009b | Y | +10/+10 on infect kills the opponent
+P009c | Y | another infect creature to finish the poison race
+P009d | Y | evasive infect threat sharing the poison plan
+C009 | wrong: - | missing: ways to give it evasion or trample
+P010a | W | tokens only when a nontoken creature connects
+P010b | Y | token plus an artifact, both sacrifice fodder
+P010c | Y | grows whenever Rager sacrifices something
+P010d | Y | pings whenever a sacrificed creature dies
+P010e | Y | Germ token then a leftover artifact to sacrifice
+P010f | W | an artifact, but a mana rock you rarely want to sacrifice
+C010 | wrong: - | missing: cheap artifact tokens like Treasure, Food and Clues
+P011a | Y | makes an attacker unblocked for ninjutsu
+P011b | Y | flying gets an attacker through for ninjutsu
+P011c | Y | flier that can attack unblocked to enable ninjutsu
+P011d | W | flier arrives only after four turns
+C011 | wrong: - | missing: cheap unblockable or menace creatures to ninjutsu out
+P012a | W | one +1/+1 counter, once
+P012b | Y | enters with several +1/+1 counters to proliferate
+C012 | wrong: - | missing: poison or oil counter cards to proliferate
+P013a | Y | nonlegendary flying creature spell to copy
+P013b | Y | nonlegendary flier with enters trigger to copy
+C013 | wrong: - | missing: fliers with strong enters triggers
+P014a | W | untapping gives only restricted artifact mana
+P014b | W | untapping gives more instant-only mana; minor
+P014c | Y | instant to cast on the opponent's turn
+P014d | Y | instant to cast on the opponent's turn
+C014 | wrong: - | missing: -
+P015a | Y | repeatable discard outlet fills the graveyard
+P015b | W | two cards binned only on second-spell turns
+P015c | W | discards two but wipes the board, Visionary included
+P015d | Y | discards two, then itself goes to the graveyard
+P015e | Y | mills a card every turn
+P015f | W | mills only on second-spell turns
+C015 | wrong: - | missing: -
+P016a | Y | copy each turn recasts a spell from the graveyard
+P016b | Y | copy each turn pings two creatures
+C016 | wrong: - | missing: ways to untap the enchanted creature; creatures with attack triggers
+P017c | Y | extra land drops trigger Baru more often
+P017d | Y | extra lands put onto the battlefield
+P017e | Y | green creature that gets Baru's pump
+P017f | Y | green double striker loves +1/+1 and trample
+C017 | wrong: - | missing: spells that put Forests onto the battlefield
+P018a | W | self-mill might bin Adéwalé; incidental
+P018b | W | mills two once; Adéwalé only recurs after dying anyway
+P018c | Y | a Vehicle to connect and return Adéwalé
+P018d | Y | a Vehicle to connect and return Adéwalé
+P018e | Y | changeling is an Assassin and Pirate to find
+P018f | Y | changeling is an Assassin and Pirate to find
+C018 | wrong: discard, mill | missing: Vehicles with evasion
+P019a | Y | repeatable milling of either graveyard
+P019b | Y | mills X, putting creature cards in your graveyard
+P019c | Y | mills two every attack
+P019d | Y | mills four, filling the graveyard with creatures
+C019 | wrong: - | missing: big creatures worth reanimating
+P020a | W | loots only when an equipped creature attacks
+P020b | W | one Blood token, one discard
+P020c | W | might bin the Traitor once
+P020d | Y | repeatable mill, and Traitor deaths ping the opponent
+C020 | wrong: discard, mill | missing: sacrifice outlets; cheap creatures and tokens to die
+P071a | Y | enters trigger worth repeating with the blink
+P071b | W | scry 2 is a small enters trigger to repeat
+P071c | Y | changeling counts as a Frog
+P071d | Y | changeling counts as a Frog
+P071e | W | rewards a pumped creature, not itself hitting the player
+P071f | Y | loots when it damages the opponent
+C071 | wrong: - | missing: -
+P072a | Y | discarding it lets you unearth it later
+P072b | Y | flashback card happy to be discarded
+P072c | Y | flier to carry the Mask
+P072d | Y | flier to carry the Mask
+C072 | wrong: - | missing: -
+P073a | W | Aura already grants unblockable; flying is redundant
+P073b | W | conditional flying; Aura already grants evasion
+P073c | Y | exalted pumps the lone attacker
+P073d | Y | exalted and double strike for the lone attacker
+C073 | wrong: evasion | missing: cards with flashback or madness to discard
+P074a | W | Treasures only on excess damage
+P074b | Y | makes a Treasure to upgrade and spend
+C074 | wrong: - | missing: -
+P075a | Y | dies trigger leaves value when sacrificed
+P075b | Y | sacrificing it leaves a 3/3 flier
+P075c | Y | mobilize token can be sacrificed in second main phase
+P075d | W | one 1/1 token, once
+P075e | W | triggers only on the occasional once-a-turn sacrifice
+P075f | W | 1 life per death; marginal
+C075 | wrong: - | missing: -
+P076a | W | one extra charge counter, once
+P076b | W | one extra charge counter, once
+C076 | wrong: - | missing: -
+P077a | Y | tempts you and can return sacrificed Boromir
+P077b | Y | tempts you repeatedly
+C077 | wrong: - | missing: -
+P078a | Y | flying gets Shredder to the player
+P078b | Y | flying gets Shredder to the player
+C078 | wrong: - | missing: -
+P079a | W | surveil 2 once, then exiles from the graveyard
+P079b | Y | mills two every activation
+P079c | Y | repeatable discard and lands in graveyard
+P079d | Y | repeatable discard outlet
+P079e | Y | mills five and the Saga itself lands there
+P079f | Y | mills four, adds an instant to the graveyard
+C079 | wrong: - | missing: cheap artifacts, enchantments and instants to add card types
+P080a | Y | another daybound card
+P080b | Y | another daybound card
+C080 | wrong: - | missing: -
+P081a | Y | single-target spell on your creature
+P081b | W | targets only if the gift is promised
+C081 | wrong: - | missing: -
+P082a | Y | mills two every attack
+P082b | Y | each player mills three, filling your graveyard
+P082c | W | one optional discard
+P082d | W | one optional discard
+P082e | Y | repeatable self-mill
+P082f | Y | dredge mills three repeatedly
+C082 | wrong: - | missing: -
+P083a | Y | sorcery triggers the Djinn
+P083b | Y | cheap sorcery triggers the Djinn
+C083 | wrong: - | missing: -
+P084a | Y | leaves value behind when sacrificed
+P084b | Y | persist returns it after sacrifice
+P084c | Y | token every attack to sacrifice
+P084d | W | tokens only on turns you descend
+C084 | wrong: - | missing: -
+P085a | Y | an artifact to switch on menace
+P085b | Y | an artifact to switch on menace
+C085 | wrong: - | missing: -
+P086a | Y | repeatable loot bins creature cards
+P086b | Y | repeatable discard outlet
+P086c | Y | repeatable discard outlet
+P086d | W | discards only via a far-off ultimate
+P086e | W | mills three once
+P086f | W | mills two once
+C086 | wrong: - | missing: -
+P087a | W | makes colorless only after transforming at seven lands
+P087b | Y | taps for colorless
+C087 | wrong: - | missing: -
+P088a | Y | creature with flash that draws when it dies
+P088b | Y | creature with flash that draws when it dies
+P088c | N | artifact that makes no mana
+P088d | N | artifact that makes no mana
+P088e | N | Shadow only cares about creatures with flash
+P088f | N | an instant, not a creature with flash
+C088 | wrong: has:card+flash | missing: creatures with haste; mana artifacts or Treasure
+P089a | Y | colorless creature
+P089b | Y | colorless permanent
+P089c | Y | makes colorless mana
+P089d | Y | makes colorless mana
+C089 | wrong: - | missing: -
+P090a | Y | repeatable loot triggers Drake Haven
+P090b | W | one discard, once
+C090 | wrong: - | missing: cycling cards
+P091a | Y | changeling counts as an Officer
+P091b | Y | two changelings count as Officers
+P091c | N | ordinary modal spell; no dilemma
+P091d | N | ordinary modal spell; no dilemma
+C091 | wrong: - | missing: five-color mana fixing
+P092a | W | Blood discards once; it then pulls lands out of the graveyard
+P092b | N | takes the discarded land back out of the graveyard
+P092c | W | one Blood token discard
+P092d | W | loots only when another legendary Elf enters
+P092e | Y | mills five, binning lands
+P092f | Y | mills five, binning lands
+C092 | wrong: - | missing: -
+P093a | Y | flier to carry the Aura in
+P093b | W | flies only with threshold
+C093 | wrong: - | missing: -
+P094a | Y | free sacrifice outlet triggers Genku
+P094b | W | one sacrifice, once
+P094c | N | enters trigger; Genku wants things leaving
+P094d | N | enters trigger; Genku wants things leaving
+C094 | wrong: etb | missing: flicker or self-bounce effects
+P095a | Y | Scion makes colorless mana
+P095b | Y | makes colorless mana
+C095 | wrong: - | missing: -
+P096a | Y | leaves a token when sacrificed
+P096b | Y | can be cast again after sacrifice
+P096c | W | a single sacrifice gives one trigger
+P096d | W | a single sacrifice gives one trigger
+P096e | Y | makes a token to sacrifice
+P096f | W | tokens only if the card is an Elf
+C096 | wrong: death-payoff | missing: cheap enchantments or Sagas to sacrifice
+P097a | Y | defender to sacrifice
+P097b | Y | defender to sacrifice
+P097c | N | no defender; cannot be sacrificed here
+P097d | N | no defender; cannot be sacrificed here
+P097e | N | Ally tokens lack defender
+P097f | N | Citizen token lacks defender
+C097 | wrong: death-trigger, tokens | missing: defenders that leave something behind when they die
+P098a | N | untaps; does not tap opposing creatures
+P098b | N | makes Treasure; does not tap opposing creatures
+P098c | N | bounce, not tapping
+P098d | N | exile, not tapping
+P098e | Y | taps an opposing creature twice
+P098f | Y | repeatable tapper
+C098 | wrong: interaction, tap-ability | missing: -
+P099a | W | flier tokens only when attacking the life leader
+P099b | Y | another flier to tap or protect
+C099 | wrong: - | missing: -
+P100a | Y | noncreature spell triggers prowess
+P100b | Y | noncreature spell triggers prowess
+C100 | wrong: - | missing: cheap instants and combat tricks
+P101a | W | +0/+1 adds no poison
+P101b | Y | +2 power means more poison
+P101c | Y | another infect creature
+P101d | W | poison payoff only for artifact creatures
+C101 | wrong: - | missing: ways to give it evasion
+P102a | Y | Equipment makes a Rebel token
+P102b | Y | Equipment makes a Rebel token
+P102c | Y | changeling counts as a Rebel
+P102d | Y | a Rebel that rewards equipment
+C102 | wrong: - | missing: -
+P103a | Y | Equipment modifies Ian
+P103b | Y | Equipment modifies Ian
+P103c | N | puts a counter only on itself, not Ian
+P103d | N | puts a counter only on itself, not Ian
+P103e | Y | Aura modifies Ian
+P103f | Y | Aura modifies Ian
+C103 | wrong: - | missing: ways to put +1/+1 counters on another creature
+P104a | Y | mills four for creature targets
+P104b | Y | mills two for creature targets
+P104c | W | surveil 1 only after a creature dies
+P104d | W | surveil 1 per small creature
+P104e | Y | repeatable discard outlet
+P104f | Y | mills and discards
+C104 | wrong: - | missing: creatures with strong enters triggers
+P105a | W | an artifact that never goes to the graveyard
+P105b | Y | self-sacrificing artifact to rebuy
+P105c | W | fetches a basic to hand; minor fixing
+P105d | Y | makes any color
+P105e | W | kills only an x/1
+P105f | W | kills only x/1s
+C105 | wrong: - | missing: cheap self-sacrificing artifacts
+P106a | Y | the Ring tempts you
+P106b | W | tempts only while you have no Ring-bearer
+P106c | Y | scry 2 triggers Galadriel
+P106d | W | scry only if you control a token
+C106 | wrong: - | missing: -
+P107a | Y | exiles a card from a graveyard
+P107b | Y | exiles a graveyard card every turn
+P107c | N | returns from the graveyard; exiles nothing
+P107d | W | discard outlet only feeds the graveyard
+C107 | wrong: - | missing: delve or escape cards; flicker effects
+P108a | W | draws two once, at max speed
+P108b | W | one big draw turn, one counter
+C108 | wrong: - | missing: cheap cantrips and looters; cards with draw triggers
+P112a | W | instant-speed draw, but costs a land
+P112b | W | one extra draw per turn, slow
+C112 | wrong: - | missing: cheap cantrips
+P109a | N | Bairn needs to be tapped, not untapped
+P109b | N | Bairn needs to be tapped, not untapped
+P109c | Y | puts +1/+1 counters to double
+P109d | Y | reinforce puts two +1/+1 counters
+C109 | wrong: tap-ability | missing: ways to tap it (crewing Vehicles, attacking)
+P110a | Y | 3-power creature draws a card
+P110b | Y | 3-power creature draws a card
+C110 | wrong: - | missing: -
+P111a | Y | mills three every turn
+P111b | Y | repeatable surveil
+P111c | W | mills three, then pulls creatures back out
+P111d | Y | bins several cards
+P111e | Y | repeatable loot
+P111f | Y | repeatable discard
+C111 | wrong: - | missing: -
+P113a | Y | sacrifices the stolen creature
+P113b | Y | sacrifices the stolen creature for Food
+C113 | wrong: - | missing: -
+P114a | Y | repeatable ping kills small creatures
+P114b | Y | kills an opposing creature
+P114c | Y | a Zombie to regenerate
+P114d | Y | a Zombie to regenerate
+C114 | wrong: - | missing: -
+P115a | Y | permanent with oil counters
+P115b | Y | puts oil counters on a creature
+C115 | wrong: - | missing: -
+P116a | Y | instant untaps the Angel
+P116b | Y | instant untaps the Angel
+C116 | wrong: - | missing: -
+P117a | Y | disturb casts it transformed
+P117b | Y | defeated battle is cast transformed
+C117 | wrong: - | missing: incubate cards
+P118a | W | loots only on combat damage
+P118b | W | discards only as part of its own odd ability
+P118c | W | mills only when a double-faced artifact enters
+P118d | Y | mills four, binning creatures
+P118e | Y | five-drop that cycles itself into the graveyard
+P118f | Y | six-drop that cycles itself into the graveyard
+C118 | wrong: - | missing: -
+P119a | Y | gives flying to carry the Aura in
+P119b | Y | gives flying to carry the Aura in
+P119c | Y | trample gets damage through
+P119d | Y | hard to block, connects often
+C119 | wrong: - | missing: -
+P120a | Y | a Vehicle to crew
+P120b | Y | a Vehicle to crew
+C120 | wrong: - | missing: -

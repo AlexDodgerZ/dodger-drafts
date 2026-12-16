@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B002-001 | 1 3 | sacrifice, sac-outlet | 1-mana 1/1 growing only when creatures are sacrificed; a vanilla 1/1 without that
+B002-002 | 3 4 | tribe-goblin, sac-outlet | 3-mana 2/1 or 1-mana with a Goblin; death kills a small creature, a real two-for-one
+B002-003 | 2 3 | sac-outlet | 1/1 leaving a Squirrel on death; a minor two-bodies card, more with an outlet or pumps
+B002-004 | 3 5 | graveyard | 1-mana goyf that is often 2/3 or 3/4 midgame and escapes; scales with a varied graveyard
+B002-005 | 2 3 | sac-outlet | 1/1 that leaves a 1/1 on death; two bodies for one mana, better with an outlet
+B002-006 | 2 3 | vehicles | 1/1 that drains each time it taps; attacks or crews for small life swings
+B002-007 | 2 3 | big-creatures | 1-mana menace 1/1 that attacks as 3/3 beside a 4-power creature
+B002-008 | 2 2 | - | 1-mana 1/1 flier that cannot block; small evasive chip damage
+B002-009 | 1 3 | sac-outlet | 1/1 that returns for 3 mana; endless sacrifice fodder, a bad card otherwise
+B002-010 | 2 2 | - | vanilla 1-mana deathtouch 1/1; trades with anything
+B002-011 | 1 1 | - | 0/1 flier that pumps to 2/1 with black mana; old, weak evasive filler
+B002-012 | 2 2 | - | 1-mana 1/1 flier that later sacrifices for a Thoughtseize-style discard; small flexible value
+B002-013 | 1 1 | - | 0/1 flier with a limited firebreathing pump; weak old filler
+B002-014 | 1 3 | tokens, death-trigger | 1/1 sac outlet giving -1/-1; repeatable small removal with fodder
+B002-015 | 1 1 | - | 1-mana 1/1 with fear; chip damage that falls off fast
+B002-016 | 1 2 | discard | 1/2 that rebuys itself to hand for 3; slow recursive chump blocker
+B002-017 | 1 1 | - | 1-mana 1/1 that drains 1 when attacking; dies to any blocker
+B002-018 | 2 3 | sac-outlet | 1/1 with surveil that recurs by tapping a creature; reusable fodder
+B002-019 | 1 3 | discard, graveyard | 1/1 discarding for flying, a 2/2 at threshold; wants madness or a full graveyard
+B002-020 | 1 3 | tokens | 0/2 that converts other creatures into 2/2 manifests; fodder-to-body engine
+B002-021 | 3 3 | - | 1-drop that scales with multikicker into a big swampwalker; a flexible mana sink, ramp not needed
+B002-022 | 2 2 | - | 1-mana menace 1/1 with a +1/+1 pump; aggressive mana sink
+B002-023 | 1 2 | has:creature+colorless | 2/1 for one with a life loss each upkeep unless you control colorless creatures
+B002-024 | 2 3 | mill | 1-mana 1/1 lifelink that later exiles itself to draw; a small two-for-one
+B002-025 | 1 3 | mill | 1/1 that returns from the graveyard as a 3/3 for four; good with self-mill or sacrifice
+B002-026 | 1 2 | discard | 1/1 that discards to grant first strike; card disadvantage unless discard is wanted
+B002-027 | 1 2 | snow | 1/1 regenerator with snow mana; a recurring chump blocker in snow decks
+B002-028 | 2 2 | - | deathtouch 1-drop or a morph that drains 2 when flipped; flexible minor value
+B002-029 | 1 4 | discard, cycling | 1/2 that pings -1/-1 on each discard or cycle; repeatable removal in a cycling deck
+B002-030 | 1 2 | discard | 1/2 that rebuys itself for 3; a slow recursive chump blocker
+B002-031 | 2 2 | - | 1-mana backup counter that later cashes itself for a card; cheap cantrip body
+B002-032 | 2 3 | sac-outlet | 1/2 that drains 2 on death; a decent early blocker, better with outlets
+B002-033 | 1 3 | has:creature+black | 1/1 granting intimidate when black creatures enter; needs a creature-heavy black deck
+B002-034 | 1 2 | card:Shadowborn_Apostle | one copy is a 1/1; six copies can fetch a Demon, too slow to matter much
+B002-035 | 3 4 | sac-outlet | 1/1 that kills an X/1 or makes Treasure on death; flexible fodder, excellent with outlets
+B002-036 | 2 3 | sac-outlet | 1/1 with -1/-1 on death; trades with X/1s, better with an outlet
+B002-037 | 2 2 | - | 1/2 that gains deathtouch for B; a good cheap defensive trader
+B002-038 | 1 3 | discard | 0/1 defender with a Shade pump; attacks only when hellbent
+B002-039 | 2 2 | - | 1-mana 1/1 colorless with a +1/+1 pump and ingest; mana-sink attacker
+B002-040 | 2 3 | has:creature+pow<=2 | 1-mana menace 1/1 that surveils as small creatures enter
+B002-041 | 3 4 | tokens | 3/2 for one whose Cursed Role must land on your creature; best put on a token
+B002-042 | 2 2 | - | vanilla 1-mana deathtouch 1/1; trades with anything
+B002-043 | 3 4 | graveyard | 1-mana menace 1/1 that grows on descend and sacrifices as -X/-X removal
+B002-044 | 2 2 | - | 1-mana 1/1 flier that cannot block and later cashes in for a card; small value
+B002-045 | 2 4 | graveyard | 1/1 that mills six total; a fine enabler with few payoffs, strong in graveyard decks
+B002-046 | 2 3 | mill | 2/1 can't-block for one that can be recast from the graveyard once
+B002-047 | 2 2 | - | 1-mana menace 1/1 or a 3/3 menace for four; flexible filler
+B002-048 | 3 5 | tribe-rogue, opp-mill | flash 1/1 that mills two; becomes a 3/2 deathtouch once eight cards are in their yard
+B002-049 | 2 2 | - | 1-mana 1/1 lifelink with a +1/+1 pump; mana sink, no gap: lifegain want is wrong
+B002-050 | 2 2 | - | 1/2 that drains 1 when attacking unless they have Elves; minor aggro value
+B002-051 | 2 2 | - | 1/1 extort with counter removal; slow incremental drain
+B002-052 | 3 5 | evasion-granting | 1-mana deathtouch legend; connecting steals permanents from their graveyard
+B002-053 | 2 2 | - | 2/1 that enters stunned; first strike and deathtouch on your turn makes it a fine attacker
+B002-054 | 2 3 | heroic | 2/1 for one that enters tapped; heroic drain needs targeting spells
+B002-055 | 2 2 | - | unblockable 1/1 that cannot block; one damage a turn
+B002-056 | 2 2 | - | vanilla 1-mana deathtouch 1/1; trades with anything
+B002-057 | 2 3 | mill | 1-mana menace 1/1 that later exiles itself to draw; a small two-for-one
+B002-058 | 2 2 | - | regenerating 0/1 or kicked 1/2 regenerator; a durable blocker
+B002-059 | 2 4 | graveyard | 1/1 that sacrifices itself to reanimate; needs a strong creature in the graveyard
+B002-060 | 1 1 | - | 0/1 flier with a limited pump; weak old filler
+B002-061 | 2 2 | - | 1-mana skulk lifelink 1/1; hard to block but only one damage
+B002-062 | 2 2 | - | 1-mana 2/2 with a life tax; an aggressive body
+B002-063 | 2 2 | - | 0/3 that drains 1 for two mana; defensive body with slow reach
+B002-064 | 2 2 | - | 1-mana deathtouch lifelink 1/1; a premium cheap trader
+B002-065 | 2 2 | - | 1/2 that drains 1 when attacking; minor aggro value
+B002-066 | 1 4 | tokens, death-trigger | free sac outlet with scry; nothing alone, an engine with fodder and death triggers
+B002-067 | 1 3 | enchantments | 1/1 with paid deathtouch; makes Rats when enchantments die
+B002-068 | 1 3 | equipment | 2/2 entering tapped that drains when equipped; needs Equipment
+B002-069 | 1 3 | card:Whisper_Squad | 1/1; with copies it fetches more 1/1s for two mana each
+B002-070 | 2 2 | - | 0/1 flier regenerating for B; a reusable chump blocker
+B002-071 | 2 2 | - | 1-mana 1/1; mutate rider rarely triggers without mutate cards
+B002-072 | 1 1 | - | 1-mana 1/1 swampwalker; weak filler
+B002-073 | 3 3 | - | 1-drop that levels into a 3/3 then 5/5 near-unblockable; good mana sink
+B002-074 | 2 3 | tokens | 2-mana 1/1 whose death forces each player to sacrifice; edict effect with tokens
+B002-075 | 3 4 | death-trigger | 2/1 with a symmetric edict on entry; a two-for-one, better with fodder
+B002-076 | 2 3 | tribe-cleric|rogue|warrior|wizard | 1/2 with a discard that grows with party size
+B002-077 | 3 3 | - | 2-mana deathtouch 1/1 that makes a Servo when attacking; small value
+B002-078 | 2 2 | - | 1/3 that drains when attacking; decent defensive body with minor reach
+B002-079 | 3 4 | sac-outlet | 1/1 that leaves a 2/1 menace on death; a two-for-one, better with an outlet
+B002-080 | 2 3 | mill | 2/1 lifelink that later grants a lifelink counter from the graveyard
+B002-081 | 2 4 | enchantments | 2/1 flier for two that makes 2/2 Zombies from enchantments in graveyard
+B002-082 | 1 3 | graveyard | 1/1 temporary reanimator; needs a strong creature in the graveyard
+B002-083 | 2 2 | - | 2/1 that gains flying for 2 life; aggressive two-drop
+B002-084 | 2 3 | graveyard | 3/1 for two with unearth and graveyard hate; aggressive recursion
+B002-085 | 3 4 | discard | 3/1 for two with madness; draws when hands empty, better with discard
+B002-086 | 2 2 | - | regenerating 1/1 that sacrifices for two discards; slow disruption
+B002-087 | 4 5 | evasion-granting | 2-mana menace 2/2 growing on hits, tutors at four counters; strong rare threat
+B002-088 | 3 3 | - | deathtouch 1/1 for two or a deathtouch Aura that leaves a body; flexible
+B002-089 | 2 3 | enchantments | 2-mana 2/2 draining when enchantments enter; small upside
+B002-090 | 3 4 | tribe-faerie | 2-mana 1/3 flier with a pump; gains lifelink with other Faeries
+B002-091 | 1 1 | - | 1/2 that sacrifices for a one-shot ritual; weak in Limited
+B002-092 | 3 3 | - | 2-mana 1/2 flier with extort; fine evasive value
+B002-093 | 2 3 | devotion-W | 2/2 for two; becomes 3/2 first strike with a red or white permanent
+B002-094 | 2 4 | tokens | 2-mana menace 1/1 growing once a turn when creatures die
+B002-095 | 2 3 | sac-outlet | 2/1 that leaves a land fetcher on death; a two-for-one, more with outlets
+B002-096 | 3 5 | colorless-mana | 2-mana 2/1 flier that cannot block; with colorless mana it edicts on cast, a strong two-for-one
+B002-097 | 3 4 | counters | 2/1 deathtouch that draws by counters; fetches its partner
+B002-098 | 7 7 | - | 2-mana flash flier making a 1/1 flier every upkeep; Bitterblossom on a body, a bomb engine
+B002-099 | 2 3 | sac-outlet | 1/1 with random discard on death; small two-for-one
+B002-100 | 3 3 | - | 2/2 first strike with protection from white; good old two-drop

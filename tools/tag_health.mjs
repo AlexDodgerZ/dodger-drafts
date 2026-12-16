@@ -38,9 +38,12 @@ sec("Needs with too few sources to draft around (under 15, or under 8 for a crea
 
 // 2. Is-tags: does the engine use each one?
 const likes = new Set(Object.keys(DEFAULT_CONFIG.likeWithLike));
+// A tag can also be asked for inside a joined need (has:creature+deathtouch): count the cards asking through one.
+const hasCount = {};
+for (const [t, pay] of Object.entries(needCount)) if (t.startsWith("has:")) for (const term of t.slice(4).split("+")) for (const alt of term.replace(/^not:/, "").split("|")) hasCount[alt] = (hasCount[alt] || 0) + pay.length;
 const unused = [], broad = [], tiny = [];
 for (const [t, list] of Object.entries(isCount).sort((a, b) => b[1].length - a[1].length)) {
-  const uses = [needCount[t] ? `needed by ${needCount[t].length}` : "", likes.has(t) ? "like-with-like" : "", JOBS.has(t) ? "deck job" : "", PARENTS[t] ? `child of ${PARENTS[t]}` : "", children(t).length ? "parent" : ""].filter(Boolean);
+  const uses = [needCount[t] ? `needed by ${needCount[t].length}` : "", hasCount[t] ? `asked for in joined needs by ${hasCount[t]}` : "", likes.has(t) ? "like-with-like" : "", JOBS.has(t) ? "deck job" : "", PARENTS[t] ? `child of ${PARENTS[t]}` : "", children(t).length ? "parent" : ""].filter(Boolean);
   if (!uses.length) unused.push(`- \`${t}\` (${list.length} cards): nothing needs it and the engine doesn't group or count it`);
   if (list.length > N * 0.25) broad.push(`- \`${t}\`: ${list.length} cards (${(100 * list.length / N).toFixed(0)}% of the pool)`);
   if (list.length < 10 && !/^(wincon)$/.test(t)) tiny.push(`- \`${t}\`: ${list.length} cards`);

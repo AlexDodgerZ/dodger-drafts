@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B067-001 | 2 4 | tribe-any | 3-mana 1/5 that makes things every type; only tribal payoffs and domain cards care
+B067-002 | 4 5 | x-spells | 3-mana 3/3 reach that finds a land or X spell; X spells widen its hits
+B067-003 | 4 5 | counters | 3-mana 3/3 graft that spreads counters; shroud protects counter creatures
+B067-004 | 6 7 | ramp | X trampler with double counters that makes Fractals on hits; extra mana scales it
+B067-005 | 2 4 | spells | 3-mana 2/2 that grows only off instants and sorceries
+B067-006 | 4 4 | - | 3-mana 0/4 giving the team +1 to +3 power in a cycle; a fair anthem on a wall
+B067-007 | 3 5 | tribe-elemental | 3-mana 1/1 that draws or ramps; other Elementals repeat it
+B067-008 | 5 6 | energy | 3-mana 3/2 cantrip; its energy needs spenders
+B067-009 | 5 5 | - | 3-mana flash 3/2 vigilance that adds a counter and saves a creature from removal
+B067-010 | 4 4 | - | 3-mana 2/2 with a tempo bounce or 3 life in its colors
+B067-011 | 5 6 | counters | 3-mana 3/3 with a counter sink and a draw outlet; other counters feed the draw
+B067-012 | 5 5 | - | 3-mana 2/2 that cascades into a free spell: a two-for-one
+B067-013 | 3 3 | - | 3-mana 2/1 flier that can cash in for a land
+B067-014 | 4 5 | has:merfolk | 3-mana flash 3/2 giving a shield counter; flash Merfolk is the bonus
+B067-015 | 3 3 | - | 3-mana 2/3 plus a Mutagen counter: common filler
+B067-016 | 4 5 | mill | 3-mana 3/3 trample that grows when lands hit the graveyard and refunds lands on leaving
+B067-017 | 3 4 | colorless-mana | 3-mana 1/3 making CC with a draw sink; {C}-cost cards use the mana
+B067-018 | 3 3 | - | 3-mana 4/2 with an expensive flying activation
+B067-019 | 4 5 | counters | 3-mana 2/3 flier with toxic; creatures entering pay to proliferate counters
+B067-020 | 2 4 | land-creatures, landfall | 3-mana 3/3; seven lands needed before it animates them
+B067-021 | 3 5 | lessons | 3-mana 3/6 mana dork that gains 3; can't fight without three Lessons
+B067-022 | 2 5 | cast-from-exile, adventure | 3-mana 2/2; counters only from spells cast outside the hand
+B067-023 | 4 5 | has:card+mv>=5 | 3-mana 1/3 looter whose mana only casts big or X spells
+B067-024 | 4 5 | has:creature+not:human | 3-mana 3/3 or mutate for a free 3/3 Beast; needs non-Humans to mutate on
+B067-025 | 5 5 | - | 3-mana 2/3 flier that kills artifacts or enchantments on hits
+B067-026 | 3 5 | creatures | 3-mana 0/4 giving every creature evolve; needs a creature-heavy curve
+B067-027 | 5 5 | - | 3-mana 4/4 trample with adapt and a team-pump on attack: above rate
+B067-028 | 7 8 | mill | 3 mana gain 3, draw and ramp, then escapes as a 6/6 value engine; self-mill speeds escape
+B067-029 | 5 5 | - | 3-mana 2/2 flying deathtouch hexproof: hard to answer, trades with anything
+B067-030 | 2 2 | - | 3-mana counter bank that cannot attack or block; no gap: any deck has creatures to graft onto
+B067-031 | 4 4 | - | 3-mana flash 2/4 that counters a removal spell
+B067-032 | 2 5 | counters | 3-mana 1/4 doubling counters; nothing without them
+B067-033 | 3 3 | - | 3-mana 2/2 making CC: ramp only
+B067-034 | 4 4 | - | 3-mana flash 1/1 flying deathtouch: ambushes any attacker
+B067-035 | 4 4 | - | 3-mana 2/2 cantrip
+B067-036 | 6 7 | landfall | 3-mana 1/1 that makes a growing Fractal on prime land counts; extra land drops hit primes
+B067-037 | 2 5 | x-spells | 3-mana 0/4 wall that only matters with X spells
+B067-038 | 2 6 | snow | 4 mana for a 1/1 plus a freeze alone; snow permanents make it huge
+B067-039 | 2 6 | tokens | 4-mana 2/2 ward doubling tokens; nothing without token makers
+B067-040 | 5 5 | - | 4-mana 3/5 that draws and suspends a card each turn; no gap: creatures want is passing
+B067-041 | 5 6 | ramp | X clone of the best creature with extra counters; more mana grows it
+B067-042 | 3 5 | spells | 4-mana land that wakes as a 12/12 after five spells
+B067-043 | 4 4 | - | 4-mana 3/3 flying trample: solid common evasion
+B067-044 | 3 5 | has:artifact+mv>=6 | 4-mana 3/4; mana and draws only for big artifacts
+B067-045 | 3 5 | counters | 4-mana 3/3 that flies and draws only after a counter lands on it
+B067-046 | 4 5 | counter-giver | 4-mana 1/4 that grows off big spells into mana and makes X Fractals
+B067-047 | 5 6 | card:Owen_Grady,_Raptor_Trainer | 4-mana 5/4 that tutors its partner; Owen and Dinosaurs share counters
+B067-048 | 3 5 | big-creatures | 4-mana 3/3 with a 6-mana cheat; needs big creatures in hand
+B067-049 | 3 3 | - | 4-mana 3/4 reach changeling: filler body
+B067-050 | 6 6 | - | 4-mana 4/4 that explores every combat; no gap: copying adds no ETB
+B067-051 | 3 5 | tribe-sliver | 4-mana 2/2 defender cantrip; Slivers all draw
+B067-052 | 6 6 | - | 4-mana 3/4 reach that stuns a threat three turns, or draws two on your own
+B067-053 | 5 6 | card-draw | 4-mana hand-size body with Clues and a one-shot fight; a full hand matters
+B067-054 | 4 6 | scry | 4-mana 4/4; scry spreads counters
+B067-055 | 4 6 | tokens | 4-mana 3/3 that grows a creature by experience; small creatures and tokens add it
+B067-056 | 4 5 | counters | 4-mana 3/3 with a 7-mana proliferate-twice draw-two; counters add value
+B067-057 | 3 5 | creatures | 4-mana 1/1 evolve that draws per counter; bigger creatures feed it
+B067-058 | 6 6 | - | 4-mana flash 3/2 that counters a spell: two-for-one tempo
+B067-059 | 4 6 | creatures | 4-mana 2/2 flier making a flier on turns a creature enters
+B067-060 | 3 3 | - | 4-mana 4/4 vanilla with an expensive transform
+B067-061 | 5 6 | tribe-frog | 4-mana 3/3 Frog that mills three per attack and lets you play the permanents
+B067-062 | 2 4 | lessons | 4-mana 2/4; Lessons, Sagas and Shrines to find and cast
+B067-063 | 5 7 | tribe-merfolk | 4-mana 3/3 Merfolk that explores and draws on attack; more Merfolk explore
+B067-064 | 5 5 | - | 4-mana flash 3/2 flying trample; no gap: 1 life per draw is minor
+B067-065 | 5 6 | creatures | 4-mana 4/4 giving creatures vigilance and creature mana; heavy creature casting draws
+B067-066 | 6 7 | card-draw | 4-mana 3/3 making a hasty X/X flying land each turn that draws on hits
+B067-067 | 3 3 | - | 4-mana 2/6 defender cantrip
+B067-068 | 6 7 | artifacts | 4-mana 3/4 flying vigilance artifact killer with an investigate adventure; own artifacts draw
+B067-069 | 3 5 | extra-draw | 4-mana 2/2 growing one per draw; extra draws grow it
+B067-070 | 7 7 | - | 4-mana 3/3 vigilance that grows and taps a blocker every combat; no gap: equipment want is wrong
+B067-071 | 3 4 | removal | 4-mana 2/3 reach that grows when opposing creatures die
+B067-072 | 5 6 | etb | 4-mana 4/4 reach with a flicker sink; ETB creatures double up
+B067-073 | 3 3 | - | 4-mana 2/3 flier with regeneration
+B067-074 | 3 4 | card:Jenny_Flint | 4-mana 3/3 lure making Clue and Food; partner tutors Jenny
+B067-075 | 5 6 | card-draw | 4 mana for 2/2 plus a Fractal sized by hand; extra draw makes it bigger
+B067-076 | 4 6 | creatures | 4-mana 2/4 giving later creatures +2 counters; needs creatures after it
+B067-077 | 4 6 | tribe-mutant|ninja|turtle | 4-mana 3/3 ward that plays lands from top; its tribes cast from top
+B067-078 | 5 5 | - | 4-mana flash 2/2 that counters a spell
+B067-079 | 4 5 | multicolor | 4-mana 2/4 flier filtering on hits; more basic types dig deeper
+B067-080 | 5 5 | - | 4-mana 3/3 that turns a bomb into a 3/3 every turn
+B067-081 | 5 6 | has:creature+not:human | 4-mana 2/4 with a repeatable land-or-card ability; cheap mutate onto non-Humans
+B067-082 | 4 4 | - | 4 mana for a 2/1 flier and two 1/1s in its colors
+B067-083 | 3 3 | - | 4-mana 1/4 smoothing draws between land and nonland
+B067-084 | 3 5 | creatures, death-trigger | 4-mana 2/4 pod; needs a creature curve to climb
+B067-085 | 4 4 | - | 4-mana 3/4 that ramps a basic
+B067-086 | 4 5 | has:card+mv>=5 | 4-mana 3/5 ward; big spells add tokens
+B067-087 | 6 6 | - | 4-mana 2/3 that casts or draws a card off the first spell each turn
+B067-088 | 5 6 | counter-giver | 4-mana 4/4; counters freeze a creature, adapt once alone
+B067-089 | 4 5 | landfall | 4-mana 3/2 looter that recurs on landfall for a fee
+B067-090 | 3 3 | - | 4-mana 3/3 with untap: vigilance-like
+B067-091 | 5 6 | saboteur | 4-mana 2/3 flier granting counters and flying each turn
+B067-092 | 4 5 | spells | 4-mana 2/2 that grows toward 6/6 with green and blue spells
+B067-093 | 5 6 | landfall | 4-mana 4/3 that draws and gains on land drops
+B067-094 | 4 5 | has:card+mv>=5 | 4-mana 3/4 trample with a loot-two adventure; big spells grow it
+B067-095 | 4 6 | artifacts, legendary | 4-mana 4/4 that plays historic cards off the top
+B067-096 | 3 5 | artifact-tokens | 4 mana 3/3 trampler with a token; more noncreature tokens grow it
+B067-097 | 5 6 | landfall | 4-mana 3/4 adding two counters per land; an Elf gives extra land drops
+B067-098 | 5 6 | tribe-elf | 4-mana Elf lord making Elf tokens on landfall; adventure finds lands
+B067-099 | 4 5 | has:card+mv>=5 | 4-mana 4/4; big spells draw
+B067-100 | 5 6 | saboteur | 4-mana 4/4 that grows and makes another attacker unblockable each attack

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C066-001 | 3 4 | counters | 2-mana 1/2 that taps to grow a fresh creature; ward on countered creatures is a small bonus with a counters deck
+C066-002 | 3 4 | saboteur | 2-mana trick, +2/+2 and flying plus 2 life; a fine common trick that can push a saboteur through
+C066-003 | 4 5 | tribe-faerie | 5-mana 4/3 flier, hexproof while untapped; above rate as a sturdy threat, flash with a Faerie is a bonus
+C066-004 | 4 5 | creatures | 2 mana for a 2/2 plus repeatable card draw when attacking alongside another creature; wider boards draw more
+C066-005 | 2 2 | - | 3-mana slow stockpile that costs your whole hand and 5 mana to cash in; clunky, little impact on the board
+C066-006 | 2 3 | has:creature+tou>=4 | Colorless land with late mana-fixing sink; drawing needs a big-toughness creature, costs colored mana early
+C066-007 | 7 8 | tribe-construct|robot, vehicles | 5-mana 3/6 flier that draws every turn and forces discards; Constructs/Vehicles turn the choice into free cheats
+C066-008 | 2 3 | has:creature+deathtouch | 5-mana Aura, +2/+2 deathtouch lure on a black-green creature is pseudo-removal but card-disadvantage risk at common
+C066-009 | 2 4 | etb | 2-mana 2/1 that draws once a turn off your own targeted abilities; needs targeting ETBs and activations
+C066-010 | 2 3 | artifacts | 2-mana 2/2 common; modular counters need another artifact creature to pass to
+C066-011 | 2 3 | counters | 4-mana 2/4 with a minor counter tweak; slightly better with counters to add to
+C066-012 | 3 6 | tribe-merfolk | 3-mana 2/2 lord; alone a bear with an occasional tap, with Merfolk an anthem plus tempo
+C066-013 | 4 4 | - | 6-mana 5/6 menace that cycles for a Mountain early; flexible common that never rots in hand
+C066-014 | 4 5 | creatures | 5 mana for a 3/3 or 1/1 plus two Servos, attacking pumps others; more attackers make the pump count
+C066-015 | 4 5 | artifacts, sac-outlet | 2-mana 2/2 menace that grows when your creatures or artifacts die; better with fodder and an outlet
+C066-016 | 6 7 | spells | 5-mana 3/3 flier, attacking anthem, red spells make 2/1 fliers; already strong, more red spells add bodies
+C066-017 | 3 5 | multicolor | 7-mana sorcery, two 3/3s in a two-color deck, or a landcycler; more basic types scale it
+C066-018 | 2 3 | attacks-alone | 1-mana 0/2 exalted regenerator; defensive filler, better with lone-attack payoffs
+C066-019 | 3 5 | devotion-G | 4 mana for a 1/1 per Forest; a few tokens in two colors, many in a Forest-heavy deck
+C066-020 | 3 4 | etb | 4-mana sorcery copying the best creature on either side; ETB creatures make the copy a two-for-one
+C066-021 | 4 6 | high-toughness | 2 mana for an X/X equal to your biggest toughness; often a 3/3 or 4/4, huge with walls
+C066-022 | 3 4 | graveyard-ability | Morph that loots two for three when flipped; card advantage that improves with cards that like being discarded
+C066-023 | 7 8 | artifacts | 5-mana 4/4 flying haste making Treasure each attack; artifact chain tutoring is upside
+C066-024 | 3 5 | cycling | 8-mana 6/6 flier; returning cycled permanents only with a cycling deck
+C066-025 | 5 6 | graveyard | 6-mana 3/2 that reanimates and gains life; a two-for-one, better with fat creatures in the yard
+C066-026 | 5 5 | - | 5 mana, usually a 6/6 or larger on your turn from opponent's untapped lands; big rare body, no needs
+C066-027 | 1 4 | counters | X proliferate sorcery; does nothing without counters already in play
+C066-028 | 2 4 | has:planeswalker+chandra | 4-mana vanilla 3/3; the shock on attack needs a Chandra, which is rare
+C066-029 | 1 5 | artifacts, legendary | 10-mana 7/7 that needs a yard full of historic cards to cost anything reasonable
+C066-030 | 2 5 | death-trigger, tokens | 1-mana draw two for a creature; a card-neutral cost alone, strong with fodder
+C066-031 | 4 4 | - | 4-mana 3/4 menace with incidental 2-damage pings late; solid uncommon body
+C066-032 | 3 4 | discard | 6-mana 5/5 with costly self-recursion that skips your turn; better if discarded early
+C066-033 | 4 4 | - | 2-mana repeatable graveyard hate that draws on creature cards; slow but real late-game card flow
+C066-034 | 3 3 | - | 2-mana 3/1 common; aggressive filler, the rider is nothing
+C066-035 | 3 4 | saboteur | 2-mana +2/+2 flying trick; fine common, pushes a saboteur through
+C066-036 | 5 6 | fliers | Ninjutsu 4 for a 5/4 that makes Treasure and a manifest on combat damage; evasive attackers enable both
+C066-037 | 5 7 | spells | 5-mana 3/3 reach lifelink; each instant or sorcery becomes a 3-damage shock
+C066-038 | 3 5 | has:giant | 2-mana saga, scry 2 and draw; Giants add 2 damage and a discount
+C066-039 | 5 6 | has:creature+not:human | 4-mana 3/5 lifelink; mutating onto a non-Human adds two lifelink Cats
+C066-040 | 6 7 | evasion-granting | 4-mana 4/4 that kills a creature each time it connects; evasion makes it a machine
+C066-041 | 4 4 | - | 7-mana artifact that kills up to three X/1s or shrinks bigger ones; slow repeatable removal
+C066-042 | 4 5 | counters | 2-mana 3/2 rare that grows creatures and taps blockers using counters; more counters, more taps
+C066-043 | 4 4 | - | 4-mana instant exile of a big creature or an enchantment; conditional but answers bombs
+C066-044 | 2 5 | graveyard, death-trigger | 2-mana 1/3 that chains sacrifices up the curve; nothing alone, an engine with fodder
+C066-045 | 4 5 | creatures | Room: 3 mana impulse two, 2 mana attack anthem; card flow alone, more attackers for the anthem
+C066-046 | 3 3 | - | 2-mana instant, 4 to a flier or 3 to face; narrow removal at common
+C066-047 | 3 3 | - | 5-mana 4/4 common with an expensive drain sink; filler body
+C066-048 | 3 3 | - | 2-mana Aura neutering a creature's power with a life tax; soft removal at common
+C066-049 | 3 4 | sac-outlet | 4-mana 3/2 flier that replaces itself on death; outlet makes the card certain
+C066-050 | 2 3 | saboteur | 2-mana +2/+1 menace Aura; card-disadvantage risk, better on a saboteur
+C066-051 | 5 6 | creatures | 4-mana flash anthem 1/3 for white and blue creatures; the more creatures the stronger
+C066-052 | 4 5 | sac-outlet | 7-mana 7/6 trample that kills a random creature on death; expensive common, outlet guarantees value
+C066-053 | 3 4 | tribe-knight | 4-mana 3/4 that taps a blocker; another Knight makes it a stun
+C066-054 | 6 7 | lifegain | 4-mana 4/4 lifelink that grows with life above 20; self-enabling, extra lifegain speeds it
+C066-055 | 2 3 | ramp | 2-mana cantrip with replicate; a mana sink that draws more with spare mana
+C066-056 | 4 5 | creatures | 2-mana 3/1 surveiling on creature ETBs, recurs itself; more creatures, more selection
+C066-057 | 4 5 | evasion-granting | 4 mana for a 1/1 flier that repeats itself through cipher; evasion carriers multiply value
+C066-058 | 4 6 | big-creatures, discard | 5-mana reanimation from any graveyard; fine alone off opponent's yard, strong with fat targets
+C066-059 | 4 4 | - | 5-mana sorcery, 5 to a creature with excess to face; expensive but kills most things
+C066-060 | 5 6 | ramp | X sweeper shrinking toughness; rare one-sided wipe with spare mana
+C066-061 | 3 4 | etb | 4-mana flash clone of your own creature, cycling; ETB creatures make it worth it
+C066-062 | 5 5 | - | 7-mana 6/6 hexproof haste uncounterable, 10/10 kicked; hard-to-answer top end
+C066-063 | 4 5 | fliers | 3-mana sweeper of 2 to nonfliers with flashback; better when your team flies
+C066-064 | 7 8 | graveyard | 6-mana card advantage every upkeep, often free creatures; mythic engine
+C066-065 | 2 3 | tribe-wizard | 2-mana 1/2 flash; Wizardcycling makes it a tutor for Wizards
+C066-066 | 2 4 | artifacts | 2-mana 1/1 flier with unearth; sacrificing artifacts to draw needs fodder
+C066-067 | 4 5 | mill | 4-mana 3/4, escape returns it bigger with an edict; graveyard fuel helps escape
+C066-068 | 2 2 | - | 3-mana 1/1 Force Spike on a stick; weak in Limited
+C066-069 | 4 4 | - | 5-mana 4/4 that steals copies of infected creatures that die; decent rare body
+C066-070 | 3 5 | landfall | 2-mana enchantment growing creatures on land drops; extra land drops double it
+C066-071 | 1 5 | tribe-warrior|klingon, graveyard | 5-mana mass reanimation of Warriors only; nothing without them
+C066-072 | 3 4 | sac-outlet | 9-mana 9/9 that leaves three 3/3s on death; outlet ensures the value
+C066-073 | 5 6 | landfall | 6-mana 6/6 that ramps and pumps another creature on landfall; extra lands add pumps
+C066-074 | 2 6 | multicolor | 7-mana artifact needing WUBRG to repeatedly exile; dead in two colors
+C066-075 | 5 5 | - | 8-mana 8/8 that walls off non-fliers and is unblockable; game-ending if cast
+C066-076 | 4 4 | - | 2-mana 2/2 vigilance mana dork; strong common ramp
+C066-077 | 2 2 | - | 4-mana 3/3 haste common; below rate
+C066-078 | 3 5 | landfall | 3-mana enchantment pumping or removing blockers on landfall; extra land drops make it fire more
+C066-079 | 3 4 | ramp | 4-mana 4/3; team pump needs eight lands
+C066-080 | 4 5 | big-creatures | 4-mana Aura making a creature a repeatable combat pinger; scales with power
+C066-081 | 4 5 | tribe-myr | 5-mana indestructible Myr factory; 2/2 for 5 each turn, more with Myr
+C066-082 | 3 5 | lifegain | 5-mana 4/4 common that drains on lifegain; payoff waits on gain sources
+C066-083 | 2 3 | saboteur | 1-mana +1/+1 flying Aura; cheap evasion, best on a saboteur
+C066-084 | 4 4 | - | Tapped dual with a late investigate sink; fixing plus card flow
+C066-085 | 3 4 | noncreature | 3-mana 2/1 flier with prowess; evasive common, better with spells
+C066-086 | 3 3 | - | 7/7 that costs 15 minus life lost; often castable late, unreliable
+C066-087 | 2 4 | tribe-sliver | 4-mana 2/2 defender that draws; Slivers each draw too but get defender
+C066-088 | 2 4 | creatures | 3-mana team +2/+0 sorcery; needs a wide board to finish
+C066-089 | 3 4 | landfall | Karoo land, card advantage in mana; replays landfall
+C066-090 | 2 3 | etb | 2-mana +1/+3 Aura with self-bounce; bouncing ETB creatures adds value
+C066-091 | 2 2 | - | 2-mana 2/2 bushido common; filler
+C066-092 | 1 2 | etb | Rare Aura that delays its creature's attacks a turn; flicker for ETBs is marginal
+C066-093 | 4 5 | x-spells | 3-mana mana creature that grows; big spells make it a big ramp source
+C066-094 | 7 7 | - | 4-mana permanent steal of any creature, artifact or enchantment; skipped untap is a small price
+C066-095 | 4 6 | artifacts | 3-mana 3/3, artifact spells make flying blockers; payoff waits on artifacts
+C066-096 | 6 8 | artifacts, legendary | 5-mana 4/5 flier; historic spells reanimate permanents each time
+C066-097 | 3 4 | x-spells | 4-mana rock for two colorless; X spells draw a card
+C066-098 | 2 2 | - | 2-mana sorcery delaying a card; card disadvantage
+C066-099 | 2 4 | discard | 1-mana firebreathing defender; attacks only when hellbent
+C066-100 | 3 4 | tap-ability | 2-mana instant +3/+3 untap; good trick, better with tap abilities

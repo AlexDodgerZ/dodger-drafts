@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C097-001 | 2 5 | counters | 2-mana Aura with self-bolster engine; small alone, huge on a counters board
+C097-002 | 2 4 | graveyard | 3-mana 2/3 growing only with three creature cards in yard; self-mill turns it on
+C097-003 | 3 5 | creatures | 2-mana 1/1 fear; makes unblocked attackers 4/1, better wide
+C097-004 | 3 4 | artifacts | 2-mana instant draw two at a card cost; Treasure or Clue fodder makes it real
+C097-005 | 3 4 | graveyard | 2-mana 1/1 deathtouch trades up; mill two feeds graveyard decks
+C097-006 | 5 6 | ramp | X hydra that grows when damaged and evades double blocks; scales with mana, rare threat
+C097-007 | 3 3 | - | 2-mana instant protect with counter and lifelink; good trick common
+C097-008 | 6 7 | saboteur | 5-mana removal that leaves menace Equipment; two-for-one, better on a saboteur
+C097-009 | 2 4 | etb | 1-mana 1/1 that blinks all creatures; resets combat, ETB value
+C097-010 | 4 6 | spells | 2-mana 2/2 lifelink; spell lifelink and recursion of burn
+C097-011 | 5 5 | - | 3-mana flash flier 2/3 with counter for noncreature spells; solid rare
+C097-012 | 3 5 | tribe-zombie|mutant | 3-mana 2/1 undying; lord for Zombies and Mutants
+C097-013 | 4 5 | ramp | 8-mana 7/7 making a Saproling each upkeep; strong but very expensive
+C097-014 | 2 3 | tribe-dwarf | 2-mana instant untap and +2/+2; trick, Dwarf equip bonus
+C097-015 | 4 6 | creatures | X tokens; party draws and pump need a wide board
+C097-016 | 2 5 | tribe-beast | 3-mana 2/2 drawing per Beast; vanilla alone
+C097-017 | 3 3 | - | 2-mana 3/1 with discard indestructible; no gap: the graveyard want is wrong, discarding is its own cost
+C097-018 | 2 3 | tap-ability | 3-mana repeatable tapper at 2 per use; slow
+C097-019 | 3 3 | - | 2-mana 1/3 menace with red firebreathing; fine filler
+C097-020 | 3 4 | has:creature+not:human | 4-mana 3/4 or mutate ramping a land; mutate needs non-Humans
+C097-021 | 2 2 | - | 2-mana 2/2 pro green gold; vanilla bear
+C097-022 | 2 3 | discard | 1-mana 1/1 with scavenge; graveyard counters
+C097-023 | 4 5 | mill | adventure raise dead then a 3/3; two-for-one common, self-mill gives better targets
+C097-024 | 2 4 | has:artifact+mv>=6 | 3-mana 2/2 tutoring expensive artifacts; needs targets
+C097-025 | 3 4 | burn | 7-mana 6/6 fling if bloodthirst; expensive, damage helps
+C097-026 | 3 3 | - | 2-mana bounce with late harmonize; no gap: it reaches its own graveyard, mill adds little
+C097-027 | 2 4 | artifacts | 2-mana 2/2 with restricted mana; artifacts use it
+C097-028 | 3 5 | artifacts | 3-mana 3/3 haste; artifact sac engine
+C097-029 | 3 4 | discard | 3-mana 3/1 recursion, cycling; discard decks recycle it
+C097-030 | 4 7 | tokens, death-trigger | 5-mana 5/5 that never untaps alone; with fodder kills a creature each attack
+C097-031 | 3 4 | counters | 2-mana 1/2 flier; proliferate on hits needs counters
+C097-032 | 3 3 | - | 3-mana 2/2 haste strikes for 4; aggro common
+C097-033 | 1 4 | etb | 5-mana do-nothing alone; repeats ETBs each turn
+C097-034 | 3 6 | spells | 5-mana 3/3; Fractals per spell need instants and sorceries
+C097-035 | 5 6 | attacks-alone | 3-mana 3/3 lifelink growing when alone; strong mythic body
+C097-036 | 3 3 | - | room makes a 1/1 then counters; flexible common
+C097-037 | 3 5 | graveyard | XX tokens at instant; delve needs graveyard
+C097-038 | 3 5 | big-creatures | 5-mana draw with pump; mismatched powers needed
+C097-039 | 5 5 | - | 3-mana 3/3 landfall or a land; MDFC flexible rare
+C097-040 | 3 3 | - | 4-mana 2/2 pay life for counters; slow grower
+C097-041 | 8 8 | - | 4-mana flier that makes 2/2 fliers each turn; bomb alone
+C097-042 | 2 2 | - | 2-mana 1/3 fixer with graveyard hate; no gap: it gets itself to the graveyard by dying
+C097-043 | 4 6 | spells | 3-mana 3/2 menace ward; Pests per spell
+C097-044 | 1 5 | has:land+snow | 12-mana uncastable without snow lands
+C097-045 | 3 5 | second-spell | 3-mana 2/3 drawing on second spell; cheap spells
+C097-046 | 3 3 | - | 3-mana 2/2 flier common; plain
+C097-047 | 3 3 | - | 3-mana 2/3 menace flipping to a bigger body; fine common
+C097-048 | 2 2 | - | 4-mana 1/5 flier wall; weak
+C097-049 | 6 7 | sac-outlet | 6-mana 5/5 flying vigilance persist; bomb-ish
+C097-050 | 5 5 | - | 5-mana instant exile any creature; costly unconditional
+C097-051 | 1 1 | - | haste granter Aura on land; weak
+C097-052 | 3 4 | evasion-granting | 3-mana 2/1 haste growing on hits
+C097-053 | 4 5 | evasion-granting | 3-mana 1/3 deathtouch lifelink loot; great blocker
+C097-054 | 4 6 | has:instant|sorcery+mv<=4 | 6-mana 4/4 recasting a spell; value with removal in yard
+C097-055 | 5 6 | tribe-villain | 3-mana instant tuck any creature, pay 2 life; villains save it
+C097-056 | 3 4 | creatures | 4-mana 3/3 that hits harder wide
+C097-057 | 3 5 | counters | stun two tapped creatures; proliferate counters later
+C097-058 | 3 4 | noncreature | 3-mana 2/1 flying prowess
+C097-059 | 2 4 | equipment | 2-mana 1/1 pro creatures; Equipment carrier
+C097-060 | 4 5 | sac-outlet | GG 2/1 haste undying; sticky
+C097-061 | 2 2 | - | 1-mana scry and slow draw two; filler
+C097-062 | 3 4 | saboteur | 1-mana +2/+2 flying trick; finishes attacks
+C097-063 | 7 7 | - | Sword: +2/+2 protection and card advantage; premier Equipment
+C097-064 | 4 5 | treasure | 3-mana bite; Treasure boosts damage
+C097-065 | 3 5 | big-creatures | 1-mana repeatable fight engine; strong with big bodies
+C097-066 | 4 5 | spells | 5-mana 5/4 gold uncommon copying spells
+C097-067 | 6 7 | saboteur | 6-mana walker drawing two or making a creature unblockable; saboteurs cash the +2
+C097-068 | 2 4 | graveyard | 3-mana creature recursion to top; slow
+C097-069 | 3 4 | saboteur | 3-mana sorcery two counters and unblockable
+C097-070 | 5 6 | colorless-mana | 6-mana 5/5 pinger untapping each turn; powerful
+C097-071 | 2 2 | - | 4-mana tithe; little in two-player
+C097-072 | 3 5 | graveyard | 6-mana instant draw scaling with varied yard
+C097-073 | 6 7 | heroic | 4-mana 4/4 flier that blanks enemy fliers; targeted spells give flying to the team
+C097-074 | 3 5 | graveyard | mana rock that later reanimates each upkeep
+C097-075 | 6 6 | - | 9-mana 12/12 indestructible trample; game-ending
+C097-076 | 3 5 | graveyard | loot Equipment; craft into a copy of a big creature
+C097-077 | 4 6 | has:elemental | 5-mana 5/5 vigilance trample haste; Elemental recursion
+C097-078 | 4 5 | has:goblin|goblin_token+sacrifice | 4-mana three bodies; sac Goblins pumps
+C097-079 | 5 5 | - | 7-mana 6/6 flier; mill irrelevant mostly
+C097-080 | 3 4 | sac-outlet | 3-mana 2/1 fetching two lands on death; value
+C097-081 | 3 5 | tokens, death-trigger | 3-mana 2/3 sac-draw outlet
+C097-082 | 3 4 | death-payoff | black land with late connive; deaths fuel it
+C097-083 | 3 5 | lifegain | 3-mana 2/2 menace growing with lifegain
+C097-084 | 5 6 | tribe-angel | 5-mana 4/4 flying vigilance Angel, edict on Angel death
+C097-085 | 2 3 | saboteur | 1-mana cantrip can't-block
+C097-086 | 5 5 | - | 4-mana 4/5 with deathtouch and hexproof; strong rare
+C097-087 | 4 5 | has:gate | 4-mana 4/4 menace ward-9; Gate digging
+C097-088 | 2 4 | creatures | team haste; aggro creature deck
+C097-089 | 2 2 | - | 4-mana 2/4 flying for U; filler artifact
+C097-090 | 3 4 | etb | slow mass bounce enchantment
+C097-091 | 1 3 | heroic | 1-mana 1/1 hexproof; Aura carrier
+C097-092 | 2 3 | ramp | X lifegain mill; weak
+C097-093 | 3 4 | has:wizard | 4-mana flash flier looter
+C097-094 | 3 4 | mill | 3-mana 2/2 deathtouch; mill lifegain
+C097-095 | 4 6 | artifacts | 5-mana 3/5 flier copying artifacts
+C097-096 | 3 4 | counters | 3-mana 3/3 finding a land or proliferating
+C097-097 | 2 3 | saboteur | 1-mana +1/+1 flying trick
+C097-098 | 1 3 | card:Hedron_Alignment | alt-win is unreal; scry engine
+C097-099 | 6 7 | tribe-dinosaur | 8-mana wipe plus 7/7; Dinosaurs survive it
+C097-100 | 2 5 | tokens, death-trigger | 1-mana sac-draw outlet; needs fodder

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B146-001 | 2 3 | artifacts | 1-mana 1/1 whose modular counter moves to another artifact creature; small body, slight artifact bonus
+B146-002 | 1 1 | - | 1-mana 2/1 that can't attack alone; a poor blocker with a real drawback
+B146-003 | 3 3 | - | 1-mana 1/1 that grows a counter each turn with spare mana; slow but a real mana sink
+B146-004 | 2 3 | graveyard-ability | 1-mana 0/4 wall that mills itself; a cheap blocker that feeds graveyard cards
+B146-005 | 2 2 | - | 1-mana 1/1 haste with semi-evasion and a 3-life sacrifice; aggressive filler only
+B146-006 | 2 2 | - | 1-mana 1/1 flier; the spell lock rarely matters in Limited, rare reads like a common
+B146-007 | 1 4 | has:land+snow | 1-mana 2/2 that can only be cast with snow mana; uncastable without snow sources
+B146-008 | 2 2 | - | 1-mana 0/2 scry 1 that becomes a 1/1 token; low-impact filler
+B146-009 | 2 3 | counters | 1-mana 1/1 whose counters pass on death; better when counters pile onto it
+B146-010 | 1 2 | has:creature+red | 1-mana 1/1 granting haste to red creatures for 2; marginal even with them
+B146-011 | 1 1 | - | 1-mana 1/2 with information only; no gap: seeing morphs adds nothing real
+B146-012 | 2 2 | - | 1-mana 0/3 blocker that later trades 6 mana for 3 damage; slow but flexible
+B146-013 | 2 2 | - | 1-mana 0/3 that becomes a 2/3 flier for 4 each turn; clunky mana sink
+B146-014 | 1 3 | tribe-sliver | 1-mana vanilla 1/1; only a body for Sliver lords
+B146-015 | 1 1 | - | 1-mana 1/1 that sacrifices for one counter; negligible
+B146-016 | 1 3 | card:Myr_Servitor | 1-mana 1/1; with copies they keep returning each other
+B146-017 | 1 1 | - | 1-mana 0/2; no gap available: mutate has no need tag, alone it is a weak blocker
+B146-018 | 2 4 | tokens, creatures | 1-mana 0/1 evasive battle cry; pumps a wide attacking board, nothing alone
+B146-019 | 1 2 | sac-outlet | 1-mana 1/1 that leaves a counter on death; tiny value with an outlet
+B146-020 | 2 2 | - | 1-mana 1/2 with protection from gold cards; minor incidental value
+B146-021 | 2 2 | - | 1-mana 2/2 defender that becomes a flier for 6; slow mana sink
+B146-022 | 1 3 | tribe-any | 1-mana 1/1 changeling; only a body for tribal payoffs
+B146-023 | 2 4 | defender | 1-mana 0/3 defender that lets walls attack for their toughness; real with defenders
+B146-024 | 2 3 | graveyard-ability | 2-mana 1/3 surveil 2; decent blocker with selection, feeds graveyard cards
+B146-025 | 3 3 | - | 2-mana 2/2 that can fly for 2 and hoses graveyards; flexible filler
+B146-026 | 2 6 | artifacts | 2-mana 1/1 that eats artifacts to grow; a strong engine only with artifact fodder
+B146-027 | 2 3 | evasion-granting | 2-mana 1/1 that grows on player damage; needs to connect
+B146-028 | 2 3 | artifacts | 2-mana 1/1 flier with modular; evasive chip with artifact upside
+B146-029 | 2 3 | artifacts | 2-mana 1/3 restricted mana for artifacts and abilities; blocks well, ramps with artifacts
+B146-030 | 2 2 | - | 2-mana 2/1 that sets up a land draw; plain filler
+B146-031 | 2 2 | - | 2-mana effective 1/1 that slowly removes its counters; poor rate
+B146-032 | 2 3 | vehicles | 2-mana 2/1 with a lifegain tap trigger; crewing adds life, minor bonus
+B146-033 | 3 5 | artifacts | 2-mana 1/3 artifact lord with a late copy ability; good with artifact creatures
+B146-034 | 4 4 | - | 2-mana 3/1 that exerts to be unblockable and scry; strong aggressive uncommon
+B146-035 | 2 3 | devotion-U | 2-mana 1/3 defender, 3/3 with an Island; better in blue
+B146-036 | 2 2 | - | 2-mana 2/1 that sets up a land draw; plain filler
+B146-037 | 2 2 | - | 2-mana 0/4 defender reach; stops fliers, does nothing else
+B146-038 | 1 4 | discard | 2-mana 2/1 that turns discards into card plays; nothing without discard outlets
+B146-039 | 1 3 | artifacts | 2-mana 1/1 that cheats an artifact for 4; needs big artifacts to matter
+B146-040 | 1 2 | charge-counters | 2-mana 1/1 charge-counter adder; useless without charge artifacts
+B146-041 | 2 2 | - | 2-mana 0/4 defender that gives the team haste; blocker with a niche
+B146-042 | 3 5 | has:artifact+creature | 2-mana 2/2 granting afflict 3 to artifact creatures; punishes blocks with an artifact team
+B146-043 | 2 4 | has:artifact+creature | 2-mana 2/1 skulk that grows with attacking artifact creatures
+B146-044 | 2 3 | graveyard-ability | 2-mana 2/1 surveil 1 with a graveyard recycler; filler, slight graveyard value
+B146-045 | 2 2 | - | 2-mana 2/2 whose mana burst costs the hand; a bear in Limited, rare reads common
+B146-046 | 2 2 | - | 2-mana 1/3 trickle lifegain; defensive filler
+B146-047 | 3 4 | sac-outlet | 2-mana 2/1 with graveyard hate and a paid discover 4 on death; real value
+B146-048 | 2 3 | poison | 2-mana 2/1 toxic 1 that sets up a land; poison adds a bit
+B146-049 | 2 2 | - | 2-mana 2/2 with symmetric scry; vanilla-level filler
+B146-050 | 2 4 | has:creature+colorless | 2-mana 2/1 that copies the stats of entering colorless creatures
+B146-051 | 2 3 | tribe-dragon | 2-mana 2/1 land setup, real ramp with a Dragon
+B146-052 | 3 4 | sac-outlet | 2-mana 1/1 that comes back as a 4/4 haste after dying; resilient value
+B146-053 | 1 2 | has:creature+black | 2-mana 2/1 granting wither to black creatures; marginal
+B146-054 | 3 3 | - | 2-mana 1/3 surveil and any-color mana; blocks and fixes
+B146-055 | 2 3 | sac-outlet | 2-mana 2/2 with symmetric draw on death; bear filler
+B146-056 | 3 4 | sac-outlet | 2-mana 0/4 wall leaving a Treasure; good defensive common
+B146-057 | 2 3 | discard | 2-mana 1/3 fixer that later exiles a graveyard card; better if binned early
+B146-058 | 4 5 | noncreature | 2-mana 1/1 flier mana dork with fixing; surveils with noncreature spells
+B146-059 | 2 3 | discard | 2-mana 2/1 that makes a Treasure from the graveyard; better if discarded
+B146-060 | 3 3 | - | 2-mana colorless mana creature; ramp from 2 to 4
+B146-061 | 2 2 | - | 2-mana 1/2 flier vigilance; small evasive filler
+B146-062 | 2 4 | poison | 2-mana 1/1 infect that grows when blocked; needs a poison deck
+B146-063 | 2 4 | has:creature+colorless, colorless-mana | 2-mana 2/2 colorless lord; needs colorless mana and creatures
+B146-064 | 1 3 | has:artifact+creature | 2-mana 1/1 regenerating artifact creatures; nothing without them
+B146-065 | 1 1 | - | 2-mana 2/1 with an expensive pump; below rate
+B146-066 | 2 2 | - | 2-mana 1/3 that shuts off ETB triggers for both; a blocker in Limited
+B146-067 | 3 4 | sac-outlet | 2-mana 2/2 persist pinger costing a discard; repeatable removal of small creatures
+B146-068 | 3 3 | - | 2-mana 0/4 wall that later tucks any creature for 6; slow removal
+B146-069 | 1 4 | discard, opp-discard | 2-mana 5/5 that can't fight until a hand is empty; needs hand-emptying
+B146-070 | 1 3 | gold | 2-mana 2/1 growing on gold spells; vanilla without them
+B146-071 | 3 3 | - | 2-mana colorless mana creature; ramp
+B146-072 | 2 2 | - | 2-mana 2/2 giving both players Treasure on attack; symmetric
+B146-073 | 2 4 | activated-ability | 2-mana 2/2 copying activated abilities; good with ability creatures
+B146-074 | 2 5 | tribe-any | 2-mana 2/1 tribal counter lord; strong with a tribe
+B146-075 | 3 4 | graveyard-ability | 2-mana mana dork that mills itself; ramp plus graveyard feed
+B146-076 | 1 2 | card:Power_Plant_Worker, card:Tower_Worker | 2-mana 2/1 gaining 1 life; set of three barely matters
+B146-077 | 1 4 | equipment, auras | 2-mana 1/1 grown by Auras and Equipment, leaving Junk; nothing alone
+B146-078 | 3 4 | counters | 2-mana 1/1 that pings for 1; more shots with extra counters
+B146-079 | 3 4 | poison | 2-mana 2/1 toxic fixer; poison deck adds
+B146-080 | 1 3 | artifacts | 2-mana 1/1 returning an artifact on death; needs artifacts
+B146-081 | 2 3 | sac-outlet | 2-mana 1/1 leaving a 1/1; sticky chump fodder
+B146-082 | 1 5 | has:creature+ramp | 2-mana 5/6 castable only with creature mana; dead without dorks
+B146-083 | 2 3 | sac-outlet, poison | 2-mana 1/1 infect that shrinks a creature on death; deters attacks
+B146-084 | 2 2 | - | 2-mana 1/2 flier gaining 2 and setting up a land; filler
+B146-085 | 2 2 | - | 2-mana 2/1 changeling findable by land searches; quirky bear
+B146-086 | 3 4 | multicolor | 2-mana 0/2 flying mana dork of any color; ramp and fixing
+B146-087 | 2 3 | card:Page,_Loose_Leaf | 2-mana 0/2 mana dork; copies dig for spells
+B146-088 | 1 1 | - | 2-mana 1/3 whose color change does nothing in Limited
+B146-089 | 2 3 | sac-outlet | 2-mana 2/1 that replaces itself for 2 when it leaves; decent filler
+B146-090 | 2 4 | artifacts | 2-mana 1/1 ward 2 that grows with artifact spells
+B146-091 | 3 4 | sac-outlet | 2-mana 1/1 that shocks on death; deters attacks, good with outlets
+B146-092 | 2 2 | - | 2-mana 2/1 naming an activated ability; mostly a bear in Limited
+B146-093 | 2 2 | - | 2-mana 1/1 flier with filtering mana; weak
+B146-094 | 1 3 | has:card+exhaust | 2-mana 0/4 defender with ability-only mana; needs exhaust cards
+B146-095 | 2 4 | poison | 2-mana infect mana dork; poison decks want it
+B146-096 | 2 2 | - | 2-mana 2/1 with costly fixing; filler
+B146-097 | 2 3 | has:town | 2-mana 0/4 flier that ramps lands from hand; Towns give it power
+B146-098 | 4 5 | evasion-granting | 2-mana 2/1 deathtouch with squad copies late; flexible, Mutagen on hits
+B146-099 | 2 3 | sac-outlet | 2-mana 2/2 symmetric draw on death; bear filler
+B146-100 | 2 2 | - | 2-mana 1/3 once-per-turn fixer; filler

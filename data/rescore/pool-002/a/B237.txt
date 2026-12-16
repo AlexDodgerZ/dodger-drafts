@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B237-001 | 3 3 | - | Flash umbra armor saves a creature once, or a weak pseudo-pacifism on a stolen creature
+B237-002 | 2 3 | has:creature+mv>=6 | +1/+2 vigilance Aura that returns on big creatures entering
+B237-003 | 3 4 | saboteur | 2 mana for a 1/1 Hero that flies on your turn; equip 4 is steep
+B237-004 | 2 3 | tribe-human | +2/+1 Equipment; equip 1 only for Humans, otherwise slow
+B237-005 | 2 3 | tokens | 3 mana per bolster counter: a slow mana sink
+B237-006 | 2 2 | - | +0/+4 umbra armor Aura: purely defensive
+B237-007 | 3 3 | - | Scry 2, 2 life, then a 3/3 first striker: slow but full value for 2
+B237-008 | 1 4 | artifacts | Artifact-only mana and artifact recursion: nothing without artifacts
+B237-009 | 4 4 | - | Flash cantrip granting +1/+0 and flying: low-risk evasion
+B237-010 | 2 2 | - | Lifelink umbra armor that moves for 2: protective, low impact
+B237-011 | 1 4 | etb | 4-mana flicker of its own creature; needs enters triggers or Auras
+B237-012 | 1 1 | - | Land that prevents 1 damage per turn: near useless
+B237-013 | 5 6 | legendary | 2-mana anthem; legends get +2/+1 and ward
+B237-014 | 3 5 | tokens | Token anthem plus a 4-damage combat cycling mode
+B237-015 | 6 6 | - | 2-mana exile creature MV 3 or less: efficient answer
+B237-016 | 2 5 | counters | Aura scaling with counters elsewhere, slow bolster alone
+B237-017 | 1 1 | - | Symmetric draw for 3 mana with an odd Treasure trigger: little use one-on-one
+B237-018 | 5 6 | creatures | 2 mana for a 2/2 that draws on attacks alongside another creature
+B237-019 | 3 4 | artifacts | 2-mana artifact that becomes a 2/2 flier for W: dodges sorcery removal
+B237-020 | 4 4 | - | +1/+1 Aura that taps a blocker each attack: strong pressure for 2
+B237-021 | 1 3 | enchantments | Shroud for your enchantments: protects an Aura deck only
+B237-022 | 4 4 | - | Equip W, grows the attacker and taps a blocker each attack
+B237-023 | 1 4 | lifegain | Needs 3 life in a turn to make a 2/2 flier
+B237-024 | 2 4 | removal | Pays 1 for a 1/1 flier when their creatures die; needs removal
+B237-025 | 2 2 | - | 3 mana to phase out your creature: a slow protection tool
+B237-026 | 2 2 | - | +0/+2 damage prevention: defensive filler
+B237-027 | 5 5 | - | 2-mana pacifism that blanks abilities; the creature needs four turns to escape
+B237-028 | 2 2 | - | +1/+5 Aura: makes a wall
+B237-029 | 4 4 | - | 2-mana pacifism; the 7-mana escape gives them a card
+B237-030 | 4 6 | has:creature+white | 2-mana anthem for white creatures; better with tokens
+B237-031 | 2 4 | extra-draw | Slow 4/4 flier from four draws; needs extra card draw
+B237-032 | 3 4 | saboteur | +1/+0 flying on your turn, attaches free on entry
+B237-033 | 3 3 | - | 2-mana 2/2 vigilance with scry 2 when it leaves
+B237-034 | 5 6 | creatures | X Soldiers then an Equipment that scales with them: two cards in one
+B237-035 | 2 4 | tokens, artifacts | Attacks-alone pump by nonland permanents; needs a wide board
+B237-036 | 2 2 | - | Flash +1/+2 Aura: a weak trick
+B237-037 | 3 3 | - | +2/+0 that makes a toxic Mite each attack; equip 3 is slow
+B237-038 | 1 1 | - | All creatures become tokens: no real effect
+B237-039 | 2 5 | tokens | Token anthem: nothing without tokens
+B237-040 | 4 5 | creatures | Peek and exile their best card; flips into team counters and protection
+B237-041 | 7 7 | - | 2-mana exile any creature: premium common removal
+B237-042 | 2 2 | - | Slow card storage engine: no advantage
+B237-043 | 2 2 | - | First-strike Aura castable free by tapping a creature
+B237-044 | 4 6 | creatures | Attack counters, lifegain, then team counters per spell: grows with a wide board
+B237-045 | 3 5 | creatures | Repeatable team pump: mana sink for wide boards
+B237-046 | 2 5 | creatures | Station-hungry anthem; flying lifelink 3/5 needs many creatures tapped
+B237-047 | 4 4 | - | 4/4 Angels every turn if you avoid life loss for four turns: slow but game-winning
+B237-048 | 2 3 | creatures | Team +0/+1 or morph creature: weak
+B237-049 | 3 4 | death-trigger | +2/+2 Aura; flying needs sacrificing a permanent
+B237-050 | 3 3 | - | Tapped mana rock: ramps from 2 to 4
+B237-051 | 4 6 | devotion-W | X lifelink tokens; devotion upkeep Demons need many white pips
+B237-052 | 3 5 | morph | Repeatable manifest mana sink; face-up lifegain with morphs
+B237-053 | 1 4 | artifacts | Charge per artifact spell, then Borg tokens: blank alone
+B237-054 | 3 5 | artifacts, enchantments | Two pumps then a body scaling with artifacts and enchantments
+B237-055 | 3 5 | creatures | Pays W for attacking tokens per attacker: wide attacks feed it
+B237-056 | 2 4 | big-creatures | Aura leaving X tokens on death; needs a big creature
+B237-057 | 3 5 | tokens | Scry and oil on deaths, draw cards; tokens and outlets feed it
+B237-058 | 3 3 | - | 1/1 flier plus a minor pump: two-for-one-ish
+B237-059 | 1 1 | - | Symmetric land ramp for the player behind: minor
+B237-060 | 3 4 | big-creatures | Fetches a Plains; stations into a flier with big creatures
+B237-061 | 3 3 | - | 2-mana 2/2 flier once they cast a creature
+B237-062 | 3 3 | - | Grows the attacker and gains 10: good racing tool
+B237-063 | 4 4 | - | 2/1 reach, a counter, then double strike: three small effects for 2
+B237-064 | 3 5 | has:hero | Scry, card or free Hero, team counters
+B237-065 | 7 7 | - | 2-mana exile creature or planeswalker, needs only a basic land
+B237-066 | 3 3 | - | Gives them three tokens and taxes attacks: a stall piece
+B237-067 | 5 5 | - | 2-mana can't attack or block: classic common removal
+B237-068 | 2 2 | - | Flash +0/+2: weak defensive trick
+B237-069 | 5 5 | - | 2-mana pacifism that later exiles and makes an Ally
+B237-070 | 5 5 | - | 2-mana pacifism that also stops activated abilities, hits artifacts
+B237-071 | 3 3 | - | Delayed symmetric wrath: a stall breaker you control the timing of loosely
+B237-072 | 5 5 | - | 2-mana pacifism plus abilities, hits planeswalkers
+B237-073 | 3 3 | - | Cantrip artifact with 3 life
+B237-074 | 2 4 | etb | Repeatable flicker of your own creatures; needs enters triggers
+B237-075 | 6 6 | - | Exiles one permanent for 4, two for 6: flexible scaling removal
+B237-076 | 2 5 | tribe-any | Tribal anthem; blank without a shared type
+B237-077 | 5 5 | - | 2-mana pacifism plus abilities, hits artifacts
+B237-078 | 5 5 | - | 2-mana Aura turning a creature into an abilityless 0/1
+B237-079 | 3 4 | devotion-W | Two Plains to hand plus a Plains-scaling pump
+B237-080 | 2 2 | - | +0/+3 with phasing protection: defensive
+B237-081 | 5 5 | - | X flying Vehicle making tokens on entry and attack: scales well
+B237-082 | 3 3 | - | Cantrip lifelink Aura
+B237-083 | 2 2 | - | Redirects all damage to one creature: niche
+B237-084 | 5 6 | tapper | 2-mana flash exile of a tapped creature: hits attackers
+B237-085 | 3 3 | - | Disenchant on a stick: main-deckable but narrow
+B237-086 | 3 3 | - | Flash +1/+2 vigilance with lifelink
+B237-087 | 6 6 | - | +2/+2 Equipment making 4/4 Angels when attacking a leader: mythic finisher
+B237-088 | 2 3 | creatures | Team vigilance: low impact
+B237-089 | 2 5 | tribe-any | Symmetric tribal anthem; blank without a type
+B237-090 | 6 6 | - | Exiles any nonland permanent and buffs your creature with lifelink and ward
+B237-091 | 2 3 | tribe-knight | Flash +0/+2 vigilance; free attach on Knights
+B237-092 | 6 6 | - | 2-mana exile creature MV 3 or less: efficient
+B237-093 | 3 5 | poison | Free Mite per upkeep for 1 life; corrupted lifelink with poison
+B237-094 | 3 4 | saboteur | +1/+1 flying Aura that can return to hand
+B237-095 | 4 4 | - | 2-mana 3/3 flying Vehicle crew 2: efficient
+B237-096 | 4 4 | - | Taxes their best permanent each upkeep: slows bombs
+B237-097 | 3 3 | - | +1/+1 vigilance that leaves a manifest
+B237-098 | 1 4 | tribe-bird | Bird anthem from dead Birds: nothing alone
+B237-099 | 3 3 | - | Stops a creature attacking you or blocking: soft removal
+B237-100 | 3 4 | auras | +2/+2 Aura that later recurs an Aura or Equipment

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C011-001 | 5 6 | artifacts | 5-mana instant unconditional kill; life rider is minor, artifacts add a little gain
+C011-002 | 5 8 | tribe-goblin | 6-mana 4/4 alone; with Goblins it dumps several bodies and swings huge
+C011-003 | 5 6 | tokens, death-trigger | 1 mana with fodder, 5 mana otherwise: flexible unconditional sorcery kill
+C011-004 | 3 4 | discard | 3-mana 2/3 with a rummage adventure and sink; mild value, madness/graveyard decks like the loots
+C011-005 | 4 5 | tribe-zombie | 2-mana instant bounce of any nonland permanent; Zombie turns it into a two-for-one
+C011-006 | 3 3 | - | 5-mana 5/5 artifact; five-color draw ability is unreachable in a two-color deck, no gap: fixing only
+C011-007 | 4 4 | - | 6-mana 3/3 flier with four keywords; races and stalls well but small for its cost
+C011-008 | 3 5 | tribe-human | 3-mana 3/2; attack pump only matters with several Humans
+C011-009 | 6 7 | tokens | 3-mana 3/3 that makes a token every attack and draws a card each time: card engine on curve
+C011-010 | 3 4 | devotion-W | 2-mana 2/2; becomes 3/2 first striker with a red or white permanent
+C011-011 | 2 3 | drain | 1-mana 1/1, 2/2 with bloodthirst and some evasion; weak body
+C011-012 | 6 6 | - | 6-mana 9/9 that wins nearly every combat; no gap: evasion only a slight bonus
+C011-013 | 3 4 | reanimation | 3-mana 2/2 that pumps by discarding creatures; card disadvantage unless reanimating
+C011-014 | 3 5 | discard, sac-outlet | 2-mana spellshaper turning cards into 1/1s that ping on death; madness and sac decks love it
+C011-015 | 3 4 | artifacts | 4-mana sorcery draw three, discard one unless waterbending; fine card advantage
+C011-016 | 3 4 | tokens | 2-mana 2/1 that grows briefly when creatures enter; token decks trigger it more
+C011-017 | 3 4 | evasion-granting | 3-mana 3/2 trample that makes Blood on hit; average body
+C011-018 | 3 5 | tokens | 3-mana team +2/+1 sorcery; good finisher only with a wide board
+C011-019 | 6 6 | - | 2-mana instant 5 damage to attacker/blocker plus an extra-combat half: flexible rare removal
+C011-020 | 5 6 | sac-outlet | 3-mana 3/3 trample making symmetrical Plants and growing; sac outlets turn tokens into counters
+C011-021 | 2 5 | noncreature | 2-mana Class; rummaging, cost reduction and burn boost only pay off with many noncreature spells
+C011-022 | 3 4 | tribe-spirit | 5-mana 2/3 flier, overcosted; soulshift adds value only with Spirits
+C011-023 | 3 5 | graveyard | 5-mana 3/3 pumping to 6/6 only with seven cards in graveyard; below rate alone
+C011-024 | 4 5 | etb | 2-mana 2/3, or late a body plus two reach 2/1s and 3 life; bouncing an ETB creature adds value
+C011-025 | 5 6 | x-spells | X pings split among creatures; wipes small boards; more mana kills more
+C011-026 | 6 7 | counters | 5-mana 4/4 vigilance trample that grows attackers and draws; counters decks draw more
+C011-027 | 2 4 | has:gate | 8-mana 8/8 with evasion; unplayable cost without Gates
+C011-028 | 4 6 | has:creature+mv>=4, sac-outlet | 4-mana 4/3 or blitz draw, leaves two tokens on death; sac outlets and big creatures repeat it
+C011-029 | 7 7 | - | 6-mana 6/6 flier with repeatable draw-and-grow sink: bomb-level finisher
+C011-030 | 3 4 | x-spells | Costs two lands for a three-mana land; tempo loss, X spells use the burst
+C011-031 | 2 2 | - | 7 mana, 10 damage and 10 life with no board effect; finisher at best
+C011-032 | 6 7 | creatures | 6-mana 7/7 vigilance menace that pumps the team for a lethal alpha strike
+C011-033 | 6 7 | has:card+mv>=5 | 5-mana flash 4/5 flier; cost reduction on big spells is a bonus
+C011-034 | 4 5 | big-creatures | 2-mana instant fight with a counter for big creatures; good removal with big bodies
+C011-035 | 1 2 | graveyard | 2-mana 0/4 wall with a graveyard-recycling ability; defensive and slow
+C011-036 | 3 5 | big-creatures | 8-mana 5/5 trample discounted by your biggest power; cheap only with big creatures
+C011-037 | 2 4 | x-spells | Symmetric ramp helps both players; landfall decks get value from many lands
+C011-038 | 3 5 | tokens | 6-mana 3/3 flier with convoke and devour; tokens make it big and cheap
+C011-039 | 2 4 | artifacts | 2-mana 2/2 vigilance; artifacts give minor pumps
+C011-040 | 3 6 | extra-draw | 1-mana 3/3 that taps itself each upkeep; mostly a blocker unless you draw twice per turn
+C011-041 | 3 4 | tribe-elemental | 4-mana 2/4, attacks as 3/4; Elementals add power
+C011-042 | 5 6 | big-creatures | 2-mana flexible instant, kicked it counters, gains and fights; big creatures make the fight and life better
+C011-043 | 3 5 | sac-outlet | 4-mana threaten plus Powerstone; sac outlets make it removal
+C011-044 | 3 3 | - | 2-mana 2/1 that can fly for 2 life; aggressive filler
+C011-045 | 4 5 | devotion-B | 2-mana 2/2 first strike; becomes 3/2 if any black permanent exists
+C011-046 | 2 3 | equipment | Equip 1 for +1/+1 and haste; marginal filler
+C011-047 | 3 4 | graveyard | 4-mana 2/5 that becomes 4/5 with four permanents in the graveyard
+C011-048 | 4 5 | lifegain | 2-mana equipment +1/+1 lifelink with a rummage on entry; fine value
+C011-049 | 4 5 | tribe-wizard | 2-mana Aura making a pinger; Wizards double the damage
+C011-050 | 3 5 | day-night | 3-mana mana rock with a slow loot cycle; day-night cards make it better
+C011-051 | 6 7 | etb | 6-mana sorcery: draw five, or copy a creature plus bounce everything; flexible mythic
+C011-052 | 4 5 | energy | 2-mana +3/+3 equipment that taps the creature and pays energy to untap; works a few turns alone
+C011-053 | 5 6 | tribe-dragon | 2-mana 4 damage to creature or walker, sorcery speed; Dragons give flash
+C011-054 | 4 6 | spells | 5-mana 3/5 that copies first instant and sorcery each turn at the cost of giving cards
+C011-055 | 3 6 | graveyard | 4-mana reanimation; good only with a strong creature in the yard
+C011-056 | 4 5 | sac-outlet | 3-mana flash 2/2, bigger if creatures died this turn
+C011-057 | 6 7 | has:creature+colorless | 4-mana 3/4 that cloaks a card each combat: free 2/2 ward bodies every turn
+C011-058 | 2 4 | tokens | 1-mana 1/1 that sacs to pump the team; good only wide
+C011-059 | 4 5 | saboteur | Untapped black source with unblockable activation; saboteurs make it better
+C011-060 | 5 6 | tokens | 4-mana three bodies for 5 power; first strike for tokens is a bonus
+C011-061 | 2 3 | discard | 3-mana 2/2 with a Blood token; weak filler
+C011-062 | 3 4 | sac-outlet | 3-mana 3/2 that finds a land on death; minor value
+C011-063 | 4 6 | spells | 3-mana 1/1 that tutors a cheap instant or sorcery; quality depends on the targets
+C011-064 | 2 5 | graveyard | 2-mana */* scaling with creatures in your graveyard; small alone
+C011-065 | 3 4 | graveyard | 1-mana Blood plus late return of two creatures: slow card advantage
+C011-066 | 5 6 | sac-outlet | 3-mana 4/2 trample that threatens small creatures each turn; sac outlets make steals permanent
+C011-067 | 4 5 | burn | 4-mana 4/3 that grows from red damage; burn stacks counters
+C011-068 | 3 3 | - | 3-mana +3/+1 trample instant with a rummage; no gap: learn alone is a loot
+C011-069 | 2 3 | devotion-R | 2-mana haste equipment; grows red creatures slowly
+C011-070 | 3 4 | tokens | 2-mana 1/3 flier with an expensive team pump
+C011-071 | 3 3 | - | 5-mana 4/5 that grants haste twice; slightly above vanilla
+C011-072 | 4 5 | evasion-granting | 3-mana 2/2 or equipment that draws on hits; evasion makes it a card engine
+C011-073 | 6 7 | tribe-spider | 6-mana 8/8 deathtouch ward; Spiders spread deathtouch
+C011-074 | 2 4 | counters | X instant counters plus hexproof; protects a modified team
+C011-075 | 6 7 | creatures | 6-mana 5/5 flier making attackers indestructible: strong finisher
+C011-076 | 3 4 | sac-outlet | 3-mana 1/1 with a 3-damage death trigger; trades well, sac outlets aim it
+C011-077 | 4 6 | graveyard | 3-mana saga ending in reanimation with flying; needs a good target
+C011-078 | 4 6 | second-spell | 3-mana 2/2 flier vigilance; token factory only with two spells a turn
+C011-079 | 5 6 | creatures | 4-mana two 1/1s plus a 4/4 flier vehicle that stations; artifact creatures add value
+C011-080 | 3 4 | discard | 3-mana 2/3 symmetric discard; madness decks like it
+C011-081 | 3 3 | - | 3-mana 3/2 with a free pump-and-gain copy: small two-in-one value
+C011-082 | 3 3 | - | 3-mana cantrip combat trick for all opponents; filler
+C011-083 | 3 4 | saboteur | 2-mana equipment granting flying; saboteurs turn it into card advantage
+C011-084 | 4 6 | big-creatures | 4-mana 3/3 trample growing per creature spell; burns on big spells
+C011-085 | 2 4 | etb | 3-mana hasty token copy for a turn; ETB or sac decks get value
+C011-086 | 2 3 | - | 8 mana enchantment that only matters if the game goes long; no gap: ramp only
+C011-087 | 6 6 | - | X flash flier vigilance that draws half X; scales well
+C011-088 | 3 5 | tribe-pirate | 4-mana 3/2; Pirate attack pump needs Pirates
+C011-089 | 2 5 | creatures | 7-mana */* sum of other creatures' mana value; tiny without a board
+C011-090 | 4 6 | creatures | 5-mana enchantment: counters per creature spell, bears per land
+C011-091 | 3 4 | graveyard | 2-mana raise dead with a two-card mode
+C011-092 | 5 6 | fliers | X instant sweeper hitting players too; fliers survive it
+C011-093 | 3 3 | - | 2-mana +4/+2 trample instant; ordinary trick
+C011-094 | 2 3 | second-spell | 3-mana 3/2 with foretell and minor lifegain
+C011-095 | 4 5 | evasion | 5-mana 4/5 drawing when non-Humans connect; evasion makes draws reliable
+C011-096 | 2 3 | artifacts | 2-mana 2/1 lifelink; artifacts give small pumps
+C011-097 | 2 4 | artifacts | 3-mana 2/2 growing when artifacts die; sacrificed artifacts power it
+C011-098 | 2 4 | tokens | 3-mana 1/3 trample haste doubling power per entering creature
+C011-099 | 5 6 | has:creature+first_strike | 3-mana 1/4 double strike with team pumps; first strikers multiply the attack bonus
+C011-100 | 7 7 | - | 5-mana 4/4 flier that permanently makes creatures 5/5 or gains 3 each attack

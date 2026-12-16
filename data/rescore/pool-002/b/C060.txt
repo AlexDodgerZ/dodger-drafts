@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C060-001 | 3 4 | evasion-granting | 6-mana 3/1 first strike regenerator; random discard on hits needs evasion
+C060-002 | 3 5 | counters | 2-mana artifact handing out two counters, refilled when countered creatures die
+C060-003 | 4 6 | tokens | 3-mana instant 5 damage at the cost of a creature; tokens make it clean removal
+C060-004 | 6 7 | noncreature | 5-mana 4/4 flying lifelink saga making 1/2 lifelinkers, copied by noncreature spells
+C060-005 | 4 5 | multicolor | 4-mana 4/3 flier; free-cost text needs five colors
+C060-006 | 5 6 | etb | 6-mana artifact drawing each turn and making 3/3 copies; ETB creatures double up
+C060-007 | 1 4 | artifacts | 1-mana */* usually 0/0; artifacts in graveyards make it big
+C060-008 | 5 6 | mill | 3-mana 3/3 haste with an ETB rummage of two; full graveyard adds cards on attack
+C060-009 | 6 6 | - | Five-color 5/5 making powerful spell copies each turn; scored in its colors, multicolor want is its own cost
+C060-010 | 3 4 | discard | 2-mana instant creature regrowth; discard fills targets
+C060-011 | 3 3 | - | 3-mana two-card discard plus a point drain
+C060-012 | 3 4 | has:cave | 3-mana land ramp from top six; craft needs a Cave
+C060-013 | 2 6 | has:goblin|goblin_token+sacrifice | Kill plus 5 to face, but needs a Goblin to sacrifice
+C060-014 | 2 2 | - | 4-mana 3/1 first strike or morph
+C060-015 | 4 5 | creatures | 6-mana 4/5 lifelink growing the team when creatures attack
+C060-016 | 2 4 | artifacts | 2-mana 2/1 drawing on artifact turns
+C060-017 | 2 4 | has:goblin | 2-mana 2/2 fear only with a Goblin to reveal, else 5 mana
+C060-018 | 4 6 | graveyard | 5-mana reanimate any permanent; flips to a token engine
+C060-019 | 4 4 | - | 2-mana instant flier kill or two counters; flexible common
+C060-020 | 2 4 | heroic | 2-mana 1/1 growing when targeted
+C060-021 | 2 3 | has:spirit | 2-mana 2/2; Spirits ramp lands
+C060-022 | 2 3 | creatures | 3-mana team +1/+1 with forecast
+C060-023 | 2 3 | sac-outlet | 2-mana 2/1 drain on death
+C060-024 | 3 4 | card:Graf_Rats | 5-mana 3/3 returning a small creature; meld with Graf Rats
+C060-025 | 5 6 | legendary | 5-mana 3/3 making a legendary Dog each upkeep; legends pump it
+C060-026 | 3 3 | - | 5-mana 2/3 placing two counters or blitzing to draw; flexible common
+C060-027 | 2 4 | tribe-merfolk|wizard | 5-mana 3/3; kinship flying needs Merfolk or Wizards
+C060-028 | 4 7 | tapper | 4-mana 3/4; tapping creatures makes 4/4s or draws
+C060-029 | 3 5 | tokens | Draw two for a sacrifice, twice with flashback; needs fodder
+C060-030 | 2 4 | counters | 2-mana 2/1 flier granting flying to countered creatures
+C060-031 | 2 2 | - | Cheap land fetch; minor ramp
+C060-032 | 3 4 | creatures | 2-mana 2/2 with late token sink and team trample
+C060-033 | 2 2 | - | 1-mana 1/1 haste werewolf; weak in Limited
+C060-034 | 5 6 | has:card+mv>=5 | 5-mana 5/5 copying or drawing off big spells
+C060-035 | 5 6 | discard | 3-mana 2/2 that rummages two into tokens; graveyard exile makes more
+C060-036 | 4 5 | graveyard | 2-mana mana creature; threshold makes it a 4/4
+C060-037 | 6 6 | - | 6-mana 6/6 flier growing by six on hits; fixing want only
+C060-038 | 2 2 | - | 4-mana land destruction with a ground-block lock for a turn
+C060-039 | 4 4 | - | 7-mana 6/6 that mills half a library; big body, mill rarely wins in time
+C060-040 | 2 5 | mill | 1-mana 1/1 menace that grows to 7/7 as permanents hit your graveyard
+C060-041 | 3 4 | creatures | 2-mana 2/2 with power doubling and pack tactics
+C060-042 | 5 5 | - | 4-mana instant unconditional exile; clean removal at four
+C060-043 | 1 4 | artifacts | 1/2 mill 4 that recasts artifacts; needs artifacts
+C060-044 | 3 4 | sac-outlet | 3-mana 3/1 that becomes a 2/2 land creature on death
+C060-045 | 3 4 | multicolor | 3-mana 2/3 with expensive free-spell ability scaling with land names
+C060-046 | 2 4 | sac-outlet | 2-mana 0/3 discovering on death; sac outlets cash it
+C060-047 | 3 3 | - | 3-mana 2/1 flier with training; evasive common
+C060-048 | 3 4 | has:card+mv>=5 | 5-mana instant scry 3 then random damage
+C060-049 | 2 4 | graveyard | Delve mill nine and cast a free spell; needs a full yard
+C060-050 | 4 4 | - | Free 2-damage sweeper by pitching a red card; symmetric
+C060-051 | 3 4 | saboteur | 3-mana 2/2 flier granting flying to an attacker
+C060-052 | 3 5 | spells | 3-mana 1/4 impulse drawing each noncreature spell turn
+C060-053 | 3 6 | spells | 1-mana prowess Otter, then regrowth and token engine with spells
+C060-054 | 2 3 | sac-outlet | 2-mana 1/1 drawing on death
+C060-055 | 3 4 | discard | 3-mana 2/2 firebreather with eternalize; discard gets it to the yard
+C060-056 | 2 5 | tokens | Aura for extra combats that sacrifices its host; needs fodder
+C060-057 | 3 4 | planeswalkers | 3 mana for two 1/1s; walkers gain loyalty
+C060-058 | 3 6 | extra-draw | 3-mana 2/3 growing and making Tentacles on draws
+C060-059 | 2 4 | spells | 2-mana 1/3; kicked regrowth of a spell
+C060-060 | 2 2 | - | 1-mana delayed cantrip with top setup
+C060-061 | 2 2 | - | 2-mana double +2/+0 trick
+C060-062 | 3 5 | landfall | 2-mana bestow; landfall copies the creature
+C060-063 | 2 3 | sac-outlet | 4-mana 2/2 leaving a Thopter
+C060-064 | 4 5 | day-night | 5-mana 3/4 making Insects on ETB and attack
+C060-065 | 2 4 | tokens | 3-mana 3/1 unblockable when it sacrifices fodder
+C060-066 | 5 6 | has:card+mv>=4 | 7-mana 6/7 vigilance trample haste; big spells draw
+C060-067 | 4 5 | graveyard | 4-mana instant two-creature regrowth or landcycling
+C060-068 | 5 6 | etb | 4-mana clone that also kills a same-named creature
+C060-069 | 4 5 | counters | 5-mana 2/3 bolstering 2, taps blockers when countered creatures attack
+C060-070 | 3 4 | tap-ability | 2-mana +3/+3 reach untap trick
+C060-071 | 4 5 | discard | 2-mana 2/2 flier plus regrowth adventure; two-for-one
+C060-072 | 2 2 | - | 6-mana 3/7 vigilance; defensive
+C060-073 | 2 5 | counters | 2-mana 1/3 alone; modified creatures make it a 5/3 or more
+C060-074 | 2 2 | - | Swamp-everything land; utility rarely matters
+C060-075 | 2 4 | second-spell | 2-mana 1/1 growing on second spells
+C060-076 | 2 2 | - | 3-mana 1/1 with two Food
+C060-077 | 4 5 | multicolor | 5-mana 3/5 ramping a land; five-color ability late
+C060-078 | 3 3 | - | 2-mana sorcery kill a tapped creature; conditional common removal
+C060-079 | 2 4 | creatures | Ritual on every creature entering
+C060-080 | 3 4 | food | 2-mana instant +3/+3 or +5/+5 with Food
+C060-081 | 2 3 | discard | 1-mana creature regrowth
+C060-082 | 2 3 | tribe-soldier | 6-mana 3/5 or cycling team pump for Soldiers
+C060-083 | 4 5 | graveyard | 1-mana reanimation of a 3-drop or cycling
+C060-084 | 2 3 | has:battle | 2-mana 2/2 trample; grows only when attacking a battle
+C060-085 | 2 2 | - | 1-mana cantrip +1/+0
+C060-086 | 5 6 | tribe-squirrel | 5 mana for four 2/2 Squirrels and a lord that vanishes
+C060-087 | 3 4 | heroic | 3-mana 3/1 tapping on heroic
+C060-088 | 1 4 | has:planeswalker+teferi | 5-mana 2/6 wall; Teferi makes it 6/6
+C060-089 | 1 5 | legendary | Needs a legend to cast; then mass ramp of legends
+C060-090 | 4 4 | - | 4-mana 5/1 haste with graveyard rider; self-contained, discard and mill wants wrong
+C060-091 | 4 5 | has:mercenary+permanent+mv<=4 | 5-mana 4/3 fear; tutors Mercenaries
+C060-092 | 3 3 | - | 3-mana 2/3 flier; solid common
+C060-093 | 3 4 | creatures | 2-mana +2/+2 or overload team pump
+C060-094 | 2 2 | - | 4-mana two-card discard
+C060-095 | 4 5 | graveyard-ability | 3-mana instant draw three discard two; graveyard decks like the discards
+C060-096 | 5 6 | lifegain | 3-mana -2/-2 sweep; lifegain makes it a wrath
+C060-097 | 6 7 | discard | 7-mana 6/6 flier punishing damage; madness for 5
+C060-098 | 1 5 | equipment, auras | 2-mana 1/1 trample that grows with each Aura or Equipment
+C060-099 | 3 4 | sac-outlet | Threaten or a land; sac outlets make it removal
+C060-100 | 2 3 | big-creatures | 2-mana 2/2 with a bonus from big creatures

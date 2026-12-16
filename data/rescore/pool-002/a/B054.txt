@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B054-001 | 5 6 | mill | 4-mana 4/4 reach (anchor 5); renew from the yard adds counters, self-mill gets it there sooner
+B054-002 | 3 5 | morph | Megamorph 3/3; face-down creatures turned up get two extra counters
+B054-003 | 4 6 | artifact-tokens | 4-mana 4/4 trample; differently named artifact tokens bolster each combat
+B054-004 | 4 4 | - | 4-mana 3/3 that draws a card, or foretold for 2 later: good common two-for-one
+B054-005 | 2 3 | has:gate | 4-mana 2/4; two Gates add 7 life
+B054-006 | 5 6 | tap-ability | 4-mana 3/4 granting deathtouch or hexproof to the team and untapping a permanent
+B054-007 | 3 4 | landfall | 4-mana 4/3 with a landfall +2/+2 and a late land-making sink
+B054-008 | 3 3 | - | 4-mana 3/4 reach or 2/3 plus a 1/1: fair common
+B054-009 | 4 5 | graveyard | 4-mana 3/3 that replays a permanent from your yard: a two-for-one when the yard has a target
+B054-010 | 3 3 | - | 4-mana 4/3 with a narrow artifact kill or Zombie fight
+B054-011 | 5 6 | counters | 4-mana 3/3 tutoring a land and doubling counters on each attack; existing counters double bigger
+B054-012 | 2 2 | - | 4-mana 3/5 that enters tapped: defensive filler
+B054-013 | 4 5 | graveyard | 4-mana 3/4 reach leaving an X/X for creature cards in the yard
+B054-014 | 4 5 | landfall | 4-mana 3/3 making Landers when tapped and growing on landfall
+B054-015 | 3 3 | - | 4-mana 2/2 parley: usually 3/3 or 4/4 but feeds the opponent a card too
+B054-016 | 3 3 | - | 2/3 that kills what it damages, or a morph: fine but slow
+B054-017 | 2 2 | - | 4-mana 2/1 that kills an Aura: narrow
+B054-018 | 3 3 | - | 4-mana 2/2 cantrip: fair filler
+B054-019 | 4 4 | - | 4-mana 4/4 reach trample with an expensive Disenchant power-up
+B054-020 | 6 6 | - | 4-mana 5/4 that can gain haste, trample or reach: strong threat
+B054-021 | 3 4 | has:card+mv>=5 | 4-mana 2/4 reach; big spells make Food
+B054-022 | 2 2 | - | Free 2/2 at the cost of 5 life to the opponent: weak
+B054-023 | 2 5 | tribe-elf | 4-mana 2/2 tutoring Elf permanents onto the battlefield; useless without Elves
+B054-024 | 4 5 | counters | 4-mana 3/3 flash hexproof that protects a creature and consolidates counters
+B054-025 | 3 4 | tribe-beast | Morph 3/3 Beast with a pump; other Beasts share it
+B054-026 | 3 3 | - | 4-mana 3/4 that flips to a 5/6 attacker: fair common
+B054-027 | 3 3 | - | 4-mana 3/2 granting trample and a blocked pump: aggressive filler
+B054-028 | 3 5 | tribe-snake|warrior | 4-mana 3/4 giving Warriors pseudo-deathtouch; it is a Warrior itself
+B054-029 | 3 6 | graveyard | 4-mana 3/3 trample; delirium grows it by three every upkeep
+B054-030 | 5 6 | colorless-mana | 4-mana 3/3 that ramps a land on cast; colorless mana adds land exile
+B054-031 | 5 5 | - | 4-mana 3/3 of counters that fogs or spreads counters: flexible rare
+B054-032 | 2 5 | snow | 4-mana 0/4 fetching a snow land; grows with snow permanents
+B054-033 | 3 4 | counters | 4-mana 2/2 graft that regenerates countered creatures
+B054-034 | 4 5 | tribe-fungus | 4-mana 4/4 that makes a Saproling every few turns; more Fungi make more
+B054-035 | 3 3 | - | 4-mana 4/4 with no relevant text: on-curve vanilla
+B054-036 | 3 5 | etb | 4-mana 5/4 trample that bounces a green creature each upkeep; ETB creatures turn it into value
+B054-037 | 3 5 | etb | 4-mana 5/4 trample that bounces a green creature each upkeep; ETB creatures turn it into value
+B054-038 | 2 4 | heroic | 4-mana 2/2 growing two counters per targeting spell
+B054-039 | 3 5 | lands-in-graveyard | 4-mana 3/3; exiled lands give every creature their abilities, at least mana
+B054-040 | 2 3 | landfall | 4-mana 1/1 land untapper: weak; landfall untaps it again
+B054-041 | 3 4 | has:creature+tou>=4 | 4-mana 3/4 gaining 4 when big-toughness creatures die
+B054-042 | 3 3 | - | 4-mana 5/2 with menace beside a Mountain: aggressive, fragile
+B054-043 | 5 6 | big-creatures | 4-mana 5/4; formidable gives haste with a board of big creatures
+B054-044 | 4 4 | - | 4-mana 6/6 sacrificed once you take combat damage: strong but brittle
+B054-045 | 3 3 | - | 4-mana 2/3 flash reach: ambushes fliers
+B054-046 | 2 5 | has:elf | 4-mana 2/2 trample digging four cards for Elves
+B054-047 | 2 3 | card-draw | */4 equal to hand size: small midgame; draw keeps it big
+B054-048 | 3 4 | sac-outlet | 4-mana 2/2 leaving two 1/1s: sticky fodder
+B054-049 | 2 4 | poison | 4-mana 1/5 infect lure; needs poison partners
+B054-050 | 3 3 | - | 4-mana 2/4 blocking two, late 7-mana flip: defensive
+B054-051 | 3 4 | mana-sink | 4-mana 2/4 or equipment making mana on attack; wants a place to spend it
+B054-052 | 4 6 | high-toughness | 4-mana 3/4 vigilance; high-toughness creatures hit for toughness
+B054-053 | 2 4 | poison | 4-mana 3/1 infect pro-artifacts; poison partners needed
+B054-054 | 4 5 | counters | 4-mana 4/4 that adapts to 6/6 trample; modified creatures gain trample
+B054-055 | 4 6 | etb | 4-mana 4/3 that bounces creatures for indestructible; ETB creatures make it value
+B054-056 | 4 5 | minus-counters | 4-mana 4/4; any -1/-1 counter gives vigilance and deathtouch
+B054-057 | 4 4 | - | 4-mana 4/4 that grows on hitting and dodges double blocks
+B054-058 | 7 7 | - | 4-mana 5/5, or 7 mana to fight on entry: big body plus removal
+B054-059 | 4 6 | big-creatures | 4-mana 4/4 earthbending a land per power-4 creature on attack
+B054-060 | 5 6 | big-creatures | 2/2 plus a 4/4 for 4 that ramps lands when big creatures attack
+B054-061 | 4 4 | - | 4-mana 6/6 lure that exiles itself after damage and returns for 2
+B054-062 | 7 8 | tribe-squirrel | 4-mana 4/4 making Squirrels and doubling them late; more Squirrels explode
+B054-063 | 6 7 | tokens | Morph that flips into four 2/2 Saprolings and a lord: strong rare
+B054-064 | 3 4 | tribe-elemental | 4-mana 4/3 trample sharing trample with Elementals
+B054-065 | 3 4 | mill | 4-mana 3/3 reach with scavenge; self-mill gets it there sooner
+B054-066 | 6 6 | - | 4-mana 4/4 hexproof regenerating: almost unanswerable
+B054-067 | 5 5 | - | 4-mana 5/5 haste that taps all blockers; echo cost is steep
+B054-068 | 3 3 | - | 4-mana 2/2 pumped by Forests on attack; no gap: it counts Forests, not devotion
+B054-069 | 4 5 | mill | 4-mana 2/1 regrowth with eternalize; self-mill gives it better targets
+B054-070 | 3 5 | tokens | 4-mana 2/4 adding Food to token creation and drawing on life gain
+B054-071 | 3 5 | lifegain | 4-mana 4/3 reach growing two counters per life gain
+B054-072 | 5 6 | landfall | 4-mana 2/4 that earthbends bigger lands each attack as land drops add experience
+B054-073 | 4 6 | evasion-granting | Indestructible 1/1 that must attack; draws when creatures connect
+B054-074 | 3 4 | has:card+mv>=5 | */4 reach equal to biggest mana value; expensive creatures power it
+B054-075 | 2 2 | - | 4-mana 2/4 reach: defensive filler
+B054-076 | 4 4 | - | 4-mana 2/4 reach deathtouch that fixes all lands: strong blocker
+B054-077 | 4 5 | counters | 4-mana 4/3 drawing with a countered creature, else a 5/4
+B054-078 | 3 3 | - | 0/13 defender that swaps life: stalls well, does little else
+B054-079 | 3 3 | - | 4-mana 3/4 with a team-count pump; creatures in passing
+B054-080 | 3 4 | graveyard | 4-mana 2/4 reach drawing by foraging a stocked yard
+B054-081 | 3 3 | - | 4-mana 1/4 reach deathtouch with a counter sink: solid blocker
+B054-082 | 5 6 | counters | 4-mana 4/4 mentor drawing when countered creatures die
+B054-083 | 2 2 | - | 4-mana 3/3 that forces a block: below rate
+B054-084 | 3 5 | counters | 4-mana 4/4 adding a counter to each countered creature
+B054-085 | 3 3 | - | 4-mana 3/3 that flips to a regenerating 5/5
+B054-086 | 6 6 | - | 4-mana 4/4 trample haste with a late anthem flip; ramp want opens no gap
+B054-087 | 2 4 | graveyard | 0/0 counting creature cards in all yards: small early, big late
+B054-088 | 1 5 | tribe-treefolk|warrior | 4-mana 5/5 trample that dies without another Treefolk or Warrior to champion
+B054-089 | 3 4 | counters | 4-mana 4/3 vigilance proliferating when damaged
+B054-090 | 6 7 | has:creature+mv<=2 | 4-mana 4/3 haste that returns from the yard on two creature spells a turn
+B054-091 | 4 5 | poison | 4-mana 4/4 toxic 3 with optional proliferate
+B054-092 | 2 2 | - | Free 1/3 flash at the cost of a green card: weak
+B054-093 | 5 5 | - | 4-mana 5/3 hexproof that black can't block: strong threat
+B054-094 | 5 6 | tribe-golem | 1/1 plus a 3/3 Golem for 4, regenerating Golems
+B054-095 | 6 7 | creatures | 4-mana 3/4 casting creatures off the top: card advantage engine
+B054-096 | 4 5 | tokens | 4-mana 2/2 shield that makes a token a 4/4 each attack
+B054-097 | 4 5 | graveyard | 4-mana 4/4 that escapes as a 7/7 from a stocked yard
+B054-098 | 5 5 | - | 4-mana 3/3 that animates lands as X mana sink: strong late game
+B054-099 | 3 4 | landfall | 4-mana 4/2 venturing on land drops
+B054-100 | 3 3 | - | 4-mana 4/4 trample: on-rate common

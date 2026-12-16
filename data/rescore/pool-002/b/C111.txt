@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C111-001 | 4 4 | - | 5-mana 4/5 reach that stuns a blocker on cast: sturdy body plus a tempo swing, above-rate common top end
+C111-002 | 4 5 | has:permanent+mv<=2 | 2-mana 3/1 lifelink early, kicked at 4 returns a cheap permanent: flexible two-for-one better with good cheap permanents
+C111-003 | 2 4 | day-night | 4-mana 2/3 with day/night draw that rarely flips without other day/night cards; weak body alone
+C111-004 | 3 3 | - | 3-mana 3/2 flash: ambush blocker at a fair rate, plain common
+C111-005 | 6 6 | - | 3-mana 4/4 with menace, pumps and artifact/enchantment removal from oil counters: overstatted rare with real flexibility
+C111-006 | 3 3 | - | 3-mana sorcery that usually nets a creature and a land: card advantage but slow and does nothing to the board
+C111-007 | 3 3 | - | Colorless land filtering for 1 to any color; no gap: menace for legends is incidental, not worth building around
+C111-008 | 3 6 | drain, has:creature+saboteur+pow<=2 | 2-mana indestructible 5/3 that cannot attack until max speed; makes small saboteurs unblockable meanwhile, huge once speed is fed
+C111-009 | 4 5 | saboteur | Cantrip Aura giving +1/+1 and flying: replaces itself so the Aura risk is small; better on a saboteur
+C111-010 | 3 5 | tokens | 1-mana exile any creature or planeswalker for a sacrificed creature: costs a card alone, premium with token fodder
+C111-011 | 2 2 | - | 5-mana sorcery lure plus +3/+3: can clear blockers for an alpha strike, but expensive and situational
+C111-012 | 3 4 | graveyard-ability | 3-mana symmetric wheel: refills an empty hand, card advantage only when you are hellbent; better with discard payoffs
+C111-013 | 4 6 | discard | 5-mana 3/3 that gets cheaper and turns discards into free casts; strong with discard outlets
+C111-014 | 4 6 | has:ally | 4-mana 3/5 vigilance that peeks the top and can save the team in combat; casting Allies off the top is real advantage with Allies
+C111-015 | 2 3 | graveyard-ability | 2-mana 1/3 with two loots: defensive filtering common, slightly better with discard payoffs
+C111-016 | 4 4 | - | 2-mana 3/1 flier; opponent can discard to shrink it, which costs them a card: efficient evasive beater
+C111-017 | 3 3 | - | Fetch land for two basic types: thin fixing, effectively a basic that thins in a two-color deck
+C111-018 | 4 6 | graveyard | 8-mana 3/4 that discounts by creature cards in graveyard and recasts one each turn: big engine once the yard fills
+C111-019 | 3 6 | tokens, death-trigger | 3-mana 4/6 menace indestructible that only attacks after a creature died; with fodder a drain engine and unkillable threat
+C111-020 | 3 4 | card:Virtus_the_Veiled | 4-mana 2/7 vigilance lure-ish wall; partner Virtus adds a card if both are present
+C111-021 | 3 5 | counters | 3-mana 1/2 evolve that investigates as it grows: grows with each bigger creature; better with +1/+1 counter sources
+C111-022 | 3 4 | graveyard | 3-mana sorcery returning a creature and maybe an artifact: two-for-one with targets
+C111-023 | 6 7 | connive | 3-mana 2/2 flier that loots and grows each attack and makes 2/2s for 1: strong value rare; other connivers add tokens
+C111-024 | 6 7 | sac-outlet | Scalable X X body that grows and leaves fliers when it dies: excellent flexible threat, better with sac outlets
+C111-025 | 3 3 | - | 2-mana 3/1 that surveils twice; no gap: surveil feeds the yard, asks nothing of it
+C111-026 | 6 7 | evasion-granting | 4-mana 4/3 flash that draws on combat damage and returns as an enchantment: sticky card advantage, better with evasive creatures
+C111-027 | 1 3 | burn | 5-mana artifact that only adds damage to red burn spells: nothing alone, modest with a burn-heavy deck
+C111-028 | 2 2 | - | 1-mana 1/1 flier with a small ETB pump or surveil: one-mana 1/1 that falls off fast
+C111-029 | 2 3 | tribe-phyrexian | 3-mana 3/3 with symmetric spell limit and tapped entries; mostly a vanilla 3/3, Phyrexians dodge the tax
+C111-030 | 2 4 | enchantments | 2-mana 2/2 that discounts enchantments and grows when they leave; a bear alone
+C111-031 | 3 5 | has:dragon | 4-mana 4/3 that tutors a Dragon when it dies: plain body alone, a two-for-one with Dragons in the deck
+C111-032 | 1 4 | tribe-goblin | 1-mana face-only damage per Goblin: nothing alone, a finisher with many Goblins
+C111-033 | 2 3 | has:planeswalker+vraska | 2-mana 2/1; drain needs a Vraska planeswalker, which the deck rarely has
+C111-034 | 6 6 | - | 2-mana instant kills a tapped creature, or 6 mana wipes all tapped ones: cheap conditional removal with a sweeper mode
+C111-035 | 2 3 | tap-ability | 4-mana instant two +1/+1 counters and untap: weak trick, can animate a land; better with tap abilities
+C111-036 | 3 3 | - | 2-mana instant turns a creature into a 5/5: flexible combat trick that can also shrink a big attacker
+C111-037 | 5 7 | tokens | 4-mana 4/4 that doubles tokens and can become indestructible: a fine body alone, a bomb with token makers
+C111-038 | 1 3 | artifacts | 4-mana cantrip that stacks artifacts from graveyard on top: nothing alone, card quality with artifacts
+C111-039 | 4 5 | multicolor | 4-mana 2/4 that each turn exiles cards to cast: real card advantage in two colors, more with more colors
+C111-040 | 2 2 | - | 3-mana Aura curse drawing a card when you attack the player: slow card advantage in a 1v1 game
+C111-041 | 4 5 | creatures | 3-mana enchantment for two 1/1s and Treasure from tapping three creatures: value with a wide board
+C111-042 | 3 4 | graveyard-ability | 5-mana discard hand then draw two a turn: strong long-game advantage but costly to set up
+C111-043 | 3 5 | multicolor | 5-mana fliers per basic type: two 1/1 fliers in a two-color deck, more with domain
+C111-044 | 6 7 | sac-outlet | 4-mana 2/2 that shocks on entry and persists for another 1: two-for-one removal body; sac outlets loop it
+C111-045 | 2 4 | creatures | 2-mana enchantment growing creatures that connect and granting trample: slow alone, good in an aggressive deck
+C111-046 | 4 6 | artifacts, legendary | 5-mana 5/5 trample; 3 damage per historic spell is a removal engine with artifacts or legends
+C111-047 | 3 4 | graveyard-ability | 3-mana crew 2 4/4 trample with an ETB loot: decent Vehicle common, loot bonus with discard payoffs
+C111-048 | 3 5 | graveyard | 2-mana 3/1 can't block; cascade with delirium adds a free spell
+C111-049 | 3 4 | second-spell | 4-mana uncounterable counterspell, 2 mana with surge: counters are weak here, better with cheap spells
+C111-050 | 6 6 | - | 1-mana instant -3/-3 for 3 life: cheap efficient removal that kills most early creatures
+C111-051 | 3 4 | tribe-ally | 5-mana 4/4 with cohort draw: a vanilla body alone, card draw with Allies
+C111-052 | 5 5 | - | 1-mana repeatable protection: protects threats and makes blocks bad, strong rare utility
+C111-053 | 3 3 | - | 2-mana +2/+2 instant with scry: solid common trick
+C111-054 | 3 4 | sac-outlet | 3-mana 1/3 vigilance that draws when it dies: replaces itself; sac outlets cash it in
+C111-055 | 3 4 | graveyard | 1-mana flash raise dead with later scry: cheap card advantage given a creature in the yard
+C111-056 | 1 4 | colorless | Colorless land that only doubles with a 7+ colorless card: a Wastes alone
+C111-057 | 3 4 | spells | 6-mana 4/4 regrowing an instant or sorcery: two-for-one but expensive
+C111-058 | 6 6 | - | 1-mana mana creature with exalted and three colors: premium mana dork
+C111-059 | 3 5 | tokens | 2-mana instant draw two for a sacrifice: card advantage with token fodder
+C111-060 | 2 4 | graveyard | 6-mana 1/1 that makes a squirrel each upkeep; threshold makes them 3/3s: slow engine
+C111-061 | 5 5 | - | 4-mana enchantment making growing hasty attackers each turn: snowballing threat
+C111-062 | 3 5 | artifacts | 7-mana 4/4 that animates artifacts into 4/4 fliers: expensive body alone
+C111-063 | 5 5 | - | 2-mana instant 5 damage to an attacker or blocker: efficient combat removal, the Dragon lifegain rider is negligible
+C111-064 | 3 4 | graveyard | 5-mana reanimate with 3 life: overcosted alone, better with big creatures in the yard
+C111-065 | 7 7 | - | 2-mana instant bounce any nonland permanent, 7-mana one-sided board bounce: tempo plus a late game blowout
+C111-066 | 2 3 | graveyard-ability | 3-mana symmetric wheel that nets minus one: symmetric discard is weak here
+C111-067 | 3 4 | graveyard-ability | 3-mana 2/3 reach that loots when tapped: decent defensive common, repeatable loot better with discard payoffs
+C111-068 | 2 4 | noncreature | 1-mana 1/1 that can fling itself as sorcery removal; grows with expensive noncreature spells
+C111-069 | 2 3 | multicolor | 3-mana rock with random ramp: slow mana with fixing
+C111-070 | 4 5 | creatures | 4-mana 2/3 or blitz; copies creatures for a haste attack and a card: value engine with good ETBs
+C111-071 | 5 5 | - | 3-mana 3/2 flash that regrows a permanent or saves a creature: flexible two-for-one rare
+C111-072 | 3 3 | - | 5-mana 5/4 vanilla: slightly under the vanilla rate
+C111-073 | 3 3 | - | 6-mana 4/4 that can deal unblocked damage to a creature: overcosted pseudo-removal
+C111-074 | 3 4 | colorless-mana | 2-mana 1/3 tapper needing colorless mana: good tapper when C is available
+C111-075 | 2 3 | saboteur | 1-mana cantrip unblockable: cheap, better with saboteurs
+C111-076 | 2 3 | tokens | Colorless land with sac-for-1-life: mostly a colorless utility land
+C111-077 | 2 4 | big-creatures | 2-mana sorcery fling to face: costs a creature, a finisher with big creatures
+C111-078 | 3 4 | tokens | 4-mana 2/3 flier that grows when creatures die: decent evasion, better with fodder
+C111-079 | 7 7 | - | 6-mana 6/6 flying trample with a random half-wipe: bomb body plus probable two-for-one
+C111-080 | 3 6 | artifacts | 2-mana Equipment that scales with artifacts: +1 or +2 alone, a finisher with many artifacts
+C111-081 | 3 5 | noncreature | 2-mana 2/1 lifelink that regrows creatures off noncreature spells: card advantage engine
+C111-082 | 3 3 | - | 3-mana rock that can later destroy any permanent: slow but flexible bomb answer
+C111-083 | 2 3 | poison | 2-mana soft counter: weak counter, hard counter with poison
+C111-084 | 3 3 | - | 2-mana 2/1 that can kill a 2-toughness flier: flexible common
+C111-085 | 6 6 | - | 5-mana 4/4 that grants an extra combat when it connects: strong mythic threat
+C111-086 | 4 5 | creatures | 2-mana dig for a creature plus a bite: card advantage and removal with creatures
+C111-087 | 7 7 | - | 7-mana 7/7 flash flier uncounterable that can protect itself: bomb
+C111-088 | 2 3 | tribe-hero | 3-mana any-color rock: fixing; lifegain with Heroes is minor
+C111-089 | 4 5 | extra-draw | 3-mana 4/4 flying crew 2 Vehicle: strong evasive body; thopters with extra draw
+C111-090 | 4 6 | has:creature+menace | 2-mana 2/2 menace with edict on block: good alone, strong with menace creatures
+C111-091 | 3 4 | sac-outlet | 2-mana 1/3 lifelink that draws when it dies: replaces itself
+C111-092 | 3 3 | - | 3-mana 1/1 deathtouch mana fixer: flexible but slow
+C111-093 | 4 5 | death-trigger | 4-mana double edict: two-for-one when opponent has few creatures; better with your own death triggers
+C111-094 | 5 6 | artifacts | 6-mana 5/6 flier: big evasive threat, draws with artifacts
+C111-095 | 2 4 | tribe-wizard | 3-mana 2/2 cycler: filler, flying alpha with Wizards
+C111-096 | 4 5 | graveyard | 2-mana instant X damage by exiling yard: cheap removal, better with full yard
+C111-097 | 3 4 | x-spells | 1-mana 1/1 that grows with expensive spells and leaves a token: modest
+C111-098 | 2 4 | tribe-dragon | 9-mana Dragon tutor: way too expensive alone
+C111-099 | 2 3 | has:creature+mv>=6 | 2-mana +1/+2 vigilance Aura; returns with big creatures
+C111-100 | 5 6 | ramp | 2-mana 2/1 that shocks, scaling with multikicker: flexible removal body

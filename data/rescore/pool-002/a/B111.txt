@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B111-001 | 2 2 | - | 4-mana vanilla 1/6; a wall body only
+B111-002 | 2 4 | graveyard | 4-mana 2/5 that becomes 4/5 with four permanent cards in the graveyard
+B111-003 | 3 5 | has:land+snow | 4-mana 3/3; repeatable unblockability needs snow mana
+B111-004 | 3 3 | - | 4-mana 3/4 that attacks as an unblockable 1/1; clunky
+B111-005 | 4 5 | mill | 4-mana 3/2 flier with a disturb 2/2 flier later; self-mill speeds the second half
+B111-006 | 4 4 | - | 4-mana 3/3 plus a 7-mana draw four instant; ramp is the only want, so equal
+B111-007 | 3 4 | has:sorcery | Flash 2/4 that lets sorceries be cast at instant speed
+B111-008 | 3 3 | - | 4-mana 3/3 with minor combat buffs; filler
+B111-009 | 4 4 | - | 4-mana 2/4 flier that regenerates; sturdy evasive common
+B111-010 | 4 5 | has:room | 4-mana 3/3 flier; unlocking Rooms is a bonus
+B111-011 | 4 4 | - | Flash 3/2 flier for 4 that taps a permanent; tempo common
+B111-012 | 6 7 | etb | Clone of the best creature with an X/X mana sink; better copying ETB value
+B111-013 | 2 4 | counters | 4-mana 2/5 with one proliferate; needs counters to matter
+B111-014 | 5 5 | - | Flying 2/2 that counters two noncreature spells; no gap: it sacrifices itself
+B111-015 | 2 5 | has:artifact+mv>=4 | 4-mana 1/3 flier pumped by the biggest artifact you control
+B111-016 | 7 8 | spells | 4-mana 4/5 flier that returns to the library; copies drawn spells
+B111-017 | 2 5 | noncreature | 4-mana 2/2 that turns your noncreature spells into Merfolk tokens
+B111-018 | 3 4 | colorless-mana | 4-mana 2/3 flier that grants flying with colorless mana
+B111-019 | 3 4 | tokens | 4-mana 2/4; exploiting a token digs four cards deep
+B111-020 | 5 6 | mill | 4-mana 3/3 unblockable alone, with a disturb Aura later; strong evasive two-for-one
+B111-021 | 5 6 | tap-ability | 4-mana 4/3 that taps and stuns a creature; untap fuels tap abilities
+B111-022 | 2 6 | graveyard | 4-mana 2/2 that turns creature cards in the graveyard into growing Zombies
+B111-023 | 5 6 | tribe-knight | 4-mana 3/3 horsemanship, effectively unblockable; grants it to Knights
+B111-024 | 2 6 | counters | 4-mana 2/3 that makes countered creatures unblockable
+B111-025 | 3 6 | noncreature | 4-mana 2/4 making flying Birds off noncreature spells
+B111-026 | 5 6 | spells | Flash 4/2 flier for 4 that gives all spells flash
+B111-027 | 3 4 | has:planeswalker+teferi | 4-mana 3/3 that draws with a Teferi
+B111-028 | 3 4 | graveyard-ability | 4-mana 3/3 that mills four; feeds graveyard cards
+B111-029 | 2 6 | extra-draw | 4-mana 2/2 that copies itself on second draws
+B111-030 | 4 4 | - | 4-mana 3/4 or cycling with a -3/-0 trick; flexible common
+B111-031 | 4 5 | etb | 0/3 that exiles a blocker each attack and copies it; rebuys your ETBs
+B111-032 | 2 4 | spells | 4-mana 2/2 mana source for noncreature spells, with an expensive wheel
+B111-033 | 4 4 | - | 4-mana 3/1 flier that can cash in for three cards; strong common
+B111-034 | 3 3 | - | 4 mana for a 2/3 and a Scion; filler common
+B111-035 | 3 4 | sac-outlet | 4-mana 3/3 with scry 3; death draw needs mass deaths
+B111-036 | 4 5 | graveyard-ability | Flash 2/2 flying looter
+B111-037 | 3 5 | auras | 4-mana 2/2 flier that reanimates an Aura onto itself
+B111-038 | 5 6 | extra-draw | 4-mana 2/2 flier that adds a counter each draw and grants flying
+B111-039 | 4 7 | has:artifact+creature | 4-mana 3/3 flier; lord and card draw with artifact creatures
+B111-040 | 3 4 | extra-draw | 4-mana 2/2 that grows each draw
+B111-041 | 3 5 | tokens | 4-mana 2/2 that turns fodder into random creatures
+B111-042 | 4 4 | - | 4-mana 2/2 that taps a creature up to four times
+B111-043 | 3 5 | has:instant | 4-mana 2/2 that banks three instants to cast free
+B111-044 | 7 7 | - | 4-mana 4/5 flier with a late extra turn; ramp is the only want
+B111-045 | 4 6 | artifacts | 4-mana 3/3 flier that animates and grows artifacts
+B111-046 | 3 3 | - | 4-mana 2/3 flier with cycling; flexible common
+B111-047 | 3 5 | etb | 4-mana unblockable 3/2 that must bounce a creature; ETB creatures turn it into value
+B111-048 | 3 3 | - | Morph needing 6 mana to steal a spell; clunky rare
+B111-049 | 3 4 | sac-outlet | 4-mana 2/2 flier that replaces itself on death
+B111-050 | 4 4 | - | 4-mana 1/4 flier stealing a top card each turn; slow advantage
+B111-051 | 2 4 | extra-draw | 4-mana 3/3 that grows on second draws
+B111-052 | 2 5 | counters | 4-mana 2/4 making fliers per countered permanent
+B111-053 | 3 4 | graveyard-ability | 4-mana 3/3 that mills four
+B111-054 | 3 5 | graveyard | 4-mana 3/4 that draws on graveyard-use turns
+B111-055 | 2 4 | extra-draw | 4-mana 3/3 that grows on second draws
+B111-056 | 3 4 | tribe-faerie|rogue | 4-mana 3/1 flier; prowl discount and card need Faeries or Rogues
+B111-057 | 5 6 | connive | 4-mana 1/3 that draws and connives each combat
+B111-058 | 3 4 | noncreature | 4-mana 3/4 prowess with surveil 2
+B111-059 | 5 6 | card:Linessa,_Zephyr_Mage | 4-mana 3/3 with repeatable bounce; grandeur with copies
+B111-060 | 3 4 | tribe-any | 4-mana 2/4 changeling with a scry bonus for shared types
+B111-061 | 2 5 | spells | Body sized by an instant or sorcery in the graveyard; can't be cast well without one
+B111-062 | 4 5 | landfall | 4-mana 4/4 flier that costs a land each upkeep; replays lands for landfall
+B111-063 | 3 4 | second-spell | 4-mana 3/4 that draws with two spells cast
+B111-064 | 4 6 | tokens | 4-mana 3/4 that turns tokens into copies of your best creature
+B111-065 | 4 5 | graveyard-ability | 4-mana 3/1 flier that recruits
+B111-066 | 4 4 | - | 4-mana 4/3 flier that blocks only fliers; efficient attacker
+B111-067 | 2 4 | card:Ley_Weaver | 4-mana 2/2 with an expensive draw two; partner fetch is the value
+B111-068 | 3 4 | noncreature | 4-mana 2/3 flier with prowess
+B111-069 | 5 5 | - | 4-mana 1/3 horsemanship that draws a card each hit; effectively unblockable card engine
+B111-070 | 3 4 | graveyard-ability | 4-mana 2/2 looter for 1
+B111-071 | 3 5 | artifacts | 4-mana 2/2 flier; bounce needs metalcraft
+B111-072 | 2 5 | has:instant | 4-mana 2/2 that draws off instants
+B111-073 | 4 5 | extra-draw | 4-mana 2/2 that adds a counter each draw
+B111-074 | 2 5 | graveyard | 4-mana 4/5 that needs a creature card in the graveyard to cast
+B111-075 | 6 7 | etb | Flash flying copy of their best creature; strong rare
+B111-076 | 3 3 | - | 4-mana 2/2 hexproof with dethrone
+B111-077 | 2 2 | - | 4-mana 2/2 that steals an opposing artifact; no gap: it takes theirs, not yours
+B111-078 | 2 5 | artifacts | 1/2 that cheats artifacts into play
+B111-079 | 4 7 | devotion-U | Pro-red lord making Elemental tokens equal to blue devotion
+B111-080 | 5 6 | spells | 4-mana 1/4 flier that draws two discards one
+B111-081 | 3 4 | spells | 4-mana 3/4 that puts a spell back on top
+B111-082 | 4 5 | etb | 4-mana 3/3 flier that blinks a creature each hit
+B111-083 | 5 6 | tribe-pirate | 4-mana 2/4 that locks down a creature; more with Pirates
+B111-084 | 4 4 | - | 4-mana 2/3 repeatable tapper for 3
+B111-085 | 3 4 | tap-ability | 4-mana 2/3 flier that untaps a permanent
+B111-086 | 2 4 | has:merfolk | 4-mana 2/3 islandwalk that fetches a Merfolk
+B111-087 | 3 4 | saboteur | 4-mana 2/3 that grants flying
+B111-088 | 2 3 | tribe-sliver | 4-mana 2/2 Sliver with fateseal
+B111-089 | 3 5 | has:instant|sorcery+mv=1 | 4-mana 3/3 that tutors a 1-mana spell
+B111-090 | 3 5 | tribe-human | Body sized by hand; Humans draw cards
+B111-091 | 6 7 | etb | Clone with a disturb Aura copying each upkeep
+B111-092 | 6 6 | - | 4-mana 2/2 flier that bounces a creature; premium tempo
+B111-093 | 1 7 | tribe-faerie | Flash 4/4 flier that needs a Faerie; Time Walk-like lands tap
+B111-094 | 2 5 | tokens | 4-mana 2/4 reach that draws on token entry
+B111-095 | 3 5 | noncreature | 4-mana 3/3 prowess that grants flying
+B111-096 | 4 4 | - | 4-mana 3/1 flier with morph and protection
+B111-097 | 3 4 | saboteur | 4-mana 1/5 that makes an attacker unblockable
+B111-098 | 4 4 | - | 4-mana 3/3 flier recastable from exile
+B111-099 | 3 4 | graveyard | Megamorph that regrows a noncreature card
+B111-100 | 3 3 | - | 4-mana 3/2 flier; plain common

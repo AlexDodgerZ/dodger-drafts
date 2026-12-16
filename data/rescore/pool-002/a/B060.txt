@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B060-001 | 3 4 | tribe-ally | 6-mana 5/5 with a one-turn team pump; Allies retrigger the rally
+B060-002 | 6 7 | morph | 6-mana 4/5 plus a manifest; flipped creatures fight, better with more face-down cards
+B060-003 | 5 5 | - | 6-mana 8/8 trample uncounterable: big rare finisher with no other text
+B060-004 | 5 5 | - | 6-mana 6/6 trample; turning hand creatures into 6-mana Dreadmaws is a minor upside
+B060-005 | 5 6 | tribe-hero | 6-mana 7/7 trample that counts as its own Hero; other Heroes grow it faster
+B060-006 | 4 4 | - | 5/4 trample for 6, or 4 mana and life: phyrexian mana makes it flexible
+B060-007 | 4 4 | - | 6-mana 6/5 reach trample or forestcycling: flexible common
+B060-008 | 7 8 | landfall | 6-mana 6/6 making a 5/3 per Forest drop and replaying Forests from the yard
+B060-009 | 4 4 | - | 6-mana 6/5 trample or cheap basic landcycling: flexible common
+B060-010 | 8 9 | day-night | 6 mana for a 6/6 and two 2/2s; night side makes more Wolves and fights
+B060-011 | 5 7 | creatures | Counters equal to other creatures' toughness; size depends on the board
+B060-012 | 3 3 | - | Sorcery two-counter adventure then an overcosted 6/5: two weak halves
+B060-013 | 2 2 | - | 6-mana 6/5 vanilla
+B060-014 | 6 7 | landfall | 6-mana reach body sized by lands that fetches a land: about 7/7
+B060-015 | 5 6 | has:creature+tou>=4 | 6-mana 6/6 drawing on deaths of tough creatures
+B060-016 | 4 6 | ramp | 6-mana 4/7 lord; kicker X makes Saprolings with extra mana
+B060-017 | 3 5 | tribe-cleric|rogue|warrior|wizard | 6-mana 5/5 vigilance; party discounts it to about 3 mana
+B060-018 | 7 7 | - | 6-mana 6/6 trample that makes the rest of your team grow instead of taking damage
+B060-019 | 3 4 | graveyard | 6-mana 6/4 hard to block; undergrowth pump scales with creature cards in yard
+B060-020 | 4 4 | - | 6-mana 2/4 reach with three counters, or landcycling
+B060-021 | 7 8 | counters | 6-mana 6/6 trample haste that doubles your counters
+B060-022 | 2 2 | - | 6-mana 7/7 vanilla
+B060-023 | 2 2 | - | 6-mana 6/5 trample vanilla
+B060-024 | 5 6 | ramp | 6-mana 5/5 whose GGGGG makes lands into 5/5 hasters; mana sink
+B060-025 | 5 5 | - | 6-mana 5/7 vigilance that punishes targeting with two cards
+B060-026 | 5 5 | - | 6-mana reach body that wipes all fliers, yours too
+B060-027 | 5 6 | evasion-granting | 6-mana 9/9; blockers get wither, so it wants to hit unblocked
+B060-028 | 3 5 | tribe-werewolf|wolf | 6-mana 5/4, 4 mana with a Wolf; night side draws on Wolf deaths
+B060-029 | 7 8 | tribe-elf | 6-mana 4/4 making an Elf every upkeep, both players' turns
+B060-030 | 7 8 | has:creature+mv<=3 | 6-mana 6/5 that puts a small green creature onto the battlefield: mythic two-for-one
+B060-031 | 6 7 | creatures | 7-mana 7/7 trample with energy pumps scaling with creatures
+B060-032 | 4 4 | - | 7-mana land-count body or free by pitching two green cards: card disadvantage
+B060-033 | 6 6 | - | 7-mana 9/9 trample drawing when targeted; no gap: its discard ability is its own
+B060-034 | 8 8 | - | 7-mana 7/7 flier that dumps huge counters on hit: mythic finisher
+B060-035 | 6 7 | tokens | Convoke 6/6 trample ward that grows with each convoking creature
+B060-036 | 4 6 | creatures | Size equals other creatures' mana value total; 0/0 on an empty board
+B060-037 | 7 7 | - | 7-mana 6/5 reach trample that cascades a free spell: two-for-one
+B060-038 | 4 4 | - | 7-mana 6/6 making manifests when blocked
+B060-039 | 7 8 | multicolor | 7-mana 7/7 trample that puts permanents onto the battlefield per color
+B060-040 | 8 9 | landfall | 7-mana 5/5 with a Plant per land that grow on land drops: mythic bomb
+B060-041 | 5 5 | - | 3-mana ramp adventure then a land-sized giant: two good halves
+B060-042 | 3 4 | colorless-mana | 7-mana 5/4 plus two Scions; regenerates with colorless mana
+B060-043 | 4 4 | - | 4-mana 3/3 gain 3 or 7-mana 6/5 gain 6: flexible common
+B060-044 | 3 4 | tribe-spirit|arcane | 7-mana 4/4 flier; lifegain needs Spirit or Arcane spells
+B060-045 | 4 4 | - | 7-mana 7/6 reach trample gain 5; no gap: graveyard life is its own
+B060-046 | 6 7 | tribe-dragon | 7-mana 5/7 flier that cheats permanents when Dragons connect
+B060-047 | 8 9 | creatures | 7-mana 7/7 flier ward that pumps every other creature each upkeep: bomb
+B060-048 | 3 4 | drain | 7-mana 6/6 trample or 9/9 with bloodthirst
+B060-049 | 4 4 | - | 7-mana 6/7 reach vigilance; opening-hand mana rarely matters
+B060-050 | 5 5 | - | 7-mana 7/7 trample that draws or destroys an artifact or enchantment
+B060-051 | 6 6 | - | 7-mana 6/6 hexproof haste, 10/10 kicked: hard to answer
+B060-052 | 6 6 | - | 7-mana land-sized trample that dumps lands and draws
+B060-053 | 6 7 | graveyard | 7-mana 7/7 trample haste; delirium gives attackers +4/+4
+B060-054 | 4 6 | artifacts | 7-mana 7/7; historic permanents become 7/7s
+B060-055 | 5 5 | - | Protective trick adventure then a 7/6 evasive body: two useful halves
+B060-056 | 6 6 | - | 7-mana 7/7 trample with a life floor at 7
+B060-057 | 6 6 | - | 7-mana 7/7 or backup that cheats permanents on attack; no gap: ramp is wrong, it reads power
+B060-058 | 6 6 | - | 7-mana 7/7 that destroys anything it blocks or is blocked by
+B060-059 | 2 2 | - | 7-mana 7/7 vanilla
+B060-060 | 2 5 | tribe-treefolk | 7-mana 4/10; mana engine needs attacking Treefolk
+B060-061 | 3 5 | counters | 7-mana 4/7 whose Saprolings and doubling need countered creatures
+B060-062 | 5 5 | - | 7-mana hexproof land-sized body; no gap: it counts lands, not land drops
+B060-063 | 7 7 | - | 7-mana flier that fights on entry and grows: removal plus threat
+B060-064 | 2 2 | - | Anchor 2: discount needs many differently named lands
+B060-065 | 6 6 | - | 7-mana 8/5 haste untargetable by nongreen: hard to answer
+B060-066 | 6 7 | creatures | 7-mana 7/7 trample that casts creatures from the top
+B060-067 | 4 4 | - | 7-mana 7/7 trample that blocks two
+B060-068 | 7 8 | evasion-granting | 7-mana 7/7 trample copying itself on hit
+B060-069 | 6 6 | - | 7-mana 10/7 hexproof haste uncounterable
+B060-070 | 5 6 | landfall | 7-mana 6/6 trample with a Lander; land drops pump the team
+B060-071 | 6 7 | counters | 7-mana 6/6 with support 6: big board pump at rare
+B060-072 | 3 5 | x-spells | 7-mana 5/5 that makes X spells cast at 5
+B060-073 | 3 4 | counters | 7-mana 3/3 reach with three counters and lifegain
+B060-074 | 5 5 | - | 7-mana 7/7 evasive or cheap cycling: flexible common
+B060-075 | 2 3 | tribe-sliver | 7-mana 5/5 trample; grants trample to Slivers
+B060-076 | 3 5 | tokens | 7-mana 6/6 trample gain 3; bargain makes it 5 mana
+B060-077 | 5 6 | graveyard | 7-mana 5/7 reach that puts a green permanent free; scales with yard
+B060-078 | 9 9 | - | Five flying deathtouch bodies for 7: rare bomb
+B060-079 | 5 5 | - | 7-mana 5/5 reach plus two 2/2 Wolves
+B060-080 | 2 2 | - | 7-mana 4/7 with costly cycling
+B060-081 | 3 3 | - | 4-mana 2/5 or 7-mana 4/6 attack pumper
+B060-082 | 5 7 | evasion-granting | 7-mana 1/7 that attacks for 10000: kills blockers, lethal if unblocked
+B060-083 | 3 3 | - | 7-mana 5/6 reach with cycling
+B060-084 | 6 6 | - | 7-mana 9/9 shroud
+B060-085 | 5 5 | - | Cycle for a land and a card, or 7-mana 6/5: flexible uncommon
+B060-086 | 7 8 | creatures | 7-mana 5/5 trample haste putting two counters on the team each attack
+B060-087 | 4 5 | tribe-golem | 7 mana for a 1/1 and two 3/3 trample Golems
+B060-088 | 6 7 | graveyard | 7-mana 8/8 trample that reanimates two on death
+B060-089 | 4 4 | - | 7-mana land-sized trample
+B060-090 | 4 4 | - | 7-mana 7/7 trample gain 5
+B060-091 | 5 6 | big-creatures | 7-mana 5/5 that always regenerates; big creatures make it +20/+20
+B060-092 | 5 5 | - | 7 mana 5/5 plus 3/3, or forestcycling: flexible common
+B060-093 | 3 5 | enchantments | 7-mana 6/6; constellation doubling needs enchantments
+B060-094 | 4 6 | mana-sink | 7-mana 5/5 trample tripling mana; needs something to spend it on
+B060-095 | 2 2 | - | 7-mana 5/7 vigilance trample
+B060-096 | 8 9 | evasion-granting | 7-mana 7/7 flier making Treasure on every hit
+B060-097 | 5 6 | poison | 7-mana 6/7 with toxic 6 and evasion
+B060-098 | 4 4 | - | 7-mana 9/5 trample; library cast rarely matters
+B060-099 | 6 7 | sac-outlet | 7-mana 7/7 trample, gain 7, draws on death
+B060-100 | 5 6 | sac-outlet | 7-mana 6/6 trample that leaves another 6/6

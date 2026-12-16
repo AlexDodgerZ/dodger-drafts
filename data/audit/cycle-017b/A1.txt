@@ -1,0 +1,105 @@
+P004a | Y | targets own creature twice via rebound, triggering valiant
+P004b | Y | Aura targets own creature, triggers valiant
+P004c | W | makes equipped creature a Mouse only by technicality
+P004d | Y | Mouse lord that pumps other Mice
+P004e | Y | equip targets own creature each turn, triggers valiant
+P004f | Y | cheap repeatable equip triggers valiant every turn
+C004 | wrong: - | missing: -
+P012a | Y | enters with +1/+1 counters for proliferate to grow
+P012b | W | only gets counters when damaged and survives
+P012c | N | freeze without counters; nothing to proliferate
+P012d | N | no counters at all; proliferate does nothing
+P012e | N | its -1/-1 persist counter is a drawback to proliferate
+P012f | Y | charge counters that proliferate adds to
+C012 | wrong: tapper | missing: other cards that put stun counters
+P016a | Y | strong enters trigger to copy every turn
+P016b | Y | enters trigger pings two creatures each copy
+P016c | Y | hasty copy attacks, untaps everything for another activation
+P016d | N | untapping phases it out until the artifact leaves
+C016 | wrong: - | missing: creatures with attack triggers
+P020a | W | conniving needs equipped attacker; discard is incidental
+P020b | W | one Blood token discard, a one-shot
+P020c | Y | two tokens die at end step, two return triggers
+P020d | Y | steady token stream to die and trigger return
+P020e | Y | repeatable sacrifice outlet triggers its return
+P020f | Y | repeatable sacrifice outlet for chosen type
+C020 | wrong: - | missing: -
+P029a | W | mills a single card once
+P029b | Y | repeated self-mill puts it in graveyard for embalm
+P029c | Y | several tokens that get vigilance from it
+P029d | W | one token that already flies
+P029e | Y | repeatable discard outlet to bin it for embalm
+P029f | Y | repeatable looter to bin it for embalm
+C029 | wrong: - | missing: -
+P044a | Y | mills four, can target yourself
+P044b | Y | mills three on entering
+P044c | Y | discard outlet puts chosen creature in graveyard
+P044d | Y | discards a chosen card each turn
+C044 | wrong: - | missing: -
+P047a | N | sacrifices lands; card counts nonland cards
+P047b | N | sacrifices lands; card counts nonland cards
+P047c | W | only its six-mana flashback meets the four-mana condition
+P047d | Y | five-mana noncreature spell grows it
+P047e | W | mills one card per attack, slowly
+P047f | Y | repeatable self-mill fills graveyard with noncreature cards
+C047 | wrong: lands-in-graveyard | missing: noncreature spells costing four or more
+P056a | Y | blinking makes another Zombie token
+P056b | W | enters trigger only if behind on lands
+P056c | W | it reaches the graveyard by being cast anyway
+P056d | W | it reaches the graveyard by being cast anyway
+P056e | W | it reaches the graveyard by being cast anyway
+P056f | W | it reaches the graveyard by being cast anyway
+C056 | wrong: discard, mill | missing: -
+P064a | Y | creature with flying adds life
+P064b | Y | creature with flying adds life
+P064c | Y | taps a target for the tapped-creature kill
+P064d | Y | taps a target creature repeatably
+P064e | Y | repeatable tapper sets up the kill
+P064f | W | only taps creatures already blocking it
+C064 | wrong: - | missing: -
+P076a | W | one proliferate adds one charge counter once
+P076b | W | one extra counter once on entering
+P076c | N | +1/+1 counters on creatures; card uses charge counters
+P076d | N | +1/+1 counters on creatures; card uses charge counters
+C076 | wrong: counters | missing: ways to untap it
+P082a | Y | self-mills two every attack
+P082b | Y | mills three including yourself
+P082c | W | optional single discard once
+P082d | W | discard one card as cost once
+P082e | Y | repeatable self-mill
+P082f | W | dumps hand once, one-shot
+C082 | wrong: - | missing: -
+P084a | Y | persist returns it after sacrifice
+P084b | Y | leaves a Zombie token when sacrificed
+P084c | Y | makes a token every attack to sacrifice
+P084d | Y | steady Fungus tokens to sacrifice
+C084 | wrong: - | missing: -
+P088a | Y | flash creature that draws when it dies
+P088b | Y | flash creature that draws when it dies
+P088c | W | artifact but makes no mana for split second
+P088d | W | artifact creature but makes no mana
+P088e | W | artifact mana, but only red of its colors
+P088f | Y | Treasure gives artifact mana and fixing
+C088 | wrong: - | missing: creatures with haste; artifacts that make mana
+P090a | Y | repeatable looter makes a Drake each activation
+P090b | Y | discards three each turn, many Drakes
+C090 | wrong: - | missing: cycling cards
+P109a | N | needs ways to tap Bairn, not other tappers
+P109b | N | needs ways to tap Bairn, not other tappers
+P109c | Y | puts +1/+1 counters on two creatures to double
+P109d | Y | two +1/+1 counters to double
+C109 | wrong: tap-ability | missing: ways to tap your own creature
+P124a | Y | flying token as unblocked attacker for ninjutsu
+P124b | Y | cheap flier as unblocked ninjutsu enabler
+P124c | Y | gives Throat Slitter itself fear as a Rat
+P124d | Y | flier to connect and ninjutsu
+P124e | Y | intimidate gets it through repeatedly
+P124f | W | one-turn unblockable, then gone
+C124 | wrong: - | missing: -
+P152a | Y | drains each time it sacrifices a creature
+P152b | Y | makes flier when sacrificing nontoken creature
+P152c | W | artifact token only under a rare condition
+P152d | Y | itself plus a Treasure to sacrifice
+P152e | W | a single Food token once
+P152f | Y | Treasure every connection to sacrifice
+C152 | wrong: - | missing: -

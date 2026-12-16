@@ -11,6 +11,10 @@ unsupported scores of every card in the pool, rescoring whenever possible".
       data/rescore/RUN/sheets2/C001.md ...: the cards where the first auditor and today's scores differ, for a second auditor.
   python3 tools/pool_audit.py compare RUN DIR [DIR ...]
       How each set of answers sits against today's scores, against Alex's hidden scores, and against each other.
+  python3 tools/pool_audit.py third RUN A_DIR --tilt
+      Sheets D001... in RUN/sheets3/ for cards that ask for something, have two equal scores, and that one auditor
+      left so. Their answers go in B_DIR beside the second read; apply --tilt then opens the gap where the new
+      auditor names a reason for one.
   python3 tools/pool_audit.py apply RUN A_DIR [B_DIR] --out data/fixes/pool-audit-NNN.txt
       Three votes a card: today's score, the first auditor, the second auditor. Each score becomes the median.
       A card the first auditor agreed with is confirmed and gets no second vote. Alex's own scores never change.
@@ -31,13 +35,21 @@ def opt(name, d=None):
 cards = json.load(open(P("data", "cards.json")))
 by = {c["name"]: c for c in cards}
 vocab = json.load(open(P("data", "tags-v1.json")))
-ok_need = lambda t: t in vocab["needs"] or t.startswith(("tribe-", "devotion-", "card:", "has:"))
+# has:creature+not:human was on the sheets of pool-002 as what mutate cards look for; nearly every creature meets it, so
+# it is no reason for a gap and started threads any creature continued (critic C02, cycle 017).
+ok_need = lambda t: (t in vocab["needs"] or t.startswith(("tribe-", "devotion-", "card:", "has:"))) and t != "has:creature+not:human"
 alias = lambda t: vocab.get("aliases", {}).get(t, t)
 guide = open(P("docs", "scoring-guide.md"), encoding="utf-8").read()
 kind = lambda c: "land" if c.get("land") else "creature" if c.get("creature") else "spell" if any(t in c["type"].split(" // ")[0] for t in ("Instant", "Sorcery")) else "permanent"
 head = lambda c: f"{c['name']} {c.get('cost', '')} — {c['type']}" + (f" — {c['pt'][0]}/{c['pt'][1]}" if c.get("pt") and c["pt"][0] is not None else "") + f" [{c['rarity']}]"
 text = lambda c: (c.get("text") or "(no rules text)").replace("\n", " / ")
+ENG = json.load(open(P("data", ".needs-engine.json"))) if os.path.exists(P("data", ".needs-engine.json")) else None
 def looks_for(c):
+    # With `node tools/needs_export.mjs` run first, the line is what the engine asks for after its text rules (what the
+    # audit page shows), joined needs spelled out: has:goblin|goblin_token+sacrifice = Goblin cards ... to sacrifice.
+    if ENG and c["name"] in ENG:
+        e = ENG[c["name"]]; w = lambda t: t + (" = " + e["words"][t] if t in e["words"] and ("|" in t or t.count("+") > 1 or "token" in t) else "")
+        return ", ".join([w(t) for t in e["gap"]] + [f"({w(t)})" for t in e["want"]]) or "-"
     hard = list(dict.fromkeys(list(c.get("needs", [])) + list(c.get("rneeds", []))))
     soft = [t for t in c.get("rwants", []) if t not in hard]
     return ", ".join(hard + [f"({t})" for t in soft]) or "-"
@@ -103,14 +115,17 @@ if cmd == "sheets":
     open(P("data", "rescore", run, "needs.md"), "w", encoding="utf-8").write("\n".join(L) + "\n")
     print(f"{len(key)} cards in {-(-len(key) // size)} sheets -> data/rescore/{run}/sheets/")
 
-elif cmd in ("second", "compare", "apply"):
-    out_path = opt("--out"); size = int(opt("--size", 100))
+elif cmd in ("second", "third", "compare", "apply"):
+    out_path = opt("--out"); size = int(opt("--size", 100)); TILT = "--tilt" in args
+    if TILT: args.remove("--tilt")
     run, dirs = args[0], args[1:]
     keyfull = json.load(open(P("data", "rescore", run, "key.json")))
     key = {cid: v["name"] for cid, v in keyfull.items()}
     cur = {v["name"]: v for v in keyfull.values()}
     k2p = P("data", "rescore", run, "key2.json")
     key2 = json.load(open(k2p)) if os.path.exists(k2p) else {}
+    k3p = P("data", "rescore", run, "key3.json")
+    if os.path.exists(k3p) and cmd != "third": key2 = {**key2, **json.load(open(k3p))}
     sets = []
     for d in dirs:
         ans, bad = read_answers(d, {**key, **key2})
@@ -120,9 +135,12 @@ elif cmd in ("second", "compare", "apply"):
         for b in bad[:12]: print("   ", b)
     A = sets[0]
     differs = lambda n: n in A and not cur[n]["reviewed"] and (A[n][0] != cur[n]["pu"] or A[n][1] != cur[n]["ps"])
+    # With --tilt an uncommon, rare or mythic comes down only when two auditors say two or more lower, so a first read of
+    # exactly one lower with the same gap cannot change anything: it needs no second read.
+    moot = lambda n: TILT and n in by and by[n]["rarity"] in ("uncommon", "rare", "mythic") and A[n][0] == cur[n]["pu"] - 1 and A[n][1] - A[n][0] == cur[n]["ps"] - cur[n]["pu"]
 
     if cmd == "second":
-        chosen = [by[n] for n in cur if differs(n) and n in by]
+        chosen = [by[n] for n in cur if differs(n) and n in by and not moot(n)]
         chosen.sort(key=lambda c: hashlib.md5(c["name"].encode()).hexdigest())   # a different order and different neighbours from the first read
         json.dump(write_sheets(run, "sheets2", "C", chosen, size), open(k2p, "w"), ensure_ascii=False, indent=0)
         print(f"{len(chosen)} cards the first auditor scored differently -> data/rescore/{run}/sheets2/ ({-(-len(chosen) // size)} sheets)")
@@ -147,6 +165,18 @@ elif cmd in ("second", "compare", "apply"):
             for j in range(i + 1, len(sets)):
                 print(f"{dirs[i]} against {dirs[j]}"); stats([(sets[i][n][:2], sets[j][n][:2]) for n in sets[i] if n in sets[j]], "one against the other")
 
+    elif cmd == "third":
+        # Cards that ask for something and have two equal scores, where one read left them so: the first auditor agreed
+        # with today's score, or (with --tilt) said one lower and flat, which changes nothing. Alex, 15 Dec 2026: "if a
+        # card has needs it should not have the same two scores". A second auditor reads them, and the gap opens when
+        # that one names a reason for it (the same tie-break as every other card with --tilt).
+        asks = lambda n: bool(ENG and ENG.get(n, {}).get("gap"))
+        chosen = [by[n] for n in cur if n in by and n in A and not cur[n]["reviewed"] and not by[n].get("land") and asks(n) and cur[n]["pu"] == cur[n]["ps"]
+                  and ((A[n][0] == cur[n]["pu"] and A[n][1] == cur[n]["ps"]) or moot(n))]
+        chosen.sort(key=lambda c: hashlib.md5(("3" + c["name"]).encode()).hexdigest())
+        json.dump(write_sheets(run, "sheets3", "D", chosen, size), open(k3p, "w"), ensure_ascii=False, indent=0)
+        print(f"{len(chosen)} cards with a need and two equal scores that one auditor left so -> data/rescore/{run}/sheets3/ ({-(-len(chosen) // size)} sheets)")
+
     else:  # apply
         B = sets[1] if len(sets) > 1 else {}
         lines, confirmed, waiting, tally = [], [], [], collections.Counter()
@@ -154,19 +184,48 @@ elif cmd in ("second", "compare", "apply"):
             if n not in A: tally["unanswered"] += 1; continue
             a = A[n]
             if k["reviewed"]: tally["Alex's own (left alone)"] += 1; confirmed.append(f"{n} | {a[0]} {a[1]} | Alex's own score stands; the auditor, not knowing it, said {a[0]}/{a[1]}: {a[3]}"); continue
-            if a[0] == k["pu"] and a[1] == k["ps"]: tally["confirmed by the first auditor"] += 1; confirmed.append(f"{n} | {a[0]} {a[1]} | {a[3]}"); continue
+            if a[0] == k["pu"] and a[1] == k["ps"] and not (TILT and n in B): tally["confirmed by the first auditor"] += 1; confirmed.append(f"{n} | {a[0]} {a[1]} | {a[3]}"); continue
+            if n not in B and moot(n): tally["kept: one auditor a point lower, which does not bring an uncommon, rare or mythic down"] += 1; confirmed.append(f"{n} | {k['pu']} {k['ps']} | one auditor said {a[0]}/{a[1]}; an uncommon, rare or mythic comes down only when two auditors say two or more lower. {a[3]}"); continue
             if n not in B: tally["waiting for a second auditor"] += 1; waiting.append(n); continue
             b = B[n]
             pu = int(statistics.median([k["pu"], a[0], b[0]])); ps = max(pu, int(statistics.median([k["ps"], a[1], b[1]])))
+            if TILT:
+                # Second audit (Alex, 15 Dec 2026: "downshifting commons when appropriate and upshifting uncommons, rares, and
+                # mythics"; "if a card has needs it should not have the same two scores"). The median still decides, with two
+                # tie-breaks: an uncommon, rare or mythic goes up one step when one auditor says higher and the other does not
+                # say lower, and comes down only when both say two or more lower; and the gap of a card that asks for
+                # something opens the same way. Commons move only on the median. Measured on the pilot (230 cards, three
+                # pairs of auditors): commons 3.26 to 2.9, uncommons 3.52 to 3.7, rares 3.80 to 4.2, all 3.68 to 3.75-3.84.
+                def up(cur, x, y):
+                    lo, hi = min(x, y), max(x, y); m = int(statistics.median([cur, x, y]))
+                    return max(m, min(hi, max(lo, cur) + 1)) if lo >= cur and hi > cur else m
+                if by[n]["rarity"] in ("uncommon", "rare", "mythic"):
+                    pu = up(k["pu"], a[0], b[0])
+                    # ...and comes down only when both auditors put it two or more lower: a plain overrating, not a tie.
+                    if pu < k["pu"] and max(a[0], b[0]) > k["pu"] - 2: pu = k["pu"]
+                asks = bool(a[2] or b[2] or (ENG and (ENG.get(n, {}).get("gap") or ENG.get(n, {}).get("want"))))
+                gaps = (k["ps"] - k["pu"], a[1] - a[0], b[1] - b[0])
+                gap = up(*gaps) if asks else int(statistics.median(gaps))
+                # The supported score does not pass the highest supported vote: when the tie-break keeps an uncommon's
+                # unsupported score above both auditors', the wider gap they gave does not stack on top of it. But a gap
+                # the votes opened stays at least one point wide, so the card does not end with two equal scores.
+                ps = min(10, max(pu + (1 if gap > 0 else 0), min(pu + max(0, gap), max(k["ps"], a[1], b[1]))))
             votes = f"{a[0]}/{a[1]} {b[0]}/{b[1]}"
             why = (a if (a[0], a[1]) == (pu, ps) or (b[0], b[1]) != (pu, ps) else b)[3]   # the reason of an auditor who gave the final numbers
             if pu == k["pu"] and ps == k["ps"]:
                 tally["kept: the second auditor sided with today's score"] += 1
-                confirmed.append(f"{n} | {pu} {ps} | two auditors said {votes}; the median with the old score is the old score. {(b if (b[0], b[1]) == (pu, ps) else a)[3]}"); continue
+                confirmed.append(f"{n} | {pu} {ps} | two auditors said {votes}; with the old score as the third vote it stays. {(b if (b[0], b[1]) == (pu, ps) else a)[3]}"); continue
             ops = [f"pu={pu}", f"ps={ps}"]
             if ps > pu:
                 named = collections.Counter(t for v in (a[2], b[2], k["needs"]) for t in set(v) if ok_need(t))
                 needs = [t for t, c in named.items() if c >= 2] or [t for t in dict.fromkeys(a[2] + b[2]) if ok_need(t)] or [t for t in by[n].get("rneeds", [])]
+                # A need the auditors named that the needs list lacks but the engine already asks this card for by its own
+                # text rules (tapper, graveyard-ability) is the reason for the gap: the build closes a gap on a card with
+                # no need written on it, so it is written. Failing that, what the engine reads the gap from.
+                eng = [t for t in (ENG.get(n, {}).get("gap", []) + ENG.get(n, {}).get("want", []) if ENG else []) if t not in ("fixing", "ramp", "creatures", "has:creature+not:human")]
+                if not needs and eng:
+                    needs = [t for t in dict.fromkeys(a[2] + b[2]) if t in eng] or eng[:2]
+                    tally["gap kept on a need the engine reads from the card's text"] += 1
                 if not needs: tally["gap dropped: no need named for it"] += 1; ps = pu; ops = [f"pu={pu}", f"ps={ps}"]
                 else: ops.append("needs=" + ",".join(needs))
                 if pu == k["pu"] and ps == k["ps"]: confirmed.append(f"{n} | {pu} {ps} | two auditors said {votes}; no need could be named for a gap. {why}"); continue
@@ -180,7 +239,7 @@ elif cmd in ("second", "compare", "apply"):
         if out_path:
             open(P(out_path) if not os.path.isabs(out_path) else out_path, "w", encoding="utf-8").write(
                 f"# Pool audit {run}: every card read blind by auditors using the mtg-design-principles skill (docs/pool-audit-brief.md).\n"
-                "# Each score is the median of three votes: the old score and two auditors. Card | ops | audit: votes (was old); the auditor's reason\n" + "\n".join(lines) + "\n")
+                "# Each score is the median of three votes: the old score and two auditors" + (" (with --tilt: uncommons, rares and mythics go up a step, and a gap opens on a card with needs, when one auditor says so and the other does not say the opposite)" if TILT else "") + ". Card | ops | audit: votes (was old); the auditor's reason\n" + "\n".join(lines) + "\n")
             print(f"{len(lines)} fix lines -> {out_path}; {len(confirmed)} reasons -> data/rescore/{run}/confirmed.txt")
 else:
     print(__doc__)

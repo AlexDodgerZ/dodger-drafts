@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B213-001 | 5 6 | artifact-tokens | Saga: nontoken edict, a Clue, then two 2/2s for a sacrifice; spare artifact tokens pay chapter III
+B213-002 | 3 5 | creatures | 5-mana team fear anthem; a wide board turns it into a finisher
+B213-003 | 5 6 | removal | 3 damage plus 3 life on entry; flips to a flier that grows as their creatures die
+B213-004 | 5 5 | - | 5-mana walker: discard each turn or tutor; slow board impact
+B213-005 | 4 5 | tribe-demon | 5 mana draw four; the Demon win clause needs Demons
+B213-006 | 5 6 | tribe-zombie | 5 mana for two 3/3 Zombies; other Zombies get the anthem too
+B213-007 | 4 4 | - | 5 mana draw three, then a backup walker with a kill when you would lose
+B213-008 | 8 9 | has:creature+mv>=5 | 5-mana walker making a Zombie a turn and reanimating; fat creatures in yard make the -3 huge
+B213-009 | 5 6 | graveyard | Drain 2 or regrow a creature each turn; full graveyard keeps the -1 live
+B213-010 | 5 6 | sac-outlet | Draws each turn and makes two menace-reach 2/1s; deaths refill loyalty
+B213-011 | 8 8 | - | 5-mana walker: kill a creature, then draw every turn
+B213-012 | 5 5 | - | Kills a creature or two but each gives them two cards; pings on draws
+B213-013 | 3 5 | sac-outlet | Replaces dying nontoken creatures with 2/2s; sac outlets turn it into value
+B213-014 | 4 4 | - | Taxes every opposing spell with 5 life or a discard
+B213-015 | 5 6 | mill | Regrow a creature every upkeep or drain 2; self-mill stocks the yard
+B213-016 | 6 7 | saboteur | 5 mana kill a creature plus a +1/+1 menace Equipment; damage-trigger carriers improve it
+B213-017 | 3 3 | - | Drains 2 per opposing land drop; slow
+B213-018 | 4 5 | graveyard | Draw two of four on entry; collect evidence turns into a repeatable punisher
+B213-019 | 2 4 | removal | Treasure per opposing death; removal speeds the ramp and alt-win
+B213-020 | 1 5 | lifegain | Does nothing alone; lifegain turns it into direct damage
+B213-021 | 5 6 | treasure | 5 mana kill a creature on entry; Treasures flip it to a Dragon
+B213-022 | 5 6 | big-creatures | 5 mana 4/3 with a nontoken edict on entry; big creatures station it to a flier
+B213-023 | 6 6 | - | Saga: discard their best creature, tutor, then reanimate anything
+B213-024 | 6 6 | - | Edict, discard, then reanimate the best creature from any yard
+B213-025 | 4 4 | - | Slow growing -1/-1 Aura that bounces between creatures; eventually kills
+B213-026 | 5 5 | - | Common 5-mana -4/-4 removal with landcycling flexibility
+B213-027 | 2 3 | graveyard | Replays cards already in the yard but exiles new ones; slow and narrow
+B213-028 | 2 5 | tokens | 6-mana altar making 5/5 fliers; needs fodder and spare cards each turn
+B213-029 | 5 6 | lifegain | Plays cards off the top for life; lifegain fuels a huge card engine
+B213-030 | 2 4 | discard | 6 mana drain on draws; madness discount needs discard outlets
+B213-031 | 7 7 | - | No gap: tribe want is self-supplied, it makes a 5/5 flying Demon every end step
+B213-032 | 6 6 | - | 6-mana permanent steal with an upkeep ping
+B213-033 | 8 8 | - | Six 3/3 menace artifact tokens over three turns, then a punishing finale
+B213-034 | 2 4 | discard | Symmetric discard and drain; madness and hellbent make it one-sided
+B213-035 | 6 6 | - | 6-mana modal wrath that flips into a menace deathtouch card engine
+B213-036 | 1 1 | - | Five shields then you lose the game; a liability in a duel
+B213-037 | 2 4 | lifegain | You cannot lose but bleed permanents; lifegain draws cards
+B213-038 | 6 7 | discard | 6-mana walker: regrow a creature each turn or kill one
+B213-039 | 9 10 | sac-outlet | 6-mana walker making 2/2s, double edict, draws on deaths; sac outlets add cards
+B213-040 | 6 6 | - | Eats one of their creatures or lands every turn; slow but relentless
+B213-041 | 2 2 | - | Draws per card played but skips draws and caps hand at two
+B213-042 | 6 7 | spells | 6-mana walker: edict their biggest, card selection; instants and sorceries add drains
+B213-043 | 7 7 | - | 6-mana walker bolting each turn with lifegain
+B213-044 | 6 7 | tribe-vampire | 6-mana walker: 4 damage twice; Vampires make the ultimate real
+B213-045 | 2 6 | graveyard | Three copies of a creature from your yard; needs a strong creature there
+B213-046 | 7 7 | - | Wrath, then flips into a menace creature that steals from their yard
+B213-047 | 7 8 | discard | Draw three, mill three, reanimate up to 8 mana value; discard outlets stock it
+B213-048 | 7 7 | - | Saga making about six 2/2s then +2 counters on each
+B213-049 | 7 8 | counters | 6-mana walker: draw each turn and turn a creature into Treasure; proliferate adds value
+B213-050 | 5 6 | creatures | 6-mana kill a creature walker with a team pump; wide boards use the +2
+B213-051 | 1 4 | burn | 6 mana that does nothing without damage sources; doubles burn
+B213-052 | 6 7 | lifegain | Draw any number of cards for life; lifegain extends it
+B213-053 | 3 4 | has:card+mv>=5 | 7-mana slow drain; expensive cards make it bigger
+B213-054 | 6 7 | enchantments | 7-mana one-sided wrath that keeps itself; enchantments animate a 6/6 deathtouch
+B213-055 | 6 6 | - | 7-mana Curse with a creature edict every upkeep
+B213-056 | 4 6 | artifacts | Vehicle killing their creature; affinity cuts the cost with artifacts
+B213-057 | 4 5 | attacks-alone | Common draw two for 3, other room buffs lone attackers
+B213-058 | 2 4 | fliers | 7-mana Equipment that flips to a huge flier after connecting; evasive carriers needed
+B213-059 | 3 6 | interaction | 7 mana; removal turns their dead creatures into your bigger ones
+B213-060 | 4 4 | - | 7-mana card advantage from their graveyard; slow
+B213-061 | 7 7 | - | 7-mana walker that kills a creature every other turn
+B213-062 | 4 6 | mill | Drains on self-mill, and the second room reanimates; mill decks fuel both
+B213-063 | 8 9 | mill | 2-mana -3/-3 removal adventure then a reanimation bomb; full yards help
+B213-064 | 4 5 | has:artifact+creature | 8-mana reanimate every end step; artifact creatures gain indestructible
+B213-065 | 6 7 | tribe-demon | Draw a card each turn and a 6/6 flying Demon; Demons turn the drain on
+B213-066 | 6 6 | - | 4-mana room dealing 6 to a creature, plus a free-cast engine later
+B213-067 | 3 5 | sac-outlet, mill | Drain per death, then 8-mana mass reanimation; fodder and mill fuel it
+B213-068 | 2 5 | graveyard | Cost falls with yard creatures; repeatable reanimation once cheap
+B213-069 | 3 4 | graveyard | Surveil each turn then a one-shot reanimation
+B213-070 | 1 1 | - | Sacrifice Forests for life: actively harmful
+B213-071 | 3 4 | etb | Flash deathtouch Aura that returns the creature; ETB creatures double up
+B213-072 | 4 4 | - | 2-mana fixing rock; good ramp
+B213-073 | 5 6 | counters | Abzan mode adds a counter and menace every attack; counter payoffs boost Sultai
+B213-074 | 2 5 | tokens | Mana from tokens and Plants as cards leave yard; needs both
+B213-075 | 3 4 | mill | Mana sink turning yard creatures into 1/1s and graveyard hate
+B213-076 | 1 1 | - | Sacrifice lands for mana: no use in this format
+B213-077 | 4 4 | - | 2-mana fixing rock
+B213-078 | 3 5 | legendary | Deathtouch counters for your board; legends draw cards
+B213-079 | 3 5 | graveyard | Self-mill engine flipping into a trample hexproof body with delirium
+B213-080 | 3 5 | death-trigger, tokens | Drains on deaths and repeatable reanimation for a sacrifice
+B213-081 | 3 3 | - | Common 3-mana fixing rock that cycles late
+B213-082 | 3 4 | sac-outlet | Saproling per nontoken death; sac outlets add value
+B213-083 | 4 4 | - | Fixing rock that becomes a deathtouch 2/2
+B213-084 | 3 3 | - | Common 3-mana fixing rock that draws two late
+B213-085 | 8 9 | tribe-insect | 3-mana walker making Insects each turn and killing anything; Insect cards add loyalty
+B213-086 | 3 6 | sac-outlet | Aura returning a creature then a reanimating land; sac outlets trigger it on demand
+B213-087 | 6 6 | - | Flexible one-sided sweeper of permanents by mana value
+B213-088 | 4 5 | lifegain | Discard for Pests, graveyard hate, and a two-card regrowth
+B213-089 | 4 4 | - | Slow mass wipe of nonland permanents you can time
+B213-090 | 4 6 | tap-ability | Untaps, hasty tap abilities, cheap reanimation; tap-ability creatures make it an engine
+B213-091 | 7 7 | - | Destroy any nonland permanent, ramp a Forest, team deathtouch
+B213-092 | 1 3 | graveyard | Symmetric recursion of duplicates; rarely relevant in singleton pools
+B213-093 | 4 5 | sac-outlet | Draws each turn a creature dies; sac outlets make it reliable
+B213-094 | 8 8 | - | Anchor: 4-mana 6/6 trample Vehicle with a 3-point drain
+B213-095 | 1 5 | tribe-elf | Elf-only deathtouch and drains; blank without Elves
+B213-096 | 8 9 | mill | Fight removal or wolves every turn, flips into a tutor; full yards fuel the overrun
+B213-097 | 1 5 | tribe-elf | Saga needing Elves for every chapter
+B213-098 | 5 6 | landfall | Makes 3/3 haste lands each turn; extra land drops grow it toward the cheat
+B213-099 | 7 8 | lifegain | 4-mana walker: kill, draw, lifegain; lifegain matters for the emblem
+B213-100 | 3 7 | tribe-elf | Makes 1/1 Elves alone; with Elves it ramps, grows and draws

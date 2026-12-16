@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C053-001 | 5 6 | tribe-spirit | 7-mana 4/4 flier that makes 1/1 fliers as a mana sink; Spirits add life
+C053-002 | 2 4 | artifacts | 2-mana dig five for a historic card; needs artifacts or legends to find
+C053-003 | 4 5 | etb | 4-mana instant blink that draws by power; flickering your own ETB creature adds value
+C053-004 | 1 4 | card:Shadowborn_Apostle | 1-mana 1/1 alone; with many copies it fetches a Demon
+C053-005 | 3 5 | extra-draw | 3-mana 2/2 that grows each draw; extra draws make it large
+C053-006 | 5 5 | - | 5-mana 3/3 horsemanship: practically unblockable; attacks-alone line adds nothing it lacks
+C053-007 | 5 6 | vehicles | 4-mana 6/6 trample Vehicle drawing on hits; crew 3 is real, Vehicles let it recur
+C053-008 | 1 1 | - | 1-mana 1/1 that grants haste: negligible
+C053-009 | 3 4 | tribe-spirit|arcane | 5-mana 2/3 tapper; Spirits and Arcane untap it
+C053-010 | 3 4 | untap | 4-mana 3/3 growing each untap step after attacking
+C053-011 | 5 6 | artifacts | 5-mana 5/5 vigilance trample (payable with life); colored artifacts draw cards
+C053-012 | 2 2 | - | 1-mana 1/1 flier with a one-shot tap: small tempo
+C053-013 | 5 6 | lifegain | 4-mana artifact gaining 2 a turn until it draws every turn; life gain turns it on sooner
+C053-014 | 4 5 | death-trigger | 2-mana 2/1 edict on entry, you sacrifice too; death-trigger creatures soften your loss
+C053-015 | 3 4 | counter-giver | 2-mana 2/2 adapt that makes Spawn; more counters on it make more Spawn
+C053-016 | 2 4 | extra-draw | 2-mana 3/2 defender; second draws let it attack
+C053-017 | 3 4 | card:Gladewalker_Ritualist | 3-mana 3/3 changeling; copies draw cards
+C053-018 | 3 4 | creatures | 3-mana Spacecraft needing station 6 to become a 4/3 flier making a flier on attacks
+C053-019 | 3 4 | creatures | 6-mana 4/4 vigilance discounted per creature
+C053-020 | 4 6 | enchantments | 4-mana 2/2 drawing a card, more per enchantment
+C053-021 | 3 4 | spells | 2-mana instant tap two; spell mastery freezes them, a strong tempo turn
+C053-022 | 3 3 | - | 1-mana instant kill of a small combatant: narrow but cheap
+C053-023 | 3 4 | saboteur | 3-mana mana rock with sinks including unblockable; better with hit payoffs
+C053-024 | 4 5 | evasion-granting | 3-mana 2/3 menace making Treasure on hits and cashing it for cards
+C053-025 | 5 6 | graveyard | 4-mana 3/2 cantrip creature that returns to hand on creature casts: repeatable value
+C053-026 | 3 4 | mill | 2-mana 2/2 mana fixer; graveyard casting doubles its mana
+C053-027 | 4 5 | food | 4-mana 3/4 making Food on hits and pumping when Food is sacrificed
+C053-028 | 2 5 | equipment | 2-mana 1/2; with Equipment and Dwarves it draws and equips free
+C053-029 | 2 2 | - | 1-mana defensive trick only: narrow
+C053-030 | 5 7 | discard | 4-mana 5/4 indestructible haste that needs an empty hand; discard outlets turn it on
+C053-031 | 2 2 | - | Aura +3/+0 trample that pings its own creature: risky aggro filler
+C053-032 | 3 5 | graveyard | 2-mana 2/1 that later sacrifices to reanimate; big creatures in the yard make it strong
+C053-033 | 4 5 | has:card+mv>=4 | 3-mana 3/3 trample; big spells give impulse draws
+C053-034 | 3 5 | lessons | 4-mana 2/4 digging for Lessons/Sagas/Shrines; nothing to find without them
+C053-035 | 2 2 | - | Instant 0/4 wall and 4 life: defensive filler
+C053-036 | 5 5 | - | 5-mana 3/4 flier that makes blocked attackers escape: strong evasive rare
+C053-037 | 1 4 | has:spirit | 3-mana 2/1; Spirit and Arcane casts draw lands and soulshift returns Spirits
+C053-038 | 2 3 | sac-outlet | 4-mana 2/2 attacking as 4/2 that drains on death
+C053-039 | 5 6 | ramp | Cascade plus a scalable sweeper; X spells genuinely want extra mana
+C053-040 | 4 4 | - | 7-mana 6/6 trample with haste or 7/7: expensive common finisher
+C053-041 | 5 6 | has:artifact+creature | 6-mana wrath; artifact creatures make it one-sided
+C053-042 | 4 5 | counters | 3-mana indestructible 2/2 that hands out counters and protection; proliferate refuels it
+C053-043 | 1 4 | graveyard | Symmetric reanimation engine on same-named creatures; needs a stocked graveyard
+C053-044 | 2 2 | - | 2-mana 1/3 blocker that freezes; no gap: tapper want is wrong
+C053-045 | 4 5 | tribe-ally | 2-mana 2/3 that fixes every land; Allies make mana too
+C053-046 | 3 5 | lifegain | 2-mana 1/3 sac outlet; life gain turns it into a drain engine
+C053-047 | 3 3 | - | 4-mana sorcery exile for fliers, artifacts, enchantments: flexible but narrow
+C053-048 | 5 6 | sac-outlet | 6-mana 4/4 flier that kills a small creature on death; outlets guarantee the trigger
+C053-049 | 2 4 | tokens | 1-mana 1/1 gaining life on creature entries; tokens add up
+C053-050 | 5 6 | landfall | 4-mana 2/2 extra land drops and plays off the top: card advantage; landfall payoffs add
+C053-051 | 3 4 | mill | 2-mana instant raise dead, two with a shared type; self-mill stocks it
+C053-052 | 2 4 | morph | 2-mana 1/1 flier that grows when face-down creatures flip
+C053-053 | 6 6 | - | 3-mana instant that kills any creature: clean removal at a fair cost
+C053-054 | 4 5 | spells | 3-mana 2/2 flying prowess that stacks a spell on top
+C053-055 | 2 3 | saboteur | 1-mana cantrip unblockable; hit payoffs make it real
+C053-056 | 4 6 | sac-outlet | 8-mana threaten-all that ends the game in a stall; outlets make the steal permanent
+C053-057 | 4 5 | graveyard | 5-mana 4/3 flying vigilance regrowing a 3-drop; Mounts return it to play
+C053-058 | 5 6 | creatures | 4-mana 4/3 flier drawing when attacking with two
+C053-059 | 2 3 | devotion-G | 1-mana 0/X reach wall by Forests; mono-green walls well
+C053-060 | 6 7 | multicolor | 5-mana 5/5 flier ward 2: big evasive body; domain adds card advantage
+C053-061 | 6 7 | tokens | 7-mana 6/6 trample that fights on entry and on each creature entering
+C053-062 | 4 5 | artifacts | 3-mana 1/4 repeatable looter; charge counters reward artifacts
+C053-063 | 7 8 | tribe-myr | 7 mana for 4/7 plus four Myr that fuel its attack damage: bomb-level value
+C053-064 | 4 6 | devotion-B | 4-mana 3/2 menace tutor scaling with black devotion
+C053-065 | 6 6 | - | 3-mana 3/5 flying crew 1 Vehicle with lifelink: excellent; energy need is self-supplied
+C053-066 | 2 4 | enchantments | 2-mana 2/2 draining on enchantments entering
+C053-067 | 1 4 | card:Rite_of_Flame | Ritual card disadvantage alone; with copies and a sink it is real mana
+C053-068 | 3 5 | sac-outlet | 4-mana threaten that later gains or drains 3; outlets make the steal permanent
+C053-069 | 1 5 | tribe-any | 4-mana enchantment that does nothing alone; tribe decks copy every creature
+C053-070 | 5 6 | etb | 4-mana 3/4 with a choice of grind engine; ETB creatures make Doubt draw value
+C053-071 | 5 6 | ramp | X-scaling edict sweeper on a flying trample body: genuine X payoff
+C053-072 | 1 4 | tribe-griffin | 2-mana 1/1 alone; a 4/4 flier for 2 with a Griffin
+C053-073 | 3 6 | tokens | 4-mana lock that taps opposing creatures; tokens make it dominate
+C053-074 | 2 4 | spells | 4-mana 1/5 reach that sacrifices to regrow a spell
+C053-075 | 3 3 | - | 3-mana 2/3 drain 2: fine common
+C053-076 | 3 4 | day-night | 3-mana 2/3 fixer that ramps more at night
+C053-077 | 3 4 | discard | 4-mana 4/3 with discard pumps; madness for 3
+C053-078 | 3 5 | evasion-granting | Morph that steals a creature on hit; evasion makes it real
+C053-079 | 2 3 | saboteur | 2-mana instant evasion and shroud; hit payoffs use it
+C053-080 | 2 4 | extra-draw | 4-mana 2/3 that pumps on draws; extra draws make it hit hard
+C053-081 | 3 4 | tokens | 4-mana 3/3 that exploits to regrow a spell; tokens and spells needed
+C053-082 | 3 5 | evasion | Fear and card-draw equipment; better with evasive carriers
+C053-083 | 4 5 | tokens | 2-mana instant 4 damage at the cost of a creature or artifact; fodder makes it cheap
+C053-084 | 2 3 | has:arcane | 6-mana polymorph that is often no better for you; Arcane splice is a stretch
+C053-085 | 4 6 | graveyard | 6-mana surveil and reanimate, or suspend for 3; big creatures in the yard make it strong
+C053-086 | 3 4 | sac-outlet | 3 mana for a 2/1 menace with a drain on death; Villains and outlets add
+C053-087 | 6 6 | - | X flying haste Dragon: scalable finisher; ramp-only line opens no gap
+C053-088 | 4 5 | counters | 5-mana 3/3 that spreads counters or animates lands; proliferate refuels it
+C053-089 | 3 5 | ring | 1-mana 1/2 that becomes a 2/3 lifelinker; Ring tempters enable its win
+C053-090 | 4 4 | - | 5-mana 4/4 vigilance menace: solid gold common body
+C053-091 | 3 4 | counters | 5-mana 4/4 that slowly makes Saprolings; proliferate speeds it
+C053-092 | 4 4 | - | Untapped-for-2-life land of any basic type: flexible fixing
+C053-093 | 4 6 | scry | 3-mana 3/2 that taps a blocker on attack; more scry taps more
+C053-094 | 2 4 | tribe-sliver | 5-mana 3/3 that gives Slivers exalted
+C053-095 | 2 5 | tribe-elf | 3-mana 2/2 lord: weak alone, strong with Elves
+C053-096 | 5 6 | venture | 3-mana 5/5 that bounces until the dungeon is done; ventures repeat for value
+C053-097 | 4 5 | creatures | 3-mana instant exile combat creature; convoke makes it cheap
+C053-098 | 2 6 | artifacts | 3-mana */* that is tiny without artifacts and huge with them
+C053-099 | 6 6 | - | 3-mana instant 2-damage sweeper: strong; Eldrazi rider rarely applies here
+C053-100 | 2 3 | saboteur | 1-mana unblockable twice; hit payoffs make it real

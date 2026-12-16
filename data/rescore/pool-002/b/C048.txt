@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C048-001 | 3 5 | defender | 2-mana 0/4 wall that taps for G; more defenders make big mana
+C048-002 | 6 7 | spells | 5-mana 4/4 flier rare that flashes back every instant and sorcery on attack
+C048-003 | 2 4 | big-creatures | 2-mana instant costing a creature; big power makes it a finisher or removal
+C048-004 | 4 5 | scry | 7-mana 3/8 flying lifelink; surveil lets it cast graveyard cards for life
+C048-005 | 1 3 | x-spells | Ritual sized by their hand; needs a big X spell or sink to matter
+C048-006 | 3 4 | counters | 3-mana 3/3 with first strike on your turn; countered creatures share it
+C048-007 | 2 4 | tribe-faerie | 2-mana 1/1 flash flier countering only 1-drops alone
+C048-008 | 6 7 | landfall | 6-mana 4/4 flier pinging on every land drop
+C048-009 | 2 2 | - | 2-mana 1/3 vanilla flier
+C048-010 | 2 3 | discard | 2-mana +1/+1 trample Aura that returns from the graveyard
+C048-011 | 2 3 | graveyard-ability | 3-mana 2/2 symmetric wheel; filler rare
+C048-012 | 4 5 | big-creatures | 5-mana Spacecraft killing tapped creatures on entry; big crew stations it to a 7/7 flier
+C048-013 | 3 5 | lifegain | 3-mana 2/3 vigilance that becomes 4/4 above 25 life
+C048-014 | 2 2 | - | 3-mana 3/1 hexproof; fragile body
+C048-015 | 2 2 | - | 1-mana 1/1 soft counter for their spells; no gap: your spells do not help it
+C048-016 | 4 5 | evasion-granting | 3-mana 3/3 first strike with symmetric draw two on hits
+C048-017 | 5 6 | has:artifact+creature | 9-mana 9/9 flying trample indestructible haste; shares keywords with artifact creatures
+C048-018 | 4 5 | landfall | 4-mana Spacecraft making a 1/1 per land; stations to a 3/3 flier
+C048-019 | 3 3 | - | Tapped basic fetcher among three colors; fixing land
+C048-020 | 2 3 | mill | 2-mana 1/3 reach; collect evidence for a counter and life
+C048-021 | 3 6 | graveyard | 6-mana flier as big as your graveyard; needs fodder to untap
+C048-022 | 2 4 | tribe-merfolk | 2-mana 2/2 islandwalk; protects Merfolk
+C048-023 | 3 4 | lifegain | 4-mana symmetric -2/-2 sweeper; more lifegain grows it
+C048-024 | 4 6 | graveyard | BBGG 2/2 growing with creature cards in yard; sac outlet drains
+C048-025 | 3 4 | counters | 2-mana 2/2 that late transforms into a copy-making attacker
+C048-026 | 2 4 | tribe-elf | 2-mana 2/2 with a bonus 1/1 if you have an Elf
+C048-027 | 3 4 | graveyard-ability | 4-mana instant netting about two of four cards
+C048-028 | 1 5 | tokens | Token anthem; nothing without tokens
+C048-029 | 3 4 | creatures | 3-mana 2/3 with a support mana sink
+C048-030 | 4 4 | - | Tapped dual land with cycling
+C048-031 | 2 5 | spells | 5-mana rebound counters by noncreature cards in the yard
+C048-032 | 5 6 | graveyard-ability | 2-mana unblockable looter rare; card flow every turn
+C048-033 | 1 5 | graveyard | Team keywords from creature cards in your graveyard; nothing without them
+C048-034 | 5 5 | - | 3-mana Aura turning any nonland permanent into a Treasure; flexible answer
+C048-035 | 4 4 | - | 2-mana flash Aura neutralizing a creature's damage
+C048-036 | 4 5 | tribe-detective | 2-mana flash Aura making their creature a 1/1
+C048-037 | 3 6 | tribe-elf | 3-mana 3/2 Elf lord with recursion on death
+C048-038 | 2 2 | - | 2-mana 2/2 lifelink
+C048-039 | 3 4 | landfall | 3-mana living weapon ramping on each attack
+C048-040 | 5 6 | proliferate | 3-mana 2/3 plus a Book growing with quest counters each attack
+C048-041 | 2 2 | - | 5-mana 4/4 token sorcery; overcosted
+C048-042 | 2 3 | drain | 3-mana 1/1 flier growing when they lose life
+C048-043 | 7 8 | sac-outlet | 4-mana 5/4 plus Demonic Tutor; repeated deaths re-prepare it
+C048-044 | 3 4 | landfall | Fetchland fixing two colors; triggers landfall twice
+C048-045 | 2 4 | counter-giver | 3-mana 1/2 evolve making Squirrels on counters
+C048-046 | 5 6 | sac-outlet | 6-mana 6/6 evasive that hits for 6 on death
+C048-047 | 3 4 | mana-sink | 2-mana 2/2 growing and making mana for both players
+C048-048 | 2 3 | etb | Colorless land with a slow self-flicker
+C048-049 | 3 3 | - | 5-mana 3/3 flier gaining 3
+C048-050 | 1 3 | sacrifice | Returns creatures that died this turn; needs a sacrifice turn
+C048-051 | 2 4 | x-spells | 2-mana 1/4 digging on X spells
+C048-052 | 2 2 | - | 2-mana 3/1 vanilla
+C048-053 | 4 5 | spells | 1-mana instant tutor for an instant or sorcery
+C048-054 | 4 5 | landfall | 3-mana 1/1 making a token per land and replaying lands from the yard
+C048-055 | 7 8 | enchantments | 6-mana 6/6 flying trample; casts enchantments for life
+C048-056 | 3 3 | - | 1-mana +2/+2 or kicked +5/+5
+C048-057 | 6 7 | mana-sink | 6-mana 8/8 trample doubling green mana
+C048-058 | 5 6 | tokens | 1-mana instant 2 damage exile; bargain makes it 3
+C048-059 | 3 4 | saboteur | 5-mana 3/5 with a fog-ish ETB; adventure makes two unblockable
+C048-060 | 4 6 | opp-exile | 5-mana 1/1 that exiles until a land and grows per exiled card
+C048-061 | 2 2 | - | 2-mana 2/2 haste
+C048-062 | 2 4 | has:permanent+red|white | 3-mana +2/+2 Aura; flying needs a red or white permanent
+C048-063 | 4 4 | - | 2-mana pick one of three; card selection
+C048-064 | 2 4 | big-creatures | 4-mana team copy of your best creature for a turn
+C048-065 | 1 1 | - | 4-mana 1/7 vanilla wall
+C048-066 | 2 3 | creatures | 4-mana counter on each creature
+C048-067 | 5 6 | devotion-B | 6-mana 4/4 firebreather doubling Swamp mana
+C048-068 | 2 2 | - | 4-mana 3/4 vanilla
+C048-069 | 3 4 | tokens | 3-mana 2/2 flier that draws by sacrificing fodder on attack
+C048-070 | 4 5 | day-night | 3-mana instant bite; +2 at night
+C048-071 | 3 3 | - | 3-mana instant bounce any nonland permanent
+C048-072 | 1 3 | has:creature+black | 1-mana 1/1 granting intimidate as black creatures enter
+C048-073 | 3 3 | - | 2-mana 2/1 detaining a blocker
+C048-074 | 3 5 | burn | 1-mana kill on a damaged creature that becomes a 4/4 deathtouch lifelinker
+C048-075 | 3 3 | - | X/X token sorcery; flexible body
+C048-076 | 2 4 | tribe-any | 2-mana 1/1 digging for a creature type each turn
+C048-077 | 3 6 | discard | 4-mana 3/3 that grows, ramps or fights on discards
+C048-078 | 4 5 | graveyard | 3-mana artifact turning creature cards in graveyards into X/X tokens
+C048-079 | 3 4 | devotion-G | 4-mana 2/2 growing per Forest on attack
+C048-080 | 2 6 | tribe-merfolk | 3-mana 2/4 alone; Merfolk unlock evasion, draws and counters
+C048-081 | 7 8 | mill | 6-mana 6/6 flier reanimating on hits
+C048-082 | 3 4 | tribe-phyrexian | 5 mana gain 5 plus an incubated 5/5
+C048-083 | 2 3 | tribe-aurochs | 2-mana 2/1 trample
+C048-084 | 3 4 | lands-in-graveyard | 2-mana 1/3 mill 3 that later returns all lands
+C048-085 | 3 3 | - | 2-mana mana creature
+C048-086 | 4 5 | tokens | 4-mana 4/3 drawing or pinging as creatures die
+C048-087 | 2 4 | has:desert | 3-mana 1/2 that fetches a land; Deserts grow it
+C048-088 | 3 5 | graveyard | 2-mana body sized by creature cards in all yards; adventure mills four
+C048-089 | 4 4 | - | 4-mana instant scry 2 draw two with foretell
+C048-090 | 2 3 | artifacts | 4-mana 3/3 flying on artifact entries
+C048-091 | 3 4 | legendary | Green land entering untapped with a legend; Bird-making sink
+C048-092 | 1 5 | tribe-merfolk | 4-mana 2/2 tutoring Merfolk onto the battlefield
+C048-093 | 5 6 | tap-ability | 4-mana 3/4 giving team hexproof and deathtouch; untaps tappers
+C048-094 | 2 4 | heroic | 3-mana 2/3 reanimating a 2-drop when targeted
+C048-095 | 3 4 | mill | 2-mana regrowth plus a 1/1
+C048-096 | 4 5 | counters | 3-mana kill a flier, artifact or enchantment, proliferating
+C048-097 | 2 2 | - | 1-mana 1/2 firebreather
+C048-098 | 4 4 | - | 4-mana 3/3 draw a card, foretell
+C048-099 | 4 5 | lifegain | 4-mana 3/1 flier digging for creatures on life-change turns
+C048-100 | 6 7 | has:permanent+mv<=3 | 3-mana 3/3 flying vigilance recurring cheap permanents

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C020-001 | 4 5 | evasion-granting | 4-mana 3/3 that grows each creature on hits; evasion keeps counters coming
+C020-002 | 3 3 | - | 2-mana 1/1 first strike or 5-mana 3/3 haste first strike; flexible common
+C020-003 | 3 4 | noncreature | 2-mana 3/2 surveiling on noncreature spells, returns as a 7-mana flier
+C020-004 | 3 3 | - | X copy sorcery: at 7 mana copies two permanents twice; ramp alone opens no gap
+C020-005 | 3 4 | sac-outlet | 4-mana 3/3 leaving Food on death; filler
+C020-006 | 5 6 | graveyard | 3-mana 2/1 regrowth of any card; better with strong cards in yard
+C020-007 | 2 4 | etb | 2-mana temporary copy; ETB creatures make it a value spell
+C020-008 | 3 4 | evasion-granting | 3-mana 1/1 dethrone that draws on hits; evasion lets it connect
+C020-009 | 3 5 | sac-outlet | 5-mana Threaten; sac outlets make it removal
+C020-010 | 1 3 | has:elemental | Land that fixes only for Elementals
+C020-011 | 5 6 | second-spell | 6-mana mass bounce; surge adds an 8/8
+C020-012 | 4 4 | - | 3-mana 3/3 menace in three colors with a symmetric bounty; fixing only
+C020-013 | 3 3 | - | 5-mana instant Disenchant with cascade; maindeckable two-for-one
+C020-014 | 3 4 | saboteur | 4-mana 2/3 granting flying each turn
+C020-015 | 2 4 | artifacts | Instant artifact tutor; artifacts help pay and give targets
+C020-016 | 2 4 | sac-outlet | 1-mana enchantment making a 5/5 after three deaths
+C020-017 | 3 3 | - | 4-mana 3/2 cantrip; fine common
+C020-018 | 4 5 | sac-outlet | 6-mana 4/4 that kills on death; sac outlets cash it
+C020-019 | 3 4 | graveyard-ability | Discard-to-token engine; madness and yard cards like it
+C020-020 | 6 7 | creatures | 4-mana walker drawing creatures and spreading counters
+C020-021 | 3 3 | - | 6-mana 6/6 gaining 4; common top end
+C020-022 | 3 4 | burn | 2-mana 1/3 that draws when opponent loses 3; burn makes it reliable
+C020-023 | 2 4 | sac-outlet | 1-mana Threaten for small creatures; sac outlet makes it removal
+C020-024 | 6 6 | - | 6-mana 6/6 trample plus 5/5 with recursion; no gap: discard is its own cost, mill a mild bonus
+C020-025 | 3 4 | big-creatures | Menace and mobilize equipment; big creatures make many tokens
+C020-026 | 2 3 | card:Ley_Weaver | 4-mana 2/2 with an expensive draw-two sink
+C020-027 | 3 3 | - | 4-mana instant tuck any creature; solid common removal
+C020-028 | 2 6 | graveyard | 3-mana 5/6 flier needing three creatures in yard
+C020-029 | 2 2 | - | 3-mana 2/2 flier; filler
+C020-030 | 2 4 | creatures | 2-mana counter per creature; wide boards want it
+C020-031 | 3 4 | spells | 2-mana 2/2 that flashes back a spell on hits
+C020-032 | 2 4 | tokens | 4-mana equipment turning tokens into copies
+C020-033 | 2 3 | flash | 3-mana 2/4 symmetric draw on off-turn casts
+C020-034 | 5 5 | - | 5-mana sorcery destroy any creature; fair removal
+C020-035 | 3 4 | creatures | Draws when attacking with two; needs two attackers
+C020-036 | 3 3 | - | 2-mana 3/3 vigilance; good common rate
+C020-037 | 3 4 | counters | 4-mana 4/3 adding a counter; counter decks use it
+C020-038 | 4 5 | evasion | Aura making a temporary 4/4 flier each attack
+C020-039 | 2 3 | saboteur | 2-mana trick 4/4 flier
+C020-040 | 3 4 | tap-ability | 3-mana flash 1/4 untapping your team; combat trick body
+C020-041 | 6 6 | - | 3-mana instant 2 to every creature with cycling; a guide anchor at 6
+C020-042 | 5 6 | etb | 3-mana 2/3 first strike vigilance haste that draws with hasty hitters
+C020-043 | 5 5 | - | 3-mana O-Ring any nonland permanent; premium common removal
+C020-044 | 3 3 | - | 3-mana 2/2 flier with graveyard hate; fine common
+C020-045 | 3 5 | heroic | 1-mana valiant grower that burns on death
+C020-046 | 4 5 | big-creatures | 7-mana 7/7 flying indestructible vehicle; crew 4 needs big bodies
+C020-047 | 4 5 | graveyard | 4-mana 4/2 menace giving scavenge to yard creatures
+C020-048 | 3 3 | - | 6-mana 4/6 or landcycling; flexible common
+C020-049 | 4 5 | graveyard | 5-mana reanimate a creature and an Aura
+C020-050 | 2 4 | tribe-wolf|werewolf | 2-mana 2/2 pinger scaling with Wolves
+C020-051 | 3 3 | - | 6-mana 5/4 menace or cycling; filler
+C020-052 | 2 4 | lifegain | 2-mana 3/3 that stays tapped without lifegain
+C020-053 | 4 5 | graveyard | 4-mana 2/2 menace growing with creatures in yard
+C020-054 | 2 4 | has:bobblehead | Mana rock with a counter sink
+C020-055 | 4 5 | has:creature+pow<=2 | 4-mana 6/5 crew 3; makes small creatures unblockable
+C020-056 | 4 4 | - | 4-mana two 3/3s over two turns; solid common
+C020-057 | 3 4 | graveyard-ability | 2-mana 1/2 connive; filler
+C020-058 | 3 6 | creatures | 5-mana doubler; a board makes it a finisher
+C020-059 | 3 3 | - | 5-mana 4/3 with unearth; no gap: unearth works from any death
+C020-060 | 3 4 | has:zombie | 6-mana 3/2 flier setting up a Zombie
+C020-061 | 4 5 | spells | X Army plus a free spell, with flashback
+C020-062 | 3 4 | has:card+exhaust | Crew 1 3/5 vigilance vehicle
+C020-063 | 3 4 | etb | 5-mana flash 4/3 bouncing new permanents
+C020-064 | 3 3 | - | 2-mana flash evolver; fine common
+C020-065 | 3 4 | counters | 5-mana 3/4 evasion granter for counter creatures
+C020-066 | 3 5 | death-payoff | Flash one-sided sweeper after combat; deaths make it cheap
+C020-067 | 3 4 | spells | 6-mana 4/5 that can cast free spells
+C020-068 | 2 2 | - | 2-mana 2/1 pinger on block; filler
+C020-069 | 3 3 | - | 2-mana 2/1 deathtouch; good trader
+C020-070 | 5 6 | big-creatures | 4-mana 2/2 plus 4/4 that ramps with big attackers
+C020-071 | 4 5 | morph | 3-mana 1/4 deathtouch with cloak and free-cast morph synergies
+C020-072 | 4 5 | spells | 2-mana 2/2 recasting spells from yard on attack
+C020-073 | 2 4 | untap | 2-mana 2/1 inspired; untap effects make it a repeat shrink
+C020-074 | 6 7 | noncreature | 6-mana 6/4 flier gaining protection with noncreature spells
+C020-075 | 4 5 | creatures | 4-mana 3/3 vigilance with team pump
+C020-076 | 2 2 | - | 1-mana 1/1 utility tapper needing W; filler
+C020-077 | 5 5 | - | 5-mana 4/4 hexproof; evasion want is marginal on a hexproof attacker
+C020-078 | 4 5 | modal | 5-mana 5/4 menace that recurs with dilemma
+C020-079 | 2 4 | spells | Removal artifact charging with spells
+C020-080 | 4 5 | discard | 4-mana 3/3 flier growing Goblins on discard
+C020-081 | 2 3 | mill | 2-mana 2/1 with a late flying token reprise
+C020-082 | 4 6 | big-creatures | 5-mana reanimation from any yard
+C020-083 | 5 6 | big-creatures | 4-mana 5/4 that gives haste with formidable
+C020-084 | 2 3 | graveyard-ability | 1-mana 1/1 ping and Blood token
+C020-085 | 6 7 | creatures | 6-mana 6/5 that fetches a green 3-drop
+C020-086 | 3 4 | landfall | 4-mana 2/3 vigilance growing with lands
+C020-087 | 4 5 | colorless-mana | 2-mana flash pseudo-removal Aura; colorless mana allows exile
+C020-088 | 3 3 | - | 5-mana 2/4 that kills an X/1; filler
+C020-089 | 3 4 | artifacts | 4-mana 2/5 vigilance recurring artifacts and enchantments
+C020-090 | 3 4 | sac-outlet | 1-mana 2/1 recursive attacker
+C020-091 | 3 3 | - | 2-mana tapper; useful common
+C020-092 | 6 6 | - | 5-color 5/5 flier with free spells; fixing only
+C020-093 | 2 4 | artifacts | 4-mana 2/2 stealing an artifact; needs targets
+C020-094 | 2 4 | artifacts | 4-mana 4/4 flier eating artifacts each upkeep
+C020-095 | 3 4 | sac-outlet | 3-mana 2/2 flier with a death trigger
+C020-096 | 3 4 | graveyard-ability | 3-mana 3/1 or 4/2 milling three
+C020-097 | 3 4 | saboteur | 3-mana 2/2 flier granting flying
+C020-098 | 2 4 | legendary | Tutor that needs a legendary creature
+C020-099 | 3 5 | graveyard | 5-mana flier sized by yard creatures
+C020-100 | 2 4 | tribe-any | 2-mana anthem for one creature type

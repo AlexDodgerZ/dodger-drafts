@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C110-001 | 3 4 | attacks-alone | 2-mana 2/1 pro-black with exalted; more exalted stacks
+C110-002 | 1 4 | counters | 12-mana 8/8 trampler; only castable with many counters around
+C110-003 | 1 4 | has:instant+mv<=2 | Repeating artifact for a cheap instant; nothing without good ones
+C110-004 | 6 7 | graveyard | 5-mana 5/5 deathtouch lifelink; mutate mass reanimation needs a stocked yard
+C110-005 | 1 4 | card:Stomping_Slabs | Needs other copies in the top seven to do anything
+C110-006 | 3 5 | graveyard | 1-mana goyf sized by card types in your yard; escape recursion
+C110-007 | 3 6 | artifacts | 3-mana 5/4 flier that can only block until four artifacts
+C110-008 | 2 4 | tribe-shrine | 4-mana team counter; Shrines scale it
+C110-009 | 2 2 | - | 2-mana 2/2 vanilla
+C110-010 | 3 3 | - | 1-mana sorcery 2 damage plus can't block; cheap small removal
+C110-011 | 3 6 | sac-outlet | 6-mana Saga stealing a creature for two turns; an outlet makes it permanent removal
+C110-012 | 6 7 | graveyard | 4-mana goyf that burns for its power on entry; more card types bigger hit
+C110-013 | 3 4 | landfall | 5-mana 3/5 with landfall flying, or plainscycling
+C110-014 | 2 2 | - | 3-mana instant two +1/+1 counters; modest trick
+C110-015 | 4 5 | sac-outlet | 3-mana 2/2 flier with undying; sticky evasion
+C110-016 | 3 3 | - | Colorless utility land that fogs one attacker each turn
+C110-017 | 5 5 | - | WW 3/3 flying vigilance from turn four; efficient evasive body
+C110-018 | 2 2 | - | Equipment drawing two when blocked; opponents avoid blocking
+C110-019 | 4 5 | creatures | 5-mana 4/4 convoke that digs two creatures; wide boards power it
+C110-020 | 1 4 | has:creature+pow<=1 | 5-mana 2/2 recurring small creatures; needs them
+C110-021 | 3 3 | - | 6-mana 5/5 deathtouch; plain common top end
+C110-022 | 1 1 | - | 12 mana total for +6/+6; unplayable, ramp only need
+C110-023 | 4 5 | spells | 3-mana 2/1 flier that digs a noncreature spell
+C110-024 | 7 8 | big-creatures | 5-mana 6/5 trample haste; saddling with a big creature draws and ramps
+C110-025 | 2 4 | lands-in-graveyard | 3-mana 2/3; replays lands only if they reach the yard
+C110-026 | 4 5 | devotion-R | 2-mana sorcery damage by Mountains; 3-5 in a red deck
+C110-027 | 3 3 | - | 4-mana 2/2 intimidate grower; slow
+C110-028 | 5 7 | creatures | Instant X lifelink tokens with convoke; wide boards make it huge
+C110-029 | 5 6 | has:pegasus|pegasus_token+sacrifice | 3-mana Pegasus factory feeding itself; repeatable fliers
+C110-030 | 2 4 | spells | 5-mana 0/4 wall that regrows a spell
+C110-031 | 2 5 | sac-outlet | 4-mana threaten plus Treasure; outlets turn it into removal
+C110-032 | 2 4 | sac-outlet | 5-mana instant borrowing a creature from hand; outlet keeps value
+C110-033 | 2 3 | graveyard-ability | 2-mana dig three, keep one; fuels the yard
+C110-034 | 2 4 | graveyard | 4-mana artifact suspending yard cards on attack
+C110-035 | 3 3 | - | 5-mana 5/3 hexproof; body only
+C110-036 | 4 4 | - | 6-mana 5/5 deathtouch with discard; solid top end
+C110-037 | 2 2 | - | Buff for a single creature; awkward in normal decks
+C110-038 | 5 6 | big-creatures | 5-mana edict on entry; big creatures station it into a flier
+C110-039 | 8 9 | etb | 6-mana 6/7 flier bouncing two, or a draw-three omen; bomb
+C110-040 | 2 5 | card:Undead_Servant | 4-mana 3/2; copies in the yard add Zombies
+C110-041 | 3 4 | has:creature+not:human | 5-mana 4/4 menace; mutate discards
+C110-042 | 4 5 | big-creatures | Aura giving repeatable fight-style removal; best on big creatures
+C110-043 | 3 4 | etb | 3-mana draw two; sneak rebuys enter triggers
+C110-044 | 2 3 | sac-outlet | 2-mana 2/2; revolt adds a Servo
+C110-045 | 5 6 | tribe-elemental | 5-mana instant with two of draw, sweep, Treasure, copy; Elementals add the copy
+C110-046 | 4 5 | tokens | 2-mana 3/3 with a ping drawback; exploit fodder kills walkers
+C110-047 | 2 3 | devotion-B | 3-mana sweep of nonblack X/1s; better in heavy black
+C110-048 | 3 4 | has:creature+saboteur+pow<=2 | 5-mana 5/4 reach common; unblockable grant for a saboteur
+C110-049 | 4 6 | tribe-elf | 5-mana 4/3 with -X/-X by Elves; one Elf alone gives -1
+C110-050 | 5 5 | - | Instant 2 damage or neutralize a creature, fuse for removal
+C110-051 | 2 3 | mill | 1-mana 1 damage with flashback; kills X/1s twice
+C110-052 | 3 3 | - | 2-mana 1/1 flying lifelink or kicked 3/3; flexible
+C110-053 | 1 1 | - | 2-mana 0/5 defender; walls rarely perform
+C110-054 | 2 2 | - | 1-mana Food cantrip; minor value
+C110-055 | 3 4 | artifacts | 2-mana flash stun for two turns; crafts into explore
+C110-056 | 4 5 | sac-outlet | 3-mana 4/2 vigilance that digs a creature on death
+C110-057 | 2 2 | - | Coin-flip wipe; random and symmetric
+C110-058 | 1 1 | - | Flash damage redirect Aura; rarely useful
+C110-059 | 4 5 | tokens | 3-mana 2/3 making Saprolings that drain on death
+C110-060 | 3 4 | artifacts | 4-mana 3/4 with Treasure; sacrifice for surveil
+C110-061 | 3 4 | has:creature+not:human | 5-mana 4/4 vigilance; mutate adds life
+C110-062 | 2 4 | graveyard | 4-mana mass return at one mana value; needs a yard
+C110-063 | 2 2 | - | 2-mana flash protection Equipment; minor
+C110-064 | 3 5 | evasion-granting | 3-mana 2/2 trample that copies on hit; evasion keeps it hitting
+C110-065 | 4 5 | tapper | 5-mana sorcery exile, 3 vs a tapped creature
+C110-066 | 2 4 | etb | X flicker of artifacts and creatures; rebuys enter triggers
+C110-067 | 5 6 | saboteur | 2-mana 3/1 menace that later makes a creature 5/5 menace
+C110-068 | 4 5 | graveyard-ability | 4-mana 2/2 flier with a card; fills the yard
+C110-069 | 2 5 | tribe-pirate | 2-mana 2/1 menace; Pirates make menace tokens
+C110-070 | 4 5 | landfall | 4-mana 4/3 with cantrip copies on land drops
+C110-071 | 4 5 | sac-outlet | X creature passing counters when it leaves
+C110-072 | 2 2 | - | 2-mana 2/2 pro-white
+C110-073 | 4 5 | artifacts | 5-mana 4/4 bounce on entry; sacrifice artifacts to grow
+C110-074 | 8 9 | sac-outlet | 5-mana 5/5 flying menace with a strong death trigger
+C110-075 | 4 4 | - | X draw sorcery; ramp only need
+C110-076 | 3 4 | creatures | 3-mana 3/3 sharing keywords across the team
+C110-077 | 4 6 | graveyard | Delve instant kill of a nongreen creature; cheap with a full yard
+C110-078 | 3 5 | sac-outlet | 2-mana flash 5/3 once a creature died this turn
+C110-079 | 2 5 | sac-outlet | 3-mana threaten; outlets turn it into removal
+C110-080 | 1 2 | tribe-knight | Flash Equipment for +0/+2 and vigilance
+C110-081 | 1 3 | poison | 1-mana infect trick; needs poison
+C110-082 | 3 4 | spells | 4-mana 2/2 growing to 6/6 with green and blue spells
+C110-083 | 6 6 | - | 3-mana instant kill creature or walker; premium common removal
+C110-084 | 2 3 | tribe-ogre | Black land with pain; late Demon at a huge cost
+C110-085 | 3 3 | - | 4-mana 3/3 plus a 1-mana Role; two-for-one filler
+C110-086 | 3 4 | multicolor | 2-mana sorcery 2 damage, more with domain
+C110-087 | 5 6 | creatures | 2-mana 2/2 that digs creatures; strong uncommon engine
+C110-088 | 3 3 | - | 4-mana 2/2 flier with firebreathing
+C110-089 | 6 7 | tapper | 4-mana 3/3 flier plus instant kill of a tapped creature
+C110-090 | 4 4 | - | 4-mana fight with a counter, foretell; solid removal
+C110-091 | 6 6 | - | 5-mana wrath keeping one of your creatures; one-sided reset
+C110-092 | 3 3 | - | 4-mana 2/1 that digs a card; two-for-one filler
+C110-093 | 3 5 | opp-exile | 5-mana 4/5; processing exiled cards adds three Scions
+C110-094 | 2 2 | - | 5-mana Aura for double strike or trample
+C110-095 | 2 2 | - | 2-mana protection trick
+C110-096 | 5 6 | sac-outlet | 6-mana 4/6 leaving three tokens; outlet cashes it
+C110-097 | 5 6 | legendary | 3-mana 3/3 drawing on legends; 7-mana exile and transform
+C110-098 | 2 4 | discard | 3-mana 2/3 that pumps on discards
+C110-099 | 1 4 | enchantments | Turns enchantments into creatures; needs many
+C110-100 | 2 2 | - | Tapped basic with 2 life

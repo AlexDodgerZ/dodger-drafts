@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C040-001 | 3 4 | legendary | 1-mana slow creature tutor engine; legendary hits add Treasure
+C040-002 | 4 5 | removal | 4-mana 3/4 lifelink making Blood when their creatures die
+C040-003 | 1 3 | legendary | 3-mana enchantment giving haste; legends add power
+C040-004 | 2 2 | - | 2-mana 1/1 flier with a small combat pump
+C040-005 | 4 6 | burn | 3-mana 3/2 ward that turns 1-damage pings into 3
+C040-006 | 4 5 | discard | 1-mana 1/2 reach that kills a 1-toughness flier and escapes as a 4/5
+C040-007 | 1 3 | has:card+power-up | 3-mana cantrip enchantment; free power-ups need power-up cards
+C040-008 | 4 5 | big-creatures | 2-mana Spacecraft anthem once stationed; big creatures reach flying lifelink sooner
+C040-009 | 2 2 | - | 9-mana 10 damage: too expensive; ramp alone opens no gap
+C040-010 | 1 1 | - | 3-mana fog for one or two creatures: near-useless
+C040-011 | 3 5 | snow | 5-mana 4/4 trample; snow permanents make its pump big
+C040-012 | 4 4 | - | 4-mana 0/3 that grows on every spell and spreads counters
+C040-013 | 7 8 | etb | 7-mana walker with ramp-impulse, hasty copies and 8 divided damage
+C040-014 | 3 3 | - | 4-mana 3/3 that pings for 1 on entry
+C040-015 | 5 5 | - | 9-mana 9/9 with removal abilities and untapped lands: huge but rarely cast
+C040-016 | 2 2 | - | 2-mana counter for creature spells: weak in Limited
+C040-017 | 2 4 | artifacts | 2-mana cantrip artifact; crafting with another artifact makes a big Golem
+C040-018 | 4 4 | - | 7-mana draw seven: huge refill, very slow
+C040-019 | 3 3 | - | 2-mana 2/2 with a later power-up for counters and a ping
+C040-020 | 6 6 | - | 6-mana 6/6 flier with a damage rider
+C040-021 | 2 2 | - | 5-mana 3/6 scry 1: defensive filler
+C040-022 | 3 3 | - | 1-mana hexproof and toughness to counter removal
+C040-023 | 3 4 | sac-outlet | 2-mana 2/1 that replaces itself for 2 when it leaves
+C040-024 | 3 4 | big-creatures | 8-mana crew-4 flier making two 4/4 Angels each attack
+C040-025 | 3 4 | second-spell | 3-mana freeze cantrip, 2 with surge
+C040-026 | 3 3 | - | 3-mana 3/1 vigilance that explores: fine common
+C040-027 | 6 7 | enchantments | 6-mana 6/6 flier that permanently stuns a creature; enchantments repeat it
+C040-028 | 2 4 | saboteur | Equipment drawing three on a hit; evasive carriers make it work
+C040-029 | 2 3 | tokens | 6-mana 3/4 gaining 4; convoke makes it cheaper
+C040-030 | 5 8 | tokens | 1-mana Equipment drawing two on each death; X/1s and tokens make it absurd
+C040-031 | 1 2 | etb | 6-mana enchantment making coin-flip temporary copies; enters triggers help a little
+C040-032 | 6 6 | - | 7-mana 6/6 menace with double discard each turn, or a -4/-4 from hand; no gap, it discards itself
+C040-033 | 3 4 | counters | 3-mana 2/3 adding a counter and lifelink to modified creatures
+C040-034 | 5 5 | - | X flash body that forces an attack and draws at five: flexible rare
+C040-035 | 2 5 | graveyard | sorcery reanimation, 2 mana for cheap targets
+C040-036 | 3 6 | devotion-G, devotion-W | 5-mana indestructible ramp engine that becomes a 6/7 with heavy devotion
+C040-037 | 2 3 | saboteur | 4-mana combat trick: unblockable attacker or neutered block
+C040-038 | 1 3 | time-counters | storm time travel does nothing without time counters; spells want is wrong
+C040-039 | 3 4 | saboteur | 3-mana Aura flying, first strike and vigilance
+C040-040 | 2 5 | tribe-soldier | 2-mana 2/2 Soldier lord with a graveyard team pump
+C040-041 | 2 4 | has:rebel+permanent+mv<=3 | 2-mana 1/1 pinger that tutors Rebels
+C040-042 | 5 6 | sac-outlet | 3-mana 1/3 making a hasty 2/1 trampler every turn
+C040-043 | 2 5 | extra-draw | 5-mana 9/9 stunned for ages; instant-speed draws make Tentacles and untap it
+C040-044 | 3 4 | tribe-spider | 2-mana +4/+4 instant, cheaper on a Spider
+C040-045 | 5 7 | spells | 4-mana 3/3 flying prowess; each instant or sorcery freezes a creature
+C040-046 | 2 6 | colorless-mana | 6-mana 6/6 annihilator that needs {C} to cast; cycling alone
+C040-047 | 2 3 | tap-ability | 1-mana +1/+3 flying untap trick
+C040-048 | 5 7 | discard | 4-mana 5/5 menace crew 2; discards make Zombies to crew it
+C040-049 | 1 2 | graveyard | 3-mana symmetric discard three
+C040-050 | 1 3 | etb | 2-mana blink of a creature or enchantment: needs enters triggers
+C040-051 | 3 3 | - | 5-mana 3/3 plus 2/2, or plainscycling
+C040-052 | 1 3 | tribe-soldier | 1-mana 1/1 that puts counters only on Soldiers
+C040-053 | 1 2 | landfall | 1-mana 1/1 regrowing basic lands
+C040-054 | 4 5 | graveyard-ability | 4-mana 3/3 flier plus a loot-two spell
+C040-055 | 7 7 | - | 3-mana 3/3 menace lifelink ward or a 7-mana 7/5: premium at either cost
+C040-056 | 5 6 | sac-outlet | 4-mana 1/5 that adds counters to a creature every turn; Mutant deaths draw
+C040-057 | 1 3 | has:hero | colorless land with Hero-only fixing and digging
+C040-058 | 3 4 | tokens | 7-mana 6/6 trample plus 3 life, 5 mana with bargain
+C040-059 | 2 5 | noncreature | 4-mana three-color draw on every noncreature spell
+C040-060 | 8 8 | - | 5-mana walker making a 4/4 trampling land each turn; no gap, the devotion want is wrong
+C040-061 | 3 3 | - | 4-mana 2/3 flash flier: fine common
+C040-062 | 1 2 | tribe-soldier | 1-mana 1/1 morph fog for non-Soldiers
+C040-063 | 2 4 | sacrifice | 5-mana 1/4 deathtouch copying sacrifice abilities
+C040-064 | 1 4 | tribe-warrior | 2-mana 1/3 that draws only when Warriors connect
+C040-065 | 3 4 | graveyard-ability | 2-mana 2/2 discard pump: discarding flashback cards is value
+C040-066 | 2 3 | etb | 3-mana blink cantrip: saves a creature, better with enters triggers
+C040-067 | 2 2 | - | 2-mana counters with flashback; no gap: flashback supplies itself
+C040-068 | 3 3 | - | 4-mana 4/4 trample vanilla
+C040-069 | 4 4 | - | tapped dual with a late investigate sink
+C040-070 | 5 6 | mill | 5-mana 3/3 flier that grows; threshold adds black-creature removal
+C040-071 | 2 3 | has:planeswalker+dovin | 4-mana 3/3 vanilla without Dovin
+C040-072 | 7 8 | graveyard | 7-mana 6/6 flying haste making Zombies per creature card in the graveyard
+C040-073 | 2 2 | - | 3-mana 2/3 unblockable only with eight lands; ramp alone opens no gap
+C040-074 | 2 3 | etb | symmetric upkeep bounce-or-life tax
+C040-075 | 4 5 | has:card+exhaust | 3-mana 3/3 punishing instant-speed casting
+C040-076 | 3 4 | graveyard-ability | 3-mana 3/2 flying vehicle crew 2 that loots
+C040-077 | 5 6 | saboteur | 3-mana 2/2 making any creature unblockable each turn
+C040-078 | 2 4 | card:Seven_Dwarves | 2-mana 2/2 that scales with its copies
+C040-079 | 8 9 | mill | 5-mana 5/5 that returns when killed and reanimates any graveyard's creatures as 4/4s
+C040-080 | 5 6 | sac-outlet | 4-mana 2/5 making tokens when permanents leave, team counter sink
+C040-081 | 2 3 | card:Bride's_Gown | 2-mana +2/+0 equip 2
+C040-082 | 5 6 | planeswalkers | 3-mana 3 damage to any target plus 3 life
+C040-083 | 6 7 | mill | 4-mana 5/4 that ramps lands from graveyards and turns lands into value
+C040-084 | 2 4 | graveyard | 1-mana 1/1 shroud, 3/3 with threshold
+C040-085 | 7 8 | lifegain | 6-mana 4/4 flier that drains each turn and turns lifegain into cards
+C040-086 | 6 7 | graveyard-ability | 5-mana 3/3 flying deathtouch that loots on attack
+C040-087 | 3 6 | artifacts | 5-mana Equipment with a body; +2/+2 per artifact
+C040-088 | 3 3 | - | 4-mana 3/2 plus a +2/+2 instant adventure
+C040-089 | 3 4 | etb | 4-mana 3/3 clone of your own artifact or creature
+C040-090 | 2 4 | day-night | 2-mana 2/2 looting when day and night flip
+C040-091 | 7 7 | - | 6-mana 6/6 making six red each combat to pump: big threat
+C040-092 | 3 4 | graveyard-ability | 5-mana instant draw three discard one
+C040-093 | 7 8 | sac-outlet | 5-mana 5/3 trample, 3 life, leaves a 4/4: two-for-one
+C040-094 | 3 5 | tokens, death-trigger | 2-mana 3/2 free sac outlet
+C040-095 | 2 2 | - | 1-mana counter and vigilance with flashback: minor
+C040-096 | 5 6 | tokens | 1-mana symmetric edict; tokens make it one-sided
+C040-097 | 2 3 | day-night | 4-mana sorcery wheel of discarded cards plus one
+C040-098 | 4 4 | - | 3-mana Aura that turns a creature into a 0/4 wall with no abilities
+C040-099 | 2 2 | - | 1-mana 0/3 defender dork tapping another creature
+C040-100 | 2 2 | - | 2-mana 1/3 reach wither: defensive filler

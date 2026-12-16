@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C131-001 | 6 7 | graveyard | 5-mana 3/4 flier with backup; attacks return a cheap permanent from your graveyard, better with a stocked yard
+C131-002 | 1 3 | defender | 1-mana 0/4 wall; lifegain only on defender blocks, needs other walls to matter
+C131-003 | 3 3 | - | Instant +3/+3 or kicked +5/+5; a flexible common trick, nothing more
+C131-004 | 3 4 | graveyard | 3-mana flier that mills three and usually grabs a cheap creature; small two-for-one, mill feeds graveyard decks a bit
+C131-005 | 3 3 | - | 3-mana 2/2 that pumps into a 4/4 flier each turn; fine gold common mana sink
+C131-006 | 4 6 | tribe-pirate | 4-mana 2/4 that locks down one creature while it lives; more Pirates lock more
+C131-007 | 2 4 | saboteur | 3-mana enchantment giving +2/+0 or menace-haste each turn; no card advantage, better on saboteurs
+C131-008 | 2 5 | card:Gathering_Throng | 3-mana 3/1 alone; with copies it tutors them all, a card-advantage engine
+C131-009 | 7 7 | - | 2-mana artifact drawing three cards over time and a 4/4 vehicle late; excellent colorless value, proliferate want is negligible
+C131-010 | 2 3 | multicolor | 4-mana 2/2 flier with expensive pump; weak, counters only with three colors
+C131-011 | 2 3 | treasure | 8-mana 7/7 trample; too expensive, Treasure refund only marginally helps
+C131-012 | 8 8 | - | 2-mana tutor for any card; finds your bomb or removal every game
+C131-013 | 2 3 | creatures | 2-mana 2/2 giving others +0/+1; weak anthem, slightly better wide
+C131-014 | 1 4 | tribe-sliver | 2-mana 1/1; first strike for all Slivers is the whole card
+C131-015 | 3 5 | counters | 4-mana 4/4 vanilla alone; spreads counters in a +1/+1 counters deck
+C131-016 | 4 6 | big-creatures | 4-mana 3/3 menace; draws on every attack with a 4-power creature out
+C131-017 | 7 8 | evasion-granting | 5-mana 5/5 trample haste that makes Blood on hits; a fast mythic threat, evasion amplifies looting
+C131-018 | 2 3 | devotion-U | 3-mana Aura +2/+2, deathtouch with green or blue permanent; Aura risk, colors usually supply it
+C131-019 | 2 4 | tribe-saproling | Slow 3-mana spore engine turning Saprolings into cards; better with other Saprolings
+C131-020 | 3 4 | saboteur | Equipment granting double strike; strong on big or saboteur creatures, 3 to cast plus 2 equip
+C131-021 | 5 6 | cast-from-exile | 2-mana 2/3 double strike vigilance, can't cast early; end-step pings need casting from elsewhere
+C131-022 | 3 6 | creatures, tokens | Needs seven attacks before +5/+5; wins with a wide attacking board, slow alone
+C131-023 | 4 5 | big-creatures | 5-mana wipe keeping one creature each and a casting lock; strong when your best creature is bigger
+C131-024 | 3 6 | legendary | 4-mana 2/2 repeatable tutor for legendary cards; nothing alone, an engine with legends
+C131-025 | 3 4 | discard | 2-mana cantrip with jump-start; two cards from one, discard fodder makes the second cast cheap value
+C131-026 | 5 6 | graveyard | 2-mana 2/1 flying haste rare; counters when cards leave your graveyard
+C131-027 | 3 4 | sac-outlet | 2-mana 1/2 firebreathing with death ping; fine, death trigger rewards an outlet
+C131-028 | 3 4 | card:Impetuous_Protege | 3-mana 1/1 tapper; fetches its partner for card advantage
+C131-029 | 3 5 | evasion-granting | 2-mana 3/1 ninjutsu giving deathtouch and lifelink; needs unblocked attackers to ninja in
+C131-030 | 3 3 | - | 4-mana 3/3 haste plus a 1/1; fair common two bodies
+C131-031 | 3 5 | graveyard | 4-mana 4/3 vanilla alone; pings whenever cards leave your graveyard
+C131-032 | 4 4 | - | 3-mana instant; taps a creature and hits its controller for its power; tempo and reach, not removal
+C131-033 | 5 6 | creatures | 3-mana instant kills an attacker or blocker; convoke makes it cheaper with many creatures
+C131-034 | 4 5 | mill | 3-mana 1/4 that mills each turn and casts milled spells; better with more mill
+C131-035 | 3 5 | creatures | 3-mana dig for creatures; card advantage in a creature-heavy deck
+C131-036 | 3 4 | sac-outlet | 3-mana 2/2 that draws when it dies; a trade that replaces itself
+C131-037 | 2 3 | discard | 2-mana 1/3 switching to 3/1 by discarding; weak, discard payoffs help
+C131-038 | 2 3 | multicolor | 2-mana tapped mana rock with three charges; fixing and ramp, short-lived
+C131-039 | 5 5 | - | 5-mana 3/3 flier that grows when creatures die; good uncommon, death happens naturally
+C131-040 | 4 7 | landfall | 3-mana 1/1 making tokens per land; with extra lands it explodes
+C131-041 | 3 4 | death-trigger | 3-mana draw two; void turns life loss into drain when permanents leave
+C131-042 | 4 6 | has:creature+pow<=2 | 5-mana one-sided wipe of bigger creatures; better with small creatures of your own
+C131-043 | 2 3 | saboteur | Can't-block effect with flashback; a finisher in aggressive decks only
+C131-044 | 3 3 | - | 2-mana Aura making two 1/1s and trample; card value even if the creature dies
+C131-045 | 6 7 | ramp | 8-mana 9/9 flying vigilance trample pumping the team; a bomb if cast, ramp makes it real
+C131-046 | 3 4 | graveyard | 2-mana 2/2 lifelink milling two; fine common, self-mill feeds graveyard decks
+C131-047 | 2 5 | tribe-any | 4-mana draw per creature of a type; weak alone, strong in a tribal deck
+C131-048 | 2 6 | snow | 7-mana flier sized by snow permanents; tiny without snow
+C131-049 | 4 5 | ramp | 9-mana 9/9 that taps down the opponent for a lethal swing; too costly without ramp
+C131-050 | 3 3 | - | 3-mana 2/3 or 5-mana bestow +2/+3; fair flexible common
+C131-051 | 7 7 | - | 4-mana 4/3 flying trample mythic; strong rate, its trigger rarely matters
+C131-052 | 8 8 | - | 3-mana saga: 2/2 Treasure maker, looting, then a copy engine; premium value rare
+C131-053 | 2 4 | has:creature+deathtouch | Sorcery lure with +3/+3; with deathtouch it is removal
+C131-054 | 5 7 | landfall, tribe-bird | 3-mana 3/2 playing lands off the top; doubles landfall triggers
+C131-055 | 3 5 | tap-ability | 4-mana 2/2 bouncing a permanent when tapped; attacks or tap effects make it repeatable
+C131-056 | 6 8 | equipment, auras | 4-mana 4/4 growing itself; makes menace tokens per Aura or Equipment
+C131-057 | 4 4 | - | 2-mana instant 2 damage split; kills small creatures, sometimes two
+C131-058 | 2 5 | has:land+snow | 2-mana 1/3; makes 4/4 hexproof lands only with snow lands
+C131-059 | 5 7 | equipment | 3-mana 3/3 vigilance that auto-equips each combat; strong with Equipment
+C131-060 | 3 6 | tribe-zombie | 3-mana 2/3 Zombie lord; little alone
+C131-061 | 1 1 | - | 2-mana 3 life and a 5-mana cycle; does nothing useful
+C131-062 | 1 2 | creatures | 1-mana 1/1 pumping attackers; weak
+C131-063 | 1 3 | death-trigger, tokens | Sacrifice outlet that gains life; needs fodder, Newt combo is narrow
+C131-064 | 7 8 | has:dragon | 7-mana 7/7 flying trample; may cheat in Dragons on enter and attack
+C131-065 | 3 4 | tribe-treefolk | 6-mana 4/6; lifegain needs Treefolk
+C131-066 | 2 4 | artifacts | 2-mana 1/1; grows with artifacts in the graveyard
+C131-067 | 5 7 | graveyard | 8-mana fear repeatable removal; cheap with creatures in graveyards
+C131-068 | 2 5 | tribe-squirrel|bat|lizard|rat | 2-mana 1/3 menace; drains only with the named tribes
+C131-069 | 3 4 | graveyard | 5-mana random card engine; slow and swingy, better with good graveyard
+C131-070 | 5 5 | - | 2-mana instant exile of a power-2-or-less creature; cheap but conditional
+C131-071 | 3 3 | - | 1-mana 1/1 that ramps a land; decent turn-one acceleration
+C131-072 | 3 4 | multicolor | 3-mana 2/2-ish flier; tougher with more basic land types
+C131-073 | 2 4 | creatures | 2-mana 1/2; battalion pings need a wide attack
+C131-074 | 7 7 | - | 6-mana 6/6 deathtouch that can wipe marked creatures; a strong rare
+C131-075 | 3 4 | creatures | 3-mana team pump instant; better wide
+C131-076 | 4 5 | sac-outlet | 6-mana 4/4 leaving two 2/2s; sturdy value, outlets reward it
+C131-077 | 3 3 | - | 4-mana 2/1 flier that draws and ramps; fine colorless common
+C131-078 | 2 5 | opp-mill | 2-mana 2/3 defender; unblockable only with opponent milled
+C131-079 | 7 8 | tokens, death-trigger | 5-mana 6/5 flying trample mythic; sacrifices turn into card advantage
+C131-080 | 3 5 | top-manipulation | 3-mana 1/1 ward with plot from the top; card advantage with library setup
+C131-081 | 3 4 | artifacts | 6-mana 5/5; lifegain with artifacts dying
+C131-082 | 5 7 | tribe-saproling|treefolk | 6-mana 4/7 lord kicker for tokens; ramp and tribe make it big
+C131-083 | 1 2 | speed | 2-mana Aura pinging the player; weak, a little for speed
+C131-084 | 4 4 | - | 5-mana 4/4 vigilance, becomes 6/6 saddled; solid common body
+C131-085 | 3 5 | creatures, tokens | 2-mana anthem for white creatures; better wide
+C131-086 | 4 5 | opp-discard | 3-mana menace 1/2 discard on hit, eternalize later; value rare
+C131-087 | 5 6 | etb | 3-mana 3/3 flier flickering a creature; ETB creatures add value
+C131-088 | 5 7 | tokens, sac-outlet | 4-mana 4/4; deaths make land creatures
+C131-089 | 4 6 | graveyard | 4-mana 0/5 growing with big creatures in graveyards; plays milled cards
+C131-090 | 3 5 | graveyard | Delve 4/4 trample; cheap with a full graveyard
+C131-091 | 3 5 | tokens, death-trigger | 4-mana 3/4 menace; sac outlet growing itself
+C131-092 | 3 4 | sac-outlet | 1-mana 1/1 afterlife or bestow; sticky value
+C131-093 | 3 4 | sac-outlet | 5-mana 4/2 with death ping; disguise flexibility
+C131-094 | 5 7 | artifacts | 5-mana 5/4; copies noncreature artifacts into hasty 4/4s each turn
+C131-095 | 7 7 | - | 5-mana 3/3 flier copying itself each attack; snowballing rare
+C131-096 | 4 5 | noncreature | 2-mana 1/1 flying mana rock; surveils with noncreature spells
+C131-097 | 4 6 | snow | 1-mana sorcery fight; with snow it is strong removal
+C131-098 | 2 2 | - | 2-mana 2/2 with lifelink on your turn; filler
+C131-099 | 1 4 | landfall | Extra land drops; nothing alone, explosive with landfall
+C131-100 | 5 5 | - | 3-mana Pacifism variant with later exile; solid removal common

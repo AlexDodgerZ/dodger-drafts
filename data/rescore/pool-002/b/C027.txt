@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C027-001 | 4 6 | sac-outlet | 4-mana flash flier 2/2; after combat or a sacrifice it enters big and draws cards when it dies
+C027-002 | 4 4 | - | Flexible deathtouch: 2-mana 1/1 trader early or 6-mana 5/4 deathtouch late
+C027-003 | 5 6 | creatures | 3-mana walker that returns a cheap creature and untaps; better with tap-ability creatures
+C027-004 | 5 6 | has:creature+mv<=2 | 4-mana instant two-for-one: counter a creature and draw; reanimating a 2-drop adds value
+C027-005 | 2 3 | tapper | Defensive equipment that freezes what it blocks; weak, a tapper lets it lock attackers
+C027-006 | 4 5 | tribe-hero | 5-mana 3/3 flier with a flexible etb: wall, Disenchant or hero counters
+C027-007 | 3 4 | big-creatures | 5-mana 5/3 that grants trample to big creatures; mostly a body
+C027-008 | 3 5 | equipment | 2-mana 1/1 double strike; loots on equipment and dwarves
+C027-009 | 4 6 | interaction | 5-mana 2/3 that steals anything you target; needs targeted spells or abilities
+C027-010 | 3 5 | ramp | 6-mana enchantment that turns permanents into mana; only matters with mana sinks or huge spells
+C027-011 | 3 3 | - | 3-mana sorcery for two 1/1 lifelinkers; plain filler
+C027-012 | 1 4 | auras | 2-mana 1/3 that tutors Auras only on Spirit or Arcane spells; near-blank alone
+C027-013 | 5 7 | has:artifact+mv<=1 | Land that makes growing constructs; tutors a cheap artifact with support
+C027-014 | 4 4 | - | 3-mana flash 2/1 flier; ambush blocker or evasive attacker
+C027-015 | 5 6 | vehicles | 7-mana 7/7 flying lifelink first-strike vehicle with crew 3; cycling for pilots makes it flexible
+C027-016 | 2 3 | saboteur | Sorcery flying for two creatures; a finisher with saboteurs, poor alone
+C027-017 | 4 4 | - | 4-mana pinger with infect: repeatable -1/-1 counters kill x/1s; no gap: buff is wrong
+C027-018 | 4 6 | graveyard | 2-mana surveil engine that becomes a card-advantage land; faster with self-mill
+C027-019 | 3 3 | - | 1-mana 2/1 flying defender with wither; good cheap blocker only
+C027-020 | 6 6 | - | 5-mana 2/4 that pumps both colors' creatures and burns or gains on each spell; a strong gold engine
+C027-021 | 4 4 | - | 3-mana repeatable 2-damage engine paid in random discards; no gap: it is its own outlet
+C027-022 | 4 4 | - | 3-mana 4/2 hexproof on your turn and nearly unblockable vs tokens; strong attacker
+C027-023 | 3 5 | tribe-knight | 3-mana 3/3; card advantage only with another Knight
+C027-024 | 4 4 | - | 6-mana 6/5 nearly unblockable with late recursion; no gap: recursion is its own
+C027-025 | 3 4 | mill | 1-mana 1/1 flying lifelink; scry needs descending
+C027-026 | 2 3 | card-draw | 5-mana 3/3 symmetric wheel; random value, rarely good
+C027-027 | 3 3 | - | 2-mana 1/1 cantrip; replaces itself, small body
+C027-028 | 3 3 | - | 2-mana instant double strike trick; fine aggressive trick
+C027-029 | 4 5 | has:creature+mv<=3 | 1-mana 2/1 that becomes a card-advantage engine late
+C027-030 | 6 7 | burn | Double-sided threat: 4-mana vehicle or 6-mana robot that doubles life loss; a strong mythic
+C027-031 | 3 3 | - | 4-mana 3/3 with a one-turn team pump; filler gold common
+C027-032 | 5 6 | tribe-dragon | 6-mana 4/4 flier; storm copies and dragon lord give upside
+C027-033 | 3 3 | - | Tapped dual with a late clue sink
+C027-034 | 2 2 | - | Slow fetch for a basic; colorless land
+C027-035 | 3 4 | devotion-U | 1-mana Aura making an Island a recurring 3/2 flier; slow but sticky
+C027-036 | 4 4 | - | 2-mana sorcery -2/-2; kills small creatures
+C027-037 | 3 5 | tribe-ally | 5-mana 3/4 that taps a creature on entry; more with Allies
+C027-038 | 1 2 | card-draw | Prevents damage at the cost of draws and discards; a combo lock, poor here
+C027-039 | 3 5 | spells | Adventure mills six for spells, then equipment discounts spells; needs a spell-heavy deck
+C027-040 | 3 3 | - | 4-mana 3/3 with a one-turn team pump; filler
+C027-041 | 3 3 | - | 2-mana instant +4/+4; good trick at common
+C027-042 | 3 4 | mill | 4-mana 4/3; descend tokens need permanents in the yard
+C027-043 | 5 5 | - | 3-mana instant edict with damage, or an alpha-strike pump; no gap: creatures mentioned only in passing
+C027-044 | 3 5 | spells | Size and payoff depend on a good instant or sorcery in the yard
+C027-045 | 3 5 | sac-outlet | 2-mana 2/2 that investigates when creatures die; better with sacrifice
+C027-046 | 3 5 | sac-outlet | 2-mana 1/1 repeatable threaten; with a sac outlet it becomes removal
+C027-047 | 2 5 | snow | 4-mana 0/4 that fetches a snow land; power comes from snow permanents
+C027-048 | 6 6 | - | 5-mana instant 5 damage to a creature; excess damage gives an alpha strike
+C027-049 | 4 5 | discard | 4-mana 3/4 that turns discards into damage each turn; flexible removal engine
+C027-050 | 2 2 | - | 3-mana 2/2 swampwalk; narrow evasion
+C027-051 | 4 5 | tokens, death-trigger | 2-mana instant 4 damage at the cost of a creature; better with fodder
+C027-052 | 4 5 | venture | 2-mana 2/1 unblockable alone; ventures each hit
+C027-053 | 2 2 | - | 3-mana 2/2 that attacks as 3/3; weak
+C027-054 | 2 2 | - | Slow basic fetch; colorless
+C027-055 | 3 4 | saboteur | 2-mana Aura +1/+3 flying; better on a creature that rewards hits
+C027-056 | 4 5 | tribe-dragon | 6-mana 3/3 flying first strike with morph; dragon counters a bonus
+C027-057 | 2 3 | opp-mill | 1-mana 1/1 flier; card draw needs a full opposing yard
+C027-058 | 3 4 | card-draw | 2-mana 1/3 with a pricey draw sink; extra draw makes the thirteen-card win plausible
+C027-059 | 3 3 | - | 3-mana flash Aura +2/+2; toxic bonus irrelevant
+C027-060 | 3 5 | tribe-sliver | 4-mana 3/3 that prevents attacking damage for Slivers
+C027-061 | 3 4 | discard | 3-mana enchantment that turns cards into damage; costly but repeatable
+C027-062 | 3 4 | evasion | 1-mana equipment giving menace and treasure; better on evasive attackers
+C027-063 | 3 4 | tokens | 2-mana 2/2 with late mana sinks; sacrifice ability wants fodder
+C027-064 | 3 4 | vehicles | 3-mana 1/4 flier that scries when tapped; crew makes it better
+C027-065 | 2 5 | tokens | 4-mana 1/1 shroud that grows on deaths; needs creatures dying
+C027-066 | 4 4 | - | Land that makes soldiers every turn; Plains sacrifice is a cost
+C027-067 | 2 4 | creatures | Symmetric no-blocking; only good in a wider aggressive deck
+C027-068 | 2 5 | tribe-merfolk | 2-mana 2/2 flash; Merfolk-only payoffs
+C027-069 | 5 6 | counters | X equipment that makes a fractal which doubles counters when attacking; scales well
+C027-070 | 3 4 | landfall | 2-mana 1/1 flier that loots by returning lands
+C027-071 | 4 5 | big-creatures | 3-mana 0/6 wall that becomes 4-damage removal; strong defensive utility
+C027-072 | 5 6 | saboteur | 5 mana for a 4/4 flying vigilance and reusable equipment
+C027-073 | 2 5 | legendary | 3-mana 2/2; discounts and anthem need legendary creatures
+C027-074 | 4 6 | tokens | 3-mana 3/4 sac-to-draw engine; draining needs a second draw
+C027-075 | 2 2 | - | 3-mana 3/2 vanilla
+C027-076 | 4 5 | saboteur | 3-mana 2/3 flier that grants flight late
+C027-077 | 2 3 | tap-ability | 1-mana +2/+2 trick that untaps; better with tap abilities
+C027-078 | 4 5 | big-creatures | 5 mana for two 1/1s and a ship that stations to a 4/4 flier
+C027-079 | 4 4 | - | 3-mana sorcery bite with a counter; good green removal
+C027-080 | 3 4 | creatures | 5-mana 4/4 with a late team pump
+C027-081 | 3 5 | artifacts | 2-mana 1/4 vigilance that ramps artifacts only
+C027-082 | 3 4 | vehicles | 4-mana 4/3 that weakens a creature when tapped
+C027-083 | 3 5 | artifacts, enchantments | 3-mana 2/3 recursion engine for cheap artifacts and enchantments
+C027-084 | 4 4 | - | 5-mana 3/4 flier with surveil 2; no gap: the surveil helps itself
+C027-085 | 3 5 | equipment | 3-mana 2/3 with warp-strike unblockable attacks; equipment-dependent value
+C027-086 | 3 3 | - | 2-mana dig for a creature or land; filler selection
+C027-087 | 4 4 | - | 5-mana 1/1 that grows from damage; awkward but sticky
+C027-088 | 1 3 | has:creature+gold | 2-mana cantrip; double strike needs multicolor creatures
+C027-089 | 2 2 | - | 2-mana 2/2 afflict 1; filler
+C027-090 | 5 6 | graveyard | Unconditional instant removal; delve makes it cheap with a full yard
+C027-091 | 4 4 | - | 3-mana 3/3 with impulsive draw on attack; strong aggressive rare
+C027-092 | 2 3 | tokens | 3-mana ramp; kicked for two lands with fodder
+C027-093 | 4 5 | saboteur | 3-mana 3/2 that draws on hits and dodges blocks
+C027-094 | 3 4 | untap | 3-mana 2/4 haste; extra upkeep only matters with upkeep triggers
+C027-095 | 4 4 | - | 2-mana instant 4 damage to an attacker or blocker; good combat removal
+C027-096 | 3 5 | tribe-sliver | 5-mana 2/2 that pings 2 but takes 3; Slivers benefit
+C027-097 | 2 2 | - | 2-mana 2/2 vanilla
+C027-098 | 2 2 | - | 3-mana fog; rarely good
+C027-099 | 3 3 | - | 3-mana rock fixing two colors with a late 4/4 flier
+C027-100 | 6 7 | ramp | X mythic 5/5 trample that grants card advantage and extra land plays; scales with mana

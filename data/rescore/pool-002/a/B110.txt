@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B110-001 | 2 5 | artifacts, has:artifact+creature | 4-mana 2/2 that kills opposing artifact creatures only; with your own it swaps them for big noncreature artifacts
+B110-002 | 5 6 | artifacts | 4-mana 4/3 flier is good alone; metalcraft blink protects it from removal
+B110-003 | 3 3 | - | 4-mana 3/2 flier that blocks only fliers, with morph; plain evasive common
+B110-004 | 4 4 | - | 4 mana for a 1/2 flier and a 1/1 flying Thopter; two evasive bodies, solid common
+B110-005 | 3 4 | saboteur | 2/4 defender that pumps and makes a creature unblockable each turn; slow but useful
+B110-006 | 4 6 | tribe-merfolk | 4-mana 3/4 that draws when it attacks itself; with Merfolk it is an anthem and draw engine
+B110-007 | 4 4 | - | 4-mana 3/3 flier with foretell smoothing; strong common body
+B110-008 | 3 4 | etb | 4-mana 2/2 flier that can sacrifice to bounce two creatures, rebuying ETBs
+B110-009 | 3 4 | sac-outlet | 4-mana 2/2 flier that replaces itself on death
+B110-010 | 3 3 | - | 4-mana 2/2 hexproof flier; small but hard to remove
+B110-011 | 3 3 | - | 4-mana 2/1 flier that bounces a land for tempo; weak body
+B110-012 | 3 4 | mill | 4-mana 3/2 flier with a 7-mana embalm; self-mill makes the copy available sooner
+B110-013 | 3 3 | - | Flash 2/3 flier for 4; plain evasive common
+B110-014 | 4 4 | - | 4-mana 2/4 flier or cycle to give a flying counter; flexible uncommon
+B110-015 | 4 5 | counters | 4-mana 2/2 that grows each draw; flying for countered creatures adds reach
+B110-016 | 4 5 | mill | 4-mana 3/3 flier; graveyard pump plus flying is extra value when milled or discarded
+B110-017 | 4 4 | - | 4-mana 3/2 that bounces an opposing creature; tempo two-for-one-ish common
+B110-018 | 4 4 | - | 4-mana 3/2 that draws a two-faced card from the top two; body plus a card
+B110-019 | 2 2 | - | 4-mana 2/2 symmetric free-permanent effect; helps the opponent as much as you
+B110-020 | 3 4 | tap-ability | Flash 3/2 for 4 that untaps a creature; ambush body
+B110-021 | 6 6 | - | 4-mana 3/4 ward 2 plus a later 3/3 flier copy; a durable two-for-one
+B110-022 | 3 4 | tribe-cleric|rogue|warrior|wizard | 4-mana 3/3 with scry per party member; bigger scry with party
+B110-023 | 4 5 | has:planeswalker+yanling | Flash 3/2 flier for 4; Yanling bonus is a small extra
+B110-024 | 3 4 | graveyard-ability | 4-mana 2/2 that taps to draw two discard two; filtering engine, feeds graveyard cards
+B110-025 | 5 5 | - | 4-mana 2/3 repeatable tapper of ground creatures for UU; dominates ground combat
+B110-026 | 3 4 | noncreature | 4-mana 3/3 ward 1 that grows on noncreature spells
+B110-027 | 3 5 | discard, etb | Clone of your own creature; mayhem from discard and ETB creatures make it value
+B110-028 | 1 7 | tribe-merfolk | Cannot be cast without a Merfolk; with one a 4/6 that stuns creatures each tap
+B110-029 | 3 5 | adventure | 4-mana 2/3 flier that copies Adventure spells
+B110-030 | 4 4 | - | 0/17 that becomes a big attacker with Islands; no gap: it counts Islands, not devotion
+B110-031 | 3 5 | has:land+snow | 4-mana 3/3; monstrous 5/5 flier only with snow mana
+B110-032 | 2 6 | counters | 4-mana 4/4 flier that dies in one turn without counters to remove
+B110-033 | 3 4 | heroic | 4-mana 3/2 flier with heroic scry
+B110-034 | 5 5 | - | 4-mana 3/3 flier for three turns that splits into two copies; no gap: sac outlet kills it with counters
+B110-035 | 3 4 | saboteur | 2/5 for 4 that makes another attacker unblockable
+B110-036 | 2 5 | tribe-zombie | 4-mana 2/4 that doubles sacrificed Zombies; nothing without them
+B110-037 | 6 7 | etb | Copies the best nonland permanent on the battlefield, any type; better with ETB value
+B110-038 | 2 2 | - | 1/4 defender with evolve; wall common
+B110-039 | 3 4 | extra-draw | 4-mana 1/1 flier that grows every draw
+B110-040 | 4 4 | - | Flash 3/2 flier for 4; good evasive common ambusher
+B110-041 | 5 6 | etb | Copies the best creature on board; better with ETB creatures
+B110-042 | 3 3 | - | 4-mana 3/2 flier; plain common
+B110-043 | 3 5 | has:artifact+creature | 4-mana 3/3 that gives artifact creatures draw on hit
+B110-044 | 4 5 | etb | Repeatedly bounces a blocker along with itself; tempo engine, better rebuying ETBs
+B110-045 | 4 5 | sac-outlet | 4-mana 3/3 flier that leaves a Clue on death
+B110-046 | 5 6 | scry | 4-mana 4/4 flier; scry helps win the naming game
+B110-047 | 4 5 | etb | Clone that connives on attack; better copying ETB creatures
+B110-048 | 4 4 | - | 4-mana modal 3/3 flier, 2/5 or 0/12; flexible common
+B110-049 | 5 6 | tribe-goblin|orc|pirate | 4-mana 3/3 that makes itself unblockable and amasses three per hit
+B110-050 | 5 5 | - | Flash 3/3 flier for 4 with foretell; efficient rare
+B110-051 | 2 2 | - | Flash 2/2 that steals opposing tokens made that turn; narrow
+B110-052 | 4 4 | - | Flash 3/1 flier with a power-toughness switch trick
+B110-053 | 4 5 | noncreature | 4-mana 3/3 flier that surveils on noncreature spells
+B110-054 | 3 3 | - | 4-mana 1/4 that scries six; body plus selection
+B110-055 | 3 5 | opp-exile | 4-mana 3/3 that taps creatures by processing exiled cards
+B110-056 | 2 2 | - | Flash 1/6 for 4; wall common
+B110-057 | 6 7 | cycling | 4-mana 4/4 flier with cycling U; scries off other cycling and discard
+B110-058 | 4 6 | tokens | 4-mana 3/3 flier that draws when tokens connect
+B110-059 | 4 5 | fliers | 4-mana 2/2 plus flying 1/1s on entry and death; anthem for fliers
+B110-060 | 3 6 | counters | Graft 2 creature that steals countered creatures; with counters a repeatable steal
+B110-061 | 4 6 | counters | 4-mana 4/3 mentor that draws when counters land; mentor alone draws a little
+B110-062 | 3 3 | - | Flash 4/4 for 4 that enters tapped; vanilla-ish common
+B110-063 | 4 5 | sac-outlet | 4-mana 2/4 flier that draws on death
+B110-064 | 3 6 | extra-draw | 4-mana 3/4 artifact; two flying Faeries per extra draw
+B110-065 | 2 4 | equipment | 4-mana 2/2 tutor for Equipment or Vehicles
+B110-066 | 3 3 | - | 4-mana 3/2 raid bounce; tempo common
+B110-067 | 4 7 | spells | UUUU 4/3 that recasts spells from the graveyard on attack; build-around mythic
+B110-068 | 2 5 | etb, noncreature | 4-mana 2/2 that blinks a permanent per noncreature spell
+B110-069 | 4 4 | - | 4-mana 3/3 flier with scry; solid common
+B110-070 | 3 6 | fliers | 4-mana 3/3 that copies a flying creature spell each turn
+B110-071 | 4 6 | artifacts | 4-mana 3/5 that makes artifacts 3/3 Robots each turn
+B110-072 | 3 4 | artifacts | 4-mana 3/4 that draws if you control an artifact
+B110-073 | 2 2 | - | 4-mana 2/2 symmetric mill; weak in 40-card games
+B110-074 | 4 5 | tribe-pirate | Flash 3/3 flier for 4; tapping two permanents needs a Pirate
+B110-075 | 3 3 | - | 4-mana 2/4 plus a Clue; defensive value common
+B110-076 | 2 2 | - | 4-mana 2/4 artifact with paid flying; weak
+B110-077 | 6 6 | - | 4-mana 3/3 flier that locks down their best creature; removal on a body
+B110-078 | 3 4 | graveyard-ability | 4-mana 2/3 flier that connives
+B110-079 | 3 3 | - | 4-mana 2/3 soulbond hexproof; protective common
+B110-080 | 3 5 | has:instant | 4-mana 1/1 that recasts an exiled instant repeatedly; needs a good instant
+B110-081 | 5 6 | spells | UUU1 Island-counting body that grows each attack; discounts spells
+B110-082 | 3 4 | has:spacecraft | 4-mana 3/4 artifact with surveil 2
+B110-083 | 6 7 | fliers | Flash 4/3 that draws on combat damage and returns as an enchantment; evasion maximizes it
+B110-084 | 3 3 | - | 4 mana for a 0/2 and a 3/2; two bodies
+B110-085 | 2 2 | - | 4-mana 1/5 that steals a land or two; weak
+B110-086 | 4 4 | - | 4-mana 5/5 flier that gives the opponent an extra turn; big cost in a duel
+B110-087 | 3 4 | tribe-wizard | 4-mana 3/2 flier that draws on death with a Wizard
+B110-088 | 4 4 | - | 4-mana 2/2 flier that copies opposing creatures as they enter
+B110-089 | 3 4 | has:faerie | Flash 2/2 flier for 4 that tutors a Faerie to the top
+B110-090 | 3 4 | artifacts | 4-mana 2/2 artifact flier that digs for an artifact
+B110-091 | 3 5 | devotion-U | Flier sized by blue permanents; grows in a blue-heavy deck
+B110-092 | 3 4 | vehicles | 4-mana 2/2 that draws when tapped; crewing taps it without attacking
+B110-093 | 3 4 | tap-ability | 4-mana 1/2 tapper with unearth
+B110-094 | 3 3 | - | 4-mana 3/2 flier that can dodge removal to the top of the library
+B110-095 | 2 5 | artifacts | Flier with power equal to artifacts; 1/3 without them
+B110-096 | 2 4 | artifacts | 4-mana 2/3 that untaps artifacts
+B110-097 | 3 5 | day-night | 4-mana 2/3 that draws on day/night changes
+B110-098 | 6 6 | - | Flying pinger with morph; repeatable removal on an evasive body
+B110-099 | 3 4 | artifacts, tokens | 4-mana 2/5 vigilance that becomes 5/2 via waterbend
+B110-100 | 4 5 | graveyard-ability | 4-mana 3/3 skulk that wheels its hand each upkeep

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B211-001 | 4 5 | creatures | 3 mana 3/2-ish value: mill three and regrow a creature; stationing to a lifelink flier needs creatures to tap
+B211-002 | 3 5 | flash | 3 mana for a 2/2 token alone; instant-speed spells turn it into a steady token engine
+B211-003 | 2 2 | - | Symmetric upkeep drain that hits you as hard as them; barely moves a 40-card game
+B211-004 | 5 6 | tribe-vampire | Mana sink making a lifelink 1/1 every turn; Vampire attacks add Blood looting on top
+B211-005 | 3 3 | - | BBB slow draw engine the opponent can shut off by exiling graveyard cards
+B211-006 | 2 4 | graveyard, tokens | Does nothing alone; reanimation costs two creatures, Zombies need creature cards leaving the graveyard
+B211-007 | 2 4 | graveyard | Repeatable recursion to the top of library; card-neutral without creatures in the yard to recycle
+B211-008 | 1 5 | tokens | Sacrifice four creatures or it dies; with tokens a repeatable Swamp-tap pinger
+B211-009 | 2 2 | - | Defensive tax of 1 life per attacker; does not stop anything on the board
+B211-010 | 3 5 | drain | 3 mana for a 2/2; max speed unlocks a tutor for any card
+B211-011 | 5 5 | - | Repeated edict every turn on the enchanted player; fodder slows it but it grinds boards down
+B211-012 | 3 3 | - | 3-mana rock that cashes in for two cards: fine filler common
+B211-013 | 2 4 | tokens | Card advantage from the top of library only if you have cheap permanents to sacrifice
+B211-014 | 4 5 | saboteur | 3 mana for a 2/2 with menace plus a card in yard; menace Equipment helps damage triggers
+B211-015 | 6 7 | graveyard-ability | 3-mana walker: edict then symmetric discard; flashback and discard-value cards blunt the drawback
+B211-016 | 6 7 | discard | Kills X/1s, protects itself, regrows creatures; discarding big creatures improves the -2
+B211-017 | 4 4 | - | 3 mana for a 4/4 flier at the cost of half your life; an evasive threat any deck uses
+B211-018 | 1 5 | tribe-demon, sacrifice | Steals a creature for a turn only without Demons; with a Demon or sac outlet it is removal
+B211-019 | 5 6 | big-creatures | Flying and lifelink on equip 3 is a real threat-maker; big bodies draw cards on death
+B211-020 | 1 4 | opp-discard | Does nothing alone; opponent-discard effects make it a damage engine
+B211-021 | 2 4 | lifegain | Food on raid trickles value; the drain only matters with real lifegain
+B211-022 | 3 5 | extra-draw | 3 mana for a 3/3 army; third-card-draw triggers make it grow each turn
+B211-023 | 2 5 | removal, sac-outlet | Flash Aura stealing a dying creature: needs removal or a sac outlet to trigger
+B211-024 | 2 2 | - | Symmetric tutor lock that costs both players 3 life a turn; no edge for a limited deck
+B211-025 | 5 5 | - | Repeatable nonblack kill for BB and half your life; strong but life cost caps uses
+B211-026 | 4 6 | death-trigger, saboteur | Sac-a-creature draw two plus an unblockable hexproof Equipment; fodder and damage payoffs raise both halves
+B211-027 | 5 6 | lifegain | Pay life to draw any number each turn; lifegain fuels a big card engine
+B211-028 | 2 4 | graveyard-ability | Symmetric discard every upkeep; flashback and graveyard cards turn it one-sided
+B211-029 | 2 4 | auras | Common +1/+1 Aura with save-to-hand; scales only with other Auras
+B211-030 | 4 6 | graveyard | Reanimates from either graveyard, flash; fuller yards with fat creatures make it premium
+B211-031 | 7 8 | lifegain | Pay 1 life per card is overwhelming card advantage; lifegain extends it
+B211-032 | 1 5 | minus-counters | Does nothing alone; -1/-1 counter cards make tokens each time
+B211-033 | 4 6 | graveyard, sac-outlet | Drain on leaving, then team +1/+0 menace and graveyard casting; creatures leaving fuel it
+B211-034 | 4 5 | evasion | +1/+1 equip 2 that loots and drains on hit; evasive carriers trigger it reliably
+B211-035 | 3 3 | - | Repeatable 1 to every creature and player: sweeps X/1s but hits your own board too
+B211-036 | 5 6 | planeswalkers | 3-mana edict on an enchantment; planeswalkers add Zombie tokens
+B211-037 | 1 4 | tokens | +3/+3 trample but sacrifice a creature each upkeep; needs a token stream to keep it
+B211-038 | 5 5 | - | Saga: edict, team deathtouch for a swing, then a drain; real two-for-one value
+B211-039 | 6 6 | - | 3-mana enchantment that removes any creature: clean but answerable
+B211-040 | 1 3 | has:creature+mv>=5 | Mills itself to an alt-reanimation lock; risky and does little in a normal deck
+B211-041 | 2 2 | - | Temporary hand disruption that gives cards back; minimal board impact
+B211-042 | 2 3 | has:card+mv>=5 | Symmetric draw and random life loss; high-cost cards tilt the exchange
+B211-043 | 5 5 | - | 3-mana draw an extra card each turn: steady card advantage
+B211-044 | 4 4 | - | Burst card draw you can stop paying for; life cost on leaving is manageable
+B211-045 | 4 4 | - | Mana rock that becomes a 5/5 trampler; damage drawback is real but it ramps
+B211-046 | 4 5 | venture | Common -2/-2 Aura kills small creatures; completed dungeons make it -5/-5
+B211-047 | 4 5 | devotion-B | Scales with Swamps: about -4/-4 in a two-color deck, kills most things heavy black
+B211-048 | 3 4 | tribe-mercenary|assassin|pirate|rogue|warlock | 3 mana for a weak 1/1 token; outlaw deaths add small drains
+B211-049 | 5 6 | graveyard | 3-mana walker: surveil, discard and cheap reanimation; filled yards power the -2
+B211-050 | 3 5 | drain | Equipment growing per player who lost life; steady drains make a big attacker
+B211-051 | 4 6 | etb | Repeatable reanimation for a sacrifice; ETB creatures and fatties make it an engine
+B211-052 | 2 2 | - | Sorcery-speed symmetric damage-to-draw trick; awkward and low impact
+B211-053 | 2 4 | landfall | One land drop per turn gives a small drain or deathtouch; extra land drops make it real
+B211-054 | 6 6 | - | 3 mana kill nonblack creature at instant speed whenever you sac it
+B211-055 | 1 5 | tribe-elf | Does nothing without Elves dying; recasts them with Elves and sac outlets
+B211-056 | 3 3 | - | Common Aura with firebreathing and return on death; protects its investment
+B211-057 | 2 4 | graveyard | Self-mill trickle; deathtouch counters only once four creature cards fill the yard
+B211-058 | 1 4 | has:artifact+creature | Regrows only artifact creatures; blank without them
+B211-059 | 3 3 | - | 3-mana rock with a one-shot burst; plain ramp
+B211-060 | 2 3 | saboteur | Fear Aura that returns to hand; better on creatures that reward hitting
+B211-061 | 4 7 | tribe-vampire, has:vampire|vampire_token+sacrifice | Deathtouch-lifelink buffs alone; with Vampires it bolts and cheats them into play
+B211-062 | 4 4 | - | 3-mana -2/-2 that kills small creatures or drains 2 a turn otherwise
+B211-063 | 2 3 | devotion-U | Common +2/+2 Aura; deathtouch only with a green or blue permanent
+B211-064 | 5 5 | - | Common -5/-3 kills most creatures, cheaper on fliers
+B211-065 | 2 5 | graveyard | Needs cards leaving your yard; with recursion and escape it draws, ramps and makes Zombies
+B211-066 | 2 4 | drain | Zombie tokens only when you lose 2 life a turn; Vecna pieces are not in pool
+B211-067 | 4 6 | big-creatures | 3-mana tutor that cheats a creature into play; big creatures turn it into a bomb
+B211-068 | 5 5 | - | No gap: card-draw want is wrong, it is its own escalating draw engine with a life cost
+B211-069 | 6 6 | - | No gap: graveyard want is wrong; 3-mana destroy target creature plus a free drain chapter
+B211-070 | 5 6 | has:creature+mv>=5 | 3-mana 4/3 flying Vehicle with crew 2 and recursion; fat creatures in yard upgrade its hit
+B211-071 | 4 5 | tribe-assassin | Kills a tapped creature for 3; Assassin chapters are bonus
+B211-072 | 1 4 | death-trigger | Turns every cast creature into a 2/2; only death-trigger creatures make it worth it
+B211-073 | 4 4 | - | Upkeep guessing game draws a card and drains most turns; steady value
+B211-074 | 2 4 | death-trigger, tokens | Sacrifice-for-mana or 3/3s; needs fodder and death triggers
+B211-075 | 4 4 | - | 3 mana draw three with a small life tax per spell
+B211-076 | 4 4 | - | 3-mana 4/4 Vehicle with crew 1 and an indestructible trick on entry
+B211-077 | 3 5 | tribe-zombie | Mills, makes two 2/2s; Zombies inflate the lifegain and scry finish
+B211-078 | 5 5 | - | Repeatable draw for 1 life on a land: strong card advantage
+B211-079 | 2 2 | - | Pings for opponent's draws; little impact in a 40-card game
+B211-080 | 2 3 | removal | Aura returning a dying creature; on an opposing creature with removal it steals
+B211-081 | 3 4 | counters | Pay 3 life for permanent +1/+1 counters; counter payoffs reward it
+B211-082 | 2 3 | saboteur | Common +2/+1 menace Aura; damage-trigger creatures make it worth the card
+B211-083 | 3 3 | - | Drains on every creature death; slow incidental damage
+B211-084 | 1 1 | - | Narrow token hoser with no main-deck use in most matchups
+B211-085 | 3 4 | evasion | +2/+0 Equipment that draws when attacking alone; evasive carriers keep it safe
+B211-086 | 3 4 | saboteur | +2/+2 menace Aura that also locks out attacks; better on damage-trigger creatures
+B211-087 | 4 6 | evasion | Deathtouch on attack and Zombie tokens per damage; evasive carriers make an army
+B211-088 | 4 5 | planeswalkers | Jace token loyalty buys surveil and draw; walkers add Beast-making
+B211-089 | 3 5 | evasion | +2/+0 Equipment; evasive hits let you cast their creatures
+B211-090 | 2 4 | burn | Repeatable kill on damaged creatures; burn and pingers turn it on outside combat
+B211-091 | 6 6 | - | 4-mana unconditional kill with a Food left over; premium common
+B211-092 | 3 3 | - | 4 mana two-card discard plus lifelink Aura; card-neutral value
+B211-093 | 2 4 | creatures | Makes your creatures artifacts so each creature spell adds a 2/2 token
+B211-094 | 2 2 | - | Defensive tax on attackers; no board impact
+B211-095 | 6 6 | - | Drains 4, gains 4, then a huge Horror token: strong saga
+B211-096 | 3 5 | sac-outlet | Returns dead nontoken creatures each upkeep; sac outlets make it a value loop
+B211-097 | 2 4 | sac-outlet | Aura stealing creatures from their yard on attack; dies without permanents leaving
+B211-098 | 3 4 | tokens | +2/+2 flying Aura; sacrifice fodder adds regeneration
+B211-099 | 3 4 | graveyard-ability | Symmetric discard drain; graveyard-value cards make your discards cheaper
+B211-100 | 5 7 | discard | 4-mana 5/5 menace crew 2; discard outlets make Zombie armies

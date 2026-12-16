@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B032-001 | 5 6 | removal | 3-mana 3/3 menace that marks a creature each turn so you draw and gain 2 when it dies; removal cashes bounties
+B032-002 | 4 5 | treasure | 3-mana 0/4 wall whose 4-mana roll makes a 3/3 Robot half the time; Treasures add dice
+B032-003 | 5 5 | - | 3-mana 3/2 first strike; name 3 and it deals 3 extra to the player each attack
+B032-004 | 6 7 | graveyard | 3-mana 3/3 that flies each combat, mills itself and reanimates small creatures on hits
+B032-005 | 4 6 | has:creature+first_strike | 3-mana 1/4 double strike; team pump scales with other first strikers
+B032-006 | 3 6 | treasure | 3-mana 3/3 alone; turns Treasures into 3/3 attackers and hastes outlaws
+B032-007 | 6 7 | tokens | 3-mana 3/3 mobilize that draws a card every attack as the token leaves; more tokens drain
+B032-008 | 6 7 | has:warrior_token | 3-mana 2/4 whose mobilize tokens stay, adding two 1/1s every attack
+B032-009 | 8 8 | - | 4-mana 3/4 flying lifelink; kicked it deals 2 or 4 damage on entry: removal plus a threat
+B032-010 | 5 6 | tokens | 4-mana 4/4 making two deathtouch attackers each attack; other tokens gain deathtouch
+B032-011 | 6 7 | tokens | 4-mana 3/3 draining per attacker; late activation dictates blocks for a lethal swing
+B032-012 | 7 8 | tokens | 4-mana 5/4 flier; sacrificing fodder adds lifelink or haste
+B032-013 | 6 7 | tokens | 4-mana 4/4 that converts a sacrifice each attack into tokens, cards or damage
+B032-014 | 5 6 | reanimation | 4-mana 4/4 with an ETB rummage that nets a card; reanimation pumps the team
+B032-015 | 6 7 | spells | 4-mana 2/4 double strike that regrows creatures off spells, or an edict plus a 3/6 hasty Avatar
+B032-016 | 3 6 | tribe-angel|demon|dragon | 4-mana 2/2 flier alone; cheats big Angels, Demons and Dragons into play
+B032-017 | 5 6 | tokens | 4-mana 4/4 that turns fodder into a card and +2/+2 for Warriors each attack
+B032-018 | 6 7 | etb | 4-mana 4/4 deathtouch haste that copies an exiled creature each attack; best with ETB creatures
+B032-019 | 2 2 | - | 4-mana 3/3 common with a raid mana burst: vanilla filler
+B032-020 | 7 7 | - | 4-mana 4/5 flier doubling damage from freshly entered creatures
+B032-021 | 6 7 | tribe-assassin|mercenary|pirate|rogue|warlock | 4-mana 3/3 flying lifelink making Treasure on hits; other outlaws and Treasures pump the team
+B032-022 | 3 5 | legendary | 4-mana 2/4 menace; draws off legendary spells and lends them menace
+B032-023 | 7 8 | has:creature+not:human | 4-mana 3/5 double strike; mutating onto a non-Human adds 4 damage removal and 4 life
+B032-024 | 5 5 | - | 5-mana 2/2 haste giving the team first strike and deathtouch on attack
+B032-025 | 6 6 | - | 5-mana 4/3 with an ETB edict that often kills two of their creatures
+B032-026 | 4 5 | saboteur | 5-mana 5/4 that stops a blocker each attack
+B032-027 | 7 7 | - | 5-mana 4/4 flier with 2 damage, 2 life and a discard on entry: a two-for-one
+B032-028 | 5 5 | - | 5-mana 7/2 haste indestructible on your turn but must attack
+B032-029 | 7 8 | graveyard | 6-mana 6/6 vigilance menace lifelink reanimating a creature on entry and attack
+B032-030 | 6 7 | artifacts | 6-mana 7/5 or 4-mana living-metal Vehicle that flings artifacts at creatures
+B032-031 | 8 8 | - | 6-mana 6/6 flier whose hits can sweep nonwhite creatures
+B032-032 | 3 3 | - | 6-mana common: 2/2 plus three 1/1 Goblins; morph option
+B032-033 | 3 3 | - | 3- to 6-mana 3/3 common with mobilize and an entry protection trick
+B032-034 | 6 7 | equipment | 6-mana 5/5 vigilance menace; equipped attackers draw cards, equip Knight free
+B032-035 | 7 7 | - | 7-mana 4/7 flying vigilance stealing a random creature from their graveyard each turn
+B032-036 | 3 5 | lifegain | 8-mana 4/4 first strike lifelink alone; lifegain makes it cheap and it grows fast
+B032-037 | 4 5 | sac-outlet | 9-mana 7/7 flying lifelink with upkeep; dies into a one-sided-ish 7-damage sweep
+B032-038 | 2 2 | - | 1-mana 2/1 flying defender with wither: blocker only
+B032-039 | 3 4 | evasion-granting | 2-mana 1/1 deathtouch; late transform makes it draw on hits
+B032-040 | 4 6 | graveyard | 2-mana 1/1 flier that becomes a 3/3 deathtouch flier with a varied graveyard; cantrips on death
+B032-041 | 7 7 | - | 2-mana flying deathtouch cantrip: trades with anything and replaces itself
+B032-042 | 3 5 | legendary | 2-mana 2/2 that draws and goes unblocked off historic spells
+B032-043 | 3 5 | tribe-zombie | 2-mana 2/3 Zombie lord
+B032-044 | 2 4 | etb | 2-mana 2/1 flier common that must bounce your creature; rebuying ETB creatures makes it value
+B032-045 | 3 4 | artifacts | 2-mana 1/4 lifelink blocker; scrys on artifacts
+B032-046 | 3 5 | graveyard | 2-mana mill-4 adventure then a */* body sized by creature cards in graveyards
+B032-047 | 3 4 | has:card+flash | 2-mana 2/2 flash discounting flash spells
+B032-048 | 3 5 | mill | 2-mana 2/1 that becomes unblockable when you mill; has its own mill sink
+B032-049 | 3 3 | - | 2-mana 2/2 with expensive sorcery draw and discard sinks
+B032-050 | 3 3 | - | 2-mana 1/3 unblockable or transmute tutor: chip damage
+B032-051 | 2 4 | has:card+surveil | 2-mana 1/1 flying menace growing per surveil
+B032-052 | 2 4 | untap | 2-mana 1/3 inspired tutor; needs untap effects to trigger without attacking
+B032-053 | 3 5 | opp-mill | 2-mana 2/2 with mill and a drain-per-card activation
+B032-054 | 3 4 | extra-draw | 2-mana 2/3 looter; second card drawn gives menace
+B032-055 | 5 5 | - | 2-mana 1/1 deathtouch with a repeatable draw sink: trades and refuels
+B032-056 | 2 6 | artifacts | 2-mana 1/4 alone; with artifacts it surveils and regrows a creature every turn
+B032-057 | 2 4 | tribe-sliver | 2-mana 2/2 granting Slivers self-bounce for life
+B032-058 | 4 5 | graveyard-ability | 2-mana 2/2 with a freeze and surveil 2; yard cards reward the surveil
+B032-059 | 3 3 | - | 2-mana 2/1 unblockable that can't block
+B032-060 | 3 4 | evasion-granting | 2-mana 1/1 fear; makes unblocked creatures 4/1
+B032-061 | 4 5 | saboteur | 2-mana 1/3 that makes an attacker unblockable for 2 each combat
+B032-062 | 5 6 | mill | 2-mana 2/3 exiling a graveyard card and making a Clue every attack
+B032-063 | 3 5 | graveyard | 2-mana 1/3 surveil that copies a creature card in your graveyard
+B032-064 | 2 5 | discard | 2-mana 1/3 alone; each discard makes a 2-counter Army
+B032-065 | 5 6 | graveyard | 2-mana 1/1 flying looter that becomes a flying copy of a graveyard creature
+B032-066 | 4 5 | graveyard | 2-mana 2/3 self-miller that transforms into a large copy late
+B032-067 | 2 2 | - | 2-mana 1/2 common top-card miller
+B032-068 | 2 2 | - | 2-mana 1/1 regenerating blocker
+B032-069 | 3 3 | - | 2-mana 2/2 flash changeling common: ambush blocker
+B032-070 | 3 4 | graveyard-ability | 2-mana 0/3 common that connives a creature on entry
+B032-071 | 4 5 | legendary | 2-mana 2/2 menace milling on hits and taking legends or enchantments, else growing
+B032-072 | 4 5 | tribe-faerie | 2-mana 2/2 flash flier; other Faeries drain
+B032-073 | 2 3 | graveyard-ability | 2-mana 1/3 with a prepared mill-3; little impact
+B032-074 | 7 8 | graveyard | 2-mana card-drawing attacker that grows by discard and flies by exiling graveyard cards
+B032-075 | 3 3 | - | 2-mana 3/3 defender common that can attack for {1}{U}
+B032-076 | 4 5 | legendary | 2-mana 1/3 looter; legends untap it, late transform is a threat
+B032-077 | 3 3 | - | 2-mana 2/1 common with paid flying
+B032-078 | 3 5 | reanimation | 2-mana 2/3 menace drawing on free creature entries
+B032-079 | 2 5 | artifacts | 2-mana 2/2 copying artifact abilities
+B032-080 | 3 5 | discard | 2-mana 1/3 flier growing per discard
+B032-081 | 5 5 | - | 2-mana 1/2 flier forcing bad attacks and shrinking attackers: combat control
+B032-082 | 3 5 | tribe-ninja|rogue | 2-mana Ninja and Rogue lord with ninjutsu
+B032-083 | 3 4 | death-trigger | 2-mana 2/2 exploit; exploiting a nontoken creature makes a 2/2
+B032-084 | 3 4 | enchantments | 2-mana 1/4 flier; enchantments add surveil
+B032-085 | 3 4 | card-draw | 2-mana 2/1 flier common recurring on your third draw
+B032-086 | 3 4 | mill | 2-mana 2/2 common mill 2; varied graveyard makes it 3/3 lifelink
+B032-087 | 3 5 | tribe-rogue | 2-mana 1/3 flash flier; Rogues mill and get +1/+0
+B032-088 | 3 6 | counters | 2-mana 2/3; removing counters draws a card each turn
+B032-089 | 3 4 | speed | 2-mana 1/3 drawing when they lose 3 in a turn
+B032-090 | 3 7 | graveyard | 2-mana 8/8 that can't attack until eight permanents are in your graveyard; loots meanwhile
+B032-091 | 2 4 | etb | 2-mana that exiles your creature to enter as its copy: a costly flicker
+B032-092 | 2 2 | - | 2-mana 1/1 pinging face for 2 mana
+B032-093 | 5 5 | - | 2-mana 2/1 flying deathtouch common: trades with anything
+B032-094 | 2 2 | - | 2-mana 1/1 whose block tax rarely matters
+B032-095 | 2 5 | proliferate | 2-mana 1/3 lifelink toxic; proliferate makes a 3/3 Golem
+B032-096 | 2 2 | - | 2-mana 1/1 with a sorcery-speed discard activation
+B032-097 | 2 2 | - | 2-mana 2/2 protection from green common
+B032-098 | 4 5 | spells | 2-mana 1/2 looter that drains on spell discards and sacrifices to flash back a spell
+B032-099 | 3 4 | graveyard | 2-mana 2/2 common with a prepared mill 3; threshold 3/3
+B032-100 | 3 4 | proliferate | 2-mana 2/1 flier with toxic; proliferate returns it

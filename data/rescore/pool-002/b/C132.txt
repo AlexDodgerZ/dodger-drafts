@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C132-001 | 3 5 | tribe-kavu | 6-mana 4/4 trample, below rate alone; grows with attacking Kavu
+C132-002 | 2 5 | graveyard | 4-mana trample sized by lands in graveyards; tiny early, recursive with lands going to yards
+C132-003 | 3 5 | extra-draw | 3-mana 3/3; tap or evasion triggers only on a second draw each turn
+C132-004 | 4 5 | creatures | 5-mana spacecraft spreading counters on entry; better with a board to station and pump
+C132-005 | 7 8 | tokens | 6-mana 6/6 flier removing a permanent each attack; tokens make its symmetric sacrifice one-sided
+C132-006 | 7 9 | tokens | 6-mana 6/6 vigilance that returns as a land; triples token makers
+C132-007 | 2 2 | - | +3/+0 Equipment with equip 3; clunky filler, creature types rarely matter
+C132-008 | 6 7 | creatures | 4-mana 3/3 draining per attacker, late forced-block activation wins; better wide
+C132-009 | 2 5 | noncreature | 4-mana enchantment making 2/2 fliers per noncreature spell; empty without spells
+C132-010 | 2 5 | sac-outlet | Threaten for a swing; with a sac outlet it is removal
+C132-011 | 4 4 | - | 3-mana 2/2 repeatable pacifier that gives a card each time; strong lock, slow per creature
+C132-012 | 2 3 | ramp | Artifact removal that makes Gremlins; narrow, X needs mana
+C132-013 | 3 5 | tokens | 5-mana 3/3; exploit for -3/-3 removal, wants fodder
+C132-014 | 3 3 | - | 3-mana 2/3 vigilance with a one-time loot and counter; fine common
+C132-015 | 7 8 | tokens | 4-mana 3/4 flier that returns dying ground creatures; mythic value engine
+C132-016 | 5 5 | - | 2-mana instant kill most creatures temporarily, any size; premium-ish
+C132-017 | 4 5 | has:desert | 4-mana 6/5 trample; flash with Deserts and fetches them
+C132-018 | 7 8 | spells | 6-mana 5/5 flier pinging per draw; draws on instants, a bomb
+C132-019 | 4 6 | tokens | 5-mana 5/4; exploit edict is a two-for-one with fodder
+C132-020 | 5 7 | sac-outlet | 4-mana 6/6 flying trample that can't kill; needs removal of itself to win
+C132-021 | 3 5 | has:creature+pow<=2 | 2-mana card advantage casting small creatures from the top
+C132-022 | 7 8 | high-toughness | 7-mana 7/7 flying ward that pumps the team every upkeep; bomb
+C132-023 | 3 4 | tap-ability | 3-mana 3/3 untapping a permanent when attacking; tap abilities add value
+C132-024 | 2 4 | graveyard | 2-mana raise dead with buyback; better with creatures dying or milled
+C132-025 | 3 4 | graveyard | 2-mana 1/3 flier that later makes two fliers from graveyard; self-mill helps
+C132-026 | 2 3 | food | 1-mana +2/+2 trick; +4/+4 with Food
+C132-027 | 4 4 | - | 1-mana tutor with random discard; strong but risky
+C132-028 | 5 6 | creatures | 2-mana enchantment adding counters each attack, levels into a team pump; strong rare
+C132-029 | 4 5 | legendary | Untapped Swamp that channels for card regrowth; legends discount it
+C132-030 | 6 6 | - | 3-mana repeatable ping; kills x/1s every turn
+C132-031 | 3 4 | sac-outlet | 4-mana 3/2 leaving a 2/2 Army; sticky, outlets reward it
+C132-032 | 3 4 | counters | 4-mana 4/3 trample; gives trample to countered creatures
+C132-033 | 4 5 | big-creatures | 5-mana 5/4 leaving an Army; more big creatures trigger it
+C132-034 | 2 2 | - | 2-mana 2/2 vanilla in practice; filler
+C132-035 | 2 3 | lifegain | 6-mana gain 6 and draw; very weak, lifegain payoffs help slightly
+C132-036 | 4 6 | tokens | 2-mana 2/2 with an attached draw-three; repeat casts need three deaths a turn
+C132-037 | 2 4 | tap-ability | 2-mana drain per tapped creature; needs attackers or tappers to count
+C132-038 | 3 5 | landfall | 1-mana pinger with offspring; extra lands make more pings
+C132-039 | 6 7 | counters | 7-mana 6/6 spreading six counters; strong top end
+C132-040 | 3 4 | creatures | 2-mana 3/2; first strike with battalion
+C132-041 | 8 8 | - | 3-mana planeswalker making Insects and killing creatures; mythic bomb working alone
+C132-042 | 2 4 | graveyard | 1-mana cantrip mill two; only good in graveyard decks
+C132-043 | 5 7 | enchantments | X flier growing with counters; escapes enchantments milled
+C132-044 | 1 3 | tribe-saproling | 2-mana 0/2 slow Saproling maker; weak alone
+C132-045 | 2 3 | sac-outlet | 2-mana 2/2; symmetric draw on death
+C132-046 | 4 4 | - | 2-mana 1/3 looter that transforms into ramp; no gap: it is its own discard outlet
+C132-047 | 2 4 | artifacts | Colorless land recurring artifacts; needs artifacts
+C132-048 | 2 3 | graveyard | 1-mana +1/+1 Aura castable from graveyard; weak, self-mill helps
+C132-049 | 2 2 | - | 2-mana 2/1 entering tapped, raid discard; filler
+C132-050 | 2 3 | sac-outlet | 2-mana 2/2; symmetric draw on death
+C132-051 | 3 4 | mill | 4-mana drain 3; free trigger if milled
+C132-052 | 3 5 | has:elf | 2-mana 3/3 deathtouch with an Elf, 5-mana otherwise
+C132-053 | 3 4 | tribe-dinosaur | 2-mana 3/2 trample; grows with Dinosaurs
+C132-054 | 4 6 | high-toughness | 3-mana 1/5 extort; with high-toughness creatures it attacks well
+C132-055 | 2 2 | - | 1-mana flash 1/2 with a combat trick; filler
+C132-056 | 6 7 | multicolor | 6-mana 6/6 flier with card draw; draws more with colors
+C132-057 | 2 3 | devotion-R | 3-mana Aura pump; scales with Mountains
+C132-058 | 2 2 | - | Destroy any permanent for 8 mana total; slow but flexible answer
+C132-059 | 3 4 | spells | 3-mana 3/3 token; splice repeats it with spells
+C132-060 | 4 5 | big-creatures | 2-mana instant fight; better with big creatures
+C132-061 | 4 7 | big-creatures | 3-mana 5/5 deathtouch indestructible; needs a 4-power creature to attack
+C132-062 | 6 6 | - | 8-mana wipe plus card draw; strong but very expensive
+C132-063 | 5 7 | creatures | 5-mana large body making creatures into lands; land count grows it
+C132-064 | 6 6 | - | 3-mana flying deathtouch lifelink; power grows naturally
+C132-065 | 6 6 | - | 2-mana flash exile of tapped creature; premium removal
+C132-066 | 5 7 | graveyard | Flexible MDFC land or mass reanimation; graveyard fuels it
+C132-067 | 2 2 | - | 2-mana cantrip artifact with lifegain; filler
+C132-068 | 6 7 | evasion | 3-mana equipment +3/+2 drawing and casting free spells; evasion makes it connect
+C132-069 | 5 6 | spells | 7-mana draw many plus free spell; better with spells
+C132-070 | 6 7 | saboteur | 3-mana planeswalker looting and making Ninjas; saboteurs grow it
+C132-071 | 4 4 | - | 2-mana instant cantrip ramp; efficient
+C132-072 | 3 4 | card:Basri,_Devoted_Paladin | 4-mana two counters; tutor rarely matters
+C132-073 | 4 5 | poison | 4-mana draw three; corrupted drains with poison
+C132-074 | 1 3 | evasion | 1-mana Aura bouncing on damage; needs evasion
+C132-075 | 2 2 | - | 2-mana symmetric draw; weak
+C132-076 | 2 4 | multicolor | 8-mana 4/6, cheaper with domain
+C132-077 | 4 4 | - | 2-mana ramp; solid
+C132-078 | 6 7 | tokens | 5-mana counter and token engine; more fodder helps
+C132-079 | 5 6 | big-creatures | 5-mana instant draw or team pump; big creatures draw more
+C132-080 | 2 3 | creatures | 3-mana team +2/+0 and menace; better wide
+C132-081 | 3 4 | discard | 2-mana 1/2 trample that pumps by discarding; discard payoffs help
+C132-082 | 2 4 | creatures | 4-mana burn by attackers; needs many attackers
+C132-083 | 2 2 | - | 3-mana 0/7 wall; no gap: the tapper want is wrong, it locks blocked creatures itself
+C132-084 | 1 4 | spells | 2-mana 1/1 token with storm; needs spells
+C132-085 | 1 2 | artifacts | Curse making Gold on attacks; weak in 1v1
+C132-086 | 2 4 | big-creatures | 2-mana 3/3 defender; attacks with a 4-power creature
+C132-087 | 4 6 | enchantments | 5-mana team pump growing with enchantments
+C132-088 | 4 5 | spells | 2-mana 2/2 digging for noncreature spells
+C132-089 | 3 3 | - | 2-mana impulse draw two; fine card flow
+C132-090 | 2 4 | tribe-human | 2-mana 2/1 sac Humans for counters; needs Humans
+C132-091 | 2 4 | saboteur | 4-mana 1/5 making attackers unblockable; better with saboteurs
+C132-092 | 3 5 | creatures | Cost reducer and pump; needs creatures
+C132-093 | 3 4 | saboteur | 1-mana 1/1 flier or disguise; investigates on hits
+C132-094 | 5 6 | ramp | 8-mana 9/9 flying indestructible; ramp makes it reachable
+C132-095 | 3 4 | saboteur | Land that fetches or makes small creature unblockable
+C132-096 | 3 5 | noncreature | 3-mana flier growing per noncreature spell
+C132-097 | 4 4 | - | 3-mana 1/1 stopping all attacks; no gap: burn want is incidental, the lock works alone
+C132-098 | 5 7 | tokens | 4-mana 4/3 flier eating a creature each upkeep for cards; needs fodder
+C132-099 | 3 3 | - | 2-mana 3/3 with life loss; fine early body
+C132-100 | 3 4 | has:spirit | 3-mana 2/2 enchantment removal; Spirit spells recur it

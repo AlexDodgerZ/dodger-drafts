@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C082-001 | 3 4 | card-draw | 2-mana 1/1 cantrip with a one-shot grow based on hand size; card draw makes the power-up bigger
+C082-002 | 5 6 | sac-outlet | 3-mana evoke for 6 damage or a 6-mana 6/1 that kills on leaving; flexible common removal
+C082-003 | 3 3 | - | 2-mana 1/2 flying vigilance looter; card flow on a small evasive body; discard outlet asks nothing
+C082-004 | 2 3 | creatures | 2-mana 2/2 with conditional lifelink; plain common bear
+C082-005 | 3 5 | has:creature+haste | 2-mana card advantage engine off fresh attackers; needs haste creatures to fire
+C082-006 | 3 4 | sac-outlet | 4-mana 2/2 flier that draws on death; fair common, better with an outlet
+C082-007 | 2 4 | tokens | 2-mana 2/1 that grows by tapping your team; good with tokens
+C082-008 | 2 4 | tribe-vampire | 1-mana 1/1 flier with a Vampire-only pump; weak alone
+C082-009 | 2 2 | - | 1-mana +2/+2 must-attack Aura; aggressive filler with Aura risk
+C082-010 | 2 4 | sac-outlet | 3-mana 2/2 that grows as your creatures leave; needs fodder or sacrifice
+C082-011 | 3 4 | drain | 4-mana 3/3 reach menace, 4/4 after damage; fine common body
+C082-012 | 3 4 | sac-outlet | 3-mana 3/2 can't block that leaves a recursive 2/1; sticky attacker
+C082-013 | 3 4 | tokens | 3-mana flash 2/2 devour; ambush blocker, grows by eating tokens
+C082-014 | 4 5 | saboteur | 2-mana flash Equipment: protection plus unblockable; strong with hit-triggers
+C082-015 | 2 4 | devotion-W | 2-mana prevent-and-redirect scaling with white devotion; weak early
+C082-016 | 4 4 | - | 2-mana sorcery shrinking the opposing team to 1/1 with flashback; alpha strike enabler; flashback self-contained, mill wants wrong
+C082-017 | 4 5 | discard | 3-mana 3/3 with Wheel of Fortune attached; refill helps aggro, better with empty-hand decks
+C082-018 | 2 4 | has:artifact+creature | 2-mana 2/1 skulk; grows with attacking artifact creatures
+C082-019 | 5 6 | has:creature+not:human | 4-mana 4/4 reach trample or mutate for 3 with Disenchant; strong flexible rare
+C082-020 | 2 2 | - | 4-mana 2/4 reach; defensive common filler
+C082-021 | 3 3 | - | 4-mana 5/5 flier costing two Mountains; land sacrifice is a heavy tempo cost
+C082-022 | 3 5 | graveyard | 5-mana random double reanimation; needs three creature cards in the yard
+C082-023 | 3 5 | sac-outlet | 4-mana enchantment rebuying dead creatures for 2; grinds with ETB creatures and sacrifice
+C082-024 | 2 2 | - | 1-mana 1/1 tapper or pinger needing off-color mana; weak old body
+C082-025 | 3 4 | multicolor | 9-mana 5/5 trample making 3/3s each turn; castable for five colors with fixing
+C082-026 | 3 4 | creatures | 3-mana cantrip artifact that stations into a 3/2 flier; needs creatures to tap
+C082-027 | 2 3 | sac-outlet | 2-mana 2/1 that leaves a land-fetching token; weak common
+C082-028 | 4 5 | creatures | 3-mana anthem with vigilance for nontokens; strong in creature decks
+C082-029 | 3 6 | has:zombie | 3-mana body that grows with Zombies in yard and makes 2/2s per Zombie cast; needs Zombies
+C082-030 | 2 4 | gold | 2-mana 2/1 that becomes 3/2 flier with another gold permanent
+C082-031 | 2 4 | spells | 3-mana 1/4 that regrows a spell; defensive, needs good spells
+C082-032 | 3 5 | tapper | 5 damage instant for 5, or 2 against a tapped creature; tappers make it cheap removal
+C082-033 | 2 3 | has:knight | 5-mana 3/4 returning a Knight; below rate without one
+C082-034 | 3 4 | landfall | 5-mana 4/4 that taps a blocker per land; fine common top end
+C082-035 | 3 5 | extra-draw | 2-mana 2/1 flier making faerie fliers on the second draw; needs extra draw
+C082-036 | 4 5 | tokens | 5-mana instant exile that polymorphs; removal with variance, better shuffling your tokens
+C082-037 | 3 5 | creatures | 5-mana team +3/+3 with forced blocks; finisher for wide boards
+C082-038 | 3 5 | colorless-mana | tapped land that copies a spell or creature late; good mythic utility, needs colorless mana
+C082-039 | 7 8 | big-creatures | 6-mana 6/6 flier that flings each end step and makes Treasure; bomb, better with big fodder
+C082-040 | 2 2 | - | 2-mana flash equipment +1/+2 and hexproof; protective filler
+C082-041 | 3 5 | vehicles | colorless utility land making 3/2 vehicles late; vehicles race to a 20/20
+C082-042 | 3 3 | - | 3-mana 2/2 soulbond giving +1/+1 to both; fair common
+C082-043 | 3 5 | sac-outlet | 3-mana enchantment making four 1/1s when a creature dies; better with an outlet
+C082-044 | 5 6 | has:vampire | 5-mana 3/3 flier or 6/6 flier with bloodthirst; Vampire rider small
+C082-045 | 3 4 | ramp | 8-mana indestructible 10/10 wall that attacks after 10 more; wants a lot of mana
+C082-046 | 3 3 | - | 1-mana Aura growing a creature each upkeep; slow card-disadvantage risk
+C082-047 | 4 5 | counters | X ravenous body that draws at 5; flexible rare, shieldwall protects countered creatures
+C082-048 | 3 5 | tapper | 4-mana bounce any permanent plus draw, 2 against a tapped target; good with tappers
+C082-049 | 3 3 | - | 1-mana +2/+2 instant with flying in main phase; efficient trick
+C082-050 | 5 6 | ramp | X double-strike hydra with a mana sink; scales well, better with lots of mana
+C082-051 | 5 5 | - | 5-mana sorcery: in two-player you destroy two of their creatures, opponent picks the other; two-for-one
+C082-052 | 3 4 | creatures | 4-mana ramp two lands, kicked pumps the team; flexible uncommon
+C082-053 | 4 6 | tribe-dinosaur | 1-mana sorcery 2 damage, scales with Dinosaurs; cheap removal
+C082-054 | 3 4 | drain | 3-mana 2/3 deathtouch or burst attacker, cheaper with spectacle; flexible gold
+C082-055 | 6 7 | sac-outlet | 6-mana 5/5 flier that comes back via its token; resilient mythic threat
+C082-056 | 3 5 | has:artifact+creature | 3-mana 2/2 near-unblockable; investigates on artifact creature deaths
+C082-057 | 3 4 | tribe-elf | 3-mana 3/2 that digs for a land or Elf; card advantage on a fair body
+C082-058 | 3 4 | saboteur | 3-mana flash double strike Aura; combat blowout, best on hit-trigger creatures
+C082-059 | 4 5 | devotion-W | 7-mana 5/6 that tucks a creature deep with Plains; removal on a body
+C082-060 | 3 6 | tokens, creatures | 2-mana engine sacrificing creatures to dig up bigger ones; needs bodies
+C082-061 | 2 4 | tribe-beast | 4-mana 2/2 pumper, grows with Beasts in hand; weak alone
+C082-062 | 4 5 | devotion-W | 5-mana sorcery for a 1/1 per Plains plus scry 2; good go-wide in heavy white
+C082-063 | 4 6 | tribe-human | 7-mana 7/4 trample haste that returns making Humans; cheap with Humans
+C082-064 | 5 5 | - | 7-mana 8/5 haste near-hexproof; hard to answer finisher
+C082-065 | 5 7 | sac-outlet, tokens | 4-mana 3/4 that recurs creatures each end step; strong engine with deaths
+C082-066 | 2 3 | evasion-granting | 2-mana 1/2 with pump-flying; exile tutoring barely matters
+C082-067 | 2 4 | lands-in-graveyard | 2-mana 2/2 death trigger scaling with lands in yard
+C082-068 | 3 5 | burn | 2-mana 1/1 making 3/3s when damaged; deterrent, great with self-pings
+C082-069 | 2 5 | tokens, death-trigger | 1-mana draw two by sacrificing a creature; card disadvantage alone
+C082-070 | 2 4 | discard | 4-mana draw extra then discard hand; card-flow engine with graveyard payoffs
+C082-071 | 6 7 | has:dragon | 7-mana five-color 7/7 flier; tutors Dragons for big card advantage
+C082-072 | 3 4 | clues | 4-mana 3/1 flier, recurs with Clue sacrifice; fine evasive gold
+C082-073 | 5 6 | landfall | 4-mana walker animating 3/3 haste lands, gains loyalty from lands
+C082-074 | 5 6 | noncreature | 6-mana enchantment making 3/3 per creature cast; value engine
+C082-075 | 1 2 | - | 4-mana Aura on an opposing artifact for 2 damage per turn; narrow
+C082-076 | 2 4 | sac-outlet | 2-mana 1/1 leaving a 2/2; good fodder
+C082-077 | 3 4 | has:warrior | 4-mana 5/2 firebreather with conditional haste; aggressive rare
+C082-078 | 3 4 | creatures | 4-mana convoke tuck any nonland permanent; tempo, cheaper with creatures
+C082-079 | 5 5 | - | 3-mana sorcery 4 damage; good common removal
+C082-080 | 4 6 | equipment | 3-mana 3/3 gold that burns or casts spells when equipped
+C082-081 | 2 4 | saboteur | 4-mana +2/+0 unblockable Aura; best on hit triggers
+C082-082 | 2 4 | has:elemental | 2-mana 2/2 Elemental-only mana; vanilla bear otherwise
+C082-083 | 2 6 | cycling | 4-mana X burn and life scaling with cycling cards in yard
+C082-084 | 2 4 | tribe-shrine | 4-mana loot each turn; slow alone, better with Shrines
+C082-085 | 5 6 | equipment | 3-mana 3/3 putting a counter on attackers and card advantage on hits; strong gold rare
+C082-086 | 3 5 | food | 2-mana 2/2 making Food, team pump with four; slow engine
+C082-087 | 3 4 | graveyard | 3-mana return two creatures; two-for-one when creatures have died
+C082-088 | 3 4 | saboteur | 2-mana +1/+1 flying Aura that returns; low-risk evasion
+C082-089 | 3 4 | etb | 3-mana instant 2 to each creature, sneak for R; sweeper of small creatures
+C082-090 | 3 5 | discard | 4-mana 6/6 shrunk by your hand; good in empty-hand decks
+C082-091 | 4 5 | graveyard | 5-mana reanimate any creature with a counter; needs a target
+C082-092 | 1 1 | - | 3-mana curse making tapped 2/2 when attacking; slow, symmetric value
+C082-093 | 5 5 | - | 2-mana sorcery kill power 3 or less; efficient conditional common removal
+C082-094 | 3 3 | - | 4-mana 2/2 drain 2; weak body
+C082-095 | 5 5 | - | 3-mana instant kill power 4+ with scry 2; hits bombs
+C082-096 | 2 5 | high-toughness | 4-mana 0/6 hexproof-on-your-turn Doran effect; needs high-toughness creatures
+C082-097 | 4 5 | auras | 2-mana role plus extra card each turn while enchanted; strong card advantage
+C082-098 | 4 5 | creatures | 4-mana two-way anthem; good in creature decks
+C082-099 | 5 7 | auras | 5-mana 5/5 hexproof that grows with Auras
+C082-100 | 2 4 | saboteur | 3-mana Aura +1/+1 lifelink or unblockable; best on hit-trigger

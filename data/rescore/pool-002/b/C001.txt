@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C001-001 | 2 2 | - | 3-mana cantrip Aura giving +1/+3: replaces itself but the defensive buff is a plain common effect
+C001-002 | 2 5 | spells | X spell that only hits instants and sorceries; whiffs in a creature deck, real card advantage with many spells
+C001-003 | 3 3 | - | Colorless land that pings an attacker after combat: kills X/1 attackers, costs a colored source
+C001-004 | 6 6 | - | 5-mana 3/5 flier with scry 3 on attack and discard-for-hexproof; no gap: discard is a cost, not a need
+C001-005 | 2 3 | death-trigger | 2-mana 1/2 that makes a 2/2 then sacrifices a creature; mostly a slow token swap, better with death triggers
+C001-006 | 3 3 | - | 7-mana 3/3 reach spreading three counters plus life; no gap: it supplies counters rather than needing them
+C001-007 | 6 7 | tribe-demon | Rare Room: 3-mana draw engine, unlock for a 6/6 flying Demon that flips the drain; other Demons help early
+C001-008 | 6 7 | has:zombie | 4-mana instant kill on any creature or planeswalker; the Zombie reanimation mode adds value in a Zombie deck
+C001-009 | 2 3 | attacks-alone | 3-mana 2/4 common with a minor lone-attacker pump; mostly a blocker
+C001-010 | 5 6 | sac-outlet | 5-mana 4/3 flier that borrows a creature from their hand each attack; a sac outlet makes the theft stick
+C001-011 | 2 2 | - | Slow 4-mana extra-land enchantment, solves at seven lands; no gap: the top-manipulation want is wrong, it supplies its own
+C001-012 | 4 6 | tribe-shrine | 3-mana enchantment pinging any target every upkeep; scales hard with more Shrines
+C001-013 | 3 4 | drain | 4-mana 4/2 common; spectacle adds a discard when the opponent has lost life
+C001-014 | 4 5 | fliers | Ninjutsu 2-mana card-draw Ninja; better with evasive attackers to swap in
+C001-015 | 4 6 | tokens | Rare 3-mana 3/3 first strike; copies fresh tokens when attacking, needs token makers
+C001-016 | 4 5 | spells | 5-mana 3/3 flier making a Soldier per instant or sorcery
+C001-017 | 6 7 | tribe-rogue|warlock|pirate|assassin|mercenary | 3-mana 4/3 that counts itself as an outlaw and steals a card to cast each upkeep; more outlaws scale it
+C001-018 | 3 4 | lifegain | 4-mana 2/5 mana dork for any color; lifegain makes the second ability burst
+C001-019 | 8 8 | - | Mythic 4-mana walker making lifelink tokens every turn with a strong ultimate; works anywhere
+C001-020 | 6 7 | tribe-wolf | 5-mana Aura making two 2/2 Wolves and +3/+3; three bodies for one card, more Wolves grow it
+C001-021 | 2 4 | tokens | 2-mana 2/1 that taps three creatures to tap one; needs a wide board
+C001-022 | 4 7 | tribe-insect|rat|spider|squirrel | Rare 5-mana sweeper of X/2s alone; with the tribes it wipes the opponent's board
+C001-023 | 6 8 | tribe-sliver | 5-mana 7/7 with no keywords alone; tutors and steals Slivers in a Sliver deck
+C001-024 | 6 7 | tribe-merfolk | Mythic 4-mana 3/3 that explores itself each turn and draws or ramps on attack; more Merfolk explore too
+C001-025 | 5 5 | - | 2-mana instant -2/-2 plus a Food: cheap common removal for small creatures
+C001-026 | 1 4 | has:merfolk | 4-mana 1/2 that does nothing without Merfolk in the deck
+C001-027 | 1 4 | noncreature | 3-mana enchantment that does nothing alone; makes hasty Goblins off noncreature spells
+C001-028 | 3 4 | sac-outlet | 4-mana 4/3 with cycling and a graveyard-exile trigger; fair common filler
+C001-029 | 1 2 | extra-draw | Milling the opponent one card per draw does nothing in a 40-card game
+C001-030 | 3 5 | tribe-cleric|rogue|warrior|wizard | 6-mana 3/2 giving -1/-1 alone (counts itself); party members make it real removal
+C001-031 | 3 3 | - | 3-mana 2/1 flier common; discard rider needs black mana, a small bonus
+C001-032 | 5 6 | card-draw | 6-mana uncounterable instant drawing two plus a big Army; more cards in hand grow it
+C001-033 | 5 5 | - | Rare tapped dual that becomes a 3/4 attacker; no gap: its untap rider wants nothing special
+C001-034 | 5 6 | big-creatures | 2-mana 2/2 deathtouch, good alone; ferocious bonus with big creatures
+C001-035 | 8 8 | - | Mythic 6-mana 7/7 trample haste that pays itself four mana on attack; only fixing listed
+C001-036 | 2 4 | second-spell | 2-mana 2/1 common that grows only when casting two spells a turn
+C001-037 | 7 8 | auras | 6-mana 6/6 flying vigilance; an Aura on it turns attacks into exile removal
+C001-038 | 5 5 | - | 2-mana repeatable card draw for 2 mana and 2 life a turn; strong steady card advantage
+C001-039 | 6 6 | - | Rare 3-mana 2/2 giving double strike to itself and a partner
+C001-040 | 2 3 | sac-outlet | 2-mana 2/1 leaving a shield counter on death; small value with an outlet
+C001-041 | 8 9 | creatures | Mythic 6-mana flier with haste and an extra combat untapping everything; more attackers multiply it
+C001-042 | 1 2 | graveyard | 1-mana lose 2 life with escape; weak even with a full graveyard
+C001-043 | 2 2 | - | 3-mana 2/3 with a symmetric 2-life drain costing a card; no gap: the graveyard want is not a need it has
+C001-044 | 4 5 | creatures | 4-mana 3/5 hard to block for small creatures; becomes a 5-power attacker with creature drops
+C001-045 | 5 6 | cast-from-exile | Mythic 2-mana 2/1 that brings a card; flips into a growing evasive threat late
+C001-046 | 1 4 | noncreature | 2-mana artifact that needs many noncreature spells to pump meaningfully
+C001-047 | 3 4 | counters | 4-mana 3/2 with a counter and warp; trample lord for counter creatures
+C001-048 | 4 5 | has:creature+pow<=2 | 4-mana 3/4 with a mana sink that digs for small creatures: card advantage on a solid body
+C001-049 | 3 6 | colorless-mana | 3-mana 3/4 that exiles a noncreature permanent; needs a {C} source to cast at all
+C001-050 | 3 3 | - | 5-mana 5/5 vigilance Vehicle, crew 3 after one free turn; clunky common
+C001-051 | 2 2 | - | 1-mana fixing Aura that cycles later; fine filler
+C001-052 | 3 4 | saboteur | 3-mana rock that can make one creature effectively unblockable; better with saboteurs
+C001-053 | 2 3 | noncreature | 2-mana 1/3 that loots only after a noncreature spell
+C001-054 | 2 2 | - | 3-mana 2/3 artifact with a lifelink option; vanilla filler
+C001-055 | 4 4 | - | 2-mana 2/2 plus Food with an expend pump: above-rate common two-drop
+C001-056 | 3 3 | - | 1-mana creature that becomes a Naturalize; main-deckable answer
+C001-057 | 2 4 | card:Self-Assembler | 5-mana 4/4 common alone; with copies it tutors each next copy
+C001-058 | 5 5 | - | 3-mana tap-down Aura: common Claustrophobia removal, Aura risk
+C001-059 | 4 5 | saboteur | 5-mana 5/4 that stops a blocker each attack
+C001-060 | 2 3 | noncreature | 2-mana 1/3 prowess with ward; prowess wants spells
+C001-061 | 2 4 | food | 3-mana 2/2 reach; draws only if a permanent left, needs Food or sacrifice
+C001-062 | 2 3 | saboteur | 3-mana Aura of mana-hungry flying and shroud; best on a creature that rewards connecting
+C001-063 | 3 4 | tap-ability | 1-mana trick saving blockers and freezing attackers; untap also reuses tap abilities
+C001-064 | 4 6 | enchantments | Mythic 3-mana 4/2 that mills five for an enchantment; flip copies enchantments
+C001-065 | 3 5 | tribe-kithkin | 2-mana 2/2 with a pump on Kithkin entering; needs Kithkin
+C001-066 | 1 4 | enchantments | 3-mana enchantment clone; nothing alone
+C001-067 | 1 2 | tokens | 3-mana +0/+1 anthem and a Food; weak even wide
+C001-068 | 3 4 | attack-trigger | Rare repeatable extra combat at 5 mana a turn; slow but a mana sink
+C001-069 | 1 4 | discard | 2-mana 2/1 that needs discard outlets to do anything
+C001-070 | 6 6 | - | Rare 2-mana 2/2 that later makes a 4/4 flying Dragon; works anywhere
+C001-071 | 3 3 | - | 5-mana 4/5 reach with a sorcery-speed rummage; no gap needed
+C001-072 | 2 2 | - | Colorless land that trades for a tapped basic: slow fixing
+C001-073 | 1 4 | graveyard | Symmetric Elephant tokens; needs your graveyard full of creatures
+C001-074 | 4 5 | vehicles | 2-mana mana dork for any color with graveyard hate; tapping to crew grows it
+C001-075 | 2 3 | artifacts | Colorless land returning an artifact; needs artifacts worth returning
+C001-076 | 3 3 | - | 2-mana +2/+2 instant with untap: fair common trick
+C001-077 | 7 7 | - | Rare 3-mana engine making Goblins each attack; buff want is not a listed need and it works alone
+C001-078 | 8 8 | - | Mythic 5-mana 4/4 deathtouch lifelink that casts top cards for life on attack; strong alone
+C001-079 | 5 7 | has:creature+deathtouch | 6-mana Umbra +4/+4 first strike lure; with deathtouch it wipes blockers
+C001-080 | 2 5 | lifegain | 2-mana 2/2 that needs lifegain to place counters
+C001-081 | 5 6 | counter-giver | 5-mana 4/4 that adapts to draw two: good common two-for-one
+C001-082 | 2 2 | - | 4-mana Naturalize plus 4 life; narrow
+C001-083 | 3 3 | - | 3-mana ramp and a Clue: fine common value
+C001-084 | 6 7 | saboteur | 4-mana 4/4 that grows and makes another attacker unblockable
+C001-085 | 3 3 | - | 3-mana 1/2 plus a 1/1 flying Thopter: fair two bodies
+C001-086 | 5 5 | - | 2-mana repeatable pinger, symmetric 1 damage; kills X/1s
+C001-087 | 3 5 | creatures | 2-mana 1/2 that hits hard when attacking with many creatures
+C001-088 | 2 3 | tokens | 5-mana 4/4 defender; sacrifice for life needs fodder
+C001-089 | 5 6 | sac-outlet | 7-mana 7/5 that turns dying creatures into enchantment copies
+C001-090 | 2 3 | has:planeswalker+yanggu | 2-mana 2/2 vanilla in practice; Yanggu rarely exists
+C001-091 | 3 5 | big-creatures | Tapped black land; station 12 and card draw need big creatures
+C001-092 | 3 3 | - | 3-mana 4/3 that can't attack alone; fine with any creatures
+C001-093 | 4 4 | - | Rare 2-mana 2/2 with mana sinks for a lone attacker; modest
+C001-094 | 5 6 | tribe-myr | 5-mana token engine making a 1/1 each turn; Myr tutoring with a Myr deck
+C001-095 | 4 4 | - | 6-mana 6/5 ward or a land cycler; flexible common
+C001-096 | 4 5 | sac-outlet | 4-mana 4/3 with plot; adds a 2/2 if a creature died
+C001-097 | 3 4 | discard, mill | 6-mana 4/4 leaving a 2/2 and unearth; self-mill makes unearth live earlier
+C001-098 | 6 6 | - | 5-mana instant 4 damage plus a free cascade spell: two-for-one removal
+C001-099 | 5 7 | has:creature+mv>=5, discard | 3-mana 4/3 flying Vehicle that recurs and reanimates on hit
+C001-100 | 2 3 | attacks-alone | 2-mana Aura making a lone attacker unblockable and conniving

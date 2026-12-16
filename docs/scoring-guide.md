@@ -32,9 +32,13 @@ Rules:
 
 1. `ps` is never below `pu`.
 2. If `ps > pu`, the card must have at least one needs tag that says what the support is. A gap with no needs tag is an error.
-3. Equal scores mean the card works on its own. Most cards should be equal: synergy cards are the exception.
+3. Equal scores mean the card asks nothing of the deck. **A card that has needs has a gap** (Alex, 15 Dec 2026: "Too many cards have the same supported/unsupported score even when they have needs tags. In general if a card has needs it should not have the same two scores. The gap can be bigger or smaller depending on how much a card improves when it's supported"): +1 when the deck's help is a bonus on a card that already works, +2 or +3 when its main text waits on it, +4 or more when it does almost nothing alone. `fixing`, `ramp` and a passing mention of creatures do not open a gap by themselves.
 4. Score `pu` honestly low for build-arounds. The engine will offer them with support; it doesn't need the score to be generous.
 5. A gap of 1 is a light preference. A gap of 2 or more makes the card "needy": the engine will only offer it next to a supporting card or to a pool that already supports it.
+
+### Rarity
+
+Rarity is evidence, not a rule (Alex, 15 Dec 2026: "downshifting commons when appropriate and upshifting uncommons, rares, and mythics. Rarity shouldn't correspond directly to power of course but there's generally a correlation"; "the average unsupported score should probably be like 3 or 4"). A plain common is a 2 or a 3, and when torn between two numbers for one, take the lower. An uncommon usually does one more thing than the common version: score that thing, and when torn take the higher. A rare or mythic is printed to be a reason to play the deck: count the whole text box, and when torn take the higher. A rare that reads like a common still scores like one. After the second pool audit (cycle 017) the averages are in `docs/cycles/017.md`.
 
 ## 3. Method for each card
 

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B006-001 | 2 2 | - | 2-mana 1/1 regenerator; a chump blocker
+B006-002 | 2 3 | graveyard | 2-mana 1/3 that mills both players on death; a blocker that feeds a graveyard deck
+B006-003 | 5 5 | - | Mythic 2-mana 5/5 trample for one hit, then decays their blockers from the graveyard; no gap, it puts itself there
+B006-004 | 3 4 | graveyard | 2-mana 3/3 that eats a graveyard card each combat; strong rate with fuel
+B006-005 | 3 4 | graveyard-ability | 2-mana 1/1 symmetric discard twice with unearth; better when your discards help
+B006-006 | 3 4 | sac-outlet | 2-mana 1/1 deathtouch that hates a graveyard card on death; trades up
+B006-007 | 3 3 | - | 2-mana 2/1 that becomes a 4/2 once the opponent is low; aggressive filler
+B006-008 | 2 3 | tokens | 2-mana 1/3 with a waterbend pump; creatures help pay for it
+B006-009 | 4 4 | - | Rare 2-mana 2/2 lifelink that swaps their best spell for a random draw
+B006-010 | 1 4 | artifacts | 2-mana 1/1 that grows with artifacts in the graveyard; useless without them
+B006-011 | 2 3 | lifegain | BB 3/3 that costs 2 life each turn to stay untapped; life gain pays the tax
+B006-012 | 3 3 | - | 2-mana 1/3 that drains 1 each attack
+B006-013 | 2 6 | has:assassin | Rare BB 2/2; repeatable unconditional removal for each Assassin card in the graveyard
+B006-014 | 3 4 | graveyard-ability | 2-mana 2/2 lifelink that mills 2; solid common, more with graveyard payoffs
+B006-015 | 1 4 | has:elf | 2-mana 1/1 that grows +3/+3 by exiling Elf cards; nothing alone
+B006-016 | 1 4 | proliferate | 2-mana 1/3 that drains 2 on proliferate; a blocker alone
+B006-017 | 4 6 | lifegain | Rare 2-mana 1/3 flying lifelink; recasts Sign in Blood when you gain 2 life a turn
+B006-018 | 2 4 | speed | Mythic that is tiny unless both players are low; kicked it halves lives, a risky finisher for aggro
+B006-019 | 2 2 | - | 2-mana 2/1 lifelink that lends lifelink once
+B006-020 | 2 4 | graveyard | Rare 2-mana 3/2 that can't block; recurs by exiling creature cards
+B006-021 | 3 3 | - | 2-mana 1/2 that explores; a land or a 2/3
+B006-022 | 2 3 | tokens | 2-mana 2/1 that sacrifices for +2/+2; needs fodder
+B006-023 | 3 4 | interaction | 2-mana 1/3 deathtouch that can trade itself for a tutor after a crime
+B006-024 | 2 5 | tribe-cleric | Rare 2-mana 2/2 Cleric lord that tutors black creatures by sacrificing Clerics
+B006-025 | 2 2 | - | 2-mana 2/3 that enters tapped
+B006-026 | 1 4 | tribe-zombie | 2-mana 1/1 symmetric drain per Zombie; needs many Zombies to win the race
+B006-027 | 2 2 | - | 2-mana 2/1 wither; near vanilla
+B006-028 | 2 5 | graveyard | Rare 2-mana 1/3 that upgrades creatures from the graveyard each turn
+B006-029 | 2 4 | tokens | 2-mana 2/2 that taps three creatures to drain 1; a wide board turns it into reach
+B006-030 | 4 4 | - | Rare BB 2/1 that destroys a blocking creature for 4; makes blocking awful
+B006-031 | 6 6 | - | Rare megamorph that kills a power 3 or less creature when turned up; a removal two-for-one
+B006-032 | 2 3 | graveyard-ability | 2-mana 0/3 that surveils each turn; a wall with card selection
+B006-033 | 4 4 | - | Rare 2-mana 1/3 flier that grows or makes Spirits each attack
+B006-034 | 3 3 | - | 2-mana 2/2 that later becomes a 5/5 menace; a mana sink
+B006-035 | 2 3 | tribe-any | 2-mana 1/1 regenerating changeling; joins any tribe
+B006-036 | 3 5 | tribe-elf|berserker | Rare 2-mana 3/1 that draws when other Elves or Berserkers die
+B006-037 | 5 5 | - | Morph that kills a nonblack creature when turned face up; a slow removal two-for-one
+B006-038 | 2 4 | graveyard-ability | Uncommon repeatable token maker for a discard; strong with discard value
+B006-039 | 3 6 | tribe-human | 2-mana 1/1 Human that can sacrifice itself to kill a creature; repeatable with Human fodder
+B006-040 | 3 6 | sac-outlet | Rare 2-mana 1/2 that makes 5/5 flying Demons after a creature dies
+B006-041 | 3 3 | - | BB 3/2 flier that dies when you cast a creature; strong early, awkward later
+B006-042 | 3 3 | - | 2-mana 2/1 flier that dies to any targeting
+B006-043 | 3 3 | - | 2-mana 1/1 with an attached exile-from-hand; a two-for-one, small body
+B006-044 | 2 3 | evasion-granting | 2-mana 2/1 ninjutsu graveyard hate; needs unblocked attackers
+B006-045 | 2 3 | colorless | 2-mana 1/2 flier that pumps on colorless spells
+B006-046 | 4 5 | landfall | Rare 3/1 or kicked 5/3 that can't block; recastable from the graveyard on landfall
+B006-047 | 2 4 | colorless-mana | 2-mana 2/2 that needs colorless mana for deathtouch
+B006-048 | 4 5 | removal | Rare 2-mana 3/3 that gives them a 1/1 and grows as their creatures die
+B006-049 | 3 4 | evasion-granting | BB 1/1 regenerator that grows on each hit
+B006-050 | 2 4 | tribe-knight | 2-mana 2/1 lifelink with a drain per Knight adventure
+B006-051 | 1 3 | sacrifice | 2-mana 1/2 that turns black or artifact creatures into mana; nothing alone
+B006-052 | 2 3 | graveyard-ability | 2-mana 2/1 lifelink that flies for a discard
+B006-053 | 2 2 | - | 2-mana 1/3 with a 6-mana ping; a slow blocker
+B006-054 | 2 5 | graveyard | Rare 2-mana */*+1 sized by permanent cards in the graveyard, costs a card
+B006-055 | 2 3 | sac-outlet | 2-mana 2/1 that drains 1 on death
+B006-056 | 3 3 | - | 2-mana 1/1 that drains 2 on attack, or a bestow Aura that does the same
+B006-057 | 3 4 | sac-outlet | 2-mana 2/1 that shrinks an enemy as it dies; trades well, an outlet makes it a removal piece
+B006-058 | 2 4 | tribe-ninja | 2-mana 1/3 menace Ninja lord with sneak
+B006-059 | 2 3 | has:goblin | 2-mana 2/2 fear only with a Goblin to reveal, else 5 mana
+B006-060 | 3 5 | lifegain | 2-mana 2/1 flier that can't block, offspring; drains on each life gain
+B006-061 | 3 5 | evasion-granting | Rare 2-mana 2/2 that grants deathtouch; connecting readies a scalable drain
+B006-062 | 3 3 | - | 2-mana 1/1 with an attached discard; a two-for-one, but the 1/1 body rarely matters
+B006-063 | 4 4 | - | BB 2/1 pro-white that can fly and pump; evasive mana sink
+B006-064 | 2 4 | tribe-vampire | Rare BB 2/2 that pumps Vampires for a discard
+B006-065 | 3 4 | sac-outlet | 2-mana 1/1 that manifests on death; a free trade
+B006-066 | 3 3 | - | Rare 2-mana 4/1 menace ward that feeds their creatures counters; aggressive but fragile
+B006-067 | 4 5 | sac-outlet | Mythic 2-mana 1/1 menace that grows whenever anything leaves; outlets speed it
+B006-068 | 3 3 | - | 2-mana 2/1 with intimidate on land drops; no gap, one land a turn triggers it
+B006-069 | 1 4 | tribe-rat | 2-mana 1/1 alone; power grows with each Rat
+B006-070 | 2 4 | equipment | 2-mana 2/2 that makes equipped attackers connive
+B006-071 | 2 5 | artifacts | Rare 2-mana 3/1 that grows and turns indestructible by sacrificing artifacts
+B006-072 | 6 7 | ramp | Mythic 2-mana 2/3 deathtouch that scales to bigger body plus Zombie tokens with more mana
+B006-073 | 3 3 | - | 2-mana 2/2 that grants deathtouch or surveils on attack
+B006-074 | 3 3 | - | Rare 2-mana 3/2 can't block, leaves Rats after combat damage; no gap, sacrificed it makes none
+B006-075 | 2 3 | sac-outlet | 2-mana 1/2 that drains 2 on death
+B006-076 | 2 2 | - | 2-mana 2/2 with a coin-flip life ability; near vanilla
+B006-077 | 2 2 | - | 2-mana 2/2 with rare evasion
+B006-078 | 3 4 | sac-outlet | 2-mana 2/1 that leaves a 1/1 artifact; two bodies
+B006-079 | 4 5 | discard | Rare 2-mana 3/2 that blitzes from the graveyard to draw cards repeatedly
+B006-080 | 5 6 | burn | Rare 2-mana 1/3 that marks a creature so any damage destroys it; combat or burn finishes it
+B006-081 | 3 5 | discard | Rare 2-mana 2/1 that forces discards and makes Birds whenever anyone discards
+B006-082 | 3 5 | tokens | Rare 2-mana 2/2 that turns fodder into a card and Treasure, drains on token sacrifice
+B006-083 | 4 4 | - | Rare 2-mana 2/1 deathtouch lifelink; the mana ability is dead
+B006-084 | 2 4 | tokens | 2-mana 2/2 that sacrifices fodder to draw
+B006-085 | 4 4 | - | 2-mana 1/2 or 2/3 deathtouch; a premium trader
+B006-086 | 2 2 | - | 2-mana 1/2 that grows once from energy
+B006-087 | 4 4 | - | BB 2/2 haste that can be warped from the graveyard again and again
+B006-088 | 3 5 | opp-discard | Rare 2-mana 1/3 discard engine that lets you cast what they discard
+B006-089 | 2 5 | opp-discard | Mythic 2-mana 1/2 that draws when they discard; needs discard effects
+B006-090 | 2 4 | card-draw | Rare 2-mana 2/1 that drains 2 for card advantage spells
+B006-091 | 5 6 | opp-discard | Mythic 2/1 pro-white; kicked it makes them discard two at random and grows
+B006-092 | 3 3 | - | 2-mana 3/2 for 2 life; efficient body
+B006-093 | 3 3 | - | Rare BB 4/3 whose undying gives it to the opponent; no gap, sacrificing it helps them
+B006-094 | 3 3 | - | 2-mana 2/2 that makes Treasure; slow ramp and fixing
+B006-095 | 4 5 | discard | 2-mana 2/1 flier that unearths to draw two
+B006-096 | 2 3 | discard | 2-mana 2/2 with costly self-return; a discard outlet makes it value
+B006-097 | 3 4 | devotion-B | BB 2/* that grows with black permanents and hates graveyards
+B006-098 | 2 4 | artifacts | 2-mana 1/1 menace that grows when artifacts go to the graveyard
+B006-099 | 3 4 | tokens | 2-mana 3/2 sacrifice outlet that surveils; good rate alone
+B006-100 | 2 3 | tokens | 2-mana 2/2 sacrifice outlet that grows; near vanilla alone

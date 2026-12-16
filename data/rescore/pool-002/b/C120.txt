@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C120-001 | 2 4 | etb | 2-mana hard counter that bounces your creature; ETB creatures turn the cost into value
+C120-002 | 4 5 | big-creatures | X instant tapping X creatures; ferocious freezes them for an alpha strike
+C120-003 | 4 5 | tokens | 2-mana instant -2/-2, -5/-5 kicked; tokens make the kicker cheap
+C120-004 | 2 3 | has:creature+blue | 2-mana 2/1 with toughness pump for green or blue creatures
+C120-005 | 4 5 | tap-ability | 8-mana 7/7 tapping or untapping a permanent each upkeep
+C120-006 | 3 6 | tribe-human | 2-mana 1/1 Human lord with counters; strong in Humans
+C120-007 | 2 2 | - | 3-mana 2/3 reach; filler blocker
+C120-008 | 2 3 | prepare | 4-mana 3/4; prepare rider needs prepare creatures
+C120-009 | 4 5 | morph | 5-mana instant two 2/2s at flash speed; face-up payoffs help
+C120-010 | 5 7 | tokens, spells | 7-mana 4/4 menace ward haste casting free spells by sacrificing creatures
+C120-011 | 4 4 | - | 4-mana 3/3 tapping a blocker each attack; good aggressive common
+C120-012 | 4 5 | evasion | 5-mana +5/+5 Aura that returns to hand; rebuys itself, roles add trample
+C120-013 | 4 5 | spells | 3-mana instant edict on attackers; storm copies
+C120-014 | 6 7 | devotion-B | 4-mana walker fetching Swamps and pump/kill; heavy black scales it
+C120-015 | 4 5 | cast-from-exile | 4-mana 2/4 free-cast engine; pings when casting from elsewhere
+C120-016 | 3 4 | sac-outlet | 4-mana 4/1 haste leaving a counter
+C120-017 | 6 7 | mill | 3-mana gain 3 draw ramp, later escape 6/6 engine; self-mill speeds escape
+C120-018 | 2 4 | enchantments | 3-mana 1/4 draining on enchantments
+C120-019 | 3 5 | card:Kjeldoran_War_Cry | 2-mana instant team pump; copies grow
+C120-020 | 4 5 | landfall | 5-mana 3/2 plus landfall cat, play lands from top
+C120-021 | 3 4 | evasion-granting | 2-mana 1/1 deathtouch transforming to a card-drawer
+C120-022 | 3 4 | card:Lore_Weaver | 4-mana 2/2 untapping two lands; partner tutor
+C120-023 | 2 4 | heroic | 1-mana 1/2 toxic; poison from targeting own creatures
+C120-024 | 2 2 | - | 3-mana 2/1 dethrone; weak common
+C120-025 | 2 5 | tokens | 4-mana populate each upkeep; needs good tokens
+C120-026 | 3 4 | graveyard-ability | 3-mana 2/3 rummager with a ping; discard fuels yard
+C120-027 | 4 5 | sac-outlet | 2-mana walker looting and burning; steal-all ultimate
+C120-028 | 3 3 | - | 2-mana +3/+3 trick, kicked trample haste
+C120-029 | 5 6 | top-manipulation | 5-mana 5/5 lifelink with miracle for 2
+C120-030 | 2 2 | - | tapped Island sacrificing for WB; marginal fixing
+C120-031 | 3 3 | - | 3-mana 2/1 unblockable recursive; no gap: self-recursion needs no help
+C120-032 | 2 2 | - | 1-mana 1/1 deathtouch; trades up
+C120-033 | 3 4 | tokens | 3-mana instant draw two; bargain fodder adds selection
+C120-034 | 3 3 | - | 4-mana 3/2 intimidate; evasive common
+C120-035 | 3 5 | tribe-hero | 4-mana 9/9 flying equipment; cheap equip on Heroes
+C120-036 | 3 4 | graveyard-ability | 5-mana draw seven discard; graveyard payoffs gain
+C120-037 | 4 5 | evasion-granting | 3-mana 3/2 ninjutsu playing opponent's cards
+C120-038 | 2 4 | sac-outlet | 4-mana Aura reanimating opponent creatures on attack; needs void enablers
+C120-039 | 1 4 | sac-outlet, tokens | 6-mana enchantment replacing draws with sacrifices
+C120-040 | 3 5 | cast-from-exile | 4-mana Class playing yard cards and pinging
+C120-041 | 3 3 | - | 2-mana */3 reach vigilance; lands always satisfied
+C120-042 | 4 6 | enchantments | 3-mana 1/4 flier animating enchantments into hexproof deathtouchers
+C120-043 | 3 4 | extra-draw | 5-mana 3/2 conniver making Villains on second draw
+C120-044 | 5 5 | - | 8-mana exile all creatures and play them; one-sided sweep
+C120-045 | 3 4 | saboteur | 2-mana Aura pro-creatures; makes saboteurs unblockable
+C120-046 | 5 7 | multicolor | 5-color 6/6 flier drawing gold cards; needs gold deck
+C120-047 | 3 3 | - | 5-mana sorcery tuck any permanent and Clue
+C120-048 | 2 2 | - | 1-mana Clue with flashback; no gap: flashback is self-contained
+C120-049 | 2 2 | - | 1-mana 1/1 lifelink haste
+C120-050 | 4 5 | sac-outlet | 4-mana 2/3 flier tucking a permanent on leaving
+C120-051 | 3 5 | sac-outlet | X sorcery copying opponent creatures; outlet turns it into value
+C120-052 | 3 5 | tribe-archer | 5-mana 2/4 Archer lord with damage redirect
+C120-053 | 3 4 | interaction | 2-mana 1/1 dork untapping on crimes
+C120-054 | 3 3 | - | tapped Mountain with sweeper option
+C120-055 | 3 5 | tokens | 3-mana 1/3 flier granting flying to tokens
+C120-056 | 3 3 | - | 4-mana card draw from opponent's actions; second-spell want is wrong, it triggers on opponent
+C120-057 | 4 5 | graveyard | 3-mana 2/4 reach milling for lands and retracing permanents
+C120-058 | 3 5 | enchantments | 3-mana 2/2 flying lifelink recurring with enchantments
+C120-059 | 4 5 | big-creatures | 5-mana double attack with counters; best on big creatures
+C120-060 | 2 4 | devotion-G | 6-mana team pump by green devotion
+C120-061 | 3 4 | graveyard-ability | 3-mana dig five for a creature and enchantment; the rest feeds graveyard payoffs
+C120-062 | 2 3 | creatures | 4-mana Aura +0/+2 per creature
+C120-063 | 6 6 | - | 3-mana instant kill two nonblack creatures; two-for-one
+C120-064 | 1 2 | lands-in-graveyard | 3-mana land search; weak
+C120-065 | 2 2 | - | 1-mana combat trick
+C120-066 | 4 4 | - | 3-mana instant 3 damage, entwine for both
+C120-067 | 4 4 | - | 2-mana Pacifism variant
+C120-068 | 2 3 | etb | 1-mana Aura returning creature on death
+C120-069 | 4 5 | landfall | 2-mana 2/1 ramp on land drops
+C120-070 | 2 3 | creatures | 4-mana anthem +0/+2
+C120-071 | 5 5 | - | 5-mana impulse five plus extra land; card advantage
+C120-072 | 2 4 | food | 6-mana three Foods and ramp; Food producers increase mana
+C120-073 | 4 4 | - | 6-mana random beasts and ramp
+C120-074 | 3 5 | lands | 3-mana land discards for 2 damage; needs lots of lands
+C120-075 | 2 4 | creatures | 3-mana equipment scaling with creatures
+C120-076 | 4 6 | artifacts | 7-mana 5/5 haste pumping team by artifacts
+C120-077 | 3 4 | equipment | 2-mana 1/1 double strike; equip warriors
+C120-078 | 3 4 | has:zombie | 1-mana raise dead, two Zombies
+C120-079 | 3 4 | has:creature+haste | 3-mana 2/3 haste blanks blocker
+C120-080 | 6 7 | tribe-giant | 5-mana 5/4 dealing 2 each upkeep; with a Giant it keeps burning from the graveyard
+C120-081 | 4 5 | mill | 3-mana 2/1 menace regrowing a permanent
+C120-082 | 2 4 | artifacts | 4-mana 2/1 growing with artifacts
+C120-083 | 3 4 | creatures | 2-mana instant team pump on defense
+C120-084 | 2 4 | charge-counters | 3-mana 3/2 doubling charge counters
+C120-085 | 3 3 | - | 4-mana creature tuck with flashback; no gap: discard and mill wants are wrong, flashback is self-contained
+C120-086 | 4 6 | sacrifice | 5-mana recursion engine needing sacrificable permanents
+C120-087 | 2 3 | tribe-saproling | 3-mana 2/2 slow Saproling maker
+C120-088 | 5 6 | evasion-granting | 7-mana 7/7 drawing on combat damage; warp for 4
+C120-089 | 4 5 | discard | 3-mana 1/4 deathtouch haste looter making Armies
+C120-090 | 5 5 | - | X instant kill creature with MV X; flexible removal
+C120-091 | 2 4 | tribe-goblin|orc | 2-mana 2/2 Orc sacrificing attackers for value
+C120-092 | 3 4 | colorless-mana | 6-mana 5/5 evasive with {C}
+C120-093 | 2 5 | tribe-ally | 2-mana 1/1 Ally lord
+C120-094 | 4 5 | top-manipulation | 3-mana 3/3 playing lands from top with pump
+C120-095 | 3 4 | etb | 2-mana 2/2 bouncing a permanent for ETB reuse
+C120-096 | 3 6 | graveyard | 2-mana 8/8 that needs descend 8
+C120-097 | 3 5 | graveyard | 6-mana 6/9 trample needing two creatures in yard
+C120-098 | 1 3 | devotion-U | 1-mana ritual on Islands; needs heavy blue
+C120-099 | 4 4 | - | 1-3 mana instant bounce plus surveil
+C120-100 | 4 5 | sacrifice | 4-mana 3/4 firebender pumping team on sacrifices

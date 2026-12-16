@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B009-001 | 5 5 | - | 3-mana 3/3 flier; the life loss per spell is a real but manageable cost
+B009-002 | 2 4 | evasion-granting | Rare 1/1 morph that halves both players' life; needs evasion to connect safely
+B009-003 | 3 4 | mill | Common 3-mana 3/1 milling three, later exiles itself to regrow a creature
+B009-004 | 5 7 | graveyard | Rare 3-mana 6/6 deathtouch fed by graveyard exile, or a card-drawing artifact; worst case cycles
+B009-005 | 3 4 | has:elf | 3-mana 3/1 returning an Elf on death; needs Elf cards
+B009-006 | 4 5 | modal | Rare 3-mana 3/3 menace; modal spells drain 2 each
+B009-007 | 2 3 | tribe-zombie | Common 3-mana 2/2; amplify needs Zombies in hand and costs life
+B009-008 | 3 6 | graveyard | Rare flying deathtouch sized by distinct mana costs in graveyard; small early
+B009-009 | 3 3 | - | 3-mana 2/1 flier; artifact drain rider rarely matters
+B009-010 | 2 4 | sac-outlet | Rare 1/1 that returns to hand; endless fodder with an outlet
+B009-011 | 2 4 | colorless-mana | 3-mana 2/3 with a drain needing {C}
+B009-012 | 3 4 | sac-outlet | Common 3-mana 3/2 artifact draining 2 on death
+B009-013 | 3 5 | food | 3-mana 2/3 with a Food; more Foods make Rats
+B009-014 | 5 6 | tribe-knight | Rare 3-mana 2/3 menace lifelink Knight that grows and makes Blood on hits
+B009-015 | 3 3 | - | Common 3-mana 2/2 that kills an X/1 on entry
+B009-016 | 3 3 | - | 3-mana 2/1 shadow; exile clause rarely relevant
+B009-017 | 4 6 | tribe-faerie | Rare 3-mana 2/2 flier Faerie growing on Faerie hits; drains its power on death
+B009-018 | 3 3 | - | Common 3-mana 2/2 flier, or free graveyard hate
+B009-019 | 4 6 | sacrifice | Rare 3-mana 3/3 with three tap modes converting fodder, counters and artifacts
+B009-020 | 4 4 | - | Rare 3-mana 3/1 flier that recurs from its own Blood; no gap: it fills itself
+B009-021 | 2 4 | tokens, tribe-human | Common 3-mana 2/1 that sacrifices for flying; Humans grow it
+B009-022 | 4 6 | burn | 3-mana 3/1 ETB destroy; the opponent draws two unless the target was damaged first
+B009-023 | 2 4 | reanimation | 3-mana 2/3 drawing when cards leave the graveyard
+B009-024 | 2 2 | - | Common 3-mana 1/3 skulk lifelink; small
+B009-025 | 3 4 | tribe-pirate | Common 3-mana 3/3; the 2-life cost vanishes with another Pirate
+B009-026 | 3 4 | tribe-minotaur | 3-mana 2/3 deathtouch; Minotaurs share it
+B009-027 | 4 5 | tokens | 3-mana 3/2 deathtouch; exploit fodder draws two
+B009-028 | 3 5 | tokens, sac-outlet | Rare 3-mana 2/2 menace growing as your creatures die
+B009-029 | 3 3 | - | Common 3-mana 3/2 flash; ambush filler
+B009-030 | 3 4 | vehicles | 3-mana 2/3 that puts a counter on another creature or Vehicle after attacking
+B009-031 | 4 5 | sac-outlet | 3-mana 0/4 reach wall that adds a 2/1 flier to every attack
+B009-032 | 3 4 | graveyard-ability | 3-mana 4/1 lifelink artifact milling three
+B009-033 | 5 6 | tokens | Rare 3-mana 2/2 intimidate that grows from fodder and leaves a Horror on death
+B009-034 | 4 5 | tokens | Common 3-mana 3/1 with a symmetric edict; one-sided with tokens
+B009-035 | 3 4 | sac-outlet | Common 3-mana 2/2 flier that sets up a creature when it dies
+B009-036 | 2 4 | tribe-pirate | 3-mana 2/2 Pirate tutor; drains per Pirate
+B009-037 | 3 4 | artifacts | Common 3-mana 2/1 flier, 3/1 with an artifact
+B009-038 | 2 4 | tribe-zombie | 3-mana 2/1 that gives a Zombie +2/+2 and fear
+B009-039 | 3 3 | - | Common 3-mana 3/1 with ETB discard: small two-for-one
+B009-040 | 6 7 | sacrifice | Rare BBB body that sacrifices to destroy a nonblack creature; recover brings it back
+B009-041 | 3 4 | drain | 3-mana 2/1 that snags an instant or sorcery; max speed adds menace
+B009-042 | 3 4 | has:gate | 3-mana Shade with black-mana pumps; Gates add more
+B009-043 | 6 7 | sac-outlet | Rare BBB 3/2 undying draining 2 twice; sticky
+B009-044 | 4 6 | graveyard | Rare 3-mana 3/4 sorcery-speed repeatable reanimation; shrinks your other creatures
+B009-045 | 2 2 | - | Common 3-mana 2/2 with a pump sink
+B009-046 | 2 4 | has:zombie | Common 3-mana 2/2 returning a random Zombie card
+B009-047 | 3 4 | sacrifice | Common 3-mana 2/2 flier; sac rider pumps power
+B009-048 | 3 3 | - | Common 3-mana 1/3 deathtouch: solid blocker
+B009-049 | 2 4 | tokens | Common 3-mana 2/4 defender; sac-draw needs fodder
+B009-050 | 4 4 | - | Rare 3-mana 3/3 with ward-discard and pings on opposing creatures
+B009-051 | 2 4 | discard | Common 3-mana 2/3; draw only after discarding
+B009-052 | 6 7 | evasion-granting | Mythic 3-mana 3/3 drawing on combat damage; evasion makes the draws steady
+B009-053 | 2 4 | graveyard | Common 3-mana 2/3 that grows with three creature cards in graveyard
+B009-054 | 2 2 | - | Vanilla 3-mana 1/5 wall
+B009-055 | 3 3 | - | Common 3-mana 1/4 blocker with a Blood loot
+B009-056 | 3 3 | - | 3-mana 1/2 that once gives -2/-2 at sorcery speed
+B009-057 | 3 4 | graveyard-ability | Common 3-mana 2/2 flier milling four with small lifegain
+B009-058 | 3 5 | tokens | Rare 3-mana Treasure engine on deaths, growing with Treasures
+B009-059 | 5 6 | graveyard | Rare 3-mana 3/3 surveilling each turn; prepared Reanimate is a second card
+B009-060 | 3 5 | graveyard | 3-mana 1/4 deathtouch; damage drains per creature card in graveyard
+B009-061 | 4 5 | sac-outlet | 3-mana 2/2 flier that draws if a creature died, else forces an edict
+B009-062 | 5 6 | day-night | Rare 3-mana 3/3 with ward-discard and repeatable graveyard drain
+B009-063 | 3 4 | sac-outlet | Common 3-mana 2/1 flier leaving a 2/2 Robot
+B009-064 | 3 4 | graveyard | Common mill-four adventure then a 4/1 gaining menace and deathtouch
+B009-065 | 3 3 | - | Common 3-mana 2/2 flier; no gap: the scry on deaths is too small to move it
+B009-066 | 3 4 | has:land+snow | Common 3-mana 3/2; snow mana adds menace pumps
+B009-067 | 2 4 | enchantments | Common 3-mana 1/4; constellation drain needs enchantments
+B009-068 | 3 5 | sac-outlet | Rare morph that draws when nontoken creatures die
+B009-069 | 4 4 | - | Anchor 4; 3-mana 3/2 pumping attackers; no gap: surveil 1 is minor
+B009-070 | 6 6 | - | 3-mana 3/3 with two of menace, deathtouch, lifelink: strong rate
+B009-071 | 2 4 | discard | Common 3-mana 2/3 pumped by discards and cycling
+B009-072 | 2 4 | tokens, legendary | 3-mana 1/4 sac outlet; legendary fodder amasses
+B009-073 | 4 6 | lifegain | Rare 3-mana 3/2 lifelink whose ETB -X/-X needs life gained this turn; Food adventure helps
+B009-074 | 3 5 | extra-draw | 3-mana 1/3 flier growing on second draws; death reanimates
+B009-075 | 3 4 | graveyard-ability | Common 3-mana 2/2 deathtouch with raid selection
+B009-076 | 2 3 | sac-outlet | Common 3-mana 2/3 passing a counter on death
+B009-077 | 3 4 | graveyard | Common 3-mana 3/2 with a 2/1 menace token or mill
+B009-078 | 1 4 | discard, graveyard | Rare 3/3 castable only from the graveyard; dead without discard or mill
+B009-079 | 3 5 | counters | Common 3-mana 2/2 menace granting menace to countered creatures
+B009-080 | 3 3 | - | 3-mana 2/2 with an expensive repeatable -1/-1
+B009-081 | 2 5 | tribe-zombie|mutant | Rare undying 2/1 pumping Zombies and Mutants
+B009-082 | 4 6 | tribe-zombie | Rare 3-mana 3/1 leaving a 2/2; other Zombies do too
+B009-083 | 3 4 | discard | Common 3-mana 2/2 flier; hellbent discard needs empty hand
+B009-084 | 2 4 | tokens, sac-outlet | Common 3-mana 2/2 growing when creatures die
+B009-085 | 6 7 | saboteur | Rare 3-mana 3/3 flier or a +3/+3 flying bestow later
+B009-086 | 3 4 | reanimation | 3-mana 4/4 needing a creature discard
+B009-087 | 3 3 | - | Common 3-mana 3/2 flash
+B009-088 | 2 4 | has:spirit | 3-mana 2/2 flipping only with Spirit or Arcane spells
+B009-089 | 2 2 | - | Common 3-mana 2/3 defender with a slow drain sink
+B009-090 | 3 4 | sac-outlet | Common 3-mana 2/2 deathtouch leaving a decayed 2/2
+B009-091 | 3 4 | counters | Common 3-mana 3/2 granting menace to countered creatures
+B009-092 | 5 5 | - | Rare 3-mana 2/2 flier with scaling discard on hits
+B009-093 | 3 5 | burn | Common 3-mana 2/3 or kill a damaged creature
+B009-094 | 3 5 | has:creature+deathtouch | Rare 3-mana 1/4 deathtouch draining on deathtouch attacks
+B009-095 | 4 5 | sac-outlet | Rare 3-mana 6/2 menace giving two 1/1s; death drains 3
+B009-096 | 6 6 | - | Rare 3-mana 4/5 menace; the deathtouch counter is a fair drawback
+B009-097 | 6 6 | - | Rare 3-mana 2/2 flier with random discard on hits: classic threat
+B009-098 | 2 5 | poison | 3-mana 2/1 infect starting poison; needs infect support
+B009-099 | 3 4 | sac-outlet | Common 3-mana 2/3 growing when artifacts or creatures die
+B009-100 | 3 5 | death-trigger, mana-sink | Rare 3-mana 3/3 turning sacrificed creatures into black mana

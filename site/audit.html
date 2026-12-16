@@ -115,6 +115,7 @@ ul.plain{margin:0;padding-left:18px;font-size:14.5px}ul.plain li{margin-bottom:4
 .noteform .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .noteform label{font-size:13.5px;color:var(--mute);display:inline-flex;gap:6px;align-items:center}
 .back{display:none;margin-bottom:10px}
+.logic ol{margin:2px 0 0 18px;padding:0}.logic li{margin:0}
 /* scores view */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px;margin-bottom:18px}
 .bars a{display:grid;grid-template-columns:2em minmax(0,1fr) 4.5em;gap:10px;align-items:center;padding:5px 6px;border-radius:8px;color:var(--ink);text-decoration:none}
@@ -159,7 +160,7 @@ details.grp summary{cursor:pointer;font-weight:700;padding:6px 0}
 // The audit page (Alex, 11 Dec 2026): look up any card and see its two scores, its tags, who set each of them and why, and
 // how the engine treats it; browse every card at a score; browse the tags. It runs the site's own engine.js on the site's
 // own cards.json, so what it shows is what the drafter uses. audit.json (tools/build_audit.mjs) adds the paper trail.
-import { prepareCards, contributes, tagWords, staticWeight, threshold, GENERIC, DEFAULT_CONFIG as CFG } from "./engine.js";
+import { prepareCards, contributes, tagWords, needParts, staticWeight, threshold, GENERIC, DEFAULT_CONFIG as CFG } from "./engine.js";
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -496,7 +497,9 @@ function drawDetail() {
   const asks = c.requires.map((t) => {
     const nd = A.needs[t] || [0, 0, 0, 0], o = (d.nt || {})[t];
     const counts = gap.includes(t) ? `<b>The gap rests on it</b><span class="sub">met at ${threshold(t, CFG)} in the pool</span>` : (c.strong || []).includes(t) ? `<b>Comes with it</b><span class="sub">a reader says it is clearly worse without</span>` : `Pairing only<span class="sub">decides what it is offered with, not its score</span>`;
-    return `<tr><td>${tagChip(t, "ask")}<span class="sub">${esc(tagWords(t))}</span></td><td>${counts}</td><td>${esc(originWords(o))}</td><td class="n"><a href="${cardsLink({ sup: t })}">${fmt(nd[2])}</a><span class="sub">${GENERIC.has(t) || t.startsWith("devotion-") ? "too broad to be a tie" : specWords(spec(t))}</span></td></tr>`;
+    // A joined need is shown one condition at a time: a card meets it only when it meets every line.
+    const parts = needParts(t), logic = parts.length ? `<span class="sub logic">${parts.length > 1 ? "A card meets this when it is all of:" : "Any of:"}<ol>${parts.map((x) => `<li>${esc(x)}</li>`).join("")}</ol></span>` : "";
+    return `<tr><td>${tagChip(t, "ask")}<span class="sub">${esc(tagWords(t))}</span>${logic}</td><td>${counts}</td><td>${esc(originWords(o))}</td><td class="n"><a href="${cardsLink({ sup: t })}">${fmt(nd[2])}</a><span class="sub">${GENERIC.has(t) || t.startsWith("devotion-") ? "too broad to be a tie" : specWords(spec(t))}</span></td></tr>`;
   });
   const goneN = ((d.gone || {}).needs || []).map(([t, how, from]) => `<tr><td><span class="tg off">${esc(t)}</span></td><td colspan="3">${esc(from === "d" ? "In the card's data" : from === "rn" ? "A reader said it needs this" : "A reader said the text points here")}; ${how === "h" ? "taken off by hand in a cycle fix, and kept off" : "dropped or swapped for something more exact by an engine rule"}</td></tr>`);
   for (const t of d.off || []) if (!c.requires.includes(t) && !((d.gone || {}).needs || []).some(([x]) => x === t)) goneN.push(`<tr><td><span class="tg off">${esc(t)}</span></td><td colspan="3">Taken off by hand in a cycle fix, and kept off: no reader or text rule puts it back</td></tr>`);

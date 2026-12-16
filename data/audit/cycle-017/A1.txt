@@ -1,0 +1,342 @@
+P001a | W | one proliferate speeds oil once; the tablet wants counters every turn
+P001b | W | one extra oil counter on entry, a one-shot
+C001 | wrong: - | missing: -
+P002a | Y | sacrifices itself, putting an artifact card in the graveyard
+P002b | Y | cheap artifact that sacrifices itself into the graveyard
+P002c | W | discarding fills graveyard only by chance with artifacts/creatures; ten mana
+P002d | W | one discard, any card type, not aimed at artifacts or creatures
+P002e | W | one rummage; may bin a creature card, may not
+P002f | Y | discards several cards at once, can bin creature cards
+C002 | wrong: - | missing: creatures that die or sacrifice themselves
+P003a | Y | Incubator token is a token to bargain away
+P003b | W | an enchantment, but a five-mana one nobody wants to sacrifice
+P003c | W | seven-mana artifact; poor bargain fodder
+P003d | Y | cheap Clue artifact, ideal bargain fodder
+P003e | Y | repeatable Devil tokens to bargain
+P003f | W | tokens only at five mana each
+C003 | wrong: - | missing: -
+P004a | Y | targets own creature twice with rebound
+P004b | Y | Aura targets own creature, triggers valiant
+P004c | W | makes a creature a Mouse only by technicality
+P004d | Y | Mouse lord, real Mouse
+C004 | wrong: - | missing: -
+P005a | W | toughness 3 only makes a 3/3; wants big toughness
+P005b | W | toughness 3 only makes a 3/3
+C005 | wrong: - | missing: creatures with toughness 5 or more, walls/defenders
+P006a | W | toughness 3 gives only three mana
+P006b | Y | toughness 5 makes five mana
+P006c | Y | repeatable pump soaks extra mana
+P006d | Y | repeatable activations soak lots of mana
+C006 | wrong: - | missing: creatures with toughness 5 or more, X spells
+P007a | Y | draws whenever the Ring tempts you
+P007b | N | cares about opposing Ring-bearers, not your tempting
+C007 | wrong: - | missing: sacrifice outlets to keep the stolen creature
+P008a | Y | flying lets it connect for its damage trigger
+P008b | Y | flying lets it connect and draw
+C008 | wrong: - | missing: -
+P009a | N | adds only toughness; infect needs power
+P009b | Y | +10/+10 trample on an infect creature
+P009c | Y | another infect creature for the poison plan
+P009d | Y | evasive infect threat
+C009 | wrong: - | missing: ways to make it unblockable
+P010a | Y | repeatable 1/1 tokens to sacrifice
+P010b | Y | token plus Equipment, both sacrificable
+P010c | Y | grows when you sacrifice creatures or artifacts
+P010d | Y | pings when sacrificed creatures die
+P010e | Y | Germ and Equipment both fodder
+P010f | W | an artifact, but a ramp rock you would rather keep
+C010 | wrong: - | missing: -
+P011a | Y | unblockable attacker for ninjutsu and damage trigger
+P011b | Y | flying makes it connect
+P011c | Y | flier gets through unblocked to ninjutsu off
+P011d | N | late saga token; ninjutsu would bounce and lose it
+C011 | wrong: - | missing: cheap evasive creatures to ninjutsu off
+P012a | W | one +1/+1 counter, a one-shot
+P012b | Y | enters with counters to proliferate
+C012 | wrong: - | missing: -1/-1 counter or poison sources to proliferate
+P013a | Y | nonlegendary flying creature spell to copy
+P013b | Y | flying creature with an enters trigger, great copy
+C013 | wrong: - | missing: -
+P014a | W | restricted mana tap ability; untapping it barely matters
+P014b | W | restricted mana tap; untap gains little
+P014c | Y | instant cast on opponent's turn
+P014d | Y | instant cast on opponent's turn
+C014 | wrong: - | missing: -
+P015a | Y | discard each turn fills graveyard
+P015b | W | conditional, two cards per trigger
+P015c | W | expensive discard, rarely used
+P015d | Y | discards two, twice
+P015e | Y | mills each turn
+P015f | W | conditional second-spell trigger
+C015 | wrong: - | missing: -
+P016a | Y | copy every turn recasts a graveyard spell
+P016b | Y | copy every turn pings two creatures
+C016 | wrong: - | missing: untap effects for the enchanted creature
+P017c | Y | extra land drops mean more Forests entering
+P017d | Y | puts extra lands in each turn
+P017e | Y | green creature that also likes lands
+P017f | Y | green double striker to pump
+C017 | wrong: - | missing: -
+P018a | W | random mill might bin it; not reliable
+P018b | W | random two-card mill
+P018c | Y | Vehicle to connect and return it
+P018d | Y | a Vehicle, fetchable and can hit
+P018e | Y | changeling is Assassin and Pirate
+P018f | Y | changeling Assassin/Pirate
+C018 | wrong: - | missing: -
+P019a | Y | repeatable mill fills graveyards with creatures
+P019b | Y | mills X, many creature cards
+P019c | Y | mills two each attack
+P019d | Y | mills four
+C019 | wrong: - | missing: -
+P020a | W | conniving needs equipped attackers
+P020b | Y | Blood token lets you discard it on demand
+P020c | W | puts cards in graveyard from library only by chance
+P020d | W | mills one at random each activation
+C020 | wrong: - | missing: sacrifice outlets, creature tokens to die
+P021a | Y | another snow permanent
+P021b | Y | cheap snow permanent
+P021c | Y | cheap snow permanent
+P021d | Y | snow permanent
+C021 | wrong: - | missing: -
+P022a | Y | Goblin to sacrifice
+P022b | Y | Goblin that sacrifices well
+P022c | W | a Goblin, but its own trigger does not help
+P022d | Y | two Goblins from one card
+P022e | Y | pings when nontoken Goblin dies
+P022f | Y | grows when Goblins die
+C022 | wrong: - | missing: -
+P023a | W | rebuying three energy is minor
+P023b | W | enters trigger needs another Vampire
+P023c | W | a two-color card does not need fixing
+P023d | W | a two-color card does not need fixing
+C023 | wrong: fixing | missing: -
+P024a | Y | puts a +1/+1 counter on it, it can attack
+P024b | N | gives no counters
+P024c | W | proliferate needs a counter already there
+P024d | W | needs a counter already there
+C024 | wrong: - | missing: -
+P025a | Y | Food to sacrifice
+P025b | W | Treasure only after connecting
+P025c | Y | drains when the sacrificed creature dies
+P025d | Y | grows when you sacrifice
+P025e | Y | Construct token each turn to sacrifice
+P025f | Y | Zombie tokens to sacrifice
+C025 | wrong: - | missing: -
+P026a | N | plot here is a cost; it gains nothing from other plot cards
+P026b | N | plot gives nothing; only a noncreature spell
+P026c | Y | noncreature spell triggers it
+P026d | Y | cheap Aura triggers it
+C026 | wrong: plot | missing: -
+P027a | Y | gives two energy
+P027b | Y | gives two energy
+C027 | wrong: - | missing: -
+P028a | Y | changeling is a Warrior
+P028b | Y | Warrior
+C028 | wrong: - | missing: -
+P029a | W | mills one at random
+P029b | W | bins three at random
+P029c | Y | two tokens that gain vigilance
+P029d | W | one token, already flying
+P029e | Y | repeatable rummage can bin it for embalm
+P029f | Y | discards two, can bin it
+C029 | wrong: - | missing: -
+P030a | Y | puts charge counters, doubled
+P030b | Y | charge counters, doubled
+P030c | Y | proliferate puts charge counters, doubled
+P030d | Y | proliferates each attack, doubled
+C030 | wrong: - | missing: -
+C031 | wrong: - | missing: -
+P032a | Y | rummage each attack can bin it
+P032b | Y | discard outlet can bin it
+P032c | W | random mill
+P032d | W | random mill each upkeep
+P032e | W | surveil only loosely feeds graveyard abilities
+P032f | W | loose graveyard synergy
+C032 | wrong: - | missing: -
+P033a | Y | Vampire to grow
+P033b | Y | Vampire to grow
+C033 | wrong: - | missing: sacrifice outlets, creature tokens to die
+P034a | Y | two tap abilities to reuse
+P034b | N | sacrifices itself; untapping is useless
+C034 | wrong: - | missing: -
+P035a | N | plot here is a cost; nothing rewards it
+P035b | W | power 5 if plotted draws, but not for plot
+C035 | wrong: plot | missing: creatures with power 4 or more
+P036a | Y | Vehicle to fetch
+P036b | Y | Vehicle to fetch
+P036c | Y | Equipment to fetch
+P036d | Y | Equipment to fetch
+C036 | wrong: - | missing: -
+P037a | Y | Lesson to learn
+P037b | Y | Lesson to learn
+P037c | Y | sacrifices it for value
+P037d | Y | repeatable sacrifice outlet
+C037 | wrong: - | missing: -
+P038a | W | transforms only with two other legends
+P038b | W | disturb Aura is transformed but gains little
+C038 | wrong: - | missing: -
+P039a | Y | discard it, flash it back
+P039b | Y | discard it, embalm it
+C039 | wrong: - | missing: madness cards, learn cards to fetch it
+P040a | Y | artifact to cast from top
+P040b | Y | artifact to cast from top
+P040c | Y | surveil sets up the top
+P040d | W | scry 1 only when permanents leave
+C040 | wrong: - | missing: -
+P041a | Y | Lesson for the graveyard
+P041b | Y | Lesson for the graveyard
+P041c | Y | sacrifice outlet
+P041d | Y | sacrifice outlet
+P041e | Y | tokens to die
+P041f | Y | creatures to die
+C041 | wrong: - | missing: -
+P042a | W | milling skips Mouth; casting Mouth already bins it
+P042b | W | same technicality
+P042c | Y | power 4
+P042d | Y | power 5
+P042e | W | technicality; Mouth reaches the graveyard by itself
+P042f | W | technicality
+C042 | wrong: discard, mill | missing: -
+P043a | Y | sacrifice outlet triggers its mill and disturb
+P043b | Y | sacrifice outlet
+P043c | Y | discard and mill can bin it
+P043d | W | random mill
+P043e | Y | rummage can bin it
+P043f | Y | rummage can bin it
+C043 | wrong: graveyard | missing: -
+P044a | Y | mills four, creature cards to rebuy
+P044b | Y | mills three
+C044 | wrong: - | missing: -
+P045a | Y | instant to cast free
+P045b | Y | sorcery to cast free
+C045 | wrong: - | missing: expensive instants and sorceries to cast free
+P046a | Y | dies with value
+P046b | Y | dies with value
+P046c | Y | grows on sacrifice
+P046d | Y | grows on deaths
+P046e | Y | squad copies to sacrifice
+P046f | Y | squad copies to sacrifice
+C046 | wrong: - | missing: -
+P047a | N | it counts noncreature cards, not lands
+P047b | N | lands in graveyard do nothing for it
+P047c | Y | flashback spends six mana, cards in graveyard
+P047d | Y | five-mana noncreature spell
+P047e | W | mills one per attack
+P047f | Y | mills four
+C047 | wrong: lands-in-graveyard | missing: noncreature spells costing four or more
+P048a | Y | rewards sacrifice
+P048b | Y | rewards deaths
+P048c | W | a two-color card barely needs fixing
+P048d | W | a two-color card barely needs fixing
+P048e | Y | dies with value
+P048f | Y | dies leaving a token
+C048 | wrong: fixing | missing: big creatures to put in from hand
+P049a | Y | big activation soaks mana
+P049b | Y | level costs soak mana
+P049c | Y | X spell
+P049d | Y | X spell
+C049 | wrong: - | missing: -
+P050a | Y | cheap noncreature spell
+P050b | Y | cheap noncreature spell
+C050 | wrong: - | missing: -
+P051a | Y | two changelings are Golems
+P051b | Y | Golem
+C051 | wrong: - | missing: -
+P052a | W | one life per attack; needs three
+P052b | W | lifelink one turn only
+P052c | N | opponent discards
+P052d | Y | discard on demand
+P052e | W | random mill
+P052f | W | random mill
+C052 | wrong: - | missing: -
+P053a | Y | Food to sacrifice
+P053b | Y | Food to sacrifice
+P053c | W | one legendary token, poor fodder
+P053d | Y | dies with value
+P053e | Y | three tokens
+P053f | Y | repeatable tokens
+C053 | wrong: - | missing: -
+P054a | Y | makes Spawn tokens
+P054b | Y | token twice
+P054c | W | Treasure only with counters
+P054d | Y | any-color mana
+P054e | Y | dies with value
+P054f | Y | undying returns it
+C054 | wrong: - | missing: -
+P055a | N | it gains life; does not want lifegain
+P055b | N | same
+C055 | wrong: lifegain | missing: -
+P056a | Y | enters trigger makes token
+P056b | W | conditional enters trigger
+P056c | W | casting already bins it
+P056d | W | technicality
+P056e | W | technicality
+P056f | W | technicality
+C056 | wrong: discard, mill | missing: -
+P057a | Y | artifact creature
+P057b | Y | artifact creature
+C057 | wrong: - | missing: -
+P058a | W | casting already bins it
+P058b | W | technicality
+P058c | W | technicality
+P058d | W | technicality
+C058 | wrong: discard, mill | missing: -
+P059a | Y | draws on damage
+P059b | Y | draws several cards
+C059 | wrong: - | missing: -
+P060a | Y | enchantment
+P060b | Y | enchantment
+P060c | Y | wants to connect; flying helps
+P060d | W | already flies
+C060 | wrong: - | missing: -
+P061a | Y | discard it, cast it later
+P061b | Y | discard it, flash it back
+C061 | wrong: - | missing: red instants and sorceries
+P062a | Y | sacrifice outlet enables morbid
+P062b | Y | sacrifice outlet enables morbid
+C062 | wrong: - | missing: -
+P063a | Y | menace
+P063b | Y | unblockable
+P063c | W | one creature of a type
+P063d | W | one creature of a type
+C063 | wrong: - | missing: -
+P064a | Y | flier
+P064b | Y | flier
+P064c | Y | taps a creature
+P064d | Y | taps a creature
+C064 | wrong: - | missing: -
+P065a | Y | vigilance
+P065b | Y | vigilance
+C065 | wrong: - | missing: -
+P066a | Y | flier
+P066b | W | conditional unblockable
+P066c | Y | enters trigger
+P066d | Y | enters trigger
+C066 | wrong: - | missing: -
+P067a | Y | artifact tokens
+P067b | Y | artifact tokens
+P067c | Y | Treasure
+P067d | W | Treasure depends on opponent artifacts
+P067e | Y | Food
+P067f | Y | Food
+C067 | wrong: - | missing: -
+P068a | Y | rewards deaths
+P068b | Y | rewards sacrifice
+P068c | Y | dies with value
+P068d | W | only after fighting
+P068e | Y | tokens
+P068f | W | conditional tokens
+C068 | wrong: - | missing: -
+P069a | N | turns face up as a Wizard, not Detective
+P069b | W | manifest dread might be a Detective
+P069c | Y | discard it, embalm it
+P069d | Y | discard it, harmonize it
+P069e | Y | changeling Detective
+P069f | Y | Detective
+C069 | wrong: - | missing: Detectives with disguise
+P070a | Y | Blood token
+P070b | Y | Blood token
+P070c | Y | connects for value
+P070d | Y | connects for value
+C070 | wrong: - | missing: -

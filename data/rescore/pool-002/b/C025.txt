@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C025-001 | 3 6 | tribe-elf | 4-mana 2/2 adding a counter per Elf each turn; one counter alone, an engine with Elves
+C025-002 | 2 3 | vehicles | 3-mana 3/2 pinging when tapped; crewing adds triggers
+C025-003 | 2 3 | tribe-villain | 2-mana 1/2 flier; Villains give it lifelink bursts
+C025-004 | 3 5 | has:goblin | 2-mana 1/1 double strike cheating Goblins in on hits
+C025-005 | 2 3 | sac-outlet | 2-mana 2/1 leaving a Treasure; fodder with an outlet
+C025-006 | 3 3 | - | 4-mana mill-until-creature steal; slow but steals a creature, ramp only
+C025-007 | 3 5 | tribe-cleric|rogue|warrior|wizard | 3-mana auto-attach menace equipment scaling with party
+C025-008 | 4 5 | graveyard | 5-mana regrow a permanent plus discover 4; two-for-one
+C025-009 | 4 6 | tokens | Colorless land making tokens late, flips to a bomb with fodder
+C025-010 | 5 6 | tribe-villain | 4-mana saga: two 2/1s, one-sided ping sweep, Treasures
+C025-011 | 2 3 | mana-sink | 2-mana symmetric draw engine; weak in 1v1
+C025-012 | 4 4 | - | Room: 3-mana stun lockdown or 5-mana draw three; flexible common
+C025-013 | 2 3 | sac-outlet | 1-mana 1/2 drain 2 on death
+C025-014 | 5 6 | burn | 3-mana 3/3 first striker drawing off life loss; burn feeds it
+C025-015 | 2 4 | burn | 4-mana 3/3; team pump on noncombat damage
+C025-016 | 1 5 | burn | 3-mana 1/1 needing prior damage; grows with burn
+C025-017 | 4 5 | big-creatures | 2-mana any-color dork; doubles with a big creature
+C025-018 | 2 2 | - | 2-mana attack tax Aura that gifts artifacts; weak in limited
+C025-019 | 4 4 | - | 2-mana repeatable pinger; kills x/1s
+C025-020 | 2 2 | - | 3-mana discard plus cantrip; card-neutral
+C025-021 | 5 6 | counters | 5-mana 4/4 vigilance; card draw off modified creatures
+C025-022 | 3 5 | sac-outlet | 3-mana threaten; removal with an outlet
+C025-023 | 2 3 | graveyard | 1-mana Aura with escape; recursion from a full yard
+C025-024 | 4 5 | graveyard | 6-mana 5/5 trample with pump; bigger with creatures in yard
+C025-025 | 4 5 | sac-outlet | 3-mana 2/3 lifelink drawing when creatures die
+C025-026 | 2 2 | - | 4-mana +3/+2 Aura; risky
+C025-027 | 2 4 | graveyard | 3-mana 3/2; 4/3 menace with delirium
+C025-028 | 4 4 | - | X flier with lifegain; scales, ramp only
+C025-029 | 1 3 | x-spells | 3-mana land untap; ramp for X spells only
+C025-030 | 2 2 | - | 3-mana instant artifact/enchantment removal
+C025-031 | 4 5 | energy | 3-mana 2/2 doubling power on attack; energy grows it
+C025-032 | 3 3 | - | 4-mana 4/3 with trample or menace
+C025-033 | 3 4 | tapper | 3-mana kill tapped creature; sorcery speed condition
+C025-034 | 6 7 | creatures | 3-mana 3/3 flier mythic pumping new creatures
+C025-035 | 6 7 | tribe-dinosaur | 5-mana 4/4 plus 3/3 trample; haste with Dinosaurs
+C025-036 | 2 5 | tokens, sac-outlet | 2-mana 1/1 drain on deaths; aristocrats payoff
+C025-037 | 4 4 | - | 6-mana 6/6 reach gain 4 with cycling
+C025-038 | 3 4 | sac-outlet | 4-mana 4/2 lure; lifegain on death
+C025-039 | 1 4 | artifacts, enchantments | 2-mana Aura counting artifacts and enchantments
+C025-040 | 4 5 | tribe-bat | 2-mana instant 4 damage to combatant; Bat bonus
+C025-041 | 1 3 | has:arcane | 1-mana 1/1 token; splice needs Arcane
+C025-042 | 3 3 | - | 1-mana 1/1 flier with surveil and a later card; no gap, it gets itself to the yard
+C025-043 | 5 6 | graveyard | 4-mana steal small creature or reanimate; flexible
+C025-044 | 3 5 | tokens | 3-mana two bodies; deathtouch to Zombie tokens
+C025-045 | 2 3 | proliferate | 2-mana slow rock and draw engine
+C025-046 | 6 6 | - | 6-mana 6/6 flier with card advantage; fixing only
+C025-047 | 4 4 | - | 4-mana saga drain 4 then a big token; self-contained
+C025-048 | 2 3 | lands-in-graveyard | 3-mana 2/2 land regrowth
+C025-049 | 1 4 | tribe-sliver | 4-mana 2/2 haste lord for Slivers
+C025-050 | 3 4 | etb | 2-mana protection Aura copying on loss
+C025-051 | 4 4 | - | 6-mana 6/4 with two Food or landcycling
+C025-052 | 1 4 | tribe-any | 1-mana equipment scaling with shared types
+C025-053 | 3 3 | - | 2-mana +3/+1 haste trick plus card
+C025-054 | 6 7 | attacks-alone | 5-mana 4/4 flier with exalted lifelink
+C025-055 | 2 3 | discard | 2-mana 2/1 rummage
+C025-056 | 3 3 | - | 1-mana flash flier that cycles
+C025-057 | 7 7 | - | 7-mana 7/7 flier stealing creatures on hit; bomb
+C025-058 | 3 5 | multicolor | 5-mana domain sweeper; size depends on land types
+C025-059 | 2 4 | tokens | 2-mana ping per creature entering
+C025-060 | 3 5 | graveyard | 4-mana 3/3 trample; threshold removal of green
+C025-061 | 6 6 | - | 2-mana kill creature or enchantment for life
+C025-062 | 3 3 | - | 2-mana 1/2 deathtouch mana dork
+C025-063 | 6 6 | - | 7-mana 6/6 flier ward with tempo ETB
+C025-064 | 5 5 | - | 9-mana one-sided wrath; ramp only
+C025-065 | 2 3 | has:gate | 4-mana 2/4; -2/-2 with Gates
+C025-066 | 2 3 | artifacts | 2-mana 2/2 pumped by artifacts
+C025-067 | 5 6 | has:instant|sorcery+mv<=2 | 3-mana +2/+2 pro-blue-black sword recasting a cheap spell
+C025-068 | 1 1 | - | 1-mana planeswalker hate with cycling; narrow
+C025-069 | 3 3 | - | 3-mana 2 damage cantrip with self-damage
+C025-070 | 3 3 | - | 5-mana 4/5 vanilla
+C025-071 | 3 6 | tribe-zombie|skeleton | 3-mana 2/2 Zombie lord with deathtouch
+C025-072 | 6 6 | - | 6-mana 5/5 flying menace haste drawing two; fixing only
+C025-073 | 3 3 | - | 3-mana instant draw two
+C025-074 | 2 2 | - | 2-mana Aura on opposing creature; weak payoff
+C025-075 | 5 7 | creatures | 5-mana 2/4 drawing per creature spell
+C025-076 | 5 5 | - | 3-mana 1/3 fear drawing on hit
+C025-077 | 2 3 | snow | 1-mana 1/1 regenerating with snow mana
+C025-078 | 4 5 | tokens | 2-mana 2/2 token anthem with an adventure pump
+C025-079 | 4 4 | - | 2-mana 1/1 deathtouch card engine
+C025-080 | 3 4 | spells | 2-mana looter draining off spells
+C025-081 | 4 5 | discard | 5-mana growing 3/3 that recasts from yard
+C025-082 | 3 3 | - | 6-mana 6/4 with weak soulshift
+C025-083 | 1 3 | sacrifice | 2-mana 1/3 coin-flip treasure engine
+C025-084 | 3 4 | card-draw | 4-mana 3/2 haste recursive with bigger hand
+C025-085 | 4 5 | burn | 4-mana 3/3 trample growing each damage turn
+C025-086 | 4 5 | top-manipulation | 6-mana tuck removal, miracle for 1
+C025-087 | 5 5 | - | 5-mana 3/3 hard-to-answer flexible threat
+C025-088 | 5 6 | landfall | 6-mana 3/2 flier stealing on each land
+C025-089 | 3 3 | - | 4-mana 4/3 vanilla
+C025-090 | 2 4 | tribe-cleric | 3-mana Cleric-powered damage prevention
+C025-091 | 3 3 | - | 3-mana 3/3 tapped or disguise drain 3
+C025-092 | 3 4 | sac-outlet | 2-mana 2/1 tax with afterlife
+C025-093 | 3 3 | - | 2-mana +3/+3 instant; cycling clause rarely castable
+C025-094 | 2 4 | tokens | 4-mana 2/2 vigilance that flips on deaths
+C025-095 | 2 3 | multicolor | 2-mana fixing burst
+C025-096 | 2 2 | - | 1-mana cantrip block trick
+C025-097 | 6 7 | lifegain | 5-mana 4/5 flying lifelink card engine
+C025-098 | 7 7 | - | 5-mana 4/4 flier tucking a permanent and making Spirits; bomb mythic
+C025-099 | 2 3 | etb | 2-mana enchantment saving blocked creatures
+C025-100 | 3 4 | graveyard | 1-mana 1/1 menace that grows and sacs to kill

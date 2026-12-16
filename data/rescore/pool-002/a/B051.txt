@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B051-001 | 2 5 | tokens, death-trigger | 4-mana 2/2 alone; devouring tokens grows it and every later creature
+B051-002 | 4 5 | counters | 4-mana 4/4 on rate; proliferate adds value with counters around
+B051-003 | 6 7 | lands-in-graveyard, land-creatures | 4-mana 3/3 ramping a land from the yard on entry and attack: mythic value engine
+B051-004 | 5 6 | etb | 4-mana 4/4 that copies your entering creatures for 2; ETB creatures make each copy value
+B051-005 | 4 5 | discard | 4-mana 3/3 trample; in the graveyard it gives the team trample, discard gets it there
+B051-006 | 3 4 | sacrifice | 4-mana 3/3 making Clues in fights; mass Clue sacrifice cheats creatures with support
+B051-007 | 5 5 | - | Flash 3/3 with a +3/+3 trick, or a 2-mana evoke trick: flexible combat blowout
+B051-008 | 4 4 | - | 4-mana flash 3/3 with a +2/+2: ambush two-for-one
+B051-009 | 5 6 | tribe-fungus|saproling | Adventure makes two Saprolings, then a 3/4 making one each turn and turning them into mana
+B051-010 | 3 3 | - | 4-mana 2/4 with an expensive creature-finding sink: late card advantage
+B051-011 | 4 5 | creatures | 4-mana 3/5 hard to block; another creature entering makes it 5/5
+B051-012 | 6 7 | food | 4-mana 5/5 trample with two Food that digs for permanents; more Food fuels more attacks
+B051-013 | 3 3 | - | 4-mana 4/3 that can't be double-blocked: fair common
+B051-014 | 5 6 | energy | 4-mana 4/3 that grows and dodges removal once; more energy repeats it
+B051-015 | 3 4 | sac-outlet | 4-mana 2/4 reach that leaves a 1/2 reach: sticky defense
+B051-016 | 2 2 | - | 4-mana 4/3 vanilla: below rate
+B051-017 | 4 4 | - | 4-mana 4/4 vanilla in practice; the control clause rarely matters
+B051-018 | 4 6 | creatures | X-cost 3/3 that distributes X counters to other creatures; scales with mana and a board
+B051-019 | 3 4 | sac-outlet | 4-mana 3/3 growing on turns a creature died; an outlet guarantees it
+B051-020 | 2 2 | - | 4-mana 3/3 islandwalk: below-rate old body
+B051-021 | 3 5 | extra-draw | 4-mana 2/3 pumped +2/+2 per card drawn; extra draws make it a big attacker
+B051-022 | 2 3 | tribe-spirit | 4-mana 2/2 that sacrifices for +2/+2 and returns a cheap Spirit
+B051-023 | 4 4 | - | 4-mana 4/3 ward 2 that grows after deaths: above-rate common
+B051-024 | 2 4 | tap-ability | 4-mana 2/5 that untaps a permanent when damaged; tap abilities use it
+B051-025 | 4 5 | has:creature+mv>=4, sac-outlet | 4-mana 4/3 leaving two tokens, or a blitz that draws; big creatures dying add more
+B051-026 | 3 4 | ramp | 4-mana 2/4 that copies an exiled pool creature for X each turn: slow but repeatable
+B051-027 | 3 4 | landfall | 4-mana 4/3 that becomes 6/5 on land turns
+B051-028 | 2 4 | tribe-beast | 4-mana 2/2 amplifying off Beasts in hand, then a tap pump
+B051-029 | 3 4 | sac-outlet | 4-mana 4/2 lure with small lifegain on death
+B051-030 | 5 6 | tribe-elf | 4-mana 3/3 that taps for GGG: big ramp, and an Elf lord
+B051-031 | 5 6 | creatures | 4-mana 2/3 with extra land drops and explore on every creature: mythic value engine
+B051-032 | 4 5 | legendary | 4-mana 3/3 vigilance that ramps a Forest and becomes a 5/5 trample; legends get pumped
+B051-033 | 3 3 | - | 4-mana 4/4 with incidental lifegain: on-rate common
+B051-034 | 4 5 | evasion-granting | 4-mana 3/3 whose team grows when it connects; partner Ukkima rarely available
+B051-035 | 3 5 | tribe-elf, scry | 4-mana 3/3 that scries and grows when Elves attack
+B051-036 | 3 4 | graveyard | 4-mana 3/3 haste; threshold adds a team pump on entry
+B051-037 | 3 3 | - | 4-mana 2/4 fixer gaining 3: defensive ramp common
+B051-038 | 2 5 | lands-in-graveyard | 4-mana 1/1 trample sized by graveyard lands; needs lands there
+B051-039 | 6 6 | - | 4-mana 4/4 pro-black with a doubling pump: big threat and sink
+B051-040 | 3 6 | big-creatures | 4-mana 3/3 that cheats creatures from hand on attack; needs fatties in hand
+B051-041 | 3 7 | tribe-elf | 4-mana 6/6 that draws per creature spell, but can't be cast without an Elf to behold
+B051-042 | 3 3 | - | 4-mana 3/3 evasive backup: fair common
+B051-043 | 3 5 | lifegain | 4-mana 2/2 that gains a little and grows twice per lifegain event
+B051-044 | 3 4 | big-creatures | 4-mana 2/4 vigilance; three-mana burst needs total power 8
+B051-045 | 3 5 | creatures | 4-mana 3/2 turning every creature into a mana dork; a wide board explodes
+B051-046 | 4 5 | devotion-W | 4-mana 5/3; white or red permanents add lifelink or haste
+B051-047 | 3 3 | - | 4-mana 3/4 reach: on-rate defensive common
+B051-048 | 4 4 | - | 4-mana 4/5 reach trample: above-rate uncommon body
+B051-049 | 5 6 | has:desert | 4-mana 6/5 trample; a Desert gives flash and its graveyard ability fetches one
+B051-050 | 3 3 | - | 4-mana 5/1 hexproof: hits hard but trades with anything
+B051-051 | 4 4 | - | 4 mana for a 0/1 and a 5/5 that costs 2 more to flip: two bodies, slow
+B051-052 | 4 4 | - | 4-mana 5/4 haste whose -1/-1 counter can land on a token: strong uncommon
+B051-053 | 3 4 | counters | 4-mana 4/3 trample; counter creatures gain trample
+B051-054 | 4 4 | - | 4-mana 4/3 with cheap regeneration: hard to remove in combat
+B051-055 | 4 4 | - | 4-mana 3/4 with a counter or a burst of two mana: flexible body
+B051-056 | 3 5 | tribe-dinosaur, evasion-granting | 4-mana 2/5 reach vigilance; draws when Dinosaurs connect
+B051-057 | 3 5 | counters | 4-mana 4/4 that grows countered creatures; counter decks make it a lord
+B051-058 | 4 5 | mill | 4-mana 3/3 that exiles an artifact or enchantment or regrows a big card
+B051-059 | 4 5 | tribe-treefolk | 4-mana */* sized by Forests, plus Treefolk for size and trample
+B051-060 | 3 3 | - | 4-mana 2/4 fixer gaining 3: defensive ramp common
+B051-061 | 5 6 | discard | 4-mana 5/5 with a late scavenge; discard puts its counters to use early
+B051-062 | 3 5 | tribe-merfolk|druid | 4-mana 3/3; retrace on Merfolk and Druids needs them in the graveyard
+B051-063 | 6 7 | tribe-dinosaur | 4-mana 5/5 trample; other Dinosaurs get +1/+1 and hexproof
+B051-064 | 5 6 | creatures | 4-mana 4/4 pumping non-Humans by creature types; tribal creatures grow most
+B051-065 | 3 5 | tribe-elf | 4-mana 3/3 that makes Elves grow when tapped; needs Elves
+B051-066 | 4 5 | ramp | 4-mana 3/3 with a monstrosity mana sink: scales late
+B051-067 | 4 4 | - | 4-mana 4/4 vigilance with graveyard hate or surveil: above-rate common
+B051-068 | 5 6 | evasion-granting | 4-mana 4/3 trample backup that digs for cards on hits; evasion makes it reliable
+B051-069 | 4 6 | counters | 4-mana 3/3 doubling counters and giving hexproof; counter decks turn it on
+B051-070 | 3 4 | has:dragon | 4-mana 4/3 that tutors a Dragon on death
+B051-071 | 3 4 | counters | 4-mana 3/2 placing a counter and granting trample; cheap warp mode adds flexibility
+B051-072 | 3 4 | devotion-G | Hexproof */* by green permanents: medium alone, big in a green-heavy deck
+B051-073 | 2 4 | auras | 4-mana 2/3 making a 3/3 per Aura targeting it
+B051-074 | 3 3 | - | 4-mana 2/3 with symmetric artifact or enchantment removal: situational
+B051-075 | 3 3 | - | 4-mana 2/2 that fetches two lands: card advantage ramp
+B051-076 | 4 4 | - | 4-mana 2/2 soulbond giving +2/+2 to two creatures: effectively two big bodies
+B051-077 | 2 4 | big-creatures | 4-mana 2/2 colorless dork; draws each turn only with a power-5 creature
+B051-078 | 4 6 | tribe-elf | 4-mana 3/4 reach Elf lord with lifegain on attacks
+B051-079 | 4 4 | - | no gap: landfall Ring tempts with any land drop already; 4-mana 4/4 that tempts each land
+B051-080 | 4 5 | counters | Two bodies: earthbent 2/2 land and a 2/2; counters gain life
+B051-081 | 4 4 | - | 4-mana 4/2 trample pumping another attacker +2/+2: strong aggression
+B051-082 | 4 6 | enchantments | 4-mana 2/2 that draws on entry and per enchantment
+B051-083 | 3 4 | food | 4-mana 2/4 with a Food; sacrificing Food ramps a land
+B051-084 | 3 3 | - | 4 mana for a 3/2 and a 1/1: fair common
+B051-085 | 4 5 | creatures | 4-mana 4/4 pumping a creature whenever another enters
+B051-086 | 2 5 | big-creatures | 4-mana 1/1 that cheats creatures from hand; needs fatties
+B051-087 | 5 5 | - | no gap: it regrows any permanent card, not much better with more graveyard; 4-mana 4/3 two-for-one
+B051-088 | 4 5 | evasion-granting | 4-mana 4/3 that explores on hits; evasion makes it reliable
+B051-089 | 4 4 | - | 4-mana 4/4 that small creatures can't block: solid uncommon
+B051-090 | 5 5 | - | 4-mana 4/5 with a minor drawback: strongly above rate
+B051-091 | 5 5 | - | 4-mana 5/5 hexproof then trample for four turns: big temporary threat
+B051-092 | 5 6 | morph | 4-mana 4/4 trample or disguised for a counter burst; other face-down cards add more
+B051-093 | 4 5 | tribe-human | 4-mana 4/4 making a Human another 4/4 on attack
+B051-094 | 3 3 | - | 4 mana for three bodies with ramp: fine common
+B051-095 | 4 6 | artifacts | 4-mana 4/4; metalcraft makes it an 8/8 trample
+B051-096 | 4 4 | - | 4-mana flash 4/2 with a +2/+2 trick: ambush two-for-one
+B051-097 | 3 3 | - | 4-mana 2/4 reach that tutors a vanilla creature: mild value
+B051-098 | 4 5 | creatures | 4-mana 4/2 putting counters on every attacker; wide attacks grow the team
+B051-099 | 4 4 | - | 4-mana 4/3 trample or a cheap Role first: flexible two-for-one common
+B051-100 | 3 3 | - | 4-mana 4/4 vanilla: on-rate common

@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B068-001 | 6 7 | has:creature+colorless | 4-mana 3/4 that cloaks a 2/2 ward each turn from hand; colorless creatures get counters instead
+B068-002 | 5 5 | - | 4-mana 3/2 copying creature spells of new types; an ordinary mixed-type deck triggers it
+B068-003 | 5 6 | counters | 4-mana 4/4 with an adapt-4 sink and team trample; other counters draw on entry
+B068-004 | 7 8 | landfall | 4-mana 3/3 that manifests a 2/2 off each land drop; extra lands flip face-downs
+B068-005 | 6 7 | counters | 4-mana 1/4 adding two counters every combat and doubling counters
+B068-006 | 3 6 | has:artifact+creature | 5-mana 3/5 vigilance reach; discover only on artifact creature attacks
+B068-007 | 3 6 | planeswalkers | 5-mana 4/4 trample alone; planeswalkers make it huge
+B068-008 | 2 5 | counter-giver | 5-mana 3/3 that draws only when counters are put on it
+B068-009 | 6 6 | - | 5-mana flash 3/3 flying deathtouch with a monstrosity sink
+B068-010 | 4 5 | ramp | 5-mana 3/3 ward making a 3/3 Fractal on big-spell turns
+B068-011 | 3 4 | counters | 5-mana 3/3 trample that steals and doubles your counters
+B068-012 | 4 6 | has:card+mv>=5 | 5-mana 5/5; big spells copy or draw
+B068-013 | 3 4 | multicolor | 5-mana 1/4 giving +2/+2 each combat in two colors; more colors grow it
+B068-014 | 4 6 | has:card+mv>=6 | 5-mana 3/1 cascade two-for-one; six-drops cascade too
+B068-015 | 5 6 | has:permanent+mv>=3 | 5-mana 5/4 drawing per 3+ MV permanent
+B068-016 | 4 6 | tribe-kraken|leviathan|octopus|serpent | 5-mana 4/5 vigilance ward 3; sea monsters cast free spells
+B068-017 | 1 4 | devotion-G | 5-mana enchantment that rarely becomes a creature without heavy devotion
+B068-018 | 6 7 | counters | 5-mana 4/4 vigilance trample that grows or draws off every hit
+B068-019 | 3 5 | creatures | 5-mana 2/2 that stacks creatures on top; creature-heavy decks chain it
+B068-020 | 4 5 | etb | 5-mana clone of your best permanent with counters; ETB creatures double up
+B068-021 | 6 6 | - | 5-mana 4/4 lord for every green or blue creature; no gap: in its colors every creature counts
+B068-022 | 2 5 | tokens | 5-mana 3/3 copying tokens; the gift gives the opponent an 8/8
+B068-023 | 6 6 | - | 5-mana body sized by hand that draws an extra card each turn; no gap: supplies its own draws
+B068-024 | 6 7 | tap-ability | 5-mana 2/3 giving creatures flash and double untaps; tap abilities double up
+B068-025 | 4 4 | - | 5-mana 4/5 ward 3 common: sturdy body
+B068-026 | 7 8 | counters | 5-mana 4/5 flying trample with two counters, proliferating twice on death
+B068-027 | 6 7 | proliferate | 5-mana 6/6 indestructible drawing two every other turn; proliferate controls its parity
+B068-028 | 3 5 | creatures | 5-mana 3/4 filtering draws to creatures; creature-dense decks gain cards
+B068-029 | 4 5 | etb | 5-mana 6/6 that must bounce a creature each upkeep; ETB creatures turn the cost into value
+B068-030 | 5 6 | big-creatures | 5-mana 3/3 with fight removal and a card on death; big creatures win the fight
+B068-031 | 7 8 | counters | 5-mana 4/4 flying trample making the team 4/4 on attack; counters double
+B068-032 | 5 6 | landfall | 5-mana 3/3 drawing per land drop
+B068-033 | 3 5 | tribe-beast|bird | 5-mana 3/5; copies only Beasts and Birds
+B068-034 | 6 7 | landfall | 5-mana 4/4 making an Elf per land drop; extra landfall adds Elves
+B068-035 | 5 6 | counters | 5-mana 5/5 that grows when damaged; countered creatures draw on hits
+B068-036 | 5 5 | - | 5-mana 3/2 flier with two Clues, or 2 mana for two Clues: common card advantage
+B068-037 | 5 6 | has:sorcery | 5-mana flash 4/3 flier or a +3 counters omen; flash sorceries
+B068-038 | 7 7 | - | 5-mana 6/5 with an artifact/enchantment exile or loot-two ETB; evoke flexible
+B068-039 | 6 7 | landfall | 6-mana 5/5 with an extra land drop drawing per land
+B068-040 | 8 8 | - | 6 mana for 6/5 reach and a big Ox; every attack draws and ramps
+B068-041 | 5 7 | tokens | 6-mana 4/4 flier; tokens become copies of your best creature
+B068-042 | 4 6 | counters | 6-mana 4/6 counter engine; gains countered creatures' activated abilities
+B068-043 | 4 4 | - | 6-mana 6/6 trample that stuns a blocker: common top end
+B068-044 | 6 7 | mill | 6-mana 6/6 flying trample with basic landcycling and escape; self-mill fuels escape
+B068-045 | 6 6 | - | 6-mana 4/4 flier that fights on entry; no gap: a Jace only adds vigilance
+B068-046 | 4 6 | big-creatures | 6-mana that draws equal to your biggest creature's power
+B068-047 | 6 7 | etb | 6-mana clone copying itself each upkeep; ETB creatures multiply value
+B068-048 | 7 8 | spells | 6-mana 6/6 flying trample cascade; instants and sorceries cascade too
+B068-049 | 6 6 | - | 6-mana 6/6 trample hexproof or a morph: hard to answer
+B068-050 | 2 4 | counter-giver | 6-mana 6/6 defender that needs 8 mana or counters to attack
+B068-051 | 2 5 | artifacts, legendary | 6-mana 3/3 copying historic spells
+B068-052 | 6 7 | tribe-tyranid | 6-mana 4/4 flying ward 4 making fliers on hits
+B068-053 | 3 4 | evasion-granting | 6-mana 5/5 or disguise; investigates on hits
+B068-054 | 5 6 | counters | 6-mana 6/6 that ramps an Island-land; untaps permanents with counters
+B068-055 | 6 6 | - | 7-mana 6/5 flying ward or channel regrowth or bounce: flexible
+B068-056 | 4 5 | colorless-mana | 7-mana 7/6 or a tapped dual land; {C} adds Spawn
+B068-057 | 9 9 | - | 7-mana 6/6 making a 3/3 every upkeep; no gap: it supplies its own Serpents
+B068-058 | 8 8 | - | 7-mana 8/12 trample ward 4 making four 3/3s on hits; no gap: has trample
+B068-059 | 5 5 | - | 7 mana draw three plus land drops on a land-count body
+B068-060 | 4 4 | - | 7-mana 8/8 tapping a permanent; stun scales only with nonbasics
+B068-061 | 7 7 | - | 7-mana 6/6 flying trample shroud: nearly unanswerable
+B068-062 | 5 6 | counters | 7-mana 5/5 flying trample that steals counters
+B068-063 | 5 6 | creatures | 7-mana body drawing per creature
+B068-064 | 3 5 | spells | 8-mana 5/5 or a land ramp sorcery; instants and sorceries cast free cards
+B068-065 | 4 5 | death-trigger | Emerge 5/4 that tucks a permanent; sacrificing a death-trigger creature
+B068-066 | 3 5 | high-toughness | 2/15 defender discounted by toughness; high-toughness creatures draw cards
+B068-067 | 3 3 | - | 1-mana 0/4 that becomes 5/5 for 5
+B068-068 | 6 7 | attacks-alone | 1-mana three-color dork with exalted; other exalted stacks
+B068-069 | 2 4 | gold | 2-mana 2/1; gold permanents make it 3/2 first strike
+B068-070 | 4 5 | legendary | 2 mana for 0/1 and a 2/1 reach; transformed it discounts legends
+B068-071 | 2 2 | - | 3-mana 2/2 repeatable fog: defensive only
+B068-072 | 4 5 | saboteur | 3-mana 2/2 granting flying or trample
+B068-073 | 5 5 | - | 3-mana 2/1 double strike with a shield counter
+B068-074 | 5 6 | attacks-alone | 3-mana 2/2 exalted that kills creatures that hit you
+B068-075 | 3 5 | adventure | 3-mana 3/4 vigilance; Adventures copy
+B068-076 | 3 5 | big-creatures | 3-mana 1/3 drawing and ramping toward 4+ creatures
+B068-077 | 4 5 | legendary | 3 mana 3/3 plus a 2/2; more legends make more Cats
+B068-078 | 6 6 | - | 3-mana 3/3 flier with a counter mana sink
+B068-079 | 3 5 | tribe-ally | 3-mana 3/3; doubles Ally triggers
+B068-080 | 3 5 | has:human, spells | 3-mana 3/3; Human spells flash back instants and sorceries
+B068-081 | 5 6 | cast-from-exile | 3-mana 3/3 flying lifelink; casting from elsewhere gives free spells
+B068-082 | 6 7 | etb | 3-mana 2/3 that exiles an opposing creature, and can flicker your own with counters
+B068-083 | 5 6 | extra-draw | 3-mana 2/3 investigating every upkeep; second draws grow it
+B068-084 | 4 4 | - | 3-mana 3/4 lifelink
+B068-085 | 3 5 | tokens | 3-mana 2/2 shield; small attackers draw cards
+B068-086 | 5 6 | lifegain | 3-mana 3/3 lifelink that converts life gained into cards
+B068-087 | 5 5 | - | 3-mana 2/2 with a flier-kill or draw-two kicker
+B068-088 | 3 5 | counters | 3-mana 3/3 that moves counters and draws on countered hits
+B068-089 | 2 5 | enchantments | 3-mana 1/1 that grows and draws only with enchantments
+B068-090 | 3 5 | artifacts, legendary | 4-mana 3/3 making Soldiers off historic spells
+B068-091 | 4 7 | defender | 4-mana 3/5 flying vigilance; defenders draw and attack by toughness
+B068-092 | 3 4 | sac-outlet | 4-mana 2/4 common with cycling; death makes a token
+B068-093 | 5 6 | sac-outlet | 4-mana 3/3 turning dead creatures into 3/3 tramplers
+B068-094 | 4 5 | card:Starship_Enterprise | 4-mana 3/4 vigilance fetching lands; Enterprise is the payoff
+B068-095 | 5 6 | tribe-bird | 4-mana 3/5 Bird digging on attack; more Birds dig deeper
+B068-096 | 6 7 | counters | 4-mana 3/3 flying trample shield that casts off the top using counters
+B068-097 | 4 6 | equipment, auras | 4-mana 4/4 vigilance; Auras and Equipment from the top
+B068-098 | 6 7 | has:enchantment+creature | 4-mana 4/4 or a +4/+4 bestow that draws on attack
+B068-099 | 4 4 | - | 4-mana 2/2 flying cantrip
+B068-100 | 4 6 | spells | 4-mana 1/5 vigilance; spells grant counters and flying, two a turn draw

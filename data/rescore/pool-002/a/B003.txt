@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B003-001 | 4 5 | evasion-granting | 2-mana menace 2/1 that grows or steals a spell on each hit; strong mythic two-drop
+B003-002 | 3 4 | tribe-knight | 3/1 flash for two; gives itself deathtouch and lifelink on entry, an ambusher that trades up
+B003-003 | 5 6 | evasion-granting | 2-mana 3/1 menace that later turns any creature into a 5/5 menace; a flexible threat
+B003-004 | 2 4 | defender | 3/3 defender for two with a drain per defender; a good wall, a finisher with more defenders
+B003-005 | 1 1 | - | 1/1 with protection from green and a counter hoser; narrow sideboard-style card
+B003-006 | 3 4 | poison | 2-mana 2/2 toxic that proliferates on death; a fine body, better with poison or counters
+B003-007 | 2 3 | has:rebel+permanent+mv<=3 | 1/1 pinger for two; four-mana Rebel fetch needs Rebels
+B003-008 | 2 2 | - | 2-mana 3/3 that shrinks whenever anyone casts a spell; a fragile old beater
+B003-009 | 2 5 | sac-outlet, tokens | 0/1 that drains on every death; a key aristocrats payoff, weak alone
+B003-010 | 2 2 | - | 2-mana 2/2 with lifelink on your turn; a vanilla-plus two-drop
+B003-011 | 2 3 | interaction | 1/1 that grows when you target opponents; a drain mana sink, removal makes it grow
+B003-012 | 1 3 | discard | 2/1 whose draw doubling needs an empty hand; aggro decks dumping cards trigger it
+B003-013 | 1 1 | - | 1/1 that pings when opponents cast creatures; low impact
+B003-014 | 2 4 | tribe-warrior | 2-mana 2/2 that gives Warriors menace; a vanilla 2/2 without the tribe
+B003-015 | 3 3 | - | 2/2 deathtouch for two, kicked it gives the team deathtouch for a big attack
+B003-016 | 2 4 | heroic | 2/1 for two; heroic counters also strip opponents' counters
+B003-017 | 2 4 | sac-outlet | flash 1/1 that grows with creatures that died this turn; best after combat or sacrifices
+B003-018 | 2 3 | graveyard | 2-mana 1/1 flier that self-mills; becomes a 2/2 flier at threshold
+B003-019 | 3 5 | landfall, discard | 2/1 that returns with land drops; a recursive aggressive threat that cannot block
+B003-020 | 4 6 | tokens, sac-outlet | 2/2 for two plus a draw-three adventure; prepared copies need three deaths a turn
+B003-021 | 1 4 | second-spell | 1/1 growing by two when you cast two spells a turn; needs cheap spells
+B003-022 | 1 3 | tokens, death-trigger | 1/1 sac outlet that pumps itself; fodder makes it a threat
+B003-023 | 2 3 | attacks-alone | 2/2 that drains 2 and bounces when attacking alone; repeatable drain
+B003-024 | 2 3 | tribe-goblin | 1/3 for two; pumps attacking Goblins, a defensive body otherwise
+B003-025 | 3 4 | mill | 2-mana 2/2 that later exiles itself to regrow a creature; a two-for-one
+B003-026 | 2 4 | graveyard | 2/1 that sacrifices itself to reanimate; needs a good creature in the yard
+B003-027 | 1 3 | tribe-zombie | 1/1 regenerating Zombies or a morph; needs Zombies
+B003-028 | 2 4 | graveyard | 2-mana 1/1 flier, a 3/3 flier at threshold; weak without self-mill
+B003-029 | 2 2 | - | 1/3 that pings and gains 1 when attacking; a decent body with reach
+B003-030 | 3 3 | - | 2/1 with deathtouch or lifelink counter; a flexible two-drop
+B003-031 | 4 4 | - | 2-mana 1/1 that takes their best card while alive; strong disruption, fragile
+B003-032 | 3 3 | - | 1/1 with ETB discard; a two-for-one two-drop
+B003-033 | 2 4 | tribe-rogue|snake | 2-mana menace 2/2 that grows with Rogues and grants menace
+B003-034 | 2 3 | sac-outlet | 1/1 undying for two; returns as a 2/2, good fodder
+B003-035 | 1 1 | - | vanilla 2-mana 2/2; below a modern filler common
+B003-036 | 2 3 | graveyard | 2/1 lifelink on discard, 3/3 at threshold
+B003-037 | 2 2 | - | 1/1 that makes repeatable discard as a sorcery; slow disruption
+B003-038 | 3 3 | - | 1/3 for two or a 6-mana discard-two; flexible two-for-one
+B003-039 | 2 3 | sac-outlet | 2/1 that leaves a Scion on death; a two-for-one that likes outlets
+B003-040 | 2 4 | discard, mill | 1/1 that, from the graveyard, exiles creatures unless taxed; needs to get there
+B003-041 | 1 2 | has:mercenary+permanent+mv<=1 | 2/1 for BB that fetches cheap Mercenaries; needs targets
+B003-042 | 4 5 | creatures | 2/2 for two drawing a card each attack; saddled it drains instead of costing life
+B003-043 | 2 2 | - | 2-mana 2/1 lifelink; plain filler
+B003-044 | 2 4 | artifacts | 1/1 flier with unearth; sacrifices artifacts to draw
+B003-045 | 3 4 | sac-outlet | 1/1 that draws on entry and recurs to hand; endless value fodder
+B003-046 | 1 3 | tribe-sliver | 1/1 that gives Slivers regeneration; a weak body without them
+B003-047 | 1 3 | has:artifact+creature | */2 counting artifact creatures; a 1/2 without them
+B003-048 | 2 3 | sac-outlet | 2/2 that leaves a Treasure; a fine two-drop, better with outlets
+B003-049 | 3 3 | - | 1/1 for BB with a repeatable -1/-1 and self-growth; a slow but real removal engine
+B003-050 | 2 4 | tribe-vampire | 1/1 that grows Vampires on every death; with tokens and Vampires it snowballs
+B003-051 | 2 3 | mill | 2/1 that sacrifices itself to regrow a creature; small card advantage
+B003-052 | 2 2 | - | 1/1 with ETB discard; a small two-for-one
+B003-053 | 1 1 | - | 2/2 for two that cannot block; poor filler
+B003-054 | 1 4 | has:elf, graveyard | 2/2 for two that grows to 5/5 with an Elf in the graveyard
+B003-055 | 3 3 | - | 1/2 draining 1 each upkeep; steady reach that adds up
+B003-056 | 1 1 | - | 3/2 for two entering tapped; filler
+B003-057 | 2 2 | - | 2/1 with scry-like looks and occasional deathtouch; mana-hungry filler
+B003-058 | 1 3 | tribe-sliver | 1/1 that regenerates Slivers by tapping; needs Slivers
+B003-059 | 2 2 | - | vanilla-ish 2/2 for two with ingest; filler
+B003-060 | 3 3 | - | 1/3 pinger whose opponent also pings; kills X/1s on both sides
+B003-061 | 2 3 | graveyard-ability | 3/1 for two; entombs any card when tapped, good with graveyard payoffs
+B003-062 | 3 3 | - | 2-mana 1/1 flier lifelink; a reliable racer
+B003-063 | 1 3 | tokens | 2/1 that sacrifices for +2/+2 once a turn; fodder needed
+B003-064 | 1 1 | - | 2-mana 1/1 flier; weak evasive filler
+B003-065 | 5 5 | - | 2/1 drawing an extra card each upkeep for life; strong card advantage in a low curve
+B003-066 | 3 3 | - | 2-mana 2/1 shadow; near unblockable two damage a turn
+B003-067 | 3 3 | - | 2/2 shadow that must attack; reliable evasive damage
+B003-068 | 4 4 | - | 3/2 shadow for two with graveyard hate and a free-cast sacrifice; strong evasive threat
+B003-069 | 3 3 | - | 2-mana deathtouch 1/1 with optional mill; no gap: graveyard wants are incidental
+B003-070 | 2 3 | sac-outlet | 2/2 that leaves a 2/2 if it had 3 power; needs a pump to trigger
+B003-071 | 2 3 | vehicles | 2/2 that crews as 4 power and rebuys itself; good with Vehicles and Mounts
+B003-072 | 2 3 | tribe-saproling | 1/1 that slowly makes Saprolings and sacs them for -1/-1
+B003-073 | 4 4 | - | 2-mana 1/1 flier lifelink that takes their best card; strong two-for-one
+B003-074 | 2 3 | counters | 1/2 flier that drains with a countered creature; small evasive body
+B003-075 | 2 3 | counter-giver | 3/3 defender menace; attacks after six mana or once given counters
+B003-076 | 2 4 | tribe-assassin | 1/3 menace that grows with Assassins and surveils
+B003-077 | 3 3 | - | 2/2 that pumps +2/+2 for 2 life; aggressive two-drop
+B003-078 | 2 2 | - | 2/2 lifelink that mills opponent or self; filler, no gap: the mill is incidental
+B003-079 | 1 3 | artifacts | 2/3 for two that cannot attack without an artifact
+B003-080 | 2 4 | graveyard | 3/1 can't-block that returns by exiling two creatures from the graveyard
+B003-081 | 2 4 | artifacts | 2/2 that becomes a 3/2 deathtouch with an artifact
+B003-082 | 1 1 | - | 2/2 with Dinosaur hate; almost always a vanilla
+B003-083 | 2 3 | sac-outlet | 2/1 leaving a Treasure on death; fine fodder
+B003-084 | 3 4 | tribe-pirate | 2-mana flash 2/2 deathtouch; a strong ambusher, more with Pirates
+B003-085 | 3 4 | sac-outlet | 1/3 for two that draws or hates graveyards on death; a good blocker
+B003-086 | 2 3 | sac-outlet | 2/1 that leaves a Goat; two bodies for fodder
+B003-087 | 2 2 | - | 1/1 that discards to tutor a named card; slow but repeatable
+B003-088 | 3 4 | mill | 2/1 with surveil 2 that recurs when they draw extra; minor value
+B003-089 | 3 5 | discard, evasion-granting | ninja 2/1 that kills a creature on hit by discarding a creature card
+B003-090 | 2 2 | - | 2/2 gaining 2 and milling two; filler, no gap: the mill only feeds payoffs it does not have
+B003-091 | 2 3 | sac-outlet | 1/1 that leaves a 2/2 Zombie; good fodder
+B003-092 | 2 2 | - | 0/3 that gives your hand foretell; mild smoothing and a wall
+B003-093 | 3 3 | - | 2/1 lifelink that adapts and gains menace; a solid two-drop
+B003-094 | 2 4 | tokens, death-trigger | 2/2 sac outlet that drains; an aristocrats piece
+B003-095 | 2 3 | has:sliver | 2/2 for two with unearth; gives Slivers unearth
+B003-096 | 2 3 | mill | 2/1 with unearth B; a recursive aggressive two-drop
+B003-097 | 2 4 | noncreature | 3/3 for two that needs a noncreature card to discard
+B003-098 | 1 3 | tokens | 2/1 that sacrifices creatures for flying; needs fodder
+B003-099 | 2 2 | - | regenerating 1/1; a reusable chump blocker
+B003-100 | 2 2 | - | vanilla 1/4 for two; a defensive blocker

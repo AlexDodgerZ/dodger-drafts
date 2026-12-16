@@ -1,0 +1,320 @@
+P001a | W | one-shot proliferate on a trick; adds a single oil counter once
+P001b | W | one-time extra counter on enters; not a repeatable proliferate
+C001 | wrong: - | missing: untap effects to add extra oil counters
+P002a | Y | cheap artifact that sacrifices itself into the graveyard
+P002b | Y | cheap artifact that sacrifices itself into the graveyard
+P002c | W | 10-drop; its discard cost only incidentally fills the graveyard
+P002d | W | one optional discard on a -2; barely fills the graveyard
+P002e | W | one optional rummage; may bin a creature card
+P002f | Y | discards X cards, can dump several creature/artifact cards at once
+C002 | wrong: - | missing: cheap creatures and artifacts that die or sacrifice themselves
+P003a | Y | Incubator token is fine bargain fodder
+P003b | W | an enchantment, but a five-drop engine you would never bargain away
+P003c | W | technically an artifact; sacrificing a seven-drop to bargain is absurd
+P003d | Y | cheap Clue artifact, ideal bargain fodder
+P003e | Y | makes Devil tokens that are good bargain fodder
+P003f | W | token maker, but five mana per 1/1 token
+C003 | wrong: graveyard-ability | missing: Treasure, Food or Clue tokens to bargain
+P004a | Y | targets own creature twice thanks to rebound
+P004b | Y | Aura that targets own creature, triggers valiant
+P004c | W | makes the equipped creature a Mouse; technicality, though equip also triggers valiant
+P004d | Y | Mouse lord, exactly the Mice it pumps
+C004 | wrong: - | missing: equipment with cheap equip costs to retarget each turn
+P005a | W | toughness 3 only makes a 3/3; wants much bigger toughness
+P005b | W | toughness 3 only makes a 3/3; wants much bigger toughness
+C005 | wrong: - | missing: creatures with toughness 5 or more, like walls
+P006a | W | toughness 3 gives modest mana
+P006b | Y | toughness 5 makes Adherent tap for five
+P006c | Y | repeatable pump soaks up the extra mana
+P006d | Y | repeatable activated abilities soak up the extra mana
+C006 | wrong: - | missing: creatures with toughness 5 or more
+P007a | Y | draws a card each time the Ring tempts you
+P007b | N | cares about opponents' Ring-bearers, not tempting you
+C007 | wrong: - | missing: sacrifice outlets to keep the stolen creature for good
+P008a | Y | flying lets the ninja connect for its damage trigger
+P008b | Y | flying lets it connect and draw cards
+C008 | wrong: - | missing: -
+P009a | W | +0/+2 adds no infect damage
+P009b | Y | +10/+10 trample on an infect creature kills outright
+P009c | Y | another infect creature to finish the poison count
+P009d | Y | evasive infect threat to finish the poison count
+C009 | wrong: - | missing: ways to make it unblockable or evasive; proliferate
+P010a | W | tokens only after nontoken creatures connect
+P010b | Y | token plus an artifact, both fodder
+P010c | Y | rewards sacrificing creatures or artifacts
+P010d | Y | pings whenever a creature dies
+P010e | Y | Germ token to sacrifice and an artifact
+P010f | W | an artifact, but a valuable rock you would not sacrifice
+C010 | wrong: - | missing: Treasure, Food or Clue makers as cheap artifact fodder
+P011a | Y | makes an attacker nearly unblockable for ninjutsu or connecting
+P011b | Y | flying gets the creature through
+P011c | Y | flier gets in unblocked for ninjutsu
+P011d | W | flier only appears after the Saga's fourth chapter
+C011 | wrong: - | missing: cheap unblockable or menace creatures to ninjutsu in for
+P012a | W | one +1/+1 counter, once
+P012b | Y | enters with several +1/+1 counters to proliferate
+C012 | wrong: - | missing: other counters to proliferate, like poison or loyalty
+P013a | Y | nonlegendary flier to copy
+P013b | Y | nonlegendary flier to copy
+C013 | wrong: - | missing: -
+P014a | W | untapped mana only for artifacts
+P014b | W | untapping gives extra instant mana, small gain
+P014c | Y | instant to cast on opponent's turn
+P014d | Y | instant to cast on opponent's turn
+C014 | wrong: - | missing: -
+P015a | Y | repeatable discard fills the graveyard
+P015b | W | only on a second spell in a turn
+P015c | W | discards two, but only as part of a board wipe
+P015d | Y | discards two and goes to the graveyard itself
+P015e | Y | repeatable self-mill
+P015f | W | only on a second spell in a turn
+C015 | wrong: - | missing: -
+P016a | Y | enters trigger recasts a spell each copy
+P016b | Y | enters trigger pings each copy
+C016 | wrong: - | missing: ways to untap the enchanted creature
+P017c | Y | extra land drops mean more Forests entering
+P017d | Y | puts extra lands onto the battlefield
+P017e | Y | green creature to pump
+P017f | Y | green creature to pump, double strike loves it
+C017 | wrong: - | missing: ramp that puts Forests onto the battlefield
+P018a | W | random four-card mill may bin it
+P018b | W | two-card mill rarely hits it
+P018c | Y | Vehicle to connect and return it
+P018d | Y | Vehicle to connect and return it
+P018e | Y | changeling counts as Assassin and Pirate
+P018f | Y | changeling counts as Assassin and Pirate
+C018 | wrong: - | missing: -
+P019a | Y | repeatable mill can fill graveyards with creatures
+P019b | Y | self-mill that dumps creature cards
+P019c | Y | repeatable self-mill
+P019d | Y | mill four fills the graveyard
+C019 | wrong: - | missing: big creatures worth reanimating
+P020a | W | conniving only when equipped creatures attack
+P020b | W | one Blood token, one discard
+P020c | W | small one-time dig; rarely bins it
+P020d | Y | repeatable mill and pays off creatures dying
+C020 | wrong: - | missing: sacrifice outlets; cheap creatures that die to trigger it
+P121a | Y | enters trigger taps a blocker every flicker
+P121b | W | enters trigger only looks at a hand
+C121 | wrong: - | missing: blue permanents for devotion
+P122a | Y | landcycling finds the needed basic
+P122b | Y | three-color mana rock
+P122c | Y | sac outlet that draws on its death
+P122d | Y | free sac outlet
+C122 | wrong: - | missing: flicker or bounce to reuse its enters trigger
+P123a | Y | flying lets it connect and copy itself
+P123b | Y | flying lets it connect and grow
+C123 | wrong: - | missing: -
+P124a | Y | flying token as an unblocked ninjutsu enabler
+P124b | Y | cheap flier to ninjutsu out
+P124c | Y | intimidate makes the attacker hard to block
+P124d | W | one-shot unblockability, then gone
+C124 | wrong: - | missing: -
+P125a | W | lifelink only with a +1/+1 counter
+P125b | W | gains only 1 life
+C125 | wrong: - | missing: -
+P126a | Y | fetches basics to fix
+P126b | W | Treasure only on connecting
+C126 | wrong: - | missing: -
+P127a | Y | flashback card worth discarding
+P127b | Y | returns from the graveyard after discard
+C127 | wrong: - | missing: madness cards
+P128a | Y | undying makes good sacrifice fodder
+P128b | Y | leaves a Treasure when sacrificed
+P128c | Y | drains whenever a creature dies
+P128d | Y | grows with each death
+P128e | W | tokens only by sacrificing artifacts
+P128f | W | tokens only when opponents' creatures die
+C128 | wrong: - | missing: -
+P129a | Y | explores on enter
+P129b | W | one Map token, one explore
+C129 | wrong: - | missing: -
+P130a | Y | dies with a mill trigger
+P130b | Y | death trigger empties hands
+P130c | Y | rewards creatures dying
+P130d | Y | rewards deaths and pumps this Vampire
+P130e | Y | token every turn that would die anyway
+P130f | W | tokens only when Goblins or Orcs attack
+C130 | wrong: - | missing: -
+P131a | Y | discarded artifact has a graveyard ability
+P131b | Y | disturb works after connive discards it
+P131c | Y | cheap instant to cast second
+P131d | W | X spell; rarely cheap enough as a second spell
+C131 | wrong: - | missing: -
+P132a | Y | a Lesson to spend the mana on
+P132b | Y | a Lesson to spend the mana on
+C132 | wrong: - | missing: -
+P133a | Y | unblockable mode lets it connect
+P133b | Y | unblockable mode lets it connect
+P133c | W | enters trigger needs opponents' cards in exile
+P133d | Y | loot enters trigger worth repeating
+C133 | wrong: - | missing: learn cards that can fetch it
+P134a | W | looting only when artifacts enter
+P134b | Y | surveil 3 fills graveyard types
+P134c | Y | mills three
+P134d | Y | repeatable mill
+C134 | wrong: - | missing: varied card types for the graveyard, like artifacts and enchantments
+P135a | Y | removal that makes Food
+P135b | Y | Food on enter
+P135c | Y | its named partner
+C135 | wrong: - | missing: a wide board of creatures to pump
+P136c | Y | the named card
+C136 | wrong: - | missing: -
+P137c | Y | artifact plus artifact token
+P137d | Y | artifact to turn on the bonus
+C137 | wrong: - | missing: -
+P138a | Y | Food and repeatable token copies to sacrifice
+P138b | W | a single Food
+P138c | W | expensive artifact you would not sacrifice
+P138d | W | artifact Vehicle, not fodder
+P138e | Y | repeated Treasures to sacrifice
+P138f | Y | repeated Clues to sacrifice
+C138 | wrong: - | missing: ways to sacrifice artifacts on demand
+P139a | Y | tempts you
+P139b | Y | tempts you
+C139 | wrong: - | missing: -
+P140a | Y | another Spirit
+P140b | Y | changeling counts as a Spirit
+C140 | wrong: - | missing: -
+P141a | Y | snow permanent
+P141b | Y | snow permanent
+P141c | Y | snow permanent
+P141d | Y | snow permanent
+C141 | wrong: - | missing: snow lands
+P142a | W | spends energy more than it makes
+P142b | Y | makes three energy
+C142 | wrong: - | missing: -
+P143a | W | artifact that rarely goes to the graveyard
+P143b | W | artifact creature that might die
+P143c | Y | Food every turn to sacrifice
+P143d | Y | Clue to sacrifice
+C143 | wrong: - | missing: -
+P144a | Y | Spirit card to return
+P144b | N | makes Spirit tokens, not Spirit cards
+C144 | wrong: - | missing: -
+P145a | Y | Elemental to find
+P145b | Y | Elemental to find
+C145 | wrong: - | missing: -
+P146a | Y | dies with a discard trigger
+P146b | Y | dies with a drain
+P146c | W | one token
+P146d | Y | a token every turn
+P146e | Y | rewards creatures dying
+P146f | Y | pings on every sacrifice
+C146 | wrong: - | missing: legendary creatures to sacrifice
+P147a | W | scry only if Ally
+P147b | W | one-shot scry 2
+P147c | W | carries counters but pays nothing off
+P147d | W | carries counters but pays nothing off
+C147 | wrong: - | missing: payoffs for +1/+1 counters
+P148a | W | evasive but shuffles back each turn
+P148b | Y | evasive flier to wear it
+P148c | W | one-shot flying
+P148d | W | one-shot menace
+C148 | wrong: - | missing: -
+P149a | Y | mills itself each attack
+P149b | Y | mills on attack
+P149c | W | five-drop but a weak reanimation target
+P149d | W | five-drop but a weak reanimation target
+P149e | Y | discards whole hand
+P149f | Y | repeatable discard
+C149 | wrong: - | missing: -
+P150a | Y | noncreature spell for the token
+P150b | Y | noncreature spell for the token
+P150c | Y | returns itself from the graveyard
+P150d | Y | dredge returns it
+C150 | wrong: - | missing: -
+P151a | Y | repeatable discard outlet
+P151b | Y | repeatable discard outlet
+P151c | W | loots only when creatures die
+P151d | Y | repeatable loot
+P151e | Y | repeatable mill
+P151f | Y | mills every turn
+C151 | wrong: - | missing: -
+P152a | Y | drains on deaths
+P152b | Y | tokens on sacrifice
+P152c | W | one Food
+P152d | Y | Treasure on each hit
+P152e | Y | dies with a draw trigger
+P152f | Y | leaves-play trigger is a board sweep
+C152 | wrong: - | missing: -
+P153a | Y | discard outlet and mill
+P153b | Y | repeatable mill
+P153c | Y | repeatable discard outlet
+P153d | Y | repeatable loot
+C153 | wrong: - | missing: -
+P154a | Y | cheap artifact spell
+P154b | Y | artifact spell
+P154c | Y | tapper to untap
+P154d | W | tap ability is very narrow
+C154 | wrong: - | missing: -
+P155a | N | steals permanents; Gonti wants spells cast from opponents' cards
+P155b | N | steals tokens; no spells you don't own
+P155c | Y | menace helps connect
+P155d | Y | flying helps connect
+C155 | wrong: steal | missing: effects that let you cast opponents' cards
+P156a | Y | Adventure card
+P156b | Y | Adventure card
+C156 | wrong: - | missing: -
+P157a | Y | casts from exile
+P157b | Y | plot casts from exile
+P157c | Y | cheap spell to enable top-deck play
+P157d | Y | spell to enable top-deck play
+P157e | W | surveil only with empty hand
+P157f | W | scry only for Dragons
+C157 | wrong: - | missing: -
+P158a | Y | artifact
+P158b | Y | free artifact
+C158 | wrong: - | missing: high-power creatures to station it
+P159a | Y | plays cards from exile
+P159b | Y | plays cards from exile
+P159c | Y | retrace casts from graveyard
+P159d | Y | discover casts from exile
+C159 | wrong: - | missing: -
+P160a | Y | enters trigger worth repeating
+P160b | Y | enters trigger worth repeating
+C160 | wrong: - | missing: -
+P161a | Y | dies with a trigger
+P161b | Y | dies with a trigger
+P161c | Y | two tokens to sacrifice
+P161d | Y | three tokens to sacrifice
+P161e | Y | rewards deaths
+P161f | Y | rewards deaths
+C161 | wrong: - | missing: -
+P162a | Y | flying helps connect
+P162b | Y | fear helps connect
+C162 | wrong: - | missing: ways to make the opponent lose life each turn
+P163a | N | snow permanent but no snow mana
+P163b | N | snow permanent but no snow mana
+C163 | wrong: - | missing: snow lands for snow mana
+P164a | Y | suspend casts from exile
+P164b | Y | foretell casts from exile
+P164c | Y | instant to recast
+P164d | Y | sorcery to recast
+P164e | Y | fills graveyard with spells
+P164f | Y | mills and is an artifact to recast
+C164 | wrong: - | missing: -
+P165a | Y | morph card
+P165b | Y | morph card
+C165 | wrong: - | missing: -
+P166a | W | scry only when copying an Aura
+P166b | W | scry 1 only with three basic types
+C166 | wrong: - | missing: -
+P167a | Y | mentor triggers twice
+P167b | Y | attack trigger twice
+C167 | wrong: - | missing: lots of mana to pay for extra combats
+P168a | Y | lifegain every creature cast
+P168b | Y | lifelink
+C168 | wrong: - | missing: -
+P169a | Y | mana rock fixing
+P169b | Y | Treasure fixing
+P169c | Y | free sac outlet
+P169d | Y | sac outlet
+C169 | wrong: - | missing: -
+P170a | Y | draws on sacrifice
+P170b | Y | pings on deaths
+P170c | Y | undying fodder
+P170d | Y | moves counters when it dies
+P170e | Y | token maker and fodder
+P170f | W | five mana per token
+C170 | wrong: - | missing: -

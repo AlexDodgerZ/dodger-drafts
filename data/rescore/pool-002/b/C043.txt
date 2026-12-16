@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C043-001 | 4 6 | devotion-B | 4-mana symmetric sweep sized by Swamps; in heavy black it kills nearly everything
+C043-002 | 4 5 | lessons | 2-mana 2/3 mana fixer; double mana for Lessons
+C043-003 | 4 5 | card:Arachnus_Web | 6-mana 5/7 reach is a big blocker; fetching Arachnus Web adds removal
+C043-004 | 2 5 | tribe-soldier | 4-mana 1/1 lord; Soldiers get +1/+2 and cost less, nothing alone
+C043-005 | 2 3 | artifacts | 2-3 mana hard counter; counterspells are weak here, artifacts make it cheaper
+C043-006 | 5 7 | tribe-pegasus|unicorn|horse | 4-mana 2/4 flier lifelink is solid alone; copies and pumps its tribes
+C043-007 | 5 5 | - | 3-mana sorcery 3 to any target plus a rummage: solid removal
+C043-008 | 7 8 | tribe-goblin|orc | 6-mana 6/6 trample shrinking their team every combat: a bomb; pumps Goblins and Orcs
+C043-009 | 5 6 | sac-outlet | 5-mana 4/4 leaving 2/2s and 1/1s: sticky value; better with an outlet
+C043-010 | 2 3 | artifacts | 5-mana 4/4 common, weak rate; can rebuy an artifact ETB
+C043-011 | 4 4 | - | 5-mana sorcery exile creature or enchantment: unconditional answer at high cost
+C043-012 | 4 5 | graveyard | 3-mana regrowth of any card or a tapped land: never dead, better with a good yard
+C043-013 | 3 5 | noncreature | 2-mana 3/3 that needs a noncreature card to discard; card disadvantage alone
+C043-014 | 5 6 | graveyard-ability | 2-mana saga: token, counter, then a growing attacker that eats graveyards
+C043-015 | 1 4 | death-trigger | turns every cast creature into a 2/2; only good with cheap death-trigger creatures
+C043-016 | 4 5 | graveyard | 3-mana instant mini-sweep of 1-toughness or regrow two creatures: flexible
+C043-017 | 6 7 | removal | 4-mana 4/4 menace giving wither and drawing off kills: strong alone
+C043-018 | 2 4 | big-creatures | 3-mana 1/4 that draws with power 8 on board; better with big creatures
+C043-019 | 2 4 | tribe-dinosaur | 3-mana 3/2; counters only on Dinosaurs
+C043-020 | 5 5 | - | 5-mana wrath, 3 when life is low: symmetric sweeper, good for a controlling deck
+C043-021 | 4 6 | tribe-human | 3-mana 2/2 that leaves a 2/2; Humans dying make more Zombies
+C043-022 | 5 5 | - | 3-mana 3/4 flier with a 1-damage upkeep: above rate
+C043-023 | 3 3 | - | 11-mana indestructible 11/11; rarely castable without ramp
+C043-024 | 3 3 | - | 3-mana instant two-target pump, cantrips with teamwork: fine trick
+C043-025 | 3 5 | big-creatures | 3-mana 0/1 making three mana for creatures; big jumps with big creatures
+C043-026 | 4 6 | graveyard | 3-mana 3/4 that shrinks your team; repeatable reanimation wants creature cards in yard
+C043-027 | 4 5 | mill | 2-mana instant counter or kill scaled by their yard; weak early, live late
+C043-028 | 4 5 | sac-outlet | 4-mana 2/4 reach that leaves a 2/4 reach: sticky blocker
+C043-029 | 4 6 | discard | 5-mana 4/3 haste uncommon; madness for 3 with a discard outlet
+C043-030 | 2 4 | gold | 2-mana instant +2/+2 per color; strong only on gold creatures
+C043-031 | 2 4 | spells | 7-mana sorcery tokens per noncreature card in yard; needs spells in the yard
+C043-032 | 5 8 | noncreature | 3-mana 2/2 prowess; every noncreature spell makes a Monk
+C043-033 | 4 4 | - | 5-mana 4/4 flash that grows when damaged: decent uncommon body
+C043-034 | 4 5 | multicolor | 6-mana 3/3 flier drawing two in a two-color deck; more with more colors
+C043-035 | 5 5 | - | 5-mana 4/3 flash flier or a three-counter sorcery; no gap: the flash grant is minor
+C043-036 | 7 8 | tribe-wraith | 7-mana 5/5 flier with undying, impulse draws on attack: bomb; more Wraiths more cards
+C043-037 | 3 4 | artifacts | 4-mana 3/4 common; 4/4 deathtouch with an artifact
+C043-038 | 1 3 | tribe-horror | 3-mana 1/4 that borrows artifact abilities for Horrors; usually blank
+C043-039 | 2 4 | tokens | 7-mana random symmetric permanents; better with a wide board of tokens
+C043-040 | 4 6 | extra-draw | 6-mana 4/4; team flying double strike needs a second draw each turn
+C043-041 | 2 4 | tribe-zombie | 3-mana instant team +1/+1; Zombies get +3/+3 kicked
+C043-042 | 2 4 | energy | 6-mana artifact making X/X tokens from energy; slow without energy sources
+C043-043 | 2 4 | counters | 3-mana instant cantrip proliferate; needs counters
+C043-044 | 3 5 | tribe-zombie | 5-mana symmetric edict each upkeep; one-sided with Zombies
+C043-045 | 2 4 | tokens, death-trigger | 2-mana 1/3 sorcery-speed draw outlet; wants fodder
+C043-046 | 2 4 | multicolor | 4-mana 2/2 in a two-color deck; draws three with more colors
+C043-047 | 4 5 | has:creature+mv<=2 | 2-mana instant modal: artifact edict, team pump, or reanimate a cheap creature
+C043-048 | 6 7 | tribe-wolf|werewolf | 4-mana 4/4 flash that makes wolves when idle: rare value; Wolf lord
+C043-049 | 4 6 | auras | 4-mana 2/4 double strike; Auras grant exalted
+C043-050 | 6 6 | - | 4-mana 3/3 flash flier that tucks a creature spell: a tempo two-for-one
+C043-051 | 5 5 | - | 1-mana mana creature making W: strong acceleration, below Elvish Mystic in flexibility
+C043-052 | 3 5 | big-creatures | 6-mana reanimation from any yard or a landcycler; better with fatties in yards
+C043-053 | 4 6 | creatures | 4-mana 2/2 anthem with squad copies at 6 and 8: strong late, scales wide
+C043-054 | 5 6 | tokens | 4-mana 4/4 with repeatable impulse-burn: strong rare; sac outlet with fodder
+C043-055 | 2 4 | tokens, artifacts | 2-mana 2/1 that grows by sacrificing; needs fodder
+C043-056 | 2 3 | spells | 2-mana 2/1 mana for instants and sorceries only
+C043-057 | 3 5 | graveyard | 5-mana two creature cards, one to hand, one hasty; needs creatures in yard, flashback repeats
+C043-058 | 3 5 | tokens | 1-mana 1/1 token maker; doubling tokens late with a wide board
+C043-059 | 3 3 | - | 3-mana uncounterable counter; counters are weak in this format
+C043-060 | 2 2 | - | 4-mana sorcery draw one with cipher: slow, often only one card
+C043-061 | 2 5 | tribe-shrine | 3-mana repeatable removal sized by Shrines; 1 damage alone
+C043-062 | 4 6 | tribe-hero | 4-mana 3/4 reach first strike, pings 1 on entry; Heroes add damage
+C043-063 | 2 4 | death-trigger | 2-mana 2/2 exploit making a Zombie; wants fodder that dies well
+C043-064 | 3 4 | colorless-mana | 3-mana 1/3 ramp with a slow draw sink
+C043-065 | 5 5 | - | 7-mana 6/3 flier with an adventure one-sided ping sweep: two-for-one top end
+C043-066 | 4 4 | - | 4-mana three -1/-1 counters to spread: kills small creatures, a two-for-one
+C043-067 | 3 4 | graveyard-ability | 3-mana discard one draw two plus a 1/1: card advantage
+C043-068 | 2 4 | sac-outlet | 5-mana 3/3 making deathtouch Rats on nontoken deaths
+C043-069 | 6 7 | evasion-granting | 7-mana 7/7 trample that copies itself on hit: bomb late
+C043-070 | 2 3 | tribe-fish|octopus|otter|seal|serpent|whale | 1-mana -4/-0 trick; cantrips with a sea creature
+C043-071 | 2 4 | creatures | 5-mana 3/3 that copies your creature spells for both players; better with good creatures
+C043-072 | 5 6 | discard | 5-mana 5/4 haste recastable from the yard: resilient threat
+C043-073 | 5 6 | top-manipulation | 6-mana wrath that tucks; 1-mana miracle with top control
+C043-074 | 3 4 | ramp | 5-mana 4/3; multikicker burn to face with extra mana
+C043-075 | 2 4 | enchantments | 3-mana 2/3 pumping on enchantment entries
+C043-076 | 3 5 | graveyard | 1-mana 1/1 flier tapping on entry; delirium taps every turn
+C043-077 | 2 5 | graveyard | 3-mana surveil engine that copies creatures once fifteen cards in yard
+C043-078 | 3 4 | tribe-dragon | 3-mana instant 2-damage sweep; one-sided with Dragons
+C043-079 | 3 4 | tribe-wizard | 4-mana 3/2 flier common; draws on death with another Wizard
+C043-080 | 5 6 | has:permanent+mv<=5 | 6-mana two free permanents with flashback: big card advantage
+C043-081 | 5 6 | etb | 5-mana clone that can re-copy each upkeep; ETB creatures add value
+C043-082 | 2 4 | graveyard | X regrowth of many cards; needs a full yard
+C043-083 | 3 4 | tribe-cat|dog | 2-mana 3/2; haste only for Cats and Dogs
+C043-084 | 7 7 | - | 7-mana walker that kills a creature then grows creatures; no gap: the -10 yard ultimate rarely fires
+C043-085 | 3 4 | ramp | X draw spell; 6 mana draws 4, better with extra mana
+C043-086 | 4 6 | graveyard | 4-mana reanimation; wants a big creature in the yard
+C043-087 | 4 4 | - | 5-mana Aura making an 8/8 that taps blockers, umbra armor protects it; works on any creature
+C043-088 | 2 2 | - | 4-mana tapped rock making two colors: slow ramp
+C043-089 | 2 4 | graveyard | 4-mana instant discard-hand draw by types in yard; needs a varied yard
+C043-090 | 4 5 | sac-outlet | 2-mana 2/1 that shocks a creature on death; an outlet aims it
+C043-091 | 3 3 | - | 2-mana signet making two colors: fine ramp and fixing
+C043-092 | 3 4 | creatures | 3-mana 2/3 mana creature gaining life on creature entries
+C043-093 | 2 2 | - | 1-mana shrink trick: kills in combat only
+C043-094 | 4 5 | lands-in-graveyard | 6-mana 4/3 with a 2-damage ETB; 4 mana with a land in the yard
+C043-095 | 5 7 | extra-draw | 5-mana 3/5 flier is solid; an edict on each second draw is a lock
+C043-096 | 2 5 | energy | 1-mana 3/4 that needs two energy; otherwise bounces itself
+C043-097 | 5 6 | has:creature+mv<=3 | 4-mana 4/3 trample returning a small creature: a two-for-one
+C043-098 | 5 6 | graveyard | 2-mana 2/2 that grows eating yards: strong mana sink
+C043-099 | 2 3 | extra-draw | 2-mana cantrip pump with trample; bigger with extra draws
+C043-100 | 3 3 | - | 3-mana 3/2 with impulse draw after attacking: common filler with upside

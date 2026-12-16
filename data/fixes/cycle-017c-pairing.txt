@@ -1,0 +1,10 @@
+Nether Traitor | needs+=sac-outlet needs+=tokens | pairing audit 017, all three auditors: it comes back when another creature of yours dies, so it wants outlets and creatures to die
+Splinter Twin | needs+=untap | pairing audit 017, all three auditors: ways to untap the enchanted creature
+Genku, Future Shaper | needs-=etb | pairing audit 017, A2: rewards permanents leaving, not creatures with enters triggers
+Shadow the Hedgehog | needs-=has:card+flash | pairing audit 017, A2: cares about creatures with flash only (has:creature+flash stays)
+Lorehold Archivist // Restore Relic | needs+=death-trigger | pairing audit 017, all three auditors: creatures and artifacts that die or sacrifice themselves
+Dragon Hatchling | needs-=devotion-R ps=3 | critic C02, cycle 017 (seed 630447): "{R}: +1/+0" wants red mana, not red permanents; the need started a devotion thread in an all-white pool
+Lorcan, Warlock Collector | needs-=tribe-warlock | critic C03, cycle 017: it makes the creatures it takes Warlocks itself; the Warlock line is not a request for Warlocks
+Draconic Visitor | needs-=treasure needs+=artifact-tokens | critic C01, cycle 017 (seed 175260): "if one or more artifact tokens would be created", any artifact token, not Treasure only
+Uurg, Spawn of Turg | needs+=lands-in-graveyard | critic C03, cycle 017: "power is equal to the number of land cards in your graveyard"
+Inkfathom Witch | needs-=evasion-granting needs+=evasion | critic C01, cycle 017: "each unblocked creature has base power and toughness 4/1" pays off creatures that already get through

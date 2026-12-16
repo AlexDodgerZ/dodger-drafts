@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C017-001 | 2 3 | graveyard-ability | 2-mana 1/3 artifact with surveil 2; plain blocker, yard payoffs use the surveil
+C017-002 | 2 3 | enchantments | Soft counter for 3, cheaper with an enchantment or Spirit; counters are weak here
+C017-003 | 1 3 | drain | Colorless land with a late haste grant; needs a deck that hits face to reach max speed
+C017-004 | 4 6 | evasion-granting | 4-mana 3/2 that makes Treasure on hits and spends it as removal; evasion keeps the engine going
+C017-005 | 2 3 | proliferate | 3-mana rock-like engine making a 9/9 every few turns at huge mana cost; slow but a real late threat
+C017-006 | 3 5 | mill | 4-mana */* that grows with a chosen graveyard; milling yourself makes it large early
+C017-007 | 3 3 | - | 3-mana sorcery two-for-one discard; real but low-impact card advantage
+C017-008 | 2 2 | - | 1-mana +2/+2 trick; pairing rarely exists, plain cheap pump
+C017-009 | 4 4 | - | 3-mana 2/1 vigilance that kills an artifact or enchantment, plus symmetric draw; flexible rare
+C017-010 | 1 3 | has:rune | 3-mana +1/+1 equipment alone; finding a Rune aura makes it a two-for-one
+C017-011 | 3 5 | graveyard | Expensive regrowth: X=2 for 5 mana returns two cards; with a stocked yard much stronger
+C017-012 | 2 5 | artifacts | 5-mana enchantment that draws only on artifacts entering; artifact-heavy decks make it an engine
+C017-013 | 3 4 | heroic | 4-color 4-mana 3/3; targeting spells copy to your team for a modest bonus
+C017-014 | 2 4 | tokens | 3-mana */* sized by creature count; a wide board makes it large
+C017-015 | 3 4 | has:town | Tapped dual that becomes a flying card-drawing vehicle very late; other Towns make it cheaper
+C017-016 | 2 3 | tribe-detective | +1/+2 equipment with a costly equip; Detectives equip for 1
+C017-017 | 6 6 | - | 4-mana 5/3 trample making Food and protecting creatures; strong rate alone
+C017-018 | 3 3 | - | 1-mana 2/2 with echo G; good aggressive rate early
+C017-019 | 3 4 | interaction | 3-mana 2/4 blocker with opponent mill; targeted interaction triggers it, mill rarely matters
+C017-020 | 4 4 | - | 4-mana 1/3 flier that draws on hits: slow but real card advantage
+C017-021 | 4 6 | landfall | 4-mana 3/3 that manifests dread on land drops; extra land drops make it a value engine
+C017-022 | 6 7 | sac-outlet | 5-mana 5/3 vigilance that exiles two creatures on death; sac outlets cash it in
+C017-023 | 1 4 | tribe-sliver | 3-mana 1/1 alone; Slivers get haste and a sac pump
+C017-024 | 5 6 | evasion-granting | 4-mana 3/3 deathtouch with disguise and growth on hits; evasion speeds the growth
+C017-025 | 4 4 | - | 4-mana instant top-of-library tuck of a tapped creature; the Dovin search is wrong for this pool
+C017-026 | 4 5 | graveyard | 4-mana 3/4 making Pest tokens, re-prepared by exiling yard creatures
+C017-027 | 3 3 | - | 3-mana 2/2 plus 1/1 Fractal; fractal want is wrong, it makes its own
+C017-028 | 2 4 | spells | 5-mana 2/2 regrowing an instant or sorcery; needs good spells in the yard
+C017-029 | 2 3 | sac-outlet | 1-mana 1/1 haste that impulses a card on death; sac outlet fodder
+C017-030 | 2 4 | tribe-hero | 5-mana 2/5 lifelink; Heroes with counters make walls
+C017-031 | 2 4 | sac-outlet | Three temporary haste 1/1s; with sac outlets it is fodder and damage
+C017-032 | 3 4 | spells | 2-mana 1/2 flying haste that discounts spells; spells deck uses it
+C017-033 | 1 3 | x-spells | Ritual that nets 2 red once; with X spells a burst finisher
+C017-034 | 2 3 | sac-outlet | 2-mana 1/1 deathtouch trader with minor graveyard hate
+C017-035 | 4 6 | multicolor | 6-mana sorcery making one or two 5/5s in two colors; more colors means more 5/5s
+C017-036 | 5 6 | lands-in-graveyard | 4-mana 5/5 with self-mill and later counters from yard; on-rate rare body
+C017-037 | 4 5 | spells | 4-mana 3/3 flying haste saga that recasts exiled spells; better with spells in yards
+C017-038 | 3 4 | sac-outlet | Raise dead adventure plus a growing equipment; deaths fuel the counters
+C017-039 | 4 4 | - | 6-mana 6/4 menace with lifegain and landcycling: flexible common
+C017-040 | 7 7 | - | 3-mana walker that kills X/1s and recurs creatures: strong; discard want is weak
+C017-041 | 4 6 | graveyard | 5-mana 2/2 flier that reanimates; with fat creatures in the yard it is strong
+C017-042 | 4 5 | etb | Clone with ninjutsu; best copying an ETB or flying threat
+C017-043 | 3 4 | counters | 4-mana 3/3 pinger that pays with -1/-1 counters on its own creatures; repeatable removal
+C017-044 | 3 5 | spells | 2-mana 2/1 haste that flashes back a spell; needs good spells in yard
+C017-045 | 2 4 | has:zombie | 4-mana 2/1 regenerator; Zombies in the deck give card advantage
+C017-046 | 3 4 | has:creature+saboteur+pow<=2 | 4-mana 3/1 flier with an unblockable grant for small saboteurs
+C017-047 | 3 4 | has:card+mv>=6 | 5-mana 3/1 cascade two-for-one; big spells gain cascade
+C017-048 | 3 4 | poison | 4-mana vehicle drawing a card, crew 3; poison support is minor
+C017-049 | 2 3 | tribe-goblin|orc | 1-mana first strike trick; Goblins add haste
+C017-050 | 6 7 | cast-from-exile | 5-mana walker making 3/2s each turn and discovering; casting from exile drains
+C017-051 | 5 5 | - | 4-mana instant exile any creature: clean answer at fair cost
+C017-052 | 3 4 | etb | 3-mana 2/2 flier that rebuys Spirits; ETB Spirits give value
+C017-053 | 3 3 | - | 5-mana 2/5 tapper; useful defensive common
+C017-054 | 5 6 | spells | 6-mana walker that burns for 4 each turn with red discards; spells in yard for the ultimate
+C017-055 | 4 4 | - | 6-mana 3-color 3/3 vigilance card engine; fixing only
+C017-056 | 3 3 | - | 2-mana +2/+2 trick that leaves a Clue; good common trick
+C017-057 | 2 2 | - | 3-mana 3/1 haste must-attack; weak common
+C017-058 | 4 6 | creatures | 4-mana 3/3 making all other creatures +3/+3 on defense; many creatures make it a wall builder
+C017-059 | 1 2 | big-creatures | Costly protection counter, free only for 7-power creatures
+C017-060 | 1 1 | - | Symmetric death-swap enchantment; little effect in a normal game
+C017-061 | 4 6 | tokens | 3-mana changeling mana sink pumping the team; tokens make it lethal
+C017-062 | 2 2 | - | 3-mana 1/4 defender that can counter a creature; weak common
+C017-063 | 5 5 | - | 4-mana 3/4 menace making Food and graveyard hate; no gap: it makes its own Food
+C017-064 | 5 5 | - | 5-mana sorcery destroy; the Liliana search is wrong for this pool
+C017-065 | 5 6 | spells | 4-mana 3/4 flying vigilance; spells copy with storm on hits
+C017-066 | 3 3 | - | 4-mana 3/3 afflict with firebreathing; filler common
+C017-067 | 2 3 | has:room | 2-mana 2/1 with a late mana-sink draw; weak common
+C017-068 | 5 6 | creatures | 4-mana 3/4 battle cry that converts damage into Mite tokens
+C017-069 | 4 4 | - | Untapped-ish dual land
+C017-070 | 3 3 | - | 2-mana trick that cantrips; flexible common
+C017-071 | 5 6 | poison | 2-mana instant bite: efficient removal; poison counter is a bonus
+C017-072 | 4 5 | sac-outlet | 5-mana 5/4 that draws when creatures die; sac outlets make it reliable
+C017-073 | 3 4 | auras | 3-mana 2/2 flier; enchanted it pings attackers
+C017-074 | 3 3 | - | 3-mana 2/2 flier with a small ETB pump; fine common
+C017-075 | 3 3 | - | Island that sometimes rebuys a spell; tapped usually
+C017-076 | 2 3 | spells | 1-mana 1/2 that becomes 2/2 haste with spells in yard
+C017-077 | 3 5 | evasion-granting | 7-mana 1/7 that kills anything it attacks if unblocked; evasion makes it lethal
+C017-078 | 3 5 | creatures | 3-mana anthem while life is high, lifegain on attack; wide decks want it
+C017-079 | 3 3 | - | 3-mana 1/1 flier cantrip; filler
+C017-080 | 2 2 | - | 1-mana save trick; narrow
+C017-081 | 4 5 | sac-outlet | 3-mana flash 3/1 with modes; with creatures leaving it grows
+C017-082 | 2 4 | planeswalkers | 3-mana 3/2 with a costly Jace sink; planeswalkers grow it
+C017-083 | 3 4 | treasure | 2-mana 2/2 that draws if Treasure paid
+C017-084 | 4 5 | tribe-eldrazi | 7-mana 6/8 making Scions each turn; Eldrazi in yard return
+C017-085 | 3 3 | - | 5-mana 4/5 that becomes menace later; filler common
+C017-086 | 2 4 | big-creatures | 6-mana sorcery double strike pump; finisher on a big creature
+C017-087 | 2 4 | landfall | 1-mana 0/1 that grows with land drops; extra lands make it big
+C017-088 | 3 4 | mill | 4-mana 2/2 raise dead; mill fills targets
+C017-089 | 2 4 | artifacts | 5-mana sorcery return an artifact or enchantment; needs good ones in yard
+C017-090 | 2 3 | multicolor | 2-mana fixer with a late 5/5; Temur colors wanted
+C017-091 | 4 5 | graveyard-ability | 3-mana 3/3 vigilance with surveil 2: good gold common
+C017-092 | 4 5 | mill | 4-mana 3/1 raise dead; milling sets up the target
+C017-093 | 4 4 | - | 7-mana 5/5 menace with backup or swampcycling; flexible common
+C017-094 | 4 5 | evasion-granting | 3-mana 3/1 sneak that draws on hits; evasion helps it connect
+C017-095 | 2 4 | evasion | Equipment that connives on hits; evasive carriers make it card advantage
+C017-096 | 3 3 | - | 2-mana 1/1 that grows on targeted kills; weak alone
+C017-097 | 5 6 | big-creatures | 4-mana 5/4 with lifegain on big deaths; more fat creatures add
+C017-098 | 3 4 | spells | Slow card advantage Class; cast-from-top rewards spells
+C017-099 | 2 2 | - | 2-mana 1/1 discard; low-impact
+C017-100 | 2 3 | counters | 2-mana 1/1 changeling plus a counter; counter decks like it

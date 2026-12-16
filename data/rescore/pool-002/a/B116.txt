@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B116-001 | 3 3 | - | 5-mana 2/5 vanilla flier: defensive common filler
+B116-002 | 4 5 | graveyard-ability | 5-mana 3/3 flier that loots: fair common; the discard fuels a graveyard deck
+B116-003 | 5 5 | - | 5-mana 4/3 flier that draws if you attacked: solid uncommon
+B116-004 | 3 4 | etb | 5-mana 3/3 flier that flickers another creature; needs enters triggers to gain anything
+B116-005 | 3 4 | graveyard | 5-mana 2/5 flier that draws by exiling two creature cards from the graveyard
+B116-006 | 8 8 | - | 5-mana 5/5 that turns a creature into a vanilla 2/2 on entry and every attack: rare bomb
+B116-007 | 6 6 | - | flash 3/3 flier that exiles their spell and later casts it free: tempo two-for-one
+B116-008 | 5 5 | - | 5-mana 1/3 flier that steals a creature after one hit: strong if it connects
+B116-009 | 3 3 | - | 5-mana 3/2 hexproof flier: evasive but small common
+B116-010 | 5 6 | noncreature | 5-mana 4/3 flier; noncreature spells pump the team
+B116-011 | 5 6 | has:creature+not:human | 5-mana 4/4 flier; mutating steals a noncreature artifact
+B116-012 | 5 6 | tokens | three bodies for 5 and a token copy on death; better tokens to copy raise it
+B116-013 | 8 9 | multicolor | 5-mana 5/5 flier with ward; domain digs more cards per hit with more basic types
+B116-014 | 6 7 | graveyard-ability | 5-mana 3/5 flier: draw three kicked at 7, or filter three; discards fuel a graveyard deck
+B116-015 | 3 4 | untap | 5-mana 2/2 flier drawing on untap; untap effects add cards
+B116-016 | 7 7 | - | 5-mana 4/4 tempo bounce that draws each turn your creatures connect: mythic value
+B116-017 | 5 5 | - | 5-mana 4/4 artifact that bounces their creature: tempo uncommon
+B116-018 | 4 4 | - | 5-mana 3/3 flier that doubles as a soft counter: flexible uncommon
+B116-019 | 4 4 | - | flash 3/3 flier for 5: solid common
+B116-020 | 7 7 | - | 5-mana 3/5 vigilance that taps to draw every turn: repeatable card advantage
+B116-021 | 4 5 | graveyard-ability | 5-mana 3/5 flier with surveil 2 or a warp hit; surveil feeds a graveyard deck
+B116-022 | 3 4 | extra-draw | 5-mana 2/4 flier; second draws pump it
+B116-023 | 7 8 | big-creatures | 5-mana 3/4 making a big Zombie from milled creatures each turn; big creatures make bigger Zombies
+B116-024 | 4 5 | graveyard-ability | 5-mana 3/4 flier that loots or islandcycles: flexible common
+B116-025 | 5 5 | - | 5-mana 4/4 vanilla flier: on-rate evasive threat
+B116-026 | 4 4 | - | flash 3/3 flier for 5: solid common
+B116-027 | 5 7 | spells | 3/3 prowess flier with scry; 2 mana after an instant or sorcery
+B116-028 | 4 5 | saboteur | 5-mana 3/5 flier or landcycling; lends flying to a hit-trigger creature
+B116-029 | 5 6 | card-draw | hand-sized flier that draws on hits; extra draws keep it big
+B116-030 | 6 7 | tapper | 4/5 Saga creature that stuns twice and draws per tapped enemy; tappers add draws
+B116-031 | 8 8 | - | 5-mana 5/4 flier bouncing their biggest creature then stunning three times: rare bomb
+B116-032 | 1 3 | tribe-wizard | 5-mana 1/3; exiling library cards with five Wizards barely matters even supported
+B116-033 | 3 4 | etb | 5-mana 3/3 bouncing a tapped creature; can rebuy your enters triggers
+B116-034 | 3 6 | tribe-sliver | 5-mana 3/3; every Sliver draws on combat damage
+B116-035 | 2 4 | tribe-sliver | 5-mana 3/3 vanilla alone; gives Slivers vigilance
+B116-036 | 5 6 | has:artifact+creature | clone of any creature; artifacts improvise its cost down
+B116-037 | 4 5 | card-draw | 5-mana hand-sized */4 that draws and taxes removal; extra draws grow it
+B116-038 | 5 5 | - | 5-mana 4/3 that double-stuns a blocker: tempo uncommon
+B116-039 | 3 6 | card:Teferi,_Timeless_Voyager | flash 3/3 for 5 alone; tutors its planeswalker
+B116-040 | 5 5 | - | flash 3/4 for 5 giving your creatures flash and holding their tricks to sorcery speed
+B116-041 | 3 5 | has:spirit | 5-mana 3/3 flier; Spirit or Arcane spells tap or untap a creature
+B116-042 | 7 7 | - | flash 5/5 with heavy ward for 5: hard-to-answer rare threat
+B116-043 | 2 5 | extra-draw | 9/9 stunned for nine turns; drawing on their turn makes Tentacles that untap it
+B116-044 | 7 8 | has:card+mv>=5 | flash 4/5 flier for 5: strong body; discounts big spells
+B116-045 | 2 4 | tap-ability | 5-mana 4/4 defender untapper; needs tap abilities to untap
+B116-046 | 7 8 | card:Rhoda,_Geist_Avenger | 5-mana 3/4 flier that taps a creature each combat; Rhoda adds a partner
+B116-047 | 4 6 | creatures, tokens | 5-mana 3/4 that pays 1 to draw when non-Humans enter
+B116-048 | 2 5 | opp-exile | 5-mana 2/5; regrowth needs opponent cards in exile
+B116-049 | 4 5 | spells | 4/3 that flies on spells or a tapped blue land: flexible uncommon
+B116-050 | 4 4 | - | 5-mana 3/5 flier or basic landcycling: flexible common
+B116-051 | 3 5 | artifacts | 5-mana 3/3 flier; affinity with artifacts makes it cheap
+B116-052 | 6 7 | etb | 5-mana clone of any creature that can re-copy each upkeep; better on enters triggers
+B116-053 | 5 6 | etb | morph clone that flips into any creature; reuses enters triggers
+B116-054 | 4 6 | graveyard, spells | 5-mana 3/4 that recasts a 4-or-less spell or artifact from the graveyard free
+B116-055 | 2 2 | - | 2/3 firebreather suspended for U: weak old common
+B116-056 | 3 3 | - | 5-mana 1/4 that bounces a creature: tempo but weak body
+B116-057 | 8 8 | - | flash 5/4 for 5 that counters a creature or artifact spell: rare two-for-one
+B116-058 | 9 9 | - | 5-mana 4/4 flier that tucks a nonland permanent and makes Spirits from library moves: mythic bomb
+B116-059 | 4 5 | graveyard-ability | 5-mana 3/4 flier with surveil 2; surveil feeds a graveyard deck
+B116-060 | 5 5 | - | 5-mana 3/4 flier, or 6 for a one-sided-ish mass bounce at the cost of a turn
+B116-061 | 3 5 | tribe-merfolk|wizard | 5-mana 3/3; kinship team flying needs Merfolk or Wizards on top
+B116-062 | 3 4 | noncreature | 5-mana 4/2 hexproof prowess
+B116-063 | 4 6 | enchantments | 5-mana 4/4 granting unblockability when enchantments enter
+B116-064 | 5 6 | noncreature | 5-mana 4/4 flier; noncreature spells blink blockers out for a turn
+B116-065 | 4 7 | interaction | 5-mana 2/3 that steals any creature you target; cheap targeting effects make it a bomb
+B116-066 | 4 4 | - | 5-mana 3/4 flier with scry 2: solid common
+B116-067 | 4 4 | - | flash 3/3 flier for 5: solid common
+B116-068 | 5 5 | - | 5-mana 4/3 flier with scry on hits: solid uncommon
+B116-069 | 4 5 | fliers | 5-mana 3/3 flier; pumps other fliers
+B116-070 | 4 4 | - | 5-mana 3/4 flier with a scry sink: solid common
+B116-071 | 4 5 | saboteur | 5-mana 3/5 that makes a creature unblockable each turn
+B116-072 | 2 2 | - | 5-mana 3/3, bigger only against Islands: below rate
+B116-073 | 3 6 | card:Mu_Yanling,_Celestial_Wind | 5-mana 2/4 flier alone; tutors its planeswalker
+B116-074 | 2 2 | - | 5-mana 3/9 vanilla: a wall that rarely attacks
+B116-075 | 5 5 | - | 3/3 flier plus a 2-mana scry-and-draw adventure: two-for-one common
+B116-076 | 4 6 | card:Okaun,_Eye_of_Chaos | 5-mana 1/4 drawing about a card a turn from coin flips; Okaun adds a partner
+B116-077 | 5 6 | tribe-octopus | 6-mana 3/3 tapper that taps all non-fliers for UUU; more Octopuses tap more
+B116-078 | 5 5 | - | 6-mana 4/3 flier with an impulse-draw sink: rare value
+B116-079 | 8 8 | - | 6-mana 4/5 that blinks, goes unblockable and shifts stats: nearly unanswerable
+B116-080 | 5 5 | - | 4/4 that bounces a nonland permanent, or evoke for 3: flexible common
+B116-081 | 6 7 | energy | 6-mana 6/4 flier that can bounce itself to dodge removal; more energy, more bounces
+B116-082 | 4 6 | card:Magnifying_Glass, card:Thinking_Cap | 6-mana 4/3 flier alone; fetches its two artifacts
+B116-083 | 4 5 | etb | 6-mana 2/5 flier that bounces a creature; can rebuy your enters triggers
+B116-084 | 8 9 | mill | 6-mana 5/4 flier that loots two on entry and attack, shrinking attackers by graveyard variety
+B116-085 | 6 6 | - | 6-mana 4/4 flier that bounces a creature: tempo two-for-one
+B116-086 | 5 6 | untap | 6-mana 4/5 flier cheating permanents off the top on untap; untaps add more
+B116-087 | 7 7 | - | 6-mana 3/4 that draws three a turn: overwhelming card advantage
+B116-088 | 6 7 | creatures | 6-mana 3/2 giving your team flying and grounding theirs; wider boards win faster
+B116-089 | 6 6 | - | 6-mana 4/6 flier with ward and scry 2: sturdy evasive finisher
+B116-090 | 6 7 | graveyard-ability | 6-mana 4/5 flier with a looting sink; discards feed a graveyard deck
+B116-091 | 3 4 | artifacts | 6-mana 4/4 hexproof; improvise with artifacts lowers its cost
+B116-092 | 4 5 | tribe-dragon | 6-mana 3/3 hexproof flier or megamorph; pumps other Dragons
+B116-093 | 4 4 | - | 6-mana 6/5 plus a 2-mana bounce adventure: two uses common
+B116-094 | 4 4 | - | morph flipping to make them skip an untap: a big tempo swing late
+B116-095 | 5 5 | - | 6-mana 5/5 flier that can shuffle away from removal
+B116-096 | 1 4 | poison | 6-mana 5/5 infect that can't attack until they are poisoned
+B116-097 | 5 6 | sac-outlet | 6-mana 5/4 flier with surveil 2 on death
+B116-098 | 3 3 | - | 6-mana 4/5 hexproof vanilla: below rate
+B116-099 | 2 4 | etb | 6-mana clone sized by differently named lands, small in a basic deck; copying enters triggers gives value
+B116-100 | 9 9 | - | 6-mana 4/6 flier drawing two for every card they draw: mythic bomb

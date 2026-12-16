@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+B010-001 | 2 4 | second-spell | 3-mana 2/2 below rate alone; grows and flies each turn you double-spell
+B010-002 | 4 5 | sac-outlet | 3-mana 2/1 that returns as a 4/3 when it dies: sticky two-bodies value, better with an outlet
+B010-003 | 3 4 | mill | 3-mana 2/2 flier that can't block; recursion needs the opponent to mill nonlands
+B010-004 | 3 4 | sac-outlet | 3-mana 2/2 menace that grows on turns a permanent leaves; outlets make it grow reliably
+B010-005 | 3 4 | food | 3-mana 2/2 flier at rate; scry 1 when you sacrifice Food or tokens is a small bonus
+B010-006 | 3 5 | connive, tribe-villain | 3-mana 2/2 flier is filler; connivers pump every Villain
+B010-007 | 6 7 | graveyard | 3-mana 3/3 deathtouch that reanimates on every attack: rare engine, better with fat graveyard targets
+B010-008 | 3 5 | tribe-assassin, card:Evie_Frye | 3-mana 3/2 alone; recasting Assassins and fetching Evie need the package
+B010-009 | 4 6 | tribe-human | 3 mana for 2/3 plus 1/1; more tokens from Human deaths, 13-life flip rarely happens
+B010-010 | 4 6 | graveyard, interaction | 3-mana 3/3; every targeted removal recasts a black spell from the yard
+B010-011 | 4 4 | - | no gap: evasion-granting is wrong, it flies on your turn; 2/4 flier draws 2 plus Treasures then switches sides
+B010-012 | 3 3 | - | 3-mana 7/2 vanilla: hits hard but trades with any 2-drop
+B010-013 | 3 4 | extra-draw | 1/3 deathtouch blocker with a 5-mana drain sink; cheap drain on big draw turns
+B010-014 | 3 6 | tribe-rat | 3-mana 3/3 toxic is ordinary alone; Rat-finding ETB and team toxic need Rats
+B010-015 | 2 4 | death-trigger, has:creature+tou>=4 | 3-mana 2/2 does little alone; drains when big-butt creatures die and grows from fodder
+B010-016 | 4 4 | - | 1/3 menace that steals a card per hit: real card advantage on a weak body
+B010-017 | 2 4 | tokens, artifacts | 3-mana 3/2 alone; flying attacks with spare fodder
+B010-018 | 3 3 | - | 3 mana for 2/1 lifelink plus a 1/1 Spirit: fair two bodies at common
+B010-019 | 3 5 | graveyard | 3-mana 2/3 alone; delirium flip is a creature kill
+B010-020 | 3 4 | tokens, death-trigger | 2/3 lifelink with a slow sac-to-draw; fodder turns it into card flow
+B010-021 | 5 6 | evasion-granting | 3-mana 3/3 deathtouch that steals a card on each hit; evasion makes hits reliable
+B010-022 | 3 4 | graveyard | 3-mana 2/2 with targeted discard; picks better with creatures in the yard
+B010-023 | 4 4 | - | 3-mana 2/2 that kills any blocker for BB: hard to block profitably
+B010-024 | 2 3 | sac-outlet | 3-mana 3/1 lifelink, weak body; symmetric mill on death is a small bonus with outlets
+B010-025 | 2 4 | colorless-mana | 3-mana 3/2 vanilla alone; {C} pump and menace make it a threat
+B010-026 | 3 3 | - | 3-mana 2/3 menace: on-rate common filler
+B010-027 | 2 4 | tokens, sac-outlet | BBB 2/4 alone; three deaths flips it into a symmetric edict lock that wants fodder
+B010-028 | 3 4 | sac-outlet | 3-mana 3/2 that passes a counter on death; outlets cash it in on demand
+B010-029 | 4 4 | - | 3-mana 3/1 intimidate with narrow G/W hand exile: aggressive evasive body
+B010-030 | 3 5 | tribe-zombie, sac-outlet | 2/3 that makes 2/2 Zombies after deaths; lord bonus and outlets add up
+B010-031 | 2 4 | graveyard | 3-mana 1/1 alone; large with a creature-full graveyard
+B010-032 | 2 3 | has:planeswalker+liliana | 3-mana 3/2 vanilla in practice; a Liliana gets loyalty
+B010-033 | 4 4 | - | 3-mana 2/1 flier plus a discard: evasive two-for-one at common
+B010-034 | 4 6 | sac-outlet | 3-mana flash 3/1 that can draw several after a combat or sacrifices
+B010-035 | 4 7 | sac-outlet | 2/3 lifelink alone; an outlet flips it into a reanimating planeswalker plus a Zombie
+B010-036 | 4 5 | removal | flash menace 2/3 for 3; Treasures after killing a creature
+B010-037 | 2 5 | artifacts | 3-mana 2/2 alone; artifacts to sacrifice give drains and free spells
+B010-038 | 2 4 | graveyard, tokens | effectively a 2/4 for 3; threshold plus fodder makes it a 4-power attacker
+B010-039 | 4 5 | tokens | 3-mana 2/3 with a flexible ETB (token, loot, menace); fodder unlocks the draw mode
+B010-040 | 6 7 | tribe-rat | 3-mana 3/3 that makes a Rat every turn: strong engine alone, graveyard hate with Rats
+B010-041 | 2 5 | tribe-zombie | 3-mana 2/3 alone; Zombie lord with menace
+B010-042 | 2 6 | tribe-zombie, graveyard | 3-mana 2/2 alone; lord plus Zombie recursion
+B010-043 | 2 2 | - | 3-mana 2/3 with scry 2: below-rate body, small smoothing
+B010-044 | 2 4 | legendary | 3-mana 2/3 artifact; returns legends late
+B010-045 | 1 5 | tribe-elf | 3-mana 1/1 alone; repeatable removal with Elves to discard and count
+B010-046 | 2 5 | tribe-goblin | 3-mana 2/2 alone; Goblin lord with regeneration
+B010-047 | 4 4 | - | 1/3 deathtouch blocker that turns life into counters on each creature: good alone, creatures want is generic
+B010-048 | 2 2 | - | 3-mana 1/1 flier with an awkward forced-attack trick: rarely matters
+B010-049 | 4 5 | ramp | X-body that drains X: a 3/3 drain 3 at six mana, scales with extra mana
+B010-050 | 4 5 | sac-outlet | 3-mana 4/4 that leaves Zombies; exiles itself when you kill something
+B010-051 | 4 6 | graveyard | 3-mana 3/3 that later replays a full graveyard turn
+B010-052 | 4 5 | lifegain | 3-mana 2/1 flying deathtouch; lifegain pumps it
+B010-053 | 3 3 | - | 3-mana 2/3, symmetric tutor for 3 life a turn: odd, tutoring both players
+B010-054 | 2 5 | lifegain | 3-mana 3/2 alone; drains with every lifegain
+B010-055 | 2 3 | tribe-zombie | 3-mana 3/3 that can't block alone
+B010-056 | 4 5 | graveyard-ability | 3-mana 5/5 costing a card; better discarding flashback or reanimation targets
+B010-057 | 4 4 | - | 3-mana 3/2 that makes a 2/1 each attack, dash to dodge sorcery removal
+B010-058 | 3 6 | tribe-assassin|mercenary|rogue | 3-mana 3/2 alone; tribe gets deathtouch and draw plus Treasure
+B010-059 | 3 5 | tribe-vampire | 3-mana 2/2 lifelink, convoke; Vampire lord
+B010-060 | 6 6 | - | 3-mana 5/5 flier; giving a card each turn is real but the rate wins races
+B010-061 | 2 4 | artifacts, treasure | 3-mana 2/2 alone; Treasure-paid spells draw cards
+B010-062 | 3 5 | reanimation | 4/4 for 3 costing a creature card; discard feeds reanimation
+B010-063 | 2 3 | graveyard-ability | 3-mana 2/2 afflict; discard pump is a cost unless graveyard cards benefit
+B010-064 | 4 5 | tokens | 3/1 plus symmetric edict: removal-ish, tokens make the edict one-sided
+B010-065 | 3 3 | - | 3-mana 1/2 flying deathtouch: good blocker, little offense
+B010-066 | 5 6 | sac-outlet | 3-mana 3/2 that draws for each nontoken death: steady card flow
+B010-067 | 3 3 | - | 3-mana 2/2 that trades for three discards if unblocked
+B010-068 | 2 4 | tribe-sliver | 3-mana 2/2; random discard shared by Slivers
+B010-069 | 3 5 | tokens | 2/3 for 3; exploiting a token gives a one-sided -1/-1 sweep
+B010-070 | 3 3 | - | 3-mana 2/1 flier: plain evasive filler
+B010-071 | 2 2 | - | 0/5 defender that cycles: wall with smoothing
+B010-072 | 3 5 | devotion-B | 3-mana 2/2; high devotion makes a team-wide unblockable haste turn
+B010-073 | 4 5 | sac-outlet | 3-mana 3/2 menace that rebuys creatures that died this turn
+B010-074 | 3 3 | - | 3-mana 2/2 with paid deathtouch: solid blocker
+B010-075 | 3 3 | - | 3-mana 2/1 that draws when attacking: card flow on a fragile body
+B010-076 | 3 5 | tribe-bat | 1/3 flying deathtouch alone; Bat team pump
+B010-077 | 4 6 | sac-outlet | 1/3 that draws once a turn when creatures die: card engine
+B010-078 | 1 5 | tribe-goblin|orc | 1/4 defender alone; Goblin/Orc attacks bring a 2/1 flier each turn
+B010-079 | 3 3 | - | 3-mana 2/2 that cashes into two cards: fine colorless value
+B010-080 | 1 4 | artifacts | 3-mana 2/2 alone; grows with artifacts dying
+B010-081 | 4 6 | lifegain, graveyard | 2/1 flier plus a 1/1 lifelinker; lifegain turns reanimate each turn
+B010-082 | 8 8 | - | no gap: sac-outlet is wrong, it goes to library bottom; 3-mana instant kill plus a 2/3 lifelink
+B010-083 | 2 3 | drain | 3-mana 2/3 pump sink; max-speed flashback draw needs drain
+B010-084 | 3 3 | - | 3-mana 1/3 deathtouch; counter removal is minor utility
+B010-085 | 2 2 | - | 3-mana 2/3 with an 8-mana team pump: filler, the creatures want is generic
+B010-086 | 1 5 | tokens | 3-mana 1/3 alone; drains each token leaving
+B010-087 | 2 5 | tokens, death-trigger | 3-mana 2/2 alone; free outlet that turns fodder into a lethal pump
+B010-088 | 4 6 | evasion-granting, fliers | 3-mana 3/2 ninja that steals cards on hits; evasive enablers
+B010-089 | 3 6 | card:Nazgûl | 1/2 deathtouch plus Ring tempt alone; copies grow all Wraiths
+B010-090 | 5 5 | - | 3-mana 3/3 flier for 3 life: efficient evasive beater
+B010-091 | 2 3 | graveyard-ability | 3-mana 3/1, mill 3 helps graveyard cards
+B010-092 | 4 5 | discard | slow symmetric creature-killer by mana value; dredge recursion with discard
+B010-093 | 4 6 | minus-counters | 1/4 wither blocker; with -1/-1 counters it steals dead creatures
+B010-094 | 3 3 | - | 3-mana 1/1 flying wither discarding on hits: fragile
+B010-095 | 3 4 | food | 3-mana 2/1 flier; scry from sacrificed Food or tokens
+B010-096 | 3 4 | discard | 3-mana 2/2 recurring blocker; discard outlets set it up
+B010-097 | 3 4 | artifacts, enchantments | 3-mana 3/2; deathtouch and menace with an artifact or enchantment
+B010-098 | 4 4 | - | 2/2 with a -1/-1 team sweep or a blitz draw: flexible
+B010-099 | 4 4 | - | 1/3 deathtouch, mobilize, surveil: strong common blocker and attacker
+B010-100 | 7 7 | - | 3-mana flying deathtouch lifelink, usually 3 power: wins races alone

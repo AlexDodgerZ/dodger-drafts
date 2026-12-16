@@ -1,0 +1,309 @@
+== Pegasus Charger
+is: fliers, evasion, first-strike
+needs: -
+why: Plain evasive two-drop. Nothing it wants beyond being in a deck that attacks.
+
+== Heroes' Hangout
+is: cast-from-exile, card-advantage, buff, modal, second-spell
+needs: -
+why: One mode is impulse draw and the other is a sorcery-speed pump with first strike. It's a cheap flexible spell that needs nothing.
+
+== Carnage, Crimson Chaos
+is: reanimation, recursion, etb, graveyard-ability, evasion
+needs: discard, has:creature+mv<=3
+why: The ETB needs a creature card with MV 3 or less in the graveyard. The returned creature gets sacrificed after it connects, so death-trigger and etb creatures in that range are the best targets. Mayhem lets you cast it from the graveyard after discarding it, so self-discard outlets make it better.
+
+== Wolfir Silverheart
+is: buff, wincon
+needs: has:creature+evasion
+why: +4/+4 on itself and its partner. Pairing with an evasive creature turns that creature into a fast clock. It needs some other creature to pair with, and any deck has those.
+
+== Old Thrush
+is: fliers, lifegain, etb, top-manipulation
+needs: -
+why: A colorless chump-blocking flier that sets up your next land draw. The land goes on top of the library, so it's smoothing, not ramp or card advantage.
+
+== Crater Hellion
+is: sweeper, interaction, etb
+needs: -
+why: A one-sided sweeper only if your other creatures have more than 4 toughness or are protected from noncombat damage (see Tajic). With echo it's a one-time sweeper. Flicker effects would reuse the ETB, but that's already covered by etb.
+
+== Chittering Harvester
+is: edict, removal, interaction
+needs: has:creature+mutate
+why: The mutate trigger is an edict, so it gets past hexproof and indestructible. Mutating onto it needs a non-Human creature you own, which most decks have. Other mutate cards trigger it again.
+new: edict = makes an opponent sacrifice a creature of their choice; sources: text "sacrifices a creature" / "each opponent sacrifices"; use: child of removal, the removal that beats hexproof, ward and indestructible threats. Lets the engine offer an answer to the opponent bombs it knows those keywords protect
+
+== Curiosity
+is: auras, saboteur, extra-draw, card-advantage
+needs: evasion
+why: Draws a card each time the enchanted creature connects. Alex's ruling is that it's a saboteur source. It needs an evasive creature to carry it.
+
+== Unlicensed Hearse
+is: opp-exile, vehicles
+needs: has:creature+pow>=2
+why: Graveyard hate that grows a little each turn. Crew 2 needs a creature with power 2 or more. It also answers decks built on graveyard and reanimation.
+
+== Rite of the Moth
+is: reanimation, recursion, graveyard-ability
+needs: graveyard, discard, big-creatures
+why: Reanimation twice thanks to flashback. It wants a big or high-value creature in the graveyard, put there by self-mill or discard.
+
+== Nissa, Resurgent Animist
+is: ramp, fixing, card-advantage
+needs: landfall, tribe-elf|elemental
+why: Every land drop makes any-color mana. The second landfall in a turn digs for an Elf or Elemental, so it needs extra land drops (fetches, land ramp) and enough Elves and Elementals in the library to hit.
+
+== Voidstone Gargoyle
+is: fliers, evasion, name-lock, interaction
+needs: -
+why: A 5-mana 3/3 flier that shuts off one named nonland card: a bomb, a planeswalker or an equipment. That's soft interaction and it only matters against one card.
+new: name-lock = chooses a nonland card name and stops or taxes that card's spells and abilities; sources: text "choose a nonland card name" / "card name"; use: child of interaction, a narrow hoser; the engine should count it as weak interaction in draft (one-of at most)
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv<=1, sac-outlet
+why: Every end step it brings back a one-drop creature. It's best with a sac outlet and one-drops that have death triggers or ETBs, which together make a repeating loop.
+
+== Binding Negotiation
+is: opp-discard, interaction
+needs: -
+why: A Thoughtseize-style hand attack. The rider about exiled cards hits foretell, plot and adventure cards. It targets an opponent, so it also commits a crime.
+
+== Kitnap
+is: steal, auras, tapper, interaction
+needs: -
+why: Mind Control that comes in tapped and stunned unless you give the gift. Nothing it needs.
+
+== Kor Duelist
+is: double-strike
+needs: equipment
+why: Needs equipment to turn on double strike, and grows into a real threat with buffing equipment.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Gets bigger with every other creature and artifact on the battlefield. A go-wide or artifact-token deck makes it a large body.
+
+== Commanding Presence
+is: auras, buff, saboteur, tokens, first-strike
+needs: evasion
+why: An aura with a combat-damage trigger that makes a token each hit. It needs an evasive creature to connect reliably.
+
+== Goblin Turncoat
+is: sac-outlet
+needs: has:goblin|goblin_token+sacrifice
+why: Alex's example. A typed sac outlet that wants Goblin fodder to keep regenerating.
+
+== Paladin en-Vec
+is: first-strike
+needs: -
+why: Protection from black and red is read from Scryfall. It's a solid aggressive three-drop that needs nothing.
+
+== Obelisk of Naya
+is: ramp, fixing
+needs: -
+why: Tri-color mana rock.
+
+== Rowdy Snowballers
+is: tapper, interaction, etb
+needs: -
+why: Taps and stuns a blocker or attacker. It also commits a crime because it targets an opponent's creature.
+
+== Bark-Knuckle Boxer
+is: expend
+needs: -
+why: Becomes indestructible once you've spent four mana on spells in a turn. It's an efficient two-drop either way. Expend cards want each other and want turns where you cast two spells or one big one.
+new: expend = has a "whenever you expend N" trigger; sources: text "expend"; use: like with like. Decks with several want cheap instants/flash and mana sinks to reach the threshold
+
+== Thoughtcutter Agent
+is: drain, tap-ability, activated-ability
+needs: -
+why: Repeatable 1-point drain that also reveals the opponent's hand. It targets a player, so it can commit a crime every turn for crime payoffs.
+
+== Slickshot Vault-Buster
+is: crime, high-toughness, vigilance
+needs: interaction
+why: A 1/4 wall that turns into a 3/4 attacker on turns you target an opponent or their stuff.
+
+== Staunch Shieldmate
+is: high-toughness
+needs: -
+why: A vanilla 1/3 for one. It's a plain card.
+
+== Karona's Zealot
+is: morph, removal, high-toughness
+needs: -
+why: When it's turned face up, damage dealt to it that turn goes to target creature instead. That works as a combat removal trick.
+
+== Professor Hulk
+is: saboteur, extra-draw, card-advantage, evasion, wincon
+needs: buff, evasion-granting
+why: Draws as many cards as the damage it deals to a player. Pump and evasion granting turn each hit into a big refill.
+
+== Artist's Talent
+is: discard, graveyard, cost-reducer, damage-amp
+needs: noncreature, burn, drain
+why: Level 1 rummages on every noncreature spell, level 2 makes noncreature spells cheaper, and level 3 adds 2 to every burn or drain. It's a build-around for spell-heavy burn decks.
+new: cost-reducer = makes other spells you cast cost less (by type, tribe or color); sources: text "spells you cast cost {N} less"; use: like with like for spell or tribal decks; pairs with the card group it discounts (noncreature, tribe)
+new: damage-amp = increases noncombat damage your sources deal; sources: text "deals that much damage plus"; use: needs burn and drain, and turns many small pings into a wincon
+
+== Conclave Cavalier
+is: death-trigger, tokens, vigilance
+needs: -
+why: Leaves two 2/2s behind, so it's ideal sacrifice fodder and good value against removal.
+
+== Lizard Blades
+is: equipment, double-strike
+needs: big-creatures
+why: Double strike is worth the most on high-power creatures or ones that carry pump.
+
+== Earthbending Student
+is: etb, counters, land-creatures, high-toughness
+needs: land-creatures
+why: Earthbend turns a land into a hasty creature that comes back when it dies. The static gives land creatures vigilance, so it wants more earthbend, awaken or manland effects.
+new: land-creatures = turns lands into creatures or is a creature land (earthbend, awaken, animate-land, manlands); sources: text "earthbend" / "awaken" / "becomes a ... creature ... that's still a land"; use: like with like. Payoffs that care about land creatures need it, and it pairs with landfall because animated lands that die return
+
+== Void Maw
+is: opp-exile, evasion
+needs: removal
+why: Every creature that dies gets exiled under it, which fuels its +2/+2 pumps. It hoses opposing death triggers and recursion, but it shuts off your own death-trigger cards too.
+
+== Temporal Extortion
+is: extra-turn
+needs: -
+why: An extra turn, or the opponent pays half their life to stop it. Either way it pushes damage. It belongs in an aggressive deck.
+new: extra-turn = takes an extra turn; sources: text "take an extra turn"; use: like with like. Strongest with attack triggers and an aggressive board, so a deck that has one may want a second
+
+== Liesa, Forgotten Archangel
+is: fliers, lifelink, recursion, opp-exile
+needs: sac-outlet, death-trigger
+why: Your nontoken creatures come back to hand when they die. With sac outlets and death-trigger or ETB creatures that makes a value loop, and it also stops the opponent's death triggers.
+
+== Patchwork Beastie
+is: delirium, mill, graveyard
+needs: graveyard
+why: A 3/3 for one that can't attack or block until delirium is on. It mills itself toward delirium, but wants more self-mill and noncreature card types going to the graveyard.
+new: delirium = wants four or more card types among cards in your graveyard; sources: text "Delirium" / "card types among cards in your graveyard"; use: like with like. Needs graveyard fillers and a mix of card types (lands, artifacts, enchantments, instants), not only creatures
+
+== Frost Trickster
+is: tapper, freeze, fliers, etb, interaction
+needs: -
+why: Taps a creature and keeps it tapped through the opponent's next untap step. It's a tempo flier.
+new: freeze = stops a permanent from untapping during its controller's next untap step; sources: text "doesn't untap during its controller's next untap step"; use: needs tapper when it only freezes (Fogwalker), so the engine should offer tappers together with freeze cards
+
+== Tyranid Prime
+is: counters, counter-giver
+needs: creatures, big-creatures
+why: Evolve on every creature you control rewards casting creatures that get bigger as the curve goes up. It gives counters to many bodies.
+
+== Concentrated Fire
+is: removal, burn, interaction
+needs: -
+why: Plain creature burn.
+
+== Defender en-Vec
+is: high-toughness, time-counters
+needs: -
+why: A 2/4 that can prevent 8 damage in total, so it's a temporary wall and protector. Fade counters are a kind of time counter.
+
+== Fog Elemental
+is: fliers, evasion
+needs: -
+why: A 4/4 flier for three that's gone after one combat. It amounts to a removal spell or an attack spell.
+
+== Iron Golem
+is: vigilance
+needs: -
+why: A 5/3 colorless beater that must attack or block. It's a plain card.
+
+== Willbender
+is: morph, interaction
+needs: -
+why: When it's turned face up it redirects a single-target spell or ability, which works like a hidden counterspell.
+
+== Wingbeat Warrior
+is: morph, fliers, combat-trick
+needs: -
+why: Its unmorph trigger gives first strike as a combat trick, and it's an evasive body after that.
+
+== Nath's Elite
+is: lure, counters, top-manipulation
+needs: -
+why: All creatures able to block it must block it, so it soaks up the whole defense while the rest of the team gets through. Clash is small top manipulation.
+new: lure = forces creatures to block it (lure effects); sources: text "All creatures able to block ... do so" / "must be blocked"; use: pairs with deathtouch (has:creature+deathtouch on the lure body, or deathtouch givers) and go-wide alpha strikes
+
+== Invasion of Tolvada // The Broken Sky
+is: reanimation, recursion, transform, tokens, buff, lifegain, fliers
+needs: -
+why: Returns any nonbattle permanent from your graveyard. The flipped side is a token engine with an anthem and lifelink for tokens, so other token makers make it better.
+
+== Urza's Blueprints
+is: extra-draw, card-advantage
+needs: -
+why: A slow repeating draw engine. Echo makes it cost 12 mana over two turns.
+
+== Anticipate
+is: top-manipulation, card-advantage
+needs: -
+why: Cheap instant-speed card selection.
+
+== Sage Aven
+is: fliers, etb, top-manipulation
+needs: -
+why: A defensive flier that arranges the top of your library.
+
+== Ramosian Sky Marshal
+is: tutor, mana-sink, tap-ability, fliers
+needs: tribe-rebel
+why: Rebel chain. For 7 mana it puts a Rebel with MV 6 or less into play, so it needs Rebel permanents in the deck to fetch.
+
+== Tajic, Legion's Edge
+is: counter-giver, haste, attack-trigger, buff
+needs: has:creature+pow<=2, sweeper
+why: Mentor wants smaller attackers alongside it. It prevents noncombat damage to your other creatures, which turns damage sweepers like Crater Hellion into one-sided ones.
+
+== Nogi, Draco-Zealot
+is: cost-reducer
+needs: tribe-dragon
+why: Discounts Dragons, and with three Dragons it becomes a 5/5 flier when it attacks.
+
+== Morbid Curiosity
+is: extra-draw, card-advantage
+needs: death-trigger, has:creature+mv>=4
+why: It draws as many cards as the sacrificed permanent's MV, so it wants a high-MV creature or one that leaves value when it dies. Cheap tokens are poor fodder.
+
+== Skyseer's Chariot
+is: vehicles, name-lock
+needs: has:creature+pow>=2
+why: A cheap 3/3 flying vehicle that taxes one named card's activated abilities. Crew 2 needs power 2.
+
+== Fogwalker
+is: freeze, evasion, etb, high-toughness
+needs: tapper
+why: Freezing only matters if the target is already tapped, so it wants tappers or an opponent who attacked. Otherwise it's a skulk 1/3.
+
+== Spiral into Solitude
+is: removal, auras, interaction, minus-counters
+needs: -
+why: Pacifism that you can later upgrade to exile by blighting one of your own creatures. Creatures that don't mind -1/-1 counters help, but it doesn't need them.
+
+== Netcaster Spider
+is: reach, high-toughness
+needs: -
+why: Anti-flier blocker. It's a plain card.
+
+== Wall of Junk
+is: defender, high-toughness
+needs: -
+why: A colorless 0/7 that goes back to hand after it blocks. It's a pure stall card.
+
+== Arco-Flagellant
+is: tokens, indestructible
+needs: -
+why: Squad turns spare mana into copies, which works as a mana sink at cast time. It can't block and pays life for indestructible, so it's an aggressive card.
+
+== Heirloom Mirror // Inherited Fiend
+is: discard, graveyard, mill, extra-draw, card-advantage, transform, opp-exile
+needs: -
+why: A rummage-and-mill engine that flips into a flier that grows by eating graveyard creatures. It's a discard outlet for madness or flashback cards.

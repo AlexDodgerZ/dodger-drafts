@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C031-001 | 5 5 | - | 4-mana sweeper that usually kills every creature; symmetric, but a rare board reset is a real out to bombs
+C031-002 | 3 4 | graveyard-ability | 5-mana counterspell that cantrips; counters are weak here, self-mill 3 is a small bonus for graveyard cards
+C031-003 | 4 4 | - | 5-mana sorcery 5 damage or artifact kill; slow but modal removal that hits most creatures
+C031-004 | 3 5 | has:planeswalker+bolas | 2-mana 2/1 flier is fine alone; the removal rider needs a Bolas planeswalker
+C031-005 | 3 5 | tokens | 5-mana 3/3 whose ETB damage scales with your board; wide decks make it a big burn spell
+C031-006 | 5 5 | - | 5-mana instant kill nonblack plus a card; expensive but a clean two-for-one at uncommon
+C031-007 | 2 2 | - | 4-mana 4/3 vanilla common, below the vanilla test
+C031-008 | 4 6 | graveyard | 7-mana instant reanimation with big counters and a drain; needs a good creature in the yard
+C031-009 | 3 4 | discard | 4-mana 5/3 that must attack; madness with a discard outlet makes it a cheap threat
+C031-010 | 3 3 | - | X spell that splits value across treasures, cards and pings; mediocre rate, ramp alone opens no gap
+C031-011 | 3 3 | - | 4-mana 4/3 trample common, on-curve body with one keyword
+C031-012 | 5 7 | card:Legion_Angel | 4-mana 4/3 flier is good alone; with copies each one fetches the next for card advantage
+C031-013 | 4 6 | spells | 5-mana enchantment making a 2/3 vigilant flier per spell each turn; spell-heavy decks make several
+C031-014 | 3 4 | drain | 3-mana 2/3 with a pump sink; max speed adds a late card draw
+C031-015 | 5 7 | sac-outlet | 5-mana saga steals two creatures, pumps, then fights; with a sac outlet the theft becomes permanent removal
+C031-016 | 3 4 | mill | 1-mana raise dead, kicker returns two; better with creatures already in the yard
+C031-017 | 4 5 | tokens | 3-mana */5 that is big on a full board and makes tokens late; tokens grow it
+C031-018 | 5 6 | sac-outlet | 6-mana 7/2 that returns whenever it dies; sacrifice outlets make it a repeatable engine
+C031-019 | 5 6 | creatures | Unconditional instant kill at 5, convoke often makes it cost 2 or 3 on a wide board
+C031-020 | 5 6 | spells | Rare MDFC: Nassari steals opponent cards every upkeep; Uvilda side wants instants and sorceries
+C031-021 | 1 2 | sac-outlet | Steals artifacts for a turn; in Limited the opponent rarely has artifacts worth taking
+C031-022 | 2 3 | vehicles | 1-mana 1/1 drain on tap; crewing and tap effects add drains
+C031-023 | 2 6 | artifacts | Needs an artifact to sacrifice and a good artifact to fetch; dead alone, strong in artifact decks
+C031-024 | 3 4 | graveyard-ability | 3-mana draw two at 2 life; self-mill is a bonus for graveyard cards
+C031-025 | 3 4 | artifacts | 1-mana +2/+2 trick, +4/+4 with metalcraft
+C031-026 | 2 2 | - | 1-mana tapped land fetch; minor fixing, costs a card
+C031-027 | 8 9 | landfall | 6-mana 6/6 flier mythic that exiles a permanent per land drop; extra land drops make it a one-sided wipe
+C031-028 | 5 6 | equipment | 2-mana instant 3 damage to a creature; Equipment adds 2 to face
+C031-029 | 5 6 | fliers | X sweeper on nonfliers that scales to artifact wipe and an 8/8; your fliers survive it
+C031-030 | 3 5 | spells | 5-mana saga regrowing an instant and a sorcery then copying; needs good spells in the yard
+C031-031 | 4 4 | - | Common 6-mana 4/4 firebreather with mountaincycling; never dead, mana sink late
+C031-032 | 2 6 | multicolor | 9 mana alone; cast for WUBRG in a five-color deck it is a trampling 5/5 drawing two a turn
+C031-033 | 6 6 | - | 4-mana 1/1 shadow that becomes Control Magic next turn; nearly unblockable permanent theft
+C031-034 | 2 2 | - | 5-mana 1/5 flier or a morph; defensive and overcosted
+C031-035 | 2 2 | - | 3-mana 2/2 that untaps a land; slow ramp on a weak body
+C031-036 | 3 4 | has:treefolk | Painland-style Forest making three colors; enters untapped only with a Treefolk
+C031-037 | 2 2 | - | Slow mill-the-opponent engine; no gap: the graveyard want is wrong, it mills the opponent
+C031-038 | 3 3 | - | 4-mana 4/4 common with minor lifegain; vanilla-test body
+C031-039 | 3 4 | sac-outlet | 4-mana 2/2 fear with persist; sticky evasive threat, sac outlets reuse it
+C031-040 | 2 3 | tribe-pirate | 3-mana 3/3 that can't block; menace with another Pirate
+C031-041 | 2 5 | artifacts | 2-mana 1/3 alone; with three artifacts pumps the team each turn
+C031-042 | 1 5 | artifacts | Saga that does nearly nothing without artifacts; with them draws and burns
+C031-043 | 2 4 | tokens | 2-mana 1/1 that grows by tapping two creatures or artifacts; needs a wide board
+C031-044 | 3 3 | - | 3-mana 2/1 flier, sometimes 3/2, with plot; no gap: plot is its own mechanic
+C031-045 | 4 4 | - | 5-mana instant 5 damage; expensive but kills almost anything
+C031-046 | 5 5 | - | 4-mana Equipment drawing a card every upkeep; strong card advantage, risk of giving it away
+C031-047 | 3 4 | sac-outlet | 4-mana 2/2 flier with wheel on ETB and death; outlets refill the hand
+C031-048 | 3 3 | - | 3-mana 2/1 flier with a defensive sink
+C031-049 | 5 6 | counters | 2-mana rare: Abzan mode grows and evades every attack; counters decks can pick card draw
+C031-050 | 4 5 | graveyard | Free draw-two discard-two; filling the yard is a bonus for graveyard decks
+C031-051 | 3 4 | evasion-granting | 2-mana 2/1 ninja that loots or draws on hit; evasive attackers enable ninjutsu
+C031-052 | 7 8 | opp-mill | 6-mana 5/5 intimidate that reanimates the opponent's dead; their filled graveyard is extra value
+C031-053 | 1 4 | tribe-dinosaur | 1-mana 1/1; double strike with a Dinosaur
+C031-054 | 3 4 | discard | Tapped three-color land; mayhem replays it after discard
+C031-055 | 2 3 | tokens | 8-mana dig for two creatures; bargain puts them in play
+C031-056 | 4 5 | creatures | 6-mana instant alpha strike with flying and double strike; wins on a wide board
+C031-057 | 4 5 | discard | 4-mana 4/3 vigilance that buys itself back; discard puts it in the yard
+C031-058 | 4 4 | - | 4-mana 3/4 or cheap mutate pump; no gap: non-Human targets are common
+C031-059 | 4 5 | graveyard-ability | 3-mana rare looting every turn; discards fuel graveyard cards
+C031-060 | 3 4 | mill | 3-mana 2/3 lifelink with disturb; self-mill gives the disturb side
+C031-061 | 4 5 | attack-trigger | 5-mana extra combat with retrace; attack triggers double up
+C031-062 | 2 2 | - | 3-mana 1/4 defender that fetches two lands later
+C031-063 | 3 3 | - | 4-mana 2/3 with enchantment removal on ETB and haunt; narrow
+C031-064 | 2 3 | saboteur | Symmetric wheel with cipher; cipher wants an unblocked attacker
+C031-065 | 4 4 | - | 2-mana 1/4 that blocks well and pumps to attack; strong hybrid common
+C031-066 | 2 4 | evasion-granting | 3-mana 1/3 that draws on hit; needs evasion to connect
+C031-067 | 1 5 | tokens | Needs four creatures to sacrifice; with tokens it becomes repeatable pings
+C031-068 | 6 7 | tribe-kraken|leviathan|merfolk|octopus|serpent | 6-mana 6/6 ward that bounces most creatures; sea creatures avoid it and draw
+C031-069 | 6 7 | tribe-merfolk | 5-mana 4/4 flier conniving each combat; merfolk gain flying
+C031-070 | 3 4 | artifacts | 3-mana 2/3 loot-two, deathtouch on your turn; artifacts make it pure card draw
+C031-071 | 4 5 | graveyard-ability | 2-mana instant bounce any nonland permanent; self-mill is a bonus
+C031-072 | 2 2 | - | 4-mana sorcery 3/3 token; plain
+C031-073 | 5 6 | evasion-granting | 3-mana 3/3 deathtouch rare stealing cards on hit; evasion turns on the card advantage
+C031-074 | 4 4 | - | 4-mana instant pick two of three; solid card advantage
+C031-075 | 3 3 | - | 5-mana 5/4 that flips to menace; on-rate body
+C031-076 | 3 4 | saboteur | 1-mana trick, +1/+3 flying and scry; saves creatures, flying lets a saboteur connect
+C031-077 | 2 4 | sac-outlet | Threaten effect; with a sac outlet it is removal
+C031-078 | 5 6 | tribe-sliver | 3-mana 2/2 that sacrifices for repeatable Vindicate; other Slivers add uses
+C031-079 | 3 4 | attacks-alone | 2-mana enchantment tapping a blocker every lone attack; more rewards stack
+C031-080 | 4 5 | tribe-nephilim | 4-mana 4/4 four-color body that tutors another Nephilim
+C031-081 | 2 2 | - | 3-mana 1/3 flier with scry 1; filler
+C031-082 | 3 4 | mill | 2-mana gain and rummage-draw with flashback; self-mill gives the flashback
+C031-083 | 3 4 | etb | 2-mana dig for a cheap permanent; recast by bouncing an ETB creature
+C031-084 | 4 5 | evasion-granting | Adventure makes three 2/2s for 7 then a 1/2; evasion turns on the artifact or enchantment kill
+C031-085 | 1 1 | - | 1-mana 1/1 granting first strike; useless
+C031-086 | 2 4 | counters | 2-mana 1/1 flier proliferating on hit; needs counters to grow
+C031-087 | 2 3 | saboteur | 2-mana Aura +1/+1 menace that recurs; best on a saboteur
+C031-088 | 6 7 | tokens | Flash anthem +2/+2 at rare; ambushes blockers and grows wide boards
+C031-089 | 4 6 | tokens | 4-mana 2/4 flier mythic; ten permanents unlocks card draw and drain each turn
+C031-090 | 3 6 | graveyard | 4-mana 1/1 repeatable reanimation; needs good creatures in the yard and fodder
+C031-091 | 2 3 | counters | 1-mana 1/1 saddle dog with artifact removal; counters fuel it
+C031-092 | 3 5 | graveyard | 4-mana reanimation sorcery; needs a good creature in your yard
+C031-093 | 4 4 | - | 5-mana 4/5 reach with a 2-damage ETB for a discard; no gap: it supplies discard rather than wanting it
+C031-094 | 5 5 | - | 6-mana 6/5 near-unblockable with swampcycling 1; never dead
+C031-095 | 1 5 | big-creatures | Cheats a creature in for a turn with a wipe on leaving; needs a big creature in hand
+C031-096 | 3 4 | tribe-goblin|rogue | 5-mana 5/3; prowl makes it cheap with Rogues or Goblins
+C031-097 | 2 2 | - | 3-mana two 1/1 lifelinkers; weak
+C031-098 | 4 5 | creatures | 5-mana clone of the best creature; convoke makes it cheap
+C031-099 | 3 4 | creatures | Spree trick with extra combat and first strike; better with many creatures
+C031-100 | 2 4 | tribe-bat|bird|mouse|rabbit | Colorless land with creature-only W; sacrifices to dig for its tribes

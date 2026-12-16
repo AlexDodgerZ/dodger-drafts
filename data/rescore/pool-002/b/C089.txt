@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C089-001 | 2 3 | graveyard-ability | 2-mana 1/3 that trades cards for power; discard payoffs make the discards count
+C089-002 | 2 3 | has:planeswalker+jace | 3-mana counterspell making a small Jace; cheaper with a Jace
+C089-003 | 6 6 | - | 3-mana instant 4 damage; efficient clean removal
+C089-004 | 5 6 | fliers | 5-mana 3/3 flier pumping other fliers; fliers make it a finisher
+C089-005 | 5 6 | creatures | 3-mana mythic Equipment +2/+2 trample making Treasure; tribe count adds
+C089-006 | 2 3 | artifacts | 3-mana 2/2 turning artifacts into mana; Treasure feeds it
+C089-007 | 1 3 | tokens | 8-mana 1/1 turning tokens into 7/7s; still slow
+C089-008 | 3 4 | activated-ability | 5-mana 3/4 copying activated abilities; needs good abilities around
+C089-009 | 7 7 | - | 4-mana 3/4 flying lifelink with up to two Shocks when kicked; strong rare
+C089-010 | 2 4 | evasion-granting | 2-mana 1/1 regenerator that grows on hits; needs evasion
+C089-011 | 2 3 | multicolor | 4-mana instant cantrip fog-like shrink; scales with colors
+C089-012 | 4 5 | etb | 4-mana 3/3 flier flickering your permanent; ETB permanents add value
+C089-013 | 6 7 | etb | 3-mana flash flier that airbends a creature or spell; tempo plus late transform
+C089-014 | 5 6 | discard | 5-mana 4/3 haste cascade with escape; recursion with a stocked yard
+C089-015 | 5 6 | evasion-granting | 3-mana sorcery kill creature or enchantment; sneak makes it 1 mana
+C089-016 | 2 2 | - | 1-mana modal charm; minor effects
+C089-017 | 1 4 | opp-discard | 4-mana artifact doing nothing alone; draw engine with discard
+C089-018 | 3 5 | snow | 5-mana 3/2 flash flier; snow enables flicker removal
+C089-019 | 3 4 | graveyard-ability | 2-mana instant mill four and pick a permanent; fuels graveyard decks
+C089-020 | 1 4 | planeswalkers | 3-mana tutor for walkers only
+C089-021 | 4 4 | - | 4-mana 4/2 body with reusable Equipment
+C089-022 | 3 5 | has:creature+pow<=2 | 2-mana 1/3 giving skulk to small attackers; punishes big attackers
+C089-023 | 3 4 | artifacts | 2-mana raise dead drawing with an artifact
+C089-024 | 2 3 | has:creature+white | 2-mana 2/1 granting trample to red or white creatures
+C089-025 | 4 6 | artifacts | 5-mana 4/3 trample; with spare artifact it kills a creature
+C089-026 | 2 4 | evasion | 2-mana discard Equipment; evasive creatures make it reliable
+C089-027 | 4 4 | - | 5-mana 3/4 flier, 5/6 kicked; solid top end
+C089-028 | 1 4 | legendary | 4-mana instant tutoring two legends; useless without them
+C089-029 | 2 2 | - | 3-mana mana rock that can be free; card disadvantage
+C089-030 | 1 3 | has:card+exhaust | 2-mana 0/4 defender with restricted mana; exhaust cards help
+C089-031 | 4 5 | graveyard-ability | 5-mana 4/4 menace with two Blood rummages
+C089-032 | 2 3 | tokens | Colorless utility land sacrificing creatures for life
+C089-033 | 6 7 | has:creature+white | 6-mana 5/5 flier mentoring; death trigger pumps white team
+C089-034 | 3 3 | - | 3-mana mana rock that becomes a 1/4 lifelinker
+C089-035 | 2 4 | spells | 3-mana spell copy or redirect; spells needed to copy
+C089-036 | 4 5 | tokens | 3-mana 3/2 deathtouch; exploit token for draw two
+C089-037 | 2 2 | - | 2-mana 2/1 maybe 3/2; filler
+C089-038 | 4 5 | has:artifact+creature | 5-mana 3/3 flash flier drawing on hits as itself
+C089-039 | 2 3 | tribe-any | 2-mana 2/2 vanilla; changeling helps tribal decks
+C089-040 | 3 4 | saboteur | 5-mana 3/1 haste removing two blockers or 2-mana evoke
+C089-041 | 3 4 | sac-outlet | 4-mana 3/3 scry 3; death draw needs mass death
+C089-042 | 2 5 | spells | 3-mana 1/4 defender; attacks for 4 with spells
+C089-043 | 2 4 | creatures | 5-mana 2/4 life gain scaling with board; convoke helps
+C089-044 | 3 4 | creatures | 5-mana double bounce; cheap trap rarely triggers
+C089-045 | 1 5 | auras | 2-mana 1/1 rare that grows huge with Auras
+C089-046 | 3 6 | counters | 5-mana 3/3 doubling counters on all your creatures
+C089-047 | 3 4 | food | 3-mana 3/2 with Food adventure pump
+C089-048 | 3 3 | - | 3-mana instant +3/+3 trample; fair trick
+C089-049 | 1 3 | opp-mill | Mills half their library; no damage win in 40-card games unless milling
+C089-050 | 3 6 | second-spell | 2-mana Equipment with haste; with cheap spells it makes armies
+C089-051 | 2 3 | has:planeswalker+sarkhan | 3-mana 2/2 flier; pings with Sarkhan
+C089-052 | 6 7 | tribe-cat | 2-mana two bodies flipping into a walker; Cats flip it reliably
+C089-053 | 2 5 | artifacts | 2-mana enchantment turning artifacts into burn
+C089-054 | 3 4 | tokens | 2-mana 1/1 draining on deaths
+C089-055 | 6 6 | - | 2-mana 3/2 shadow; unblockable clock with graveyard hate
+C089-056 | 6 7 | tribe-fungus|saproling | 4-mana 3/4 making Saprolings each turn; adventure gives two more
+C089-057 | 3 4 | graveyard-ability | 5-mana 2/5 picking best of four; mill supports yard decks
+C089-058 | 4 4 | - | 2-mana 3/1 vigilance or disguised making two Dogs; flexible gold common
+C089-059 | 3 4 | etb | 7-mana mass bounce ending the turn; ETB creatures recast for value
+C089-060 | 3 4 | creatures | 5-mana instant 5 split damage on attackers; cheap with wide attacks
+C089-061 | 3 3 | - | 10-mana indestructible draw engine; ramp alone opens no gap
+C089-062 | 3 3 | - | 4-mana 2/2 fetching two lands; ramp plus body
+C089-063 | 4 5 | tribe-soldier|hero | 4-mana 3/4 flash; protects Soldiers and Heroes
+C089-064 | 5 6 | land-creatures | 5-mana 4/4 making a land creature that grows each attack
+C089-065 | 3 3 | - | 3-mana 2/2 pumping to 4/4; fine common
+C089-066 | 4 6 | artifacts | 6-mana walker draining by artifacts; artifacts make it a finisher
+C089-067 | 3 3 | - | 3-mana instant draw two with discard; no gap: graveyard-ability is wrong, it discards only as a cost
+C089-068 | 3 3 | - | 3-mana 2/2 with deathtouch on demand; changeling minor
+C089-069 | 5 7 | lands-in-graveyard | 8-mana 6/6 cheaper with lands in yard
+C089-070 | 3 4 | has:creature+not:human | 5-mana 5/4 reach; mutate onto non-Humans
+C089-071 | 2 4 | tokens | 5-mana anthem with trample on your turn
+C089-072 | 1 4 | tokens | 1-mana 1/1 growing with tokens
+C089-073 | 4 6 | flash | 3-mana 2/2 token enchantment; flash spells make more Soldiers
+C089-074 | 2 4 | card:Teferi,_Timebender | 3-mana 2/2 tutoring Teferi
+C089-075 | 5 6 | reanimation | 1-mana 1/2 deathtouch rare; reanimation flips it into a walker
+C089-076 | 3 3 | - | 5-mana exile any nonland permanent, opponent draws
+C089-077 | 3 4 | lifegain | 2-mana 2/2 first strike pumper
+C089-078 | 3 3 | - | 2-mana 1/3 scryer; fine blocker
+C089-079 | 5 6 | ramp | 3-mana gold mythic flexible removal and tokens; more mana grows it
+C089-080 | 2 2 | - | 6-mana swap of permanents; slow
+C089-081 | 2 3 | tap-ability | 4-mana 2/5 untapper
+C089-082 | 4 6 | spells | 7-mana 5/7 casting a free spell each turn
+C089-083 | 2 2 | - | Slow land fetch; colorless
+C089-084 | 4 6 | tribe-elf | 3-mana squad Elf lord making an army; Elves are better
+C089-085 | 3 5 | creatures | 1-mana instant damage to attacker by your creatures; wide board makes it removal
+C089-086 | 4 5 | spells | 3-mana instant 2 plus damage; spells in yard grow it
+C089-087 | 2 5 | tribe-kithkin | 2-mana 2/2 Kithkin lord
+C089-088 | 3 4 | creatures | 5-mana 4/4 vigilance; counters with wide attacks
+C089-089 | 7 8 | tokens | X-mana flexible sweeper plus drains; tokens dying add drains
+C089-090 | 3 3 | - | 1-mana +3/+2 trick
+C089-091 | 2 3 | vehicles | 5-mana Aura +2/+2 flier; Vehicle animation
+C089-092 | 4 5 | opp-discard | 3-mana discard walker with chip damage
+C089-093 | 2 3 | venture | 1-mana flying Aura with venture
+C089-094 | 3 3 | - | 3-mana draw two plus counter
+C089-095 | 3 5 | high-toughness | 4-mana 3/3; exploit for mass bounce
+C089-096 | 4 6 | tokens | 3-mana 3/2; sacrifice for removal of any nonland permanent
+C089-097 | 2 3 | graveyard-ability | 1-mana mill two regrowth plus life
+C089-098 | 3 4 | graveyard-ability | 3-mana 2/1 flier milling four
+C089-099 | 2 2 | - | 3-mana ramp Aura with venture
+C089-100 | 4 4 | - | 2-mana sorcery 3 damage any target

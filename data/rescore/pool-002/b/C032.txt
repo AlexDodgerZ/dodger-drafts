@@ -1,0 +1,101 @@
+# skill: loaded with the Skill tool
+C032-001 | 1 2 | creatures | 1-mana 1/1 gaining a life per creature; low impact, a little more with many creatures
+C032-002 | 2 5 | graveyard | 4-mana 3/1 haste that dies each turn; recursion needs black creatures in the yard
+C032-003 | 2 4 | artifacts | 6-mana 3/4 alone; affinity and untaps make it cheap in artifact decks
+C032-004 | 4 4 | - | 6-mana 7/6 that gains 3; big common body at a fair rate
+C032-005 | 5 6 | creatures | 3-mana 3/3 plus a 1/1 dog at rare; sorcery pump scales with creature types
+C032-006 | 2 3 | saboteur | 2-mana flying Aura; best on a creature that rewards hitting
+C032-007 | 2 4 | graveyard | Replay lands and spells from the yard at one spell a turn; slow without a stocked yard
+C032-008 | 1 4 | has:cave | 8-mana 5/5 lifelink alone; Caves make it cheap
+C032-009 | 3 3 | - | 3-mana 2/2 deathtouch; trades with anything
+C032-010 | 4 5 | tribe-dinosaur | 2-mana any-color mana creature; a 3/3 with a Dinosaur
+C032-011 | 6 7 | etb | 4-mana 4/4 deathtouch haste that copies an exiled creature each attack; ETB creatures double up
+C032-012 | 4 5 | discard | 4-mana 2/4 flier; discards become playable cards
+C032-013 | 4 4 | - | Instant exile any noncreature for 3 or creature for 6; flexible but pricey on creatures
+C032-014 | 4 5 | spells | 4-mana 4/2 recasting random graveyard spells; more instants and sorceries tilt the odds
+C032-015 | 7 7 | - | 6-mana 6/5 menace with an edict on ETB, or a 3-mana edict from hand
+C032-016 | 5 6 | etb | 3-mana 4/3 that must attack; attackers that die return, ETB creatures reuse it
+C032-017 | 1 3 | enchantments | 2-mana 1/2 that eats enchantments to pump
+C032-018 | 4 5 | big-creatures | Instant fight or a tapped land; big creatures win the fight
+C032-019 | 3 4 | graveyard-ability | 2-mana rummage-draw enchantment with haste later; discards feed graveyard cards
+C032-020 | 2 2 | - | 2-mana 2/1 that filters mana; filler
+C032-021 | 3 5 | tribe-vampire | 1-mana Equipment growing on any death; Vampires get double counters
+C032-022 | 5 6 | sac-outlet | 4-mana 2/2 flier that grows with life and draws when it leaves; outlets cash it in
+C032-023 | 2 4 | tribe-knight | 2-mana 2/1 lifelink; adventure drain scales with Knights
+C032-024 | 1 2 | tokens | 1-mana 1/2 lifegain per creature; tokens add life
+C032-025 | 3 4 | has:creature+vigilance | 3-mana 2/4 vigilance gaining life; more vigilant creatures add life
+C032-026 | 2 4 | tribe-ally | 4-mana 2/3; Ally ETBs grow it and grant lifelink
+C032-027 | 2 4 | noncreature | 2-mana 1/3 pinging on noncreature spells
+C032-028 | 3 4 | graveyard-ability | 3-mana draw two; mill two can feed your graveyard cards
+C032-029 | 7 7 | - | 7-mana 7/7 flying trample with an edict on hit; bomb finisher
+C032-030 | 5 5 | - | X one-sided-by-choice wipe of cheap permanents; flexible board reset, ramp opens no gap
+C032-031 | 3 4 | sac-outlet | 4-mana 2/2 flier that bolsters 2 on death
+C032-032 | 3 6 | artifacts | 3-mana 3/3 that turns artifacts into mana and card advantage
+C032-033 | 6 7 | mill | 4-mana 5/4 trample regrowing creatures on hit; more creatures in the yard
+C032-034 | 2 3 | tap-ability | 5-mana 4/4 defender untapping a permanent
+C032-035 | 3 3 | - | Painland-style W source with a one-shot team pump
+C032-036 | 4 4 | - | 3-mana 2/1 plus a 1/1 flier, or a 3/2; two bodies at common
+C032-037 | 1 3 | vehicles | 4-mana 1/4 that ramps lands when tapped; tap outlets needed
+C032-038 | 3 5 | burn | Flash 3/2 killing a damaged creature; needs damage sources to be removal
+C032-039 | 3 3 | - | 4-mana 3/3 that makes Treasure on attack
+C032-040 | 2 3 | sac-outlet | 2-mana 2/1 leaving a 0/1 Goat
+C032-041 | 3 3 | - | 3-mana 2/2 plus a Scion; two bodies
+C032-042 | 4 5 | tribe-giant | 5-mana 4/4 reach vigilance ward 2 gaining 4
+C032-043 | 3 4 | transform | 2-mana Siege scry 3 and maybe draw; flipped side boosts transformed permanents
+C032-044 | 5 6 | big-creatures | 5-mana 7/3 trample that survives by power; big creatures fight better
+C032-045 | 3 5 | has:creature+colorless | 3-mana 3/2 colorless lord
+C032-046 | 4 4 | - | 5-mana sorcery 5 damage; expensive removal
+C032-047 | 2 2 | - | 2-mana 1/1 lifelink flier; weak
+C032-048 | 6 7 | mill | 5-mana edict, discard, regrowth and draw; a four-for-one
+C032-049 | 4 6 | sac-outlet | 3-mana 4/2; sacrifices tempt the Ring and steal lands
+C032-050 | 4 4 | - | 2-mana instant edict; opponent picks
+C032-051 | 2 2 | - | 1-mana discard of a creature; low impact
+C032-052 | 3 3 | - | 2-mana creature growing with opposing dead creatures; trades fill it
+C032-053 | 3 4 | tokens | 4-mana instant two 1/1 fliers; populate copies a better token
+C032-054 | 5 6 | burn | 3-mana 2/3 deathtouch making Clues and fliers; direct damage turns it on
+C032-055 | 5 6 | tokens | 4-mana 4/4 mobilizing two deathtouch attackers
+C032-056 | 2 4 | devotion-B | 4-mana 1/3 discard; devotion widens the choice
+C032-057 | 1 4 | enchantments | 2-mana 2/1 flier that needs an enchantment to bounce
+C032-058 | 3 5 | extra-draw | 4-mana 4/3; second draws make Treasures
+C032-059 | 1 5 | colorless | 6-mana enchantment that copies colorless spells
+C032-060 | 2 6 | snow | 5-mana 3/3; four snow permanents make repeatable bounce
+C032-061 | 3 4 | etb | 3-mana saga exiling a creature for two turns plus a Clue
+C032-062 | 3 3 | - | 3-mana 3/3 with minor lifegain
+C032-063 | 5 6 | tribe-dragon | 7-mana 5/7 flier cheating permanents on hit
+C032-064 | 3 3 | - | 2-mana 2/1 haste growing once late
+C032-065 | 2 3 | creatures | 3-mana artifact attacker pump; weak alone
+C032-066 | 3 4 | saboteur | 2-mana dethrone 1/1 granting unblockable haste
+C032-067 | 3 3 | - | Aura with discover 3; card-neutral
+C032-068 | 3 5 | artifacts | Vehicle with a symmetric kill; affinity makes it cheap
+C032-069 | 3 5 | graveyard | 5-mana reanimation sorcery; needs a good creature in the yard
+C032-070 | 3 5 | tribe-dragon | 3-mana walker that rummages; dragon mana and ultimate need Dragons
+C032-071 | 1 2 | tokens | 1-mana 1/1 lifegain per creature
+C032-072 | 3 4 | saboteur | 4-mana 2/3 flier granting flying, plus a protection adventure
+C032-073 | 5 6 | equipment | 3-mana 3/3 hexproof unblockable until it hits; returns Equipment
+C032-074 | 4 4 | - | 6-mana 6/5 with a counters adventure; two cards in one
+C032-075 | 4 4 | - | 5-mana punisher; opponent chooses the least harmful
+C032-076 | 2 3 | oil | 2-mana slow wipe of one mana value
+C032-077 | 2 2 | - | 5-mana 3/5 vanilla
+C032-078 | 2 4 | card:Sorin,_Vampire_Lord | 5-mana 4/2 that tutors Sorin
+C032-079 | 4 5 | tokens | 5-mana 3/5 that exploits to tuck a creature
+C032-080 | 3 3 | - | 5-mana 3/4 plus two Treasures
+C032-081 | 4 6 | etb | 4-mana 3/3 vigilance; exiling an ETB creature reuses it
+C032-082 | 2 3 | tribe-sliver | 2-mana 2/2; hellbent ping for Slivers
+C032-083 | 2 3 | tribe-sliver | 2-mana 2/2 sac for 4 life
+C032-084 | 4 5 | tribe-elemental | 4-mana walker that shocks twice; Elementals use the plus
+C032-085 | 2 3 | sac-outlet | 1-mana 1/1 passing its counter on death
+C032-086 | 3 3 | - | 3-mana 2/3 menace with a ping sink
+C032-087 | 2 3 | tribe-dinosaur | 5-mana 2/5 flier, vigilance with a Dinosaur
+C032-088 | 3 3 | - | Affinity for Forests 5/4; cheap late in green
+C032-089 | 3 3 | - | Tapped red land with hideaway; 7 damage needed
+C032-090 | 3 4 | landfall | 2-mana 1/2 ramping lands and drawing late
+C032-091 | 3 3 | - | 3-mana 2/2 flash first strike
+C032-092 | 3 3 | - | 4-mana extra turn the opponent can stop for half their life
+C032-093 | 3 4 | graveyard-ability | 1-mana 2/1 rummaging two once
+C032-094 | 2 3 | mill | 1-mana raise dead
+C032-095 | 5 5 | - | 3-mana deathtouch lure that kills a blocker each attack
+C032-096 | 4 5 | evasion-granting | 3-mana 1/3 double strike trample impulse drawing on hit
+C032-097 | 3 3 | - | 3-mana 2 damage plus a Treasure
+C032-098 | 2 3 | equipment | 1-mana 1/1 pinging on death
+C032-099 | 5 6 | artifacts | 5-mana 5/5 vigilance trample fighting with artifacts
+C032-100 | 5 5 | - | X fliers, wipe at 6; ramp opens no gap

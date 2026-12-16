@@ -1,0 +1,307 @@
+== Pegasus Charger
+is: fliers, evasion, first-strike
+needs: -
+why: Plain evasive beater; first strike makes it a good blocker against other fliers. Nothing to build around.
+
+== Heroes' Hangout
+is: cast-from-exile, card-advantage, buff, modal, second-spell
+needs: -
+why: Cheap modal sorcery: either impulse draw for two or a sorcery-speed double pump with first strike. Fine filler for spells or aggro decks.
+
+== Carnage, Crimson Chaos
+is: reanimation, recursion, etb, graveyard-ability, evasion
+needs: discard, has:creature+death-trigger+mv<=3
+why: Mayhem means it wants to be discarded and cast from the graveyard, so self-discard outlets help. The returned creature is forced to attack and is sacrificed on connecting, so a cheap creature that leaves value when it dies is the ideal target.
+
+== Wolfir Silverheart
+is: buff, wincon
+needs: evasion
+why: Soulbond gives +8/+8 across two bodies; pairing it with a flier or unblockable creature turns it into a fast clock.
+
+== Old Thrush
+is: fliers, lifegain, etb, top-manipulation
+needs: -
+why: Colorless chump-flier that gains life and sets up a land drop. Light fixing/land smoothing, nothing it needs.
+
+== Crater Hellion
+is: sweeper, interaction, etb
+needs: -
+why: One-sided-ish sweeper on a 6/6 body. Works best in a deck with few small creatures, which is a deck shape, not a tag.
+
+== Chittering Harvester
+is: removal, interaction, mutate
+needs: creatures
+new: mutate = has mutate or rewards a creature mutating; sources: "Mutate" keyword / "whenever this creature mutates"; use: mutate cards want each other and want non-Human creatures to mutate onto (the engine could check creature types from Scryfall)
+why: The edict only happens when it mutates, so it needs a non-Human creature on the battlefield. Mutate cards share that requirement and reward each other.
+
+== Curiosity
+is: saboteur, auras, card-advantage, extra-draw
+needs: evasion
+why: Draws only when the creature connects, so it wants an evasive or unblockable creature to carry it.
+
+== Unlicensed Hearse
+is: opp-exile, interaction, tap-ability, mana-sink
+needs: creatures
+why: Repeatable graveyard hate that grows into a big body; needs creatures to crew it. Taps without crewing, so it works every turn even before it can attack.
+
+== Rite of the Moth
+is: reanimation, recursion, graveyard-ability
+needs: graveyard
+why: Two reanimations in one card; wants good creatures in the graveyard, so self-mill and discard decks pair with it.
+
+== Nissa, Resurgent Animist
+is: ramp, fixing, landfall, card-advantage
+needs: landfall, tribe-elf|elemental
+why: Landfall payoff that makes mana of any color; the second land each turn digs for an Elf or Elemental, so extra land drops and a deck of Elves/Elementals make it a card engine.
+
+== Voidstone Gargoyle
+is: fliers, stax, interaction
+needs: -
+new: stax = taxes or forbids the opponent's spells or abilities (name a card, "can't be cast", "costs {N} more"); sources: text patterns "can't be cast", "can't be activated", "cost {N} more"; use: a child of interaction; a deck wants one or two, and it pairs with other hate pieces in a controlling deck
+why: Evasive body that shuts off one named card, a form of interaction no existing tag names.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv<=1
+why: Each end step returns a one-drop, so it wants a deck of mana value 1 creatures, best ones that die well or can be sacrificed.
+
+== Binding Negotiation
+is: opp-discard, interaction
+needs: -
+why: Hand disruption; the second mode answers foretold/plotted/exiled cards but is minor.
+
+== Kitnap
+is: steal, tapper, freeze, interaction, auras
+needs: -
+new: freeze = keeps an opposing permanent tapped for more than a moment: stun counters, "doesn't untap during its controller's next untap step"; sources: text "stun counter", "doesn't untap"; use: like with like in tempo decks, and freeze effects without a tap need tapper
+why: Control Magic with a stun-counter delay unless you give the opponent a card.
+
+== Kor Duelist
+is: double-strike
+needs: equipment
+why: Gets double strike only while equipped, so it wants Equipment (and buffs) in the deck.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Enters bigger for each other creature and artifact, so it wants a wide board of creatures and artifact tokens.
+
+== Commanding Presence
+is: auras, buff, saboteur, tokens
+needs: evasion
+why: Grants a token-on-combat-damage trigger plus +2/+2 and first strike; best on an evasive creature that reliably connects.
+
+== Goblin Turncoat
+is: sac-outlet
+needs: has:goblin|goblin_token+sacrifice
+why: Alex's example: regeneration fed only by Goblins, so it wants Goblin fodder.
+
+== Paladin en-Vec
+is: first-strike
+needs: -
+why: Efficient knight with protection; strong against black/red opponents but needs nothing from its own deck.
+
+== Obelisk of Naya
+is: ramp, fixing
+needs: -
+why: Three-color mana rock.
+
+== Rowdy Snowballers
+is: tapper, freeze, interaction, etb
+needs: -
+why: Tempo creature: taps and stuns a blocker on entering; flicker would reuse it.
+
+== Bark-Knuckle Boxer
+is: expend, indestructible
+needs: -
+new: expend = has an "expend N" trigger, rewarded for spending a lot of mana in one turn; sources: text "you expend"; use: expend cards want each other and want mana sinks, cheap spells and ramp so the trigger is reached
+why: Cheap beater that becomes indestructible in turns where you spend four mana.
+
+== Thoughtcutter Agent
+is: drain, tap-ability, activated-ability
+needs: -
+why: Repeatable 1 life ping plus hand information; slow drain.
+
+== Slickshot Vault-Buster
+is: crime, vigilance, high-toughness
+needs: interaction
+why: A 1/4 that hits for 3 when you've targeted an opponent or their stuff that turn, so it wants targeted interaction.
+
+== Staunch Shieldmate
+is: high-toughness
+needs: -
+why: Vanilla one-mana blocker.
+
+== Karona's Zealot
+is: morph, high-toughness, removal
+needs: -
+why: Turning face up redirects combat damage to another creature, a removal effect when blocking or blocked.
+
+== Professor Hulk
+is: saboteur, card-advantage, extra-draw, wincon, evasion
+needs: -
+why: Trampling 6/6 that draws a fistful whenever it connects. Evasion-granting makes it better, but it brings trample itself.
+
+== Artist's Talent
+is: discard, graveyard
+needs: noncreature, burn
+why: Loots off noncreature spells, then discounts them, then adds +2 to noncombat damage; a spells/burn engine.
+
+== Conclave Cavalier
+is: death-trigger, tokens, vigilance
+needs: -
+why: Leaves two 2/2s when it dies, so it is great sacrifice fodder.
+
+== Lizard Blades
+is: buff, double-strike
+needs: -
+why: Reconfiguring creature that grants double strike; best on big creatures but works anywhere.
+
+== Earthbending Student
+is: land-creatures, counter-giver, high-toughness, etb
+needs: land-creatures
+new: land-creatures = turns lands into creatures or rewards land creatures (earthbend, animate land, "land creatures you control"); sources: text "earthbend", "becomes a ... creature that's still a land", "land creatures"; use: like with like, and land-creature payoffs need these sources
+why: Makes a land a creature and gives land creatures vigilance, so other earthbend and manland effects pair with it.
+
+== Void Maw
+is: opp-exile, buff
+needs: removal
+why: Exiles every other creature that dies, then spends those cards to pump; wants creatures dying, so removal and sweepers feed it. It turns off your own recursion and death triggers.
+
+== Temporal Extortion
+is: extra-turn
+needs: -
+new: extra-turn = takes an extra turn; sources: text "take an extra turn"; use: decks want one or two; pairs with haste and big attackers
+why: Extra turn that the opponent can stop by paying half their life; best in an aggressive deck where that payment is lethal or near it.
+
+== Liesa, Forgotten Archangel
+is: fliers, lifelink, opp-exile, recursion
+needs: death-trigger
+why: Returns your dying nontoken creatures to hand and exiles the opponent's, so death-trigger and ETB creatures plus a sac outlet loop with it.
+
+== Patchwork Beastie
+is: mill, graveyard, delirium
+needs: graveyard, lands-in-graveyard
+new: delirium = needs four or more card types in your graveyard; sources: text "Delirium" / "card types among cards in your graveyard"; use: wants self-mill plus noncreature types (lands, artifacts, instants, enchantments) going to the graveyard; delirium cards want each other
+why: A 1-mana 3/3 that can't attack or block until delirium, so it needs a graveyard full of varied card types.
+
+== Frost Trickster
+is: fliers, tapper, freeze, interaction, etb
+needs: -
+why: Tempo flier that taps down a blocker for a turn cycle.
+
+== Tyranid Prime
+is: counters, high-toughness
+needs: creatures, big-creatures
+why: Gives every creature evolve, so a deck with a rising curve of bigger creatures grows the whole board.
+
+== Concentrated Fire
+is: removal, burn, interaction
+needs: -
+why: Plain instant creature removal.
+
+== Defender en-Vec
+is: time-counters, high-toughness
+needs: -
+why: Temporary blocker that prevents damage; proliferate would lengthen its fading, but it needs nothing.
+
+== Fog Elemental
+is: fliers
+needs: -
+why: A one-use 4/4 flier.
+
+== Iron Golem
+is: vigilance
+needs: -
+why: Colorless forced-attacker beater.
+
+== Willbender
+is: morph, interaction
+needs: -
+why: Redirects a removal spell or ability when turned face up; a counterspell-like trick.
+
+== Wingbeat Warrior
+is: morph, fliers, combat-trick
+needs: -
+why: Cheap flier; unmorphing gives first strike as a trick.
+
+== Nath's Elite
+is: lure, counters, etb
+needs: -
+new: lure = forces all able creatures to block it; sources: text "All creatures able to block ... do so"; use: pairs with deathtouch- or first-strike-granting effects (one-sided wrath) and with an alpha strike from the rest of the team
+why: Lure on a 4/2; with deathtouch from equipment or an aura it kills every blocker, otherwise it lets the rest of the team through.
+
+== Invasion of Tolvada // The Broken Sky
+is: reanimation, recursion, transform, tokens, buff, lifegain
+needs: graveyard
+why: Returns any nonbattle permanent card from your graveyard, then flips into a token engine that anthems tokens; wants good permanents in the yard and creatures to defeat the battle.
+
+== Urza's Blueprints
+is: card-advantage, extra-draw
+needs: -
+why: Expensive repeated draw engine.
+
+== Anticipate
+is: card-advantage, top-manipulation, flash, second-spell
+needs: -
+why: Cheap instant selection.
+
+== Sage Aven
+is: fliers, top-manipulation, etb
+needs: -
+why: Flier that arranges the top four.
+
+== Ramosian Sky Marshal
+is: tutor, mana-sink, tap-ability, activated-ability, fliers
+needs: tribe-rebel
+why: Its seven-mana ability fetches Rebels onto the battlefield, so it only works with other Rebels in the deck.
+
+== Tajic, Legion's Edge
+is: haste, counter-giver, buff, attack-trigger, first-strike
+needs: has:creature+pow<=2
+why: Mentor wants smaller attackers; preventing noncombat damage to your creatures also pairs with your own sweepers and burn-everything effects.
+
+== Nogi, Draco-Zealot
+is: -
+needs: tribe-dragon
+why: Discounts Dragons and becomes a 5/5 flier with three Dragons; useless without them.
+
+== Morbid Curiosity
+is: card-advantage, extra-draw
+needs: death-trigger, has:creature+mv>=4
+why: Draws equal to the mana value of what you sacrifice, so it wants an expensive creature or one that leaves value behind.
+
+== Skyseer's Chariot
+is: stax, interaction, fliers
+needs: creatures
+why: Cheap flying vehicle that taxes a named card's activated abilities; needs creatures to crew.
+
+== Fogwalker
+is: freeze, interaction, evasion, etb, high-toughness
+needs: tapper
+why: Its ETB keeps a creature from untapping, which only matters if that creature is already tapped, so it wants tappers (or to come down after the opponent attacks via flash/blink).
+
+== Spiral into Solitude
+is: removal, interaction, auras, minus-counters
+needs: -
+why: Pacifism that can upgrade to exile; blight puts a -1/-1 counter on your own creature, a mild cost.
+
+== Netcaster Spider
+is: reach
+needs: -
+why: Anti-flier blocker.
+
+== Wall of Junk
+is: defender, high-toughness
+needs: -
+why: Reusable cheap wall; returns to hand after blocking.
+
+== Arco-Flagellant
+is: tokens, indestructible
+needs: -
+why: Squad turns spare mana into copies; an aggressive body that can't block.
+
+== Heirloom Mirror // Inherited Fiend
+is: discard, mill, graveyard, extra-draw, transform, opp-exile, counters, fliers
+needs: -
+why: Repeatable loot-and-mill engine that flips into a flier that eats graveyards; fills your graveyard for graveyard decks.

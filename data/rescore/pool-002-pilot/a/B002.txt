@@ -1,0 +1,124 @@
+# skill: loaded with the Skill tool
+B002-001 | 1 7 | has:land+snow | 1-mana 1/1 that does nothing without snow mana; with snow lands it climbs to a 4/4 flier that draws
+B002-002 | 3 3 | - | 3-mana instant for two 1/1s; no gap: the artifact-creature want is wrong, it makes its own Myr
+B002-003 | 2 5 | tokens, death-trigger | Costs a card and mana to turn a creature into a card; real value only with tokens and death-trigger fodder
+B002-004 | 7 8 | mill | 5 mana exiles any big threat, taxes, then reanimates; a stocked graveyard guarantees chapter III hits something good
+B002-005 | 3 5 | graveyard, has:creature+mv<=2 | 4-mana 3/2 whose raid recursion needs a good cheap creature in the yard; with ETB two-drops it is a two-for-one
+B002-006 | 2 2 | - | Cantrip haste: replaces itself but rarely affects the board
+B002-007 | 3 3 | - | Anchor at 3: 1/2 with scry 2 and minor fixing
+B002-008 | 2 2 | - | 4-mana 1/7 vanilla wall; purely defensive
+B002-009 | 3 3 | - | 2-mana 2/2 shroud: vanilla-plus, safe from removal but no impact
+B002-010 | 1 4 | legendary | Does almost nothing in an ordinary deck; a legend anthem and legend-rule breaker with legendary creatures
+B002-011 | 3 4 | graveyard-ability | 3-mana 2/2 hasty flier with a card-cost echo; discarding becomes upside with graveyard cards
+B002-012 | 3 5 | graveyard | At 6 mana returns four random cards; random picks hurt unless the graveyard is full of spells
+B002-013 | 3 4 | evasion-granting | 2-mana 2/1 ninja looter; needs unblocked attackers, evasion makes the draws reliable
+B002-014 | 3 3 | - | Symmetric combat killer: every block trades both creatures; odd, situational, rarely decisive
+B002-015 | 3 3 | - | Colorless land hurts a two-color base; late 6-mana draw-two plus fixing land is minor upside
+B002-016 | 5 5 | - | 6-mana sorcery sweeper killing almost everything, or artifact kill plus ramp; slow but a real reset
+B002-017 | 2 4 | noncreature | 3-mana 3/1 trades with anything alone; indestructible attacks need a steady stream of noncreature spells
+B002-018 | 4 6 | has:rebel+permanent+mv<=6 | 5-mana 3/3 flier is fine; the 7-mana tutor only matters with good Rebel targets
+B002-019 | 3 4 | discard | 3-mana any-color rock with minor empty-hand upside; discard outlets make the double draw happen
+B002-020 | 2 3 | multicolor | 3-mana rock with a late cycle; slightly better as three-color fixing
+B002-021 | 9 9 | - | Power Nine anchor: free mana on turn one
+B002-022 | 3 3 | - | GG 1/3 reach wither: decent early blocker that shrinks attackers
+B002-023 | 2 5 | sac-outlet | Threaten with a loot alone; with a sacrifice outlet it is removal
+B002-024 | 4 4 | - | Six black pips for a 6/6 flier that draws, but its ETB decks you first in three turns; risky clock
+B002-025 | 7 7 | - | 5-mana 4/4 menace deathtouch that takes a third of the opponent's life: strong threat
+B002-026 | 3 3 | - | Colorless land that fetches a basic or cycles: modest fixing land
+B002-027 | 6 7 | big-creatures | 2-mana instant bite: cheap removal; big creatures let it kill anything
+B002-028 | 5 7 | big-creatures | 5-mana 3/4 sac outlet making Zombies; sacrificing big creatures turns it into a token army
+B002-029 | 4 4 | - | 3-mana symmetric two-damage sweep: clears small creatures, hits both players
+B002-030 | 3 3 | - | 2-mana 2/1 that blocks as a 2/3: fine filler
+B002-031 | 2 3 | saboteur | 1-mana cantrip can't-block; mild push for a saboteur hitting the player
+B002-032 | 3 6 | x-spells | At 5-6 mana a lone 3/3 or 4/4 token; X spells make it a repeating Fractal engine
+B002-033 | 2 4 | tribe-samurai | 2-mana 1/2 bushido alone; a legendary Samurai makes it a sturdy vigilant 2/4
+B002-034 | 2 2 | - | 4-mana hard counter, alt cost costs two cards; no gap: graveyard-ability want is wrong, it only fills the yard
+B002-035 | 2 4 | spells | 2-mana 1/3 blocker alone; a 3/3 attacker with a stream of instants and sorceries
+B002-036 | 3 3 | - | 3-mana cantrip ping that kills x/1s or removes a blocker
+B002-037 | 3 5 | tribe-sliver | 3-mana 1/1 with Disenchant ETB; with Slivers every Sliver carries the effect
+B002-038 | 2 4 | tokens, death-trigger | 2-mana 1/3; exploit drain needs fodder worth sacrificing
+B002-039 | 5 6 | creatures | 6-mana 4/4 flier with team firebreathing; better with a wide board
+B002-040 | 2 2 | - | Tapped basic with a tiny ETB pump; slightly worse than a basic
+B002-041 | 4 6 | graveyard-ability, graveyard | 4-mana 3/4 menace on rate; graveyard-using cards turn it into a 2/2 token engine
+B002-042 | 2 2 | - | 1-mana Aura: +1/+1 haste and a one-turn can't-block; card disadvantage risk
+B002-043 | 2 2 | - | 3-mana 0/6 flying wall: purely defensive
+B002-044 | 4 4 | - | 4-mana tutor finds your bomb or removal but spends a turn and a card doing it
+B002-045 | 5 5 | - | 4-mana 4/5 shroud: above rate and immune to targeted removal
+B002-046 | 3 3 | - | 2-mana Mana Leak, harder to pay with teamwork; counterspells weak here
+B002-047 | 1 5 | equipment, auras | 5-mana +1/+1 Aura alone; returns dead Auras and Equipment for a huge creature with support
+B002-048 | 2 4 | opp-mill | Mills half a library: not a win alone in 40 cards; with opponent-mill it finishes
+B002-049 | 2 4 | sac-outlet | 5-mana enchantment doing nothing until your creatures die; a sacrifice outlet makes growing Oozes
+B002-050 | 3 3 | - | 2-mana Aura: can't block plus a drain when it hits; half a Pacifism
+B002-051 | 3 3 | - | 3-mana instant bounce of a tapped creature with a cantrip: tempo, card neutral
+B002-052 | 2 2 | - | Cantrip that occasionally flashes a sorcery; nearly blank
+B002-053 | 4 6 | minus-counters | 3-mana 1/4 wither blocker that steals what it kills; more -1/-1 sources mean more steals
+B002-054 | 4 6 | legendary | 4-mana 2/4 menace alone; draws a card per legendary spell and grants menace to legends
+B002-055 | 5 6 | venture | 6-mana 3/6 flying lifelink with venture value; dungeon support pays off its repeated ventures
+B002-056 | 3 3 | - | 2-mana reactive damage reflection: a combat trick that can blow out but often sits
+B002-057 | 4 6 | tribe-dwarf | 5-mana 5/5 alone, land trigger rarely fires; free to cast with three Dwarves
+B002-058 | 4 4 | - | 3-mana sorcery kills a flier, artifact or enchantment plus a Food: conditional removal
+B002-059 | 4 4 | - | 3-mana 1/4 flier with a disguise mode that draws: good defensive value
+B002-060 | 3 3 | - | Colorless land with a repeatable pump-haste: utility but strains a two-color base
+B002-061 | 9 9 | - | 5-mana 7/7 that makes a Sliver token every 2 mana: bomb in its colors
+B002-062 | 6 6 | - | 3-mana instant for 4 damage, or artifact kill too: efficient removal
+B002-063 | 6 7 | time-counters | 4-mana 3/5 that draws each turn and recasts exiled cards free; suspend cards speed it
+B002-064 | 3 3 | - | 3-mana 2/2 that taps for two colorless: ramp on a weak body
+B002-065 | 2 4 | gold | 3-mana 4/1 alone; double strike with two gold permanents
+B002-066 | 7 8 | sac-outlet | 3 mana: 4-damage removal, a threaten, a loot, then an edict; a sac outlet keeps the stolen creature
+B002-067 | 3 5 | noncreature | 3-mana 3/3 alone; each noncreature spell taps a blocker or land
+B002-068 | 2 4 | spells | 6-mana do-nothing alone; with instants and sorceries it triples one
+B002-069 | 7 8 | sac-outlet | 4-mana 4/3 flier that leaves two fliers behind; sacrifice outlets cash in afterlife on demand
+B002-070 | 5 5 | - | Tapped dual that becomes a 4/4 deathtouch attacker: dual with real upside
+B002-071 | 5 6 | removal | 3-mana 3/2 first strike menace; each removal spell also drains 2
+B002-072 | 3 4 | graveyard | 5-mana 3/5 reach; 5 life with three creatures in the yard
+B002-073 | 2 4 | multicolor | 2-mana 2/1 alone in two colors; fixes everything in a three-plus color deck
+B002-074 | 7 8 | creatures | 5-mana 5/5 that pumps the whole team: strong two-for-one; wider boards gain more
+B002-075 | 3 3 | - | Equip 4 for +3/+1; no gap: the Eldrazi lure is irrelevant and deathtouch want is wrong
+B002-076 | 4 6 | etb | 4-mana 3/3 vigilance that exiles your own creature for counters; ETB creatures make the exile pure value
+B002-077 | 9 9 | - | Power Nine anchor: free mana on turn one
+B002-078 | 7 8 | evasion-granting | 4-mana 5/4 trample; connecting turns every spell into cascade; evasion makes it connect
+B002-079 | 8 9 | sacrifice | 6-mana 6/6 that escalating-drains each ETB and attack; sacrifice fodder makes it cheap and early
+B002-080 | 4 4 | - | 4-mana 4/4 trample or hasty 3/3 with a late mana sink: solid common
+B002-081 | 6 7 | creatures | 4-mana 2/3 giving all attackers double strike: huge with any board, more with a wide one
+B002-082 | 5 6 | big-creatures | 3-mana tutor that puts a creature onto the battlefield; better with big bombs to fetch
+B002-083 | 9 10 | graveyard | 3-mana Lightning Helix that later escapes as a recurring 6/6 helix; a full graveyard makes escape reliable
+B002-084 | 6 7 | tribe-elf | 6-mana choose two: kill plus regrowth two is a big two-for-one; copying an Elf adds a mode
+B002-085 | 4 4 | - | 3-mana 4/2; saddle 1 gives impulse draw with any other creature
+B002-086 | 5 6 | creatures | 2-mana 2/2 leaving a growing token; punishes instant-speed play; better wide
+B002-087 | 4 5 | graveyard-ability | Two 2/2s for 4 with card selection; the binned card helps graveyard users
+B002-088 | 7 7 | - | 5-mana 5/4 flying vigilance, castable for 3 with a tapped creature: strong evasive threat
+B002-089 | 8 9 | counters | 6-mana 7/5 shrinking a creature every combat and copying the best countered creature; +1/+1 counters give better copies
+B002-090 | 5 5 | - | 2-mana flier that forces bad attacks and shrinks attackers: strong defensive utility
+B002-091 | 4 5 | artifacts | 3-mana instant two-damage sweep using its own Lander; spare artifacts keep the Lander
+B002-092 | 2 2 | - | Narrow spell steal with random targets; often blank
+B002-093 | 3 4 | planeswalkers | 2-mana raise dead; the planeswalker mode adds a second card with walkers
+B002-094 | 2 3 | landfall | 2-mana 1/3 that drops extra lands; mild ramp feeding landfall
+B002-095 | 4 6 | creatures | 6-mana enchantment that free-tutors a creature per creature cast; slow, needs creatures with matching stats
+B002-096 | 2 5 | tribe-spirit|arcane, auras | 2-mana 1/3 alone; Spirits and Arcane plus good Auras make it a tutor engine
+B002-097 | 5 6 | day-night | 3-mana 2/3 granting haste and power each combat; night side tramples harder
+B002-098 | 6 7 | evasion-granting | 2-mana 1/3 deathtouch making deathtouch Snakes; evasion turns the half-life ability lethal
+B002-099 | 8 9 | creatures | 5-mana 5/7 with value on every creature spell; more creatures, more triggers
+B002-100 | 2 5 | artifacts, counters | 3-mana 3/2 alone; proliferates on every artifact with counters to grow
+B002-101 | 6 6 | - | 4-mana instant, three modes: triple connive, shrink plus regrowth: flexible card advantage
+B002-102 | 6 6 | - | 6-mana instant for four 2/2 fliers; the gift mode is rarely worth it
+B002-103 | 6 7 | saboteur | 5 mana: unconditional kill plus a menace Equipment; best on a saboteur
+B002-104 | 4 4 | - | 5-mana 5/4 or a +5/+4 bloodrush trick: flexible common
+B002-105 | 3 5 | etb | 2-mana tap-down twice via flashback alone; with ETB creatures a double flicker
+B002-106 | 1 5 | lifegain | 5-mana enchantment doing nothing alone; lifegain turns into drain
+B002-107 | 3 5 | tokens, artifacts | 5-mana 5/4; sacrificing tokens or artifacts on attack draws and grows it
+B002-108 | 3 4 | creatures | 6-mana 5/6 vigilance; convoke with a wide board casts it early
+B002-109 | 5 7 | artifacts | 6-mana 4/4 artifact flier with a pump-shrink ETB; with artifacts the shrink kills
+B002-110 | 5 5 | - | 3-mana saga: hexproof, neutralizes an attacker, then draws two
+B002-111 | 2 2 | - | 2-mana 1/3 with scry: defensive filler
+B002-112 | 6 8 | multicolor | Flash exile anything at about 4 mana in two colors; with domain it costs 2
+B002-113 | 3 5 | lifegain | 3-mana 3/1 that sacs to draw; lifegain brings it back repeatedly
+B002-114 | 3 3 | - | 2-mana 1/3 flier: evasive defensive common
+B002-115 | 4 4 | - | 5-mana 3/5 flier or landcycling for 2: flexible common
+B002-116 | 7 7 | - | 6-mana walker drawing each turn or tucking a creature: card advantage plus removal
+B002-117 | 2 3 | tribe-goblin|shaman | 4-mana 3/2; kinship discard rarely fires without Goblins or Shamans
+B002-118 | 8 8 | - | 6-mana 7/7 that fights or tramples with haste, or cycles as Disenchant: bomb
+B002-119 | 5 5 | - | Cycling for a land and card early, a 6/5 late: never dead
+B002-120 | 2 6 | has:land+snow, big-creatures | Without snow it draws a card or two at best; with snow mana it pumps and draws heavily
+B002-121 | 3 3 | - | 2-mana +3/+0 cantrip trick
+B002-122 | 7 7 | - | 3-mana engine: a card, a 3/2 or a Treasure every turn for life: strong rare
+B002-123 | 3 3 | - | Colorless land that landcycles for 1: smooths draws
