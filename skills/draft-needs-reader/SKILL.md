@@ -57,7 +57,7 @@ So every idea gets a line in `data/needs/idea-map.txt`, one of three ways:
 node tools/need_check.mjs ideas            # -> data/needs/ideas.md: not looked at; resolved but with under three suppliers; not sayable yet
 ```
 
-1. **An expression that passes the test**: a tag that exists now, or a `has:` join (`creatures with power 3 or less => has:creature+pow<=3`; `differently named lands => has:land+not:basic`; `modal spells => modal`). Most ideas are sayable: the first sweep resolved 1,147 of 1,393 cards.
+1. **An expression that passes the test**: a tag that exists now, or a `has:` join (`creatures with power 3 or less => has:creature+pow<=3`; `differently named lands => has:land+not:basic`; `modal spells => modal`). Most ideas are sayable: the first sweep resolved 1,138 of 1,393 cards.
 2. **A property tag**, when the supply side lacks the fact the test turns on. A property says what a card's abilities *do*, computed from text in `prepareCards`: `targeted-ability` (an activated or triggered ability that targets), `taps-own`, `pays-life`, `self-damage`, beside the older `activated-ability`, `etb`, `death-trigger`, `modal` and the keyword tags. Add one when an example of Alex's needs it, or three ideas wait on the same thing; hand it to the tag steward with the readers' yes and no cards as the test set, and it counts against the cycle's tag budget.
 3. **`-` with the reason** (variety, colors, a payoff side with no tag): known, written down, and listed in `ideas.md` so the next property is chosen from what waits longest.
 
