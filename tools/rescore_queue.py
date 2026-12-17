@@ -5,6 +5,7 @@ Usage: python3 tools/rescore_queue.py [N=120] [--run PLAYTEST_RUN] [--out queue.
 
 Sources, in order (each card is listed once, with its reason):
   1. Alex's site flags about a card's strength or score, and cards he sideboarded that the engine rated 6+   (data/feedback/inbox.json)
+     then cards two or more different testers flagged for their score or sideboarded at 6+ (a single tester's flag queues nothing)
   2. score findings from playtest critics, and needs no discovery tagger gave                                (--run; data/playtests/RUN, data/discovery/RUN)
   3. cards whose score gap is parked on a tag that doesn't exist yet (psProposed)
   4. plain creatures (no rules text, or keywords only) scored 2+ apart from identical bodies
@@ -59,6 +60,26 @@ if os.path.exists(inbox):
             for sid in side:
                 c = next((x for x in cards if x["id"].startswith(sid)), None)
                 if c and c["pu"] >= 6: add(c["name"], f"Alex sideboarded it (#{issue['issue']}) though it is scored {c['pu']}")
+# 1b. Testers (anyone but Alex; since 17 Dec 2026, when he opened the site to testers). One tester's opinion of a score is one
+# opinion; a card that two or more different testers flagged for its score, or benched though the engine rates it 6 or more,
+# is read again by a panel. Their own numbers are never applied: the panel decides.
+if os.path.exists(inbox):
+    said, benched = collections.defaultdict(dict), collections.defaultdict(set)
+    for issue in json.load(open(inbox)):
+        if issue["from"] == "alex": continue
+        who = issue.get("by") or f"#{issue['issue']}"
+        for n in issue["notes"]:
+            rs = set(n.get("reasons", [])) & {"Too weak", "Too strong", "Wrong tags or score", "Score too low", "Score too high"}
+            if rs or n.get("should_be"):
+                for name in n.get("about") or n.get("cards", []): said[name][who] = ", ".join(sorted(rs)) or "gave other scores"
+        for log in issue.get("logs", []):
+            for sid in (log.split("~S")[-1].split(".")[1:] if "~S" in log else []):
+                c = next((x for x in cards if x["id"].startswith(sid)), None)
+                if c and c["pu"] >= 6: benched[c["name"]].add(who)
+    for name, d in sorted(said.items(), key=lambda kv: -len(kv[1])):
+        if len(d) >= 2: add(name, f"{len(d)} testers flagged it: " + "; ".join(sorted(set(d.values()))))
+    for name, ws in sorted(benched.items(), key=lambda kv: -len(kv[1])):
+        if len(ws) >= 2: add(name, f"{len(ws)} testers sideboarded it though it is scored {by[name]['pu']}")
 # 2. critics and taggers
 if run:
     for path in glob.glob(os.path.join(ROOT, "data", "playtests", run, "*.findings.jsonl")):

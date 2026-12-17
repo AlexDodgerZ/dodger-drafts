@@ -311,9 +311,9 @@ function renderFeedback() {
   const open = all.filter((n) => !n.sent).length;
   const label = (n) => (n.scope === "draft" ? "Whole draft" : n.scope === "pick" ? `Pick ${n.pick}` : `Pick ${n.pick} · ${n.bundle}`) + ` · seed ${n.seed}`;
   $("fb").innerHTML = `<h2>Feedback${open ? " · " + open : ""}</h2>
-    <p class="note">Flag a bundle or a pick as you draft. Notes stay in this browser until you send them; sending opens one GitHub issue with all of them.</p>
+    <p class="note">Flag a bundle or a pick as you draft. Notes stay in this browser until you send them; sending opens one GitHub issue with all of them. Sending needs a free GitHub account: the button opens a filled-in issue on GitHub, and your notes arrive only when you press the green button there ("Create" or "Submit new issue"). Issues are public. If you closed that tab without creating the issue, press "Send again".</p>
     ${all.length ? `<ul class="fbl">${all.map((n) => `<li class="${n.sent ? "sent" : ""}"><span><b>${esc(label(n))}${n.sent ? " · sent" : ""}</b>${esc([...(n.about || []), ...n.reasons].join(", "))}${n.text ? " — " + esc(n.text.slice(0, 90)) + (n.text.length > 90 ? "…" : "") : ""}</span><button data-del="${n.id}" aria-label="Delete note">Delete</button></li>`).join("")}</ul>` : ""}
-    <div class="row"><button class="take" id="fbsend">${open ? `Send ${open} to GitHub` : "Send this draft's picks"}</button><button id="fbcopy">Copy</button>${all.some((n) => n.sent) ? `<button id="fbclear">Clear sent</button>` : ""}</div>
+    <div class="row"><button class="take" id="fbsend">${open ? `Send ${open} to GitHub` : "Send this draft's picks"}</button><button id="fbcopy">Copy</button>${all.some((n) => n.sent) ? `<button id="fbclear">Clear sent</button><button id="fbagain">Send again</button>` : ""}</div>
     <p class="note" id="fbmsg" role="status">${esc(fbMsg)}</p>`;
 }
 async function sendFeedback(copyOnly) {
@@ -325,7 +325,7 @@ async function sendFeedback(copyOnly) {
   if (url.length > 7500) url = `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent("(Paste the copied notes here.)")}`;
   window.open(url, "_blank", "noopener");
   store.set("bd-notes", notes().map((n) => ({ ...n, sent: true })));
-  fbMsg = (count ? `Opened GitHub with ${count} note${count > 1 ? "s" : ""}.` : "Opened GitHub with this draft's picks.") + " Submit the issue there." + (copied ? " It was too long for a link, so the text is on your clipboard: paste it into the issue." : "");
+  fbMsg = (count ? `Opened GitHub with ${count} note${count > 1 ? "s" : ""}.` : "Opened GitHub with this draft's picks.") + " Press the green button on that page to send them." + (copied ? " It was too long for a link, so the text is on your clipboard: paste it into the issue." : "");
   renderFeedback();
 }
 document.addEventListener("click", (e) => {
@@ -341,6 +341,7 @@ document.addEventListener("click", (e) => {
   if (del) { store.set("bd-notes", notes().filter((n) => n.id !== del.dataset.del)); flagOpen = null; rerender(); return; }
   if (e.target.closest("#fbsend")) return void sendFeedback(false);
   if (e.target.closest("#fbcopy")) return void sendFeedback(true);
+  if (e.target.closest("#fbagain")) { store.set("bd-notes", notes().map((n) => ({ ...n, sent: false }))); fbMsg = "Marked unsent. Press Send."; renderFeedback(); return; }
   if (e.target.closest("#fbclear")) { store.set("bd-notes", notes().filter((n) => !n.sent)); fbMsg = ""; renderFeedback(); }
 });
 

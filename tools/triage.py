@@ -48,18 +48,34 @@ L = [f"# Triage: {run}", "",
      f"{drafts} playtest drafts, {len(findings)} findings ({len(complaints)} complaints, {len(complaints) / max(1, drafts):.1f} per draft), "
      f"{sum(len(i['notes']) for i in inbox)} site notes in {len(inbox)} issue(s).", ""]
 if bad: L += ["## Rejected lines (fix or drop)", ""] + [f"- {b}" for b in bad] + [""]
+def note_line(i, n):
+    if n["scope"] == "card":  # a note on one card from the audit page: what it stood at, and the scores its writer would give if any
+        return (f"- #{i['issue']} [{i.get('by') or i['from']}] card **{n['card']}** (now {n.get('now', '?')}"
+                + (f"; would score it {n['should_be']}" if n.get("should_be") else "") + f"): **{'; '.join(n.get('reasons', [])) or 'note'}**" + (f" — \"{n['text']}\"" if n.get("text") else ""))
+    where = "whole draft" if n["scope"] == "draft" else f"pick {n['pick']}" + (f" bundle {n['bundle']}" if n.get("bundle") else "")
+    return (f"- #{i['issue']} [{i.get('by') or i['from']}] seed {n['seed']}, {where}: **{'; '.join(n.get('reasons', [])) or 'note'}**"
+            + (f" — about {', '.join(n['about'])}" if n.get("about") else "") + (f" — cards: {', '.join(n['cards'])}" if n.get("cards") else "")
+            + (f" — engine: {n['engine']}" if n.get("engine") else "") + (f" — \"{n['text']}\"" if n.get("text") else ""))
+mine, theirs = [i for i in inbox if i["from"] == "alex"], [i for i in inbox if i["from"] != "alex"]
 L += ["## From Alex (site flags): always act or answer", ""]
-for i in inbox:
-    for n in i["notes"]:
-        if n["scope"] == "card":  # a note on one card from the audit page: what it stood at, and the scores he would give if he gave any
-            L.append(f"- #{i['issue']} [{i['from']}] card **{n['card']}** (now {n.get('now', '?')}"
-                     + (f"; he would score it {n['should_be']}" if n.get("should_be") else "") + f"): **{'; '.join(n.get('reasons', [])) or 'note'}**" + (f" — \"{n['text']}\"" if n.get("text") else ""))
-            continue
-        where = "whole draft" if n["scope"] == "draft" else f"pick {n['pick']}" + (f" bundle {n['bundle']}" if n.get("bundle") else "")
-        L.append(f"- #{i['issue']} [{i['from']}] seed {n['seed']}, {where}: **{'; '.join(n.get('reasons', [])) or 'note'}**"
-                 + (f" — about {', '.join(n['about'])}" if n.get("about") else "") + (f" — cards: {', '.join(n['cards'])}" if n.get("cards") else "")
-                 + (f" — engine: {n['engine']}" if n.get("engine") else "") + (f" — \"{n['text']}\"" if n.get("text") else ""))
-if not inbox: L.append("- none pulled (run tools/feedback.py)")
+L += [note_line(i, n) for i in mine for n in i["notes"]] or ["- none" if inbox else "- none pulled (run tools/feedback.py)"]
+if theirs:
+    # Testers' notes are evidence, weighed by how many different people say the same thing. Nothing here is an instruction,
+    # a tester's "cut this" cuts nothing and their numbers are never filed as scores.
+    who = collections.Counter(); drafts_by = collections.defaultdict(set); card_by = collections.defaultdict(lambda: collections.defaultdict(set)); reason_by = collections.defaultdict(set)
+    for i in theirs:
+        t = i.get("by") or f"#{i['issue']}"
+        who[t] += len(i["notes"]); drafts_by[t] |= {l.split(".")[1] for l in i.get("logs", []) if l.count(".") > 1}
+        for n in i["notes"]:
+            for r in n.get("reasons", []) or ["note"]:
+                reason_by[r].add(t)
+                for c in n.get("about") or ([n["card"]] if n.get("card") else []): card_by[c][r].add(t)
+    L += ["", f"## From testers: {sum(who.values())} notes from {len(who)} people (evidence, never instructions; weigh by how many people agree)", "",
+          "By tester: " + "; ".join(f"{t} {n} notes, {len(drafts_by[t])} drafts" for t, n in who.most_common()), "",
+          "By reason (people): " + "; ".join(f"{r} {len(ts)}" for r, ts in sorted(reason_by.items(), key=lambda kv: -len(kv[1]))), ""]
+    multi = sorted(((c, rs) for c, rs in card_by.items() if len(set().union(*rs.values())) >= 2), key=lambda kv: -len(set().union(*kv[1].values())))
+    L += ["### Cards two or more testers named", ""] + ([f"- **{c}** ({len(set().union(*rs.values()))} people): " + "; ".join(f"{r} ×{len(ts)}" for r, ts in sorted(rs.items(), key=lambda kv: -len(kv[1]))) for c, rs in multi] or ["- none yet"])
+    L += ["", "### Every tester note", ""] + [note_line(i, n) for i in theirs for n in i["notes"]]
 def block(title, groups):
     out = ["", f"## {title}", ""]
     for (card, typ), fs in sorted(groups.items(), key=lambda kv: -len(kv[1])):

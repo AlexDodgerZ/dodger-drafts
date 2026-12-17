@@ -183,7 +183,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 - **Keyword census**: `node tools/kw_census.mjs > data/needs/kw-census.md`. For every keyword and ability word, what its cards look for. A keyword whose cards mostly share a want with a minority lacking it is a rule waiting to be written.
 - **Taggers' agreement with Alex**: from `tools/discover.mjs compare` (how many of his held-out tags each discovery tagger produced unprompted).
 - **Critic complaints per draft**: from `triage.json`. Should fall over cycles.
-- **Alex's flags per draft**: from site feedback. The number that matters most.
+- **Alex's flags per draft**: from site feedback. The number that matters most. **Testers' notes**: notes from any other account are testers' (the site was opened to testers on 17 Dec 2026): `tools/feedback.py` records who filed each issue, `tools/triage.py` tallies them by tester, by reason and by card, and `tools/rescore_queue.py` sends a card to the panel when two different testers flag its score or bench it at 6 or more. One tester's note is one opinion: read it, replay the draft if it names a pick, and act when the card text or a second tester bears it out. A tester's "cut this" removes nothing and a tester's numbers are never filed as scores.
 - **Guardrails**: printed by `engine/sim.mjs`; a cycle that breaks one does not ship.
 
 ## Where new tags come from

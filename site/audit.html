@@ -648,9 +648,9 @@ function viewNotes() {
   built = false;
   const all = notes(), open = all.filter((n) => !n.sent);
   $("main").innerHTML = `<div class="panel" style="max-width:900px"><h2>My notes${open.length ? " · " + open.length : ""}</h2>
-    <p class="note">Notes you leave on cards. They stay in this browser until you send them; sending opens one GitHub issue, which the next improvement cycle reads the same way it reads flags from the draft page. Copy puts the same text on your clipboard, to paste into a chat instead.</p>
+    <p class="note">Notes you leave on cards. They stay in this browser until you send them; sending opens one GitHub issue, which the next improvement cycle reads the same way it reads flags from the draft page. Sending needs a free GitHub account: the button opens a filled-in issue on GitHub, and your notes arrive only when you press the green button there ("Create" or "Submit new issue"). Issues are public. If you closed that tab without creating the issue, press "Send again". Copy puts the same text on your clipboard, to paste into a chat instead.</p>
     ${all.length ? `<ul class="fbl">${all.map((n) => `<li class="${n.sent ? "sent" : ""}"><span><a href="${cardsLink({ card: n.card })}"><b>${esc(n.name)}</b></a>${n.sent ? " · sent" : ""}<span class="sub">Now ${esc(n.now.split(" · ")[0])}${n.pu || n.ps ? ` · should be ${esc(should(n))}` : ""}${n.reasons.length ? " · " + esc(n.reasons.join(", ")) : ""}</span>${n.text ? esc(n.text) : ""}</span><button data-ndel="${esc(n.id)}">Delete</button></li>`).join("")}</ul>` : `<p class="empty">No notes yet. Open a card and use "My note on this card".</p>`}
-    <div class="row" style="display:flex;flex-wrap:wrap;gap:8px"><button class="take" id="nsend"${open.length ? "" : " disabled"}>Send ${open.length || ""} to GitHub</button><button id="ncopy"${open.length ? "" : " disabled"}>Copy</button>${all.some((n) => n.sent) ? `<button id="nclear">Clear sent</button>` : ""}</div>
+    <div class="row" style="display:flex;flex-wrap:wrap;gap:8px"><button class="take" id="nsend"${open.length ? "" : " disabled"}>Send ${open.length || ""} to GitHub</button><button id="ncopy"${open.length ? "" : " disabled"}>Copy</button>${all.some((n) => n.sent) ? `<button id="nclear">Clear sent</button><button id="nagain">Send again</button>` : ""}</div>
     <p class="note" role="status">${esc(noteMsg)}</p></div>`;
 }
 async function sendNotes(copyOnly) {
@@ -677,6 +677,7 @@ document.addEventListener("click", (e) => {
   if (del) { store.set("bd-audit-notes", notes().filter((n) => n.id !== del.dataset.ndel)); return render(); }
   if (e.target.id === "nsend") return sendNotes(false);
   if (e.target.id === "ncopy") return sendNotes(true);
+  if (e.target.id === "nagain") { store.set("bd-audit-notes", notes().map((n) => ({ ...n, sent: false }))); return render(); }
   if (e.target.id === "nclear") { store.set("bd-audit-notes", notes().filter((n) => !n.sent)); return render(); }
 });
 
