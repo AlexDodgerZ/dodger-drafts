@@ -15,8 +15,11 @@ example."
 One line per card, in sheet order, in your answer file:
 
 ```
-Card Name | need: tag, tag | want: tag, tag | why: a short clause
+Card Name | need: tag, tag | want: tag, tag | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause
 ```
+
+`test`, `yes` and `no` are the supplier test (below). They are required whenever the first tag on the line is anything
+but a creature type or a named card, and left out (`-`) otherwise.
 
 - **need**: the card is clearly worse, or does little, without this. A player would hesitate to take it unless they had it or
   expected to get it. (Perimeter Enforcer needs Detectives. Trinket Mage needs an artifact that costs 1 or less.)
@@ -45,6 +48,51 @@ Go through the text ability by ability and ask:
    not a tag, leave it. A card that needs an opponent with poison counters wants `poison`. Judge whether a tag exists for it.
 
 Then stop. Two or three tags at most on almost every card; the one or two that matter most go first.
+
+## The supplier test: say exactly which cards help
+
+A tag is a set of cards. The nearest tag is usually a different set from the one the card wants, and the difference is
+the whole point. Alex, 16 Dec 2026, on Loki, God of Mischief ("Whenever a player or permanent becomes the target of an
+ability you control, draw a card"), which had been given `etb`:
+
+> There was clearly some attempt to use logic there, but it's not quite right because Loki needs *any* ability, not
+> necessarily an ETB, that targets. For instance, Elvish Visionary does not synergize with Loki. Flametongue Kavu does.
+> Blinding Mage does. Llanowar Elves does not. So it needs to look for cards, not just with an activated ability or a
+> triggered ability, but either one of those that targets. Lots of cards might need a specific, more narrow set of
+> synergies.
+
+Do what he did, for the tag you put first on every line:
+
+1. **Write the test** a card on the other side must pass, as one clause, in the card's own terms: what it must *be*
+   (a type, a color, a size), what it must *do* (target, tap itself, die, cost life), *whose* it is (yours, the
+   opponent's), *where* it is (battlefield, graveyard, hand, being cast), and *how often* (once, or every turn). Loki:
+   "a permanent of mine with an activated or triggered ability that has a target".
+2. **Name two cards that pass** (`yes:`) and **two near-misses that fail** (`no:`). A near-miss is a card the nearest
+   broad tag would bring that does not pass the test: Elvish Visionary has an enters ability and targets nothing; Llanowar
+   Elves has an activated ability and targets nothing. Use real cards, exact names, any era; cheap commons everyone knows
+   are best. If you cannot think of a near-miss, the broad tag is probably right.
+3. **Choose the narrowest thing that passes all four.** In order of preference: a tag whose definition is the test; a
+   `has:` join that is (`has:creature+pow<=2`, `has:instant|sorcery+mv<=1`, `has:land+not:basic`,
+   `has:goblin|goblin_token+sacrifice`); and when neither separates your yes cards from your no cards, **the idea after
+   a question mark**, in the words of your test (`?permanents with an ability that targets`). An idea with its test and
+   its four cards is a finished piece of work: someone turns it into a property the engine computes, and your four cards
+   are how that rule gets checked. A near tag that fails one of your four cards is an error, even when it is close.
+
+The properties the engine already reads from a card's abilities, for joins: `targeted-ability` (an activated or
+triggered ability that targets), `activated-ability`, `etb`, `death-trigger`, `attack-trigger`, `tap-ability`,
+`taps-own` (taps your own creatures), `pays-life`, `self-damage`, `sac-outlet`, `modal`, `flash`, and the keyword tags
+(`deathtouch`, `first-strike`, `haste`, and so on). `has:creature+targeted-ability` is a creature with a targeting
+ability; `has:permanent+etb|death-trigger` is a permanent with either trigger.
+
+Things that most often make the near tag wrong, so look for them in the text:
+
+- **Ability against spell.** "An ability you control" is not a spell; "a spell that targets" is not an ability.
+- **Which kind of the thing.** "Sacrifice an artifact" is not any sacrifice outlet. "Whenever you discard a creature
+  card" is not any discard. "Noncreature spell" is not "instant or sorcery".
+- **A number on it.** "Power 2 or less", "mana value 3 or greater", "exactly two colors".
+- **Whose and where.** "A creature you control with a counter on it" against "put a counter on"; "a card in your
+  graveyard" against "a card put into your graveyard this turn".
+- **How often.** A card that triggers every time wants something repeatable; one that needs it once does not.
 
 ## What is not a need or a want
 

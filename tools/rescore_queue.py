@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Build the queue of cards whose scores deserve a second look, strongest evidence first.
 Usage: python3 tools/rescore_queue.py [N=120] [--run PLAYTEST_RUN] [--out queue.txt]
+       python3 tools/rescore_queue.py [N] --gaps [--out gaps.txt]     the gap queue: needy cards with small gaps
 
 Sources, in order (each card is listed once, with its reason):
   1. Alex's site flags about a card's strength or score, and cards he sideboarded that the engine rated 6+   (data/feedback/inbox.json)
@@ -17,7 +18,20 @@ def opt(name, d=None):
     if name in args:
         i = args.index(name); v = args[i + 1]; del args[i:i + 2]; return v
     return d
+GAPS = "--gaps" in args
+if GAPS: args.remove("--gaps")
 run, out = opt("--run"), opt("--out", "queue.txt")
+if GAPS:
+    # The gap queue (Alex, 16 Dec 2026: "the synergy gaps in scoring are still too small"): cards a needs reader called
+    # clearly worse without what they ask for (`rneeds`) whose two scores are still two points apart or less, smallest gap
+    # and highest unsupported score first. They are read again with docs/card-evaluation.md, where the supported score is
+    # the card written out with its condition met. For tools/pool_audit.py sheets RUN --only FILE, or a panel of 120.
+    cs = [c for c in json.load(open(os.path.join(ROOT, "data", "cards.json"))) if c.get("rneeds") and not c.get("reviewed") and not c.get("land") and c["ps"] - c["pu"] <= 2]
+    cs.sort(key=lambda c: (c["ps"] - c["pu"], -c["pu"], c["name"]))
+    n = int(args[0]) if args else len(cs)
+    open(out, "w", encoding="utf-8").write("".join(f"{c['name']} | reader: clearly worse without {', '.join(c['rneeds'])}; scored {c['pu']}/{c['ps']}\n" for c in cs[:n]))
+    print(f"{min(n, len(cs))} of {len(cs)} cards a reader called needy with a gap of 2 or less -> {out}")
+    sys.exit(0)
 N = int(args[0]) if args else 120
 cards = json.load(open(os.path.join(ROOT, "data", "cards.json")))
 by = {c["name"]: c for c in cards}

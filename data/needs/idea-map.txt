@@ -1,0 +1,327 @@
+# What each idea a reader wrote after a question mark means in terms the engine can match.
+#   idea text (as the reader wrote it, lower case) => expression[, expression]      or      => -   (cannot be said yet)
+# Checked first by tools/needs_apply.py; the pattern table there is the fallback. Every idea gets a line here sooner or
+# later: an idea is resolved one of three ways (skills/draft-needs-reader): an expression that passes the supplier test,
+# a new property tag when several ideas wait on the same thing, or "-" with the reason, so it is known and not lost.
+# `node tools/need_check.mjs ideas` lists the ideas with no line and the expressions with too few suppliers.
+
+# --- properties added 16 Dec 2026 ---
+targeted abilities => targeted-ability
+targeted abilities on your own creature => targeted-ability
+targeting effects => targeted-ability
+cheap targeted effects => targeted-ability
+ways to tap your own creatures => taps-own
+ways to tap your creatures => taps-own
+ways to tap own creatures => taps-own
+ways to damage your own creatures => self-damage
+ways to damage your own creature => self-damage
+damage your own creatures => self-damage
+ways to deal damage to your own creatures => self-damage
+own damage sweepers => self-damage
+ways to lose your own life => pays-life
+paying your own life => pays-life
+paying life => pays-life
+sources that damage you => pays-life
+ways to lower your own life => pays-life
+losing your own life => pays-life
+abilities that cost life => pays-life
+low life total => pays-life
+
+# --- tags that exist now and did not when the idea was written ---
+clue makers => clues
+clues => clues
+investigate cards => clues
+modal spells => modal
+land creatures => land-creatures
+awaken cards => land-creatures
+artifacts with charge counters => charge-counters
+charge counter artifacts => charge-counters
+charge counters => charge-counters
+suspend cards => time-counters
+suspend and time counters => time-counters
+time counters => time-counters
+time counters or suspend cards => time-counters
+suspended cards and time counters => time-counters
+time counters or suspend => time-counters
+suspend and time-counter cards => time-counters
+suspend or time counters => time-counters
+time counters and suspend => time-counters
+blood tokens => blood
+day/night cards => day-night
+day and night => day-night
+day/night => day-night
+day and night cards => day-night
+day-night cards => day-night
+daybound cards => day-night
+artifact tokens => artifact-tokens
+artifact token makers => artifact-tokens
+artifact tokens to sacrifice => artifact-tokens
+differently named artifact tokens => artifact-tokens
+mutate => mutate
+mutate cards => mutate
+mutate creatures => mutate
+empty hand => empty-hand
+emptying your hand => empty-hand
+emptying your own hand => empty-hand
+few cards in hand => empty-hand
+small own hand => empty-hand
+small hand => empty-hand
+lands going to the graveyard => lands-in-graveyard
+lands to the graveyard => lands-in-graveyard
+land cards into graveyard => lands-in-graveyard
+lands into graveyard => lands-in-graveyard
+lands going to graveyard from battlefield => lands-in-graveyard
+lands to graveyard => lands-in-graveyard
+lands that sacrifice themselves => lands-in-graveyard
+land cards in graveyard => lands-in-graveyard
+lands in graveyard => lands-in-graveyard
+stun counters => freeze
+evasive creatures => evasion
+evasive creatures to cipher onto => evasion
+unblocked attackers for ninjutsu => evasion
+cheap evasive creatures => has:creature+evasion+mv<=2
+ways to give a creature flying => evasion-granting
+prepare creatures => prepare
+creatures with prepare spells => prepare
+exactly one creature => attacks-alone
+attacking alone => attacks-alone
+colorless costs => colorless-mana
+colorless mana costs => colorless-mana
+cast spells you don't own => steal
+cast from graveyard or exile => cast-from-exile
+creatures that do not attack => defender
+two-color spells => gold
+two-color cards => gold
+two-color permanents => gold
+two-color instants and sorceries => gold
+creature of each color => multicolor
+revolt enablers => sac-outlet
+your permanents leaving the battlefield => sac-outlet
+permanents leaving the battlefield => sac-outlet
+nonland permanents leaving the battlefield => sac-outlet
+creature cards leaving your graveyard => reanimation
+flashback or disturb cards => graveyard-ability
+ways to exile cards from graveyards or battlefield => opp-exile
+emptying your own library => mill
+uses for mana carried between steps => mana-sink
+lots of damage in one turn => burn
+artifact spells => artifacts
+artifact spells to spend powerstone mana => artifacts
+artifact cards in graveyard => artifacts
+seven lands => ramp
+land ramp => ramp
+land count => ramp
+one creature type => tribe-any
+one creature type deck => tribe-any
+a dominant creature type => tribe-any
+one creature type in quantity => tribe-any
+white spells cast => devotion-W
+green spells cast => devotion-G
+white mana symbols in creature costs => devotion-W
+
+# --- joined needs the grammar can say ---
+differently named lands => has:land+not:basic
+many differently named lands => has:land+not:basic
+differently named nonbasic lands => has:land+not:basic
+nonbasic lands => has:land+not:basic
+lands with a nonbasic land type => has:land+not:basic
+noncreature artifacts => has:artifact+not:creature
+enchantment creatures => has:enchantment+creature
+enchanted or enchantment creatures => has:enchantment+creature
+white enchantments => has:enchantment+white
+legendary artifacts => has:artifact+legendary
+double-faced artifacts => has:artifact+transform
+lands with enters abilities => has:land+etb
+mana creatures => has:creature+ramp
+mana-producing creatures => has:creature+ramp
+creatures that tap for mana => has:creature+ramp
+creatures with mana abilities => has:creature+ramp
+nonland mana permanents => has:permanent+ramp
+counterspells => has:card+counterspell
+library search effects => has:card+tutor
+expensive spells => has:card+mv>=5
+expensive permanents => has:permanent+mv>=5
+expensive creatures => has:creature+mv>=5
+expensive creature cards => has:creature+mv>=5
+creatures with mana value 6 or more => has:creature+mv>=6
+spells with mana value 6 or more => has:card+mv>=6
+spells with mana value 4+ => has:card+mv>=4
+instants and sorceries mv 4+ => has:instant|sorcery+mv>=4
+instants or sorceries with mana value 5+ => has:instant|sorcery+mv>=5
+mana value 9 cards => has:card+mv=9
+permanents with mana value 3 or more => has:permanent+mv>=3
+permanents mv 2 or less => has:permanent+mv<=2
+many cheap permanents => has:permanent+mv<=2
+cheap nontoken permanents to sacrifice => has:permanent+mv<=2
+one-mana instants and sorceries => has:instant|sorcery+mv<=1
+instant or sorcery with mana value 1 => has:instant|sorcery+mv<=1
+creatures with power 2 or less => has:creature+pow<=2
+creatures with power 3 or less => has:creature+pow<=3
+creatures with power exactly 2 => has:creature+pow=2
+creatures with power or toughness 1 or less => has:creature+pow<=1
+base 1/1 creatures => has:creature+pow=1+tou=1
+1/1 creatures => has:creature+pow=1+tou=1
+base 2/2 creatures => has:creature+pow=2+tou=2
+base power 0 creatures => has:creature+pow=0
+sorcery cards in graveyards => has:sorcery
+sorcery cards in a graveyard => has:sorcery
+sorceries => has:sorcery
+instants => has:instant
+blue instants => has:instant+blue
+blue permanent spells => has:permanent+blue
+black permanent spells => has:permanent+black
+red creatures entering => has:creature+red
+blue or red creature cards => has:creature+blue|red
+spells both red and white => has:card+red+white
+spells both blue and red => has:card+blue+red
+spells both black and green => has:card+black+green
+creatures with flash or haste => has:creature+flash|haste
+creatures with keywords => has:creature+fliers|first-strike|double-strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|vigilance
+keyword creatures => has:creature+fliers|first-strike|double-strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|vigilance
+creatures with varied keywords => has:creature+fliers|first-strike|double-strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|vigilance
+creatures with listed keywords => has:creature+fliers|first-strike|double-strike|deathtouch|haste|hexproof|indestructible|lifelink|menace|reach|trample|vigilance
+creatures with combat keywords => has:creature+first-strike|double-strike|deathtouch|menace|trample|vigilance|reach
+deathtouch => has:creature+deathtouch
+triggered abilities => has:permanent+etb|attack-trigger|death-trigger
+modified creatures => has:card+counter-giver|equipment|auras
+gods or legendary enchantments => has:god|demigod
+sphere or locus lands => has:sphere|locus
+spider hero cards => has:spider+hero
+curses => has:curse
+mounts => has:mount
+spacecraft => has:spacecraft
+contraptions => has:contraption
+processors => has:processor
+trap cards => has:trap
+nissa planeswalkers => has:planeswalker+nissa
+jace planeswalkers => has:planeswalker+jace
+ajani planeswalkers => has:planeswalker+ajani
+liliana planeswalkers => has:planeswalker+liliana
+liliana planeswalker => has:planeswalker+liliana
+oko planeswalker => has:planeswalker+oko
+bolas planeswalker => has:planeswalker+bolas
+dovin planeswalkers => has:planeswalker+dovin
+gideon planeswalker => has:planeswalker+gideon
+garruk planeswalkers => has:planeswalker+garruk
+ral planeswalker => has:planeswalker+ral
+ashiok planeswalker => has:planeswalker+ashiok
+teferi planeswalker => has:planeswalker+teferi
+vivien planeswalker => has:planeswalker+vivien
+
+# --- keywords (one keyword to a term: a keyword is matched only when it stands alone in its term) ---
+exert creatures => has:creature+exert
+level up creatures => has:creature+level_up
+cascade spells => has:card+cascade
+foretell cards => has:card+foretell
+convoke spells => has:card+convoke
+other convoke spells => has:card+convoke
+flashback cards => has:card+flashback
+modular creatures => has:creature+modular
+soulbond creatures => has:creature+soulbond
+renown creatures => has:creature+renown
+persist creatures => has:creature+persist
+persist => has:creature+persist
+madness cards => has:card+madness
+boast creatures => has:creature+boast
+boast cards => has:creature+boast
+warp => has:card+warp
+warp creatures => has:card+warp
+warp cards => has:card+warp
+exalted => has:card+exalted
+exalted cards => has:card+exalted
+creatures with flanking => has:creature+flanking
+flanking creatures => has:creature+flanking
+creatures with banding => has:creature+banding
+banding => has:creature+banding
+other shadow creatures => has:creature+shadow
+echo cards => has:card+echo
+phasing creatures => has:creature+phasing
+buyback cards => has:card+buyback
+unearth cards => has:card+unearth
+emerge spells => has:card+emerge
+craft abilities => has:card+craft
+backup cards => has:creature+backup
+adapt => has:creature+adapt
+clash => has:card+clash
+clash cards => has:card+clash
+discover cards => has:card+discover
+gift cards => has:card+gift
+manifest dread => has:card+manifest_dread
+permanents with fading => has:permanent+fading
+eternalize or embalm creatures => has:creature+eternalize, has:creature+embalm
+suspect => has:card+suspect
+suspect effects => has:card+suspect
+suspect cards => has:card+suspect
+teamwork cards => has:card+teamwork
+teamwork spells => has:card+teamwork
+incubator tokens => has:card+incubator_token
+incubator token makers => has:card+incubator_token
+incubate => has:card+incubator_token
+eldrazi spawn makers => has:card+eldrazi_spawn_token|eldrazi_scion_token
+
+# --- cannot be said yet (the reason is the work to do) ---
+artifact sacrifice outlets => -      # property wanted: an outlet that sacrifices artifacts (7 cards with the lines below)
+ways to sacrifice artifacts => -
+ways to sacrifice your artifacts => -
+sacrificing artifacts => -
+enchantment sacrifice outlets => -
+enchantment sacrifice => -
+effects that make opponents draw => -      # property wanted: makes an opponent draw (8 cards)
+making opponents draw => -
+making the opponent draw => -
+making the opponent draw cards => -
+your own cards in exile => -      # property wanted: puts your own cards into exile (foretell, suspend, adventure, plot, delve)
+exiling your own cards => -
+exiling cards from your hand => -
+exiling cards from your library or graveyard => -
+ways to exile cards from your graveyard => -
+exile effects => -
+creatures that profit from being dealt damage => -      # the payoff side of self-damage has no tag
+creatures that trigger on being dealt damage => -
+creatures that deal damage by tapping => -      # pingers alone, not sweepers
+sources that deal exactly 1 damage => -
+1-damage pings each turn => -
+coin flips => -
+coin flip cards => -
+creatures with no abilities => -
+landfall payoffs => -      # the payoff side of landfall has no tag
+lifegain payoffs => -
+poison payoffs => -
+discard payoffs => -
+artifact payoffs => -
+payoffs that count artifacts => -
+upkeep triggers => -
+power-up abilities => -
+power-up creatures => -
+power-up => -
+creatures with different powers => -      # variety, the opposite of a shared property
+creatures of varied power => -
+many creature types => -
+many different creature types => -
+varied creature types => -
+many card types => -
+varied card types => -
+multi-type cards => -
+spread of mana values => -
+duplicate creature cards => -      # copies of one card: the engine offers sets of copies only for self-named cards
+duplicate creatures => -
+duplicate cards => -
+duplicate spells => -
+non-human creatures => -      # nearly every creature: no reason for a gap (critic C02, cycle 017)
+non-human creatures to mutate onto => -
+an island => -      # colors and basic land types are never a need (Alex)
+a swamp => -
+islands or mountains => -
+mountain or plains => -
+mountains in a white deck => -
+blue permanents to sacrifice => -
+nonred spells => -
+nongreen spells => -
+monocolored permanents => -
+phyrexian mana spells => -      # pays-life is wider than Phyrexian mana in a cost
+fight spells => -
+tax effects => -
+edict effects => -
+spells with many targets => -
+blink or bounce own creatures => -      # flicker as a supply has no tag; `etb` is the other direction
+flicker own creatures => -

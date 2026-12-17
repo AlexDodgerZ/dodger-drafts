@@ -101,7 +101,11 @@
   "discounted-highcost": "A card with mana value 4 or more that has a way to cost less: delve, affinity, convoke, improvise, emerge, evoke, madness, suspend, \"this spell costs less\", an alternative cost (computed).",
   "freeze": "Keeps an opposing permanent tapped past this turn: stun counters, \"doesn't untap during its controller's next untap step\" (computed). A freeze that does not tap by itself asks for `tapper`.",
   "land-creatures": "Turns your lands into creatures (earthbend, awaken, a land that becomes a creature) or rewards land creatures (computed). Like goes with like.",
-  "mutate": "Has mutate or rewards mutating (computed from the keyword). Mutate cards want each other and a non-Human creature to mutate onto (`has:creature+not:human`)."
+  "mutate": "Has mutate or rewards mutating (computed from the keyword). Mutate cards want each other and a non-Human creature to mutate onto (`has:creature+not:human`).",
+  "targeted-ability": "A permanent with an activated or triggered ability that targets (computed): Flametongue Kavu, Blinding Mage, Equipment. Not spells, not Auras.",
+  "taps-own": "Taps your own creatures as a cost or an effect (computed): convoke, crew, saddle, station, \"tap an untapped creature you control\".",
+  "pays-life": "Costs you life by its own text (computed): a life payment, \"you lose N life\", Phyrexian mana.",
+  "self-damage": "Deals damage to your own creatures (computed): a sweep that hits both sides, or a repeatable 1-damage ping."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -213,7 +217,11 @@
   "lands-in-graveyard": "Ways to put your own lands into the graveyard (for cards that count, return or reward land cards there).",
   "evasion": "A creature that gets past blockers, by any means: flying, menace, trample, shadow, fear, intimidate, skulk, horsemanship, or \"can't be blocked\". The parent of `fliers` on the needs side (Alex, 15 Dec 2026). Asked for by Auras and Equipment that reward hitting the player.",
   "fixing": "Mana fixing: lands and mana sources that make two or more colors. Asked for by gold cards with three or more colored mana symbols (hybrid symbols not counted). A want only: it pairs, and never carries a score gap unless it is the card's only need.",
-  "land-creatures": "Lands that become creatures, for cards that reward \"land creatures you control\"."
+  "land-creatures": "Lands that become creatures, for cards that reward \"land creatures you control\".",
+  "targeted-ability": "Permanents with an activated or triggered ability that targets, for \"becomes the target of an ability you control\" (Loki, God of Mischief).",
+  "taps-own": "Ways to tap your own creatures, for \"whenever this creature becomes tapped\" and untap-symbol costs.",
+  "pays-life": "Cards that cost you life, for \"whenever you lose life\" and low-life payoffs (Death's Shadow).",
+  "self-damage": "Ways to damage your own creatures, for enrage and \"whenever this creature is dealt damage\"."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -392,7 +400,11 @@
   "discounted-highcost",
   "freeze",
   "land-creatures",
-  "mutate"
+  "mutate",
+  "targeted-ability",
+  "taps-own",
+  "pays-life",
+  "self-damage"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -467,6 +479,10 @@
   "fixing": "cycle 017: Alex, notes on Conclave Cavalier, Rite of the Moth and Liesa, Forgotten Archangel (15 Dec 2026): \"add a fixing need (since it has at least three colored pips)\"",
   "freeze": "cycle 017 discovery: all three taggers (Kitnap, Rowdy Snowballers, Frost Trickster, Fogwalker); two taggers under two names in cycle 014",
   "land-creatures": "cycle 017 discovery: all three taggers (Earthbending Student)",
-  "mutate": "cycle 017 discovery: tagger T3, and T1 as has:creature+mutate; waiting since cycle 016; needed \"not\" in has: conditions, added this cycle"
+  "mutate": "cycle 017 discovery: tagger T3, and T1 as has:creature+mutate; waiting since cycle 016; needed \"not\" in has: conditions, added this cycle",
+  "targeted-ability": "Alex, 16 Dec 2026, on Loki, God of Mischief: \"Loki needs *any* ability, not necessarily an ETB, that targets\"; a reader had written it as an idea in cycle 004",
+  "taps-own": "16 Dec 2026: readers' ideas on 9 cards (cycle 004) and critic C02, cycle 017 (Patrol Signaler)",
+  "pays-life": "16 Dec 2026: readers' ideas on 12 cards (cycle 004)",
+  "self-damage": "16 Dec 2026: readers' ideas on 14 cards (cycle 004)"
  }
 }

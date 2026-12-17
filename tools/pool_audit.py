@@ -3,10 +3,11 @@
 Alex, 11 Dec 2026: "have a set of agent auditors use the /mtg-design-principles skill to evaluate the supported +
 unsupported scores of every card in the pool, rescoring whenever possible".
 
-  python3 tools/pool_audit.py sheets RUN [--size 100] [--sample N] [--seed S]
+  python3 tools/pool_audit.py sheets RUN [--size 100] [--sample N] [--seed S] [--only FILE]
       data/rescore/RUN/sheets/B001.md ...: cards with rules text and what they look for; no scores anywhere.
       data/rescore/RUN/key.json: what each sheet line is and what it scores today (never shown to an auditor).
       --sample N: a pilot of N random cards plus Alex's own scored cards that the scoring guide does not name.
+      --only FILE: an aimed audit of the cards named in FILE (one name a line), with Alex's own gapped cards as checks.
   python3 tools/pool_audit.py second RUN A_DIR
       data/rescore/RUN/sheets2/C001.md ...: the cards where the first auditor and today's scores differ, for a second auditor.
   python3 tools/pool_audit.py compare RUN DIR [DIR ...]
@@ -93,9 +94,14 @@ def read_answers(d, key):
 
 cmd = args.pop(0) if args else ""
 if cmd == "sheets":
-    size, sample, seed = int(opt("--size", 100)), opt("--sample"), int(opt("--seed", 1))
+    size, sample, seed, only = int(opt("--size", 100)), opt("--sample"), int(opt("--seed", 1)), opt("--only")
     run = args[0]
     pool = [c for c in cards]
+    if only:
+        # An aimed audit: the cards named in a file (tools/rescore_queue.py --gaps writes one), with Alex's own scored
+        # cards that the guide does not name mixed in unmarked, as the check on the auditors.
+        names = {l.split("|")[0].strip() for l in open(only, encoding="utf-8") if l.strip() and not l.startswith("#")}
+        pool = [c for c in pool if c["name"] in names or (c.get("reviewed") and c["name"].split(" // ")[0] not in guide and c.get("ps", 0) > c.get("pu", 0))]
     if sample:
         rnd = random.Random(seed)
         # Alex's own scores are the measure. The ones the guide names are anchors every auditor has read; the rest go in unmarked.

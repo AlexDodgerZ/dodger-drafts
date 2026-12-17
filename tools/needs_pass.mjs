@@ -36,7 +36,7 @@ const line = (c) => `${c.cost || "(no cost)"} — ${c.type}${c.pt && c.pt[0] != 
 const entry = (c) => `## ${c.name}\n${line(c)}\n${(c.text || "").trim()}\n`;
 const header = () => {
   const tags = { ...vocab.is, ...vocab.needs };
-  return `# Needs reading sheet\n\nRead docs/needs-brief.md first. One answer line per card, in this order:\n\n    Card Name | need: tag, tag | want: tag, tag | why: a short clause\n\n## Tags the engine can match\n\n${Object.entries(tags).map(([k, v]) => `- \`${k}\`: ${String(v).replace(/\s+/g, " ").slice(0, 150)}`).join("\n")}\n- \`tribe-<type>\`, \`card:Exact_Name\`, \`has:type+mv<=N\`, \`devotion-W/U/B/R/G\`; anything else after a question mark: \`?plain words\`\n\n# Cards\n\n`;
+  return `# Needs reading sheet\n\nRead docs/needs-brief.md first. One answer line per card, in this order:\n\n    Card Name | need: tag, tag | want: tag, tag | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause\n\n## Tags the engine can match\n\n${Object.entries(tags).map(([k, v]) => `- \`${k}\`: ${String(v).replace(/\s+/g, " ").slice(0, 150)}`).join("\n")}\n- \`tribe-<type>\`, \`card:Exact_Name\`, \`has:type+mv<=N\`, \`devotion-W/U/B/R/G\`; anything else after a question mark: \`?plain words\`\n\n# Cards\n\n`;
 };
 function alreadyRead() {
   const m = new Map();
@@ -56,7 +56,10 @@ export function parseLine(l) {
   const need = list(parts[1], "need"), want = list(parts[2], "want");
   if (!need || !want) return null;
   const norm = (ts) => ts.map((t) => (t.startsWith("?") ? t : alias(t.replace(/^`|`$/g, ""))));
-  return { name: parts[0].replace(/^\*\*|\*\*$/g, ""), need: norm(need), want: norm(want), why: (parts.slice(3).join(" | ") || "").replace(/^why:\s*/i, "") };
+  // The supplier test (docs/needs-brief.md): optional test:, yes: and no: fields between the tags and the reason.
+  const rest = parts.slice(3), field = (k) => { const i = rest.findIndex((x) => x.toLowerCase().startsWith(k + ":")); return i < 0 ? "" : rest.splice(i, 1)[0].slice(k.length + 1).trim(); };
+  const test = field("test"), yes = field("yes"), no = field("no");
+  return { name: parts[0].replace(/^\*\*|\*\*$/g, ""), need: norm(need), want: norm(want), test, yes, no, why: (rest.join(" | ") || "").replace(/^why:\s*/i, "") };
 }
 const readAnswers = (dir, prefix) => fs.readdirSync(dir).filter((f) => new RegExp("^" + prefix + "\\d*\\w*\\.txt$").test(f)).sort()
   .map((f) => ({ id: f.replace(".txt", ""), rows: fs.readFileSync(path.join(dir, f), "utf8").split("\n").map(parseLine).filter(Boolean) }));
@@ -163,7 +166,8 @@ if (cmd === "count") {
   const outLines = ["# What a reader, going by the rules text alone, says each card looks for (tools/needs_pass.mjs; brief in docs/needs-brief.md).", "# need = clearly worse without it; want = fine alone, but the text points at it. Tags after a question mark have no tag yet.", "# Applied by tools/apply_rules.py: valid tags become the card's `wants`; Alex's own examples are never touched."];
   for (const [n, p] of [...done].sort((a, b) => a[0].localeCompare(b[0]))) {
     for (const t of [...p.need, ...p.want]) { if (t.startsWith("?")) (ideas[t.slice(1).toLowerCase()] ||= []).push(n); else if (!valid(t)) (unknown[t] ||= []).push(n); }
-    outLines.push(`${n} | need: ${p.need.join(", ") || "-"} | want: ${p.want.join(", ") || "-"} | why: ${p.why}`);
+    const tst = p.test || p.yes || p.no ? ` | test: ${p.test || "-"} | yes: ${p.yes || "-"} | no: ${p.no || "-"}` : "";
+    outLines.push(`${n} | need: ${p.need.join(", ") || "-"} | want: ${p.want.join(", ") || "-"}${tst} | why: ${p.why}`);
   }
   fs.mkdirSync(path.dirname(READ), { recursive: true });
   fs.writeFileSync(READ, outLines.join("\n") + "\n");

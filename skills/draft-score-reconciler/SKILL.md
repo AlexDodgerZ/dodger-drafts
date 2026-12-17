@@ -11,6 +11,8 @@ Every card has two 1-10 scores: unsupported and supported. The first pass was do
 
 Repo: `AlexDodgerZ/dodger-drafts` (add and clone it if needed). Read `docs/improvement-process.md`. Alex's own scores (`data/overrides/`, and examples that state scores) are never changed here; they are the fixed points the comparisons hang on.
 
+**The method every scorer uses** is `docs/card-evaluation.md` (the `mtg-card-evaluation` skill is the same text; panelists and auditors load it, or read the doc when they have no Skill tool). Alex, 16 Dec 2026: "Card power evaluations need to be improved... I want to see a better understanding of what synergy enables a card for, the synergy gaps in scoring are still too small." Its core: for a card that asks anything of the deck, both scores are found by writing the card out, once as an ordinary deck plays it and once with its condition met in the deck built for it (six to eight suppliers), and scoring each of those by its rate. A scorer who has written "met: draws a card every turn for one mana" does not put 4 beside it. The doc's section 6 gives the gap each kind of dependence earns (rider +1, scaler +2 to +5, gate and engine +3 to +5, piece +4 to +6), with Alex's own cards as the fixed points. His gaps average 2.2 and a third are 3 or more; a sheet whose gaps are nearly all 1 is compressing.
+
 ## 1. Build the queue
 
 ```
@@ -23,6 +25,8 @@ The queue is ordered by strength of evidence: cards Alex flagged or sideboarded 
 Add cards by hand when you have a reason the tool can't see (Alex named a card in conversation; a cycle changed a rule and the cards that gained a need now deserve a gap; cards joined the pool outside a cycle and were scored by one agent in the main session; cards Alex spared in a cull batch at a score of 2 or less, about 50 a cycle while any are left: the panel has raised more than half of them). Keep a queue to about 120 cards: three panelists read it carefully at that size.
 
 **A second, aimed panel.** When Alex says a kind of card is scored wrong, or a pattern shows in what the panels move, build a second queue by hand of about 110 cards of that kind and run it as its own panel in its own folder (`data/rescore/cycle-NNNb/`). Add the lesson to "Habits to correct for" in `docs/panel-brief.md` first, with his own cards as the fixed points, so the panel knows what it is correcting (cycle 013: raw efficiency, with the Power Nine at 8 to 10).
+
+**The gap queue.** `python3 tools/rescore_queue.py --gaps --out data/rescore/RUN/names.txt` lists cards a needs reader called clearly worse without what they ask for whose scores are still two points apart or less (2,111 on 16 Dec 2026; 522 with a gap of 1 or none), smallest gap and highest unsupported score first. Take 120 for a panel, or the whole list as an aimed audit: `python3 tools/pool_audit.py sheets RUN --only data/rescore/RUN/names.txt` makes blind sheets with Alex's own gapped cards mixed in unmarked, two auditors read every card, and `apply --tilt` opens a gap when one auditor gives a wider one and the other does not give a narrower one. Report how far the auditors' gaps land from his on the cards he scored: that number says whether the method is being followed.
 
 **Calibration cards.** Put about eight of Alex's own scored cards (`data/overrides/`, ones the docs do not quote) into each queue. `tools/rescore_sheet.py` lists them like any other card; strike the reference lines that show them with his scores before the panel reads the sheet. Afterwards compare the panel's medians with his numbers and report the average distance. Their fix lines are skipped on the rebuild, since his scores always win. Do not pick cards the panel brief names with their scores (the Power Nine): the panel reads them off the brief, and they flatter the measure (cycle 015: five Moxen matched exactly; on the other eleven cards the panels were 1.1 off unsupported and 0.5 supported).
 
@@ -41,7 +45,7 @@ Three agents on Opus, in the background, each alone:
 
 `You are panelist P2. In /path/to/dodger-drafts read docs/panel-brief.md and follow it: score every card on data/rescore/cycle-NNN/sheet.md and write your answers to data/rescore/cycle-NNN/P2.txt. Write no other file. Do not open data/cards.json, any .key.json file, or any other file in data/rescore/.`
 
-Three is the smallest panel where one odd opinion gets outvoted. If one fails, rerun that one; two votes are not applied.
+Each answer line for a card with a gap carries the card as its deck plays it (`Card | 2 5 | evasion | met: {U}, draw a card every turn on a flier`): read a few of these when the panel is done. A `met:` clause that describes a strong card beside a supported score of 4 or 5 is the compression this method exists to stop; send that card back. Three is the smallest panel where one odd opinion gets outvoted. If one fails, rerun that one; two votes are not applied.
 
 ## 4. Apply what the panel agrees on
 

@@ -6,7 +6,7 @@ You are one of three panelists scoring the same cards independently. Your sheet 
 
 Load the `mtg-design-principles` skill (Skill tool, `anthropic-skills:mtg-design-principles`; if you have no Skill tool, read the file your prompt names) and use its section 3, "Limited card evaluation heuristics", as your reasoning method (Alex, 11 Dec 2026: scores are to be made with the skill, not from a summary of it). Start your answer file with a comment line saying how you loaded it.
 
-Read `docs/scoring-guide.md` sections 1, 2, 6 and 10, and "Principles Alex has stated" in `docs/improvement-process.md`. The format is a solo draft: 36-card pool, 40-card deck, usually two colors, one-on-one games.
+Read `docs/card-evaluation.md` whole (the `mtg-card-evaluation` skill, if it is listed for you, is the same text): the supported score is the card written out with its condition met, scored by its rate, and its sections 5 and 6 say how much support that means and how wide the gap usually is. Read `docs/scoring-guide.md` sections 1, 2, 6 and 10, and "Principles Alex has stated" in `docs/improvement-process.md`. The format is a solo draft: 36-card pool, 40-card deck, usually two colors, one-on-one games.
 
 ## The two scores
 
@@ -49,9 +49,11 @@ Alex's spot-check of agent scores found three:
 One line per card, in sheet order, to the file you were given:
 
 ```
-Card Name | 3 6 | tribe-goblin, sacrifice
+Card Name | 3 6 | tribe-goblin, sacrifice | met: a 2-mana 2/2 that gives three other Goblins +1/+1 and haste
 Other Card | 5 5 | -
 ```
+
+For a card with a gap, the fourth column is the card as its deck plays it (`met:`), a clause. It is how the next reader sees why the number is what it is, and writing it is what keeps the gap honest.
 
 If a card deserves a gap but no existing tag says what it wants, still give the gap and write the want in plain words after a question mark: `Cauldron Familiar | 2 5 | ?food makers`. Don't force a near-miss tag onto it (not `burn` for a speed card, not `discard` for a card that wants the opponent to discard): a wrong need makes the engine offer the wrong support.
 

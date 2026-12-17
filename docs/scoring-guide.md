@@ -2,7 +2,7 @@
 
 How to give a card its two power scores for the bucket draft. Every annotator — a person or an agent scoring a 100-card batch — uses this guide, so that a 4 means the same thing in every batch and every era.
 
-The reasoning method comes from the `mtg-design-principles` skill (section 3, "Limited card evaluation heuristics", and the color pie in section 1). Load it before scoring. This guide adds what is specific to this format: two scores, one scale across all eras, and our anchor cards.
+The reasoning method is `docs/card-evaluation.md` (the `mtg-card-evaluation` skill, when it is installed, is the same text): rate, the four board states, and for any card that asks something of the deck, the supported score found by writing the card out with its condition met. Read it before scoring. The `mtg-design-principles` skill still supplies the color pie and what is normal at each rarity (its sections 1 to 3). This guide adds what is specific to this format: two scores, one scale across all eras, and our anchor cards.
 
 ## 1. What a score means
 
@@ -26,13 +26,13 @@ Scores are not linear. The engine raises them to the power 1.5, so one 8 is wort
 ## 2. The two scores
 
 - **Unsupported (`pu`):** the card's value in a normal two-color deck that does **nothing special** for it. Assume a typical mix: about 15 creatures, 8 noncreature spells, 17 lands, no theme. A Goblin lord with no other Goblins, a prowess creature with the usual 6–8 spells, an artifact payoff with no artifacts.
-- **Supported (`ps`):** the card's value when the deck **reliably provides** what it needs. "Reliably" means about four sources of the need (six for noncreature spells, three colors for multicolor).
+- **Supported (`ps`):** the card's value in the deck **built to provide** what it needs: six to eight cards that supply it (ten or more for something broad: creatures, spells, artifacts in an artifact deck; three colors for multicolor), so that a one-of condition is met nine games in ten and a count stands at two or three by the turn the card matters (`docs/card-evaluation.md`, section 5). Until 16 Dec 2026 this said "about four sources"; Alex: "the synergy gaps in scoring are still too small", "I want to see a better understanding of what synergy enables a card for". Find it by **writing the card out with its condition met and scoring that card by its rate** (same doc, section 4).
 
 Rules:
 
 1. `ps` is never below `pu`.
 2. If `ps > pu`, the card must have at least one needs tag that says what the support is. A gap with no needs tag is an error.
-3. Equal scores mean the card asks nothing of the deck. **A card that has needs has a gap** (Alex, 15 Dec 2026: "Too many cards have the same supported/unsupported score even when they have needs tags. In general if a card has needs it should not have the same two scores. The gap can be bigger or smaller depending on how much a card improves when it's supported"): +1 when the deck's help is a bonus on a card that already works, +2 or +3 when its main text waits on it, +4 or more when it does almost nothing alone. `fixing`, `ramp` and a passing mention of creatures do not open a gap by themselves.
+3. Equal scores mean the card asks nothing of the deck. **A card that has needs has a gap** (Alex, 15 Dec 2026: "Too many cards have the same supported/unsupported score even when they have needs tags. In general if a card has needs it should not have the same two scores. The gap can be bigger or smaller depending on how much a card improves when it's supported"): +1 for a rider (a bonus on a card that already works), +2 or +3 for a scaler with a floor, +3 to +5 for a scaler without one, a gate or an engine, +4 to +6 for a piece that wins with its partner (`docs/card-evaluation.md`, section 6, with his own cards as fixed points: Curiosity 2 → 5, Gray Merchant of Asphodel 3 → 8, Reverent Hunter 2 → 6, Squeaking Pie Grubfellows 1 → 4, Emrakul, the World Anew 2 → 8). On his own cards the average gap is 2.2 and a third of the gaps are 3 or more; in the pool on 16 Dec 2026 the average was 1.5 and one gap in eleven was 3 or more. `fixing`, `ramp` and a passing mention of creatures do not open a gap by themselves.
 4. Score `pu` honestly low for build-arounds. The engine will offer them with support; it doesn't need the score to be generous.
 5. A gap of 1 is a light preference. A gap of 2 or more makes the card "needy": the engine will only offer it next to a supporting card or to a pool that already supports it.
 

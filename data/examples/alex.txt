@@ -65,3 +65,8 @@ is: counters
 needs: artifacts, tokens
 split: test
 why: (no reasoning given; held out to measure the taggers and the pipeline against Alex)
+
+== Loki, God of Mischief
+needs: targeted-ability
+split: teach
+why: Loki, God of Mischief is marked as needing ETB effects. There was clearly some attempt to use logic there, but it's not quite right because Loki needs *any* ability, not necessarily an ETB, that targets. For instance, Elvish Visionary does not synergize with Loki. Flametongue Kavu does. Blinding Mage does. Llanowar Elves does not. So it needs to look for cards, not just with an activated ability or a triggered ability, but either one of those that targets. Lots of cards might need a specific, more narrow set of synergies. (16 Dec 2026)

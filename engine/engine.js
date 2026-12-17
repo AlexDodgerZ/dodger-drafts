@@ -436,6 +436,25 @@ export function prepareCards(raw) {
     if (!c.land && (/Instant/.test(ty.split(" // ")[0]) || has("Flash"))) is.add("flash");
     // Activated-ability: a creature with an ability you pay mana to use (not a mana ability).
     if (c.creature && own.replace(/\([^)]*\)/g, "").split("\n").some((l) => /^[^:"]*\{[^:"]*:/.test(l) && !/: add \{|: add (one|two|three|x) mana/i.test(l))) is.add("activated-ability");
+    // ---- Properties (16 Dec 2026): what a card's abilities do, so a narrow need can name it ----
+    // Alex on Loki, God of Mischief ("Whenever a player or permanent becomes the target of an ability you control, draw a
+    // card"): it was given `etb`, "but it's not quite right because Loki needs *any* ability, not necessarily an ETB, that
+    // targets. For instance, Elvish Visionary does not synergize with Loki. Flametongue Kavu does. Blinding Mage does.
+    // Llanowar Elves does not." Targeted-ability: a permanent with an activated or triggered ability that targets. Spells
+    // are not abilities (an Aura targets as a spell; the instant half of an Adventure is a spell), so only permanent faces
+    // are read. Equip, reconfigure, fortify, mentor, backup, modular, provoke, soulshift, haunt and support target too.
+    { const faces = noRem.split(" // "), ftypes = ty.split(" // ");
+      const tgt = (l) => /\btargets?\b/i.test(l.replace(/becomes? the target|can't be the target|be the target of|target of (a|an) (spell|ability)|(spell|ability) that targets|changes? the targets?|new targets?|same target|that target\b|those targets|its targets?|their targets?|targets? only/gi, ""));
+      if (faces.some((f, i) => !/Instant|Sorcery/.test(ftypes[i] || ftypes[0]) && f.split("\n").some((l) => !/^Enchant\b/.test(l) && tgt(l))) || (!/Instant|Sorcery/.test(ftypes[0]) && has("Equip", "Reconfigure", "Fortify", "Mentor", "Backup", "Modular", "Provoke", "Soulshift", "Haunt", "Support"))) is.add("targeted-ability"); }
+    // Taps-own: taps your own creatures as a cost or an effect (convoke, crew, saddle, station, "tap an untapped creature you
+    // control"). What "whenever this creature becomes tapped" and {Q} costs look for (critic C02, cycle 017; readers, 9 cards).
+    if (has("Convoke", "Crew", "Saddle", "Station", "Conspire", "Enlist") || /\btap (\w+|any number of|one or more) (other )?untapped (?!artifacts?\b|lands?\b|permanents?\b)[^.:,\n]{0,30}you control\b|\btap (another |up to \w+ )?target (untapped )?creature you control\b|\btap all (other )?creatures you control\b/i.test(noRem)) is.add("taps-own");
+    // Pays-life: costs you life by its own text (a payment or a drawback), which "whenever you lose life" and low-life cards
+    // look for (readers, 12 cards: Death's Shadow, Font of Agonies).
+    if (!c.land && (/\bpay (\d+|X|half your) life\b|\byou (?:[a-z ,]{0,40} and )?lose (\d+|X|half your|that much) life\b|\btarget player draws [^.]*\band loses \d+ life\b|\bloses? life equal to[^.]*\byou\b|\b(it|this creature|this permanent|this enchantment|this artifact) deals (\d+|X) damage to you\b/i.test(bare) || /\/P\}/.test(c.cost || ""))) is.add("pays-life");
+    // Self-damage: deals damage to your own creatures, by a sweep that hits both sides or a ping you can point anywhere and
+    // use again. What enrage and "whenever this creature is dealt damage" look for (readers, 14 cards).
+    if (/\bdeals? (\d+|X|that much) damage to each (other )?creature\b(?! (an opponent|your opponents|target opponent|that player|defending player|target player) controls?| blocking| your opponents| you don't control)|\bdamage to each creature you control\b/i.test(bare) || bare.split("\n").some((l) => /^[^.\n"]{0,60}: [^.\n]*\bdeals 1 damage to (any target|target creature\b(?! an opponent))/i.test(l))) is.add("self-damage");
     // Dice: rolls dice.
     // A card that only rewards rolling ("whenever you roll one or more dice") rolls none (audit, cycle 008).
     if (bare.split(/[.\n]/).some((x) => /\brolls? (a|an|two|three|four|x|one or more) (d\d+|dice|die|six-sided|additional)/i.test(x) && !/whenever (you|a player|an opponent) rolls?/i.test(x))) is.add("dice"); else is.delete("dice");
@@ -910,7 +929,16 @@ export function prepareCards(raw) {
     // Critics, cycle 014. "{T}: Target creature can't attack or block this turn" shuts a creature off every turn (C02:
     // Thundersong Trumpeter). A creature that triggers when it becomes tapped wants ways to tap it: crew, mostly (C05).
     if (/:\s*Target creature can't (attack or block|block) this turn/i.test(bare)) { is.add("tapper"); is.add("interaction"); }
-    if (c.creature && /\bwhenever (this creature|it) becomes tapped\b/i.test(bare)) want("vehicles");
+    if (c.creature && /\bwhenever (this creature|it) becomes tapped\b/i.test(bare)) { want("vehicles"); want("taps-own"); }
+    // An untap-symbol cost ({Q}) can only be paid by a creature that is already tapped (Patrol Signaler; critic C02, cycle 017).
+    if (c.creature && /\{Q\}/.test(text)) want("taps-own");
+    // "Becomes the target of an ability you control" / "whenever you activate an ability that targets" (Alex on Loki, God of
+    // Mischief, 16 Dec 2026): any permanent with an activated or triggered ability that targets, not only enters abilities.
+    if (/\bbecomes? the target of an ability you control\b|\bwhenever you activate an ability that targets\b|\bbecomes? the target of a spell or ability you control\b(?![^.\n]*\bfor the first time each turn)/i.test(bare) && !/\b(this creature|it|enchanted creature|equipped creature) becomes? the target of a spell or ability you control/i.test(bare)) need("targeted-ability");
+    // Enrage, and creatures that pay off for being dealt damage, look for ways to damage your own creatures.
+    if (c.creature && (/\bEnrage\b/.test(text) || /\bwhenever (this creature|it) is dealt (noncombat )?damage\b/i.test(bare))) want("self-damage");
+    // Paying or losing life is a resource for cards that count it.
+    if (/\bwhenever you lose life\b(?! during)|\bif you('ve| have) lost life this turn\b|\blife you('ve| have) lost this turn\b/i.test(bare) && !is.has("pays-life")) want("pays-life");
     // ---- Pairing audit, cycle 014 ----
     // A steal that lasts does not need a sacrifice outlet; only a borrowed creature does (three auditors: Treachery).
     if (is.has("steal") && !/until end of turn|until your next turn|for as long as/i.test(bare)) swap("sac-outlet", null);
@@ -1108,6 +1136,8 @@ export function prepareCards(raw) {
       if (is.has("poison") && !has("Infect", "Toxic", "Poisonous") && !sents.some((x) => /poison counter/i.test(x) && recurs(x)) && !/\b(two|three|four|five|X|\d+) poison counters\b/i.test(noRem)) light.push("poison");
       // Cycle 014: a draw that happens once is a light source of extra draws; one that keeps happening is not.
       if (is.has("extra-draw") && !sents.some((x) => /\bdraws? (a|an additional|two|three|four|X|that many|\d+) cards?\b|\bdraw cards equal\b/i.test(x) && recurs(x))) light.push("extra-draw");
+      // An enters or dies ability that targets does it once; an activated ability, Equipment or a repeating trigger keeps doing it.
+      if (is.has("targeted-ability") && !has("Equip", "Reconfigure", "Fortify", "Mentor") && !sents.some((x) => /\btarget\b/i.test(x) && recurs(x))) light.push("targeted-ability");
       if (light.length) out.light = light; }
     return out;
   });
@@ -2335,7 +2365,7 @@ export function nextOffer(state) {
 // Plain words for the site's "Why this?" (Alex, 10 Dec 2026). Everything here is read back from what the engine recorded
 // when it built the offer and from the cards' own data; nothing is drawn at random, so asking changes no later offer.
 
-const TAG_WORDS = { gold: "multicolored", "discounted-highcost": "big spells that can cost less", freeze: "ways to keep a permanent tapped", "land-creatures": "lands that become creatures", mutate: "mutate cards", fixing: "mana fixing", evasion: "creatures that get past blockers", spells: "instants and sorceries", tokens: "creature tokens", counters: "+1/+1 counters", graveyard: "a stocked graveyard", lifegain: "life gain",
+const TAG_WORDS = { "targeted-ability": "permanents with an activated or triggered ability that targets", "taps-own": "ways to tap your own creatures", "pays-life": "cards that cost you life", "self-damage": "ways to damage your own creatures", gold: "multicolored", "discounted-highcost": "big spells that can cost less", freeze: "ways to keep a permanent tapped", "land-creatures": "lands that become creatures", mutate: "mutate cards", fixing: "mana fixing", evasion: "creatures that get past blockers", spells: "instants and sorceries", tokens: "creature tokens", counters: "+1/+1 counters", graveyard: "a stocked graveyard", lifegain: "life gain",
   sacrifice: "things to sacrifice", landfall: "land drops", "big-creatures": "big creatures", etb: "enters-the-battlefield effects", "card-draw": "card draw",
   burn: "direct damage", multicolor: "multicolor cards", snow: "snow permanents", discard: "discarding your own cards", ramp: "extra mana", legendary: "legendary cards",
   poison: "poison counters", venture: "venturing into the dungeon", morph: "face-down creatures", scry: "scrying", adventure: "Adventures", "minus-counters": "-1/-1 counters",

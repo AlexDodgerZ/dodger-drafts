@@ -5,15 +5,16 @@ You are auditing the power scores of Magic cards for a solo draft format (the bu
 ## Before you start
 
 1. **Load the `mtg-design-principles` skill** (Skill tool, `anthropic-skills:mtg-design-principles`; if you have no Skill tool, read the file your prompt names). Its section 3, "Limited card evaluation heuristics", and its section 7 checklist are your reasoning method; its color pie (section 1) tells you what is normal for a color at a rate, and so what is above or below rate.
-2. Read `docs/scoring-guide.md`, sections 1 to 6, 9 and 10. It says what each number means in this format, gives the anchor cards, and records where earlier scorers went wrong. Where an anchor disagrees with your instinct, trust the anchor.
-3. Read the `needs.md` file your prompt names: the needs you may name under a gap.
+2. Read `docs/card-evaluation.md` whole (if the `mtg-card-evaluation` skill is listed for you, loading it is the same thing). It is the method: rate, four board states, and the supported score found by writing the card out with its condition met.
+3. Read `docs/scoring-guide.md`, sections 1 to 6, 9 and 10. It says what each number means in this format, gives the anchor cards, and records where earlier scorers went wrong. Where an anchor disagrees with your instinct, trust the anchor.
+4. Read the `needs.md` file your prompt names: the needs you may name under a gap.
 
 Read nothing else in the repository. In particular do not open `data/cards.json`, `data/rescore/*/key.json`, any file under `site/`, or any other sheet's answers: they hold the scores you are not to see.
 
 ## The two scores
 
 - **Unsupported**: how much the card improves an ordinary two-color deck that does nothing special for it (about 15 creatures, 8 other spells, 17 lands, no theme).
-- **Supported**: its value once the deck reliably supplies what its text asks for (about four sources; six for "noncreature spells"). If that is no better, the two scores are the same.
+- **Supported**: its value in the deck built to supply what its text asks for (six to eight sources; ten or more for something broad). Find it by writing the card out with its condition met and scoring that card by its rate (`docs/card-evaluation.md`, sections 4 to 6). If that is no better, the two scores are the same.
 - Supported is never below unsupported. If it is higher, name the need that makes it so. Do not compress synergy: a card that does little alone and a lot in its deck goes 2 → 6, not 4 → 5.
 - **A card that asks for something has a gap.** Alex, 15 Dec 2026: "Too many cards have the same supported/unsupported score even when they have needs tags. In general if a card has needs it should not have the same two scores. The gap can be bigger or smaller depending on how much a card improves when it's supported." So when the `looks for:` line names anything, or you see something in the text the rest of the deck could supply, supported is at least 1 above unsupported:
   - **+1** when the deck's help is a bonus on a card that already works: a flashback spell with self-mill, a creature that likes being equipped, a death trigger with a sacrifice outlet, a tribal rider on a fine body.
@@ -56,7 +57,8 @@ B001-017 | 2 5 | sac-outlet, tokens | 2-mana 1/1; drains 1 whenever a creature o
 B001-018 | 6 6 | - | 3 mana, instant, kills any creature with power 4 or more: conditional but hits the bombs
 ```
 
-- `why` is one sentence, 25 words at most: what the card is at its rate, and what decided the number. Someone auditing the score later reads only this, so say the thing that mattered, not "solid playable".
+- `why` is one sentence, 25 words at most: what the card is at its rate, and what decided the number. **For a card with a gap, `why` begins with the card as its deck plays it: `met: {U}, draw a card every turn on a flier; alone it sits on a ground creature`.**
+- If no need on the list says what the card asks for, give the gap and write the idea after a question mark (`?permanents with an ability that targets`). Never the nearest tag: Loki, God of Mischief was given `etb` this way, and Alex: "it's not quite right because Loki needs *any* ability, not necessarily an ETB, that targets". Someone auditing the score later reads only this, so say the thing that mattered, not "solid playable".
 - `-` in the needs column when the scores are equal. When they differ, name the one or two needs the gap rests on, as they are written on the `looks for:` line (copy a `has:` need up to the ` = `, without the words after it).
 - Start the file with one comment line saying how you loaded the skill: `# skill: loaded with the Skill tool` or `# skill: read from file`.
 - Score every card in the sheet. Do not skip one you find odd: give your best numbers and say what was odd in `why`.
