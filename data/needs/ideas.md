@@ -1,123 +1,9 @@
 # Readers' ideas: what became of each
 
-626 ideas on 1393 cards. Resolved to something the engine can match: 1138 cards. Known and not sayable yet: 125 cards. Not looked at: 130 cards.
+694 ideas on 1471 cards. Resolved to something the engine can match: 1240 cards. Known and not sayable yet: 231 cards. Not looked at: 0 cards.
 
 ## Not looked at (add a line to data/needs/idea-map.txt)
 
-- sacrificing lands (3): Aftermath Analyst; Scouring Swarm; Titania, Protector of Argoth
-- spare lands to sacrifice (3): Devastating Summons; Dwarven Armory; Excavation
-- land sacrifice (2): Baloth Prime; Hearthhull, the Worldseed
-- red cards in hand (2): Cinder Seer; Martyr of Ashes
-- creatures glad of -1/-1 counters (2): Cinder Strike; Warren Torchmaster
-- other empower jace cards (2): Fatehold Charm; Protege's Awakening
-- spending four mana a turn (2): Hoarder's Overflow; Roughshod Duo
-- spare land cards (2): Magmatic Insight; Nantuko Cultivator
-- creature type payoffs (2): Maskwood Nexus; Stalactite Dagger
-- board wipes (2): Myojin of Grim Betrayal; Thrilling Encore
-- odd mana value cards (2): Obosh, the Preypiercer; Yennett, Cryptic Sovereign
-- multiple copies of a creature (2): Pack Hunt; Remembrance
-- drawback permanents to donate (2): Stiltzkin, Moogle Merchant; Zedruu the Greathearted
-- ten or more permanents (2): Timestream Navigator; Wayward Swordtooth
-- colorless sources with abilities (1): Abstruse Archaic
-- permanents that enter tapped (1): Amulet of Vigor
-- cost reducers (1): Ancient Cellarspawn
-- creatures of one mana-value parity (1): Ashling's Prerogative
-- waterbend earthbend airbend cards (1): Avatar Aang // Aang, Master of Elements
-- multiple copies of the same card (1): Aven Shrine
-- copy effects (1): Biovisionary
-- creatures at every mana value (1): Birthing Pod
-- strong creatures worth copying (1): Blade of Shared Souls
-- creatures with the same name (1): Bloodbond March
-- early damage to opponent (1): Bloodlord of Vaasgoth
-- extra land cards (1): Borborygmos Enraged
-- giving your permanents away (1): Brand
-- mostly blue cards in hand (1): Brine Seer
-- lands in hand (1): Budoka Gardener // Dokai, Weaver of Life
-- dilemmas (1): Captain Benjamin Sisko
-- duplicate copies of a card (1): Chrome Replicator
-- multiple copies of a card (1): Clarion Ultimatum
-- effects that make an opponent shuffle (1): Cosi's Trickster
-- narrow card-type mix (1): Creeping Dread
-- copies of the same creature (1): Cylian Sunsinger
-- extra lands (1): Decaying Time Loop
-- a way to remove your own enchantment (1): Demonic Pact
-- non-human creatures with several types (1): Diligent Zookeeper
-- permanents with drawbacks to give away (1): Donate
-- spells that target you (1): Dormant Gomazoa
-- duplicate copies of creatures (1): Doubling Chant
-- opponent with seven or more cards in hand (1): Ebony Owl Netsuke
-- creatures sharing a name (1): Echoing Courage
-- spell copies (1): Errant, Street Artist
-- many same-named lands (1): Extraplanar Lens
-- many cheap spells (1): Fable of Wolf and Owl
-- creatures with a tail (1): Fluttershy
-- cheap spells of different mana values (1): Friarball
-- duplicate instants or sorceries (1): Frostpyre Arcanist
-- counters on opponents' creatures (1): Generous Patron
-- extra lands to sacrifice (1): Goblin Trenches
-- blue (1): God-Pharaoh's Faithful
-- even mana value creatures (1): Gyruda, Doom of Depths
-- instants and sorceries with the same name (1): Harness the Storm
-- different kinds of counters (1): Hundred-Battle Veteran
-- void enablers (1): Hymn of the Faller
-- many creatures of the same mana value (1): Immortal Servitude
-- artifact cards leaving graveyard (1): Imotekh the Stormlord
-- permanents at every mana value (1): In Search of Greatness
-- payoffs for controlling tokens (1): Intangible Vibes
-- creatures at matching mana value (1): Jackal, Genius Geneticist
-- lopsided power and toughness (1): Jaws of Defeat
-- effects that make the opponent gain life (1): Kavu Predator
-- ways to remove your own enchantment (1): Kobayashi Maru Scenario
-- artifact removal or artifact payoffs (1): Liquimetal Coating
-- nonland permanents of varied mana values (1): Lunar Insight
-- white cards in hand (1): Martyr of Sands
-- creatures with equal power and toughness (1): Master Symmetrist
-- duplicate cards in opponent's deck (1): Mimeofacture
-- creature cards to discard (1): Mind Maggots
-- nonlegendary creatures with strong abilities (1): Mindlink Mech
-- multiple copies of one creature (1): Mirror Box
-- instants and sorceries that target you (1): Mirror Sheen
-- duplicate artifact cards (1): Mishra, Artificer Prodigy
-- multiple copies of a permanent (1): Mitotic Manipulation
-- many copies of same spell (1): Nantuko Shrine
-- creatures with mana value above power (1): Narod, the Beige Flower
-- creatures at each mana value (1): Neoform
-- many black cards in hand (1): Nightshade Seer
-- many permanents of one color (1): Nyx Lotus
-- end-of-turn delayed triggers (1): Obeka, Brute Chronologist
-- spells on a mana value curve (1): Obscura Ascendancy
-- cards with three or more colored mana symbols (1): Omnath, Locus of All
-- spell copying (1): Parnesse, the Subtle Brush
-- spells with a smile in the art (1): Pinkie Pie
-- full-party payoffs (1): Pinkie Pie
-- creatures put onto battlefield without casting (1): Preston, the Vanisher
-- a deck of almost all permanents (1): Primal Surge
-- creature type chains (1): Pyre of Heroes
-- spare land cards to discard (1): Reality Scramble
-- basic land type payoffs (1): Realmwright
-- multiple copies of the same permanent (1): Retraced Image
-- excess damage dealers (1): Rith, Liberated Primeval
-- opponent at low life (1): Ruthless Cullblade
-- a land-heavy hand (1): Sasaya, Orochi Ascendant // Sasaya's Essence
-- duplicate card names (1): Search the City
-- spare land cards in hand (1): Seismic Assault
-- kaldra equipment (1): Shield of Kaldra
-- heavy single color mana (1): Slaying Fire
-- duplicate nonland cards (1): Sphinx of the Chimes
-- communicator equipment (1): Starfleet Communicator
-- many basics of one name (1): Strata Scythe
-- noncreature subtypes (1): Subgoyf
-- color-matter cards (1): Swirling Spriggan
-- creatures with power equal to toughness (1): Symmetry Matrix
-- free mana and rituals (1): Tendrils of Agony
-- spells with 4 power (1): The Fantastic Four
-- exiling opponent's library (1): The Madcap Jester
-- draw on opponent's turn (1): The Watcher in the Water
-- lands that enter tapped (1): Tiller Engine
-- copies of the same spell (1): Twinning Glass
-- spell copy effects (1): Twinning Staff
-- life loss on opponent's turn (1): Valgavoth, Harrower of Souls
-- duplicate creature names (1): Wood Sage
 
 ## Resolved, but fewer than three cards supply it (the expression is wrong, or the pool cannot support the card)
 
@@ -126,75 +12,172 @@
 
 - creatures with different powers (8): Candlegrove Witch; Candletrap; Collector's Cage
 - non-human creatures (6): Illuna, Apex of Wishes; Insatiable Hemophage; Majestic Auricorn
-- many creature types (5): Hoshi Sato, Exolinguist; Infinite Diversity; Long List of the Ents
 - coin flips (4): Chance Encounter; Karplusan Minotaur; Okaun, Eye of Chaos
 - landfall payoffs (4): Exploration; Scapeshift; Summer Bloom
 - creatures with no abilities (4): Fang-Druid Summoner; Jasmine Boreal of the Seven; Muraganda Petroglyphs
+- many creature types (4): Hoshi Sato, Exolinguist; Long List of the Ents; Saavik, Stoic Student
 - lifegain payoffs (3): Chaplain's Blessing; Contemplation; Woodweaver's Puzzleknot
+- spare lands to sacrifice (3): Devastating Summons; Dwarven Armory; Excavation
+- two copies of the same instant or sorcery (3): Frostpyre Arcanist; Harness the Storm; Pyromancer Ascension
 - artifact sacrifice outlets (3): Getaway Barrel; Mephitic Draught; Retributive Wand
+- ways to sacrifice artifacts (3): Ichor Wellspring; Servo Schematic; Slagstone Refinery
 - effects that make opponents draw (3): Notion Thief; Tataru Taru; The Unagi of Kyoshi Island
 - upkeep triggers (3): Obeka, Splitter of Seconds; Paradox Haze; The Ninth Doctor
 - creatures that profit from being dealt damage (3): Shaman en-Kor; Spirit en-Kor; Warrior en-Kor
 - power-up abilities (2): Advancing the Spirit; Quinjet Technician
 - duplicate creature cards (2): Assembly Hall; March of Burgeoning Life
 - spread of mana values (2): Azor's Gateway // Sanctum of the Sun; Duelists' Convocation International
-- duplicate creatures (2): Bifurcate; Mask of the Mimic
 - making opponents draw (2): Black Widow, Agile Avenger; Troi, Winging It
 - many different creature types (2): Captain Jonathan Archer; Volo, Guide to Monsters
-- non-human creatures to mutate onto (2): Cloudpiercer; Vadrok, Apex of Thunder
+- red cards in hand (2): Cinder Seer; Martyr of Ashes
+- creatures glad of -1/-1 counters (2): Cinder Strike; Warren Torchmaster
 - an island (2): Coastal Bulwark; Shoreline Salvager
 - your own cards in exile (2): Cosmogoyf; Mirror of Fate
 - making the opponent draw (2): Fate Unraveler; Underworld Dreams
+- other empower jace cards (2): Fatehold Charm; Protege's Awakening
 - fight spells (2): Foe-Razer Regent; Neyith of the Dire Hunt
-- ways to sacrifice artifacts (2): Ichor Wellspring; Slagstone Refinery
 - coin flip cards (2): Krark's Thumb; Zndrsplt, Eye of Wisdom
 - duplicate cards (2): Locket of Yesterdays; Medomai's Prophecy
-- duplicate spells (2): Pyromancer Ascension; Thrumming Stone
+- spare land cards (2): Magmatic Insight; Nantuko Cultivator
+- creature type payoffs (2): Maskwood Nexus; Stalactite Dagger
+- odd mana value cards (2): Obosh, the Preypiercer; Yennett, Cryptic Sovereign
+- multiple copies of a creature (2): Pack Hunt; Remembrance
+- drawback permanents to donate (2): Stiltzkin, Moogle Merchant; Zedruu the Greathearted
 - exile effects (2): Stonebinder's Familiar; The War Doctor
-- blink or bounce own creatures (1): Aang, Airbending Master
+- ways to flicker or bounce your own creatures (1): Aang, Airbending Master
 - blue permanents to sacrifice (1): Abjure
-- many card types (1): April O'Neil, Hacktivist
+- colorless sources with abilities (1): Abstruse Archaic
+- permanents that enter tapped (1): Amulet of Vigor
+- creatures of one mana-value parity (1): Ashling's Prerogative
 - incubator tokens (1): Attentive Skywarden
+- waterbend earthbend airbend cards (1): Avatar Aang // Aang, Master of Elements
+- multiple copies of the same card (1): Aven Shrine
+- ways to return my own permanents to my hand (1): Azorius Aethermage
 - creatures that deal damage by tapping (1): Basilisk Collar
+- duplicate creatures (1): Bifurcate
+- copy effects (1): Biovisionary
+- creatures with the same name (1): Bloodbond March
+- early damage to opponent (1): Bloodlord of Vaasgoth
+- extra land cards (1): Borborygmos Enraged
+- giving your permanents away (1): Brand
+- mostly blue cards in hand (1): Brine Seer
+- lands in hand (1): Budoka Gardener // Dokai, Weaver of Life
+- dilemmas (1): Captain Benjamin Sisko
 - creatures of varied power (1): Celebrate the Harvest
 - mountains in a white deck (1): Chained to the Rocks
 - creatures with banding (1): Chatzuk, Mighty Guitarist
+- duplicate copies of a card (1): Chrome Replicator
+- multiple copies of a card (1): Clarion Ultimatum
+- non-human creatures to mutate onto (1): Cloudpiercer
+- effects that make an opponent shuffle (1): Cosi's Trickster
 - discard payoffs (1): Creeping Dread
+- narrow card-type mix (1): Creeping Dread
+- copies of the same creature (1): Cylian Sunsinger
+- extra lands (1): Decaying Time Loop
+- a way to remove your own enchantment (1): Demonic Pact
+- non-human creatures with several types (1): Diligent Zookeeper
 - enchantment sacrifice outlets (1): Disturbing Mirth
+- permanents with drawbacks to give away (1): Donate
+- spells that target you (1): Dormant Gomazoa
+- duplicate copies of creatures (1): Doubling Chant
 - poison payoffs (1): Dune Mover
 - nonred spells (1): Dwarven Patrol
+- opponent with seven or more cards in hand (1): Ebony Owl Netsuke
+- creatures sharing a name (1): Echoing Courage
 - artifact payoffs (1): Encroaching Mycosynth
+- spell copies (1): Errant, Street Artist
+- lands with different names (1): Excalbian Gamemaster
+- effects that exile my creature and return it or cast it from exile (1): Extraordinary Journey
+- many same-named lands (1): Extraplanar Lens
+- instants and sorceries that target an artifact or land (1): Fin Fang Foom
+- creatures with a tail (1): Fluttershy
+- cheap spells of different mana values (1): Friarball
 - sources that deal exactly 1 damage (1): Ghyrson Starn, Kelermorph
+- extra lands to sacrifice (1): Goblin Trenches
+- blue (1): God-Pharaoh's Faithful
+- even mana value creatures (1): Gyruda, Doom of Depths
 - eldrazi spawn makers (1): Hand of Emrakul
 - enchantment sacrifice (1): Hatching Plans
-- ways to sacrifice your artifacts (1): Helvault
 - exiling cards from your hand (1): Hero of Bretagard
 - spells with many targets (1): Hinata, Dawn-Crowned
 - power-up creatures (1): Hulk, Gamma Goliath
+- many creatures of the same mana value (1): Immortal Servitude
+- effects that bounce or blink my own creatures (1): Imperial Cosmographer
+- permanents at every mana value (1): In Search of Greatness
+- creatures of many different creature types (1): Infinite Diversity
+- payoffs for controlling tokens (1): Intangible Vibes
+- creatures at matching mana value (1): Jackal, Genius Geneticist
+- lopsided power and toughness (1): Jaws of Defeat
+- effects that make the opponent gain life (1): Kavu Predator
+- ways to remove your own enchantment (1): Kobayashi Maru Scenario
 - exiling cards from your library or graveyard (1): Laelia, the Blade Reforged
+- nonland permanents of varied mana values (1): Lunar Insight
+- white cards in hand (1): Martyr of Sands
+- creature cards i have two copies of (1): Mask of the Mimic
+- creatures with equal power and toughness (1): Master Symmetrist
+- duplicate cards in opponent's deck (1): Mimeofacture
 - varied card types (1): Mindwrack Demon
+- multiple copies of one creature (1): Mirror Box
+- instants and sorceries that target you (1): Mirror Sheen
+- duplicate artifact cards (1): Mishra, Artificer Prodigy
 - exiling your own cards (1): Misthollow Griffin
+- multiple copies of a permanent (1): Mitotic Manipulation
 - sphere or locus lands (1): Monument to Perfection
 - multi-type cards (1): Mount Velus Manticore
 - payoffs that count artifacts (1): Myr Landshaper
+- many copies of same spell (1): Nantuko Shrine
+- creatures with mana value above power (1): Narod, the Beige Flower
+- many black cards in hand (1): Nightshade Seer
 - incubate (1): Norn's Inquisitor
+- many permanents of one color (1): Nyx Lotus
 - 1-damage pings each turn (1): Ob Nixilis, Captive Kingpin
+- end-of-turn delayed triggers (1): Obeka, Brute Chronologist
+- spells on a mana value curve (1): Obscura Ascendancy
+- cards with three or more colored mana symbols (1): Omnath, Locus of All
+- spell copying (1): Parnesse, the Subtle Brush
+- spells with a smile in the art (1): Pinkie Pie
+- full-party payoffs (1): Pinkie Pie
+- a deck of almost all permanents (1): Primal Surge
+- creatures at every mana value (1): Prime Speaker Vannifar
 - nongreen spells (1): Questing Druid // Seek the Beast
 - phyrexian mana spells (1): Rage Extractor
 - ways to exile cards from your graveyard (1): Rakshasa Vizier
 - making the opponent draw cards (1): Razorkin Needlehead
+- spare land cards to discard (1): Reality Scramble
+- basic land type payoffs (1): Realmwright
+- multiple copies of the same permanent (1): Retraced Image
+- excess damage dealers (1): Rith, Liberated Primeval
+- opponent at low life (1): Ruthless Cullblade
+- a land-heavy hand (1): Sasaya, Orochi Ascendant // Sasaya's Essence
+- duplicate card names (1): Search the City
 - incubator token makers (1): Seedpod Caretaker
+- spare land cards in hand (1): Seismic Assault
 - banding (1): Shelkin Brownie
+- kaldra equipment (1): Shield of Kaldra
 - a swamp (1): Slavering Nulls
+- heavy single color mana (1): Slaying Fire
+- duplicate nonland cards (1): Sphinx of the Chimes
+- communicator equipment (1): Starfleet Communicator
 - contraptions (1): Steamflogger Boss
+- many basics of one name (1): Strata Scythe
+- noncreature subtypes (1): Subgoyf
 - sacrificing artifacts (1): Suspicious Detonation
+- color-matter cards (1): Swirling Spriggan
+- creatures with power equal to toughness (1): Symmetry Matrix
 - flicker own creatures (1): Taeko, the Patient Avalanche
 - monocolored permanents (1): Tarnation Vista
 - tax effects (1): Tax Taker
 - edict effects (1): Tergrid, God of Fright // Tergrid's Lantern
+- draw on opponent's turn (1): The Watcher in the Water
+- ways to blink or bounce my own creatures (1): Three Tree Scribe
+- board wipes (1): Thrilling Encore
+- duplicate spells (1): Thrumming Stone
+- lands that enter tapped (1): Tiller Engine
 - phasing creatures (1): Time and Tide
+- copies of the same spell (1): Twinning Glass
 - varied creature types (1): Valiant Changeling
 - islands or mountains (1): Wand of the Elements
 - creatures that trigger on being dealt damage (1): Wayta, Trainer Prodigy
 - mountain or plains (1): Wild Nacatl
 - power-up (1): Wonder Man, Hollywood Hero
+- duplicate creature names (1): Wood Sage

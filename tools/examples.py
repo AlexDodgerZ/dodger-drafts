@@ -24,11 +24,11 @@ def parse(paths=None):
                 cur = {"name": line[3:].strip(), "is": None, "needs": None, "split": "teach", "why": "", "file": os.path.basename(path)}
                 out.append(cur); field = None; continue
             if cur is None or not line.strip(): continue
-            m = re.match(r"^(is|needs|pu|ps|split|why):\s*(.*)$", line)
+            m = re.match(r"^(is|needs|pu|ps|support|split|why):\s*(.*)$", line)
             if m:
                 field, val = m.groups()
                 if field in ("is", "needs"): cur[field] = tags(val, al)
-                elif field in ("pu", "ps"): cur[field] = int(val)
+                elif field in ("pu", "ps", "support"): cur[field] = int(val)
                 else: cur[field] = val.strip()
             elif field == "why": cur["why"] += " " + line.strip()
     return out

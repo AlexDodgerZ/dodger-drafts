@@ -48,6 +48,7 @@ export const DEFAULT_CONFIG = {
   rareTarget: [2, 5],
   rareBrake: { at: 3, mult: 0.6, hard: 0.2 },   // experiment 036 (kept): a rare's weight is multiplied by `mult` once the plan holds `at` rares and by `hard` at one under the top of rareTarget (null: 0.4 at one under the top). The audit of cycle 017 raised rares and mythics, and decks drifted past five of them
   needyGap: 2,              // ps - pu at which a card must come with support
+  supportLevels: true,      // experiment 038: true = how many suppliers make a card "supported" is read card by card (`supn`: 1 when the card fetches what it needs, 3 when it needs one at a time, 5 when it counts them, 7 when it needs a steady flow), not one number per tag
   lightGap: { pu: 4 },      // experiment 035 (kept): a card whose gap is under needyGap and whose unsupported score is `pu` or more is good enough alone: it may be offered without the thing its gap rests on, joins threads and starts none (since the audit of cycle 017 most cards that ask for something have a gap of 1)
   needyAlways: true,        // any build-around the pool has nothing for comes with a card that supports it (Alex's principle; experiment 003, kept)
   threadByWeight: true,     // experiment 007: the thread slot goes to the thread most of the pool is in, not to a random one
@@ -113,7 +114,10 @@ const COLORS = ["W", "U", "B", "R", "G"];
 // Is-tags that describe common card properties: they support needs, but holding a few of them is not a theme.
 const BROAD_SOURCES = new Set(["noncreature", "sacrifice", "landfall", "interaction", "etb", "fliers", "high-toughness", "second-spell", "scry", "top-manipulation", "drain", "extra-draw",
   "kicker", "tap-ability", "attack-trigger", "transform", "x-spells", "mill", "colorless-mana", "heroic", "discard", "bounce", "tapper", "opp-discard",
-  "vigilance", "double-strike", "first-strike", "deathtouch", "haste", "hexproof", "indestructible", "lifelink", "menace", "reach", "trample", "ward", "discounted-highcost", "freeze"]);
+  "vigilance", "double-strike", "first-strike", "deathtouch", "haste", "hexproof", "indestructible", "lifelink", "menace", "reach", "trample", "ward", "discounted-highcost", "freeze",
+  // Properties thousands of cards have and a few dozen ask for: three kill spells in a pool are not a "kill" theme (17 Dec
+  // 2026: with `kill` as a theme its 84 askers came to every removal-heavy pool, and one of them was offered in 11% of drafts).
+  "kill", "targeted-ability", "activated-ability", "enters-ability"]);
 // A tag for each evergreen keyword a creature has itself (Alex, note on Kor Duelist, 15 Dec 2026: "Can we add a double
 // strike tag? And just have a tag for each evergreen keyword"). Flying is `fliers`, defender and flash have their own.
 const KEYWORD_TAGS = { Vigilance: "vigilance", "Double strike": "double-strike", "First strike": "first-strike", Deathtouch: "deathtouch", Haste: "haste", Hexproof: "hexproof",
@@ -139,8 +143,9 @@ function parseHas(t) {
       // has:land+plains|island: any of them. Each alternative is a type-line word, a keyword, "x token" (a card that
       // makes that token), an is-tag or a role, so one need can join them (cycle 017: has:goblin|goblin_token+sacrifice).
       return { k: "type", not, w: x.toLowerCase().replace(/_/g, " "), re: new RegExp("\\b(?:" + x.replace(/_/g, " ") + ")\\b", "i"),
-        alts: x.split("|").map((a) => ({ w: a.toLowerCase().replace(/_/g, " "), re: new RegExp("\\b(?:" + a.replace(/_/g, " ") + ")\\b", "i") })) };
+        alts: x.split("|").map((a) => ({ w: a.toLowerCase().replace(/_/g, " "), simple: /^[a-z]+$/i.test(a), re: new RegExp("\\b(?:" + a.replace(/_/g, " ") + ")\\b", "i") })) };
     });
+    f.fast = [...f].sort((x, y) => (x.k === "type") - (y.k === "type"));   // for matching: number comparisons first, the cheapest way to say no
     HAS.set(t, f);
   }
   return f;
@@ -149,11 +154,22 @@ const HAS_COLOR = { white: "W", blue: "U", black: "B", red: "R", green: "G" };
 // `one`: the term has no alternatives. A keyword counts only then (Scryfall lists "Treasure" as a keyword on a card that
 // gifts one to the opponent), and a changeling is every creature type but not a Food or a Treasure.
 const THING_WORD = /^(treasure|food|clues?|blood|gold|powerstone|map|junk)$/;
-const hasWord = (c, a, one) => (HAS_COLOR[a.w] ? c.colors.includes(HAS_COLOR[a.w]) : a.w === "permanent" ? !/Instant|Sorcery/.test(c.type.split(" // ")[0]) : a.w === "card" ? !c.land
-  : a.re.test(c.type) || (c.changeling && CREATURE_TYPES.has(a.w) && (one || !THING_WORD.test(a.w))) || (one && (c.keywords || []).some((k) => k.toLowerCase() === a.w)) || (a.w.endsWith(" token") && (c.makes || []).includes(a.w.slice(0, -6)))
-    || (c.enables || []).includes(a.w) || (c.roles || []).includes(a.w));
+// A one-word term is looked up in the type line's words, kept on the card (17 Dec 2026: after the re-read a quarter of
+// offer time went on running a regular expression per card per joined need); anything else is still matched as written.
+const NO_KW = [];
+const hasWord = (c, a, one) => {
+  const col = HAS_COLOR[a.w];
+  if (col) return c.colors.includes(col);
+  if (a.w === "permanent") return c.pm ?? (c.pm = !/Instant|Sorcery/.test(c.type.split(" // ")[0]));
+  if (a.w === "card") return !c.land;
+  if (a.simple ? (c.tw || (c.tw = c.type.toLowerCase().split(/[^a-z]+/))).includes(a.w) : a.re.test(c.type)) return true;
+  if (c.changeling && CREATURE_TYPES.has(a.w) && (one || !THING_WORD.test(a.w))) return true;
+  if (one && (c.kwl || (c.kwl = c.keywords && c.keywords.length ? c.keywords.map((k) => k.toLowerCase()) : NO_KW)).includes(a.w)) return true;
+  if (a.w.endsWith(" token") && (c.makes || NO_KW).includes(a.w.slice(0, -6))) return true;
+  return (c.enables || NO_KW).includes(a.w) || (a.w === "etb" && (c.enables || NO_KW).includes("enters-ability")) || (c.roles || NO_KW).includes(a.w);
+};
 function matchHas(c, t) {
-  return parseHas(t).every((f) => {
+  return parseHas(t).fast.every((f) => {
     // A type word or a keyword (has:creature+deathtouch; two-word keywords use an underscore: has:creature+first_strike).
     // "card" is any nonland card (has:card+mv>=5). A color word is the card's color (has:creature+blue; cycle 007).
     // An is-tag or a role is a term too (has:creature+ramp: a mana creature; has:creature+gold).
@@ -302,7 +318,7 @@ export function prepareCards(raw) {
     if (text.split(/[.\n]/).some((x) => /gets? [^.\n]*\{E\}/i.test(x) && !/whenever you get/i.test(x))) is.add("energy"); else is.delete("energy"); // gives energy; a card that only spends it supplies none (audit, cycle 007)
     if (/Lesson/.test(ty)) is.add("lessons");
     // Puts your own lands into your graveyard: sacrifices or discards a land, or is a land that cycles or sacrifices itself.
-    if (/(^|\n|[,\u2014:] ?)[Ss]acrifice (a|an|another|two|X|this) (untapped |tapped |nonbasic |basic )?lands?\b|[Dd]iscard (a|one or more|X|two) land cards?|[Ss]acrifice this land\b/.test(noRem) || (c.land && (c.keywords || []).some((k) => /cycling/i.test(k)))) is.add("lands-in-graveyard"); else is.delete("lands-in-graveyard");
+    if (/(^|\n|[,\u2014:] ?)[Ss]acrifice (a|an|another|two|X|this) (untapped |tapped |nonbasic |basic )?lands?\b|\b(you may|then|and) sacrifice (a|an|another|two) (untapped |tapped |nonbasic |basic )?lands?\b|[Dd]iscard (a|one or more|X|two) land cards?|[Ss]acrifice this land\b/.test(noRem) || (c.land && (c.keywords || []).some((k) => /cycling/i.test(k)))) is.add("lands-in-graveyard"); else is.delete("lands-in-graveyard");
     if (/\{X\}/.test(c.cost || "")) is.add("x-spells");
     if (/oil counter/i.test(text)) is.add("oil");
     // Time counters (cycle 008, tag discovery: three taggers): suspend, vanishing, fading, impending and anything else that carries them.
@@ -502,6 +518,15 @@ export function prepareCards(raw) {
     if (c.creature && new RegExp(`whenever (${subj})( enters( the battlefield)?( or|,))? attacks`, "i").test(own)) is.add("attack-trigger");
     if (c.creature && new RegExp(`when(ever)? (${subj}) enters`, "i").test(own)
       && !new RegExp(`when(ever)? (${subj}) enters[^.\\n]*, if you cast (it|this)`, "i").test(own.replace(new RegExp(`when(ever)? (${subj}) enters(?![^.\\n]*, if you cast)`, "ig"), ""))) is.add("etb"); // "if you cast it" does nothing when blinked (critic C01)
+    // Kill: removal that makes the creature die (destroy, damage, -X/-X, an edict, a fight). Pacifism, Journey to Nowhere and
+    // Swords to Plowshares answer a creature and feed no "whenever a creature dies" (re-read reread-001: readers named
+    // Pacifism and Journey to Nowhere as near-misses for twelve such cards and the engine brought both).
+    if ((roles.has("removal") || roles.has("burn") || roles.has("sweeper")) && /\bdestroys? (target|up to|each|all|another|that|it\b|two|three|X)|\bdamage [^.\n]{0,30}\bto (any target|any other target|(each|target|up to (one|two|three|X)|another|that|two|one or two|any number of)\b[^.\n]{0,25}\bcreatures?\b)|\bdamage divided as you choose\b|\bgets? [-\u2212](\d+|X)\/[-\u2212](\d+|X)|\bsacrifices? (a|an|two) (attacking |nontoken |blocking )?(creature|permanent)|\bfights?\b|\b(deathtouch|trample)\b[^.\n]{0,30}until end of turn[^.\n]*\bblock/i.test(own)) is.add("kill"); else is.delete("kill");
+    // A noncreature permanent with an enters ability (Oblivion Ring, Mesmerizing Dose, Prophetic Prism). `etb` stays the
+    // creature tag that flicker asks for; inside a joined need the word reads both, so `has:permanent+etb` (bounce your
+    // own permanent) brings these and `has:creature+etb` does not (reader pilot reread-001: five misses of 150 cards).
+    if (!c.creature && !c.land && !/Instant|Sorcery/.test(c.type.split(" // ")[0]) && new RegExp(`when(ever)? (${subj}|this aura|this equipment|this saga|this case|this class) enters`, "i").test(own)
+      && !new RegExp(`when(ever)? [^.\\n]{0,40} enters[^.\\n]*, if you cast (it|this)`, "i").test(own)) is.add("enters-ability"); else is.delete("enters-ability");
     if (has("Transform", "Daybound", "Disturb", "Craft") || /\b(transforms?|meld(s|ed)?)\b/i.test(text.replace(/can't [^.\n]*transform/gi, ""))) is.add("transform");
     // ---- Cycle 017, discovery (three taggers each) ----
     // Freeze: keeps something of the opponent's tapped past this turn. One that does not tap by itself wants a tapper.
@@ -531,7 +556,7 @@ export function prepareCards(raw) {
     if (is.has("death-trigger")) want("sac-outlet");
     if (is.has("proliferate")) want("counters");
     if (!faceDown && /face-down (creature|permanent|spell)s?|turned face up/i.test(bare)) want("morph");
-    if (/return (a|an|another|target|two|one or more) [^.\n]{0,30}(creature|permanent)s? you control to (its|their) owner'?s? hands?/i.test(bare)) want("etb");
+    if (/return (a|an|another|target|two|one or more) [^.\n]{0,30}(creature|permanent)s? you control to (its|their) owner'?s? hands?/i.test(bare)) want(/return (a|an|another|target|two|one or more) [^.\n]{0,30}permanents? you control to/i.test(bare) && !/return (a|an|another|target|two|one or more) [^.\n]{0,30}creatures? you control to/i.test(bare) ? "has:permanent+etb" : "etb");
     // Food: makers and the cards that eat it (cycle 002; these were tagged as needing artifacts).
     if (/sacrifice (a|an|two|three|x) Foods?\b|Foods? you control|whenever you sacrifice a Food|for each Food/i.test(bare) && !is.has("food")) { need("food"); if (!/artifact/i.test(bare)) needs = needs.filter((t) => t !== "artifacts"); }
     // A {C} in the card's cost or in an ability's cost is a real need (Alex, 3 Dec 2026).
@@ -745,7 +770,7 @@ export function prepareCards(raw) {
     if (/colorless creatures?/i.test(bare) && !/colorless (spell|permanent|card|nonland)s?/i.test(bare)) swap("colorless", "has:creature+colorless");
     // Cycle 007. Prowess and "noncreature spell" count Auras, Equipment and artifacts too, not only instants and sorceries
     // (critic C02, cycle 006: 268 of 351 such cards asked for `spells`).
-    if ((has("Prowess") || /whenever you cast (a|an|your first|your second|your third|your fourth) noncreature spell|noncreature spells? you cast/i.test(bare)) && !/instant (or|and) sorcery|instant, sorcery|instants? (or|and) sorcer/i.test(bare)) { if (needs.includes("spells")) swap("spells", "noncreature"); else if (!c.example && !needs.includes("noncreature")) { needs.push("noncreature"); wants.add("noncreature"); } }
+    if ((has("Prowess") || /whenever you cast (a|an|your first|your second|your third|your fourth) noncreature spell|noncreature spells? you cast|\bcast (a|an|another|your first|your second|two or more) noncreature spells?\b|\bnoncreature(, nonland)? (spell|card)s?\b/i.test(bare)) && !/instant (or|and) sorcery|instant, sorcery|instants? (or|and) sorcer/i.test(bare)) { if (needs.includes("spells")) swap("spells", "noncreature"); else if (!c.example && !needs.includes("noncreature")) { needs.push("noncreature"); wants.add("noncreature"); } }
     // Counters put on this card, and nothing else about counters: only a giver helps.
     if (needs.includes("counter-giver") && !/proliferate|each creature (you control )?with (a|one or more) (\+1\/\+1 )?counter|creatures? you control with (a |one or more )?(\+1\/\+1 )?counters?/i.test(text)) swap("counters", null);
     // A color asked of creatures is not devotion to it, unless the text also counts permanents or mana symbols.
@@ -759,6 +784,22 @@ export function prepareCards(raw) {
     // ---- cycle 008: the read half of the pairing audit. Each rule reads the card's own text. ----
     // "Whenever a creature an opponent controls dies" is fed by removal, not by theft or discard (Assault Intercessor).
     if (/creatures? an opponent controls dies/i.test(bare)) swap("interaction", needs.includes("removal") ? null : "removal");
+    // What a "dies" payoff asks of removal is a kill: an exile or an Aura that pacifies does not make anything die.
+    if (/creatures? (an opponent controls |you don't control )?(dies|died)\b|\bmorbid\b|whenever (a|another|one or more) (other )?(nontoken )?creatures? dies?\b|creatures? (that )?died (this|under)|creature (card )?is put into an opponent's graveyard|graveyards? (that was|that were) put there from the battlefield|creature an opponent controls would die/i.test(bare)) swap("removal", "kill");
+    // Committing a crime is targeting the opponent or their things: a sweeper targets nothing (re-read reread-001: Wrath of
+    // God and Pyroclasm named as near-misses for nine crime cards). Alex's own example card keeps the tag he gave it.
+    if (is.has("crime")) swap("interaction", "has:removal|burn|counterspell|bounce|tapper|opp-discard|steal+not:sweeper");
+    // A joined need that names which instants and sorceries (those that target a creature) replaces the plain tag.
+    if (needs.some((t) => /^has:instant\|sorcery\+/.test(t))) swap("spells", null);
+    // "Sacrifice another nontoken creature" has no use for tokens (Knight of the Last Breath).
+    if (/\bsacrifice (a|an|another|two) (other )?nontoken creatures?\b/i.test(bare) && !/\bsacrifice (a|an|another|two) (other )?(creature|token|permanent)\b/i.test(bare)) swap("tokens", null);
+    // "Whenever a creature or artifact you control dies / is put into a graveyard": a Treasure or a Clue counts (Al Bhed Salvagers).
+    if (/\b(another |a |an )?(creature or artifact|artifact or creature)( you control)? (dies|is put into (a|your) graveyard)|\bartifact or creature was put into a graveyard\b/i.test(bare)) want("artifact-tokens");
+    // "Whenever you draw your second card" is fed by cards that draw, not by selection (Impulse) or by any card advantage.
+    if (needs.includes("extra-draw")) swap("card-draw", null);
+    // Flicker or bounce that takes any permanent (or an artifact) re-uses enters abilities on noncreature permanents too.
+    if (needs.includes("etb") && /\b(exile|return|blink)s? [^.\n]{0,40}\b(nonland |other |another |target )*(permanent|artifact|enchantment)s?\b[^.\n]{0,40}\byou (control|own)\b/i.test(bare))
+      swap("etb", /\b(exile|return)s? [^.\n]{0,40}\bpermanents?\b/i.test(bare) ? "has:permanent+etb" : /\benchantments?\b/i.test(bare) ? "has:enchantment|creature+etb" : "has:artifact|creature+etb");
     // A death payoff that counts one creature type is fed by that type, not by any fodder (Kalastria Highborn, Rotlung Reanimator).
     if ([...bare.matchAll(/\b(?:another|an?|other) ([A-Z][a-z]+)s? (?:you control )?dies\b/g)].some((m) => singular(m[1], TRIBES)) && !/\b(another|a|one or more) (other )?(nontoken )?creatures? (you control )?dies?\b/i.test(bare)) { swap("sacrifice", null); swap("tokens", null); }
     // A tribe handed "Sacrifice this permanent" does not ask for death triggers of any kind (Basal Sliver).
@@ -1122,7 +1163,9 @@ export function prepareCards(raw) {
       const surP = power((x) => /\bsurveils? (\d|x)/i.test(x), (x) => amt(x, /surveils? (\w+)/i));
       if (is.has("graveyard") && millP < 4 && discP < 3 && surP < 3 && !has("Dredge")) light.push("graveyard");
       const tokP = is.has("tokens") ? Math.max(power((x) => /\bcreates?\b[^.]*\b(creature tokens?|cop(y|ies))|\b(amass|populate|incubate|mobilize|fabricate)\b/i.test(x), (x) => (/creates? (x|that many|a number of)/i.test(x) ? 4 : amt(x, /creates? (\w+) /i))), has("Afterlife", "Squad", "Myriad", "Mobilize", "Offspring") && /afterlife [2-9]|squad|myriad|mobilize [2-9]/i.test(text) ? 2 : 0) : 0;
-      if (is.has("tokens") && tokP < 2) light.push("tokens");
+      // A token that is exiled or sacrificed at the end of the turn is not a board (Rakdos Guildmage's hasty Goblin).
+      const fleeting = /\bcreates?\b[^.]*\btokens?\b[^.]*\.\s*(Exile|Sacrifice) (it|them|that token|those tokens|the token|the tokens) at (the beginning of )?(the|your) (next )?end (step|of turn)/i.test(bare) && !/\bcreates?\b[^.]*\btokens?\b(?![^.]*\.\s*(Exile|Sacrifice) (it|them|that token|those tokens|the token|the tokens) at)[^.]*\./i.test(bare.replace(/\bcreates?\b[^.]*\btokens?\b[^.]*\.\s*(Exile|Sacrifice) (it|them|that token|those tokens|the token|the tokens) at[^.]*\./gi, ""));
+      if (is.has("tokens") && (tokP < 2 || fleeting)) light.push("tokens");
       const thingP = power((x) => /\bcreates?\b[^.]*\b(Treasure|Food|Clue|Blood|Map|Powerstone|Gold|Junk|Lander|Shard) tokens?|\binvestigates?\b/.test(x), (x) => (/creates? (x|that many)/i.test(x) ? 4 : amt(x, /creates? (\w+) /i)));
       if (is.has("sacrifice") && tokP < 2 && thingP < 2) light.push("sacrifice");
       if (is.has("counters") && !is.has("counter-giver") && !is.has("proliferate")) light.push("counters");
@@ -1131,6 +1174,7 @@ export function prepareCards(raw) {
       if (is.has("drain") && !sents.some((x) => /loses? (\d+|X|that much|one|two|three|four|five) life|damage to (each opponent|target opponent|target player|any target|each player)/i.test(x) && recurs(x))) light.push("drain");
       if (is.has("top-manipulation")) { const topP = power((x) => /\bscry\b|\bsurveils?\b|in any order|on top of your library/i.test(x), (x) => amt(x, /(?:scry|surveils?) (\w+)/i) || 2); if (topP < 3) light.push("top-manipulation"); }
       if (typedOutlets.has(c)) light.push("sac-outlet");
+      if (is.has("sac-outlet") && /Instant|Sorcery/.test(c.type.split(" // ")[0])) light.push("sac-outlet"); // one sacrifice, once (Village Rites)
       // One poison counter, once, does not make a poison deck (critics C01 and C05, cycle 016: Infectious Bite counted as the
       // support for Shriek Raptor and Blight Mamba). Infect, toxic and anything that keeps giving counters are real sources.
       if (is.has("poison") && !has("Infect", "Toxic", "Poisonous") && !sents.some((x) => /poison counter/i.test(x) && recurs(x)) && !/\b(two|three|four|five|X|\d+) poison counters\b/i.test(noRem)) light.push("poison");
@@ -1139,6 +1183,22 @@ export function prepareCards(raw) {
       // An enters or dies ability that targets does it once; an activated ability, Equipment or a repeating trigger keeps doing it.
       if (is.has("targeted-ability") && !has("Equip", "Reconfigure", "Fortify", "Mentor") && !sents.some((x) => /\btarget\b/i.test(x) && recurs(x))) light.push("targeted-ability");
       if (light.length) out.light = light; }
+    // Support level: how many suppliers the deck needs before this card is supported. A number written on the card wins
+    // (Alex's examples, an auditor's reading, a fix); otherwise it is read from how the text uses what it asks for.
+    if (out.requires.length) {
+      let lv = c.supn || 0;
+      if (!lv) {
+        const fetch = /\bsearch your library (and\/or graveyard )?for (a|an|up to \w+|any number of|one or more|two|three) (?!basic\b|land\b|cards?\b|Plains|Island|Swamp|Mountain|Forest)[^.\n]*\bcards?\b/i.test(bare) && out.requires.some((t) => isStructured(t) || t.startsWith("tribe-"));
+        const flow = has("Prowess") || /\b(Magecraft|Landfall|Constellation|Heroic|Alliance|Valiant|Enrage)\b/.test(text)
+          || /\bwhenever you (cast|gain life|draw|discard|sacrifice|cycle|scry|surveil|roll|commit a crime|play a land|activate|tap|put (a|one or more) [^.,\n]{0,30}counters?)\b/i.test(bare)
+          || /\bwhenever (a|an|another|one or more) (?![^.,\n]{0,60}\b(an opponent|your opponents?|opponents) controls?)[^.,\n]{0,60}\b(enters|dies|attacks?|is put into (a|your) graveyard|leaves? the battlefield|becomes? tapped|deals? (combat )?damage)\b/i.test(bare);
+        const count = /\bfor each\b[^.\n]{0,60}\b(you control|in your graveyard|you own|among)\b|\bequal to the number of\b|\bis the number of\b|\bfor each (other )?(artifact|enchantment|creature|land|[A-Z][a-z]+) you control\b/i.test(bare)
+          || /\bother [^.,\n]{0,40} you control (get|have|gain)\b|\b[A-Z][a-z]+s you control (get|have|gain)\b|\baffinity for\b|\b(three|four|five|six|seven|eight|ten) or more\b/i.test(bare) || has("Affinity", "Domain", "Converge");
+        const one = /\bas long as (you control|this creature is|it's|it is|[A-Z][A-Za-z' ,-]+ is) (a|an|another|equipped|enchanted)\b|\bif you control (a|an|another)\b|\bunless you control (a|an|another)\b/i.test(bare) || (/Aura|Equipment/.test(ty) && out.requires.includes("evasion"));
+        lv = fetch ? 1 : flow ? 7 : count ? 5 : one ? 3 : 0;
+      }
+      if (lv) out.supn = lv;
+    }
     return out;
   });
   // The extra copies of self-named cards are cards of their own (ids end _2, _3, ...), so the pool, the sideboard and the
@@ -1366,14 +1426,36 @@ export function profile(cards) {
   }
   for (const c of cards) {
     if (c.ps <= c.pu) continue;
-    for (const t of c.gapNeeds || c.requires) if (supportFor(t, p) < threshold(t)) p.demand[t] = (p.demand[t] || 0) + (c.ps - c.pu);
+    for (const t of c.gapNeeds || c.requires) if (supportFor(t, p) < threshold(t, DEFAULT_CONFIG, c)) p.demand[t] = (p.demand[t] || 0) + (c.ps - c.pu);
   }
   return p;
 }
 
 function isPermanent(c) { return !c.land && !/Instant|Sorcery/.test(c.type.split(" // ")[0]); }
 
-export function threshold(t, cfg = DEFAULT_CONFIG) {
+// How many suppliers in the pool make a need fully met. Alex, 16 Dec 2026: "it's important to more meticulously define
+// what 'supported' means. Some cards are supported if you just have one copy of a card you need. For example, HMS Bounty,
+// Unlikely Timeship is well-supported even if you just have one Whale card because it's a tutor... for a card like Kor
+// Duelist, I would say it's 'supported' if you have like three Equipment in your deck because you only need one Equipment
+// at the same time as it. But a card like a Prowess creature might need like seven noncreature spells at least."
+// With `supportLevels` on, the number is the card's own (`supn`, from prepareCards or written on the card by Alex, an
+// auditor or a fix): 1 fetch, 3 one at a time, 5 several, 7 a steady flow.
+let SUPPORT_LEVELS = null;
+export function threshold(t, cfg = DEFAULT_CONFIG, card = null, force = false) {
+  if (force || (SUPPORT_LEVELS ?? cfg.supportLevels)) {
+    if (t.startsWith("card:")) return 1;
+    if (t.startsWith("devotion-")) return 7;
+    const n = card && card.supn, table = cfg.supportThreshold[t];
+    if (n) {
+      // A card that fetches what it needs is met by one copy of that thing; anything else it asks for keeps its count.
+      if (n === 1) return isStructured(t) || t.startsWith("tribe-") ? 1 : table ?? cfg.supportThreshold.default;
+      // Things every deck has some of keep their own counts (creatures 12, instants and sorceries 6): a card that wants a
+      // flow of them wants at least seven, one that only needs one of them at a time is met at its own number.
+      if (table) return n >= 7 ? Math.max(7, t === "noncreature" ? 7 : table) : n >= 5 ? Math.max(table, t === "noncreature" ? 7 : table) : Math.min(table, n);
+      return n;
+    }
+    if (isStructured(t)) return 3;   // a joined need nobody has classed: one at a time, not "one in the pool is enough"
+  }
   if (isStructured(t)) return 1;
   if (t.startsWith("tribe-")) return 4;
   if (t.startsWith("devotion-")) return 7;
@@ -1440,7 +1522,17 @@ export function supportFraction(card, p) {
   if (card.ps <= card.pu || card.requires.length === 0) return 1;
   const needs = card.gapNeeds || card.requires; // the needs its supported score rests on (wants are left out)
   let s = 0;
-  for (const t of needs) s += Math.min(1, supportFor(t, p) / threshold(t));
+  for (const t of needs) s += Math.min(1, supportFor(t, p) / threshold(t, DEFAULT_CONFIG, card));
+  return s / needs.length;
+}
+
+// How far a pool meets what a card's gap rests on, counted at the card's own support level whatever the setting says
+// (the simulator's measure of Alex's definition of "supported", the same bar for both sides of an A/B).
+export function supportAtOwnLevel(card, p) {
+  const needs = card.gapNeeds || card.requires;
+  if (card.ps <= card.pu || !needs.length) return null;
+  let s = 0;
+  for (const t of needs) s += Math.min(1, supportFor(t, p) / threshold(t, DEFAULT_CONFIG, card, true));
   return s / needs.length;
 }
 
@@ -1565,7 +1657,7 @@ function needWeight(c, p, pick, cfg) {
   // for a card that wants noncreature spells is a faint reason; a sacrifice outlet for a card that wants one is a real one).
   const pk = cfg.pickyLinks && p.ix ? cfg.pickyLinks : null;
   for (const t of c.enables) { const sw = supplyWeight(c, t, cfg) * (pk ? Math.max(pk.floor, specOf(p.ix, t)) : 1); if (p.demand[t]) b += nb.enabler * Math.min(1, p.demand[t] / 4) * sw; if (hungry(t)) b += cfg.hungryFirst * sw; }
-  for (const t of c.requires) if (supportFor(t, p) >= threshold(t) * 0.5) b += nb.payoff;
+  for (const t of c.requires) if (supportFor(t, p) >= threshold(t, DEFAULT_CONFIG, c) * 0.5) b += nb.payoff;
   if (pick >= 5 && c.creature && c.cmc <= 2 && p.cheap < 4) b += nb.cheap;
   if (pick >= 5 && c.roles.includes("removal") && !c.paperRem && p.removal < 3) b += nb.removal;
   // Removal in the pool's colors early (experiment 020; critics in cycles 006 and 008: "UR saw only bounce from pick 2 to 5").
@@ -2157,7 +2249,7 @@ export function nextOffer(state) {
   state.colorCache = new Map();
   state.sampled = new Map();
   const fallback = { open: "open", pivot: "open", spike: "plan", plan: "toolkit", toolkit: "plan", flex: "plan", splash: "flex" };
-  USE_STRONG = !!cfg.strongNeeds; SPECIFIC_FIRST = !!cfg.specificFirst; LIGHT_GAP = cfg.lightGap ? { pu: cfg.lightGap.pu, gap: cfg.needyGap } : null;
+  USE_STRONG = !!cfg.strongNeeds; SPECIFIC_FIRST = !!cfg.specificFirst; LIGHT_GAP = cfg.lightGap ? { pu: cfg.lightGap.pu, gap: cfg.needyGap } : null; SUPPORT_LEVELS = !!cfg.supportLevels;
   // Keep the thread going (Alex): while the pool has a build-around asking for something, one bundle is mostly that thing,
   // and right after the thread starts two bundles are, in different colors, so there is more than one way to follow it.
   const threadPlan = [];
@@ -2365,7 +2457,7 @@ export function nextOffer(state) {
 // Plain words for the site's "Why this?" (Alex, 10 Dec 2026). Everything here is read back from what the engine recorded
 // when it built the offer and from the cards' own data; nothing is drawn at random, so asking changes no later offer.
 
-const TAG_WORDS = { "targeted-ability": "permanents with an activated or triggered ability that targets", "taps-own": "ways to tap your own creatures", "pays-life": "cards that cost you life", "self-damage": "ways to damage your own creatures", gold: "multicolored", "discounted-highcost": "big spells that can cost less", freeze: "ways to keep a permanent tapped", "land-creatures": "lands that become creatures", mutate: "mutate cards", fixing: "mana fixing", evasion: "creatures that get past blockers", spells: "instants and sorceries", tokens: "creature tokens", counters: "+1/+1 counters", graveyard: "a stocked graveyard", lifegain: "life gain",
+const TAG_WORDS = { kill: "removal that kills", "has:removal|burn|counterspell|bounce|tapper|opp-discard|steal+not:sweeper": "interaction that targets (a crime)", "targeted-ability": "permanents with an activated or triggered ability that targets", "taps-own": "ways to tap your own creatures", "pays-life": "cards that cost you life", "self-damage": "ways to damage your own creatures", gold: "multicolored", "discounted-highcost": "big spells that can cost less", freeze: "ways to keep a permanent tapped", "land-creatures": "lands that become creatures", mutate: "mutate cards", fixing: "mana fixing", evasion: "creatures that get past blockers", spells: "instants and sorceries", tokens: "creature tokens", counters: "+1/+1 counters", graveyard: "a stocked graveyard", lifegain: "life gain",
   sacrifice: "things to sacrifice", landfall: "land drops", "big-creatures": "big creatures", etb: "enters-the-battlefield effects", "card-draw": "card draw",
   burn: "direct damage", multicolor: "multicolor cards", snow: "snow permanents", discard: "discarding your own cards", ramp: "extra mana", legendary: "legendary cards",
   poison: "poison counters", venture: "venturing into the dungeon", morph: "face-down creatures", scry: "scrying", adventure: "Adventures", "minus-counters": "-1/-1 counters",

@@ -15,8 +15,15 @@ example."
 One line per card, in sheet order, in your answer file:
 
 ```
-Card Name | need: tag, tag | want: tag, tag | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause
+Card Name | need: tag, tag | want: tag, tag | n: 1, 3, 5 or 7 | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause
 ```
+
+`n` is how many cards that supply the first tag a deck must hold before this card does its thing in most games:
+**1** if the card fetches the thing itself ("search your library for a Whale card"), **3** if it needs one of them at
+a time (a creature that wants to be equipped needs three Equipment in the deck to have one beside it), **5** if it
+counts or pumps them (a lord, "for each artifact"), **7** if it pays out each time and needs a steady flow (prowess,
+"whenever you cast", "whenever you gain life"). Alex: "Some cards are supported if you just have one copy of a card
+you need... a Prowess creature might need like seven noncreature spells at least." Write `-` when the line has no tag.
 
 `test`, `yes` and `no` are the supplier test (below). They are required whenever the first tag on the line is anything
 but a creature type or a named card, and left out (`-`) otherwise.
@@ -83,6 +90,25 @@ triggered ability that targets), `activated-ability`, `etb`, `death-trigger`, `a
 `taps-own` (taps your own creatures), `pays-life`, `self-damage`, `sac-outlet`, `modal`, `flash`, and the keyword tags
 (`deathtouch`, `first-strike`, `haste`, and so on). `has:creature+targeted-ability` is a creature with a targeting
 ability; `has:permanent+etb|death-trigger` is a permanent with either trigger.
+
+Near-misses the first 3,000 tests found most often, and what to write instead (re-read reread-001, 17 Dec 2026):
+
+- **"A creature died" is not "a creature was dealt with."** For a card that pays off when a creature dies, write `kill`
+  (destroy, damage, -X/-X, an edict, a fight), not `removal`: Pacifism and Journey to Nowhere are removal and kill
+  nothing. When your own creatures dying counts too (morbid), write `kill, sac-outlet`.
+- **Whose permanent, and which kind.** A flicker or bounce that takes any permanent writes `has:permanent+etb`
+  (Oblivion Ring passes); one that takes a creature writes `has:creature+etb` or plain `etb`.
+- **A color or a size on a broad thing is a join.** "A noncreature spell with a blue mana symbol" is
+  `has:noncreature+blue`, not `noncreature`.
+- **Noncreature spells are not instants and sorceries.** "If you've cast a noncreature spell" writes `noncreature`
+  (Bonesplitter passes); `spells` is for text that says instant or sorcery.
+- **Targeting the opponent is not the same as hurting them.** For crimes and "whenever you cast a spell that targets",
+  a sweeper is the near-miss: it targets nothing.
+- **Once is not again and again.** An engine that wants an outlet every turn is not met by a spell that sacrifices
+  once (Village Rites); say "repeatable" in the test and the engine weighs one-shots lightly.
+- **The first tag must pass the test alone.** If your two cards that pass need two tags between them ("puts my cards
+  from library or hand into my graveyard": Mental Note and Merfolk Looter), write both tags, and know the test is run
+  against all the tags on the line for the cards that pass and against the first for the near-misses.
 
 Things that most often make the near tag wrong, so look for them in the text:
 

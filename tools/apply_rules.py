@@ -58,10 +58,10 @@ for path in sorted(glob.glob(os.path.join(examples.ROOT, "data", "fixes", "*.txt
         if c.get("reviewed"): skipped += 1; continue
         for op in parts[1].split():
             if op == "cull": c["cull"] = True; culled += 1; continue
-            m = __import__("re").match(r"^(pu|ps|needs|is|roles)(\+=|-=|=)(.+)$", op)
+            m = __import__("re").match(r"^(pu|ps|supn|needs|is|roles)(\+=|-=|=)(.+)$", op)
             if not m: print(f"FIX {os.path.basename(path)}: unknown op '{op}' on {parts[0]}"); continue
             k, how, v = m.groups()
-            if k in ("pu", "ps"): c[k] = int(v)
+            if k in ("pu", "ps", "supn"): c[k] = int(v)   # supn: how many suppliers make the card supported (1, 3, 5 or 7)
             else:
                 cur = [] if how == "=" else list(c.get(k, []))
                 toks = []
@@ -109,6 +109,7 @@ for ex in examples.parse():
     if ex["needs"] is not None: c["needs"] = list(ex["needs"])
     if "pu" in ex: c["pu"] = ex["pu"]
     if "ps" in ex: c["ps"] = ex["ps"]
+    if "support" in ex: c["supn"] = ex["support"]   # how many suppliers make it supported, in his words
     if not c["needs"] and c["ps"] > c["pu"]: c["ps"] = c["pu"]
     c["ps"] = max(c["ps"], c["pu"])
     c["example"] = ex["file"]                      # tags are Alex's

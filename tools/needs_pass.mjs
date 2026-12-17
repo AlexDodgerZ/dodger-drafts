@@ -36,7 +36,7 @@ const line = (c) => `${c.cost || "(no cost)"} — ${c.type}${c.pt && c.pt[0] != 
 const entry = (c) => `## ${c.name}\n${line(c)}\n${(c.text || "").trim()}\n`;
 const header = () => {
   const tags = { ...vocab.is, ...vocab.needs };
-  return `# Needs reading sheet\n\nRead docs/needs-brief.md first. One answer line per card, in this order:\n\n    Card Name | need: tag, tag | want: tag, tag | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause\n\n## Tags the engine can match\n\n${Object.entries(tags).map(([k, v]) => `- \`${k}\`: ${String(v).replace(/\s+/g, " ").slice(0, 150)}`).join("\n")}\n- \`tribe-<type>\`, \`card:Exact_Name\`, \`has:type+mv<=N\`, \`devotion-W/U/B/R/G\`; anything else after a question mark: \`?plain words\`\n\n# Cards\n\n`;
+  return `# Needs reading sheet\n\nRead docs/needs-brief.md first. One answer line per card, in this order:\n\n    Card Name | need: tag, tag | want: tag, tag | n: 1, 3, 5 or 7 | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause\n\n## Tags the engine can match\n\n${Object.entries(tags).map(([k, v]) => `- \`${k}\`: ${String(v).replace(/\s+/g, " ").slice(0, 150)}`).join("\n")}\n- \`tribe-<type>\`, \`card:Exact_Name\`, \`has:type+mv<=N\`, \`devotion-W/U/B/R/G\`; anything else after a question mark: \`?plain words\`\n\n# Cards\n\n`;
 };
 function alreadyRead() {
   const m = new Map();
@@ -58,8 +58,8 @@ export function parseLine(l) {
   const norm = (ts) => ts.map((t) => (t.startsWith("?") ? t : alias(t.replace(/^`|`$/g, ""))));
   // The supplier test (docs/needs-brief.md): optional test:, yes: and no: fields between the tags and the reason.
   const rest = parts.slice(3), field = (k) => { const i = rest.findIndex((x) => x.toLowerCase().startsWith(k + ":")); return i < 0 ? "" : rest.splice(i, 1)[0].slice(k.length + 1).trim(); };
-  const test = field("test"), yes = field("yes"), no = field("no");
-  return { name: parts[0].replace(/^\*\*|\*\*$/g, ""), need: norm(need), want: norm(want), test, yes, no, why: (rest.join(" | ") || "").replace(/^why:\s*/i, "") };
+  const test = field("test"), yes = field("yes"), no = field("no"), lv = field("n");
+  return { name: parts[0].replace(/^\*\*|\*\*$/g, ""), need: norm(need), want: norm(want), n: /^[1357]$/.test(lv) ? lv : "", test, yes, no, why: (rest.join(" | ") || "").replace(/^why:\s*/i, "") };
 }
 const readAnswers = (dir, prefix) => fs.readdirSync(dir).filter((f) => new RegExp("^" + prefix + "\\d*\\w*\\.txt$").test(f)).sort()
   .map((f) => ({ id: f.replace(".txt", ""), rows: fs.readFileSync(path.join(dir, f), "utf8").split("\n").map(parseLine).filter(Boolean) }));
@@ -78,7 +78,8 @@ if (cmd === "count") {
 } else if (cmd === "pilot") {
   const N = +(nArg || 200), dir = path.join(root, "data/needs", run); fs.mkdirSync(dir, { recursive: true });
   let seed = 0; for (const ch of run) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
-  const r = rng(seed), pool = cards.filter(worthReading), chosen = new Set();
+  const onlyNames = only ? new Set(fs.readFileSync(only, "utf8").split("\n").map((x) => x.trim()).filter(Boolean)) : null;
+  const r = rng(seed), pool = cards.filter((c) => worthReading(c) && (!onlyNames || onlyNames.has(c.name))), chosen = new Set();
   const examples = JSON.parse(execFileSync("python3", [root + "tools/examples.py"], { encoding: "utf8", maxBuffer: 1 << 26 }));
   for (const e of examples) if (e.split === "test" && byName.has(e.name)) chosen.add(byName.get(e.name));   // Alex's held-out cards, unmarked
   while (chosen.size < N) chosen.add(pool[Math.floor(r() * pool.length)]);
@@ -154,7 +155,11 @@ if (cmd === "count") {
         const nv = {}, wv = {}; let why = "";
         for (const r of pilot) { const row = r.rows.find((x) => x.name === n); if (!row) continue; why ||= row.why; for (const t of new Set(row.need)) { nv[t] = (nv[t] || 0) + 1; wv[t] = (wv[t] || 0) + 1; } for (const t of new Set(row.want)) wv[t] = (wv[t] || 0) + 1; }
         const need = Object.keys(nv).filter((t) => nv[t] >= 2), want = Object.keys(wv).filter((t) => wv[t] >= 2 && !need.includes(t));
-        done.set(n, { name: n, need, want, why: `${rn} pilot, ${pilot.length} readers: ${why}` }); added++;
+        // The support level two readers agree on, and the supplier test of the first reader whose first tag is the merged first tag.
+        const lv = {}; for (const r of pilot) { const row = r.rows.find((x) => x.name === n); if (row && row.n) lv[row.n] = (lv[row.n] || 0) + 1; }
+        const nn = Object.keys(lv).find((k) => lv[k] >= 2) || "", first = [...need, ...want][0];
+        const tr = first && pilot.map((r) => r.rows.find((x) => x.name === n)).find((row) => row && row.test && [...row.need, ...row.want][0] === first);
+        done.set(n, { name: n, need, want, n: nn, test: tr ? tr.test : "", yes: tr ? tr.yes : "", no: tr ? tr.no : "", why: `${rn} pilot, ${pilot.length} readers: ${why}` }); added++;
       }
     }
     for (const a of readAnswers(dir, "A")) for (const row of a.rows) {
@@ -166,7 +171,7 @@ if (cmd === "count") {
   const outLines = ["# What a reader, going by the rules text alone, says each card looks for (tools/needs_pass.mjs; brief in docs/needs-brief.md).", "# need = clearly worse without it; want = fine alone, but the text points at it. Tags after a question mark have no tag yet.", "# Applied by tools/apply_rules.py: valid tags become the card's `wants`; Alex's own examples are never touched."];
   for (const [n, p] of [...done].sort((a, b) => a[0].localeCompare(b[0]))) {
     for (const t of [...p.need, ...p.want]) { if (t.startsWith("?")) (ideas[t.slice(1).toLowerCase()] ||= []).push(n); else if (!valid(t)) (unknown[t] ||= []).push(n); }
-    const tst = p.test || p.yes || p.no ? ` | test: ${p.test || "-"} | yes: ${p.yes || "-"} | no: ${p.no || "-"}` : "";
+    const tst = (p.n ? ` | n: ${p.n}` : "") + (p.test || p.yes || p.no ? ` | test: ${p.test || "-"} | yes: ${p.yes || "-"} | no: ${p.no || "-"}` : "");
     outLines.push(`${n} | need: ${p.need.join(", ") || "-"} | want: ${p.want.join(", ") || "-"}${tst} | why: ${p.why}`);
   }
   fs.mkdirSync(path.dirname(READ), { recursive: true });

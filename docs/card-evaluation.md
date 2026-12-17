@@ -70,9 +70,10 @@ anything.
 1. **Find the variable.** What does the text count, check, trigger on, cost or copy? "For each artifact you control."
    "Whenever you cast your second spell each turn." "Sacrifice a creature:" "Enchanted creature deals combat damage to
    a player." "If you control a Dragon."
-2. **Set it to the built-deck level.** Use the table in section 5: a deck built around the card runs six to eight
-   cards that supply the thing (ten or more when the thing is broad: creatures, spells, artifacts in an artifact deck),
-   so by the turn the card matters the count is usually two or three, and a one-of condition is met nine times in ten.
+2. **Set it to the card's support level** (section 5): the number of supplying cards at which *this* card is
+   supported. It is not one number for every card. A card that fetches what it needs is supported by one copy; a card
+   that needs one of something beside it, by about three; a card that counts them, by about five; a card that wants
+   the thing again and again all game, by about seven. Write the number down (`n=3`).
 3. **Write the card out as if that were printed on it.** No conditions, no variables. Cranial Plating in an artifact
    deck: "Equipment, {2}: equipped creature gets +4/+0; equip {1}; move it at instant speed for {B}{B}." Curiosity on
    a flier: "{U} Aura: draw a card every turn." Kor Duelist with an Equipment: "{W} 1/1 double strike that carries a
@@ -81,8 +82,8 @@ anything.
 4. **Score that card by its rate** (sections 2 and 3), as you would any card with that text. That is the supported
    score. Take one point off only if the supporting cards are ones the deck would not otherwise play (a deck of bad
    cards around one good one); take nothing off for "it needs work": the two-score system already says so.
-5. **Now the unsupported score, the same way.** Set the variable to what an ordinary deck has by accident (section 5,
-   right-hand column) and write the card out again. Cranial Plating: "+0/+0 or +1/+0 Equipment." Curiosity on a
+5. **Now the unsupported score, the same way.** Set the variable to what an ordinary deck has by accident (the last
+   table of section 5) and write the card out again. Cranial Plating: "+0/+0 or +1/+0 Equipment." Curiosity on a
    ground creature: "{U} Aura: draw a card the turn the opponent has no blocker, then lose two cards to one removal
    spell." Score that.
 6. **The gap is whatever the two numbers make it.** Do not pull it toward 1. Check it against the ladder in section 6;
@@ -91,9 +92,33 @@ anything.
 Write both rewrites in the answer (`alone:` and `met:`), a clause each. A scorer who has to write "met: draws a card
 every turn for one mana" does not write 4 next to it.
 
-## 5. How much support is "supported", and what an ordinary deck has by accident
+## 5. What "supported" means, card by card
 
-A 40-card deck, 17 lands, 23 spells; cards seen by turn 6 on the draw is about 13.
+"Supported" is a statement about the deck: it holds enough of what the card asks for that the card does its thing in
+most games. How many is enough depends on how the card uses them. The project's owner, 16 Dec 2026:
+
+> Some cards are supported if you just have one copy of a card you need. For example, HMS Bounty, Unlikely Timeship is
+> well-supported even if you just have one Whale card because it's a tutor. But for a lot of cards their level of
+> supported-ness depends on how many of the cards that they need are available. So for a card like Kor Duelist, I
+> would say it's "supported" if you have like three Equipment in your deck because you only need one Equipment at the
+> same time as it. But a card like a Prowess creature might need like seven noncreature spells at least to be supported
+> because you might need to cast multiple noncreature spells in a game to get good value out of the prowess creature.
+
+Four levels. Decide which one the card is before you write it out, and score the supported card *in a deck with that
+many*:
+
+| Level | n | How the card uses what it asks for | Tell-tale text | Examples |
+| --- | --- | --- | --- | --- |
+| **Fetch** | 1 | It finds the thing itself, so one copy in the deck is enough | "search your library for a ... card", a named partner it tutors or that sits in the command zone | H.M.S. Bounty with one Whale; Trinket Mage with one cheap artifact |
+| **One at a time** | 3 | It needs one of them beside it, and one is all it uses | "as long as ... is equipped", "if you control a ...", an Aura that wants one evasive creature, a death trigger that wants one outlet | Kor Duelist with three Equipment; Curiosity with three fliers |
+| **Several** | 5 | It counts them or pumps them: each one more makes it better, and two or three on the board is when it is good | "for each", "equal to the number of", "other Goblins you control get", "three or more", affinity | A lord; Cranial Plating; a threshold card |
+| **A steady flow** | 7 | It pays out each time you do the thing, so it needs the thing again and again all game | "whenever you cast", prowess, magecraft, landfall, "whenever you gain life", "whenever another creature you control dies" | A prowess creature with seven noncreature spells; a lifegain payoff |
+
+Two notes. Things every deck has many of keep their own counts: a card that wants a flow of *creatures* wants twelve,
+not seven; instants and sorceries, six or seven. And devotion and "a creature of each color" are levels of their own
+(most of the deck one color; three colors).
+
+The arithmetic behind the levels: a 40-card deck, 17 lands, 23 spells; cards seen by turn 6 on the draw is about 13.
 
 | Supporting cards in the deck | At least one by turn 4 | At least one by turn 6 | At least two by turn 6 | At least three in a long game |
 | --- | --- | --- | --- | --- |
@@ -104,10 +129,11 @@ A 40-card deck, 17 lands, 23 spells; cards seen by turn 6 on the draw is about 1
 | 10 | 98% | 99% | 92% | 90% |
 | 12 | 99% | 100% | 97% | 97% |
 
-So: a card that needs **one** of something works in a deck with six of them and is a gamble with four. A card that
-counts **two or three** needs eight to ten. A card that counts **everything** (each artifact, each creature) is
-scored at the count a committed deck shows on the board at the turn it is cast: three to four artifacts on turn four
-in an artifact deck, four to five creatures on turn five in a token deck.
+Read the table against the levels. Three suppliers put one beside a one-at-a-time card by turn six in seven games
+out of ten, and in eight of ten over a long game: enough to call it supported, and the card that sits waiting is still
+the body it is alone. Five put one there nine times in ten and two there half the time, which is when a counting card
+turns on. Seven give a second and a third through the game, which is what a card that triggers every time needs. A
+deck with *more* than the level is no better supported; a deck with fewer is partly supported, in proportion.
 
 What an ordinary two-color deck has without trying, for the unsupported rewrite:
 
@@ -190,14 +216,16 @@ Reading it too harshly, which is the commoner mistake in this project:
 One line per card:
 
 ```
-Card | alone met | need | alone: the card as an ordinary deck plays it | met: the card with its condition filled in | why
-Curiosity | 2 5 | evasion | alone: an Aura that draws when a ground creature gets through, which it does not | met: {U}, draw a card every turn on a flier | gate: one evasive creature turns it on
+Card | alone met | need | n | alone: the card as an ordinary deck plays it | met: the card with its condition filled in | why
+Curiosity | 2 5 | evasion | n=3 | alone: an Aura that draws when a ground creature gets through, which it does not | met: {U}, draw a card every turn on a flier | gate: one evasive creature turns it on
 ```
 
 For a card that asks nothing of the deck, the two scores are equal and the two rewrites are left out.
 
 Before handing a sheet in:
 
+0. Every card with a gap has a support level (1, 3, 5 or 7), and it matches how the text uses what it asks for: a
+   tutor is not a 5, and a "whenever you cast" card is not a 3.
 1. Of the cards with a gap, about a third should have a gap of 3 or more. (On the cards the project's owner scored
    himself, 7 of 19 gapped cards do, and the average gap is 2.2; the pool before this method averaged 1.5, with one in
    eleven at 3 or more.) If nearly all your gaps are 1, you are compressing.

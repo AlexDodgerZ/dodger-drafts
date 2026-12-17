@@ -9,7 +9,7 @@ Alex's instruction (4 Dec 2026): "When tagging, actually read the text of the ca
 
 ## What it produces
 
-`data/needs/read.txt`, one line per card: `Card | need: tags | want: tags | test: what a supplier must be or do | yes: two cards that pass | no: two near-misses | why`. A **need** means the card is clearly worse without it; a **want** means it is fine alone but its text points there. `tools/needs_apply.py` (called on every rebuild) turns valid tags into the card's `rneeds` and `rwants`. The engine treats both as wants: they decide what a card is offered with and what follows it, and they never join the needs a supported score rests on. Scores change only through the panel. Alex's example cards are never touched.
+`data/needs/read.txt`, one line per card: `Card | need: tags | want: tags | n: 1, 3, 5 or 7 | test: what a supplier must be or do | yes: two cards that pass | no: two near-misses | why`. `n` is the card's support level, the number of suppliers of its first tag at which it counts as supported (Alex, 16 Dec 2026: one Whale for H.M.S. Bounty because it fetches it, about three Equipment for Kor Duelist because it needs one at a time, about seven noncreature spells for a prowess creature because it needs a steady flow; 5 is for cards that count or pump what they ask for). It becomes the card's `supn` unless Alex's example or an audit already set one. A **need** means the card is clearly worse without it; a **want** means it is fine alone but its text points there. `tools/needs_apply.py` (called on every rebuild) turns valid tags into the card's `rneeds` and `rwants`. The engine treats both as wants: they decide what a card is offered with and what follows it, and they never join the needs a supported score rests on. Scores change only through the panel. Alex's example cards are never touched.
 
 ## Running readers
 
@@ -43,7 +43,8 @@ A **leak** is a near-miss the engine would bring; a **miss** is a card that pass
 - **One card off** under a need: the reader named a wrong card (it happens: a 4/2 given as "power 3 or less"), or the need is wrong on that card. Fix the line or rerun it.
 - **A need that leaks or misses for several cards**: the tag's rule in `prepareCards` is too loose or lacks a case. Fix the rule and measure it as the teach-by-example skill describes; the readers' yes and no cards are the rule's test set. (The first run found `pays-life` missing "you draw a card and lose 1 life".)
 - **Ideas to resolve**: see "Ideas are never left to frequency" below.
-- **The pass rate** goes in the report. Under 85% on a pilot, fix the brief or the rules before spending a full pass.
+- **The pass rate** goes in the report. Under 85% on a pilot, fix the brief or the rules before spending a full pass. `check.md` gives two: the needs as the readers wrote them (a card that passes is not missed when another tag on the line brings it, and a near-miss the engine marks as a light supplier is not a leak), and the cards as the engine ends up with them, every need the card carries after the text rules. The second is the one that says what a drafter gets; its commonest failures are listed at the end of the file: read the top ten and fix the rule behind each. First re-read (3,091 tests): 92% as written, 79% on the cards before the rule fixes and 86% after.
+- **A reading that never lands** is worse than a wrong one. `NOT_WANTS` in `tools/needs_apply.py` drops tags readers may not add; `noncreature` and `evasion` sat there after both had become needs, so 249 readings of "noncreature spell" were dropped and those cards went on asking for instants and sorceries. When a tag becomes a need, take it off that list, and after a merge compare a few cards' lines in `read.txt` with `node tools/need_check.mjs card "Name"`.
 
 When Alex names a card and says what does and does not go with it, that is this test given by hand: file the example (teach-by-example skill), run `need_check.mjs test` with his cards, and do not stop until it passes with no leak and no miss.
 
@@ -69,11 +70,22 @@ Before a large run with a changed brief, or to measure how readers are doing:
 
 ```
 node tools/needs_pass.mjs pilot RUN 200          # one shared sheet; Alex's held-out examples are on it, unmarked
+node tools/needs_pass.mjs pilot RUN 150 --only names.txt     # the same, drawn from a list of cards (a pilot for a re-read)
 # three readers: R1.txt, R2.txt, R3.txt
 node tools/needs_pass.mjs compare RUN            # -> data/needs/RUN/compare.md
 ```
 
 Read `compare.md`: how many tags two readers agree on, how many of those the pipeline lacks, and what each reader gave for Alex's held-out cards. In the first pilot (cycle 004) nine in ten of a reader's tags were also given by another reader, which is why the full pass uses one reader per card. If agreement falls well below that, fix the brief before spending the run. Readers' closing notes say what was unclear: fold the answers into "Conventions" in the brief.
+
+## Re-reading cards whose reading is too broad
+
+When the brief has changed enough that old readings are worse than new ones would be (the supplier test, 16 Dec 2026), re-read the cards whose need or want is one of the broad tags (`etb`, `spells`, `sacrifice`, `graveyard`, `counters`, `interaction`, `activated-ability`): 3,154 cards the first time.
+
+1. List their names; copy `data/needs/read.txt` somewhere safe.
+2. Pilot on the same list: `node tools/needs_pass.mjs pilot RUN 150 --only names.txt`, three readers, `compare`, `need_check.mjs run RUN`. (First time: 94% of 421 tests passed; all three readers gave the same support level on 73% of cards and two of three on all but one.)
+3. Delete the listed cards' lines from `read.txt`, then `sheets RUN 200 --only names.txt` (pilot cards left out; the merge takes them from the three readers by vote), one reader per sheet.
+4. Check every answer file is complete by line count, not by the agent's reply: an agent can still be running when its file looks whole. `merge RUN`, then put back the old lines of any listed card that was not on a sheet (cards the tool does not count as worth reading).
+5. `need_check.mjs run RUN`, fix what leaks for several cards in the rule, resolve every new idea in the map, rebuild.
 
 ## After a merge
 

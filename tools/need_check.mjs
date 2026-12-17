@@ -89,13 +89,21 @@ if (cmd === "card") {
     rows.push({ file: f, name: p[0], tag: tags[0], tags, test: field("test"), yes: list(field("yes")), no: list(field("no")) });
   }
   const byTag = {}, pending = [], untested = [];
-  let tested = 0, clean = 0, unknown = 0, named = 0;
+  let tested = 0, clean = 0, unknown = 0, named = 0, finalN = 0, finalClean = 0; const finalFail = {};
   for (const r of rows) {
     const narrow = !/^(tribe-|card:)/.test(r.tag);
     if (!r.yes.length && !r.no.length) { if (narrow) untested.push(r); continue; }
     const exprs = resolve(r.tag);
     if (!exprs || !exprs.length) { pending.push({ ...r, known: !!exprs }); continue; }
     const res = test(exprs, r.yes, r.no); tested++; named += r.yes.length + r.no.length; unknown += res.unknown.length;
+    // A card that passes is not missed when another tag on the same line brings it ("mill, discard" for Merfolk Looter),
+    // and a near-miss the engine itself marks as a light supplier (one small mill, a one-shot sacrifice) is not a leak.
+    const others = r.tags.slice(1).flatMap((t) => resolve(t) || []);
+    res.miss = res.miss.filter((n) => !supplies(find(n), others));
+    res.leak = res.leak.filter((n) => !exprs.every((t) => (find(n).light || []).includes(t)));
+    // The same test on the card as the engine ends up with it (text rules may have swapped the reader's tag for a narrower one).
+    const card = find(r.name);
+    if (card) { finalN++; const req = card.requires || []; const m2 = r.yes.map(find).filter((c) => c && !supplies(c, req)), l2 = r.no.map(find).filter((c) => c && req.some((t) => !others.includes(t) && contributes(c, t) && !(c.light || []).includes(t))); if (!m2.length && !l2.length) finalClean++; for (const c of m2) finalFail[`miss ${c.name} (reader's tag ${r.tag})`] = (finalFail[`miss ${c.name} (reader's tag ${r.tag})`] || 0) + 1; for (const c of l2) for (const t of req) if (!others.includes(t) && contributes(c, t) && !(c.light || []).includes(t)) finalFail[`leak ${c.name} through ${t}`] = (finalFail[`leak ${c.name} through ${t}`] || 0) + 1; }
     const g = (byTag[exprs.join(", ")] ||= { rows: 0, leak: [], miss: [] }); g.rows++;
     if (!res.leak.length && !res.miss.length) clean++;
     for (const n of res.leak) g.leak.push(`${n} (for ${r.name}: ${r.test || "no test written"})`);
@@ -103,15 +111,18 @@ if (cmd === "card") {
   }
   const L = [`# Supplier test: ${arg}`, "", `${rows.length} cards with a need or want; ${tested} put to the test (${named} cards named, ${unknown} not in the pool).`,
     `**${clean} of ${tested} pass** (${tested ? (100 * clean / tested).toFixed(0) : 0}%): the engine brings every card the reader said passes and none of the near-misses.`, "",
+    `On the cards as the engine ends up with them (every need the card carries, after the text rules): **${finalClean} of ${finalN}** (${finalN ? (100 * finalClean / finalN).toFixed(0) : 0}%) bring every card that passes and no near-miss.`, "",
     "A **leak** is a near-miss the engine would bring: the need is too broad for this card, or the tag's rule is too loose. A **miss** is a card that passes the reader's test and the engine would not bring: the need is too narrow or wrong, or the tag's rule lacks a case. Fix the need on the card when one card is off; fix the rule when a tag leaks or misses for many.", "",
     "## By need, most failures first", ""];
   for (const [t, g] of Object.entries(byTag).filter(([, g]) => g.leak.length || g.miss.length).sort((a, b) => (b[1].leak.length + b[1].miss.length) - (a[1].leak.length + a[1].miss.length))) {
     L.push(`### \`${t}\` (${g.rows} cards tested; ${g.leak.length} leaks, ${g.miss.length} misses)`, ...g.leak.slice(0, 12).map((x) => "- leak: " + x), ...g.miss.slice(0, 12).map((x) => "- miss: " + x), "");
   }
+  L.push("## On the cards as they end up: the commonest failures", "", ...Object.entries(finalFail).sort((x, y) => y[1] - x[1]).slice(0, 40).map(([k, n]) => `- ${n}: ${k}`), "");
   L.push("## Ideas to resolve (a reader wrote an idea, with its test)", "", "Each needs a line in `data/needs/idea-map.txt`: an expression that passes the test below, a property tag when several wait on the same thing, or `-` with the reason.", "");
   for (const r of pending) L.push(`- **${r.name}**: \`${r.tag}\`${r.known ? " (marked not sayable yet)" : ""}. Test: ${r.test || "-"}. Passes: ${r.yes.join("; ") || "-"}. Fails: ${r.no.join("; ") || "-"}.`);
   L.push("", `## Narrow needs with no test written (${untested.length})`, "", ...untested.slice(0, 40).map((r) => `- ${r.name}: \`${r.tag}\``));
   fs.writeFileSync(path.join(dir, "check.md"), L.join("\n") + "\n");
+  console.log(`on the cards as they end up: ${finalClean} of ${finalN}`);
   console.log(`${tested} needs tested, ${clean} pass; ${pending.length} ideas to resolve; ${untested.length} narrow needs with no test -> data/needs/${arg}/check.md`);
 } else if (cmd === "ideas") {
   const all = ideas(), L = ["# Readers' ideas: what became of each", ""];

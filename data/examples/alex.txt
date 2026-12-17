@@ -5,6 +5,9 @@
 #   is: tag, tag          what the card provides (leave out anything Scryfall states outright: color, type, creature type)
 #   needs: tag, tag       what it wants from the rest of the deck ("-" = nothing, "?" = undecided)
 #   pu: N / ps: N         optional scores (unsupported / supported)
+#   support: N            optional: how many cards that supply its need the deck must hold before the card is
+#                         "supported" (1 = it fetches what it needs, 3 = it needs one at a time, 5 = it counts them,
+#                         7 = it needs a steady flow)
 #   split: teach | test   teach = rules and agent instructions may be written from it;
 #                         test = held out, only used to measure whether the pipeline agrees with Alex
 #   why: free text        the reasoning; this is what gets generalized
@@ -70,3 +73,15 @@ why: (no reasoning given; held out to measure the taggers and the pipeline again
 needs: targeted-ability
 split: teach
 why: Loki, God of Mischief is marked as needing ETB effects. There was clearly some attempt to use logic there, but it's not quite right because Loki needs *any* ability, not necessarily an ETB, that targets. For instance, Elvish Visionary does not synergize with Loki. Flametongue Kavu does. Blinding Mage does. Llanowar Elves does not. So it needs to look for cards, not just with an activated ability or a triggered ability, but either one of those that targets. Lots of cards might need a specific, more narrow set of synergies. (16 Dec 2026)
+
+== H.M.S. Bounty, Unlikely Timeship
+needs: tribe-whale
+support: 1
+split: teach
+why: Some cards are supported if you just have one copy of a card you need. For example, HMS Bounty, Unlikely Timeship is well-supported even if you just have one Whale card because it's a tutor. (16 Dec 2026)
+
+== Kor Duelist
+needs: equipment
+support: 3
+split: teach
+why: For a lot of cards their level of supported-ness depends on how many of the cards that they need are available. So for a card like Kor Duelist, I would say it's "supported" if you have like three Equipment in your deck because you only need one Equipment at the same time as it. But a card like a Prowess creature might need like seven noncreature spells at least to be supported because you might need to cast multiple noncreature spells in a game to get good value out of the prowess creature. (16 Dec 2026)

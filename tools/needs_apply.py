@@ -13,7 +13,7 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 # joined with |, optionally "not:" in front, or a comparison on mv, pow or tou (engine/engine.js, parseHas).
 _W = r"(not:)?[a-z][a-z0-9_'-]*(\|[a-z][a-z0-9_'-]*)*"
 HAS = re.compile(r"^has:(" + _W + r"|(mv|pow|tou)(<=|>=|=)\d+)(\+(" + _W + r"|(mv|pow|tou)(<=|>=|=)\d+))*$")
-NOT_WANTS = {"lands", "noncreature", "cheap-creature", "evasion", "fixing"}   # facts about a card, not things a card looks for
+NOT_WANTS = {"lands", "cheap-creature", "fixing"}   # facts about a card, not things a card looks for (noncreature and evasion left this list on 17 Dec 2026: both are needs the engine matches, and 249 readings of "noncreature" were being dropped, leaving those cards asking for instants and sorceries only)
 
 def read_lines(path):
     out = {}
@@ -30,7 +30,8 @@ def read_lines(path):
                 if t.startswith("_") and out and out[-1].startswith("card:"): out[-1] += "," + t   # a card name with a comma in it
                 else: out.append(t)
             return out
-        out[p[0]] = (lst(p[1]), lst(p[2]))
+        lv = next((x.split(":", 1)[1].strip() for x in p[3:] if x.lower().startswith("n:")), "")
+        out[p[0]] = (lst(p[1]), lst(p[2]), int(lv) if lv in ("1", "3", "5", "7") else None)
     return out
 
 # Ideas readers wrote after a question mark that a tag now covers (the tag steward adds a line when it adopts one).
@@ -99,7 +100,8 @@ def apply(cards, root=ROOT):
     for c in cards:
         c.pop("rneeds", None); c.pop("rwants", None)
         if c["name"] not in read or c.get("example"): continue
-        need, want = ([alias.get(x, x) for t in l for x in (resolve(t, root) or [t])] for l in read[c["name"]])
+        need, want = ([alias.get(x, x) for t in l for x in (resolve(t, root) or [t])] for l in read[c["name"]][:2])
+        if read[c["name"]][2] and not c.get("supn"): c["supn"] = read[c["name"]][2]   # the reader's support level; a fix (applied before this) or an example of Alex's (after) wins
         own = "card:" + c["name"].split(" // ")[0].replace(" ", "_")
         off = set(c.get("noneed") or [])   # needs a cycle fix took off this card by hand
         good = lambda l: [t for t in dict.fromkeys(l) if ok(t) and t != own and t not in off]

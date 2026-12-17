@@ -186,6 +186,15 @@ elif cmd in ("second", "third", "compare", "apply"):
     else:  # apply
         B = sets[1] if len(sets) > 1 else {}
         lines, confirmed, waiting, tally = [], [], [], collections.Counter()
+        # Support level (docs/card-evaluation.md, section 5): an auditor writes n=1, 3, 5 or 7 at the head of `why` for a
+        # card with a gap. It is written to the card (supn=) when the auditors who read it agree.
+        LV = lambda v: (lambda m: int(m.group(1)) if m and int(m.group(1)) in (1, 3, 5, 7) else None)(re.search(r"\bn\s*=\s*(\d)\b", v[3] or ""))
+        levels = {}
+        for n, k in cur.items():
+            if n not in A or k["reviewed"]: continue
+            la, lb = LV(A[n]), (LV(B[n]) if n in B else None)
+            if la and lb: tally["support level: two auditors " + ("agree" if la == lb else "differ (not written)")] += 1
+            if la and (lb is None or la == lb) and (A[n][1] > A[n][0] or (n in B and B[n][1] > B[n][0])): levels[n] = la
         for n, k in cur.items():
             if n not in A: tally["unanswered"] += 1; continue
             a = A[n]
@@ -237,7 +246,11 @@ elif cmd in ("second", "third", "compare", "apply"):
                 if pu == k["pu"] and ps == k["ps"]: confirmed.append(f"{n} | {pu} {ps} | two auditors said {votes}; no need could be named for a gap. {why}"); continue
             tally["re-scored"] += 1
             if abs(pu - k["pu"]) >= 2 or abs(ps - k["ps"]) >= 2: tally["  of those, by 2 or more"] += 1
+            if n in levels and ps > pu: ops.append(f"supn={levels.pop(n)}")
             lines.append(f"{n} | {' '.join(ops)} | audit: {votes} (was {k['pu']}/{k['ps']}); {why.replace(' | ', ' / ').replace('#', 'no. ')}")
+        # Cards whose scores stand but whose support level the auditors gave: the level alone is written.
+        for n, lv in levels.items():
+            if cur[n]["ps"] > cur[n]["pu"]: lines.append(f"{n} | supn={lv} | audit: support level {lv} ({ {1: 'fetches what it needs', 3: 'needs one at a time', 5: 'counts them', 7: 'needs a steady flow'}[lv] }); scores stand"); tally["support level written, scores unchanged"] += 1
         for t, c in tally.items(): print(f"  {c:6d}  {t}")
         d = P("data", "rescore", run)
         as_of = os.path.splitext(os.path.basename(out_path))[0] if out_path else ""
