@@ -48,6 +48,8 @@ For each pick, before choosing, jot down in those notes what a person at the tab
 - Mana curve: after picks 4, 8 and 12 write how many nonland cards your pool has at 1-2, 3, 4 and 5 or more mana. A strong limited deck averages between 2 and 3. Note when you needed cheap plays and none were on offer, or when the offers kept pushing expensive cards at a pool that was already top-heavy.
 - What does your deck still need (two-drops, removal, fixing, a way to win), and has it been offered?
 - Lands: note every land you were offered and whether it was one you could use (it makes your colors, or lets you cast a card you hold or were offered beside it). Alex asked for more fixing lands; a land that makes two colors you are not in is a finding, and so is a draft where you wanted fixing and saw none.
+- Colors, 17 Dec 2026 (Alex, twice the same day): "the system is consolidating to two colors too often. It should identify when I might want to build a three color deck (for instance, one or more three color cards being picked is a good indicator)", and of a draft where he took several three-color cards early, "it should give me options to branch out across more colors." Once you hold a card of three or more colors, count per draft the offers that hold a card in one of its colors outside your two main ones, and say whether you could have built the three-color deck.
+- Support levels (Alex, 16 and 17 Dec 2026): a card is supported at its own number of suppliers: one for a tutor, about three when it needs one at a time, five when it counts them, seven for a steady flow, and three times the count for a threshold (metalcraft needs about nine ways of getting an artifact). In the reveal, a card the engine calls supported that your deck plainly could not turn on, or the reverse, is a score or rule finding.
 - Colors: Alex felt slightly pushed into two-color decks. Note when a third color you had real cards in stopped getting any support, when a three-color card came with no way to cast it, and equally when the offers pulled you out of a two-color deck you were happy in.
 
 Then pick as your persona would. Finish all your seeds blind before revealing any of them: once you have seen the engine's scores for one draft, you can't unsee how it rates cards.
@@ -58,7 +60,7 @@ Then pick as your persona would. Finish all your seeds blind before revealing an
 node tools/playtest.mjs reveal SEED --run RUN
 ```
 
-Tag definitions are in `data/tags-v1.json` (for example, the `sacrifice` need means fodder to sacrifice, and token makers count as its sources). Read it before judging a tag wrong.
+Tag definitions are in `data/tags-v1.json` (for example, the `sacrifice-fodder` need means something cheap to sacrifice: by Alex's rule, a creature costing 2 or less with an enters or dies trigger, or a card that makes tokens no bigger than 2/2). Read it before judging a tag wrong.
 
 This shows every offer with the bundle kinds, each card's scores (`unsupported→supported`), its is-tags, roles and needs, how well your pool supported it, which bundle the engine's own drafters would take, and the deck the engine would build from your pool. Go through it against your blind notes and look for:
 

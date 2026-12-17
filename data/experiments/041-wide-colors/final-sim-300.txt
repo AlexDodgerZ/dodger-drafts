@@ -1,0 +1,73 @@
+Cards in pool: 26663   drafts per bot: 300
+bot      viable  deck-score  strong(18+@4.5)  avg-playables  weak(pu<=3)-in-deck  synergy-realized  lopsided-offers  mean-max-share  power≠synergy-best  off-color-picks  failed
+power     93.3%       116.5          21.3%           23.0                26.1%             11.4%             2.1%            0.45               48.4%            11.3%       0
+synergy   99.3%       117.8          33.3%           23.0                37.2%             27.5%             1.8%            0.45               49.1%             8.0%       0
+loyal     98.3%       117.7          41.3%           23.0                36.4%             27.9%             1.7%            0.45               47.6%             2.3%       0
+random    97.7%       114.6          16.7%           23.0                40.4%             25.4%             1.7%            0.45               49.9%             9.4%       0
+
+bot      late-bundles:pivot(2+ off)  flex(1 off)  unsupported-synergy  rares/deck  rares-in-2-5  2-drop-creatures  creatures  splash  drafted-lands-played  fixing-offered/draft
+power                          0.4%        15.6%                    0         4.7         77.7%               4.6       13.9   48.7%                   1.8                  11.5
+synergy                        0.2%        12.4%                    0         4.7         74.0%               5.1       14.4   26.3%                   1.1                  10.6
+loyal                          0.1%         8.5%                    0         4.5         80.7%               5.3       14.2   16.3%                   1.2                   9.9
+random                         0.3%        13.6%                    0         4.5         81.3%               5.1       14.3   39.0%                   1.3                  11.0
+
+Variety: 19370/26663 cards offered at least once; 9608/26663 made at least one deck.
+Most-offered card appears in 8.4% of drafts; median card 0.3%. Expected if uniform: 0.4%.
+Most offered: Rakdos Guildmage (8%), Gollum, Patient Plotter (8%), Bayou Groff (8%), Golgari Guildmage (7%), Minion Missile (7%)
+Deck appearances per card, by raw power: 1:0.0%  2:0.0%  3:0.1%  4:0.1%  5:0.1%  6:0.1%  7:0.1%  8:0.0%  9:0.0%  10:0.0%
+Synergy deck colors: BR 48, UB 34, BG 32, UR 30, RG 30, WB 30, WR 30, WU 27, WG 21, UG 18
+
+What a card points at, on offer within two picks:  power 78.7% of 9.4 per draft   synergy 78.0% of 9.0 per draft   loyal 80.5% of 9.1 per draft   random 80.0% of 9.0 per draft
+
+Splash bundles per draft:  power 0.03 (flex 0.09)   synergy 0.04 (flex 0.07)   loyal 0.03 (flex 0.05)   random 0.05 (flex 0.06)
+
+Lands and colors:
+bot       lands offered/draft   fixing lands   usable fixing lands   offers with a fixing land   lands taken   fixing lands taken   lands in deck   late cards outside the two main colors   color pair changed after pick 6   decks with 3+ cards of a third color
+power                   5.0            4.8                   4.8                       39.0%          2.21                 2.12            1.85                                     5.7%                              4.3%                                  12.3%
+synergy                 4.8            4.6                   4.6                       37.1%          1.35                 1.29            1.13                                     4.5%                              2.3%                                   4.0%
+loyal                   4.8            4.6                   4.5                       36.7%          1.40                 1.33            1.22                                     3.0%                              0.7%                                   0.0%
+random                  4.8            4.7                   4.6                       37.7%          1.60                 1.54            1.33                                     4.9%                              4.0%                                   8.0%
+Three-color bundles per draft (early):  power 0.67   synergy 0.52   loyal 0.60   random 0.60
+Third-color bundles per draft (late):  power 0.02   synergy 0.02   loyal 0.01   random 0.02
+Fixing lands offered from pick 4 on that make only colors the pool is in:  power 100.0%   synergy 99.9%   loyal 100.0%   random 100.0%
+Pool short of creatures: theme bundles then, and those with no creature; pools under 13 creatures; decks under 11:  power 336 / 1.2%; 0.7%; 5.0%   synergy 209 / 0.0%; 0.0%; 0.7%   loyal 263 / 0.4%; 0.7%; 1.7%   random 282 / 1.8%; 0.3%; 1.7%
+Needs the pool asks for more than it feeds: offered cards that only ask again, per card that feeds one; bundles of three askers per draft:  power 0.43 / 0.15   synergy 0.42 / 0.18   loyal 0.40 / 0.15   random 0.41 / 0.13
+Lands that make both of the pool's two colors, offered per draft from pick 4; drafts that saw none:  power 2.4 / 3.0%   synergy 2.4 / 2.7%   loyal 2.5 / 1.0%   random 2.3 / 3.0%
+Removal: offers 3-6 to a pool with none that hold none it can cast; drafts with four such offers running (2-8); pools ending with one or none:  power 6.7% / 8.0% / 0.0%   synergy 2.9% / 5.3% / 0.7%   loyal 10.5% / 4.7% / 1.0%   random 4.2% / 9.7% / 3.0%
+Light suppliers (one small mill, one loot, one token) among the cards that feed a need the pool is short of:  power 16.5%   synergy 16.6%   loyal 15.8%   random 15.9%
+Theme bundles per draft, and those spent on a want the pool barely holds:  power 19.9 / 0.00   synergy 20.6 / 0.00   loyal 20.4 / 0.00   random 20.5 / 0.00
+Late offers where the pool has a real third color:  power 59.7%   synergy 46.7%   loyal 27.4%   random 54.1%
+A third color with three or more cards in the pool (late offers): drafts with one; offers then with no card of it; cards of it per offer; offers where the engine counts it as the third color:  power 59.7% / 26.7% / 0.81 / 95.6%   synergy 46.0% / 29.0% / 0.79 / 91.7%   loyal 14.7% / 22.8% / 0.87 / 92.2%   random 52.0% / 30.7% / 0.76 / 96.5%
+Drafts with two or fewer offers holding a fixing land; with five offers running that hold none; with three running that hold one:  power 0.7% / 1.3% / 12.0%   synergy 1.0% / 2.7% / 8.7%   loyal 1.0% / 4.3% / 7.3%   random 1.0% / 4.0% / 11.3%
+Late bundles with two or more cards outside the pool's colors (third color counted):  power 0.0%   synergy 0.0%   loyal 0.0%   random 0.0%
+
+Mana curve:
+bot       deck avg mana value   decks averaging 2-3   pool avg   offered avg   cards at 2 or less   cards at 5 or more
+power                  3.08                 37.7%       3.03          3.01                  9.0                  3.5
+synergy                3.07                 41.3%       3.04          3.00                  9.3                  3.5
+loyal                  3.03                 49.0%       3.02          3.00                  9.7                  3.5
+random                 3.07                 43.0%       3.02          3.00                  9.3                  3.4
+
+Alex's offer principles (guardrails since cycle 002):
+bot       offers continuing a pool thread   offers continuing the thread just started   new build-arounds offered with nothing for them   (per draft)
+power                     99.5%                                  92.5%                                         0.0%                0.0
+synergy                   99.9%                                  93.5%                                         0.0%                0.0
+loyal                     99.8%                                  94.1%                                         0.0%                0.0
+random                    99.8%                                  92.9%                                         0.0%                0.0
+Where the main thread's cards sit (Alex, 10 Dec 2026): offers with a bundle of three of them / offers with them spread over two or three bundles and no bundle of three / cards of it per offer / bundles with one or two of them that hold a second synergy:  power 18.9% / 61.6% / 3.62 / 88.0%   synergy 19.3% / 59.0% / 3.50 / 89.1%   loyal 19.7% / 60.8% / 3.62 / 87.0%   random 18.7% / 58.8% / 3.51 / 87.3%
+Fixing for cards that ask for it (Alex, 15 Dec 2026): offers to a pool holding a gold card with three or more colored symbols that hold a fixing land: power 43.4% of 1101, synergy 43.6% of 685, loyal 42.0% of 704, random 42.2% of 727
+Main thread per bundle (Alex, 17 Dec 2026): bundles holding 3 / 2 / 1 / 0 cards of the main thread's family; family cards per offer: power 11.4% / 37.4% / 29.2% / 22.0%; 4.15   synergy 11.2% / 35.2% / 28.0% / 25.5%; 3.97   loyal 12.1% / 36.8% / 28.4% / 22.8%; 4.15   random 11.0% / 35.6% / 28.7% / 24.7%; 3.99
+Three-color cards in the pool (Alex, 17 Dec 2026): offers holding a card in one of their colors outside the two main ones / such cards per offer / offers with a land for it: power 92.4% / 1.33 / 28.4% (of 2.7 offers a draft)   synergy 94.5% / 1.22 / 30.0% (of 1.7 offers a draft)   loyal 92.6% / 1.18 / 28.3% (of 1.9 offers a draft)   random 93.0% / 1.29 / 28.9% (of 1.9 offers a draft)
+Three-color bundles whose three-color card asks for something: another card of the bundle supplies it (Alex, 17 Dec 2026): power 88.6% of 0.29 a draft   synergy 91.3% of 0.23 a draft   loyal 93.9% of 0.27 a draft   random 91.2% of 0.30 a draft
+Supported, card by card (Alex, 16 Dec 2026): deck cards with a gap of 2 or more, per deck / those whose needs the deck meets in full at the card's own level / average share met; then by level (fetch 1, one at a time 3, several 5, steady flow 7, none): power 3.0 / 45.3% / 77.7% [1: 0.0% of 0.0, 3: 55.7% of 0.6, 5: 36.5% of 0.8, 7: 35.7% of 0.7, -: 57.1% of 0.7]   synergy 6.5 / 63.6% / 86.6% [1: 82.4% of 0.1, 3: 74.9% of 1.4, 5: 59.8% of 1.9, 7: 46.5% of 1.4, -: 72.9% of 1.6]   loyal 6.3 / 61.0% / 85.5% [1: 88.2% of 0.1, 3: 71.4% of 1.4, 5: 52.4% of 1.7, 7: 49.6% of 1.4, -: 70.2% of 1.8]   random 6.0 / 59.7% / 84.5% [1: 78.9% of 0.1, 3: 69.3% of 1.3, 5: 54.8% of 1.8, 7: 43.5% of 1.4, -: 71.2% of 1.5]
+Weak cards on offer (Alex, 11 Dec 2026): offered cards worth 3 or less to the pool / of all offered cards, weak with nothing that specifically works with them / the same for cards at 2 or less / bundles holding such a card:  power 25.5% / 0.0% / 0.0% / 0.0%   synergy 25.5% / 0.0% / 0.0% / 0.0%   loyal 24.7% / 0.0% / 0.0% / 0.0%   random 25.6% / 0.0% / 0.0% / 0.0%
+How offered cards are tied to the pool, from the fourth offer on (Alex, 10 Dec 2026): two or more real links / one / only a faint link / none / average link score:  power 58.5% / 23.4% / 13.1% / 5.1% / 2.31   synergy 59.3% / 23.7% / 12.8% / 4.2% / 2.36   loyal 60.6% / 22.9% / 12.8% / 3.7% / 2.40   random 58.8% / 24.1% / 12.9% / 4.2% / 2.34
+The same with the asking side weighed by how specific the tag is (cycle 015): two or more / only a faint link / average:  power 47.7% / 24.4% / 1.89   synergy 49.4% / 24.1% / 1.94   loyal 50.5% / 24.1% / 1.98   random 48.4% / 24.5% / 1.92
+bot       offers continuing the pool's main thread   offers with a bundle in the pool's main color   offers with no card in that color
+power                             85.6%                                        83.5%                                   0.3%
+synergy                           86.4%                                        85.7%                                   0.2%
+loyal                             86.0%                                        85.5%                                   0.2%
+random                            86.4%                                        84.1%                                   0.5%
+
+Guardrails: all 26 hold
+EXIT 0

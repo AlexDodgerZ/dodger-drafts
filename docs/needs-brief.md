@@ -15,14 +15,16 @@ example."
 One line per card, in sheet order, in your answer file:
 
 ```
-Card Name | need: tag, tag | want: tag, tag | n: 1, 3, 5 or 7 | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause
+Card Name | need: tag, tag | want: tag, tag | n: 1, 3, 5, 7 or three times a threshold | test: what the other card must be or do | yes: Card; Card | no: Card; Card | why: a short clause
 ```
 
 `n` is how many cards that supply the first tag a deck must hold before this card does its thing in most games:
 **1** if the card fetches the thing itself ("search your library for a Whale card"), **3** if it needs one of them at
 a time (a creature that wants to be equipped needs three Equipment in the deck to have one beside it), **5** if it
 counts or pumps them (a lord, "for each artifact"), **7** if it pays out each time and needs a steady flow (prowess,
-"whenever you cast", "whenever you gain life"). Alex: "Some cards are supported if you just have one copy of a card
+"whenever you cast", "whenever you gain life"). A card that needs K of the thing at once (Metalcraft is three artifacts)
+is **3 × K**: Alex, "Galvanic Blast should be counted as supported when you have like 9 ways of getting artifacts in
+your deck... based on the metalcraft threshold being three". Alex: "Some cards are supported if you just have one copy of a card
 you need... a Prowess creature might need like seven noncreature spells at least." Write `-` when the line has no tag.
 
 `test`, `yes` and `no` are the supplier test (below). They are required whenever the first tag on the line is anything
@@ -80,7 +82,7 @@ Do what he did, for the tag you put first on every line:
    are best. If you cannot think of a near-miss, the broad tag is probably right.
 3. **Choose the narrowest thing that passes all four.** In order of preference: a tag whose definition is the test; a
    `has:` join that is (`has:creature+pow<=2`, `has:instant|sorcery+mv<=1`, `has:land+not:basic`,
-   `has:goblin|goblin_token+sacrifice`); and when neither separates your yes cards from your no cards, **the idea after
+   `has:goblin|goblin_token+sacrifice-fodder`); and when neither separates your yes cards from your no cards, **the idea after
    a question mark**, in the words of your test (`?permanents with an ability that targets`). An idea with its test and
    its four cards is a finished piece of work: someone turns it into a property the engine computes, and your four cards
    are how that rule gets checked. A near tag that fails one of your four cards is an error, even when it is close.
@@ -155,14 +157,30 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   creature cards from your graveyard wants `discard` and `mill` too. A card that puts itself there (sacrifices itself) wants nothing.
 - **Sacrifice, by what is sacrificed** (sharpened after the pairing audit, cycle 006). A card that sacrifices your *creatures*
   wants `tokens` (creature tokens) and `death-trigger` (creatures that pay you back for dying). A card that sacrifices artifacts,
-  or any permanent, wants `sacrifice` (fodder of any kind: Treasure, Food, tokens). A creature that leaves something behind when
+  or any permanent, wants `artifact-tokens` (Treasure, Food, Clues) as well. `sacrifice-fodder` is creature fodder, by Alex's rule
+  of 17 Dec 2026: "creatures that cost 2 or less with an ETB or death trigger, and cards that make tokens that are 2/2 or
+  smaller" (a card that makes one 4/4 is not fodder). A creature that leaves something behind when
   it dies wants `sac-outlet`, not fodder. A card that pays off when your creatures die wants `sac-outlet` and `tokens`. A
   temporary steal wants `sac-outlet`.
 - **`tokens` means creature tokens.** A card that wants Treasure, Food or Clues wants `treasure`, `food`, or `artifacts`.
 - **`discard` means an outlet**: looting, rummaging, a discard cost. A card that says "whenever you cycle" wants `cycling`; a card
   that wants its own graveyard full wants `mill` and `discard`. `graveyard` (a full graveyard) is for threshold, delirium, delve
   and the like.
-- **Crimes.** A card that cares about committing crimes wants `interaction` (ways to target the opponent's things), not `crime`.
+- **Crimes.** A card that cares about committing crimes wants `targets-opponent` (a spell or ability that targets the opponent
+  or their things), not `crime` and not `interaction`. Alex, 17 Dec 2026: "All crime buildarounds care about interaction that
+  targets, which usually isn't sweepers. Maybe sweepers can theoretically commit crimes sometimes (Such as Avengers
+  Disassembled)".
+- **Thresholds.** A card that needs K of a thing at once (Metalcraft, Coven, "if you control four or more") names the thing
+  as its need and takes `n` = 3 × K. What counts is every way of getting one: Alex on Galvanic Blast, "actual artifacts,
+  things that make artifact tokens, or cards that can become artifacts like Inkmoth Nexus".
+- **Words added in cycle 019** (use them where the text says so): `valiant-abilities` (your own abilities and Equipment that
+  target your creatures, for valiant and "becomes the target of a spell or ability you control"); `mana-sink` (Alex: cards
+  that "either cost 7+, or give card advantage, have X in the mana cost, or have an activated ability that can be activated
+  multiple times in a turn"), asked for by a card that makes far more mana than a deck spends; `recursion` (graveyard to
+  hand) and `graveyard-exile` (delve, escape, collect evidence) for "whenever cards leave your graveyard"; `five-color` (mana
+  of any color) for converge, sunburst and cards with all five colors in their costs; `blink` (flicker or bounce of your own
+  permanent) for "leaves the battlefield without dying"; `land-destruction`, `protection` and `big-creatures` name what a card
+  is.
 - **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
 - **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
 - **Cycle 007.** Prowess and "whenever you cast a noncreature spell" want `noncreature` (Auras, Equipment and artifacts
@@ -203,8 +221,8 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
 ## Alex's own examples
 
 - **Elvish Mystic**: need -, want -. "Doesn't need anything specific to be good."
-- **Hardbristle Bandit** (commits crimes for value): want `interaction`. "A creature that cares about committing crimes might care
-  about interaction."
+- **Hardbristle Bandit** (commits crimes for value): want `targets-opponent`. "A creature that cares about committing crimes
+  might care about interaction", sharpened on 17 Dec 2026 to interaction that targets.
 - **Beetle, Legacy Criminal** (an ability usable from the graveyard that gives a counter and flying): want `discard`, `mill`,
   `saboteur`. "It works well with self-discard effects that let you filter it into the graveyard, it's nice when you mill it into
   the graveyard, and it can go well with [a creature that pays off for hitting the player]."

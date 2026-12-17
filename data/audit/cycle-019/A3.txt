@@ -1,0 +1,333 @@
+P001a | Y | makes Food whenever opponents cast noncreature spells, and it sacrifices Food
+P001b | Y | makes a Food token to sacrifice
+C001 | wrong: - | missing: -
+P002a | Y | repeatable sac outlet for another creature
+P002b | Y | sacrifices another black creature; Kokusho is black
+C002 | wrong: - | missing: -
+P003a | N | Alesha returns the card after attack triggers check the condition, so it never enables it
+P003b | W | seven-mana flip then -4; far too slow and rare
+P003c | Y | exiles graveyard cards before combat, repeatably
+P003d | Y | escape casts it from the graveyard before combat
+P003e | Y | jump-start cast from graveyard precombat
+P003f | Y | flashback casts it from the graveyard
+C003 | wrong: - | missing: -
+P004a | Y | extra land onto the battlefield triggers landfall
+P004b | Y | puts a land onto the battlefield
+C004 | wrong: - | missing: other Elves for the pump chapters
+P005a | Y | discarded by the upkeep trigger, then flashed back
+P005b | Y | cheap flashback; fine to discard
+C005 | wrong: - | missing: madness cards
+P006a | Y | noncreature spell triggers prowess
+P006b | Y | noncreature spell triggers prowess
+C006 | wrong: - | missing: -
+P007a | Y | rewards combat damage; Wonder gives it flying
+P007b | W | already gives flying itself, so Wonder adds little
+P007c | Y | discards Wonder into the graveyard
+P007d | Y | repeatable loot on flying attacks puts Wonder away
+P007e | W | surveil 3 once only finds Wonder by luck
+P007f | W | surveil 1 a turn rarely finds Wonder
+C007 | wrong: - | missing: ways to sacrifice it
+P008a | Y | an Angel for the enlightened counter
+P008b | Y | makes an Angel token
+P008c | W | one-shot lifegain only when kicked
+P008d | Y | lifelink on a creature gains 3+ in a hit
+C008 | wrong: - | missing: -
+P009a | N | no stun counter; nothing to remove for cards
+P009b | N | no stun counter; nothing to remove for cards
+C009 | wrong: - | missing: cards that put stun counters
+P010a | Y | toughness 4 means four counters a turn
+P010b | Y | toughness above power gets more counters
+C010 | wrong: - | missing: -
+P011a | Y | another hellbent payoff
+P011b | Y | another hellbent payoff
+P011c | Y | repeatable ping on Poppet empties the hand
+P011d | Y | repeatable ping on Poppet empties the hand
+P011e | W | discards but draws two; hand size barely drops
+P011f | N | learn rummage keeps hand size the same
+C011 | wrong: - | missing: madness cards
+P012a | W | grants flying and double strike only on a second draw; Torch already gets them
+P012b | W | expensive conditional menace; Torch already flies
+P012c | Y | noncreature spell turns on the combat trigger
+P012d | Y | instant before combat turns on the trigger
+C012 | wrong: evasion-granting | missing: cheap pump spells for double strike
+P013a | Y | Hulk is blue and becomes unblockable
+P013b | Y | gives flying so the damage connects
+C013 | wrong: - | missing: -
+P014a | W | already has flying; Bobblehead evasion is redundant
+P014b | W | already has flying; Bobblehead evasion is redundant
+P014c | Y | another Bobblehead raises X
+P014d | Y | another Bobblehead raises X
+C014 | wrong: - | missing: -
+P015a | Y | any-color mana every turn
+P015b | W | one-shot two colors of mana
+P015c | N | O-Kagachi only returns nonland cards
+P015d | N | lands in graveyard do nothing for it
+P015e | W | surveil 1 barely fills the yard
+P015f | W | small fill; opponent picks the worst card anyway
+C015 | wrong: lands-in-graveyard | missing: -
+P016c | W | can return itself to the library, but it is card disadvantage
+P016d | Y | flashback card is fine to loot away
+C016 | wrong: - | missing: -
+P017a | Y | discard it to the ETB, then renew from graveyard
+P017b | Y | discard it, then mayhem it from graveyard
+P017c | Y | strong tap ability worth untapping
+P017d | Y | tap ability worth untapping
+C017 | wrong: - | missing: -
+P018a | Y | gives an artifact creature flying
+P018b | N | flying only for land creatures
+P018c | Y | artifact creature
+P018d | Y | artifact creature
+C018 | wrong: - | missing: -
+P019a | Y | makes colorless mana
+P019b | Y | Spawn tokens make colorless mana
+P019c | Y | colorless creature gets the anthem
+P019d | Y | colorless creature gets the anthem
+P019e | Y | colorless mana value 7 card
+P019f | Y | colorless mana value 9 creature
+C019 | wrong: - | missing: -
+P020a | W | surveil 1 is a trickle
+P020b | W | mills one card per attack
+P020c | Y | discarded by rummage, comes back
+P020d | Y | dredge wants to be discarded
+C020 | wrong: - | missing: a big creature card in the graveyard to copy
+P121a | Y | makes Food repeatedly
+P121b | Y | makes Food and rewards sacrificing it
+P121c | Y | Food creature plus a Food token to sacrifice
+P121d | N | no Food; land lifegain is irrelevant
+C121 | wrong: lifegain | missing: -
+P122a | Y | noncreature spell triggers it
+P122b | Y | noncreature spell triggers it
+C122 | wrong: - | missing: -
+P123a | Y | steals creatures, which become Mercenaries
+P123b | W | needs Spirit or Arcane spells and lasts one turn
+P123c | Y | Rogue is an outlaw
+P123d | Y | Assassin is an outlaw
+C123 | wrong: - | missing: -
+P124a | W | one-time {1} activation, not a sink
+P124b | N | no use for extra mana
+C124 | wrong: - | missing: expensive cards to ramp into
+P125a | Y | red creature
+P125b | Y | red creature
+C125 | wrong: - | missing: -
+P126a | Y | you lose 2 life on your turn
+P126b | Y | target yourself to lose 2 life
+P126c | N | gains life; Mortarion wants life lost
+P126d | N | gains life; Mortarion wants life lost
+C126 | wrong: lifegain | missing: -
+P127a | Y | the named card it tutors
+C127 | wrong: - | missing: -
+P128a | Y | mills four
+P128b | W | surveil 2 only on connecting
+P128c | Y | each player mills two
+P128d | N | exiles the opponent's graveyard, shrinking Lord
+C128 | wrong: - | missing: -
+P129a | N | Wizard token is neither Dog nor Cat
+P129b | Y | Cat spell that makes Cat tokens
+P129c | W | fetches a basic to hand; slight fixing
+P129d | Y | two-color mana source
+P129e | Y | Dog spell
+P129f | Y | Dog spell
+C129 | wrong: tokens | missing: -
+P130a | Y | crewing taps it to make a token
+P130b | Y | crewing taps it to make a token
+P130c | Y | station taps it every turn
+P130d | Y | crew 1 taps it cheaply
+P130e | N | does not tap Schoolmaster
+P130f | N | does not tap Schoolmaster
+C130 | wrong: tap-ability | missing: -
+P131a | W | only sacrifices Elementals
+P131b | Y | free sac outlet for stolen creatures
+C131 | wrong: - | missing: -
+P132a | W | death trigger needs a Lesson; outlet barely helps
+P132b | W | death trigger needs a Lesson; outlet barely helps
+P132c | Y | Lesson card for the graveyard
+P132d | Y | Lesson card for the graveyard
+P132e | Y | noncreature nonland card
+P132f | Y | noncreature nonland card
+C132 | wrong: lands-in-graveyard | missing: -
+P133a | Y | X spell
+P133b | Y | X spell
+P133c | Y | flashback card is fine to loot away
+P133d | Y | works from the graveyard after looting
+P133e | Y | mana value 5 spell
+P133f | Y | mana value 5 spell
+C133 | wrong: - | missing: -
+P134a | W | scry 1 once
+P134b | W | surveil 1 once
+P134c | W | scry 2 once
+P134d | Y | repeatable scry to set up the miracle
+C134 | wrong: - | missing: -
+P135a | Y | puts -1/-1 counters
+P135b | Y | puts -1/-1 counters
+C135 | wrong: - | missing: -
+P136a | Y | transforms
+P136b | Y | enters transformed
+C136 | wrong: - | missing: -
+P137a | Y | makes a Treasure
+P137b | Y | makes a Treasure
+C137 | wrong: - | missing: -
+P138a | Y | repeatable damage onto Hornet Nest
+P138b | Y | repeatable ping onto Hornet Nest
+C138 | wrong: - | missing: fight effects
+P139a | Y | makes Treasures to sacrifice
+P139b | W | Lander token, but the spell sacrifices fodder itself
+P139c | Y | puts counters on creatures that pass them on
+P139d | W | an artifact to sacrifice and one counter
+P139e | Y | token every turn to sacrifice
+P139f | Y | leaves a token to sacrifice
+C139 | wrong: - | missing: -
+P140a | Y | instant reanimation on your turn
+P140b | Y | reanimates from graveyard
+P140c | Y | returns a card from graveyard
+P140d | Y | instant moves a card out of the graveyard
+P140e | N | stays in the graveyard; nothing leaves
+P140f | Y | flashback leaves the graveyard
+C140 | wrong: - | missing: -
+P141a | Y | Room to unlock
+P141b | Y | Room to unlock
+P141c | Y | enchantment entering
+P141d | Y | enchantment entering
+C141 | wrong: - | missing: -
+P142a | W | dredge card milled is useful but adds little fill
+P142b | N | discard upkeep, nothing to do with graveyards
+P142c | Y | flashback from a milled graveyard
+P142d | Y | works from the graveyard
+C142 | wrong: graveyard | missing: payoffs that count cards in graveyards
+P143c | W | one sacrifice on entry
+P143d | N | discards, never sacrifices
+P143e | Y | Food to sacrifice
+P143f | Y | Food to sacrifice
+C143 | wrong: - | missing: Treasures and other self-sacrificing tokens
+P144a | Y | Dinosaur that survives 2 damage
+P144b | Y | Dinosaur that survives 2 damage
+P144c | Y | toughness 5 survives the ping
+P144d | Y | toughness 5 survives the ping
+C144 | wrong: - | missing: enrage creatures
+P145a | Y | aftermath cast from graveyard
+P145b | Y | flashback card is fine to loot away
+P145c | Y | Spacecraft; station also taps Hemmer
+P145d | Y | Spacecraft; station also taps Hemmer
+C145 | wrong: - | missing: Vehicles to crew
+P146a | N | not an Eldrazi
+P146b | N | not an Eldrazi
+P146c | Y | discard puts Return in the graveyard
+P146d | Y | discard puts Return in the graveyard
+P146e | N | Eldrazi with mana value 3
+P146f | N | Eldrazi with mana value 5
+C146 | wrong: has:creature+mv>=7, has:eldrazi | missing: Eldrazi creatures with mana value 7 or more
+P147a | Y | repeatable discard fills the graveyard
+P147b | Y | repeatable loot
+P147c | Y | puts three cards in the graveyard
+P147d | Y | repeatable milling
+P147e | Y | any-color mana
+P147f | Y | three-color mana
+C147 | wrong: - | missing: -
+P148a | Y | infect gives poison
+P148b | Y | infect gives poison
+C148 | wrong: - | missing: -
+P149a | Y | noncreature spell with high mana value
+P149b | Y | noncreature spell
+C149 | wrong: - | missing: -
+P150a | Y | attacks-alone reward
+P150b | Y | exalted
+C150 | wrong: - | missing: -
+P151a | Y | Garruk to find
+P151b | Y | Garruk to find
+P151c | Y | repeatable flying
+P151d | W | only unblockable by Vampires or Zombies
+C151 | wrong: - | missing: -
+P152a | Y | damages Altisaur to trigger enrage
+P152b | N | only hits fliers
+C152 | wrong: - | missing: -
+P153a | Y | discards creatures into the graveyard
+P153b | Y | repeatable loot
+P153c | Y | mana value 5 creature
+P153d | Y | big creature
+P153e | Y | mills every turn
+P153f | Y | mills three
+C153 | wrong: - | missing: -
+P154a | W | needs snow lands
+P154b | Y | makes a land creature
+C154 | wrong: - | missing: -
+P155a | Y | repeatable discard outlet
+P155b | Y | mills two
+P155c | Y | puts four cards in the graveyard
+P155d | Y | mills five
+P155e | Y | repeatable discard
+P155f | W | one mode of three loots once
+C155 | wrong: - | missing: -
+P156a | Y | noncreature spell
+P156b | Y | noncreature spell
+C156 | wrong: - | missing: -
+P157a | Y | changeling is a nontoken Snake
+P157b | Y | nontoken Snake
+P157c | Y | repeatable discard outlet
+P157d | W | one-time discard via learn
+P157e | W | small chance to bin Summons
+P157f | W | small chance to bin Summons
+C157 | wrong: - | missing: -
+P158a | Y | proliferates charge counters
+P158b | Y | proliferates every attack
+P158c | N | its own flying, gives Spellblade nothing
+P158d | N | its own flying, gives Spellblade nothing
+P158e | Y | gives menace
+P158f | Y | makes it unblockable
+C158 | wrong: evasion | missing: -
+P159a | Y | enters trigger doubled by copies
+P159b | Y | enters trigger doubled by copies
+P159c | Y | enters trigger doubled by copies
+P159d | Y | enters trigger doubled by copies
+C159 | wrong: - | missing: -
+P160a | W | one-shot damage
+P160b | W | one-shot drain, late
+C160 | wrong: - | missing: -
+P161a | W | conditional one-shot lifegain
+P161b | W | conditional one-shot lifegain
+C161 | wrong: lifegain | missing: low mana value cards
+P162a | Y | plays a card from exile
+P162b | Y | plays cards from exile
+P162c | Y | cast from graveyard
+P162d | Y | cast from graveyard
+C162 | wrong: - | missing: -
+P163a | Y | Aura to fetch
+P163b | Y | Aura to fetch
+C163 | wrong: - | missing: -
+P164a | W | one-shot damage
+P164b | W | one-shot drain, late
+P164c | Y | discard outlet and a target for the Aura
+P164d | W | one conditional discard
+P164e | Y | Vehicle to enchant
+P164f | Y | Vehicle to enchant
+C164 | wrong: - | missing: -
+P165a | Y | makes the opponent discard this turn
+P165b | Y | makes the opponent discard this turn
+P165c | Y | flashback card is fine to discard
+P165d | Y | unearth card is fine to discard
+P165e | Y | spends red mana during combat
+P165f | W | needs six mana; firebending gives one
+C165 | wrong: - | missing: -
+P166a | Y | daybound card
+P166b | Y | day and night payoff
+P166c | Y | daybound creature
+P166d | Y | daybound creature
+C166 | wrong: - | missing: -
+P167a | Y | two-color creature
+P167b | Y | two-color creature
+P167c | Y | two-color creature
+P167d | Y | three-color creature
+C167 | wrong: - | missing: -
+P168a | Y | connives and is a Villain
+P168b | Y | connives
+P168c | Y | Villain
+P168d | Y | Villain and connive enabler
+C168 | wrong: - | missing: -
+P169a | Y | instant to fetch
+P169b | Y | instant to fetch
+P169c | Y | discards it for flashback later
+P169d | W | Blood discard is slow and conditional
+P169e | Y | flash creature to fetch
+P169f | Y | flash permanent to fetch
+C169 | wrong: - | missing: -
+P170a | Y | sac outlet for repeated damage
+P170b | Y | sac outlet for repeated damage
+C170 | wrong: - | missing: creatures with toughness 2 or more

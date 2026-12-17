@@ -1,0 +1,52 @@
+P015a | Y | taps for any color every turn; fixes the five-color cost
+P015b | W | one-shot two-color burst; helps cast it once but is not real fixing
+P015c | W | surveil 1 adds at most one card to the graveyard
+P015d | Y | puts two cards in the graveyard for the attack trigger to return
+P015e | Y | repeatable rummage keeps nonland cards flowing into the graveyard
+P015f | W | one-shot discard only when kicked
+C015 | wrong: - | missing: -
+P082a | N | targets artifacts or enchantments, rarely an opposing creature
+P082b | N | targets a player, not a creature; no bounty counter
+P082c | Y | targets an opposing creature and kills it, so bounty pays off
+P082d | N | targets a player, not a creature
+C082 | wrong: - | missing: repeatable ways to target opposing creatures (tappers, pingers)
+P098a | Y | Lesson instant lands in graveyard for flash and cost reduction
+P098b | Y | Lesson instant lands in graveyard for flash and cost reduction
+P098c | Y | noncreature sorcery in graveyard lowers its cost
+P098d | Y | cheap noncreature sorcery in graveyard lowers its cost
+P098e | Y | repeated looting fills the graveyard with discarded spells
+P098f | W | draw-two-discard-two is one optional mode, once
+C098 | wrong: - | missing: -
+P104a | W | Treasure has mana value 0; only the Scarab itself is worth sacrificing
+P104b | N | Drone tokens have mana value 0, so sacrificing them deals no damage
+P104c | W | one-turn +1/+0 from a single sacrifice
+P104d | Y | sacrificing a nontoken creature draws a loot and gains life
+P104e | Y | six mana value fodder that deals 3 more when it dies
+P104f | Y | sacrificed for 3 damage and comes back as Equipment
+C104 | wrong: artifact-tokens | missing: creatures or artifacts with high mana value to sacrifice
+P114a | W | flier is unblocked, but returning a seven-drop to hand is costly
+P114b | Y | flier that gets through for sneak
+P114c | W | grants flying, but returning the creature to hand loses the Aura
+P114d | Y | team menace on the turn you sneak
+C114 | wrong: - | missing: cheap creatures with enters abilities to return and recast
+P146a | Y | Eldrazi with mana value 10
+P146b | Y | Eldrazi with mana value 7
+P146c | W | optional rummage; the card reaches the graveyard by being cast anyway
+P146d | W | discard cost; the card reaches the graveyard by being cast anyway
+P146e | W | not needed to bin this card; Spawn help ramp to seven
+P146f | W | milling is not needed; casting puts it in the graveyard
+C146 | wrong: discard, mill | missing: ways to ramp to seven mana
+P155a | Y | repeatable discard outlet puts creature cards in the graveyard
+P155b | W | mills only two cards once
+P155c | W | one creature to the graveyard, once
+P155d | Y | repeatable sacrifice outlet fills graveyard with creature cards
+P155e | Y | puts three or four cards into the graveyard
+P155f | Y | mills five cards at once
+C155 | wrong: - | missing: -
+P158a | Y | repeatable proliferate adds charge counters
+P158b | Y | proliferates every attack
+P158c | Y | menace helps it connect
+P158d | Y | makes it unblockable every turn
+P158e | Y | an instant that adds a charge counter
+P158f | Y | cheap instant that adds a charge counter
+C158 | wrong: - | missing: -

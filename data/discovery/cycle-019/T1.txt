@@ -1,0 +1,306 @@
+== Depths of Desire
+is: bounce, interaction, targets-opponent, treasure, artifact-tokens
+needs: -
+why: Unsummon that leaves a Treasure behind; the Treasure counts toward artifact-count and sacrifice decks.
+
+== Invoke the Ancients
+is: tokens, big-creatures, wincon
+needs: -
+why: Eight power across two big bodies for one card; a top-end finisher in a heavy-green deck.
+
+== June, Bounty Hunter
+is: sac-outlet, clues, artifact-tokens, evasion
+needs: sacrifice-fodder, card-draw
+why: The sac outlet turns spare bodies into Clues, and cracking those Clues (or other extra draws) makes June unblockable. Wants fodder first, draws second.
+
+== Sigiled Skink
+is: attack-trigger, scry, top-manipulation
+needs: -
+why: Plain aggressive two-drop with a light scry each attack.
+
+== Kitnap
+is: steal, interaction, tapper, freeze, targets-opponent
+needs: -
+why: Mind Control at four; without the gift the stolen creature stays locked for three turns, with the gift you give a card but get it right away.
+
+== Syr Gwyn, Hero of Ashvale
+is: card-advantage, extra-draw, evasion
+needs: equipment, tribe-knight
+why: Free equip onto Knights and a card each time an equipped creature attacks; needs two or three Equipment, and Knights make the equip free.
+
+== Worldheart Phoenix
+is: graveyard-ability, fliers, evasion
+needs: multicolor, discard
+new: five-color-cost = a card whose text asks you to pay or have all five colors ({W}{U}{B}{R}{G} costs, domain 5); sources: text containing {W}{U}{B}{R}{G} in an alternate or activation cost; use: asks for `five-color` and `multicolor` sources, pairs with Chromatic Lantern-type fixing, like with like in a five-color deck
+why: Only a recursive threat if the deck makes all five colors, and it wants a way into the graveyard (discard, mill) first.
+
+== Biogenic Ooze
+is: tokens, counters, counter-giver, mana-sink, wincon, etb, repeatable-ability
+needs: -
+why: Makes an army that grows every turn and spends all spare mana; wins alone if unanswered.
+
+== Trusted Forcemage
+is: buff
+needs: -
+why: Soulbond anthem for two creatures; works in any creature deck.
+
+== Seht's Tiger
+is: flash, etb
+needs: -
+why: Flash 3/3 that can blank one color's burn or attack for a turn; a fine standalone card.
+
+== Herald of Serra
+is: fliers, evasion, upkeep-cost
+needs: -
+new: upkeep-cost = a permanent you must keep paying for or sacrifice (echo, cumulative upkeep, "sacrifice unless you pay"); sources: echo/cumulative upkeep keywords and "sacrifice ... unless you pay" text; use: skipping the payment is a free sacrifice, so it pairs with death-payoff and death-trigger decks; the engine should also read it as tempo cost on top of mana value
+why: A solid flier whose echo makes it effectively an eight-mana card unless you let it die for value.
+
+== Sylvan Might
+is: combat-trick, buff, heroic, graveyard-ability
+needs: -
+why: Two-shot pump trick; works better if discarded or milled, but needs nothing.
+
+== Cloud Key
+is: ramp, cost-reduction
+needs: -
+new: cost-reduction = makes your other spells cost less (Cloud Key, Goblin Electromancer, medallions); sources: "spells you cast ... cost {N} less"; use: pairs with storm/spells and prowess decks that cast many spells; like with like is weak, decks want one or two
+why: A medallion for whatever type the deck has most of; light ramp that rewards a deck full of one card type.
+
+== Oblivion Sower
+is: ramp, opp-exile, cast-trigger, big-creatures
+needs: -
+new: cast-trigger = an effect that triggers when the card is cast, not when it enters (Eldrazi "when you cast this spell", cascade); sources: "When you cast this spell"; use: does not pair with flicker or blink (unlike etb), but does pair with copy-spell and cost-cheating effects, and survives counterspells
+why: Big body that usually steals one or two lands; ramp only after the six mana is paid.
+
+== Jeong Jeong, the Deserter
+is: attack-trigger, counters, ramp
+needs: lessons
+why: Firebending gives a little combat mana, and the exhaust copies a Lesson; the copy needs Lessons to matter.
+
+== Alirios, Enraptured
+is: tokens, etb
+needs: -
+why: Two-for-one at three mana: a 3/2 token now and a 2/3 later once the Reflection is gone.
+
+== Kalakscion, Hunger Tyrant
+is: big-creatures
+needs: -
+why: Vanilla 7/2 for three: an aggressive body that trades with anything.
+
+== Sokka's Sword Training
+is: combat-trick, buff, heroic, clues, artifact-tokens, lessons
+needs: -
+why: Cheap trick that replaces itself via a Clue; fetchable by learn.
+
+== Jace, Architect of Thought
+is: card-advantage, planeswalkers
+needs: -
+why: Repeated fact-or-fiction with a defensive +1; strong on its own.
+
+== Unable to Scream
+is: removal, interaction, pacifism, auras, targets-opponent
+needs: -
+new: pacifism = removal that neutralizes a creature without making it leave (Aura or effect: can't attack or block, loses abilities); sources: Auras saying "can't attack or block" or "loses all abilities"; use: a child of removal (removal -> interaction) that the engine should weigh below kill/exile because enchantment removal and bounce undo it, and it does not feed death-payoff or "opponent's creature dies" needs
+why: One-mana neutralizer; turns the creature into a 0/2 that can still block, so it is softer than true removal. Also stops face-down creatures flipping.
+
+== Bound in Gold
+is: removal, interaction, pacifism, auras, targets-opponent
+needs: -
+why: Arrest for any permanent, including planeswalkers' attacks and Vehicles; a pacifism, not a kill.
+
+== Harbinger of the Tides
+is: bounce, interaction, targets-opponent, etb, flash
+needs: tapper
+why: Best when cast at instant speed on an attacker; a deck with tappers gives it a target on its own turn too.
+
+== Intercessor's Arrest
+is: removal, interaction, pacifism, auras, targets-opponent
+needs: -
+why: Same as Bound in Gold: a three-mana arrest for any permanent.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv=1
+why: Returns a one-drop every turn; needs several one-mana creatures, ideally ones that die or sacrifice themselves.
+
+== Angelic Exaltation
+is: buff, attacks-alone
+needs: creatures
+why: Pumps a lone attacker by the number of creatures you have; wants a wide board and a single evasive attacker.
+
+== Morcant's Eyes
+is: top-manipulation, graveyard, tokens
+needs: tribe-elf, graveyard
+why: Surveil every upkeep, then cashes in as many Elves as are in the graveyard; needs an Elf deck that bins Elves.
+
+== Fumiko the Lowblood
+is: forced-attack
+needs: -
+new: forced-attack = makes opposing creatures attack (goad, "attack each combat if able"); sources: goad keyword and "attack(s) each combat if able" aimed at opponents; use: pairs with high-toughness, first-strike and deathtouch blockers and block-trigger cards, like with like in a defensive deck
+why: Forces bad attacks into a board of blockers; Fumiko herself grows when blocking.
+
+== Teval's Judgment
+is: card-advantage, tokens, treasure, artifact-tokens
+needs: recursion, graveyard-exile
+why: Each turn a card leaves the graveyard it pays out; needs repeatable recursion or graveyard-exile costs (delve, escape, collect evidence).
+
+== Lurking Deadeye
+is: removal, kill, interaction, targets-opponent, flash, etb
+needs: burn
+why: Only kills something already damaged this turn: after a block, or after a ping or burn spell. Light need for small damage sources.
+
+== Iridescent Tiger
+is: ramp, five-color, fixing, etb
+needs: -
+why: One-shot burst of all five colors; nice in a five-color deck but a fine body anywhere.
+
+== Reckless Waif // Merciless Predator
+is: transform
+needs: -
+why: Turn-one Werewolf that becomes a 3/2 if the opponent stumbles; aggressive, needs nothing.
+
+== The Destined Thief
+is: evasion, evasion-granting, saboteur, card-advantage, extra-draw, discard, tap-ability, targeted-ability
+needs: tribe-cleric|rogue|warrior|wizard
+why: Unblockable looter that hands out unblockability; with a full party it draws three a turn, so party members raise it a lot.
+
+== Rabid Rats
+is: tap-ability, targeted-ability
+needs: -
+why: Small combat helper; minor body.
+
+== Galvanic Blast
+is: burn, removal, kill, interaction, targets-opponent
+needs: artifacts
+why: Shock that becomes a four-damage Bolt with three artifacts in play: a threshold need (3 at once), so it wants around nine artifact sources, not two or three.
+
+== Phobian Phantasm
+is: evasion, fliers, upkeep-cost
+needs: devotion-B
+why: Evasive 3/3 for three that costs more each turn; aggressive, sacrifice it when the upkeep gets too high. Heavy black mana makes it reliable.
+
+== Zhao Zilong, Tiger General
+is: evasion
+needs: -
+why: Horsemanship makes it nearly unblockable; a plain evasive beater.
+
+== Diving Griffin
+is: fliers, evasion
+needs: -
+why: Plain flier.
+
+== Spara's Adjudicators
+is: interaction, targets-opponent, etb, fixing, cast-from-exile
+needs: -
+why: Temporary removal for a turn on entry, and early it can be exiled to fix a land.
+
+== Kwende, Pride of Femeref
+is: -
+needs: first-strike
+why: Gives double strike to first strikers; needs several first-strike creatures.
+
+== Drifter il-Dal
+is: evasion, upkeep-cost
+needs: -
+why: Shadow two-power one-drop with an upkeep tax; aggressive and fragile.
+
+== Candletrap
+is: removal, interaction, pacifism, auras, targets-opponent, opp-exile
+needs: creatures
+why: One-mana pacifism; upgrades to exile with three creatures of different powers, so a creature deck with varied powers.
+
+== Shao Jun
+is: drain, evasion, fliers, first-strike
+needs: artifacts
+why: Pings each turn by tapping two artifacts; threshold two untapped artifacts, so wants a steady artifact count (Treasures, Clues work).
+
+== Cloud, Ex-SOLDIER
+is: card-advantage, extra-draw, attack-trigger, etb, treasure, artifact-tokens, haste
+needs: equipment
+why: Attaches Equipment for free and draws for each equipped attacker; needs a few Equipment to be more than a body.
+
+== The Squadron Sinister
+is: graveyard-ability, fliers, evasion, buff
+needs: tribe-villain, discard
+why: Lord for Villains; Mayhem wants a discard outlet to cast it cheaply from the graveyard.
+
+== Arachnus Web
+is: removal, interaction, pacifism, auras, targets-opponent
+needs: -
+why: Cheap pacifism for creatures with power 3 or less.
+
+== Whiskerquill Scribe
+is: discard, graveyard
+needs: has:heroic|valiant-abilities
+why: Rummages when your own spells or abilities target it; wants heroic spells and valiant abilities.
+
+== Zuo Ci, the Mocking Sage
+is: hexproof
+needs: -
+why: A hexproof body that dodges horsemanship; little to offer.
+
+== Luxknight Breacher
+is: counters
+needs: has:creature|artifact|tokens|artifact-tokens
+why: Enters bigger with each creature or artifact you have; wants a wide board of creatures and artifacts, including tokens.
+
+== Nahiri's Warcrafting
+is: removal, burn, kill, interaction, targets-opponent, cast-from-exile, card-advantage
+needs: -
+why: Five-damage removal that can also net a card when it overkills.
+
+== Cerulean Wisps
+is: untap, heroic, extra-draw
+needs: tap-ability
+why: Cantrip untap; best re-using a tap ability or a creature that tapped to attack.
+
+== Invader Parasite
+is: land-destruction, interaction, etb, drain, targets-opponent
+needs: -
+why: Stone Rain on a body, with a small punish for the land's duplicates.
+
+== Three Tree City
+is: ramp, fixing
+needs: chosen-type
+new: chosen-type = a card that names one creature type and rewards having many of it (Three Tree City, Cavern of Souls, Kindred Discovery); sources: "choose a creature type"; use: needs the deck's largest tribe to be big, so the engine should count the most common creature type, not a fixed tribe
+why: A land that makes big mana in a tribal deck; just a colorless land otherwise.
+
+== Mosscoat Goriak
+is: high-toughness, vigilance
+needs: -
+why: Plain defensive body.
+
+== Armored Warhorse
+is: -
+needs: -
+why: Vanilla two-drop.
+
+== Scalpelexis
+is: fliers, evasion, saboteur, opp-mill, opp-exile
+needs: -
+why: Exiles four or more cards per hit; a slow mill wincon only in a deck that keeps it hitting.
+
+== Zhur-Taa Ancient
+is: ramp, big-creatures
+needs: -
+why: Mana doubler for both players on a 7/5; best when you have something to spend it on.
+
+== Realmbreaker's Grasp
+is: removal, interaction, pacifism, auras, targets-opponent
+needs: -
+why: Two-mana arrest for creatures or artifacts.
+
+== Warp World
+is: -
+needs: has:creature|artifact|land|enchantment
+why: Reshuffles every permanent; only wins if the deck is almost all permanents (no instants or sorceries) and has more permanents than the opponent.
+
+== Slaughter Specialist
+is: counters
+needs: removal
+why: Grows when opposing creatures die (including the 1/1 it gives them); wants kill removal.
+
+== Disciple of Phenax
+is: opp-discard, interaction, targets-opponent, etb
+needs: devotion-B
+why: Hand disruption that scales with black permanents in play; a mono-black deck makes it strong.

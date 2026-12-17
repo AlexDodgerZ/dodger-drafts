@@ -1,0 +1,350 @@
+P001a | Y | makes Foods repeatedly and even sacrifices them itself
+P001b | Y | enters with a Food token to sacrifice
+C001 | wrong: - | missing: -
+P002a | Y | repeatable sacrifice of another creature
+P002b | Y | sacrifices another black creature; Kokusho is black
+C002 | wrong: - | missing: reanimation to repeat the death drain
+P003a | W | its return happens with the attack trigger, too late for the check
+P003b | W | reanimation only on the flipped side, seven mana away
+P003c | Y | exiles graveyard cards at instant speed before attacking
+P003d | Y | escape takes cards out of the graveyard precombat
+P003e | Y | jump-start casts it from the graveyard before combat
+P003f | Y | flashback casts it from the graveyard precombat
+C003 | wrong: - | missing: -
+P004a | Y | puts an extra land onto the battlefield
+P004b | Y | puts an extra land onto the battlefield
+C004 | wrong: - | missing: Elves
+P005a | Y | flashback card that wants to be discarded
+P005b | Y | flashback card that wants to be discarded
+C005 | wrong: - | missing: madness cards; ways to empty your hand
+P006a | Y | noncreature spell triggers prowess
+P006b | Y | cheap noncreature spell triggers prowess
+C006 | wrong: - | missing: -
+P007a | Y | combat-damage payoff that wants the flying Wonder grants
+P007b | W | aura already gives flying itself; Wonder adds little
+P007c | Y | discards to put Wonder in the graveyard
+P007d | Y | repeatable loot and flier synergy
+P007e | Y | surveil 3 can bin Wonder
+P007f | Y | repeatable surveil each upkeep
+C007 | wrong: - | missing: -
+P008a | Y | Angel to receive the counter
+P008b | Y | makes an Angel token
+P008c | W | one-shot life gain only if kicked
+P008d | Y | lifelink can gain 3 a turn
+C008 | wrong: - | missing: -
+P009a | N | no stun counters for it to remove
+P009b | N | no stun counters for it to remove
+C009 | wrong: - | missing: other stun-counter sources; proliferate
+P010a | Y | toughness 4 gets four counters
+P010b | Y | toughness above power
+C010 | wrong: - | missing: -
+P011a | Y | hellbent payoff that likes an empty hand
+P011b | Y | hellbent payoff
+P011c | Y | repeatable ping on Poppet empties the hand
+P011d | Y | repeatable ping on Poppet empties the hand
+P011e | W | discards one but draws two, refilling the hand
+P011f | W | optional one-card rummage
+C011 | wrong: - | missing: madness or flashback cards that like being discarded
+P012a | N | Torch has no hit-the-player payoff in two-player
+P012b | N | Torch has no hit-the-player payoff in two-player
+P012c | Y | cheap noncreature spell turns him on
+P012d | Y | instant turns him on
+C012 | wrong: evasion-granting | missing: -
+P013a | Y | makes blue Hulk unblockable
+P013b | Y | gives flying for the draw trigger
+C013 | wrong: - | missing: -
+P014a | Y | flier with a hit-the-player trigger
+P014b | Y | combat damage payoff
+P014c | Y | another Bobblehead
+P014d | Y | another Bobblehead
+C014 | wrong: - | missing: -
+P015a | Y | any-color mana every turn
+P015b | W | only two colors of mana
+P015c | N | Kami War returns nonland cards only
+P015d | N | Kami War returns nonland cards only
+P015e | W | surveil 1 barely fills the graveyard
+P015f | Y | dumps two cards into the graveyard
+C015 | wrong: lands-in-graveyard | missing: -
+P016c | Y | loot it away, then use it from the graveyard
+P016d | Y | flashback card to discard
+C016 | wrong: - | missing: -
+P017a | Y | discard it, then renew from the graveyard
+P017b | Y | mayhem rewards discarding it
+P017c | Y | tap ability worth untapping
+P017d | Y | tap ability worth untapping
+C017 | wrong: - | missing: -
+P018a | Y | flying on an artifact creature
+P018b | N | only land creatures get flying
+P018c | Y | artifact creature
+P018d | Y | artifact creature
+C018 | wrong: - | missing: -
+P019a | Y | produces colorless mana
+P019b | Y | Spawn make colorless mana and are colorless creatures
+P019c | Y | colorless creature
+P019d | Y | colorless creature
+P019e | Y | colorless, mana value 7
+P019f | Y | colorless, mana value 9
+C019 | wrong: - | missing: -
+P020a | W | surveil 1 only sometimes bins a creature
+P020b | W | mills one card per attack
+P020c | Y | discard it to the loot, it comes back
+P020d | Y | dredge card loves looting
+C020 | wrong: - | missing: strong creature cards to craft into copies
+P021a | W | single optional discard
+P021b | Y | discards several cards at once
+P021c | W | ten-mana card, discard outlet only incidentally
+P021d | W | occasional optional discard
+P021e | Y | sacrifices itself into the graveyard
+P021f | Y | sacrifices itself into the graveyard
+C021 | wrong: death-trigger | missing: -
+P022a | Y | rewards attacking alone
+P022b | Y | rewards attacking alone
+P022c | W | Goblin Berserker, not a Samurai or Warrior
+P022d | W | Soldier, does not get the extra combat
+P022e | Y | Warrior
+P022f | Y | Warrior with double strike
+C022 | wrong: - | missing: -
+P023a | Y | makes Treasure every attack
+P023b | W | only sets up a basic land draw
+P023c | Y | pays off each sacrifice
+P023d | W | untap is a minor bonus
+C023 | wrong: - | missing: sacrifice fodder: tokens and creatures with death triggers
+P024a | Y | classic cheap huge Vehicle
+P024b | Y | Vehicle
+P024c | W | discards only when damaged
+P024d | Y | repeatable loot bins Vehicles
+P024e | Y | can mill yourself four
+P024f | Y | mills you on combat damage
+C024 | wrong: - | missing: -
+P025a | Y | Room
+P025b | Y | Room
+C026 | wrong: discard, mill | missing: extra land cards to discard; big creatures to copy
+P026a | N | card needs land cards in hand, not mill
+P026b | N | card needs land cards in hand, not mill
+P026c | N | it discards lands itself; needs no outlet
+P026d | N | it discards lands itself; needs no outlet
+P026e | Y | enters-trigger creature worth copying
+P026f | Y | strong enters trigger to copy
+P027a | Y | stops a blocker
+P027b | Y | stops a blocker repeatedly
+P027c | Y | Goblin to drop in
+P027d | Y | Goblin to drop in
+C027 | wrong: - | missing: -
+C025 | wrong: - | missing: -
+P028a | Y | Zombie
+P028b | Y | Zombie
+C028 | wrong: - | missing: legendary creatures; sacrifice outlets
+P029a | Y | taps creatures for the freeze
+P029b | Y | taps permanents
+C029 | wrong: - | missing: -
+P030a | Y | flier survives the sweep
+P030b | Y | makes flying Angels
+C030 | wrong: - | missing: -
+P031a | W | extra land only via explore
+P031b | Y | extra land drop
+C031 | wrong: - | missing: -
+P032a | Y | creature mana value 3
+P032b | Y | creature mana value 3
+P032c | W | conditional connive
+P032d | Y | repeatable discard outlet
+P032e | Y | repeatable surveil 2
+P032f | Y | bins two cards
+C032 | wrong: - | missing: ways to put counters on it to reuse the ability
+P033a | Y | flashback card to discard
+P033b | Y | returns from graveyard
+P033c | N | another outlet; Looting is the outlet
+P033d | N | another outlet; Looting is the outlet
+P033e | N | Looting needs no mill
+P033f | N | Looting needs no mill
+C033 | wrong: discard, mill | missing: madness cards; reanimation targets
+P034a | Y | hard to block
+P034b | Y | gives flying
+C034 | wrong: - | missing: -
+P035a | W | targets opponent only as a one-shot six-mana sacrifice
+P035b | Y | repeatably targets opponent's graveyard
+C035 | wrong: - | missing: -
+P036a | Y | +1/+1 counters to proliferate
+P036b | Y | enters with a +1/+1 counter
+P036c | Y | charge counters pump it
+P036d | Y | charge counters draw cards
+P036e | Y | poison counters on opponent
+P036f | N | puts poison counters on you
+C036 | wrong: - | missing: -
+P037a | W | connive needs a Hero target
+P037b | W | optional one-card rummage
+P037c | Y | mills two
+P037d | Y | repeatable discard
+P037e | Y | mills three each turn
+P037f | Y | mills three
+C037 | wrong: - | missing: -
+P038a | Y | enters trigger to rebuy
+P038b | W | conditional Treasure only
+P038c | W | untap is minor value
+P038d | Y | enters trigger to rebuy
+C038 | wrong: - | missing: -
+P039a | Y | lifelink every combat
+P039b | Y | Food gains life
+P039c | W | one-shot fixing
+P039d | W | Treasure only off discarded lands
+C039 | wrong: - | missing: -
+P040a | Y | repeatable loot bins creatures
+P040b | Y | repeatable surveil
+P040c | Y | mills every upkeep
+P040d | Y | bins several cards
+P040e | Y | discards and sacrifices creatures
+P040f | Y | discards repeatedly
+C040 | wrong: - | missing: big creature cards to copy
+P041a | Y | repeatable discard outlet
+P041b | Y | repeatable discard outlet
+P041c | Y | sacrifices before they leave anyway
+P041d | Y | sacrifices for cards
+P041e | Y | mills repeatedly
+P041f | Y | mills two
+C041 | wrong: - | missing: -
+P042a | W | one-shot unblockable
+P042b | Y | gives flying
+C042 | wrong: - | missing: -
+P043a | Y | artifact creature token
+P043b | Y | leaves an artifact token
+P043c | Y | dies into a token
+P043d | Y | makes repeatable tokens
+P043e | Y | sacrifice payoff
+P043f | Y | sacrifice payoff
+C043 | wrong: - | missing: -
+P044a | Y | returns it to hand to retrigger
+P044b | Y | bounces your own Watcher
+P044c | Y | sacrifice outlet
+P044d | Y | sacrifice outlet
+C044 | wrong: - | missing: flicker effects
+P045a | W | one Treasure
+P045b | Y | repeatable Treasure
+P045c | Y | flashback card to discard
+P045d | Y | returns from graveyard
+C045 | wrong: - | missing: madness cards
+P046a | Y | makes Treasures
+P046b | Y | makes Clues
+P046c | Y | artifact
+P046d | W | one Treasure
+C046 | wrong: - | missing: expensive artifacts to reveal
+P047a | Y | mills two
+P047b | Y | mills three repeatedly
+P047c | Y | discard outlet
+P047d | Y | repeatable discard
+P047e | Y | sacrifice outlet
+P047f | Y | sacrifices on attack
+C047 | wrong: - | missing: -
+P048a | Y | artifact creature
+P048b | Y | artifact creature for modular
+P048c | Y | makes mana for more spells
+P048d | W | five mana, hard to make second spell
+P048e | Y | cheap instant
+P048f | Y | scalable cheap spell
+C048 | wrong: - | missing: -
+P049a | Y | proliferates every attack
+P049b | Y | repeatable proliferate
+P049c | Y | noncreature spell
+P049d | Y | noncreature spell
+C049 | wrong: - | missing: -
+P050a | Y | enchantment
+P050b | Y | enchantment
+P050c | Y | bins cards
+P050d | Y | bins cards
+P050e | Y | loot discard
+P050f | N | mills, no discard
+C050 | wrong: - | missing: Sagas and Auras that go to the graveyard
+P051a | W | seven-mana destroy
+P051b | N | exiles, no dying
+C051 | wrong: - | missing: -
+P052a | Y | Vehicle
+P052b | Y | Vehicle
+P052c | Y | changeling is a Mount
+P052d | Y | changeling is a Mount
+C052 | wrong: - | missing: -
+P053a | Y | Vehicle
+P053b | Y | Vehicle
+P053c | Y | can mill yourself
+P053d | Y | bins two
+P053e | Y | Pirate
+P053f | Y | Pirate
+C053 | wrong: - | missing: -
+P054a | Y | noncreature spell
+P054b | Y | noncreature spell
+C054 | wrong: - | missing: -
+P055a | Y | rewards attacking alone
+P055b | Y | rewards attacking alone
+C055 | wrong: - | missing: -
+P056a | Y | two tokens to sacrifice
+P056b | Y | enchantment plus repeatable tokens
+P056c | W | conditional token
+P056d | Y | repeatable tokens
+P056e | W | one-turn payoff
+P056f | Y | sacrifice payoff
+C056 | wrong: - | missing: -
+P057a | Y | dredge returns from graveyard
+P057b | Y | unearth from graveyard
+P057c | Y | mills five repeatedly
+P057d | Y | repeatable mill
+C057 | wrong: - | missing: -
+P058a | Y | casts spells from exile
+P058b | W | only for legendary spells
+P058c | N | returns to hand, not cast
+P058d | N | returns to hand, not cast
+P058e | Y | discards Poxwalkers
+P058f | W | expensive, conditional discard
+C058 | wrong: - | missing: -
+P059a | Y | Equipment
+P059b | Y | Equipment
+C059 | wrong: - | missing: -
+P060a | Y | repeatable discard
+P060b | Y | repeatable discard
+P060c | W | surveil only with a Rat
+P060d | Y | mills four
+P060e | Y | mills three
+P060f | W | mill only after crafting
+C060 | wrong: - | missing: varied card types in the graveyard
+P061a | W | proliferates once on enter and death
+P061b | Y | repeatable proliferate
+P061c | Y | two creature tokens
+P061d | N | land token, not a creature
+P061e | Y | death trigger value
+P061f | Y | death trigger value
+C061 | wrong: - | missing: -
+P062a | Y | flying
+P062b | Y | protection from creatures
+C062 | wrong: - | missing: -
+P063a | W | sacrifice only from the graveyard
+P063b | Y | sacrifice outlet
+P063c | Y | dies into a Clue
+P063d | Y | three tokens
+P063e | Y | dies into a token
+P063f | W | noncreature Vehicle token
+C063 | wrong: - | missing: -
+P064a | Y | noncreature spell
+P064b | Y | noncreature spell
+C064 | wrong: - | missing: -
+P065a | Y | sets night
+P065b | Y | daybound
+C065 | wrong: - | missing: -
+P066a | Y | Treasure
+P066b | W | conditional Blood
+P066c | Y | Treasure
+P066d | Y | Treasure
+P066e | Y | sacrifice payoff
+P066f | Y | sacrifice payoff
+C066 | wrong: - | missing: -
+P067a | Y | sacrifice outlet
+P067b | N | sacrifices Auras only
+C067 | wrong: - | missing: -
+P068a | Y | +1/+1 counters
+P068b | Y | +1/+1 counters
+P068c | Y | artifact creature
+P068d | Y | artifact creature
+C068 | wrong: - | missing: -
+P069a | Y | hellbent payoff
+P069b | N | cares about opponent's hand
+P069c | Y | discard outlet
+P069d | W | loot keeps hand size
+C069 | wrong: - | missing: -
+P070a | N | Lavinia does not care about your spells
+P070b | N | Lavinia does not care about your spells
+C070 | wrong: noncreature | missing: -

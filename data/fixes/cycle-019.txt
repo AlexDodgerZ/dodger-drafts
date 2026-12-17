@@ -1,0 +1,130 @@
+# Cycle 019 (17 Dec 2026). Card | ops | evidence. Pairing audit cycle-019 (auditors A1-A3, the half read in detail) and
+# discovery cycle-019 (taggers T1-T3).
+Human Torch | needs-=evasion-granting | A1, A2, A3: no combat-damage payoff to want evasion for; it gives itself flying
+Mortarion, Daemon Primarch | needs-=lifegain | A3: it pays off on life you lose, life gained works against it
+Nahiri's Sacrifice | needs-=tokens needs-=artifact-tokens needs-=has:card+treasure|food|clues | A2: damage equals the sacrificed permanent's mana value, and a token's is 0
+Kozilek's Return | needs-=has:creature+mv>=7 needs-=has:eldrazi needs+=has:eldrazi+mv>=7 | A3: one need, an Eldrazi creature with mana value 7 or more, was written as two
+Walking Bulwark | needs-=high-toughness | A2: it gives haste to creatures with defender only; the engine brought high-toughness creatures without it
+Taeko, the Patient Avalanche | needs-=sac-outlet | A2: it grows when a creature leaves without dying; a sacrifice is dying
+Spitting Image | needs-=discard needs-=mill | A1: retrace discards a land itself; it needs no outlet and no mill
+Lavinia, Azorius Renegade | needs-=noncreature | A1: it taxes the opponent's spells and does not care about yours
+Down in the Valley | needs+=tribe-elf | A1, A2, A3: its chapters pump other Elves
+Invoke the Ancients | is+=wincon | T1, T2 (discovery): two 4/5 Spirits with a keyword counter for five end games alone
+Biogenic Ooze | is+=wincon | T1, T2 (discovery): grows every Ooze every turn and makes more for mana
+# Critics, cycle 019 (each checked against the card's text as the critic quoted it).
+Bloodthirster | needs-=attack-trigger | C01 (seed 955736): it gives extra combats and asks for nothing
+Suspicious Detonation | needs-=artifacts needs+=has:card+treasure|food|clues | C01 (seed 445303): the discount needs an artifact sacrificed this turn, which Equipment do not give
+Scar | needs-=minus-counters | C02 (seed 951559): it puts one -1/-1 counter and asks for none
+Sengir Connoisseur | supn=3 | C02: triggers once a turn off any creature dying, the opponent's too: one at a time
+Gluttonous Guest | needs+=blood | C02: "Whenever you sacrifice a Blood token, you gain 1 life"
+Fin Fang Foom | needs-=spells needs+=has:instant|sorcery+land-destruction | C03 and C05 (seeds 341463, 295969): only instants and sorceries that target an artifact or land trigger it
+Changeling Berserker | needs+=etb | C03: champion exiles your creature and brings it back
+Genju of the Fens | needs-=devotion-B | C04 (seed 679350): it enchants one Swamp and counts no permanents
+Genju of the Falls | needs-=devotion-U | C04: it enchants one Island and counts no permanents
+Burning Vengeance | needs-=graveyard needs+=graveyard-ability supn=5 | C04: "Whenever you cast a spell from your graveyard"; mill alone does not feed it
+Omenport Vigilante | needs-=spells | C05 (seed 615682): its double strike turns on a crime, which abilities commit too
+Push // Pull | needs-=sac-outlet needs+=tapper | C05: Pull sacrifices its own creatures; Push destroys a tapped creature
+Gwyllion Hedge-Mage | needs-=devotion-W needs-=devotion-B | C05: it counts two Plains and two Swamps, which a white-black deck's basics are
+Lara Croft, Tomb Raider | needs-=legendary needs-=cast-from-exile needs+=has:artifact+legendary needs+=has:land+legendary | C05: she takes only legendary artifacts and legendary lands
+Leatherback Baloth | needs-=devotion-G | C05: no rules text; it supplies devotion and asks for none
+Obstinate Gargoyle | needs+=counter-giver | C06 (seed 343980): counters are modifications too
+Wandering Champion | needs+=has:permanent+blue|red | C06: its ability works only "if you control a blue or red permanent"
+Shockmaw Dragon | roles-=removal roles-=sweeper | C06: 1 damage to their creatures when it connects is a rider on a six-mana flier
+Tomb Blade | roles-=removal | C06: the opponent chooses, and only after it connects
+Annihilating Glare | needs+=sacrifice-fodder | C07 (seed 543514): "pay {4} or sacrifice an artifact or creature"
+Mukotai Soulripper | needs+=sacrifice-fodder | C07: "you may sacrifice another artifact or creature"
+Exuberant Fuseling | needs+=sac-outlet | C07: grows when another creature or artifact of yours goes to the graveyard
+Case of the Gorgon's Kiss | needs+=sac-outlet | C08 (seed 535384): solved when three creature cards hit graveyards in a turn
+Brotherhood Outcast | needs+=has:aura+mv<=3 | C08 (seed 882016): returns an Aura or Equipment of mana value 3 or less; only the Equipment half was written
+Daring Sleuth // Bearer of Overwhelming Truths | needs-=spells | C08: it transforms when you sacrifice a Clue
+Prompto Argentum | needs-=noncreature needs-=has:card+mv>=4 needs+=has:noncreature+mv>=4 | C04 (seed 679350): one need, a noncreature spell that costs four or more, was written as two
+Thwip! | needs-=tribe-spider | C08: "If it's a Spider, you gain 2 life" is a rider nobody drafts Spiders for
+Sonar Strike | needs-=tribe-bat | C08: "gain 3 life if you control a Bat" is a rider
+Essence Flux | needs-=tribe-spirit | C08: "If it's a Spirit, put a +1/+1 counter on it" is a rider
+# Score panels, cycle 019 (evidence queue and threshold cards; three panelists each).
+Teval's Judgment | pu=2 ps=6 needs=graveyard-exile,recursion | panel: 1/6 2/6 1/6 (was 2/5); queued because: critic C07: Every mode triggers on 'Whenever one or more cards leave your graveyard', yet support showed 75% in a pool that had nothing that exiles or returns cards from the graveyard (only Garland's 7-mana return). The needs list includes graveyard and mill, which fill the graveyard but never make a card leave it.
+Fill with Fright | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Fortune Thief | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Dralnu's Crusade | pu=1 ps=5 needs=tribe-goblin | panel: 1/5 1/5 1/5 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+Disciple of Phenax | pu=3 ps=4 needs=devotion-B | panel: 3/5 3/4 3/4 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'devotion-B'
+Serra's Sanctum | pu=1 ps=6 needs=enchantments | panel: 1/6 1/5 1/6 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+Swordsman, Sharp Scoundrel | pu=2 ps=5 needs=equipment | panel: 2/5 2/5 2/5 (was 2/4); queued because: critic C06: 'Whenever an equipped creature you control attacks, it connives' is a repeatable loot plus +1/+1 counter per equipped attacker, and Villain entries move Equipment for free. With 14 Equipment and 5 Villains in my pool the engine still benched it for Skullsnatcher (3.0); supported 4 undersells an engine piece.
+Spara's Adjudicators | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'fixing'
+Angelic Exaltation | pu=3 ps=5 needs=tokens | panel: 3/5 4/6 3/5 (was 3/5); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Loki, God of Mischief | pu=3 ps=6 | panel: 2/6 2/6 3/6 (was 3/4); queued because: Alex flagged (no. 13): Wrong tags or score
+Push // Pull | pu=5 ps=5 | panel: 5/5 4/5 5/5 (was 5/6); queued because: critic C05: The 5->6 gap rests on sac-outlet, but Pull sacrifices its creatures itself at the next end step; what actually turns the card on is Push's 'Destroy target tapped creature', which wants tappers (my Tactician, Set Phasers, Law-Rune Enforcer).
+Phyrexian Portal | pu=4 ps=4 | panel: 4/4 4/4 5/5 (was 2/2); queued because: annotator marked low confidence
+The Tenth Doctor | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Horizon Scholar | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+June, Bounty Hunter | pu=3 ps=5 needs=extra-draw,sacrifice-fodder | panel: 3/5 3/5 3/5 (was 3/5); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Convulsing Licid | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+The Destined Thief | pu=5 ps=7 | panel: 5/7 5/7 5/7 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'saboteur'
+Daring Sleuth // Bearer of Overwhelming Truths | pu=2 ps=5 needs=clues | panel: 2/5 2/5 2/5 (was 2/4); queued because: critic C08: Front face is a vanilla 2/1 until 'When you sacrifice a Clue, transform this creature', yet the engine showed it 67% supported for my WU pool with zero Clue makers, apparently from evasion-granting/noncreature. The gap should rest on clues alone, and it came in a bundle with no Clue maker (Secrets of the Key was in another bundle).
+Chained Throatseeker | pu=1 ps=5 needs=poison | panel: 1/5 2/5 2/5 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+Lagonna-Band Trailblazer | pu=1 ps=4 needs=heroic | panel: 1/4 2/4 2/4 (was 1/3); queued because: annotator marked low confidence
+Fog Bank | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Enter the Infinite | pu=1 ps=1 | panel: 1/1 1/1 1/1 (was 2/2); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Dredge the Mire | pu=3 ps=3 | panel: 3/3 2/2 2/2 (was 3/4); queued because: annotator marked low confidence
+With Great Power . . . | pu=2 ps=5 needs=auras,equipment | panel: 2/5 2/5 2/5 (was 2/5); queued because: critic C06: '+2/+2 for each Aura and Equipment attached to it' counts itself, so alone it is a 4-mana +2/+2 aura (2 is right), but with one Equipment on the creature it is +4/+4 plus redirect-all-damage protection, two Equipment +6/+6; in my 14-Equipment pool it is a game-winning engine, worth more than 5.
+Starlit Angel | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 5/5); queued because: scored 5; 4 identical bodies have a median of 3
+Hearth Elemental // Stoke Genius | pu=4 ps=5 needs=spells | panel: 3/5 4/5 4/5 (was 4/5); queued because: critic C01: Gap of one on a scaler: "costs {X} less, where X is the number of instant, sorcery and Adventure cards in your graveyard." In my pool with ten instants/sorceries it is a 4/5 for two or three mana after a 2-mana Stoke Genius that itself counts; alone it is a 6-mana 4/5. By the scaler band (+2 to +5) the supported score should be about 6.
+The Squadron Sinister | pu=5 ps=6 needs=tribe-villain | panel: 5/7 5/7 5/6 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Worldheart Phoenix | pu=3 ps=4 needs=five-color | panel: 2/4 2/4 3/4 (was 3/4); queued because: Alex flagged (no. 13): Wrong tags or score
+Whiskerquill Scribe | pu=2 ps=3 needs=valiant-abilities | panel: 2/4 2/3 2/3 (was 2/3); queued because: discovery taggers disagree with the pipeline about the need 'graveyard-ability'
+Parallax Tide | pu=4 ps=4 | panel: 5/5 4/4 4/4 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Cloud, Ex-SOLDIER | pu=4 ps=7 needs=equipment | panel: 4/7 4/7 4/7 (was 6/7); queued because: discovery taggers disagree with the pipeline about the need 'fixing'
+Magitek Armor | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Garruk, Primal Hunter | pu=9 ps=9 | panel: 9/9 9/9 9/9 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Chandra, Torch of Defiance | pu=9 ps=9 | panel: 9/9 9/9 9/9 (was 8/8); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Kwende, Pride of Femeref | pu=3 ps=5 needs=has:creature+first-strike | panel: 3/5 3/5 3/5 (was 3/4); queued because: discovery taggers disagree with the pipeline about the need 'has:creature+first-strike'
+Maskwood Nexus | pu=4 ps=4 | panel: 4/4 4/4 4/5 (was 2/4); queued because: critic C07: Shows 'support if taken 100%' (2->4) in my BRG sacrifice pool, which had no tribal payoff at all; 'Creatures you control are every creature type' does nothing without a card that counts a type. The need tribe-any looks satisfied by any creature with a subtype.
+Concussive Bolt | pu=2 ps=4 needs=artifacts | panel: 2/4 2/4 2/4 (was 2/3); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Aurelia, the Law Above | pu=7 ps=8 needs=tokens | panel: 7/8 7/8 6/7 (was 7/8); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Frost Bite | pu=4 ps=6 needs=snow | panel: 4/6 5/6 5/6 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Leonin Vanguard | pu=1 ps=3 needs=tokens | panel: 1/3 1/3 1/2 (was 2/3); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Bifur, Melodic Rider | pu=4 ps=5 needs=legendary,tribe-dwarf | panel: 4/5 4/5 4/5 (was 5/6); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Karlov Watchdog | pu=3 ps=4 needs=tokens | panel: 2/5 3/4 3/4 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Orochi Eggwatcher // Shidako, Broodmistress | pu=3 ps=5 needs=tokens | panel: 4/5 3/5 4/5 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Agent of Treachery | pu=6 ps=7 needs=steal | panel: 6/7 6/7 6/7 (was 6/7); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Warcry Phoenix | pu=3 ps=5 needs=tokens | panel: 3/5 3/5 3/5 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Vraska, the Cutting Glare | pu=6 ps=7 needs=ramp | panel: 6/7 6/7 6/7 (was 7/7); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Thorin Oakenshield | pu=3 ps=4 needs=artifacts,legendary | panel: 3/4 3/4 3/4 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Armasaur Guide | pu=3 ps=4 needs=tokens | panel: 2/4 3/4 3/4 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Crash of Rhino Beetles | pu=3 ps=4 needs=ramp | panel: 3/5 3/4 3/4 (was 4/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+The Misty Mountains Cold | pu=6 ps=7 needs=treasure | panel: 6/7 6/7 5/6 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Meddling Youths | pu=5 ps=5 needs=tokens | panel: 3/5 4/5 4/5 (was 5/6); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Sidequest: Raise a Chocobo // Black Chocobo | pu=3 ps=4 needs=tribe-bird | panel: 3/4 3/5 3/5 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Budoka Gardener // Dokai, Weaver of Life | pu=4 ps=4 | panel: 4/5 4/5 4/5 (was 3/3); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Seasoned Consultant | pu=2 ps=3 needs=tokens | panel: 2/3 2/3 2/3 (was 2/3); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Endless Atlas | pu=5 ps=5 | panel: 5/5 6/6 5/5 (was 3/3); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Ojer Kaslem, Deepest Growth // Temple of Cultivation | pu=8 ps=8 | panel: 8/8 7/7 7/7 (was 8/9); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+You're Not Alone | pu=3 ps=4 needs=tokens | panel: 3/5 3/4 3/4 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Dragonmaster Outcast | pu=5 ps=6 needs=ramp | panel: 5/7 5/6 5/6 (was 3/4); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Toby, Beastie Befriender | pu=4 ps=6 needs=tokens | panel: 4/6 4/6 4/6 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Voldaren Bloodcaster // Bloodbat Summoner | pu=4 ps=5 needs=sac-outlet | panel: 4/5 4/5 4/5 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+Sylvan Advocate | pu=4 ps=6 needs=land-creatures | panel: 4/6 4/6 4/6 (was 4/5); queued because: threshold card with a gap of one or none (Alex, 17 Dec 2026)
+# Plain bodies re-read with the corrected habit (cycle-019c; the first reading used a ceiling the brief should not have had).
+Punk Frogs | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Vigilant Baloth | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Thundering Tanadon | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Terrian, World Tyrant | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 6/6); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Arrogant Vampire | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Djinn of the Lamp | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Quilled Slagwurm | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Yargle and Multani | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Brushstrider | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Taoist Hermit | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Plated Slagwurm | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Stormcloud Spirit | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Zhao, the Seething Flame | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+The Terror of Serpent's Pass | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 6/6); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Scaled Behemoth | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Risen Sanctuary | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Hulk, Bruce Banner | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Ukud Cobra | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Leatherback Baloth | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Air Elemental | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: plain body scored 3 or more (Alex on Feral Krushok)
+Galvanic Blast | ps=7 | panel 4/7 5/7 5/8 (was 5/6): the median supported score, written by hand because the rule wants two points or three equal votes; Alex's own example of a threshold card
+# Tag health, cycle 019.
+The First Doctor | needs-=card:TARDIS | TARDIS left the pool with the planeswalking cards (Alex, 11 Dec 2026), so nothing can meet this need
+Gold Rush | needs-=tribe-treasure needs+=treasure | Treasure is a token, not a creature type: the tribe reading had seven sources

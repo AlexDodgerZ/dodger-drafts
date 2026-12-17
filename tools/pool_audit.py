@@ -124,6 +124,8 @@ if cmd == "sheets":
 elif cmd in ("second", "third", "compare", "apply"):
     out_path = opt("--out"); size = int(opt("--size", 100)); TILT = "--tilt" in args
     if TILT: args.remove("--tilt")
+    WIDE = "--wide" in args
+    if WIDE: args.remove("--wide")
     run, dirs = args[0], args[1:]
     keyfull = json.load(open(P("data", "rescore", run, "key.json")))
     key = {cid: v["name"] for cid, v in keyfull.items()}
@@ -225,6 +227,17 @@ elif cmd in ("second", "third", "compare", "apply"):
                 # unsupported score above both auditors', the wider gap they gave does not stack on top of it. But a gap
                 # the votes opened stays at least one point wide, so the card does not end with two equal scores.
                 ps = min(10, max(pu + (1 if gap > 0 else 0), min(pu + max(0, gap), max(k["ps"], a[1], b[1]))))
+                # --wide (Alex, 17 Dec 2026, asked whether one auditor's wider gap should stand when the other does not
+                # narrow it by more than a point: "I think that makes sense personally"). In the first gap audit 366 cards
+                # had two auditors within a point of each other on a wider gap than the card ended with, nearly always by
+                # putting the unsupported score one lower (Forging the Anchor 2/4, both said 1/4), and the rule that an
+                # uncommon, rare or mythic comes down only on two votes of two or more kept the old number. With --wide
+                # the pair of the auditor who gave the wider gap is taken as written.
+                if WIDE and asks:
+                    ga, gb = a[1] - a[0], b[1] - b[0]; hi, lo = max(ga, gb), min(ga, gb)
+                    if hi > ps - pu and lo >= hi - 1:
+                        w = a if (ga > gb or (ga == gb and abs(a[0] - k["pu"]) <= abs(b[0] - k["pu"]))) else b
+                        pu, ps = w[0], w[1]; tally["gap: one auditor's wider gap stands (the other within a point)"] += 1
             votes = f"{a[0]}/{a[1]} {b[0]}/{b[1]}"
             why = (a if (a[0], a[1]) == (pu, ps) or (b[0], b[1]) != (pu, ps) else b)[3]   # the reason of an auditor who gave the final numbers
             if pu == k["pu"] and ps == k["ps"]:

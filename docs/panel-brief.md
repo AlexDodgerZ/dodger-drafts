@@ -38,6 +38,9 @@ Alex's spot-check of agent scores found three:
   - 7 or more at four mana and up is for cards that do much more than remove one creature. Removal at 6 or more at four mana and up was re-read on 11 Dec 2026; removal at three mana scored 6, and cheaper removal, was not.
   - Planeswalkers, Sagas and other permanents with a removal mode are scored as whole cards, not on this ladder. A removal spell with a discount is placed at what it usually costs.
 
+- **A threshold card is the weak card until its count is met.** Alex, 17 Dec 2026: "Galvanic Blast is always unsupported unless you happen to have three artifacts when you play it", and it counts as supported only "when you have like 9 ways of getting artifacts in your deck". So a card whose text has a mode that turns on at a count (Metalcraft, Coven, "if you control three or more", "seven or more cards in your graveyard") gets its **unsupported score from the mode without the count** (Galvanic Blast is one mana for 2 damage) and its supported score from the mode with it (one mana for 4 damage). Scores of 5 and 6 a point apart had become the habit on these cards, because the reader pictured an ordinary deck that sometimes gets there. It does not: a deck that was not drafted for the count almost never has it.
+- **A plain body is scored by its rate, and a late one is worth less than a cheap one.** Alex's fixed points: Centaur Courser, a three-mana 3/3 with no text, is a 3; Feral Krushok, a five-mana 5/4 with no text, "Should be a 1 or 2" (17 Dec 2026). So a body at the ordinary rate is a 3 at three mana or less and a 2 at four mana and up, because nobody is short of five-drops. Above the rate it is worth more: a mana cheaper than the rate, or a point or two of stats above it (a two-mana 3/3, a three-mana 4/5), is a 4, and a body far above the rate (a 10/10 for five) is a 5 or 6. Below the rate it is a 1 or 2. Flying, deathtouch, and hexproof or trample on a large body are text that decides games and are scored as such; reach or vigilance on a small body is not. A cost of three or four mana symbols of one color is paid by the deck that plays the card and takes nothing off.
+
 **Colors are not a need.** Score every card for a deck that is already in all of the card's colors, including three-color cards and cards with off-color activation costs (Alex's ruling). Cruel Ultimatum is a flat 7, not 3 rising to 7. Use `multicolor` only when the text itself asks for many colors (domain, converge) or the card fixes a whole mana base.
 
 **Cards that count one basic land type** ("for each Mountain you control") want a deck heavy in that color: give the gap and write the need as the matching `devotion-` tag. **A {C} in the cost** is a real need: use `colorless-mana`.
@@ -49,7 +52,7 @@ Alex's spot-check of agent scores found three:
 One line per card, in sheet order, to the file you were given:
 
 ```
-Card Name | 3 6 | tribe-goblin, sacrifice | met: a 2-mana 2/2 that gives three other Goblins +1/+1 and haste
+Card Name | 3 6 | tribe-goblin, sacrifice-fodder | met: a 2-mana 2/2 that gives three other Goblins +1/+1 and haste
 Other Card | 5 5 | -
 ```
 

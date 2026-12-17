@@ -1,0 +1,338 @@
+P001a | Y | makes Food every time an opponent casts a noncreature spell
+P001b | Y | makes a Food token on entering
+C001 | wrong: - | missing: -
+P002a | Y | sacrifices another creature at will
+P002b | Y | sacrifices another black creature; Kokusho is black
+C002 | wrong: - | missing: -
+P003a | W | returns a card on attack, but too late for this attack's intervening-if check
+P003b | W | seven-mana flip then a one-shot reanimation
+P003c | Y | exiles cards from graveyard at instant speed, repeatable
+P003d | Y | escape casts from graveyard and exiles cards
+P003e | Y | jump-start casts a card from the graveyard before combat
+P003f | Y | flashback makes a card leave the graveyard
+C003 | wrong: - | missing: -
+P004a | Y | puts an extra land onto the battlefield
+P004b | Y | puts an extra land onto the battlefield
+C004 | wrong: - | missing: other Elves to pump
+P005a | Y | flashback card is fine to discard
+P005b | Y | flashback card is fine to discard
+C005 | wrong: - | missing: madness cards
+P006a | Y | noncreature spell triggers prowess
+P006b | Y | noncreature spell triggers prowess
+C006 | wrong: - | missing: -
+P007a | Y | combat-damage payoff that Wonder's flying enables
+P007b | W | Aura already grants flying itself; Wonder adds little
+P007c | Y | discards Wonder into the graveyard
+P007d | Y | loots each attack and loves fliers
+P007e | Y | surveil 3 can bin Wonder
+P007f | Y | surveil every upkeep can bin Wonder
+C007 | wrong: - | missing: -
+P008a | Y | an Angel
+P008b | Y | makes an Angel token
+P008c | W | one-shot life gain behind a kicker
+P008d | Y | lifelink gives repeated life gain
+C008 | wrong: - | missing: -
+P009a | N | doesn't-untap is not a stun counter
+P009b | N | doesn't-untap is not a stun counter
+C009 | wrong: - | missing: other cards that put stun counters
+P010a | Y | toughness above power
+P010b | Y | toughness above power
+C010 | wrong: - | missing: -
+P011a | Y | hellbent payoff
+P011b | Y | hellbent payoff
+P011c | Y | repeatable ping can damage Poppet to dump the hand
+P011d | Y | repeatable ping can damage Poppet to dump the hand
+P011e | W | discards one but draws two, refilling the hand
+P011f | W | optional rummage, keeps hand size
+C011 | wrong: - | missing: -
+P012a | N | Torch has no combat-damage payoff to want evasion
+P012b | N | Torch has no combat-damage payoff to want evasion
+P012c | Y | noncreature spell turns Torch on
+P012d | Y | noncreature spell turns Torch on
+C012 | wrong: evasion-granting | missing: -
+P013a | Y | Hulk is blue, becomes unblockable
+P013b | Y | gives flying
+C013 | wrong: - | missing: -
+P014a | W | already flies; the Bobblehead's evasion adds little
+P014b | W | already flies; the Bobblehead's evasion adds little
+P014c | Y | another Bobblehead
+P014d | Y | another Bobblehead
+C014 | wrong: - | missing: -
+P015a | Y | any-color mana every turn
+P015b | Y | two colors of mana usable on an enchantment
+P015c | N | O-Kagachi wants nonland cards in the graveyard
+P015d | N | puts lands in the graveyard, the wrong kind of card
+P015e | W | surveil 1 only
+P015f | Y | dumps two cards into the graveyard
+C015 | wrong: lands-in-graveyard | missing: -
+P016c | W | discardable, but its graveyard ability only redraws it
+P016d | Y | flashback card is good to loot away
+C016 | wrong: - | missing: -
+P017a | Y | renew from graveyard after discarding it
+P017b | Y | discard it, cast it with mayhem
+P017c | Y | strong tap ability to untap
+P017d | Y | tap ability to untap
+C017 | wrong: - | missing: -
+P018a | Y | gives flying
+P018b | N | only gives land creatures flying
+P018c | Y | artifact creature
+P018d | Y | artifact creature
+C018 | wrong: - | missing: -
+P019a | Y | makes {C}
+P019b | Y | Spawn tokens make {C}
+P019c | Y | colorless creature
+P019d | Y | colorless creature
+P019e | Y | colorless seven-drop
+P019f | Y | colorless nine-drop
+C019 | wrong: - | missing: -
+P020a | W | conditional surveil 1
+P020b | W | mills one card per attack
+P020c | Y | good card to rummage away, returns itself
+P020d | Y | dredge card is good to rummage away
+C020 | wrong: - | missing: strong creature cards worth crafting and copying
+P071a | Y | sacrifice outlet
+P071b | Y | sacrifice outlet
+P071c | Y | puts +1/+1 counters on it
+P071d | Y | puts +1/+1 counters on it
+C071 | wrong: - | missing: -
+P072a | W | occasional surveil 1
+P072b | W | one-shot surveil
+C072 | wrong: top-manipulation | missing: a low curve of cheap cards
+P073a | Y | cheap artifact
+P073b | Y | artifact
+C073 | wrong: - | missing: -
+P074a | Y | artifact to hold the counter
+P074b | Y | cheap artifact to hold the counter
+C074 | wrong: - | missing: -
+P075a | Y | fills graveyard for collect evidence
+P075b | Y | mills four
+P075c | Y | tap ability worth untapping
+P075d | Y | tap ability worth untapping
+C075 | wrong: - | missing: -
+P076a | Y | defender with high toughness
+P076b | Y | defender with high toughness
+P076c | N | no defender, Bulwark can't target it
+P076d | N | no defender, Bulwark can't target it
+C076 | wrong: high-toughness | missing: -
+P077a | W | only works with a corrupted opponent
+P077b | N | sacrifices Soldiers only
+C077 | wrong: - | missing: ramp or ways to cheat out a nine-drop
+P078a | Y | sacrifice outlet
+P078b | W | needs three creatures at once
+C078 | wrong: - | missing: -
+P079a | W | discard outlet, can bin a creature
+P079b | W | forced discard, symmetric
+P079c | Y | repeatable surveil
+P079d | W | mills one card on damage
+P079e | W | mill only on the crafted back face
+P079f | W | mill needs bargain
+C079 | wrong: - | missing: -
+P080a | Y | planeswalker
+P080b | Y | becomes a planeswalker
+C080 | wrong: - | missing: -
+P081a | Y | repeated life gain, doubled
+P081b | Y | life gain, doubled
+P081c | Y | sacrifice to trigger the curse
+P081d | Y | sacrifice to trigger the curse
+C081 | wrong: - | missing: -
+P082a | Y | targets opposing creature every attack
+P082b | Y | repeatable targeted ping
+P082c | N | targets your own creature
+P082d | N | equip targets your own creature
+P082e | Y | targets and kills a creature
+P082f | N | targets a player, not a creature
+C082 | wrong: valiant-abilities | missing: -
+P083a | N | sacrifices Atogs only
+P083b | Y | sacrifice outlet
+P083c | Y | discard and sacrifice both enable it
+P083d | W | one discard
+P083e | Y | mills three, and its death enables Conscript
+P083f | Y | dumps several cards into graveyard
+C083 | wrong: - | missing: -
+P084a | Y | makes Blood
+P084b | Y | makes Blood
+P084c | Y | good card to discard to Blood
+P084d | Y | flashback card good to discard
+C084 | wrong: - | missing: -
+P085a | Y | empties opponent's hand
+P085b | W | conditional single discard
+P085c | Y | discards a card every upkeep
+P085d | W | connive draws as it discards, hand stays the same
+C085 | wrong: - | missing: other empty-hand payoffs
+P086a | Y | repeatable self-bounce
+P086b | W | can bounce your own creature, mostly used on theirs
+P086c | N | sacrifice is dying; Taeko needs it not to die
+P086d | N | sacrifice is dying; Taeko needs it not to die
+C086 | wrong: sac-outlet | missing: flicker effects; ninjutsu creatures
+P087a | Y | X spell
+P087b | Y | X spell
+P087c | N | no mana sink
+P087d | Y | repeatable explore mana sink
+C087 | wrong: - | missing: -
+P088a | N | suspends the opponent's card; time travel only touches cards you own
+P088b | Y | suspends your own spells with time counters
+C088 | wrong: - | missing: -
+P089a | Y | sorcery to exile
+P089b | Y | instant to exile
+C089 | wrong: - | missing: Dragons; expensive instants and sorceries
+P090a | Y | changeling Goblin
+P090b | Y | Goblin
+C090 | wrong: - | missing: -
+P091a | Y | repeatable mill
+P091b | Y | mills four
+P091c | Y | Zombie
+P091d | W | makes a creature a Zombie only while equipped
+P091e | Y | repeatable discard outlet
+P091f | W | symmetric discard
+C091 | wrong: - | missing: -
+P092a | Y | instant
+P092b | Y | instant
+P092c | Y | sorcery
+P092d | Y | artifact adds a card type
+C092 | wrong: - | missing: cards with two types, like artifact creatures
+P093a | Y | planeswalker loyalty to proliferate
+P093b | Y | charge counters to proliferate
+P093c | Y | +1/+1 counters
+P093d | Y | +1/+1 counter
+C093 | wrong: - | missing: -
+P094a | Y | plays creatures from exile, free with Tlincalli
+P094b | N | plotted sorcery, not a creature cast from exile
+P094c | Y | mills four
+P094d | Y | mills three
+P094e | W | rummage on attack
+P094f | Y | mills two
+C094 | wrong: - | missing: -
+P095a | W | Treasure only off a land card
+P095b | Y | makes Treasure twice
+P095c | Y | any-color mana
+P095d | Y | any-color mana
+C095 | wrong: - | missing: -
+P096a | Y | flier to stay unblocked for ninjutsu
+P096b | Y | flier to stay unblocked for ninjutsu
+C096 | wrong: - | missing: -
+P097a | Y | backup ETB repeats every combat
+P097b | W | needs three artifacts
+P097c | Y | ETB repeats each combat
+P097d | Y | gain 5 each combat
+C097 | wrong: - | missing: -
+P098a | N | Serpent counts nonland cards
+P098b | N | Serpent counts nonland cards
+P098c | Y | Lesson, noncreature
+P098d | Y | Lesson, noncreature
+P098e | Y | noncreature card for graveyard
+P098f | Y | noncreature card for graveyard
+C098 | wrong: lands-in-graveyard | missing: -
+P099a | Y | makes energy
+P099b | Y | makes energy
+C099 | wrong: - | missing: -
+P100a | Y | discard outlet bins a creature
+P100b | Y | repeatable discard
+P100c | Y | mills two
+P100d | Y | mills three
+P100e | Y | cheap creature with ETB
+P100f | Y | cheap creature
+C100 | wrong: - | missing: -
+P101a | Y | power 2, grows on combat damage
+P101b | N | power 4, can't be targeted
+P101c | W | power 1 but no reason to connect
+P101d | W | power 1 but no reason to connect
+C101 | wrong: - | missing: -
+P102a | Y | mills four, creature to return
+P102b | Y | repeatable discard
+P102c | Y | mills two
+P102d | Y | mills two each upkeep
+P102e | Y | discards each turn
+P102f | W | connive only if convoked
+C102 | wrong: - | missing: -
+P103a | Y | kills a creature
+P103b | W | shrinks attackers, sometimes kills
+P103c | W | needs a token already
+P103d | Y | four tokens
+P103e | Y | sacrifice outlet
+P103f | Y | sacrifice outlet
+C103 | wrong: - | missing: -
+P104a | N | Treasure has mana value 0, deals 0
+P104b | N | tokens have mana value 0, deal 0
+P104c | Y | sacrifice payoff
+P104d | Y | nontoken creature death payoff
+P104e | N | one-drop that sacrifices itself
+P104f | W | two-mana artifact, small X
+C104 | wrong: tokens, artifact-tokens, has:card+treasure|food|clues | missing: high-mana-value artifacts and creatures with death value
+P105a | Y | three tokens
+P105b | W | just a cheap body
+P105c | Y | sacrifice payoff
+P105d | Y | death payoff
+P105e | Y | death trigger
+P105f | Y | death trigger leaves a token
+C105 | wrong: - | missing: -
+P106a | Y | extra land drop
+P106b | Y | extra land each turn
+C106 | wrong: - | missing: -
+P107a | Y | cheap ETB creature to replay
+P107b | Y | ETB on after combat damage
+P107c | Y | ETB creature, flier
+P107d | Y | spectacle ETB after combat damage
+C107 | wrong: - | missing: evasive cheap creatures
+P108a | Y | morph
+P108b | Y | manifests face down
+C108 | wrong: - | missing: -
+P109a | W | one-shot burst of one color
+P109b | W | finds a basic slowly
+P109c | Y | discard outlet
+P109d | W | graveyard-activated loot, not a discard outlet
+P109e | Y | mills two
+P109f | W | loot only on combat damage
+C109 | wrong: - | missing: non-Human creatures to mutate onto
+P110a | Y | slow removal kills a creature
+P110b | Y | kills a creature
+C110 | wrong: - | missing: -
+P111a | Y | snow creature making snow tokens
+P111b | Y | snow permanent
+P111c | Y | snow permanent
+P111d | Y | snow permanent
+C111 | wrong: - | missing: -
+P112a | Y | Equipment
+P112b | Y | Equipment, two copies
+P112c | Y | counter makes it modified
+P112d | Y | two +1/+1 counters
+C112 | wrong: - | missing: Auras for your creatures
+P113a | Y | dumps cards into graveyard
+P113b | Y | surveil 2
+P113c | Y | dumps two cards
+P113d | Y | dumps cards
+P113e | Y | repeatable loot
+P113f | Y | discards the hand
+C113 | wrong: - | missing: -
+P114a | Y | flier to stay unblocked
+P114b | Y | flier to stay unblocked
+P114c | Y | menace
+P114d | Y | can gain flying
+C114 | wrong: - | missing: -
+P115a | Y | ventures
+P115b | Y | ventures every attack
+P115c | Y | sacrifice outlet
+P115d | Y | free sacrifice outlet
+C115 | wrong: - | missing: -
+P116a | Y | discards itself and more each turn
+P116b | Y | mills three
+P116c | W | mill needs bargain
+P116d | Y | mills three
+P116e | Y | discard on attack
+P116f | Y | loots repeatedly
+C116 | wrong: - | missing: -
+P117a | Y | flier
+P117b | Y | flier
+P117c | Y | gives flying permanently
+P117d | W | one-shot flying
+C117 | wrong: - | missing: -
+P118a | Y | repeatable token maker
+P118b | Y | two tokens
+C118 | wrong: - | missing: -
+C119 | wrong: - | missing: duplicate copies of your creatures
+P120a | Y | two Soldier tokens
+P120b | Y | Pest tokens from deaths
+P120c | Y | Pest token
+P120d | Y | repeatable tokens
+P120e | W | scry 1 per death
+P120f | Y | sacrifice payoff
+C120 | wrong: - | missing: -

@@ -71,6 +71,21 @@ def digital_wording(c):
     m = re.search(r"\bconjures?\b|\bseeks? (a|an|two|three|x)\b|\bperpetually\b|\bintensity\b|\bspellbook\b", t, re.I)
     return m.group(0).lower() if m else None
 
+def alex_kinds(c):
+    """Kinds of card Alex cut one of on 17 Dec 2026 (issues #12 and #14), suggested so he can review the rest of each kind:
+    "'opponent chosen at random' is always going to be the same player" (Indoraptor), "'Amount of mana spent to cast it' is
+    a commander mechanic when the card doesn't have {X} in its mana cost" (Marath), and "the shadow hate almost never is
+    relevant" (Faceless Devourer)."""
+    t = body(c)
+    if re.search(r"\b(an )?opponent chosen at random\b|\bchoose an opponent at random\b", t, re.I): return "opponent chosen at random"
+    # Its own cost only: "the amount of mana spent to cast that spell" about another spell works anywhere (Manaform Hellkite),
+    # and a card with a second way to be cast (flashback, prototype, kicker) has its own reason to count.
+    own = re.search(r"\b(when you cast this spell|when (this creature|[^.\n]{0,30}) enters|enters with)[^.\n]*\bamount of mana spent to cast (it|this spell|this creature)\b", t, re.I) \
+        or re.search(r"\bwhere X is the amount of mana spent to cast (this spell|this creature|" + re.escape(c["name"].split(",")[0]) + r")\b", t, re.I)
+    if own and "{X}" not in (c.get("cost") or "") and not re.search(r"\bflashback|\bprototype|\bkicker|\bmultikicker|\boverload|\bbuyback|\bescape|\bjump-start|\bimpending|\bwarp\b|\bplot\b|\bbestow|\bevoke|\bemerge|\bfreerunning|\bspectacle|\bmadness|\bdisturb|\bsneak\b", t, re.I): return "counts mana spent to cast it, with no X in its cost"
+    if re.search(r"\bcreatures? with shadow\b", t, re.I) and not re.search(r"\b(has|have|gains?|gain) shadow\b|^Shadow\b", t, re.I | re.M): return "only matters against shadow"
+    return None
+
 def suggested(c):
     """Single cards a critic or Alex's own draft pointed at: data/culls/suggested.txt, one `Card | reason` per line."""
     return {p[0]: (p[1] if len(p) > 1 else "suggested") for p in read_list("suggested.txt")}.get(c["name"])
@@ -80,6 +95,7 @@ CATEGORIES = {
     "suggested": ("Single cards a playtest critic thought nobody would play", suggested, True),
     "multiplayer": ("Built around several opponents, voting, goad, the monarch or a commander (any score)", multiplayer, False),
     "commander-only": ("Partner, Friends forever, Background, Doctor's companion, or commander in the reminder text (any score)", commander_only, False),
+    "alex-kinds": ("More of three kinds Alex cut one of: an opponent chosen at random, mana spent to cast it with no X, shadow hate (any score)", alex_kinds, False),
     "color-hoser": ("Weak noncreature cards that only work against one color or basic land type", color_hoser, True),
     "score-1-no-upside": ("Scored 1 with no supported score above it", lambda c: c["pu"] == 1 and c["ps"] == 1 and not c.get("land"), True),
     "vanilla-below-rate": ("Creatures with no rules text scored 2 or lower", lambda c: c.get("creature") and not body(c).strip() and c["pu"] <= 2 and c["ps"] <= 2 and not sturdy(c), True),

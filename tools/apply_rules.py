@@ -109,7 +109,7 @@ for ex in examples.parse():
     if ex["needs"] is not None: c["needs"] = list(ex["needs"])
     if "pu" in ex: c["pu"] = ex["pu"]
     if "ps" in ex: c["ps"] = ex["ps"]
-    if "support" in ex: c["supn"] = ex["support"]   # how many suppliers make it supported, in his words
+    if "support" in ex: c["supn"] = ex["support"]; c["supa"] = 1   # his own number wins over the threshold rule; how many suppliers make it supported, in his words
     if not c["needs"] and c["ps"] > c["pu"]: c["ps"] = c["pu"]
     c["ps"] = max(c["ps"], c["pu"])
     c["example"] = ex["file"]                      # tags are Alex's

@@ -109,15 +109,24 @@ most games. How many is enough depends on how the card uses them. The project's 
 > same time as it. But a card like a Prowess creature might need like seven noncreature spells at least to be supported
 > because you might need to cast multiple noncreature spells in a game to get good value out of the prowess creature.
 
-Four levels. Decide which one the card is before you write it out, and score the supported card *in a deck with that
+Four levels, and a fifth rule for cards with a threshold. Decide which one the card is before you write it out, and score the supported card *in a deck with that
 many*:
 
 | Level | n | How the card uses what it asks for | Tell-tale text | Examples |
 | --- | --- | --- | --- | --- |
 | **Fetch** | 1 | It finds the thing itself, so one copy in the deck is enough | "search your library for a ... card", a named partner it tutors or that sits in the command zone | H.M.S. Bounty with one Whale; Trinket Mage with one cheap artifact |
 | **One at a time** | 3 | It needs one of them beside it, and one is all it uses | "as long as ... is equipped", "if you control a ...", an Aura that wants one evasive creature, a death trigger that wants one outlet | Kor Duelist with three Equipment; Curiosity with three fliers |
-| **Several** | 5 | It counts them or pumps them: each one more makes it better, and two or three on the board is when it is good | "for each", "equal to the number of", "other Goblins you control get", "three or more", affinity | A lord; Cranial Plating; a threshold card |
+| **Several** | 5 | It counts them or pumps them: each one more makes it better, and two or three on the board is when it is good | "for each", "equal to the number of", "other Goblins you control get", "three or more", affinity | A lord; Cranial Plating |
 | **A steady flow** | 7 | It pays out each time you do the thing, so it needs the thing again and again all game | "whenever you cast", prowess, magecraft, landfall, "whenever you gain life", "whenever another creature you control dies" | A prowess creature with seven noncreature spells; a lifegain payoff |
+
+**Threshold cards: three times the number.** Alex, 17 Dec 2026: "Galvanic Blast is always unsupported unless you happen
+to have three artifacts when you play it. So for example Galvanic Blast should be counted as supported when you have
+like 9 ways of getting artifacts in your deck (whether those are actual artifacts, things that make artifact tokens, or
+cards that can become artifacts like Inkmoth Nexus). But that calculation is based on the metalcraft threshold being
+three." So a card whose text needs K of something at the same moment (Metalcraft and Coven are 3; "if you control four
+or more") has the level **n = 3 × K**: 6 for two, 9 for three, 12 for four, capped at 15. Its unsupported score is the
+card with the threshold unmet, because a deck not drafted for it almost never gets there. A graveyard that has to
+reach a size (threshold, delirium, "seven or more cards in your graveyard") is a steady flow of ways to fill it: 7.
 
 Two notes. Things every deck has many of keep their own counts: a card that wants a flow of *creatures* wants twelve,
 not seven; instants and sorceries, six or seven. And devotion and "a creature of each color" are levels of their own
@@ -229,7 +238,7 @@ For a card that asks nothing of the deck, the two scores are equal and the two r
 
 Before handing a sheet in:
 
-0. Every card with a gap has a support level (1, 3, 5 or 7), and it matches how the text uses what it asks for: a
+0. Every card with a gap has a support level (1, 3, 5 or 7, or three times its threshold), and it matches how the text uses what it asks for: a
    tutor is not a 5, and a "whenever you cast" card is not a 3.
 1. Of the cards with a gap, about a third should have a gap of 3 or more. (On the cards the project's owner scored
    himself, 7 of 19 gapped cards do, and the average gap is 2.2; the pool before this method averaged 1.5, with one in

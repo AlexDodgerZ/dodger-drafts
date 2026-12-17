@@ -1,0 +1,392 @@
+# Gap audit gaps-001 re-applied with the wider-gap rule (cycle 019). Alex, 17 Dec 2026, asked whether one auditor's wider
+# gap should stand when the other does not narrow it by more than a point: "I think that makes sense personally".
+# Only the lines that differ from data/fixes/cycle-018a-gap-audit.txt are here (the same two reads of the same cards;
+# python3 tools/pool_audit.py apply gaps-001 a b --tilt --wide). Votes are first auditor, second auditor.
+Bonecache Overseer | pu=1 ps=5 needs=food supn=7 | audit: 1/5 1/4 (was 2/4); n=7; met: {B} 1/1 that draws a card each turn for 1 life; alone a 1/1 that never turns on
+Zagoth Mamba | pu=1 ps=3 needs=mutate supn=5 | audit: 1/3 1/3 (was 2/2); n=5; met: each mutate onto it adds a free -2/-2 removal; alone a 1/1
+Bebop, Skull & Crossbones | pu=3 ps=5 needs=counters | audit: 3/5 4/5 (was 4/5); n=1; met: deathtouch 2-drop that tutors its partner, a two-for-one; alone a 2/1 deathtouch
+Bloodthrone Vampire | pu=1 ps=3 needs=death-trigger,tokens supn=5 | audit: 1/3 1/3 (was 2/4); n=5; met: eats tokens to hit as a 3/3 or 5/5; alone a 1/1 for 2
+Acererak the Archlich | pu=4 ps=6 needs=venture supn=5 | audit: 4/6 3/5 (was 5/6); n=5; met: Tomb done, a 3-mana 5/5 that makes Zombies; alone self-bouncing venture that finishes the dungeon late
+Avenger of the Fallen | pu=4 ps=6 needs=graveyard supn=5 | audit: 4/6 5/6 (was 5/6); n=5; met: 2/4 deathtouch attacking with four or five tokens; alone fills slowly, still a fine blocker
+Charred Graverobber | pu=3 ps=5 needs=graveyard,tribe-assassin|mercenary|pirate|rogue|warlock supn=5 | audit: 3/5 3/5 (was 4/5); n=5; met: 3/1 that returns an outlaw and escapes; alone a 3/1 with escape
+Citizen V, Helmut Zemo | pu=4 ps=6 needs=tribe-villain,lifegain | audit: 4/6 4/6 (was 4/5); n=5; met: lifelink grows every Villain each hit; alone a lifelink 2/2 that grows itself
+Forerunner of the Coalition | pu=2 ps=4 needs=tribe-pirate supn=5 | audit: 2/4 2/4 (was 3/4); n=5; met: tutors a Pirate and drains per Pirate; alone a 2/2 for 3
+Ashiok's Reaper | pu=2 ps=4 needs=enchantments supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: draws as enchantments die; alone a vanilla 3/3 for 4
+Bloodbond Vampire | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: grows each lifegain into a big threat; alone a vanilla 3/3 for 4
+Chittering Witch | pu=4 ps=6 needs=death-trigger,tokens supn=5 | audit: 4/6 4/6 (was 5/6); n=5; met: repeatable -2/-2 removal fed by tokens; alone makes its own Rat for one kill
+Grave Scrabbler | pu=1 ps=4 needs=discard supn=3 | audit: 1/4 2/4 (was 2/4); n=3; met: 2-mana 2/2 Gravedigger via madness; alone a 4-mana 2/2 with no trigger
+Korlash, Heir to Blackblade | pu=3 ps=6 needs=devotion-B supn=5 | audit: 3/6 4/6 (was 4/6); n=5; met: a regenerating 6/6 for 4; alone about a 3/3 regenerator
+Swarm Culler | pu=3 ps=5 needs=artifacts,tokens | audit: 3/5 3/5 (was 4/5); n=7; met: flier drawing a card every attack; alone a 2/4 flier
+Bitterheart Witch | pu=1 ps=3 needs=has:curse supn=1 | audit: 1/3 2/3 (was 2/3); n=1; met: dying fetches a Curse; alone a 1/2 deathtouch for 5
+Bloodline Necromancer | pu=2 ps=5 needs=tribe-vampire|wizard supn=3 | audit: 2/5 3/5 (was 3/5); n=3; met: lifelinker that reanimates a creature; alone a 3/2 lifelink for 5
+Bone Miser | pu=3 ps=6 needs=discard supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: each discard makes a 2/2, mana or a card; alone a 4/4 for 5
+Magus of the Coffers | pu=3 ps=5 needs=devotion-B supn=5 | audit: 3/5 4/5 (was 4/5); n=5; met: huge black mana for sinks; alone a 4/4 for 5
+Malakir Soothsayer | pu=3 ps=5 needs=tribe-ally supn=3 | audit: 3/5 3/5 (was 4/5); n=3; met: draws a card each turn; alone a 4/4 for 5
+Mephitic Ooze | pu=2 ps=5 needs=artifacts supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: a 4/5 that destroys what it hits; alone a 0/5 wall that kills what it blocks
+Thornmantle Striker | pu=3 ps=6 needs=tribe-elf supn=5 | audit: 3/6 4/6 (was 4/6); n=5; met: 4/3 that kills with -4/-4; alone a 4/3 giving -1/-1
+Trench Stalker | pu=2 ps=4 needs=extra-draw supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: 4/5 deathtouch lifelink; alone a vanilla 4/5
+Apocalypse Demon | pu=4 ps=7 needs=graveyard,tokens supn=5 | audit: 3/6 4/7 (was 4/6); n=5; met: huge flier; alone sizable but taps
+Xathrid Demon | pu=5 ps=7 needs=tokens supn=7 | audit: 5/7 6/7 (was 6/7); n=7; met: a 6-mana 7/7 flier that eats fodder for damage; alone eats your board
+Terror Ballista | pu=4 ps=6 needs=tokens supn=5 | audit: 4/6 4/6 (was 5/6); n=5; met: each attack kills a creature for a token; alone a 5/3 menace with unearth
+Witherbloom Apprentice | pu=2 ps=5 needs=spells supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: 2-drop draining 1 on every spell, a storm finisher; alone a 2/2 that drains a few times
+Baba Lysaga, Night Witch | pu=3 ps=6 needs=artifacts,sacrifice-fodder supn=5 | audit: 3/6 3/6 (was 4/6); n=5; met: tap to drain 3 and draw three with Treasures or Food; alone a 3/3 that rarely gets three types
+Charnel Troll | pu=2 ps=5 needs=graveyard supn=7 | audit: 2/5 4/6 (was 4/6); n=7; met: a growing 4/4 trampler for 3; alone dies within a few upkeeps
+Ancient Lumberknot | pu=2 ps=5 needs=high-toughness | audit: 2/5 3/5 (was 3/5); n=5; met: walls and 1/4s swing for their toughness; alone a 1/4 hitting for 4
+Daemogoth Titan | pu=4 ps=7 needs=tokens supn=7 | audit: 4/7 4/7 (was 5/7); n=7; met: an 11/10 for 4 eating a token each combat; alone eats your board
+Rotwidow Pack | pu=3 ps=5 needs=graveyard supn=5 | audit: 3/5 3/5 (was 4/5); n=5; met: Spider tokens and drains from graveyard creatures; alone a 2/4 reach
+Korozda Gorgon | pu=3 ps=5 needs=counters supn=5 | audit: 3/5 3/5 (was 4/5); n=5; met: repeatable -1/-1 removal; alone a 2/5 deathtouch
+Doomgape | pu=3 ps=6 needs=tokens supn=7 | audit: 3/6 4/6 (was 3/5); n=7; met: a 10/10 trampler eating a token a turn; alone eats your board
+Captain Benjamin Sisko | pu=2 ps=4 needs=modal supn=7 | audit: 2/4 2/4 (was 3/4); n=7; met: Officer tokens from each modal spell; alone a 2/2 for 2
+Sliver Hivelord | pu=6 ps=8 needs=tribe-sliver supn=5 | audit: 6/8 6/8 (was 7/8); n=5; met: every Sliver indestructible; alone a 5/5 indestructible for 5
+Sliver Legion | pu=6 ps=9 needs=tribe-sliver supn=5 | audit: 6/9 6/8 (was 7/9); n=5; met: a massive anthem for every Sliver; alone a 7/7 for 5
+Ulalek, Fused Atrocity | pu=2 ps=5 needs=has:eldrazi supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: copies spells on each Eldrazi; alone a 2/5 for 5
+Tiamat | pu=6 ps=8 needs=has:dragon supn=5 | audit: 6/8 6/8 (was 7/8); n=5; met: 7/7 flier drawing five Dragons; alone a 7-mana 7/7 flier
+Juri, Master of the Revue | pu=2 ps=5 needs=sacrifice-fodder,sac-outlet supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: grows big and burns on death; alone a 1/1 for 2
+Mayhem Devil | pu=4 ps=7 needs=sacrifice-fodder supn=7 | audit: 4/7 4/7 (was 5/7); n=7; met: pings on every Treasure, Food and sacrifice; alone a 3/3 for 3
+Forge Boss | pu=2 ps=5 needs=tokens,sac-outlet supn=7 | audit: 2/5 3/5 (was 4/6); n=7; met: drains 2 every turn; alone a 3/4 for 4
+Green Goblin, Nemesis | pu=4 ps=6 needs=discard supn=7 | audit: 4/6 4/6 (was 5/6); n=7; met: discards grow Goblins and make Treasure; alone a 3/3 flier for 4
+Tetsuo, Imperial Champion | pu=3 ps=6 needs=equipment supn=3 | audit: 3/6 3/6 (was 4/6); n=3; met: equipped attacks deal damage or cast free spells; alone a 3/3 for 3
+Admiral Beckett Brass | pu=3 ps=7 needs=tribe-pirate supn=5 | audit: 3/6 3/7 (was 4/6); n=5; met: Pirate lord stealing a permanent each turn; alone a 3/3
+Kess, Dissident Mage | pu=5 ps=7 needs=spells supn=7 | audit: 5/7 6/7 (was 6/7); n=7; met: flashback every turn; alone a 3/4 flier
+Admiral Brass, Unsinkable | pu=3 ps=7 needs=has:pirate supn=5 | audit: 3/7 3/7 (was 4/6); n=5; met: returns a 4/4 haste Pirate each combat; alone a 3/3 that self-mills
+Baron Vladimir Harkonnen | pu=3 ps=5 needs=legendary supn=5 | audit: 3/5 3/5 (was 4/5); n=5; met: legends become edicts and draws; alone a 3/5 for 6
+Shanid, Sleepers' Scourge | pu=3 ps=6 needs=legendary supn=7 | audit: 3/6 4/6 (was 4/6); n=7; met: draws per legend and gives them menace; alone a 2/4 menace for 4
+Syr Gwyn, Hero of Ashvale | pu=5 ps=7 needs=equipment supn=3 | audit: 5/7 5/7 (was 6/7); n=3; met: free equips and a card per equipped attack; alone a 5/5 vigilance menace
+Lazotep Chancellor | pu=2 ps=5 needs=discard supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: each discard grows an Army; alone a 1/3 for 2
+Venser, Corpse Puppet | pu=2 ps=5 needs=proliferate | audit: 2/5 3/5 (was 3/5); n=7; met: each proliferate makes a 3/3 or grants flying lifelink; alone a 1/3 lifelink toxic
+Runo Stromkirk // Krothuss, Lord of the Deep | pu=3 ps=6 needs=has:creature+mv>=6 supn=5 | audit: 3/6 4/6 (was 5/6); n=5; met: flips into a copying Kraken; alone a 1/4 flier with a mini-regrowth
+Gisa and Geralf | pu=4 ps=7 needs=has:zombie supn=5 | audit: 4/7 4/6 (was 5/7); n=5; met: recasts a Zombie each turn; alone a 4/4 for 4
+Splinter, Radical Rat | pu=2 ps=5 needs=tribe-ninja supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: doubles Ninja triggers and makes them unblockable; alone a 2/4
+Zur, Eternal Schemer | pu=4 ps=7 needs=enchantments supn=5 | audit: 4/7 4/7 (was 5/7); n=5; met: hexproof deathtouch lifelink enchantment creatures; alone a 1/4 flier
+Noctis, Prince of Lucis | pu=4 ps=6 needs=artifacts supn=5 | audit: 4/6 5/6 (was 5/6); n=5; met: recasts artifacts from the graveyard; alone a 4/3 lifelink
+Papalymo Totolymo | pu=3 ps=5 needs=noncreature supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: drains per spell and edicts; alone a 1/2 that drains a few times
+Athreos, God of Passage | pu=5 ps=7 needs=devotion-B,devotion-W supn=5 | audit: 5/6 5/7 (was 4/6); n=5; met: 5/4 indestructible plus recursion; alone every death returns a card or costs 3 life
+Hardened Tactician | pu=2 ps=5 needs=tokens supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: each token a card; alone a 2/4 for 3
+Thalisse, Reverent Medium | pu=3 ps=6 needs=tokens supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: doubles tokens as fliers; alone a 3/4 for 5
+Sazh's Chocobo | pu=2 ps=4 needs=landfall supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: grows fast with extra lands; alone grows a counter per land
+Willow Geist | pu=1 ps=4 needs=graveyard supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: grows on graveyard use; alone a 1/1 trample
+Bramblewood Paragon | pu=2 ps=5 needs=tribe-warrior supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: Warriors get counters and trample; alone a 2/2
+Composer of Spring | pu=1 ps=4 needs=enchantments supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: puts lands and later creatures into play; alone a 1/3
+Deeproot Elite | pu=1 ps=4 needs=tribe-merfolk supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: counters with each Merfolk; alone a 1/1
+Feasting Hobbit | pu=2 ps=5 needs=food | audit: 2/5 2/5 (was 3/5); n=5; met: a big evasive grower for 2; alone a 2/2
+Flourishing Bloom-Kin | pu=3 ps=5 needs=devotion-G supn=5 | audit: 3/5 4/5 (was 4/5); n=5; met: big body that ramps; alone a medium body with disguise ramp
+Gatherer of Graces | pu=1 ps=4 needs=auras supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: grows and regenerates with Auras; alone a 1/2
+Kami of Transience | pu=2 ps=5 needs=enchantments supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: grows with each enchantment and returns; alone a 2/2 trample
+Maraleaf Rider | pu=2 ps=4 needs=food | audit: 2/4 3/4 (was 3/4); n=3; met: forces a block each attack; alone a 3/1 for 2
+Nessian Hornbeetle | pu=2 ps=5 needs=big-creatures | audit: 2/5 3/5 (was 3/5); n=3; met: grows every turn; alone a 2/2 that sometimes grows
+Rofellos, Llanowar Emissary | pu=5 ps=7 needs=devotion-G,mana-sink supn=5 | audit: 5/7 5/7 (was 6/7); n=5; met: taps for three or four in mono-green; alone still ramps in two colors
+Boreal Outrider | pu=2 ps=4 needs=has:land+snow | audit: 2/4 2/4 (was 3/4); n=3; met: counters on creatures; alone a 3/2
+Captain Pike, Fullness of Time | pu=3 ps=5 needs=landfall,top-manipulation supn=5 | audit: 4/5 3/5 (was 3/4); n=5; met: big body; alone small
+Dungrove Elder | pu=3 ps=6 needs=devotion-G supn=5 | audit: 3/6 4/6 (was 4/6); n=5; met: hexproof 5/5 for 3; alone a smaller hexproof body
+Graf Mole | pu=2 ps=4 needs=clues | audit: 2/4 2/4 (was 3/4); n=5; met: 3 life per Clue; alone a 2/4
+Krosan Warchief | pu=2 ps=5 needs=tribe-beast supn=5 | audit: 3/5 2/5 (was 2/4); n=5; met: Beasts cost less and regenerate; alone a 3-mana 2/2
+Overgrowth Elemental | pu=2 ps=4 needs=tribe-elemental supn=5 | audit: 2/4 3/4 (was 3/4); n=5; met: Elemental counters and growth; alone a 3/2
+Peregrin Took | pu=2 ps=5 needs=tokens supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: extra Food per token, cashed for cards; alone a 2/3
+Selesnya Eulogist | pu=3 ps=6 needs=tokens supn=3 | audit: 3/6 3/5 (was 4/5); n=3; met: copies a token every turn; alone a 3/3 with graveyard hate
+Silverfur Partisan | pu=2 ps=5 needs=tribe-wolf|werewolf,heroic supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: Wolves made by targeting; alone a 2/2 trample
+Armorcraft Judge | pu=2 ps=5 needs=counters supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: draws two or three; alone a 3/3 for 4
+Dauntless Dourbark | pu=3 ps=6 needs=devotion-G,tribe-treefolk supn=5 | audit: 3/6 4/6 (was 4/6); n=5; met: a large trampling body; alone a mid body
+Druid of Horns | pu=1 ps=4 needs=auras supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: each Aura makes a 3/3; alone a 2/3 for 4
+Drumhunter | pu=2 ps=5 needs=big-creatures | audit: 2/5 2/5 (was 3/5); n=3; met: draws every turn; alone a 2/2 mana rock
+Eidolon of Blossoms | pu=3 ps=7 needs=enchantments supn=7 | audit: 3/7 3/7 (was 4/6); n=7; met: draws with every enchantment; alone draws one
+Mirkwood Channeler | pu=5 ps=6 needs=devotion-G,tribe-elf supn=5 | audit: 5/6 5/6 (was 4/5); n=5; met: pumps the best Elf; alone pumps itself
+Centaur Battlemaster | pu=2 ps=5 needs=heroic supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 5-mana 3/3 that becomes 6/6, 9/9 off each trick or Aura; alone an overcosted 3/3
+Conifer Wurm | pu=3 ps=5 needs=snow supn=5 | audit: 3/5 3/5 (was 4/5); n=5; met: 5-mana 4/4 trampler pumping +4/+4 or more; alone a fair 4/4 trample with an expensive weak pump
+Dowsing Shaman | pu=2 ps=4 needs=enchantments supn=5 | audit: 2/4 2/4 (was 3/4); n=5; met: 5-mana 3/4 that rebuys a dead Aura or removal enchantment each turn; alone an overcosted 3/4
+Gilt-Leaf Archdruid | pu=2 ps=5 needs=tribe-druid supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: 5-mana 3/3 drawing a card off each Druid cast; alone a vanilla 3/3 for five
+Primeval Force | pu=2 ps=4 needs=devotion-G supn=5 | audit: 2/4 3/4 (was 3/4); n=5; met: 5-mana 8/8 that costs three Forests in mono-green; alone often too painful or impossible to keep
+Kalonian Twingrove | pu=4 ps=7 needs=devotion-G supn=5 | audit: 4/7 5/7 (was 4/6); n=5; met: 6 mana for two 7/7s in mono-green; alone two 4/4s or 5/5s, still a fair two-for-one rare
+Kavu Howler | pu=2 ps=4 needs=has:kavu supn=5 | audit: 2/4 2/4 (was 3/4); n=5; met: 6-mana 4/5 that draws a Kavu or two; alone an overcosted 4/5
+Root-Kin Ally | pu=2 ps=4 needs=tokens | audit: 2/4 2/4 (was 3/4); n=5; met: cheap convoked 3/3 that attacks as 7/7 with tokens; alone an expensive 3/3
+Ferrafor, Young Yew | pu=2 ps=5 needs=counters supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: 7-mana 4/7 making several Saprolings and doubling counters each turn; alone a 7-mana 4/7
+Regal Force | pu=5 ps=7 needs=creatures | audit: 5/7 6/7 (was 6/7); n=5; met: 7-mana 5/5 drawing four or five in mono-green; alone still draws two or three, a fine top end
+Khalni Hydra | pu=3 ps=7 needs=has:creature+green supn=5 | audit: 3/7 4/7 (was 5/7); n=5; met: 8/8 trampler for four or five mana in mono-green; alone GGGGG-plus is near uncastable on time
+Thrasta, Tempest's Roar | pu=1 ps=5 needs=second-spell supn=7 | audit: 1/5 2/5 (was 2/4); n=7; met: 6-mana 7/7 trample haste hexproof after two cheap spells; alone a 12-mana card
+Firewake Sliver | pu=1 ps=5 needs=tribe-sliver supn=5 | audit: 1/5 1/5 (was 2/4); n=5; met: 3 mana gives every Sliver haste and a pump; alone a 1/1 for three
+Owen Grady, Raptor Trainer | pu=3 ps=5 needs=card:Blue,_Loyal_Raptor,tribe-dinosaur supn=1 | audit: 3/5 3/5 (was 3/4); n=1; met: 3-mana 3/2 that fetches its partner and gives Dinosaurs keywords; alone a vanilla 3/2
+Warden of the Chained | pu=3 ps=5 needs=big-creatures | audit: 3/5 3/5 (was 4/5); n=3; met: 3-mana 4/4 trampler attacking freely; alone a 3-mana 4/4 blocker
+Wildsear, Scouring Maw | pu=5 ps=7 needs=enchantments supn=7 | audit: 5/7 6/7 (was 6/7); n=7; met: 5-mana 6/6 trampler giving each enchantment cascade; alone a 5-mana 6/6 trample
+Riku of Many Paths | pu=4 ps=6 needs=modal,spells supn=7 | audit: 4/6 4/6 (was 3/5); n=7; met: 3-mana 3/3 adding a card or Bird per modal spell; alone a 3/3 for three
+The Fourteenth Doctor | pu=3 ps=5 needs=tribe-doctor supn=5 | audit: 3/5 4/5 (was 4/5); n=5; met: 3-mana copy of your best Doctor with haste; alone a 3/4 for three
+Mayael the Anima | pu=3 ps=6 needs=big-creatures supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: 2/3 that cheats a fatty each turn; alone the activation often misses
+Jandor, Fortuned Traveler | pu=2 ps=6 needs=tribe-beast|horse|wolf|elephant|camel supn=5 | audit: 2/6 3/6 (was 3/5); n=5; met: 4-mana 2/4 that draws and makes Food each attack; alone a 2/4 for four
+Jetmir, Nexus of Revels | pu=5 ps=8 needs=tokens | audit: 5/8 6/8 (was 6/7); n=5; met: 4-mana 5/4 giving a wide board +2/+0 trample and vigilance; alone usually the first tier
+Uril, the Miststalker | pu=5 ps=8 needs=auras | audit: 5/8 6/8 (was 5/7); n=5; met: hexproof 5/5 carrying Auras into a 9/9 or more; alone a hexproof 5/5 for five
+Verazol, the Split Current | pu=4 ps=6 needs=kicker | audit: 4/6 4/6 (was 5/6); n=7; met: scalable X/X copying kicked spells; alone a fair flexible X/X
+The Lion-Turtle | pu=3 ps=6 needs=lessons supn=5 | audit: 3/6 4/6 (was 4/6); n=5; met: 3-mana 3/6 reach vigilance mana rock gaining 3; alone a 3-mana life-gaining mana rock
+The Thirteenth Doctor | pu=2 ps=5 needs=adventure,cast-from-exile supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 3-mana 2/2 adding counters and untapping attackers; alone a 2/2 for three
+Guru Pathik | pu=2 ps=5 needs=lessons supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: 4-mana 2/4 tutoring a Lesson and pumping; alone a 2/4 for four
+Aloy, Savior of Meridian | pu=3 ps=7 needs=has:artifact+creature supn=5 | audit: 3/7 4/7 (was 4/6); n=5; met: 5-mana 3/5 discovering each attack; alone a 3/5 vigilance reach
+Kruphix, God of Horizons | pu=1 ps=6 needs=devotion-G,devotion-U | audit: 1/6 2/6 (was 2/4); n=7; met: 5-mana indestructible 4/7; alone an enchantment that does nothing
+Species Gorger | pu=3 ps=6 needs=etb | audit: 3/6 3/5 (was 4/6); n=7; met: 4-mana 6/6 rebuying an ETB creature each turn; alone a 6/6 that bounces itself
+Katilda and Lier | pu=3 ps=6 needs=has:human,spells supn=7 | audit: 4/6 3/6 (was 3/5); n=7; met: flashback per Human; alone a 3/3
+Isu the Abominable | pu=5 ps=7 needs=snow supn=7 | audit: 5/7 6/7 (was 5/6); n=7; met: 5/5 playing snow off the top and growing; alone a 5/5 with top peeking
+Kirk, Man of Action | pu=2 ps=5 needs=tribe-officer|artificer|doctor|pilot|scientist|spacecraft supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: a +2/+2 lord; alone a 5-mana 3/3
+Earth King's Lieutenant | pu=2 ps=5 needs=tribe-ally | audit: 2/5 2/5 (was 3/5); n=5; met: 2-mana trampler growing with each Ally; alone a 1/1
+Garnet, Princess of Alexandria | pu=3 ps=5 needs=has:saga,enchantments supn=3 | audit: 3/5 3/4 (was 3/4); n=3; met: 2-mana lifelinker growing off Sagas; alone a 2/2 lifelink
+Mikey & Leo, Chaos & Order | pu=2 ps=6 needs=counters supn=7 | audit: 2/6 2/5 (was 3/5); n=7; met: 2-mana draw a card a turn; alone a 2/2 for two
+Pollen-Shield Hare // Hare Raising | pu=3 ps=6 needs=tokens supn=5 | audit: 3/6 3/5 (was 4/5); n=5; met: 2-mana anthem plus a big team pump; alone a 2/2 with a fair adventure
+Trelasarra, Moon Dancer | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 2-mana 2/2 growing and scrying each lifegain; alone a 2/2 for two
+Yotian Dissident | pu=1 ps=4 needs=artifacts supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: 2 mana adds a counter per artifact; alone a 1/1 for two
+Knight of New Alara | pu=2 ps=5 needs=has:creature+gold supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: a lord giving +2/+2 to gold creatures; alone a 2/2 for four
+Lathiel, the Bounteous Dawn | pu=3 ps=6 needs=lifegain supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: lifelinker spreading many counters every turn; alone a 2/2 lifelink feeding itself
+Sovereign Okinec Ahau | pu=4 ps=7 needs=counters supn=5 | audit: 4/7 5/7 (was 5/7); n=5; met: ward 3/4 making pumps permanent each attack; alone a 3/4 ward for four
+Goblin Blast-Runner | pu=2 ps=4 needs=sacrifice-fodder supn=7 | audit: 2/4 2/4 (was 1/3); n=7; met: 1-mana 3/2 menace most turns; alone a 1/2
+Goblin Welder | pu=1 ps=5 needs=artifacts | audit: 1/5 1/4 (was 2/4); n=7; met: swaps junk artifacts for big dead ones each turn; alone a 1/1
+Legion Loyalist | pu=2 ps=5 needs=tokens | audit: 2/5 2/4 (was 3/5); n=5; met: haste 1-drop giving a wide attack first strike and trample; alone a 1/1 haste
+Scorched Rusalka | pu=1 ps=4 needs=death-trigger,tokens | audit: 1/4 1/3 (was 1/3); n=7; met: outlet turning fodder into reach damage; alone a 1/1
+Boggart Sprite-Chaser | pu=1 ps=4 needs=tribe-faerie supn=3 | audit: 1/4 2/4 (was 2/4); n=3; met: 2-mana 2/3 flier; alone a 1/2
+Conspicuous Snoop | pu=2 ps=6 needs=has:goblin supn=7 | audit: 2/6 2/5 (was 3/5); n=7; met: 2/2 casting Goblins off the top; alone a 2/2 that shows your draws
+Expressive Firedancer | pu=2 ps=4 needs=spells supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: 2/2 pumping per spell; alone a 2/2
+Gau, Feral Youth | pu=3 ps=6 needs=graveyard supn=7 | audit: 3/6 4/6 (was 4/5); n=7; met: growing attacker burning for its power each turn; alone a growing 2/2
+Goma Fada Vanguard | pu=2 ps=4 needs=tribe-warrior supn=5 | audit: 2/4 3/4 (was 3/4); n=5; met: 2/2 stopping a blocker each attack; alone stops a 1-power blocker
+Immobilizer Eldrazi | pu=2 ps=4 needs=colorless-mana supn=3 | audit: 2/4 2/4 (was 3/4); n=3; met: 2/1 that stops walls blocking; alone a 2/1
+Memory Worm | pu=1 ps=4 needs=cast-from-exile supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: 1/1 shocking and growing per spell; alone a 1/1
+Ravenous Robots | pu=2 ps=5 needs=artifacts supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 2/1 making Robots per artifact; alone a 2/1
+Tempestra, Dame of Games | pu=1 ps=4 needs=artifacts,etb supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: copies an ETB creature each turn for fodder; alone a 1/3
+Voidpouncer | pu=2 ps=4 needs=colorless-mana supn=3 | audit: 2/4 3/4 (was 3/4); n=3; met: 5-mana 5/3 trample haste or 2-mana 3/1; alone a 3/1
+Auntie Blyte, Bad Influence | pu=3 ps=6 needs=pays-life supn=7 | audit: 3/6 4/6 (was 4/4); n=7; met: growing flier that shoots its counters; alone a 2/2 flier
+Blood Hypnotist | pu=2 ps=4 needs=blood supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: 3/3 that stops a blocker each turn; alone a 3/3 that can't block
+Bombur, Gentle Dreamer | pu=2 ps=5 needs=artifacts,legendary supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: 3-mana 5/3 attacking every turn; alone it attacks once
+Breya's Apprentice | pu=4 ps=6 needs=artifacts supn=5 | audit: 4/6 5/6 (was 4/5); n=5; met: 2/3 plus Thopter turning artifacts into cards; alone two bodies and one card
+Dominating Vampire | pu=3 ps=6 needs=tribe-vampire,sac-outlet supn=5 | audit: 3/6 3/5 (was 4/6); n=5; met: 3/3 threatening a real creature; alone steals a 1-drop
+Exuberant Firestoker | pu=2 ps=4 needs=big-creatures | audit: 2/4 2/4 (was 3/4); n=3; met: dork shocking each turn; alone a colorless dork 1/1
+Firion, Wild Rose Warrior | pu=3 ps=6 needs=equipment supn=5 | audit: 3/6 4/6 (was 3/5); n=5; met: 3/3 doubling Equipment with haste; alone a 3/3
+Gadrak, the Crown-Scourge | pu=3 ps=7 needs=artifacts supn=5 | audit: 4/7 3/7 (was 4/6); n=5; met: 3-mana 5/4 flier with Treasure; alone only blocks
+Human Torch, Johnny Storm | pu=3 ps=5 needs=tribe-hero supn=3 | audit: 3/5 3/4 (was 4/5); n=3; met: 2/2 flier pinging per draw; alone a 2/2 flier
+Keldon Flamesage | pu=3 ps=5 needs=spells supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: 2/3 casting free spells on attack; alone sometimes hits one
+Kolaghan Forerunners | pu=3 ps=5 needs=tokens | audit: 3/5 4/5 (was 4/5); n=5; met: dash trampler with big power; alone a 3-power trampler
+Molten Man, Inferno Incarnate | pu=4 ps=6 needs=devotion-R supn=5 | audit: 4/6 4/6 (was 5/5); n=5; met: 3-mana 7/7 ramping a land; alone a 4/4 or 5/5 that ramps
+Scalestorm Summoner | pu=3 ps=6 needs=big-creatures | audit: 4/6 3/6 (was 3/5); n=5; met: 3/1 each attack; alone a 3/3
+Xorn | pu=2 ps=4 needs=treasure supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: 3/2 doubling Treasure; alone a 3/2
+Ashling, Flame Dancer | pu=5 ps=8 needs=spells supn=7 | audit: 5/8 5/8 (was 6/8); n=7; met: 4/4 looting and sweeping their board on second spell; alone a 4/4 looter
+Curator of Sun's Creation | pu=2 ps=4 needs=has:card+discover supn=5 | audit: 2/4 2/4 (was 3/3); n=5; met: doubles discover; alone a 3/3 for four
+Forerunner of the Empire | pu=1 ps=4 needs=tribe-dinosaur | audit: 1/4 2/4 (was 2/4); n=5; met: 1/3 tutoring a Dinosaur and pinging the board; alone a 1/3 for four
+Goliath Daydreamer | pu=4 ps=7 needs=spells supn=7 | audit: 4/7 5/7 (was 4/6); n=7; met: 4/4 recasting spells free each attack; alone a 4/4 for four
+Karplusan Hound | pu=2 ps=4 needs=has:planeswalker+chandra supn=3 | audit: 2/4 2/4 (was 3/4); n=3; met: 3/3 shocking on attack; alone a 3/3 for four
+Magmaroth | pu=3 ps=5 needs=noncreature supn=7 | audit: 3/5 4/5 (was 4/5); n=7; met: 4-mana 5/5 that stays big; alone a shrinking 5/5
+Reckless Velocitaur | pu=2 ps=4 needs=vehicles supn=3 | audit: 2/4 2/4 (was 3/4); n=3; met: 3/3 crewing for +2/+0 trample; alone a 3/3 for four
+Rom and Leeta, Unlikely Pair | pu=3 ps=5 needs=extra-draw supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: 4/3 making two Treasure a turn; alone a 4/3
+Wiccan, Young Avenger | pu=3 ps=6 needs=noncreature supn=7 | audit: 3/6 4/6 (was 4/5); n=7; met: 3/3 drawing a card per spell; alone a 3/3 for four
+Ardent Dustspeaker | pu=3 ps=5 needs=spells supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: 3/4 drawing two each attack; alone a 3/4 for five
+Barrage Ogre | pu=2 ps=5 needs=artifacts supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 3/3 repeatable shock; alone a 3/3 for five
+Barrage Tyrant | pu=3 ps=6 needs=has:creature+colorless supn=5 | audit: 3/6 3/6 (was 4/6); n=5; met: 5/3 flinging big colorless creatures; alone a 5/3 for five
+Giant Harbinger | pu=2 ps=4 needs=has:giant supn=1 | audit: 2/4 3/4 (was 3/4); n=1; met: 3/4 tutoring your best Giant; alone a 3/4 for five
+Iizuka the Ruthless | pu=3 ps=6 needs=tribe-samurai supn=5 | audit: 3/5 3/6 (was 4/5); n=5; met: Samurai double strike; alone a 5-mana bushido 3/3
+Spurred Wolverine | pu=1 ps=3 needs=tribe-beast supn=5 | audit: 1/3 2/3 (was 2/3); n=5; met: first strike granter; alone a 3/2 for five
+Godo, Bandit Warlord | pu=3 ps=6 needs=equipment supn=1 | audit: 4/6 3/6 (was 3/5); n=1; met: tutors Equipment, double combat; alone a 6-mana 3/3
+Megatog | pu=2 ps=5 needs=artifacts | audit: 2/5 2/5 (was 3/5); n=5; met: 3/4 attacking as 9/10 trample; alone a 3/4 for six
+Tawnos, Urza's Apprentice | pu=1 ps=4 needs=artifacts supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: copies artifact abilities; alone a 1/3
+Tony Stark // The Invincible Iron Man | pu=2 ps=6 needs=artifacts | audit: 3/6 2/6 (was 4/6); n=7; met: digs artifacts and flips to a hasty flier; alone a 1/3
+Breeches, the Blastmaker | pu=3 ps=5 needs=artifacts,second-spell supn=7 | audit: 3/5 4/5 (was 4/5); n=7; met: 3/3 menace copying or burning; alone a 3/3 menace
+Dragonfly Swarm | pu=3 ps=6 needs=noncreature,graveyard supn=7 | audit: 4/6 3/6 (was 3/5); n=7; met: big flier; alone small
+Enigma Drake | pu=3 ps=6 needs=spells supn=7 | audit: 4/6 3/6 (was 3/5); n=7; met: big flier; alone small
+Fearless Swashbuckler | pu=3 ps=6 needs=vehicles supn=3 | audit: 3/6 4/6 (was 4/5); n=3; met: haste 3/3 drawing three each attack; alone a 3/3 haste
+Rielle, the Everwise | pu=2 ps=6 needs=discard,spells supn=7 | audit: 2/6 3/6 (was 3/5); n=7; met: big attacker drawing extra off each discard; alone a 0/3 that grows slowly
+Spellheart Chimera | pu=3 ps=6 needs=spells supn=7 | audit: 4/6 3/6 (was 3/5); n=7; met: 3-mana big trample flier; alone a small flier
+Uvilda, Dean of Perfection // Nassari, Dean of Expression | pu=3 ps=5 needs=spells | audit: 3/5 3/5 (was 4/5); n=5; met: cheats big spells for four less; alone a 2/2 with a slow trick
+Veyran, Voice of Duality | pu=2 ps=5 needs=spells supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: 2/2 growing and doubling spell triggers; alone a 2/2
+Iron Man, Master of Machines | pu=3 ps=6 needs=artifacts supn=5 | audit: 3/6 3/6 (was 4/6); n=5; met: 4/4 flying vigilance drawing each attack; alone a 1/4 flier
+Mizzix of the Izmagnus | pu=2 ps=5 needs=spells supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 2/2 that makes spells nearly free; alone a 2/2
+Gandalf the Grey | pu=3 ps=6 needs=spells supn=7 | audit: 3/6 4/6 (was 4/6); n=7; met: 3/4 burning, copying, tapping per spell; alone a 3/4 for five
+Tellah, Great Sage | pu=4 ps=7 needs=noncreature supn=7 | audit: 4/7 5/7 (was 4/6); n=7; met: 3/3 making Heroes and drawing two; alone a 3/3 with some tokens
+Tom Paris, Risk-Taker | pu=3 ps=6 needs=extra-draw supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: team gains flying double strike; alone a 4/4 for six
+Captain America, Team Leader | pu=3 ps=6 needs=tribe-hero | audit: 3/6 4/6 (was 3/5); n=7; met: Heroes come in hasty and grow; alone a 3/3
+Dr. Madison Li | pu=2 ps=6 needs=artifacts supn=7 | audit: 2/5 2/6 (was 3/5); n=7; met: energy engine; alone a 2/3
+Sevinne, the Chronoclasm | pu=2 ps=5 needs=graveyard,spells | audit: 2/5 3/5 (was 2/4); n=5; met: damage-proof 2/2 copying flashback spells; alone a 2/2
+Aziza, Mage Tower Captain | pu=2 ps=5 needs=tokens,spells supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: 2/2 copying spells with tokens; alone a 2/2
+Mirror-Shield Hoplite | pu=2 ps=4 needs=has:creature+backup supn=5 | audit: 2/4 3/4 (was 3/3); n=5; met: copies backup; alone a 2/2 vigilance
+Pia Nalaar, Consul of Revival | pu=2 ps=5 needs=cast-from-exile supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 2/3 making hasty Thopters; alone a 2/3
+Ragost, Deft Gastronaut | pu=2 ps=6 needs=artifacts,food | audit: 2/6 3/6 (was 3/5); n=7; met: 2/2 burning 3 per artifact; alone a 2/2
+Akiri, Fearless Voyager | pu=3 ps=6 needs=equipment supn=3 | audit: 3/6 4/6 (was 3/5); n=3; met: 3/3 drawing each attack; alone a 3/3
+Cori Mountain Stalwart | pu=3 ps=5 needs=second-spell supn=7 | audit: 3/5 4/5 (was 4/5); n=7; met: 3/3 draining 2 often; alone a 3/3
+Winota, Joiner of Forces | pu=5 ps=8 needs=tribe-human supn=7 | audit: 6/8 5/8 (was 5/7); n=7; met: cheats Humans each attack; alone a 4/4 for 4
+Jor Kadeen, the Prevailer | pu=4 ps=7 needs=artifacts supn=5 | audit: 4/7 5/7 (was 4/6); n=5; met: 5/4 first striker with +3/+0 team; alone a 5/4 first strike
+Prophet of Distortion | pu=1 ps=4 needs=colorless-mana supn=3 | audit: 1/4 1/4 (was 2/4); n=3; met: 1-mana 1/2 that draws a card for 4 every turn; alone the ability cannot be paid
+Artisan of Forms | pu=1 ps=5 needs=heroic supn=7 | audit: 1/4 1/5 (was 2/4); n=7; met: copies the best creature; alone a 1/1
+Katara, Waterbending Master | pu=2 ps=5 needs=flash supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: each attack draws several then discards one; alone a 1/3 for 2 that rarely gains experience
+O'aka, Traveling Merchant | pu=1 ps=5 needs=counters supn=5 | audit: 1/5 1/5 (was 2/4); n=5; met: taps to draw a card every turn; alone a 1/2 with no fuel
+Proft, Consulting Detective | pu=2 ps=5 needs=scry supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: pays 2 to grow and draw on each scry; alone a 2/2 for 2
+Atlantean Cavalry | pu=2 ps=4 needs=extra-draw supn=7 | audit: 2/4 3/4 (was 3/4); n=7; met: vigilant 3/2 growing every turn; alone a 3/2 for 3
+Chief Miles O'Brien | pu=2 ps=5 needs=counters,extra-draw supn=7 | audit: 3/5 2/5 (was 2/4); n=7; met: doubles counters each turn; alone a 3-mana 2/4
+Esperzoa | pu=2 ps=6 needs=artifacts | audit: 2/5 2/6 (was 3/5); n=5; met: 3-mana 4/3 flier rebuying ETB artifacts; alone bounces itself
+Minn, Wily Illusionist | pu=2 ps=5 needs=extra-draw supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: makes Illusions that cheat permanents in; alone a 1/3 for 3
+Riptide Chimera | pu=2 ps=5 needs=enchantments | audit: 2/5 2/5 (was 3/5); n=3; met: 3-mana 3/4 flier bouncing a cheap enchantment; alone it bounces itself every upkeep
+Surrakar Spellblade | pu=2 ps=5 needs=spells supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: hits draw several cards; alone a 2/1 for 3
+Valley Floodcaller | pu=3 ps=5 needs=tribe-bird|frog|otter|rat,noncreature | audit: 3/5 3/5 (was 4/5); n=5; met: flash spells pump and untap the team; alone a flash 2/2 Otter
+Data, Professor of Humanities | pu=3 ps=6 needs=extra-draw supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: makes two fliers most turns; alone a 3/4 for 4
+La Forge, Thoughtful as Ever | pu=2 ps=5 needs=counters | audit: 2/5 2/5 (was 3/5); n=7; met: makes fliers for each countered permanent; alone a 2/4
+Sure-Footed Infiltrator | pu=2 ps=5 needs=tribe-rogue supn=3 | audit: 2/5 3/5 (was 3/5); n=3; met: unblockable card drawer; alone a 2/3 for 4
+Vizier of the Anointed | pu=2 ps=5 needs=has:creature+eternalize | audit: 2/5 2/4 (was 3/3); n=1; met: entombs an embalm creature to reuse, plus a card; alone a 2/4
+Mechan Assembler | pu=3 ps=6 needs=artifacts supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: makes a 2/2 Robot most turns; alone a 4/4 for 5
+Pharaoh Rama-Tut | pu=4 ps=6 needs=noncreature supn=7 | audit: 4/6 4/6 (was 5/6); n=7; met: warded 4/4 conniving and growing; alone a 4/4 ward for 5
+Saruman the White | pu=4 ps=6 needs=second-spell supn=7 | audit: 4/6 4/6 (was 5/6); n=7; met: ward 4/4 building an Army; alone a 4/4 ward for 5
+Senator Peacock | pu=3 ps=6 needs=artifacts supn=5 | audit: 3/6 3/5 (was 4/6); n=5; met: every artifact cashes in for a card and an unblockable attacker; alone a 3/4 for 5
+The Caretaker | pu=4 ps=6 needs=modal supn=7 | audit: 4/6 4/6 (was 5/6); n=7; met: casts their cards free most turns; alone a 5/6 vigilance ward
+Y'shtola Rhul | pu=4 ps=7 needs=etb | audit: 4/7 3/6 (was 5/7); n=5; met: double flicker of an ETB creature each turn; alone a 3/5 for 6
+Zethi, Arcane Blademaster | pu=3 ps=6 needs=has:instant supn=5 | audit: 4/6 3/6 (was 3/5); n=5; met: recasts instants each attack; alone a 3/3
+Glassdust Hulk | pu=3 ps=5 needs=artifacts supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: unblockable on artifact turns; alone a 3/4 cycler
+Favored Hoplite | pu=1 ps=4 needs=heroic supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: grows and fizzles damage each trick; alone a 1/2
+Flourishing Fox | pu=1 ps=4 needs=cycling supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: grows each cycle; alone a 1/1 cycler
+Ollenbock Escort | pu=1 ps=3 needs=counters | audit: 1/3 1/3 (was 2/3); n=5; met: protects a countered creature; alone a 1/1 vigilance
+Adelbert Steiner | pu=2 ps=5 needs=equipment supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: 4/3 or bigger lifelinker carrying Equipment; alone a 2/1 lifelink
+Agent Phil Coulson | pu=2 ps=5 needs=tribe-hero supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: grows every Hero each turn; alone a 2/2 vigilance
+Auriok Edgewright | pu=2 ps=5 needs=artifacts supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: 2-mana double striker; alone a WW 2/2
+Auriok Steelshaper | pu=1 ps=4 needs=equipment supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: cheaper equips and a Soldier anthem; alone a 1/1
+Brigone, Soldier of Meletis | pu=2 ps=5 needs=heroic supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: turns tricks into card draw; alone a 2/2 vigilance
+Essence Channeler | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: growing flier vigilance; alone a 2/1 for 2
+Ingenious Smith | pu=1 ps=4 needs=artifacts supn=7 | audit: 2/4 1/4 (was 3/4); n=7; met: digs an artifact and grows; alone a 1/1
+Lord Jyscal Guado | pu=3 ps=5 needs=counters supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: Clue every turn; alone a 2/1 flier
+Tallowisp | pu=1 ps=4 needs=auras,tribe-spirit|arcane supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: tutors Auras; alone a 1/3
+Beverly Crusher, Ship's Doctor | pu=2 ps=5 needs=extra-draw supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: three counters most turns; alone a 2/2
+Dr. Beverly Crusher | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: doubles lifegain triggers and grows; alone a 2/2
+Thalia's Geistcaller | pu=3 ps=5 needs=graveyard supn=7 | audit: 3/5 3/5 (was 4/5); n=7; met: 3/1 lifelink making a flying Spirit per spell cast from graveyard; alone a fragile 3/1 lifelinker
+Attended Healer | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: 4-mana 2/3 making a Cat each turn you gain life; alone an overcosted 2/3
+Heliod, God of the Sun | pu=4 ps=7 needs=devotion-W supn=5 | audit: 4/7 5/7 (was 4/6); n=5; met: indestructible 5/6 that makes tokens; alone a vigilance anthem and a 4-mana token sink
+Oketra the True | pu=6 ps=8 needs=creatures,tokens supn=5 | audit: 6/8 6/8 (was 6/7); n=5; met: indestructible 3/6 double striker that attacks every turn; alone still makes tokens and fights after setup
+Steelshaper Apprentice | pu=1 ps=5 needs=equipment supn=1 | audit: 1/5 1/4 (was 2/4); n=1; met: repeatable tutor for your best Equipment; alone a 4-mana 1/3 with nothing to find
+Sunstar Lightsmith | pu=3 ps=6 needs=second-spell supn=7 | audit: 3/6 3/5 (was 4/6); n=7; met: 3/3 that grows and draws each double-spell turn; alone 4-mana 3/3
+Taj-Nar Swordsmith | pu=2 ps=5 needs=equipment supn=1 | audit: 2/5 2/5 (was 3/5); n=1; met: 2/3 that puts your best Equipment into play; alone a 4-mana 2/3
+Talus Paladin | pu=2 ps=5 needs=tribe-ally | audit: 3/5 2/5 (was 3/4); n=5; met: lifelink team and growth; alone a 2/3
+Thopter Architect | pu=2 ps=4 needs=artifacts supn=7 | audit: 2/4 2/4 (was 3/4); n=7; met: gives an attacker flying per artifact; alone 4-mana 2/3
+Catapult Master | pu=2 ps=6 needs=tribe-soldier | audit: 2/6 2/5 (was 3/5); n=7; met: repeatable exile removal; alone a 5-mana 3/3
+Beatrix, Loyal General | pu=3 ps=6 needs=equipment supn=5 | audit: 3/6 3/5 (was 4/6); n=5; met: stacks all Equipment each combat; alone a 6-mana 4/4 vigilance
+Angel of Glory's Rise | pu=4 ps=7 needs=has:human supn=5 | audit: 4/7 4/6 (was 5/6); n=5; met: 4/6 flier returning several Humans; alone a 7-mana 4/6 flier
+Boonweaver Giant | pu=2 ps=5 needs=auras supn=1 | audit: 2/5 3/5 (was 3/5); n=1; met: 4/4 with the best Aura attached free; alone a 7-mana 4/4
+Raksha Golden Cub | pu=2 ps=6 needs=tribe-cat,equipment | audit: 2/6 1/5 (was 3/5); n=3; met: equipped, Cats +2/+2 double strike; alone a 7-mana 3/4
+Chrome Dome | pu=2 ps=5 needs=artifacts supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: artifact lord and copy sink; alone a 2-mana 1/3
+Marvin, Murderous Mimic | pu=2 ps=5 needs=activated-ability supn=3 | audit: 2/5 3/5 (was 2/4); n=3; met: 2-mana copy of a creature's activated abilities; alone a 2/2
+Mister Gutsy | pu=1 ps=4 needs=auras,equipment supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: grows per Aura or Equipment, leaves Junk; alone a 1/1 for 2
+Scuttling Butler | pu=2 ps=4 needs=gold | audit: 2/4 2/4 (was 3/4); n=3; met: 3-mana 4/1 double striker; alone a fragile 4/1
+Shambling Suit | pu=2 ps=5 needs=artifacts,enchantments supn=5 | audit: 2/5 2/4 (was 2/4); n=5; met: 3-mana 4/3 or bigger; alone a 1/3 counting itself
+Stridehangar Automaton | pu=2 ps=6 needs=artifact-tokens supn=7 | audit: 2/6 2/6 (was 3/5); n=7; met: every artifact token brings a 2/2 flying Thopter; alone a 1/4 wall
+Abstruse Archaic | pu=3 ps=5 needs=colorless | audit: 4/5 3/5 (was 3/4); n=5; met: copies colorless triggers each turn; alone a 4-mana 3/4 vigilance
+Awakened Amalgam | pu=1 ps=4 needs=has:land+not:basic supn=5 | audit: 1/3 1/4 (was 2/2); n=5; met: 4-mana 4/4+; alone a 2/2
+Chrome Steed | pu=1 ps=4 needs=artifacts supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: 4-mana 4/4; alone a 2/2 for 4 common
+Walker of the Wastes | pu=1 ps=4 needs=colorless-mana | audit: 3/5 1/4 (was 3/4); n=3; met: 5-mana 4/4 trample; alone uncastable without colorless mana
+Altar Golem | pu=3 ps=5 needs=creatures,tokens supn=7 | audit: 2/4 3/5 (was 3/4); n=7; met: huge trampler; alone a slow big body
+Gate Colossus | pu=1 ps=5 needs=has:gate supn=5 | audit: 2/5 1/5 (was 2/4); n=5; met: cheap evasive 8/8; alone uncastable
+Bone Splinters | pu=3 ps=6 needs=death-trigger,tokens supn=3 | audit: 3/6 3/6 (was 3/5); n=3; met: 1-mana kill for a token; alone a two-for-one costing a creature
+Lethal Throwdown | pu=3 ps=6 needs=tokens supn=3 | audit: 3/6 4/6 (was 4/6); n=3; met: 1-mana kill, cantrip with a modified fodder; alone costs a creature
+Scrounge for Eternity | pu=3 ps=5 needs=graveyard supn=3 | audit: 3/5 3/5 (was 4/5); n=3; met: reanimate a 5-drop off fodder plus Lander; alone costs a creature
+Blood Divination | pu=3 ps=5 needs=death-trigger,tokens supn=3 | audit: 3/5 3/5 (was 3/4); n=3; met: draw three off fodder; alone costs a creature
+Devouring Greed | pu=1 ps=4 needs=tribe-spirit supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: big drain; alone 4 mana drain 2
+Mandate of Abaddon | pu=4 ps=7 needs=big-creatures supn=3 | audit: 5/7 4/7 (was 4/6); n=3; met: 4-mana one-sided wrath beside a big creature; alone kills only smaller things than a mid body
+Revenge of the Rats | pu=3 ps=6 needs=graveyard supn=5 | audit: 3/6 4/6 (was 3/5); n=5; met: many tokens twice; alone a few Rats
+Eliminate the Competition | pu=2 ps=6 needs=tokens supn=5 | audit: 2/6 2/6 (was 3/5); n=5; met: trade tokens for real creatures; alone card-neutral at best
+Corrupt | pu=4 ps=6 needs=devotion-B | audit: 4/6 4/6 (was 5/6); n=7; met: drain-kill anything; alone 3 or 4 damage for 6
+Warhost's Frenzy | pu=3 ps=5 needs=creatures,tokens | audit: 3/5 3/4 (was 3/4); n=7; met: team pump drawing on deaths; alone a decent alpha strike trick
+Treacherous Greed | pu=4 ps=6 needs=death-trigger,tokens supn=3 | audit: 4/6 3/5 (was 3/5); n=3; met: draw three drain three off a token; alone costs an attacker
+Strength of Solidarity | pu=1 ps=4 needs=tribe-cleric|rogue|warrior|wizard supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: three or four counters for G; alone one or two
+Inspiring Call | pu=1 ps=5 needs=counters supn=5 | audit: 1/5 2/5 (was 2/4); n=5; met: draw three and protect the team; alone does little
+Roar of Challenge | pu=2 ps=5 needs=big-creatures supn=3 | audit: 2/5 3/5 (was 3/4); n=3; met: indestructible lure that wipes their blockers; alone a risky lure
+Undercity Upheaval | pu=2 ps=5 needs=graveyard supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: many counters spread around; alone a couple of counters
+Nissa's Encouragement | pu=1 ps=4 needs=card:Nissa,_Genesis_Mage supn=1 | audit: 1/4 1/3 (was 2/4); n=1; met: fetches a planeswalker and a fatty; alone a Forest
+Seasons Past | pu=4 ps=6 needs=graveyard supn=5 | audit: 4/6 4/6 (was 5/6); n=5; met: regrow your best spells; alone returns a few cards
+Snarl Song | pu=2 ps=5 needs=multicolor supn=5 | audit: 2/5 2/4 (was 3/4); n=5; met: two 5/5s plus life; alone two 2/2s for 6
+Overwhelm | pu=3 ps=6 needs=creatures,tokens supn=7 | audit: 4/6 3/6 (was 3/5); n=7; met: cheap team +3/+3; alone a 7-mana pump
+Mutational Advantage | pu=1 ps=4 needs=counters supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: protects your countered team and proliferates; alone a narrow trick
+Bring to Light | pu=2 ps=6 needs=multicolor supn=5 | audit: 2/6 2/5 (was 3/5); n=5; met: free cast of a 4- or 5-mana card; alone fetches a 2-drop
+Heartfire | pu=3 ps=6 needs=death-trigger,tokens supn=3 | audit: 3/6 3/6 (was 4/5); n=3; met: 2-mana 4 damage anywhere for a token; alone costs a creature
+Increasing Vengeance | pu=1 ps=4 needs=spells | audit: 1/4 2/4 (was 2/4); n=5; met: copies a spell twice later; alone needs a spell
+Reiterate | pu=1 ps=4 needs=spells supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: buyback copy engine; alone needs a spell
+Incendiary Sabotage | pu=1 ps=5 needs=artifacts supn=3 | audit: 2/5 1/5 (was 3/5); n=3; met: 4-mana instant sweeper for 3; alone usually uncastable
+Repeated Reverberation | pu=1 ps=4 needs=spells supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: triple a spell; alone needs a spell
+Disaster Radius | pu=4 ps=7 needs=big-creatures | audit: 4/7 5/7 (was 4/6); n=5; met: one-sided wrath; alone a 7-mana partial sweep
+Dragonstorm | pu=1 ps=4 needs=tribe-dragon supn=1 | audit: 1/4 1/3 (was 2/4); n=1; met: 9-mana Dragon tutor into play; alone does nothing
+Beacon Bolt | pu=3 ps=6 needs=spells supn=7 | audit: 3/6 4/6 (was 3/5); n=7; met: big removal with jump-start; alone small damage
+Firemind's Foresight | pu=2 ps=5 needs=has:instant | audit: 2/5 3/5 (was 3/5); n=5; met: tutor three instants; alone expensive
+Mystical Tutor | pu=2 ps=4 needs=spells | audit: 2/4 3/4 (was 4/5); n=5; met: finds your best spell; alone card disadvantage
+Splash Portal | pu=1 ps=4 needs=tribe-bird|frog|otter|rat,etb supn=3 | audit: 1/4 1/3 (was 2/4); n=3; met: flicker an ETB and draw; alone weak flicker
+Flash | pu=2 ps=5 needs=etb supn=3 | audit: 2/5 3/5 (was 3/5); n=3; met: cheap ETB or fatty; alone weak
+Reshape | pu=1 ps=4 needs=artifacts supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: trade an artifact for a better one; alone costly
+Call to Mind | pu=2 ps=4 needs=spells | audit: 2/4 2/4 (was 3/4); n=5; met: regrow your best removal; alone a 3-mana card-neutral regrowth
+Circular Logic | pu=2 ps=4 needs=graveyard supn=5 | audit: 2/4 3/4 (was 3/4); n=5; met: hard counter late; alone a soft counter
+Forging the Anchor | pu=1 ps=4 needs=artifacts supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: draw two or three artifacts; alone whiffs
+March of Progress | pu=1 ps=5 needs=has:artifact+creature supn=5 | audit: 1/5 1/4 (was 2/4); n=5; met: copies one or all artifact creatures; alone no target
+Anchor to Reality | pu=2 ps=5 needs=equipment,vehicles supn=1 | audit: 2/5 1/4 (was 1/3); n=1; met: tutors your best Equipment into play; alone costs a creature
+Shape Anew | pu=1 ps=4 needs=artifacts supn=5 | audit: 2/4 1/4 (was 1/3); n=5; met: upgrade a token into a bomb; alone often no target
+Board the Weatherlight | pu=1 ps=4 needs=artifacts supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: finds a historic card; alone often whiffs
+Contractual Safeguard | pu=2 ps=5 needs=counters supn=5 | audit: 2/5 3/5 (was 2/4); n=5; met: spreads counters across the team; alone shield counter
+For the Emperor! | pu=3 ps=5 needs=creatures,tokens | audit: 3/5 3/5 (was 4/5); n=7; met: wide alpha lifelink; alone a pump
+Gather the White Lotus | pu=3 ps=6 needs=devotion-W | audit: 3/6 4/6 (was 4/5); n=7; met: many tokens and scry; alone three or four 1/1s
+Repair and Recharge | pu=1 ps=4 needs=artifacts | audit: 1/4 1/3 (was 2/4); n=3; met: reanimate an artifact plus ramp; alone often no target
+Devout Invocation | pu=5 ps=8 needs=creatures,tokens supn=7 | audit: 5/8 5/8 (was 5/7); n=7; met: many 4/4 fliers; alone two or three
+Shrieking Affliction | pu=1 ps=4 needs=opp-discard | audit: 1/4 2/4 (was 2/4); n=5; met: 3 life per turn; alone rare trigger
+Promise of Aclazotz // Foul Rebirth | pu=3 ps=6 needs=tokens supn=5 | audit: 3/6 4/6 (was 4/5); n=5; met: 4/3 flier plus populate engine; alone costs a creature
+Blowfly Infestation | pu=1 ps=4 needs=minus-counters supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: chain counter removal; alone rare
+Faith of the Devoted | pu=1 ps=5 needs=discard supn=7 | audit: 1/4 1/5 (was 2/4); n=7; met: drain per discard; alone blank
+The Book of Vile Darkness | pu=1 ps=4 needs=pays-life supn=7 | audit: 1/4 1/3 (was 2/4); n=7; met: a Zombie most turns; alone nothing
+Cryptcaller Chariot | pu=4 ps=7 needs=discard supn=7 | audit: 4/7 4/6 (was 5/7); n=7; met: 5/5 menace vehicle making Zombies; alone a crew-2 5/5
+Discreet Retreat | pu=1 ps=5 needs=tribe-assassin|mercenary|pirate|rogue|warlock supn=7 | audit: 1/5 1/4 (was 2/4); n=7; met: ramp plus draw per turn; alone useless
+Lashwrithe | pu=4 ps=7 needs=devotion-B | audit: 4/7 4/6 (was 5/6); n=7; met: huge living weapon; alone a 4/4 or so
+Liliana of the Dark Realms | pu=4 ps=7 needs=devotion-B | audit: 4/7 5/7 (was 6/7); n=7; met: land engine with huge pump or kill; alone a decent walker
+Autumnal Gloom // Ancient of the Equinox | pu=2 ps=5 needs=graveyard supn=5 | audit: 2/5 3/5 (was 3/5); n=5; met: hexproof trampler; alone a mill engine
+Tyvar Kell | pu=5 ps=7 needs=tribe-elf supn=5 | audit: 5/7 6/7 (was 4/6); n=5; met: Elf ramp and pump; alone a token-making walker
+Rakdos Riteknife | pu=2 ps=5 needs=sacrifice-fodder,tokens,death-trigger | audit: 1/4 2/5 (was 2/4); n=5; met: sacrifice fodder to grow it, then edict several permanents; alone costs real creatures
+Etherium Astrolabe | pu=1 ps=4 needs=artifacts | audit: 1/4 1/3 (was 2/4); n=5; met: instant artifact-to-card engine; alone nothing to sacrifice
+Lunar Convocation | pu=2 ps=5 needs=lifegain supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: drains and Bats each turn; alone a pay-life draw engine
+Point the Way | pu=1 ps=3 needs=drain supn=7 | audit: 1/3 1/3 (was 2/3); n=7; met: fetch several lands; alone small ramp
+Stocking the Pantry | pu=1 ps=4 needs=counters supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: draws per counter turn; alone blank
+Birthing Ritual | pu=3 ps=6 needs=creatures,tokens supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: creature chain each turn; alone slow
+Ooze Garden | pu=1 ps=4 needs=big-creatures supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: sorcery-speed outlet turning dying-for-value creatures into same-size Oozes; alone it trades a creature for an equal token
+Ozolith, the Shattered Spire | pu=3 ps=6 needs=counters | audit: 4/6 3/6 (was 3/5); n=7; met: extra counters; alone a counter engine
+Gaea's Anthem | pu=3 ps=5 needs=tokens | audit: 3/5 3/5 (was 4/5); n=5; met: +1/+1 to a wide token board; alone a 3-mana anthem on three creatures
+Growing Rites of Itlimoc // Itlimoc, Cradle of the Sun | pu=3 ps=5 needs=creatures | audit: 3/5 4/5 (was 4/5); n=5; met: creature selection that flips into a Cradle; alone a 3-mana look-at-four card
+High Score | pu=3 ps=6 needs=counters,big-creatures supn=5 | audit: 4/6 3/6 (was 3/5); n=5; met: extra counters and a card each turn; alone a 3-mana enchantment that sometimes draws
+Howling Moon | pu=1 ps=4 needs=tribe-wolf|werewolf supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: +2/+2 each combat on a Wolf; alone does nothing
+Overwhelming Instinct | pu=2 ps=5 needs=creatures,tokens | audit: 2/5 2/4 (was 2/4); n=5; met: draw a card most attacks in a go-wide deck; alone three attackers is uncommon
+Puca's Covenant | pu=1 ps=4 needs=counters supn=5 | audit: 1/4 2/4 (was 1/3); n=5; met: regrowth whenever a countered creature dies; alone almost never triggers
+Lost in the Woods | pu=1 ps=3 needs=devotion-G supn=5 | audit: 1/3 1/3 (was 2/3); n=5; met: fogs an attacker four times in ten in mono-green; alone two in ten
+Perilous Forays | pu=1 ps=3 needs=tokens | audit: 1/3 1/3 (was 2/3); n=5; met: sacrifice outlet that ramps; alone costs creatures for lands
+In Residence | pu=1 ps=4 needs=legendary supn=1 | audit: 1/4 1/4 (was 2/4); n=1; met: tutors a legend to attack with haste each turn; alone no target
+Break Through the Line | pu=3 ps=5 needs=saboteur,has:creature+pow<=2 | audit: 3/5 2/4 (was 2/4); n=5; met: unblockable hasty saboteurs each turn; alone still a reach engine for small creatures
+Dowsing Device // Geode Grotto | pu=1 ps=4 needs=artifacts supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: haste pumps and a land; alone a near-blank 2-drop
+Impact Tremors | pu=2 ps=5 needs=creatures,tokens supn=7 | audit: 2/5 2/4 (was 2/4); n=7; met: ping per token; alone a ping per creature
+Lasting Tarfire | pu=1 ps=4 needs=counters supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: 2 damage most end steps; alone rarely triggers
+Legion Extruder | pu=4 ps=6 needs=artifacts supn=5 | audit: 4/6 4/6 (was 5/6); n=5; met: Golem factory from spare artifacts; alone a 2-mana shock
+Saheeli's Lattice // Mastercraft Raptor | pu=3 ps=5 needs=tribe-dinosaur | audit: 3/5 3/5 (was 4/5); n=5; met: draw-two loot plus a huge crafted Raptor; alone a 2-mana loot
+Frontline Heroism | pu=2 ps=6 needs=heroic supn=7 | audit: 2/5 2/6 (was 3/5); n=7; met: every targeting spell copied plus a haste token; alone a 3-mana 1/1 haste
+Furious Rise | pu=2 ps=5 needs=big-creatures supn=3 | audit: 2/5 3/5 (was 2/4); n=3; met: extra card every turn; alone triggers sometimes
+Koth, Fire of Resistance | pu=4 ps=6 needs=devotion-R supn=5 | audit: 4/6 4/6 (was 5/6); n=5; met: big removal and emblem; alone modest
+Memorial Vault | pu=1 ps=4 needs=artifacts supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: impulse draw engine; alone blank
+Improbable Alliance | pu=2 ps=5 needs=extra-draw supn=7 | audit: 2/5 2/5 (was 3/5); n=7; met: flier per second draw; alone a looter
+Sorcerer Class | pu=3 ps=6 needs=spells supn=7 | audit: 3/6 3/6 (was 4/6); n=7; met: spell ramp and burn; alone a 2-mana loot
+Saheeli, Sublime Artificer | pu=2 ps=5 needs=noncreature supn=7 | audit: 2/5 3/5 (was 3/5); n=7; met: Servo per spell; alone few tokens
+Fighter Class | pu=2 ps=5 needs=equipment supn=1 | audit: 1/4 2/5 (was 3/5); n=1; met: tutors Equipment, cheap equips; alone little
+Path of Mettle // Metzali, Tower of Triumph | pu=3 ps=6 needs=has:creature+first_strike supn=5 | audit: 3/5 3/6 (was 4/5); n=5; met: small sweeper that flips into a land that drains and kills attackers; alone a symmetric ping
+Artificer Class | pu=2 ps=6 needs=artifacts supn=5 | audit: 2/5 2/6 (was 3/5); n=5; met: cheaper artifacts, an artifact tutor, a copy every end step; alone a near-blank enchantment
+Romulan Bird-of-Prey | pu=3 ps=5 needs=noncreature supn=7 | audit: 3/5 4/5 (was 2/4); n=7; met: quick 4/4 flier; alone stations slowly
+Mirrodin Besieged | pu=2 ps=5 needs=artifacts supn=7 | audit: 3/5 2/5 (was 2/4); n=7; met: Myr per artifact; alone a looter enchantment
+Efficient Construction | pu=1 ps=5 needs=artifacts supn=7 | audit: 1/4 1/5 (was 2/4); n=7; met: Thopter per artifact; alone nothing
+Five Hundred Year Diary | pu=1 ps=4 needs=clues supn=5 | audit: 2/4 1/4 (was 2/3); n=5; met: big blue mana with Clues; alone a tapped 4-mana Clue
+Teferi's Ageless Insight | pu=1 ps=4 needs=card-draw supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: doubles extra draws; alone blank
+The Antiquities War | pu=1 ps=5 needs=artifacts | audit: 1/5 1/5 (was 2/4); n=5; met: finds two artifacts and makes 5/5s; alone blank
+Dovin's Acuity | pu=2 ps=5 needs=has:instant supn=7 | audit: 2/4 2/5 (was 3/4); n=7; met: repeatable draw and lifegain; alone overcosted cantrip
+Stormcaller's Boon | pu=3 ps=5 needs=tokens supn=5 | audit: 3/5 4/5 (was 4/5); n=5; met: cascade then mass flying alpha strike; alone a cascade
+Knowledge Is Power | pu=2 ps=5 needs=extra-draw supn=7 | audit: 3/5 2/5 (was 2/4); n=7; met: big team pump; alone +1/+1 on your turn
+Hoofprints of the Stag | pu=2 ps=5 needs=extra-draw supn=7 | audit: 3/5 2/5 (was 2/4); n=7; met: a 4/4 flier every couple of turns; alone a slow token engine
+Sanctuary Lockdown | pu=2 ps=5 needs=tribe-human | audit: 2/5 3/5 (was 2/4); n=5; met: Human anthem and tapper; alone a few Humans
+Glacial Plating | pu=1 ps=4 needs=has:land+snow supn=5 | audit: 1/4 1/3 (was 2/3); n=5; met: growing +3/+3 steps paid with snow; alone dies to upkeep fast
+Leyline Binding | pu=5 ps=7 needs=multicolor supn=5 | audit: 5/7 6/7 (was 6/7); n=5; met: one-mana flash exile anything; alone four-mana flash Oblivion Ring
+Multiclass Baldric | pu=1 ps=4 needs=tribe-cleric|rogue|warrior|wizard supn=5 | audit: 1/4 1/4 (was 2/4); n=5; met: keywords on equipped; alone blank
+Adaptive Omnitool | pu=2 ps=5 needs=artifacts supn=5 | audit: 2/5 2/5 (was 3/5); n=5; met: big pump and digs artifacts; alone small
+Idol of Oblivion | pu=2 ps=6 needs=tokens supn=7 | audit: 2/5 2/6 (was 3/5); n=7; met: 2-mana draw a card every turn; alone a slow 10/10 for ten total mana
+Mechtitan Core | pu=2 ps=5 needs=has:artifact+creature supn=5 | audit: 2/5 2/5 (was 3/4); n=5; met: Mechtitan; alone a 2/4 vehicle
+Shadowed Caravel | pu=1 ps=4 needs=explore supn=7 | audit: 1/4 2/4 (was 2/4); n=7; met: grows; alone a 2/2 crew 2
+Desecrated Tomb | pu=1 ps=4 needs=graveyard supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: Bat per exit; alone rare
+Inspiring Statuary | pu=1 ps=4 needs=artifacts | audit: 1/4 1/4 (was 2/4); n=5; met: improvise everywhere; alone blank
+Brass Infiniscope | pu=2 ps=4 needs=x-spells supn=5 | audit: 2/4 2/4 (was 3/4); n=5; met: draws; alone a rock
+Mirrormind Crown | pu=1 ps=5 needs=tokens | audit: 1/4 1/5 (was 2/4); n=7; met: copies best creature; alone does nothing
+Nightmare Lash | pu=3 ps=5 needs=devotion-B supn=5 | audit: 4/5 3/5 (was 3/4); n=5; met: big pump; alone modest
+Panharmonicon | pu=1 ps=4 needs=etb supn=7 | audit: 1/4 1/4 (was 2/4); n=7; met: doubles enters; alone blank
+Slate of Ancestry | pu=2 ps=5 needs=creatures | audit: 2/5 2/4 (was 3/4); n=5; met: draws many; alone a few
+Cryptic Gateway | pu=1 ps=4 needs=tribe-any | audit: 1/4 1/4 (was 2/4); n=5; met: cheats tribal creatures each turn; alone rarely shares types
+Staff of Eden, Vault's Key | pu=1 ps=4 needs=legendary supn=5 | audit: 1/4 2/4 (was 2/4); n=5; met: reanimates a legend and draws; alone often no target
+Mogis, God of Slaughter | supn=5 | audit: support level 5 (counts them); scores stand
+Be'lakor, the Dark Master | supn=5 | audit: support level 5 (counts them); scores stand
+Kinetic Augur | supn=7 | audit: support level 7 (needs a steady flow); scores stand
+Optimization Annex | supn=5 | audit: support level 5 (counts them); scores stand
+Trawler Drake | supn=7 | audit: support level 7 (needs a steady flow); scores stand
+Living Lore | supn=7 | audit: support level 7 (needs a steady flow); scores stand
+Robaran Mercenaries | supn=3 | audit: support level 3 (needs one at a time); scores stand
