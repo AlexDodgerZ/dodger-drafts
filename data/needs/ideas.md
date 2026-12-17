@@ -1,6 +1,6 @@
 # Readers' ideas: what became of each
 
-626 ideas on 1393 cards. Resolved to something the engine can match: 1147 cards. Known and not sayable yet: 116 cards. Not looked at: 130 cards.
+626 ideas on 1393 cards. Resolved to something the engine can match: 1138 cards. Known and not sayable yet: 125 cards. Not looked at: 130 cards.
 
 ## Not looked at (add a line to data/needs/idea-map.txt)
 
@@ -121,15 +121,6 @@
 
 ## Resolved, but fewer than three cards supply it (the expression is wrong, or the pool cannot support the card)
 
-- `incubator tokens` -> `has:card+incubator_token`: 0 suppliers (Attentive Skywarden)
-- `creatures with banding` -> `has:creature+banding`: 2 suppliers (Chatzuk, Mighty Guitarist)
-- `eldrazi spawn makers` -> `has:card+eldrazi_spawn_token|eldrazi_scion_token`: 0 suppliers (Hand of Emrakul)
-- `sphere or locus lands` -> `has:sphere|locus`: 0 suppliers (Monument to Perfection)
-- `incubate` -> `has:card+incubator_token`: 0 suppliers (Norn's Inquisitor)
-- `incubator token makers` -> `has:card+incubator_token`: 0 suppliers (Seedpod Caretaker)
-- `banding` -> `has:creature+banding`: 2 suppliers (Shelkin Brownie)
-- `contraptions` -> `has:contraption`: 0 suppliers (Steamflogger Boss)
-- `phasing creatures` -> `has:creature+phasing`: 1 suppliers (Time and Tide)
 
 ## Not sayable yet (each is a property the supply side lacks)
 
@@ -163,15 +154,18 @@
 - blink or bounce own creatures (1): Aang, Airbending Master
 - blue permanents to sacrifice (1): Abjure
 - many card types (1): April O'Neil, Hacktivist
+- incubator tokens (1): Attentive Skywarden
 - creatures that deal damage by tapping (1): Basilisk Collar
 - creatures of varied power (1): Celebrate the Harvest
 - mountains in a white deck (1): Chained to the Rocks
+- creatures with banding (1): Chatzuk, Mighty Guitarist
 - discard payoffs (1): Creeping Dread
 - enchantment sacrifice outlets (1): Disturbing Mirth
 - poison payoffs (1): Dune Mover
 - nonred spells (1): Dwarven Patrol
 - artifact payoffs (1): Encroaching Mycosynth
 - sources that deal exactly 1 damage (1): Ghyrson Starn, Kelermorph
+- eldrazi spawn makers (1): Hand of Emrakul
 - enchantment sacrifice (1): Hatching Plans
 - ways to sacrifice your artifacts (1): Helvault
 - exiling cards from your hand (1): Hero of Bretagard
@@ -180,19 +174,25 @@
 - exiling cards from your library or graveyard (1): Laelia, the Blade Reforged
 - varied card types (1): Mindwrack Demon
 - exiling your own cards (1): Misthollow Griffin
+- sphere or locus lands (1): Monument to Perfection
 - multi-type cards (1): Mount Velus Manticore
 - payoffs that count artifacts (1): Myr Landshaper
+- incubate (1): Norn's Inquisitor
 - 1-damage pings each turn (1): Ob Nixilis, Captive Kingpin
 - nongreen spells (1): Questing Druid // Seek the Beast
 - phyrexian mana spells (1): Rage Extractor
 - ways to exile cards from your graveyard (1): Rakshasa Vizier
 - making the opponent draw cards (1): Razorkin Needlehead
+- incubator token makers (1): Seedpod Caretaker
+- banding (1): Shelkin Brownie
 - a swamp (1): Slavering Nulls
+- contraptions (1): Steamflogger Boss
 - sacrificing artifacts (1): Suspicious Detonation
 - flicker own creatures (1): Taeko, the Patient Avalanche
 - monocolored permanents (1): Tarnation Vista
 - tax effects (1): Tax Taker
 - edict effects (1): Tergrid, God of Fright // Tergrid's Lantern
+- phasing creatures (1): Time and Tide
 - varied creature types (1): Valiant Changeling
 - islands or mountains (1): Wand of the Elements
 - creatures that trigger on being dealt damage (1): Wayta, Trainer Prodigy

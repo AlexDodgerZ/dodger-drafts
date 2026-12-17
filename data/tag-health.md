@@ -4,9 +4,7 @@
 
 ## Needs with no source at all (the payoff can never be supported)
 
-- `has:card+incubator_token`: needed by Attentive Skywarden; Norn's Inquisitor; Seedpod Caretaker, no card in the pool satisfies it
 - `card:TARDIS`: needed by The First Doctor, no card in the pool satisfies it
-- `has:card+eldrazi_spawn_token|eldrazi_scion_token`: needed by Hand of Emrakul, no card in the pool satisfies it
 - `has:creature+level`: needed by Champion's Drake, no card in the pool satisfies it
 
 ## Needs with too few sources to draft around (under 15, or under 8 for a creature type)
