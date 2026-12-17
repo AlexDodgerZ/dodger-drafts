@@ -194,7 +194,7 @@ Copies of all of them are in `skills/`. Agents working inside a cycle read those
 
 ## Change budget
 
-A tag Alex asks for by name, and a batch of score changes he approved as a rule, do not count against these limits (cycle 019: his five tags, and the 388 wider gaps from the rule he agreed to). One cycle may change at most 300 cards through `data/fixes/`, add at most 8 tags (5 until cycle 013; raised when Alex asked for more tags and synergy tracking), and ship at most 1 offer-logic change. Bigger moves go to Alex as a decision in the cycle report.
+A tag Alex asks for by name, and a batch of score changes he approved as a rule, do not count against these limits (cycle 019: his five tags, and the 356 wider gaps from the rule he agreed to). One cycle may change at most 300 cards through `data/fixes/`, add at most 8 tags (5 until cycle 013; raised when Alex asked for more tags and synergy tracking), and ship at most 1 offer-logic change. Bigger moves go to Alex as a decision in the cycle report.
 
 ## Scores without Alex grading
 

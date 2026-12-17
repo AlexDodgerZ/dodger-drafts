@@ -32,6 +32,8 @@ How the first gap audit went (`gaps-001`, 17 Dec 2026; 2,110 cards and 13 of Ale
 
 **Calibration cards.** Put about eight of Alex's own scored cards (`data/overrides/`, ones the docs do not quote) into each queue. `tools/rescore_sheet.py` lists them like any other card; strike the reference lines that show them with his scores before the panel reads the sheet. Afterwards compare the panel's medians with his numbers and report the average distance. Their fix lines are skipped on the rebuild, since his scores always win. Do not pick cards the panel brief names with their scores (the Power Nine): the panel reads them off the brief, and they flatter the measure (cycle 015: five Moxen matched exactly; on the other eleven cards the panels were 1.1 off unsupported and 0.5 supported).
 
+**A habit in the brief stops where Alex's words stop.** Three panelists who read the same sentence agree with it, so a lesson worded more strongly than he said it comes back as a unanimous vote. In cycle 019 his note on Feral Krushok ("Should be a 1 or 2", a five-mana 5/4 with no text) went into the brief as "plain bodies are 1 to 3, never 4", and the panel put Watchwolf and Gigantosaurus at 3, all three votes equal. Write a habit as his fixed points with the cards and numbers he gave, say what they imply for the cards next to them and no further, and read the first twenty lines of the result before applying: a block of identical votes on cards better than his fixed point is the brief talking. When that happens, discard those votes, correct the wording and run those cards again as their own sheet; it takes five minutes.
+
 ## 2. Make the sheet
 
 ```
