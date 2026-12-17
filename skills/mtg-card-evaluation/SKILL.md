@@ -125,8 +125,9 @@ like 9 ways of getting artifacts in your deck (whether those are actual artifact
 cards that can become artifacts like Inkmoth Nexus). But that calculation is based on the metalcraft threshold being
 three." So a card whose text needs K of something at the same moment (Metalcraft and Coven are 3; "if you control four
 or more") has the level **n = 3 × K**: 6 for two, 9 for three, 12 for four, capped at 15. Its unsupported score is the
-card with the threshold unmet, because a deck not drafted for it almost never gets there. A graveyard that has to
-reach a size (threshold, delirium, "seven or more cards in your graveyard") is a steady flow of ways to fill it: 7.
+card with the threshold unmet, because a deck not drafted for it almost never gets there. A count of lands is not such a
+threshold: every deck reaches it by playing. A graveyard that has to reach a size (threshold, delirium, "seven or more
+cards in your graveyard") is a steady flow of ways to fill it: 7.
 
 Two notes. Things every deck has many of keep their own counts: a card that wants a flow of *creatures* wants twelve,
 not seven; instants and sorceries, six or seven. And devotion and "a creature of each color" are levels of their own
