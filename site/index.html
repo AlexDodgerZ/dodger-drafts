@@ -78,6 +78,12 @@ aside h2{margin-bottom:8px}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;border-radius:0;min-height:40px;padding:0 12px;font-weight:600}
 .seg button[aria-pressed=true]{background:var(--accent);color:var(--accent-ink)}
+.slot{display:flex;flex-direction:column;gap:6px;min-width:0;position:relative}.slot .card{flex:1}
+.seg.dest{display:flex}.seg.dest button{flex:1;min-height:34px;padding:0 6px;font-size:13px;background:transparent;color:var(--mute)}
+.seg.dest button[aria-pressed=true]{background:color-mix(in srgb,var(--accent) 22%,transparent);color:var(--ink)}
+.slot.out .seg.dest button[aria-pressed=true]{background:var(--ink);color:var(--panel)}
+.slot.out .card{opacity:.6;filter:grayscale(.6);border-style:dashed}
+.slot.out::after{content:"To sideboard";position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;background:var(--ink);color:var(--panel);font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;pointer-events:none}
 .zone{margin-top:14px}
 .zone h3{font:700 15px/1.2 Cinzel,Georgia,serif;margin:0 0 8px}
 .zone h3 span{font:600 13px "Source Sans 3",system-ui,sans-serif;color:var(--mute);margin-left:6px}
@@ -118,7 +124,7 @@ textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .fbl button{min-height:32px;padding:0 10px;font-size:13px}
 label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mute);min-height:44px}
 @media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}aside{position:static}}
-@media(max-width:600px){.bundle{grid-template-columns:minmax(0,1fr)}.cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.cards .card{scroll-snap-align:start}.take{width:100%}}
+@media(max-width:600px){.bundle{grid-template-columns:minmax(0,1fr)}.cards{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.cards .slot{scroll-snap-align:start}.take{width:100%}}
 </style>
 </head>
 <body>
@@ -141,6 +147,8 @@ import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepare
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
 let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false, howOpen = false;
+// Cards on offer the player has marked to go straight to the sideboard if their bundle is taken ("<bundle>:<card id>").
+const toSide = new Set();
 let sortMode = "mv";
 let VER = "dev", flagOpen = null, fbMsg = "", whyOpen = new Set();
 const REPO = "AlexDodgerZ/dodger-drafts";
@@ -217,7 +225,8 @@ function renderTracker() {
         <li>Move a card to the <b>sideboard</b> to say "I'm not playing this". From your next pick on, the draft stops feeding that card's color and stops bringing cards to support it. Move it back and it counts again.</li>
         <li>Examples: bench your two green cards and green stops coming. Bench a three-color card and its third color stops being offered. Bench the one Dragon payoff you gave up on and the Dragons stop.</li>
         <li>The three bundles in front of you never change when you move cards. What you bench now shapes the offer you get <b>after</b> you take a bundle.</li>
-        <li>New picks always land in the main deck. "Suggest a build" moves cards to the sideboard too, so it steers the same way.</li>
+        <li>Under each card on offer, choose <b>Main deck</b> or <b>Sideboard</b> before you take the bundle. A card you send straight to the sideboard never counts toward your next offer. Cards go to the main deck unless you say otherwise.</li>
+        <li>"Suggest a build" moves cards to the sideboard too, so it steers the same way.</li>
         <li>A card in your sideboard is still yours and is never offered again. "Why these three?" says when cards were benched for an offer.</li></ul></details>`}</div>
       <div class="trk-ctl"><span class="seg" role="group" aria-label="Sort"><button data-sort="mv" aria-pressed="${sortMode === "mv"}">Mana value</button><button data-sort="pick" aria-pressed="${sortMode === "pick"}">Pick order</button></span>
       <button id="suggest">Suggest a build</button></div></div>
@@ -378,15 +387,20 @@ function whyBundle(x) {
   const more = (label, list) => (list && list.length ? `<div class="wl"><i>${label}</i> ${esc(list.join("; "))}.</div>` : "");
   return `<div class="why"><p>${esc(x.lead)}</p><ul>${x.cards.map((c) => `<li><b>${esc(c.name)}</b>: ${esc(c.why.join("; "))}.${more("With your pool:", c.links)}${more("Could start a thread:", c.opens)}</li>`).join("")}</ul></div>`;
 }
+function takeLabel(b, i) {
+  const n = b.cards.filter((c) => toSide.has(i + ":" + c.id)).length;
+  return "Take these 3" + (n ? ` · ${n} to sideboard` : "");
+}
 function renderOffer() {
   const offer = st.offers[st.offers.length - 1];
   const why = whyOpen.size ? explainOffer(st, offer) : null;
   $("status").textContent = `Pick ${st.pick + 1} of ${st.cfg.picks} · seed ${st.seed}`;
   const flagged = new Set(notes().filter((n) => n.seed === st.seed && n.pick === st.pick + 1).map((n) => n.bundle || "pick"));
   $("main").innerHTML = offer.bundles.map((b, i) => `<section class="bundle" aria-label="Bundle ${i + 1}">
-      <div><div class="cards">${b.cards.map((c) => card(c)).join("")}</div>
+      <div><div class="cards">${b.cards.map((c) => { const out = toSide.has(i + ":" + c.id); return `<div class="slot${out ? " out" : ""}" data-slot="${i}:${esc(c.id)}">${card(c)}
+          <span class="seg dest" role="group" aria-label="Where ${esc(c.name)} goes if you take this bundle"><button data-dest="${i}:${esc(c.id)}" data-to="main" aria-pressed="${!out}">Main deck</button><button data-dest="${i}:${esc(c.id)}" data-to="side" aria-pressed="${out}">Sideboard</button></span></div>`; }).join("")}</div>
       ${$("scores").checked ? `<div class="note dbg">${esc(b.style)}${b.theme ? " · " + esc(b.theme) : ""}${b.splash ? " · off-color " + esc(b.splash) : ""} · value ${b.value.toFixed(0)}</div>` : ""}</div>
-      <div class="side"><button class="take" data-take="${i}">Take these 3</button>
+      <div class="side"><button class="take" data-take="${i}">${takeLabel(b, i)}</button>
         <button class="flag" data-flag="${i}" data-on="${flagged.has("ABC"[i])}">${flagged.has("ABC"[i]) ? "Flagged · edit" : "Flag"}</button>
         <button class="flag" data-why="${i}" aria-expanded="${whyOpen.has(i)}">${whyOpen.has(i) ? "Hide why" : "Why this?"}</button></div>
       ${why && whyOpen.has(i) ? whyBundle(why.bundles[i]) : ""}
@@ -394,7 +408,7 @@ function renderOffer() {
     `<div class="pickflag">${flagOpen && flagOpen.scope === "pick" ? `<section class="bundle">${flagForm("pick", null)}</section>` : `<button class="flag" data-flag="pick" data-on="${flagged.has("pick")}">${flagged.has("pick") ? "Note on this pick · edit" : "Note on this whole pick"}</button>`}
       <button class="flag" data-why="pick" aria-expanded="${whyOpen.has("pick")}">${whyOpen.has("pick") ? "Hide why" : "Why these three?"}</button>
       ${why && whyOpen.has("pick") ? `<div class="why">${why.summary.map((x) => `<p>${esc(x)}</p>`).join("")}${why.threads.length ? `<p><b>What your pool is asking for</b> (every want the engine is tracking, biggest first):</p><ul>${why.threads.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}</div>` : ""}</div>` +
-    `<p class="note">Card names open on Scryfall. Bundles are unlabeled by design; "Why this?" gives the engine's reasons for a bundle and "Why these three?" for the pick as a whole. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
+    `<p class="note">Under each card, <b>Main deck / Sideboard</b> says where it goes if you take its bundle; a card sent to the sideboard does not steer your next offer. Card names open on Scryfall. Bundles are unlabeled by design; "Why this?" gives the engine's reasons for a bundle and "Why these three?" for the pick as a whole. "Show engine scores" reveals each card's power (raw → supported, 1–10) and what kind of bundle the engine built. Data version ${esc(VER)}.</p>` +
     `<section class="tracker" id="tracker"></section>`;
   renderTracker();
 }
@@ -422,7 +436,7 @@ function deal() { st.bench = new Set(side); return nextOffer(st); }
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
-  deck = null; side = new Set(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear();
+  deck = null; side = new Set(); toSide.clear(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear();
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
   deal(); renderOffer(); renderPool();
@@ -437,9 +451,24 @@ function finish() {
 
 $("main").addEventListener("toggle", (e) => { if (e.target.classList && e.target.classList.contains("how")) howOpen = e.target.open; }, true);
 $("main").addEventListener("click", (e) => {
+  const d = e.target.closest("[data-dest]");
+  if (d && st && !isDone(st)) {
+    const key = d.dataset.dest, i = +key.split(":")[0];
+    d.dataset.to === "side" ? toSide.add(key) : toSide.delete(key);
+    for (const slot of $("main").querySelectorAll(`[data-slot="${CSS.escape(key)}"]`)) {
+      slot.classList.toggle("out", toSide.has(key));
+      for (const b of slot.querySelectorAll("[data-dest]")) b.setAttribute("aria-pressed", String((b.dataset.to === "side") === toSide.has(key)));
+    }
+    const take = $("main").querySelector(`[data-take="${i}"]`), offer = st.offers[st.offers.length - 1];
+    if (take) take.textContent = takeLabel(offer.bundles[i], i);
+    return;
+  }
   const t = e.target.closest("[data-take]");
   if (t && st && !isDone(st)) {
-    pickBundle(st, +t.dataset.take); flagOpen = null; whyOpen.clear(); saveLog();
+    // Cards marked for the sideboard go there as the bundle is taken, so they never count toward the next offer.
+    const ti = +t.dataset.take, marked = st.offers[st.offers.length - 1].bundles[ti].cards.filter((c) => toSide.has(ti + ":" + c.id));
+    pickBundle(st, ti); for (const c of marked) side.add(c.id); if (marked.length) touched = true;
+    toSide.clear(); flagOpen = null; whyOpen.clear(); saveLog();
     if (isDone(st)) finish(); else { deal(); renderOffer(); renderPool(); }
     scrollTo({ top: 0 });
     return;

@@ -8,7 +8,7 @@
 - A benched card counts for nothing, not for a little.
 - A move shapes the next offer. The offer on the table is never dealt again, so benching is not a reroll.
 - Any card in the sideboard counts as benched, however it got there: "Suggest a build" during a draft steers the same way as clicking.
-- New picks land in the main deck.
+- New picks land in the main deck unless the drafter says otherwise: under each card on offer a Main deck / Sideboard choice (Alex, 18 Dec 2026: "a button so I can scope which ones go to main and which ones go to sideboard when a pick is selected. That way I can send cards straight to sideboard without them being considered for the next offerings"; "the default \"take these 3\" should still send all to main"). A card sent straight to the sideboard never counts toward the next offer; the take button says how many are going there.
 
 **The draft log** says what was benched as each offer was dealt, so a note can be replayed for the deck the player had: a pick ends `.b.<ids>`, and `~B.<ids>` before the `S` part is the same for the offer on the table. Old logs read as before. `tools/replay_note.mjs` and `tools/playtest.mjs log` read both.
 
