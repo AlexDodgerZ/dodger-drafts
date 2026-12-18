@@ -73,6 +73,19 @@ aside h2{margin-bottom:8px}
 .grid .card.out{opacity:.45}
 .tracker{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
 .trk-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center}
+.brk{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:8px 12px}.brk summary{cursor:pointer;font-weight:700}
+.brk-row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 10px;align-items:start;padding:6px 0;border-top:1px solid var(--line)}
+.brk button{min-height:30px;padding:2px 10px;font-size:13.5px;border-radius:15px;background:transparent}.brk-t{font-weight:700;text-align:left}
+.brk-subs{display:flex;flex-wrap:wrap;gap:5px}.brk b{font-weight:800}.brk i{font-style:normal;color:var(--mute);margin-left:3px}
+@media(max-width:600px){.brk-row{grid-template-columns:minmax(0,1fr)}}
+.pfind{margin-top:12px}.pfind input{width:100%;min-height:40px;font-size:15px}.pfind code{background:color-mix(in srgb,var(--ink) 9%,transparent);border-radius:4px;padding:0 4px;font-size:.92em}
+button.linkish{border:0;background:transparent;color:var(--accent);text-decoration:underline;min-height:0;padding:0 4px;font-size:inherit;cursor:pointer}
+#zoom{position:fixed;z-index:50;display:flex;gap:8px;pointer-events:none;filter:drop-shadow(0 10px 28px rgba(0,0,0,.45))}#zoom[hidden]{display:none}
+.zface{position:relative;border-radius:16px;overflow:hidden;background:var(--panel)}.zface img{display:block;width:100%;height:100%}
+.zface .ztext{display:none;position:absolute;inset:0;min-height:0;font-size:15px;overflow:hidden}.zface .ztext .text{max-height:none;font-size:14px}.zface.noimg img{display:none}.zface.noimg .ztext{display:flex}
+.drafts{display:block}.dlist{display:grid;gap:10px;margin-top:10px}
+.drow{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center;border-top:1px solid var(--line);padding-top:10px}
+.drow .pip{margin-right:2px}.dctl{display:flex;flex-wrap:wrap;gap:6px}.dctl button{min-height:36px;padding:0 12px;font-size:14px}.dname input{min-height:36px;width:min(320px,60vw)}
 .how{margin-top:6px;font-size:.9rem}.how summary{cursor:pointer;color:var(--accent,inherit);text-decoration:underline}.how ul{margin:6px 0 0 18px;display:grid;gap:4px}
 .trk-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
@@ -133,6 +146,7 @@ label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mut
   <div class="ctl">
     <a href="./audit.html" style="color:var(--accent);font-size:14px;font-weight:600">Card audit</a>
     <label class="tog"><input type="checkbox" id="scores" style="width:auto;min-height:0"> Show engine scores</label>
+    <button id="mydrafts">My drafts</button>
     <input id="seed" inputmode="numeric" aria-label="Seed">
     <button id="go">New draft</button>
   </div>
@@ -161,7 +175,7 @@ function needText() {
   textLoading = true;
   fetch("./cards-text.json").then((r) => r.json()).then((t) => { TEXT = t; rerender(); }).catch(() => {});
 }
-function rerender() { if (!st) return; if (isDone(st)) renderDeck(); else renderOffer(); renderPool(); }
+function rerender() { if (!st) return; if (view === "drafts") { renderDrafts(); return; } if (isDone(st)) renderDeck(); else renderOffer(); renderPool(); }
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 
 function frame(c) { return c.land ? "L" : c.colors.length === 0 ? "C" : c.colors.length > 1 ? "M" : c.colors[0]; }
@@ -198,16 +212,16 @@ function mini(c, inSide) {
     (src ? `<img class="art" src="${esc(src)}" alt="${esc(c.name)}" loading="lazy">` : "") +
     `<span class="mf"><b>${esc(c.name)}</b>${esc((c.cost || "").split(" // ")[0])}<br>${esc(c.type)}</span></button>`;
 }
-function zone(title, cards, inSide) {
+function zone(title, cards, inSide, of = null) {
   let body;
-  if (!cards.length) body = `<div class="empty">${inSide ? "Click a card in your main deck to move it here." : "Your picks land here."}</div>`;
+  if (!cards.length) body = `<div class="empty">${of ? "No cards here match." : inSide ? "Click a card in your main deck to move it here." : "Your picks land here."}</div>`;
   else if (sortMode === "mv") {
     body = `<div class="piles">${PILES.map(([label, test]) => {
       const pile = cards.filter(test).sort((a, b) => colorOrder(a) - colorOrder(b) || a.name.localeCompare(b.name));
       return pile.length ? `<div class="pile"><div class="pile-h">${label} · ${pile.length}</div><div class="stack">${pile.map((c) => mini(c, inSide)).join("")}</div></div>` : "";
     }).join("")}</div>`;
   } else body = `<div class="flow">${cards.map((c) => mini(c, inSide)).join("")}</div>`;
-  return `<div class="zone"><h3>${title}<span>${cards.length} cards</span></h3>${body}</div>`;
+  return `<div class="zone"><h3>${title}<span>${of != null ? `${cards.length} of ${of}` : cards.length} cards</span></h3>${body}</div>`;
 }
 function deckCounts() {
   const main = st.pool.filter((c) => !side.has(c.id));
@@ -217,6 +231,7 @@ function deckCounts() {
 function renderTracker() {
   const el = $("tracker");
   if (!el || !st) return;
+  const hadFocus = document.activeElement && document.activeElement.id === "pfind";
   const { main, spells, lands, basics } = deckCounts();
   el.innerHTML = `<div class="trk-head"><div><h2>Your pool · ${st.pool.length}</h2>
       <div class="note">${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}. Click a card to move it between main deck and sideboard.${isDone(st) ? "" : ` <b>Your main deck steers the draft</b>: ${side.size ? `the ${side.size} card${side.size === 1 ? "" : "s"} in your sideboard will not count toward your next offer.` : "a card you move to the sideboard stops counting toward what you are offered next."}`}</div>
@@ -230,7 +245,19 @@ function renderTracker() {
         <li>A card in your sideboard is still yours and is never offered again. "Why these three?" says when cards were benched for an offer.</li></ul></details>`}</div>
       <div class="trk-ctl"><span class="seg" role="group" aria-label="Sort"><button data-sort="mv" aria-pressed="${sortMode === "mv"}">Mana value</button><button data-sort="pick" aria-pressed="${sortMode === "pick"}">Pick order</button></span>
       <button id="suggest">Suggest a build</button></div></div>
-    ${zone("Main deck", main, false)}${zone("Sideboard", st.pool.filter((c) => side.has(c.id)), true)}`;
+    ${breakdownHtml(main, st.pool.filter((c) => side.has(c.id)))}
+    <div class="pfind"><input id="pfind" type="search" value="${esc(poolQuery)}" placeholder='Filter your pool, e.g.  t:rogue   o:"draw a card"   c<=ub mv<=2' aria-label="Filter your pool" autocomplete="off" spellcheck="false">
+      <details class="how fhelp"${findHelpOpen ? " open" : ""}><summary>Search help</summary><ul>
+        <li>Plain words match card names. <code>t:rogue</code> type line · <code>o:"draw a card"</code> rules text · <code>kw:flying</code> keyword.</li>
+        <li><code>c:u</code> is blue, <code>c=ub</code> exactly blue-black, <code>c&lt;=ub</code> castable in blue-black, <code>c:m</code> multicolor, <code>c:c</code> colorless.</li>
+        <li><code>mv&lt;=2</code>, <code>pow&gt;=4</code>, <code>tou&lt;3</code>, <code>r:rare</code> or <code>r&gt;=rare</code>.</li>
+        <li><code>is:creature</code>, <code>is:permanent</code>, <code>is:removal</code>, <code>is:dfc</code>; <code>in:main</code>, <code>in:side</code>.</li>
+        <li><code>tag:sacrifice</code> finds cards the engine tags as supplying something; <code>needs:artifacts</code> finds cards that ask for it.</li>
+        <li>Terms combine with "and". Put <code>or</code> between terms for either, and <code>-</code> in front to exclude: <code>t:rogue or t:ninja -c:r</code>.</li></ul></details>
+      <div class="note" id="pfound"></div></div>
+    <div id="pzones"></div>`;
+  renderZones();
+  if (hadFocus) { const i = $("pfind"); i.focus(); try { i.setSelectionRange(i.value.length, i.value.length); } catch {} }
   const dc = $("deckcount");
   if (dc) dc.textContent = `${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}`;
 }
@@ -252,18 +279,23 @@ const STYLE = { spike: "s", package: "p", toolkit: "t", flex: "f", splash: "x", 
 // Since 18 Dec 2026 the sideboard steers offers, so the log also says what was in it when each offer was dealt: a pick ends
 // ".b.<ids>" when cards were benched then, and "~B.<ids>" before the S part is the same for the offer now on the table.
 function draftLog() {
+  // A draft opened from "My drafts" or a link has no offers to replay: its picks are the log it came from, with the sideboard as it stands.
+  if (st.logPicks) return st.logPicks + "~S" + [...side].map((id) => "." + id).join("");
   const benched = (o) => (o.bench && o.bench.length ? o.bench.map((id) => "." + id).join("") : "");
   const picks = st.history.map((h) => h.chosen + h.offer.bundles.map((b) => STYLE[b.style] || "o").join("") + "." + h.offer.bundles.flatMap((b) => b.cards.map((c) => c.id)).join(".") + (benched(h.offer) ? ".b" + benched(h.offer) : ""));
   const table = !isDone(st) && st.offers.length > st.history.length ? st.offers[st.offers.length - 1] : null;
   return ["v1." + st.seed + "." + VER, ...picks, ...(table && benched(table) ? ["B" + benched(table)] : []), "S" + [...side].map((id) => "." + id).join("")].join("~");
 }
 function saveLog() {
-  if (!st || !st.history.length) return;
-  const logs = store.get("bd-logs", {});
-  logs[st.seed] = draftLog();
-  const keys = Object.keys(logs);
-  for (const k of keys.slice(0, Math.max(0, keys.length - 6))) delete logs[k];
-  store.set("bd-logs", logs);
+  if (!st || (!st.history.length && !st.logPicks)) return;
+  if (!st.logPicks) {
+    const logs = store.get("bd-logs", {});
+    logs[st.seed] = draftLog();
+    const keys = Object.keys(logs);
+    for (const k of keys.slice(0, Math.max(0, keys.length - 6))) delete logs[k];
+    store.set("bd-logs", logs);
+  }
+  saveDraft();
 }
 const noteKey = (n) => [n.seed, n.pick, n.scope, n.bundle ?? ""].join("|");
 function flagContext(scope, i) {
@@ -366,6 +398,198 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("#fbclear")) { store.set("bd-notes", notes().filter((n) => !n.sent)); fbMsg = ""; renderFeedback(); }
 });
 
+// ---------- pool breakdown and search (Alex, 18 Dec 2026) ----------
+// "I want to easily be able to see how many cards I have of a certain card type, and then broken down by subtype as well.
+// Similar to MTG Arena... type in certain phrases and then it offers a filtered view of what's in my card pool for both main
+// and side deck. Maybe something like scryfall search syntax... I find myself sometimes getting offered a Rogue tribal pack
+// and then having to double check how many Rogues are in my pool manually."
+let poolQuery = "", brkOpen = false, findHelpOpen = false;
+const TYPES = ["Creature", "Instant", "Sorcery", "Artifact", "Enchantment", "Planeswalker", "Battle", "Land"];
+const PLURAL = { Creature: "Creatures", Instant: "Instants", Sorcery: "Sorceries", Artifact: "Artifacts", Enchantment: "Enchantments", Planeswalker: "Planeswalkers", Battle: "Battles", Land: "Lands" };
+const SUB_OF = {
+  Artifact: new Set(["Equipment", "Vehicle", "Treasure", "Food", "Clue", "Blood", "Fortification", "Contraption", "Attraction", "Powerstone", "Gold", "Map", "Junk", "Spacecraft", "Bobblehead", "Incubator", "Stone", "Infinity"]),
+  Enchantment: new Set(["Aura", "Saga", "Class", "Case", "Room", "Shrine", "Curse", "Cartouche", "Background", "Role", "Rune", "Shard", "Plan", "Book"]),
+  Land: new Set(["Plains", "Island", "Swamp", "Mountain", "Forest", "Desert", "Gate", "Cave", "Locus", "Lair", "Sphere", "Urza's", "Mine", "Power-Plant", "Tower", "Town", "Planet"]),
+  Instant: new Set(["Adventure", "Arcane", "Lesson", "Trap", "Omen"]), Sorcery: new Set(["Adventure", "Arcane", "Lesson", "Trap", "Omen"]), Battle: new Set(["Siege"]) };
+const frontType = (c) => c.type.split(" // ")[0].split("—")[0];
+const typesOf = (c) => TYPES.filter((t) => frontType(c).includes(t));
+// Which of a card's types a subtype belongs under: Equipment under Artifact, Aura under Enchantment, the rest under Creature
+// when the card is one, else under its first type (a Kindred spell's Goblin, a planeswalker's name).
+function subHome(c, s, types) {
+  for (const t of types) if (SUB_OF[t] && SUB_OF[t].has(s)) return t;
+  return types.includes("Creature") ? "Creature" : types.find((t) => !SUB_OF[t] || t === "Battle") || types[0];
+}
+function breakdown(main, sideCards) {
+  const rows = new Map(TYPES.map((t) => [t, { n: [0, 0], subs: new Map() }]));
+  const legend = [0, 0];
+  [main, sideCards].forEach((cards, k) => { for (const c of cards) {
+    const types = typesOf(c);
+    if (/\bLegendary\b/.test(frontType(c))) legend[k]++;
+    for (const t of types) rows.get(t).n[k]++;
+    for (const s of c.subtypes || []) { const home = subHome(c, s, types); if (!home) continue; const m = rows.get(home).subs; if (!m.has(s)) m.set(s, [0, 0]); m.get(s)[k]++; }
+  } });
+  return { rows, legend };
+}
+const cnt = (n) => `<b>${n[0]}</b>${n[1] ? `<i>+${n[1]}</i>` : ""}`;
+function breakdownHtml(main, sideCards) {
+  const { rows, legend } = breakdown(main, sideCards);
+  const body = [...rows].filter(([, r]) => r.n[0] + r.n[1]).map(([t, r]) => `<div class="brk-row"><button class="brk-t" data-find="t:${t.toLowerCase()}">${PLURAL[t]} ${cnt(r.n)}</button>
+      <div class="brk-subs">${[...r.subs].sort((a, b) => b[1][0] + b[1][1] - a[1][0] - a[1][1] || a[0].localeCompare(b[0])).map(([s, n]) => `<button class="brk-s" data-find="t:${esc(/\s/.test(s) ? '"' + s.toLowerCase() + '"' : s.toLowerCase())}">${esc(s)} ${cnt(n)}</button>`).join("") || `<span class="note">no subtypes</span>`}</div></div>`).join("");
+  return `<details class="brk"${brkOpen ? " open" : ""}><summary>Pool breakdown by type</summary>
+    <p class="note">Counts are your <b>main deck</b>, with <i>+N</i> for cards in the sideboard. A card with two types counts under both. Click any line to show just those cards below.</p>
+    ${body || `<p class="note">Nothing drafted yet.</p>`}
+    ${legend[0] + legend[1] ? `<div class="brk-row"><button class="brk-t" data-find="t:legendary">Legendary ${cnt(legend)}</button><div class="brk-subs"></div></div>` : ""}</details>`;
+}
+// A small subset of Scryfall's search syntax, enough for a 36-card pool. Terms are ANDed; "or" between terms; "-" negates.
+const COLOR_WORD = { white: "W", blue: "U", black: "B", red: "R", green: "G" };
+const RARITY = ["common", "uncommon", "rare", "mythic"];
+const numCmp = (x, op, n) => op === "<" ? x < n : op === ">" ? x > n : op === "<=" ? x <= n : op === ">=" ? x >= n : op === "!=" ? x !== n : x === n;
+function colorTest(v, op) {
+  if (v === "c" || v === "colorless") return (c) => c.colors.length === 0;
+  if (v === "m" || v === "multi" || v === "multicolor" || v === "multicolored") return (c) => c.colors.length > 1;
+  const want = COLOR_WORD[v] ? [COLOR_WORD[v]] : [...new Set(v.toUpperCase())];
+  if (!want.length || want.some((x) => !"WUBRG".includes(x))) return null;
+  const sub = (c) => c.colors.every((x) => want.includes(x)), sup = (c) => want.every((x) => c.colors.includes(x));
+  return op === "=" ? (c) => sub(c) && sup(c) : op === "<=" ? sub : op === "<" ? (c) => sub(c) && !sup(c) : op === ">" ? (c) => sup(c) && !sub(c) : op === "!=" ? (c) => !(sub(c) && sup(c)) : sup;
+}
+function termTest(key, op, val, info) {
+  const v = val.toLowerCase(), n = parseFloat(v);
+  const number = (get) => (isNaN(n) ? null : (c) => { const x = get(c); return x != null && !isNaN(x) && numCmp(x, op === ":" ? "=" : op, n); });
+  switch (key) {
+    case "": case "name": case "n": return (c) => c.name.toLowerCase().includes(v);
+    case "t": case "type": return (c) => c.type.toLowerCase().includes(v);
+    case "o": case "oracle": case "fo": case "text": info.text = true; return (c) => cardText(c).toLowerCase().includes(v);
+    case "c": case "color": case "id": case "identity": case "ci": return colorTest(v, op);
+    case "mv": case "cmc": case "manavalue": return number((c) => c.cmc);
+    case "pow": case "power": return number((c) => (c.pt ? parseFloat(c.pt[0]) : NaN));
+    case "tou": case "toughness": return number((c) => (c.pt ? parseFloat(c.pt[1]) : NaN));
+    case "r": case "rarity": { const i = RARITY.findIndex((x) => x === v || x[0] === v); return i < 0 ? null : (c) => numCmp(RARITY.indexOf(c.rarity), op === ":" ? "=" : op, i); }
+    case "kw": case "keyword": return (c) => (c.keywords || []).some((k) => k.toLowerCase() === v);
+    case "tag": case "gives": return (c) => (c.enables || []).some((k) => k.includes(v)) || (c.roles || []).some((k) => k.includes(v));
+    case "needs": case "wants": return (c) => (c.requires || []).some((k) => k.includes(v));
+    case "in": return v.startsWith("s") ? (c, inSide) => inSide : v.startsWith("m") ? (c, inSide) => !inSide : null;
+    case "is": return v === "permanent" ? (c) => !/Instant|Sorcery/.test(frontType(c)) : v === "spell" ? (c) => !c.land : v === "dfc" || v === "transform" || v === "mdfc" ? (c) => !!c.back
+      : v === "multicolor" || v === "gold" ? (c) => c.colors.length > 1 : v === "colorless" ? (c) => c.colors.length === 0 : v === "historic" ? (c) => /Legendary|Artifact|Saga/.test(c.type)
+      : TYPES.some((t) => t.toLowerCase() === v) || v === "legendary" ? (c) => frontType(c).toLowerCase().includes(v) : (c) => (c.roles || []).includes(v);
+  }
+  return null;
+}
+function parseQuery(q) {
+  const info = { text: false, bad: [] }, groups = [[]];
+  for (const m of q.matchAll(/(-?)(?:([a-z]+)(<=|>=|!=|:|=|<|>))?(?:"([^"]*)"?|(\S+))/gi)) {
+    const [whole, neg, key, op, quoted, bare] = m, val = quoted ?? bare ?? "";
+    if (!key && !neg && quoted == null && /^or$/i.test(val)) { if (groups[groups.length - 1].length) groups.push([]); continue; }
+    if (!val) continue;
+    let test = key ? termTest(key.toLowerCase(), op, val, info) : termTest("", ":", val, info);
+    if (!test) { info.bad.push(whole.trim()); continue; }
+    groups[groups.length - 1].push(neg ? ((t) => (c, s) => !t(c, s))(test) : test);
+  }
+  const live = groups.filter((g) => g.length);
+  return { ...info, any: live.length > 0, test: (c, inSide) => !live.length || live.some((g) => g.every((t) => t(c, inSide))) };
+}
+function renderZones() {
+  const el = $("pzones");
+  if (!el || !st) return;
+  const q = parseQuery(poolQuery);
+  if (q.text && !TEXT) needText();
+  const all = [st.pool.filter((c) => !side.has(c.id)), st.pool.filter((c) => side.has(c.id))];
+  const shown = [all[0].filter((c) => q.test(c, false)), all[1].filter((c) => q.test(c, true))];
+  $("pfound").innerHTML = !poolQuery.trim() ? "" : (q.any ? `<b>${shown[0].length}</b> in your main deck, <b>${shown[1].length}</b> in your sideboard${q.text && !TEXT ? " (loading card text…)" : ""}.` : "")
+    + (q.bad.length ? ` Not understood: ${q.bad.map(esc).join(", ")}.` : "") + ` <button class="linkish" data-find="">Show all</button>`;
+  el.innerHTML = zone("Main deck", shown[0], false, q.any ? all[0].length : null) + zone("Sideboard", shown[1], true, q.any ? all[1].length : null);
+}
+
+// ---------- a larger look at a card (Alex, 18 Dec 2026) ----------
+// "If I hover my mouse over a card, could we display a larger view of the card? Either in the draft or in the pool of
+// drafted cards. And then for a DFC, could we display the front and back side by side?"
+const BY_ID = new Map();
+const zoomEl = document.createElement("div"); zoomEl.id = "zoom"; zoomEl.hidden = true; document.body.append(zoomEl);
+let zoomTimer = null, zoomOn = null;
+function faceText(c, k, faces) {
+  const part = (s) => { const a = String(s || "").split(" // "); return a.length > 1 ? a[k] ?? "" : k === 0 ? a[0] : ""; };
+  const pt = k === 0 && c.pt && c.pt[0] != null ? `${esc(c.pt[0])}/${esc(c.pt[1])}` : "";
+  return `<div class="card ztext" style="--f:var(--${frame(c)})"><div class="txt"><header><span class="name">${esc(faces > 1 ? part(c.name) : c.name)}</span><span class="cost">${pips(faces > 1 ? part(c.cost) : (c.cost || ""))}</span></header>
+    <div class="type">${esc(faces > 1 ? part(c.type) : c.type)}</div><div class="text">${esc(faces > 1 ? part(cardText(c)) : cardText(c))}</div><footer><span></span><span>${pt}</span></footer></div></div>`;
+}
+function showZoom(el) {
+  const c = BY_ID.get(el.dataset.id || el.dataset.move);
+  if (!c) return;
+  const faces = c.back ? 2 : 1, src = imgUrl(c).replace("/normal/", "/large/");
+  const W = Math.min(360, Math.floor((innerWidth - 32) / faces)), H = Math.round((W * 680) / 488);
+  zoomEl.innerHTML = Array.from({ length: faces }, (_, k) => `<div class="zface" style="width:${W}px;height:${H}px" data-k="${k}">${src ? `<img src="${esc(k ? src.replace("/front/", "/back/") : src)}" alt="">` : ""}${faceText(c, k, faces)}</div>`).join("");
+  for (const f of zoomEl.querySelectorAll(".zface")) { const img = f.querySelector("img"); if (!img) { f.classList.add("noimg"); needText(); } else img.onerror = () => { f.classList.add("noimg"); needText(); }; }
+  zoomEl.hidden = false; zoomOn = el;
+  const r = el.getBoundingClientRect(), w = faces * W + (faces - 1) * 8, gap = 12;
+  let x = r.right + gap + w <= innerWidth ? r.right + gap : r.left - gap - w >= 0 ? r.left - gap - w : Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2));
+  let y = Math.max(8, Math.min(innerHeight - H - 8, r.top + r.height / 2 - H / 2));
+  if (x < r.right && x + w > r.left) y = r.top - gap - H >= 0 ? r.top - gap - H : Math.min(innerHeight - H - 8, r.bottom + gap); // no room beside it: above or below
+  zoomEl.style.left = x + "px"; zoomEl.style.top = Math.max(8, y) + "px";
+}
+function hideZoom() { clearTimeout(zoomTimer); zoomTimer = null; zoomOn = null; zoomEl.hidden = true; zoomEl.innerHTML = ""; }
+if (matchMedia("(hover: hover)").matches) {
+  document.addEventListener("mouseover", (e) => {
+    const el = e.target.closest && e.target.closest(".cards .card[data-id], .mini[data-move]");
+    if (el === zoomOn) return;
+    hideZoom();
+    if (el) zoomTimer = setTimeout(() => showZoom(el), el.classList.contains("mini") ? 250 : 450);
+  });
+  for (const ev of ["scroll", "mousedown", "keydown"]) addEventListener(ev, hideZoom, true);
+  document.addEventListener("mouseleave", hideZoom);
+}
+
+// ---------- saved drafts (Alex, 18 Dec 2026: "A way for people to save their past drafts") ----------
+// A finished draft is kept in this browser as its log, which holds every pick and the sideboard. Opening one rebuilds the
+// pool from the log and shows the deck view; a link carries the same log, so a draft can be shared or kept outside the browser.
+let view = "draft", live = null, renaming = null, deleting = null, draftsMsg = "";
+const drafts = () => store.get("bd-drafts", []);
+const MAX_DRAFTS = 60;
+function logCards(log) {
+  const parts = log.split("~"), head = parts[0].split("."), picks = parts.slice(1).filter((p) => !/^[SB]/.test(p));
+  const ids = picks.flatMap((p) => { const [h, ...x] = p.split("."); return x.slice(+h[0] * 3, +h[0] * 3 + 3); });
+  const sidePart = parts.find((p) => p.startsWith("S"));
+  return { seed: +head[1], picks: [parts[0], ...picks].join("~"), pool: ids.map((id) => BY_ID.get(id)).filter(Boolean), missing: ids.filter((id) => !BY_ID.has(id)).length, side: sidePart ? sidePart.split(".").slice(1) : [] };
+}
+function saveDraft(force) {
+  if (!st || !isDone(st) || (st.logPicks && !st.draftId && !force)) return;
+  const list = drafts();
+  let d = list.find((x) => x.id === st.draftId);
+  if (!d) { st.draftId = st.draftId || Date.now().toString(36); d = { id: st.draftId, seed: st.seed, when: new Date().toISOString(), name: "" }; list.unshift(d); }
+  d.log = draftLog();
+  store.set("bd-drafts", list.slice(0, MAX_DRAFTS));
+  draftsButton();
+}
+function draftsButton() { const b = $("mydrafts"); if (b) b.textContent = `My drafts${drafts().length ? " · " + drafts().length : ""}`; }
+function openLog(log, id, when) {
+  const L = logCards(log);
+  if (!L.pool.length) { draftsMsg = "That draft could not be read."; view = "drafts"; renderDrafts(); return; }
+  if (st && !isDone(st) && st.history.length && !live) live = { st, side, deck, touched };
+  st = createDraft(CARDS, L.seed, {}, new Set());
+  st.pool = L.pool; st.pick = st.cfg.picks; st.logPicks = L.picks; st.draftId = id || null; st.savedWhen = when || null; st.missing = L.missing;
+  const have = new Set(L.pool.map((c) => c.id));
+  deck = null; side = new Set(L.side.filter((x) => have.has(x))); toSide.clear(); touched = true; flagOpen = null; whyOpen.clear(); poolQuery = ""; view = "draft";
+  $("seed").value = L.seed;
+  renderDeck(); renderPool(); scrollTo({ top: 0 });
+}
+function backToLive() { if (!live) return; ({ st, side, deck, touched } = live); live = null; view = "draft"; poolQuery = ""; rerender(); scrollTo({ top: 0 }); }
+const shareUrl = (log) => location.origin + location.pathname + "#d=" + log;
+const when = (iso) => { try { return new Date(iso).toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" }); } catch { return ""; } };
+function renderDrafts() {
+  const list = drafts();
+  $("status").textContent = "My drafts";
+  $("main").innerHTML = `<section class="bundle drafts"><div><h2>My drafts</h2>
+    <p class="note">Every draft you finish is saved here automatically, in this browser only (the newest ${MAX_DRAFTS}). Nothing is uploaded, and clearing your browser's site data removes them. <b>Copy link</b> gives you a link that holds the whole draft: keep it somewhere, open it on another device, or send it to a friend.</p>
+    ${live ? `<p><button data-live="1">Back to your draft in progress</button></p>` : st ? `<p><button data-close-drafts="1">Back to your ${isDone(st) ? "deck" : "draft"}</button></p>` : ""}
+    ${draftsMsg ? `<p class="note">${esc(draftsMsg)}</p>` : ""}
+    ${list.length ? `<div class="dlist">${list.map((d) => {
+      const L = logCards(d.log), mainCards = L.pool.filter((c) => !L.side.includes(c.id)), cols = profile(mainCards).top;
+      return `<div class="drow"><div class="dname">${renaming === d.id ? `<input id="rename" value="${esc(d.name || "")}" maxlength="60" placeholder="Name this draft" aria-label="Name"> <button data-rename-save="${esc(d.id)}">Save</button>`
+        : `<b>${esc(d.name || "Draft of " + when(d.when))}</b>`}<div class="note">${d.name ? esc(when(d.when)) + " · " : ""}seed ${L.seed} · ${cols.map((k) => `<span class="pip ${k}">${k}</span>`).join("") || "no colors yet"} · ${mainCards.length} main deck, ${L.pool.length - mainCards.length} sideboard${L.missing ? ` · ${L.missing} card${L.missing === 1 ? "" : "s"} no longer in the pool` : ""}</div></div>
+        <div class="dctl"><button class="take" data-open="${esc(d.id)}">Open</button><button data-rename="${esc(d.id)}">Rename</button><button data-link="${esc(d.id)}">Copy link</button>
+        <button data-del="${esc(d.id)}">${deleting === d.id ? "Really delete?" : "Delete"}</button></div></div>`; }).join("")}</div>`
+      : `<p class="empty">No saved drafts yet. Finish a draft and it will appear here.</p>`}</div></section>`;
+  const r = $("rename"); if (r) { r.focus(); r.onkeydown = (e) => { if (e.key === "Enter") r.nextElementSibling.click(); }; }
+}
+
 function renderPool() {
   renderFeedback();
   const pool = st ? st.pool.filter((c) => !side.has(c.id)) : [];
@@ -414,14 +638,16 @@ function renderOffer() {
 }
 
 function renderDeck() {
-  $("status").textContent = `Draft complete · seed ${st.seed}`;
+  $("status").textContent = st.logPicks ? `Saved draft${st.savedWhen ? " from " + when(st.savedWhen) : ""} · seed ${st.seed}` : `Draft complete · seed ${st.seed}`;
   $("main").innerHTML = `<div class="deckhead"><div><h2>Your deck</h2>
       <div class="note">${deck ? `Suggested build: ${deck.colors.join("")}${deck.splash ? " splashing " + deck.splash : ""} · ${deck.rares} rares.` : "Your whole pool is in the main deck. Click cards to sideboard them, or press “Suggest a build”."}</div></div>
-      <div class="ctl"><b id="deckcount"></b> <button id="copy">Copy list</button></div></div>
-    <p class="note" id="copied"></p>
+      <div class="ctl"><b id="deckcount"></b> <button id="copy">Copy list</button> <button id="sharelink">Copy link</button>${st.logPicks && !st.draftId ? ` <button id="savedraft" class="take">Save to my drafts</button>` : ""}${live ? ` <button data-live="1">Back to your draft in progress</button>` : ""}</div></div>
+    <p class="note" id="copied">${st.logPicks && !st.draftId ? "This draft was opened from a link. It is not in your saved drafts unless you save it." : "This draft is saved under My drafts; changes to the deck are kept."}${st.missing ? ` ${st.missing} of its cards ${st.missing === 1 ? "is" : "are"} no longer in the card pool and ${st.missing === 1 ? "is" : "are"} not shown.` : ""}</p>
     <div class="pickflag">${flagOpen && flagOpen.scope === "draft" ? `<section class="bundle">${flagForm("draft", null)}</section>` : `<button class="flag" data-flag="draft" data-on="${notes().some((n) => n.seed === st.seed && n.scope === "draft")}">Note on this draft</button>`}</div>
     <section class="tracker" id="tracker"></section>`;
   renderTracker();
+  $("sharelink").onclick = async () => { const u = shareUrl(draftLog()); try { await navigator.clipboard.writeText(u); $("copied").textContent = "Link copied. It holds this whole draft and opens it on any device."; } catch { $("copied").textContent = u; } };
+  if ($("savedraft")) $("savedraft").onclick = () => { saveDraft(true); st.savedWhen = new Date().toISOString(); renderDeck(); };
   $("copy").onclick = async () => {
     const { main, basics } = deckCounts();
     const cols = deck ? deck.colors : profile(main).top;
@@ -436,7 +662,7 @@ function deal() { st.bench = new Set(side); return nextOffer(st); }
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
-  deck = null; side = new Set(); toSide.clear(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear();
+  deck = null; side = new Set(); toSide.clear(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear(); view = "draft"; live = null; poolQuery = "";
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
   deal(); renderOffer(); renderPool();
@@ -449,8 +675,26 @@ function finish() {
   saveLog(); renderDeck(); renderPool();
 }
 
-$("main").addEventListener("toggle", (e) => { if (e.target.classList && e.target.classList.contains("how")) howOpen = e.target.open; }, true);
+$("main").addEventListener("toggle", (e) => { const c = e.target.classList; if (!c) return; if (c.contains("fhelp")) findHelpOpen = e.target.open; else if (c.contains("how")) howOpen = e.target.open; else if (c.contains("brk")) brkOpen = e.target.open; }, true);
+$("main").addEventListener("input", (e) => { if (e.target.id === "pfind") { poolQuery = e.target.value; renderZones(); } });
+$("mydrafts").onclick = () => { if (!CARDS.length || !st) return; view = view === "drafts" ? "draft" : "drafts"; draftsMsg = ""; renaming = deleting = null; hideZoom(); rerender(); scrollTo({ top: 0 }); };
 $("main").addEventListener("click", (e) => {
+  const fd = e.target.closest("[data-find]");
+  if (fd) { poolQuery = fd.dataset.find; const i = $("pfind"); if (i) i.value = poolQuery; renderZones(); if (poolQuery && $("pzones")) $("pzones").scrollIntoView({ block: "nearest", behavior: "smooth" }); return; }
+  if (e.target.closest("[data-live]")) { backToLive(); return; }
+  if (e.target.closest("[data-close-drafts]")) { view = "draft"; rerender(); return; }
+  const dr = e.target.closest("[data-open],[data-rename],[data-rename-save],[data-link],[data-del]");
+  if (dr) {
+    const list = drafts(), id = dr.dataset.open || dr.dataset.rename || dr.dataset.renameSave || dr.dataset.link || dr.dataset.del, d = list.find((x) => x.id === id);
+    if (!d) return;
+    draftsMsg = "";
+    if (dr.dataset.open) { openLog(d.log, d.id, d.when); return; }
+    if (dr.dataset.rename) { renaming = id; deleting = null; }
+    else if (dr.dataset.renameSave) { d.name = ($("rename").value || "").trim().slice(0, 60); store.set("bd-drafts", list); renaming = null; }
+    else if (dr.dataset.link) { const u = shareUrl(d.log); (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(() => { draftsMsg = "Link copied."; renderDrafts(); }, () => { draftsMsg = u; renderDrafts(); }); return; }
+    else if (dr.dataset.del) { if (deleting === id) { store.set("bd-drafts", list.filter((x) => x.id !== id)); deleting = null; draftsButton(); } else { deleting = id; renaming = null; } }
+    renderDrafts(); return;
+  }
   const d = e.target.closest("[data-dest]");
   if (d && st && !isDone(st)) {
     const key = d.dataset.dest, i = +key.split(":")[0];
@@ -486,8 +730,11 @@ $("scores").onchange = rerender;
 fetch("./version.json").then((r) => r.json()).then((v) => { VER = v.sha || "dev"; }).catch(() => {});
 fetch("./cards.json").then((r) => r.json()).then((data) => {
   CARDS = prepareCards(data);
-  const m = location.hash.match(/^#seed-(\d+)$/);
-  start(m ? +m[1] : Math.floor(Math.random() * 1e6));
+  for (const c of CARDS) BY_ID.set(c.id, c);
+  draftsButton();
+  const m = location.hash.match(/^#seed-(\d+)$/), shared = location.hash.match(/^#d=(v1\.[A-Za-z0-9._~-]+)$/);
+  if (shared) { openLog(shared[1], null, null); if (!st) start(Math.floor(Math.random() * 1e6)); }
+  else start(m ? +m[1] : Math.floor(Math.random() * 1e6));
 }).catch(() => { $("status").textContent = "Couldn't load the card list. Reload to try again."; });
 }
 </script>

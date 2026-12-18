@@ -13,6 +13,8 @@ const originals = cards.filter((c) => !c.copyOf);
 while (new Set(originals.map((c) => c.id.slice(0, len))).size < originals.length) len += 2;
 const shortId = (c) => { const [base, copy] = c.id.split("_"); return base.slice(0, len) + (copy ? "_" + copy : ""); }; // copies of self-named cards keep their _2, _3 suffix
 const images = fs.existsSync("data/images.json") ? JSON.parse(fs.readFileSync("data/images.json", "utf8")) : {};
+// Cards with a picture on their back (tools/card_backs.py): the site shows both faces side by side.
+const backs = new Set(fs.existsSync("data/backs.json") ? JSON.parse(fs.readFileSync("data/backs.json", "utf8")) : []);
 const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "light", "copies", "copyOf", "pairWith", "hybrid", "strong", "two", "fix", "keywords", "paperRem", "companion", "act", "supn", "supk"];
 const slim = cards.map((c) => {
   const o = { id: shortId(c) };
@@ -23,6 +25,7 @@ const slim = cards.map((c) => {
   // The picture: the card's basic printing in its original set, or a modern-border reprint of an old-border card
   // (Alex, 8 Dec 2026; data/images.json from tools/original_images.py). Cards not listed there keep the picture they came with.
   const pic = images[c.id.split("_")[0]];
+  if (backs.has(c.id.split("_")[0])) o.back = 1;
   if (pic) o.img = pic;
   else if (c.image) o.img = c.image.replace(/^https:\/\/cards\.scryfall\.io\/normal\//, "").replace(/\?.*$/, "");
   return o;
