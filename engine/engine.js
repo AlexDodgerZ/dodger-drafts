@@ -1789,13 +1789,21 @@ export function needyUnsupported(cards, pool, cfg = DEFAULT_CONFIG, pp = profile
 export function createDraft(cards, seed, config = {}, recent = new Set()) {
   if (cards.length && !cards[0].enables) cards = prepareCards(cards);
   const cfg = { ...DEFAULT_CONFIG, ...config };
-  return { cards, cfg, seed, r: rng(seed), pick: 0, pool: [], seen: new Set(), recent, offers: [], history: [] };
+  return { cards, cfg, seed, r: rng(seed), pick: 0, pool: [], bench: new Set(), seen: new Set(), recent, offers: [], history: [] };
 }
+
+// The cards the drafter is building with: the pool without what they moved to the sideboard (Alex, 18 Dec 2026: "picks
+// being based on what's in the mainboard"). `state.bench` is a set of card ids the site fills before it asks for an offer;
+// the offer then reads colors, threads, needs, curve and counts from the main deck only. Everything drafted still counts
+// as seen, so a benched card is never offered again. With nothing benched this is the pool itself and offers are unchanged.
+export function mainDeck(state) { return state.bench && state.bench.size ? state.pool.filter((c) => !state.bench.has(c.id)) : state.pool; }
+const deckOf = (state) => state.main || state.pool;
 
 export function pickBundle(state, index) {
   const offer = state.offers[state.offers.length - 1];
   const bundle = offer.bundles[index];
   state.pool.push(...bundle.cards);
+  state.main = null;
   state.history.push({ pick: state.pick, offer, chosen: index });
   state.pick++;
   return bundle;
@@ -2203,7 +2211,7 @@ function buildBundle(state, kind, p, opts = {}) {
       for (const i of swappable) {
         if (done >= (c.copies ? 2 : 1)) break;
         // A set of copies that also names another card brings that card first (Alex: "Altanak plus two Say Its Name").
-        const others = c.copies && done === 0 && !state.pool.some((x) => x.name !== c.name && needs.some((t) => contributes(x, t)))
+        const others = c.copies && done === 0 && !deckOf(state).some((x) => x.name !== c.name && needs.some((t) => contributes(x, t)))
           ? sup.filter((x) => x.name !== c.name && !chosen.includes(x)) : [];
         const sw = weightedPick(r, others.length ? others : sup.filter((x) => x !== c && !chosen.includes(x)), (x) => nw(x) * (0.4 + x.pu / 5));
         if (!sw) break;
@@ -2327,10 +2335,10 @@ function buildBundle(state, kind, p, opts = {}) {
   let compRule = null, compOk = false;
   if (cfg.companions) {
     const fresh = chosen.find((c) => c.companion && !state.pool.includes(c));
-    if (fresh && !companionOpen(fresh.companion, state.pool, cfg.picks - pick - 1, cfg)) return null;
+    if (fresh && !companionOpen(fresh.companion, deckOf(state), cfg.picks - pick - 1, cfg)) return null;
     compRule = opts.comp ? opts.comp.companion : fresh ? fresh.companion : null;
     if (compRule) {
-      const cpool = [...state.pool, ...(fresh ? [fresh] : [])];
+      const cpool = [...deckOf(state), ...(fresh ? [fresh] : [])];
       const ok = (x, rest) => followsCompanion(compRule, x, [...cpool, ...rest]);
       for (let i = 0; i < chosen.length; i++) {
         const was = chosen[i];
@@ -2361,7 +2369,7 @@ function buildBundle(state, kind, p, opts = {}) {
       const was = chosen[i];
       if (!bare(was, chosen) || (seats.nod && seats.nod.id === was.id)) continue; // a nod answers what a just-taken card points at: it stays
       const rest = chosen.filter((x) => x !== was);
-      const list = inColors(colors).filter((x) => !x.land && !chosen.includes(x) && x.creature === was.creature && Math.abs(x.cmc - was.cmc) <= 1 && (cfg.weakNeedsReason.rarer || !isRare(x) || isRare(was)) && (!compRule || followsCompanion(compRule, x, [...state.pool, ...rest])) && !bare(x, [...rest, x])
+      const list = inColors(colors).filter((x) => !x.land && !chosen.includes(x) && x.creature === was.creature && Math.abs(x.cmc - was.cmc) <= 1 && (cfg.weakNeedsReason.rarer || !isRare(x) || isRare(was)) && (!compRule || followsCompanion(compRule, x, [...deckOf(state), ...rest])) && !bare(x, [...rest, x])
         && !mustHave(x).some((m) => supportFor(m, p) === 0 && !rest.some((o) => contributes(o, m))));
       const sw = weightedPick(r, list, (x) => nw(x) / (1 + Math.abs(x.cmc - was.cmc)));
       if (sw) {
@@ -2375,7 +2383,7 @@ function buildBundle(state, kind, p, opts = {}) {
   }
   const built = { kind, style, colors, splash, theme, cards: chosen };
   if (cfg.weakNeedsReason) built.bare = bareN;
-  if (compRule) built.comp = { rule: compRule, ok: compOk && chosen.every((x) => followsCompanion(compRule, x, [...state.pool, ...chosen.filter((y) => y !== x)])) };
+  if (compRule) built.comp = { rule: compRule, ok: compOk && chosen.every((x) => followsCompanion(compRule, x, [...deckOf(state), ...chosen.filter((y) => y !== x)])) };
   const here = (x) => x && chosen.some((c) => c.id === x.id);
   built.seats = { support: (seats.support || []).filter(here), nod: here(seats.nod) ? seats.nod : null, color: here(seats.color) ? seats.color : null, removal: here(seats.removal) ? seats.removal : null, third: here(seats.third) ? seats.third : null, land: here(seats.land) ? seats.land : null };
   if (weave) { if (!chosen.some((c) => c.id === weave.lead) || !chosen.some((c) => c.id === weave.with)) return null; built.weave = weave; } // a later swap took the pair apart
@@ -2410,7 +2418,8 @@ export function nextOffer(state) {
   const pick = state.pick;
   const phase = cfg.phases.find((ph) => pick < ph.until) || cfg.phases[cfg.phases.length - 1];
   const template = shuffle(r, phase.templates[Math.floor(r() * phase.templates.length)]);
-  const p = profile(state.pool);
+  const main = state.main = mainDeck(state);
+  const p = profile(main);
   state.wcache = new Map();
   state.ix = buildIndex(state.cards, cfg);
   state.colorCache = new Map();
@@ -2422,9 +2431,9 @@ export function nextOffer(state) {
   const threadPlan = [];
   if (cfg.threadSlot) {
     const plan = p.top.length === 2 ? p.top : null;
-    const owners = (t) => state.pool.filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t) || ((t.startsWith("tribe-") || isTypeWant(t)) && c.requires.includes(t)));
+    const owners = (t) => deckOf(state).filter((c) => (c.ps > c.pu && (c.gapNeeds || c.requires).includes(t)) || (c.copies && "card:" + nameKey(c) === t) || ((t.startsWith("tribe-") || isTypeWant(t)) && c.requires.includes(t)));
     // After the pivot window a thread whose cards are outside the player's two colors has been left behind.
-    const th = [...seatThreads(state.pool, cfg, true)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
+    const th = [...seatThreads(deckOf(state), cfg, true)].filter((t) => !plan || pick < cfg.pivotUntil || owners(t).some((c) => fits(c, plan)));
     // A thread is fresh when the pool has just started on it, and a tag of a family the pool already follows is not that.
     const seenFam = new Set([...(state.threadsSeen || new Set())].map(familyOf));
     const fresh = th.filter((t) => !(state.threadsSeen || new Set()).has(t) && !(cfg.threadFamilies && seenFam.has(familyOf(t))));
@@ -2441,14 +2450,14 @@ export function nextOffer(state) {
       const usedCols = [];
       // By weight: the first slot goes to the thread most of the pool is in; a thread that just started gets the second
       // slot (both slots when it is also the strongest, so there are two ways to follow it).
-      let strong = cfg.threadByWeight ? weightedPick(r, th, (x) => Math.pow(threadStrength(state.pool, x), cfg.threadPow || 3)) : null;
+      let strong = cfg.threadByWeight ? weightedPick(r, th, (x) => Math.pow(threadStrength(deckOf(state), x), cfg.threadPow || 3)) : null;
       if (cfg.mainNoSkip && strong) {
-        const top = th.reduce((a, b) => (threadStrength(state.pool, b) > threadStrength(state.pool, a) ? b : a));
+        const top = th.reduce((a, b) => (threadStrength(deckOf(state), b) > threadStrength(deckOf(state), a) ? b : a));
         if (strong !== top && state.mainSkipped === top) strong = top;
         state.mainSkipped = strong !== top ? top : null;
       }
       for (let n = 0; n < (fresh.length ? 2 : 1); n++) {
-        const t = cfg.threadByWeight ? (n === 0 ? strong : weightedPick(r, fresh, (x) => threadStrength(state.pool, x)))
+        const t = cfg.threadByWeight ? (n === 0 ? strong : weightedPick(r, fresh, (x) => threadStrength(deckOf(state), x)))
           : weightedPick(r, fresh.length ? fresh : th, (x) => (p.demand[x] ? 2 : 1));
         const colorsFor = (t, used) => {
           if (plan && pick >= cfg.pivotUntil) return plan;
@@ -2462,7 +2471,7 @@ export function nextOffer(state) {
         usedCols.push(colors.join(""));
         // If no bundle can be built for this thread (a small theme runs out of unseen cards: critic C03 saw no venture
         // card after pick 5 with 13 of 15 cards in it), the seat goes to the pool's next threads, strongest first.
-        const others = () => th.filter((x) => x !== t).map((x) => [x, threadStrength(state.pool, x)]).sort((a, b) => b[1] - a[1]).slice(0, 3)
+        const others = () => th.filter((x) => x !== t).map((x) => [x, threadStrength(deckOf(state), x)]).sort((a, b) => b[1] - a[1]).slice(0, 3)
           .map(([x]) => ({ theme: x, colors: colorsFor(x, []) })).filter((x) => x.colors);
         threadPlan.push({ slot: order[n], theme: t, colors, others });
       }
@@ -2502,10 +2511,10 @@ export function nextOffer(state) {
   if (cfg.wantNod) {
     state.nodded ||= new Set();
     const live = new Set(threadPlan.map((x) => x.theme));
-    for (const c of state.pool.slice(-6).reverse()) for (const t of c.requires) {
+    for (const c of deckOf(state).slice(-6).reverse()) for (const t of c.requires) {
       if (nods.length >= 2) break;
       if (GENERIC.has(t) || t.startsWith("devotion-") || live.has(t) || state.nodded.has(t) || nods.some((n) => n.tag === t)) continue;
-      if (state.pool.some((x) => x !== c && contributes(x, t))) continue;
+      if (deckOf(state).some((x) => x !== c && contributes(x, t))) continue;
       nods.push({ tag: t, cols: c.colors });
     }
   }
@@ -2518,7 +2527,7 @@ export function nextOffer(state) {
   let landSlot = -1;
   // Experiment 027: the seat's chance goes by how long ago a fixing land was last on offer, so lands come evenly.
   // Experiment 034: a pool that holds a card asking for fixing sees the seat more often (Alex, 15 Dec 2026: "add a fixing need").
-  const fixAsk = cfg.fixingPull ? state.pool.filter((c) => c.requires.includes("fixing")) : [];
+  const fixAsk = cfg.fixingPull ? deckOf(state).filter((c) => c.requires.includes("fixing")) : [];
   if (cfg.landSeat && pick >= 1 && r() < Math.min(0.95, (cfg.landPace ? cfg.landPace[Math.min(state.sinceLand ?? 1, cfg.landPace.length - 1)] : cfg.landSeat) * (fixAsk.length ? cfg.fixingPull.mult : 1))) {
     // Once the pool has two colors the land goes in a bundle of those colors, not in the pivot bundle (critic C05: an
     // on-color land came with two off-color cards).
@@ -2544,7 +2553,7 @@ export function nextOffer(state) {
   // offer are made wholly of cards that follow it, so the drafter can keep to it for the rest of the draft if they want to.
   let comp = null, compSlots = [];
   if (cfg.companions) {
-    comp = state.pool.find((c) => c.companion && companionOpen(c.companion, state.pool, cfg.picks - pick, cfg)) || null;
+    comp = deckOf(state).find((c) => c.companion && companionOpen(c.companion, deckOf(state), cfg.picks - pick, cfg)) || null;
     if (comp) {
       const cw = { plan: 6, toolkit: 5, spike: 4, flex: 2, open: 1, splash: 0.5, pivot: 0 };
       compSlots = template.map((k, i) => i).sort((a, b) => (cw[template[b]] ?? 1) - (cw[template[a]] ?? 1) || a - b).slice(0, cfg.companions.bundles ?? 2);
@@ -2559,7 +2568,7 @@ export function nextOffer(state) {
     for (let tries = 0; tries < 3 && !cands.length; tries++, k = fallback[k]) {
       for (let i = 0; i < cfg.maxAttemptsPerSlot && heldCount(cands, slot) < cfg.candidatesPerSlot; i++) {
         const b = buildBundle(state, k, p, withComp({ ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null }, slot));
-        if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
+        if (b) { b.value = bundleValue(b, deckOf(state), pick, cfg); cands.push(b); }
       }
     }
     return cands;
@@ -2586,7 +2595,7 @@ export function nextOffer(state) {
         for (let i = 0; i < cfg.maxAttemptsPerSlot && heldCount(cands, slot) < cfg.candidatesPerSlot; i++) {
           // A woven bundle that took an ordinary slot still carries that slot's seats: its third card gives way to them.
           const b = buildBundle(state, "thread", p, withComp(use.extra || (use.weave && !anyFree) ? { ...use, ...nodFor(slot), land: slot === landSlot, removal: slot === remSlot, third: slot === thirdSlot ? t3o : null } : use, slot));
-          if (b) { b.value = bundleValue(b, state.pool, pick, cfg); cands.push(b); }
+          if (b) { b.value = bundleValue(b, deckOf(state), pick, cfg); cands.push(b); }
         }
         if (cands.length) break;
       }
@@ -2627,6 +2636,7 @@ export function nextOffer(state) {
   for (const b of chosen.bundles) for (const c of b.cards) state.seen.add(c.id);
   for (const n of nods) if (chosen.bundles.some((b) => b.cards.some((c) => contributes(c, n.tag)))) state.nodded.add(n.tag);
   const offer = { pick, template, bundles: chosen.bundles, spread: chosen.spread };
+  if (state.bench && state.bench.size) offer.bench = [...state.bench].filter((id) => state.pool.some((c) => c.id === id));
   // What decided this offer, kept for explainOffer (the site's "Why this?").
   offer.why = { threads: threadPlan.map((x) => ({ slot: x.slot, theme: x.theme, weave: x.weave || null })), nods: nods.map((n) => n.tag), landSlot, remSlot, thirdSlot, third: t3o, combos: combos.length, close: ok.length, companion: comp ? { id: comp.id, name: comp.name, slots: compSlots } : null };
   state.lastWhole = chosen.bundles.some((b) => b.kind === "thread" && !b.weave);
@@ -2882,8 +2892,11 @@ function compLead(b, pool, pick, cfg, why) {
   return "";
 }
 export function explainOffer(state, offer = state.offers[state.offers.length - 1]) {
-  const cfg = state.cfg, pick = offer.pick, pool = state.pool.slice(0, pick * 3), p = profile(pool), why = offer.why || { threads: [], nods: [] };
+  // The deck as the offer saw it: the picks made before it, without what was in the sideboard when it was dealt.
+  const pick = offer.pick, benched = new Set(offer.bench || []), all = state.pool.slice(0, pick * 3);
+  const cfg = state.cfg, pool = benched.size ? all.filter((c) => !benched.has(c.id)) : all, p = profile(pool), why = offer.why || { threads: [], nods: [] };
   const summary = [];
+  if (benched.size) summary.push(`${benched.size} of your cards ${benched.size === 1 ? "was" : "were"} in the sideboard when this was dealt (${all.filter((c) => benched.has(c.id)).map((c) => c.name).join(", ")}), so the offer was built for the other ${pool.length}.`);
   if (!pool.length) summary.push("First pick: nothing is known about your deck yet, so the three bundles are three different color pairs and shapes.");
   else {
     const cols = p.top.length === 2 ? "mostly " + colorWords(p.top) + " (" + p.top.map((x) => (p.colorN[x] || 0) + " " + COLOR_WORD[x]).join(", ") + " cards)" : p.top.length ? "mostly " + COLOR_WORD[p.top[0]] : "colorless so far";

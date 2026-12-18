@@ -22,16 +22,23 @@ const cards = E.prepareCards(JSON.parse(fs.readFileSync(path.join(root, "data/ca
 const byId = (id) => cards.find((c) => c.id.startsWith(id)), byName = (n) => cards.find((c) => c.name === n) || cards.find((c) => c.name.split(" // ")[0] === n);
 const parts = log.replace(/`/g, "").split("~"), seed = +parts[0].split(".")[1];
 const pool = [], poolBefore = [];
-parts.slice(1).filter((p) => !p.startsWith("S")).slice(0, notePick - 1).forEach((p, n, all) => {
+// Since 18 Dec 2026 the sideboard steers offers. What was benched when the flagged offer was dealt is on that pick (".b.<ids>")
+// if it was taken later, or in the "B" part if it was still on the table when the note was written.
+const pickParts = parts.slice(1).filter((p) => !/^[SB]/.test(p)), tableB = parts.find((p) => p.startsWith("B"));
+const benchIds = pickParts[notePick - 1] && pickParts[notePick - 1].split(".").includes("b") ? pickParts[notePick - 1].split(".").slice(pickParts[notePick - 1].split(".").indexOf("b") + 1)
+  : pickParts.length === notePick - 1 && tableB ? tableB.split(".").slice(1) : [];
+pickParts.slice(0, notePick - 1).forEach((p, n, all) => {
   const [head, ...ids] = p.split("."), chosen = +head[0];
   if (n === all.length - 1) poolBefore.push(...pool);
   for (const id of ids.slice(chosen * 3, chosen * 3 + 3)) { const c = byId(id); if (c) pool.push(c); else console.log("  (a logged card is no longer in the pool: " + id + ")"); }
 });
-const p = E.profile(pool);
+const bench = new Set(benchIds.map((id) => (byId(id) || {}).id).filter(Boolean)), deck = bench.size ? pool.filter((c) => !bench.has(c.id)) : pool;
+if (bench.size) console.log("In the sideboard when this offer was dealt (not steering it; colors and thread below are the main deck's): " + pool.filter((c) => bench.has(c.id)).map((c) => c.name).join("; "));
+const p = E.profile(deck);
 console.log(`Seed ${seed}, pool before pick ${notePick}: ${pool.length} cards, colors ${p.top.join("")} (active ${p.active.join("")}; value by color ${Object.entries(p.color).filter(([, v]) => v).map(([k, v]) => k + " " + v.toFixed(0)).join(", ")})`);
 console.log("  " + pool.map((c) => `${c.name} [${c.colors.join("") || "C"}]`).join("; "));
-const fresh = (s) => { const st = E.createDraft(cards, s, cfgOver); st.pool = pool.slice(); st.pick = notePick - 1; st.seen = new Set(pool.map((c) => c.id)); if (poolBefore.length) st.threadsSeen = new Set(E.threads(poolBefore)); return st; };
-const main = themeArg || E.mainThread(pool);
+const fresh = (s) => { const st = E.createDraft(cards, s, cfgOver); st.pool = pool.slice(); st.bench = new Set(bench); st.pick = notePick - 1; st.seen = new Set(pool.map((c) => c.id)); if (poolBefore.length) st.threadsSeen = new Set(E.threads(poolBefore)); return st; };
+const main = themeArg || E.mainThread(deck);
 console.log("  main thread: " + (main ? `${main} (${E.tagWords(main)})` : "none"));
 if (whyNames) {
   const st = fresh(seed); E.nextOffer(st);

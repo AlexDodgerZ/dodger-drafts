@@ -73,6 +73,7 @@ aside h2{margin-bottom:8px}
 .grid .card.out{opacity:.45}
 .tracker{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px}
 .trk-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center}
+.how{margin-top:6px;font-size:.9rem}.how summary{cursor:pointer;color:var(--accent,inherit);text-decoration:underline}.how ul{margin:6px 0 0 18px;display:grid;gap:4px}
 .trk-ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;border-radius:0;min-height:40px;padding:0 12px;font-weight:600}
@@ -139,7 +140,7 @@ import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepare
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
-let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false;
+let CARDS = [], st = null, deck = null, side = new Set(), touched = false, TEXT = null, textLoading = false, howOpen = false;
 let sortMode = "mv";
 let VER = "dev", flagOpen = null, fbMsg = "", whyOpen = new Set();
 const REPO = "AlexDodgerZ/dodger-drafts";
@@ -210,7 +211,14 @@ function renderTracker() {
   if (!el || !st) return;
   const { main, spells, lands, basics } = deckCounts();
   el.innerHTML = `<div class="trk-head"><div><h2>Your pool · ${st.pool.length}</h2>
-      <div class="note">${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}. Click a card to move it between main deck and sideboard.</div></div>
+      <div class="note">${spells} spells + ${lands} lands + ${basics} basics = ${spells + lands + basics}. Click a card to move it between main deck and sideboard.${isDone(st) ? "" : ` <b>Your main deck steers the draft</b>: ${side.size ? `the ${side.size} card${side.size === 1 ? "" : "s"} in your sideboard will not count toward your next offer.` : "a card you move to the sideboard stops counting toward what you are offered next."}`}</div>
+      ${isDone(st) ? "" : `<details class="how"${howOpen ? " open" : ""}><summary>How the sideboard steers the draft</summary><ul>
+        <li>Each offer is built for your <b>main deck</b>: its colors, its themes, what its cards ask for, its mana curve, how much removal and how many lands it has.</li>
+        <li>Move a card to the <b>sideboard</b> to say "I'm not playing this". From your next pick on, the draft stops feeding that card's color and stops bringing cards to support it. Move it back and it counts again.</li>
+        <li>Examples: bench your two green cards and green stops coming. Bench a three-color card and its third color stops being offered. Bench the one Dragon payoff you gave up on and the Dragons stop.</li>
+        <li>The three bundles in front of you never change when you move cards. What you bench now shapes the offer you get <b>after</b> you take a bundle.</li>
+        <li>New picks always land in the main deck. "Suggest a build" moves cards to the sideboard too, so it steers the same way.</li>
+        <li>A card in your sideboard is still yours and is never offered again. "Why these three?" says when cards were benched for an offer.</li></ul></details>`}</div>
       <div class="trk-ctl"><span class="seg" role="group" aria-label="Sort"><button data-sort="mv" aria-pressed="${sortMode === "mv"}">Mana value</button><button data-sort="pick" aria-pressed="${sortMode === "pick"}">Pick order</button></span>
       <button id="suggest">Suggest a build</button></div></div>
     ${zone("Main deck", main, false)}${zone("Sideboard", st.pool.filter((c) => side.has(c.id)), true)}`;
@@ -232,9 +240,13 @@ const REASONS = {
 const notes = () => store.get("bd-notes", []);
 const STYLE = { spike: "s", package: "p", toolkit: "t", flex: "f", splash: "x", tri: "3" };
 // Compact replayable record of a draft, made only of URL-safe characters: v1.seed.version~<chosen><styles>.<9 ids>~...~S.<sideboard ids>
+// Since 18 Dec 2026 the sideboard steers offers, so the log also says what was in it when each offer was dealt: a pick ends
+// ".b.<ids>" when cards were benched then, and "~B.<ids>" before the S part is the same for the offer now on the table.
 function draftLog() {
-  const picks = st.history.map((h) => h.chosen + h.offer.bundles.map((b) => STYLE[b.style] || "o").join("") + "." + h.offer.bundles.flatMap((b) => b.cards.map((c) => c.id)).join("."));
-  return ["v1." + st.seed + "." + VER, ...picks, "S" + [...side].map((id) => "." + id).join("")].join("~");
+  const benched = (o) => (o.bench && o.bench.length ? o.bench.map((id) => "." + id).join("") : "");
+  const picks = st.history.map((h) => h.chosen + h.offer.bundles.map((b) => STYLE[b.style] || "o").join("") + "." + h.offer.bundles.flatMap((b) => b.cards.map((c) => c.id)).join(".") + (benched(h.offer) ? ".b" + benched(h.offer) : ""));
+  const table = !isDone(st) && st.offers.length > st.history.length ? st.offers[st.offers.length - 1] : null;
+  return ["v1." + st.seed + "." + VER, ...picks, ...(table && benched(table) ? ["B" + benched(table)] : []), "S" + [...side].map((id) => "." + id).join("")].join("~");
 }
 function saveLog() {
   if (!st || !st.history.length) return;
@@ -301,7 +313,7 @@ function feedbackBody() {
   if (!seeds.length && st && st.history.length) seeds.push(st.seed);
   const title = open.length ? `[flag] ${open.length} note${open.length > 1 ? "s" : ""} · seed ${seeds.join(", ")}` : `[flag] draft log · seed ${seeds.join(", ")}`;
   // A note made in an earlier draft of a seed that has since been drafted again sends its own log too.
-  const picksOf = (l) => l.split("~S")[0];
+  const picksOf = (l) => l.split(/~[BS]/)[0];
   const older = [...new Set(open.filter((n) => n.log && !(logs[n.seed] || "").startsWith(picksOf(n.log))).map((n) => n.log))];
   const body = [`Site version ${VER}`, "", ...open.map(noteMd).flatMap((x) => [x, ""]), "<details><summary>Draft logs</summary>", "", ...seeds.filter((x) => logs[x]).map((x) => "`" + logs[x] + "`"), ...older.map((x) => "`" + x + "`"), "", "</details>"].join("\n");
   return { title, body, count: open.length };
@@ -404,13 +416,16 @@ function renderDeck() {
   };
 }
 
+// Every offer is built for the main deck: the cards in the sideboard at the moment a bundle is taken do not steer the next
+// offer (colors, themes, what the cards ask for, curve). The offer already on the table never changes.
+function deal() { st.bench = new Set(side); return nextOffer(st); }
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);
   deck = null; side = new Set(); touched = false; flagOpen = null; fbMsg = ""; whyOpen.clear();
   $("seed").value = seed;
   try { history.replaceState(null, "", "#seed-" + seed); } catch {}
-  nextOffer(st); renderOffer(); renderPool();
+  deal(); renderOffer(); renderPool();
   scrollTo({ top: 0 });
 }
 
@@ -420,11 +435,12 @@ function finish() {
   saveLog(); renderDeck(); renderPool();
 }
 
+$("main").addEventListener("toggle", (e) => { if (e.target.classList && e.target.classList.contains("how")) howOpen = e.target.open; }, true);
 $("main").addEventListener("click", (e) => {
   const t = e.target.closest("[data-take]");
   if (t && st && !isDone(st)) {
     pickBundle(st, +t.dataset.take); flagOpen = null; whyOpen.clear(); saveLog();
-    if (isDone(st)) finish(); else { nextOffer(st); renderOffer(); renderPool(); }
+    if (isDone(st)) finish(); else { deal(); renderOffer(); renderPool(); }
     scrollTo({ top: 0 });
     return;
   }

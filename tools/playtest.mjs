@@ -43,10 +43,13 @@ if (cmd === "log") {
   console.log(`Draft log: seed ${seed}, site version ${ver}. Tags and scores shown are today's, not necessarily the version the player saw.`);
   const pool = [];
   parts.slice(1).forEach((p, n) => {
+    if (p.startsWith("B")) { const out = p.split(".").slice(1).map((id) => find(id).name); console.log(`\nOffer on the table when the log was saved: dealt with ${out.length} card(s) in the sideboard, which did not steer it: ${out.join("; ")}`); return; }
     if (p.startsWith("S")) { const out = p.split(".").slice(1).map((id) => find(id).name); console.log(`\nSideboarded by the player (${out.length}): ${out.join("; ") || "none recorded"}`); return; }
     const [head, ...ids] = p.split(".");
     const chosen = +head[0];
-    console.log(`\nPick ${n + 1} — took ${"ABC"[chosen]}`);
+    // Since 18 Dec 2026 the sideboard steers offers: a pick ends ".b.<ids>" when cards were benched as its offer was dealt.
+    const bi = ids.indexOf("b"), benched = bi >= 0 ? ids.splice(bi).slice(1).map((id) => find(id).name) : [];
+    console.log(`\nPick ${n + 1} — took ${"ABC"[chosen]}` + (benched.length ? `   (dealt for the main deck; in the sideboard then: ${benched.join("; ")})` : ""));
     for (let b = 0; b < 3; b++) {
       console.log(` Bundle ${"ABC"[b]} (${STYLE[head[1 + b]] || "?"})${b === chosen ? "  <= taken" : ""}`);
       // ids contain one hyphen each, so they were split on "." intact
