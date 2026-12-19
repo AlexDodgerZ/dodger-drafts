@@ -1,0 +1,391 @@
+{
+ "run": "cycle-021",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "delirium",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Drag to the Roots (needs)",
+    "Drag to the Roots"
+   ],
+   "defs": [
+    "T1: cares about four or more card types in your graveyard (delirium, \"card types among cards in your graveyard\"); sources: text \"card types among cards in your graveyard\"; use: like with like, and it needs self-mill/discard plus card-type variety (artifacts, lands, enchantments) in the graveyard",
+    "T2: cares about the number of card types in your graveyard; sources: text \"Delirium\" or \"card types among cards in your graveyard\"; use: like with like, and these cards need graveyard fillers that bin varied types (self-mill, lands-in-graveyard, artifacts/enchantments that sacrifice themselves) rather than plain creature-only mill",
+    "T3: cares about four or more card types in your graveyard (delirium, \"card types among cards in your graveyard\"); sources: the word delirium or that phrase; use: like with like, and these need graveyard fillers that bin varied types (artifacts, lands, enchantments, instants)"
+   ]
+  },
+  {
+   "tag": "go-wide",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Raphael, the Nightwatcher",
+    "Flying Crane Technique",
+    "Invasion of Kylem // Valor's Reach Tag Team",
+    "Chatzuk, Mighty Guitarist",
+    "Bast, Panther Goddess",
+    "Frontier Warmonger",
+    "Champions from Beyond",
+    "Horn of the Mark"
+   ],
+   "defs": [
+    "T2: rewards attacking with several creatures at once (attacking creatures get a bonus, \"two or more creatures attack\", \"attack with N or more\", battalion, band); sources: text \"attacking creatures you control\", \"two or more creatures ... attack\", \"attack with (three|four|eight) or more\", \"whenever you attack\" with per-creature scaling; use: like with like, and these payoffs need tokens or a creature-dense deck, so the engine can offer them together with token makers and cheap attackers"
+   ]
+  },
+  {
+   "tag": "wide-attack",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Invasion of Kylem // Valor's Reach Tag Team",
+    "Chatzuk, Mighty Guitarist",
+    "Bast, Panther Goddess",
+    "Neyali, Suns' Vanguard",
+    "Champions from Beyond",
+    "Horn of the Mark"
+   ],
+   "defs": [
+    "T3: rewards attacking with two or more creatures at once (party counts, \"whenever two or more creatures you control attack\", \"whenever you attack with N or more\", battalion, banding, token-attack triggers); sources: those phrases in text; use: like with like in go-wide decks, and these cards need tokens or creatures"
+   ]
+  },
+  {
+   "tag": "alpha-strike",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Raphael, the Nightwatcher",
+    "Flying Crane Technique",
+    "Neyali, Suns' Vanguard",
+    "Frontier Warmonger",
+    "Champions from Beyond"
+   ],
+   "defs": [
+    "T3: a one-shot or static effect that turns a board of attackers into lethal (mass double strike, mass +X/+X, mass evasion, untap-and-swing); sources: \"attacking creatures you control have double strike\", \"creatures you control get +N/+N and gain\", \"untap all creatures you control\" plus combat keywords, \"with eight or more creatures ... +4/+4\"; judgment for edge cases; use: go-wide and token decks want one or two as their closer, and it is a deck-building job like wincon (decks want a few, not many)"
+   ]
+  },
+  {
+   "tag": "group-attack",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Chatzuk, Mighty Guitarist",
+    "Champions from Beyond",
+    "Horn of the Mark"
+   ],
+   "defs": [
+    "T1: rewards attacking with two or more creatures at once (battalion, \"two or more creatures you control attack\", \"attack with four or more creatures\", banding bands); sources: text \"two or more creatures\", \"attack with N or more\", battalion keyword; use: like with like in go-wide aggro and needs tokens/attackers"
+   ]
+  },
+  {
+   "tag": "ninjutsu",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Raphael, the Nightwatcher"
+   ],
+   "defs": [
+    "T1: ninjutsu, sneak and other cards that put themselves in by returning an unblocked attacker, or reward doing so; sources: text \"Ninjutsu\", \"Sneak\", \"return an unblocked attacker you control\"; use: like with like (ninja decks want several), and they need cheap evasive creatures to return (has:creature+evasion+mv<=2) and etb creatures to replay"
+   ]
+  },
+  {
+   "tag": "storm-count",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Narset, Jeskai Waymaster"
+   ],
+   "defs": [
+    "T1: counts spells cast this turn (storm, \"number of spells you've cast this turn\"); sources: text \"spells you've cast this turn\", storm keyword; use: like with like and needs cheap spells (second-spell)"
+   ]
+  },
+  {
+   "tag": "revolt",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Minthara, Merciless Soul (needs)"
+   ],
+   "defs": [
+    "T1: rewards a permanent of yours leaving the battlefield this turn (revolt, experience-on-leave); sources: text \"a permanent you controlled left the battlefield this turn\"; use: needs has:sac-outlet|blink|sacrifice-fodder, like with like with leave-the-battlefield decks"
+   ]
+  },
+  {
+   "tag": "free-cast",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: casts a spell without paying its mana cost (cascade, Reinterpret, \"cast ... without paying its mana cost\"); sources: text \"without paying its mana cost\", cascade keyword; use: wants high-value expensive spells to cast for free (a need of has:card+mv>=N), like with like in a big-spells/cascade deck",
+    "T3: casts a spell without paying its mana cost from hand, library or exile (cascade, \"cast ... without paying its mana cost\", discover); sources: those phrases in text; use: payoff cards that want expensive spells to cheat, and like with like in a big-spells deck"
+   ]
+  }
+ ],
+ "missIs": {
+  "wincon": [
+   "Sorin, Grim Nemesis",
+   "Maga, Traitor to Mortals",
+   "Garruk, Caller of Beasts"
+  ],
+  "drain": [
+   "Sorin, Grim Nemesis",
+   "Maga, Traitor to Mortals",
+   "Golbez, Crystal Collector"
+  ],
+  "buff": [
+   "Raphael, the Nightwatcher",
+   "Flying Crane Technique",
+   "Invasion of Kylem // Valor's Reach Tag Team",
+   "Xenagos, God of Revels",
+   "Chatzuk, Mighty Guitarist",
+   "Bast, Panther Goddess",
+   "Neyali, Suns' Vanguard",
+   "Champions from Beyond"
+  ],
+  "double-strike": [
+   "Raphael, the Nightwatcher"
+  ],
+  "blink": [
+   "Raphael, the Nightwatcher"
+  ],
+  "cast-from-exile": [
+   "Reinterpret",
+   "Ethersworn Sphinx"
+  ],
+  "tap-ability": [
+   "Flying Crane Technique"
+  ],
+  "evasion-granting": [
+   "Flying Crane Technique",
+   "Ardbert, Warrior of Darkness",
+   "Frontier Warmonger"
+  ],
+  "card-draw": [
+   "Allure of the Unknown"
+  ],
+  "sweeper": [
+   "Nahiri's Wrath",
+   "Silence the Believers"
+  ],
+  "haste": [
+   "Invasion of Kylem // Valor's Reach Tag Team",
+   "Xenagos, God of Revels"
+  ],
+  "top-manipulation": [
+   "Hua Tuo, Honored Physician"
+  ],
+  "vigilance": [
+   "Captain America's Shield"
+  ],
+  "auras": [
+   "Coerced to Kill"
+  ],
+  "empty-hand": [
+   "Narset, Jeskai Waymaster"
+  ],
+  "death-payoff": [
+   "Sporogenesis"
+  ],
+  "opp-exile": [
+   "Silence the Believers"
+  ],
+  "mana-sink": [
+   "Silence the Believers"
+  ],
+  "artifact-tokens": [
+   "Cayth, Famed Mechanist"
+  ]
+ },
+ "missNeed": {
+  "has:legendary|enchantment": [
+   "Nashi, Searcher in the Dark"
+  ],
+  "tribe-dragon": [
+   "Runescale Stormbrood // Chilling Screech"
+  ],
+  "evasion": [
+   "Raphael, the Nightwatcher",
+   "Wrecking Ogre"
+  ],
+  "has:land+swamp": [
+   "Nightmare"
+  ],
+  "has:creature+legendary": [
+   "Ardbert, Warrior of Darkness"
+  ],
+  "has:creature+not:human": [
+   "Dirge Bat"
+  ],
+  "creatures": [
+   "Luxknight Breacher",
+   "Yeva, Nature's Herald"
+  ],
+  "reanimation": [
+   "Nahiri's Wrath"
+  ],
+  "attackers": [
+   "Invasion of Kylem // Valor's Reach Tag Team",
+   "Horn of the Mark"
+  ],
+  "tokens": [
+   "Invasion of Kylem // Valor's Reach Tag Team"
+  ],
+  "removal": [
+   "Istvan, Butcher of Eln"
+  ],
+  "graveyard": [
+   "Hua Tuo, Honored Physician"
+  ],
+  "big-creatures": [
+   "Hua Tuo, Honored Physician",
+   "Xenagos, God of Revels",
+   "Garruk, Caller of Beasts",
+   "Death's Presence"
+  ],
+  "devotion-r": [
+   "Xenagos, God of Revels"
+  ],
+  "devotion-g": [
+   "Xenagos, God of Revels"
+  ],
+  "has:creature+banding": [
+   "Chatzuk, Mighty Guitarist"
+  ],
+  "sac-outlet": [
+   "Coerced to Kill"
+  ],
+  "second-spell": [
+   "Narset, Jeskai Waymaster"
+  ],
+  "artifact-tokens": [
+   "Golbez, Crystal Collector",
+   "Sarcatog"
+  ],
+  "has:creature+mv=1": [
+   "Abiding Grace"
+  ],
+  "has:land+plains": [
+   "Arctic Aven"
+  ]
+ },
+ "extraNeed": {
+  "has:dragon": [
+   "Runescale Stormbrood // Chilling Screech"
+  ],
+  "devotion-B": [
+   "Nightmare"
+  ],
+  "fixing": [
+   "Flying Crane Technique",
+   "Hostile Takeover",
+   "Narset, Jeskai Waymaster",
+   "Cayth, Famed Mechanist"
+  ],
+  "tokens": [
+   "Luxknight Breacher",
+   "Demon of Catastrophes",
+   "Death's Presence"
+  ],
+  "graveyard-ability": [
+   "Nahiri's Wrath",
+   "Narset, Jeskai Waymaster",
+   "Tiger Shark, Abyssal Hunter"
+  ],
+  "kill": [
+   "Istvan, Butcher of Eln"
+  ],
+  "mill": [
+   "Hua Tuo, Honored Physician",
+   "Drag to the Roots",
+   "Wrenn and Six",
+   "Sarcatog"
+  ],
+  "discard": [
+   "Hua Tuo, Honored Physician",
+   "Drag to the Roots",
+   "Wrenn and Six"
+  ],
+  "saboteur": [
+   "Hovel Hurler"
+  ],
+  "devotion-R": [
+   "Xenagos, God of Revels"
+  ],
+  "devotion-G": [
+   "Xenagos, God of Revels"
+  ],
+  "creatures": [
+   "Chatzuk, Mighty Guitarist"
+  ],
+  "death-trigger": [
+   "Demon of Catastrophes"
+  ],
+  "death-payoff": [
+   "Demon of Catastrophes"
+  ],
+  "graveyard": [
+   "Wrenn and Six"
+  ],
+  "has:card+mv<=2": [
+   "Narset, Jeskai Waymaster"
+  ],
+  "has:creature+mv<=1": [
+   "Abiding Grace"
+  ],
+  "attackers": [
+   "Bast, Panther Goddess",
+   "Champions from Beyond"
+  ],
+  "devotion-W": [
+   "Arctic Aven"
+  ],
+  "artifacts": [
+   "Sarcatog"
+  ],
+  "has:card+treasure|food|clues": [
+   "Sarcatog"
+  ],
+  "counters": [
+   "Cayth, Famed Mechanist"
+  ],
+  "has:card+poison|oil|minus-counters|charge-counters|energy|planeswalker": [
+   "Cayth, Famed Mechanist"
+  ]
+ }
+}

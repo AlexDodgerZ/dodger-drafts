@@ -1,0 +1,169 @@
+# Loaded mtg-design-principles via the Skill tool (anthropic-skills:mtg-design-principles); used section 3 "Limited card evaluation heuristics".
+Mind Over Matter | 3 5 | tap-ability | met: six-mana outlet that turns each spare card into a second use of a tapper or mana creature, or taps a blocker
+Intuition | 4 6 | graveyard | met: three-mana instant that tutors one card and bins two the deck can use from the graveyard
+Dirge Bat | 7 7 | -
+Garruk, Caller of Beasts | 7 7 | -
+Nuisance Engine | 2 2 | -
+Fight with Fire | 6 6 | -
+Magus of the Disk | 6 6 | -
+Cayth, Famed Mechanist | 7 7 | -
+Nadir Kraken | 7 8 | extra-draw | met: a 3-drop that makes two 1/1s and grows twice each turn
+Legerdemain | 6 6 | -
+Stampede Surfer | 7 7 | -
+Raging Goblin | 2 2 | -
+Mossfire Egg | 3 3 | -
+Merrow Commerce | 1 4 | tribe-merfolk | met: every Merfolk has vigilance and uses its tap ability on both turns
+Illithid Harvester // Plant Tadpoles | 6 6 | -
+Shadow of Mortality | 3 5 | pays-life, self-damage | met: a 7/7 for about five mana by turn five
+Allosaurus Rider | 3 3 | -
+Drag to the Roots | 6 8 | graveyard-types | met: two-mana instant that destroys any nonland permanent
+Frozen Aether | 2 2 | -
+Purify the Grave | 1 1 | -
+Student of Elements // Tobita, Master of Winds | 1 6 | ?cards that give a creature flying | met: a 2-drop that gives your whole team flying from turn three
+Surge of Brilliance | 2 5 | cast-from-exile | met: two-mana instant that draws two or three after a foretold, flashback or adventure spell the same turn
+Killing Wave | 4 4 | -
+Sylvan Yeti | 3 5 | hand-size | met: a four-mana 5/4 or 6/4 kept fed by a full hand
+Ephara's Dispersal | 4 4 | -
+Tundra Tank | 4 4 | -
+Plague Spitter | 5 6 | high-toughness | met: a 2/2 that wipes every X/1 each upkeep while your board shrugs it off
+Raphael, the Nightwatcher | 7 8 | attackers | met: a four-drop that gives a board of cheap attackers double strike every turn
+Vengeful Possession | 2 5 | sac-outlet | met: three-mana sorcery that steals and sacrifices their best creature and loots
+Abiding Grace | 2 5 | has:creature+mv<=1 | met: three-mana enchantment that returns a sacrificed one-drop every turn
+Heat of Battle | 1 1 | -
+Arctic Aven | 5 5 | -
+The Wedding of River Song | 4 4 | -
+Reaper of the Wilds | 6 6 | -
+Mortarion, Daemon Primarch | 6 7 | pays-life, self-damage | met: a 5/6 flier that also makes two or three 2/2 menace tokens on the turns you pay life
+Scroll Thief | 2 5 | evasion-granting | met: a three-mana 1/3 that draws a card every turn
+Sliver Legion | 6 8 | tribe-sliver | met: a 7/7 for five that makes every Sliver +3/+3 or more
+Fleshformer | 5 5 | -
+Steeple Roc | 3 3 | -
+Chatzuk, Mighty Guitarist | 5 6 | ?creatures with banding | met: a 3-drop whose bands of three attack at +3/+3 each with cheap banders
+Roar of Reclamation | 1 5 | artifacts | met: seven mana returns four or five of your dead artifacts
+Q, Stacking the Deck | 5 5 | -
+Jodah, the Unifier | 5 8 | legendary | met: a 5/5 that cascades a free legend off every legend cast and pumps them all
+Netherborn Phalanx | 3 3 | -
+Collision of Realms | 1 3 | big-creatures | met: seven-mana sorcery that trades their board for your big creatures
+Dream Devourer | 4 4 | -
+Intimidator Initiate | 2 3 | attackers | met: a one-drop that makes their best blocker unable to block each red-spell turn of an attack
+Horn of the Mark | 2 6 | attackers | met: two-mana artifact that draws a creature every turn you attack
+Tiger Shark, Abyssal Hunter | 5 5 | -
+Wastescape Battlemage | 1 4 | colorless-mana | met: a 2-drop 2/2 that later bounces a creature or exiles an artifact or enchantment
+Abyssal Gatekeeper | 3 5 | sac-outlet | met: a two-mana edict you trigger whenever you like
+Koh, the Face Stealer | 8 8 | -
+Scourge of Geier Reach | 4 4 | -
+Istvan, Butcher of Eln | 4 6 | removal | met: a combat-proof attacker that grows by two with each removal spell
+Fevered Visions | 4 4 | -
+Jenson Carthalion, Druid Exile | 3 5 | gold, five-color | met: a 2/2 that scries off every gold spell and makes a 4/4 flying Angel off each five-color one
+Nectar Faerie | 3 4 | tribe-faerie, tribe-elf | met: a 1/1 flier that gives an Elf or Faerie beater lifelink each turn
+Furnace of Rath | 1 3 | burn | met: four-mana enchantment that doubles every burn spell you cast
+Xenagos, God of Revels | 7 8 | devotion-R, devotion-G | met: an indestructible 6/5 that doubles a hasty attacker each combat
+U.S.S. Enterprise-D, Galaxy-Class | 5 5 | -
+Mardu Devotee | 3 3 | -
+Niv-Mizzet, Supreme | 7 8 | gold | met: a 5/5 hexproof flier that recasts each dead two-color instant or sorcery
+Collective Brutality | 6 6 | -
+Magebane Lizard | 3 3 | -
+Dual Casting | 2 5 | spells | met: two-mana Aura that copies a burn spell or card draw every turn
+Flamekin Bladewhirl | 1 4 | tribe-elemental | met: a one-mana 2/1
+Jackal, Genius Geneticist | 4 6 | ?creatures at each mana value from one up | met: a two-drop that copies each creature you cast on curve and grows
+Wormhole Warp | 5 5 | -
+Itazura, Lingering Wick | 2 2 | -
+Hua Tuo, Honored Physician | 2 2 | -
+Mohiam, Imperial Truthsayer | 3 3 | -
+Ion Storm | 1 5 | counters | met: each +1/+1 or charge counter becomes a two-mana Shock
+Oath of Mages | 1 1 | -
+Quicksilver Dagger | 5 5 | -
+Bog Witch | 2 2 | -
+All Will Be One | 2 6 | counters | met: every counter you place is also a bolt at a creature or the opponent
+Priest of Yawgmoth | 1 4 | artifacts | met: a two-drop that turns spare artifacts and tokens into big black mana
+Gloryheath Lynx | 4 4 | -
+Avengers Assemble! | 1 6 | tribe-hero | met: flash anthem of +2/+2 that draws a card every turn for a board of Heroes
+Jaws of Defeat | 1 4 | high-toughness | met: each 0/4 or 1/5 you play drains three or four
+Voracious Fell Beast | 7 7 | -
+Clone Legion | 3 3 | -
+Basilica Guards | 3 3 | -
+Diamond Knight | 3 4 | ?a deck mostly of one color | met: a three-mana 1/1 vigilance that grows with nearly every spell
+Golbez, Crystal Collector | 3 7 | artifacts | met: a two-mana 1/4 that returns a creature card to hand every turn
+Nahiri's Wrath | 5 5 | -
+Zhur-Taa Ancient | 5 5 | -
+Giant Spider | 2 2 | -
+End-Blaze Epiphany | 6 6 | -
+Koth of the Hammer | 5 7 | devotion-R | met: a four-drop that makes a hasty 4/4 every turn or a burst of red mana
+Nashi, Searcher in the Dark | 4 5 | legendary, enchantments | met: a 2/2 menace that draws legends and enchantments off its hits
+Llanowar Empath | 3 3 | -
+Necra Disciple | 2 2 | -
+Demon of Catastrophes | 6 7 | sacrifice-fodder | met: a three-mana 6/6 flying trampler that sacrifices a token or a dying-value creature
+Air Response Unit | 5 5 | -
+Timberland Ruins | 3 3 | -
+Adamaro, First to Desire | 3 4 | opp-draw | met: a three-mana 5/5 while the opponent's hand is kept full
+Kambal, Profiteering Mayor | 4 6 | tokens | met: a 2/4 that drains one for every token turn
+Synthesis Pod | 2 2 | -
+Enigma Sphinx | 7 7 | -
+Supreme Exemplar | 1 8 | tribe-elemental | met: a seven-mana 10/10 flier
+Grim Giganotosaurus | 7 7 | -
+Deadpool, Trading Card | 5 5 | -
+Aerial Formation | 3 3 | -
+Broadcast Rambler | 4 4 | -
+The Death of Gwen Stacy | 6 6 | -
+Revive | 2 2 | -
+Ocular Halo | 4 4 | -
+Mantle of Tides | 2 3 | extra-draw | met: a free +1/+2 that moves to the best creature every turn
+Sicken | 3 3 | -
+Memnarch | 5 5 | -
+Incendiary | 2 2 | -
+Champions from Beyond | 5 6 | attackers | met: X 1/1 Heroes that join a wide attack drawing a card every turn
+Infinite Reflection | 4 4 | -
+Beanstalk Giant // Fertile Footsteps | 5 5 | -
+Crystal Barricade | 2 2 | -
+Myr Superion | 1 6 | ?mana creatures | met: a 5/6 on turn three
+Monk Idealist | 2 4 | enchantments | met: a three-mana 2/2 that returns a removal Aura
+Coerced to Kill | 5 5 | -
+Take Possession | 5 5 | -
+Kami of the Crescent Moon | 2 4 | opp-draw | met: a two-mana 1/3 whose symmetric extra draw feeds your punishers
+Scarwood Treefolk | 2 2 | -
+Grim Poppet | 4 4 | -
+Hostile Takeover | 6 6 | -
+Jinnie Fay, Jetmir's Second | 3 5 | tokens | met: a 3/3 that turns every token into a hasty 2/2 or a 3/1
+Flying Octobot | 2 4 | tribe-villain | met: a 1/1 flier that grows to a 3/3 or 4/4 alongside other Villains
+Ludevic's Test Subject // Ludevic's Abomination | 4 4 | -
+Flying Crane Technique | 5 5 | -
+Dissension in the Ranks | 1 1 | -
+Foster | 3 5 | sac-outlet, tokens | met: four-mana enchantment that replaces each dying creature with a creature card
+Arcane Savant | 6 7 | card:Arcane_Savant | met: each copy is a 3/3 that casts a free removal spell from the sideboard
+Fodder Launch | 1 5 | tribe-goblin | met: four-mana sorcery kill plus 5 to the face for a spare Goblin
+Invasion of Kylem // Valor's Reach Tag Team | 4 4 | -
+Sacred Wolf | 3 4 | auras, equipment | met: a hexproof 3/1 that carries an Aura or Equipment safely
+Canoptek Wraith | 4 4 | -
+Wrenn and Six | 5 6 | lands-in-graveyard | met: a two-mana walker that pings X/1s and rebuys a cycling or fetch land each turn
+Spectral Adversary | 6 6 | -
+Krile Baldesion | 3 5 | spells | met: a 2/1 lifelink that returns a dead creature with each noncreature spell
+Galvanic Alchemist | 2 4 | tap-ability | met: a 1/4 that lets a tapper or mana creature use its ability twice a turn
+Soul Foundry | 3 5 | etb | met: four-mana artifact that makes a copy of your best ETB creature each turn
+Ravaged Highlands | 3 3 | -
+Zedruu the Greathearted | 6 6 | -
+Ardbert, Warrior of Darkness | 5 7 | legendary | met: every white or black spell puts a counter on each of your legends
+Bolas's Citadel | 6 7 | lifegain | met: chains spells off the top paid with life that lifegain refills
+Glistening Oil | 3 4 | poison | met: a recurring Aura that gives a beater infect
+Bell Borca, Spectral Sergeant | 6 6 | -
+Global Ruin | 1 1 | -
+Death's Presence | 2 4 | sac-outlet, tokens | met: each sacrificed creature's power moves onto a survivor as counters
+Wrecking Ogre | 4 4 | -
+Xira Arien | 4 4 | -
+Kingpin's Pet | 4 4 | -
+Psychic Symbiont | 4 4 | -
+Primal Surge | 2 5 | ?a deck with almost no instants or sorceries | met: ten mana puts most of your library onto the battlefield
+Anax and Cymede & Kynaios and Tiro | 4 5 | heroic | met: a 3/8 first striker that draws off each spell that targets it
+The City on the Edge of Forever | 4 4 | -
+Yeva, Nature's Herald | 5 5 | -
+Ohabi Caleria | 2 5 | tribe-archer | met: a 1/3 whose Archers ping on both turns and draw cards
+Scalding Devil | 2 2 | -
+Hunted Horror | 3 3 | -
+Hovel Hurler | 4 4 | -
+True Polymorph | 4 4 | -
+Marvo, Deep Operative | 3 5 | ?a deck of high-mana-value spells | met: a 1/8 that draws and casts a free spell on most attacks
+Millicent, Restless Revenant | 4 7 | tribe-spirit | met: a cheap 4/4 flier that makes a flying Spirit for each Spirit hit or death
+Brightfield Mustang | 3 3 | -
+Aphotic Wisps | 3 3 | -
+Runescale Stormbrood // Chilling Screech | 5 6 | spells | met: a 2/4 flier that hits for 4 or 6 on spell turns
+Bloodbond March | 1 1 | -
+Capashen Knight | 2 2 | -

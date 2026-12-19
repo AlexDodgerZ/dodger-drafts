@@ -1,0 +1,338 @@
+P001a | Y | ETB makes the opponent discard, helps empty their hand
+P001b | Y | opponent discards a card, toward an empty hand
+P001c | N | self-loot; card wants the opponent's hand empty
+P001d | N | self-discard; nothing to do with the opponent's hand
+C001 | wrong: discard | missing: -
+P002a | Y | discard outlet bins it for unearth
+P002b | N | only opponents may activate the discard
+P002c | Y | self-mill eight can bin it for unearth
+P002d | W | mills two at random; it cycles itself into the yard anyway
+C002 | wrong: - | missing: rewards for cycling
+P003a | Y | attack trigger fires twice with the extra combat
+P003b | Y | attack trigger repeats on the extra combat
+P003c | Y | sac outlet turns on morbid discount
+P003d | Y | sac outlet enables morbid
+C003 | wrong: - | missing: -
+P004a | W | one life per sacrifice; four in a turn is a stretch
+P004b | W | two life once; well short of four in a turn
+C004 | wrong: - | missing: big lifegain chunks; cheap spells to extort with
+P005a | Y | more energy for the death trigger
+P005b | Y | repeatable energy source
+P005c | Y | sac outlet fires the death trigger on demand
+P005d | Y | sac outlet fires the death trigger
+C005 | wrong: - | missing: -
+P006a | W | delve can exile creature cards once
+P006b | Y | repeatably exiles creature cards from graveyard
+P006c | N | flashback sorcery is not a creature card leaving
+P006d | Y | creature card returns itself repeatedly
+P006e | Y | reanimates a creature card
+P006f | Y | returns a creature card from graveyard, if Spirit
+C006 | wrong: - | missing: self-mill to stock creature cards
+P007a | Y | returns your own creature to hand
+P007b | Y | ninjutsu returns your attacker to hand
+P007c | Y | ETB worth rebuying after the bounce
+P007d | Y | ETB to rebuy with the bounce
+C007 | wrong: - | missing: -
+P008a | Y | lets you play cards from exile
+P008b | W | exile-play mode only on Dragon damage
+P008c | Y | cast from graveyard with mayhem
+P008d | W | graveyard ability, not a spell; mana usable anyway
+C008 | wrong: - | missing: abilities that cost mana to spend the colorless on
+P009a | Y | Equipment with mana value 3
+P009b | N | mana value 1; Frodo attaches only 2 or 3
+C009 | wrong: - | missing: Equipment with mana value 2 or 3
+P010a | Y | discard a creature card to exile for the cost
+P010b | Y | repeatable loot fills graveyard
+P010c | Y | puts two cards in your graveyard
+P010d | W | conditional mill on second draw
+P010e | N | sacrifices only Scarecrows
+P010f | Y | sacrifice a creature to trigger undying
+C010 | wrong: - | missing: ways to remove its +1/+1 counter (-1/-1 counters)
+P011a | Y | cheap sorcery triggers magecraft
+P011b | Y | sorcery triggers magecraft
+P011c | Y | Spirit creature
+P011d | Y | changeling counts as Spirit
+C011 | wrong: - | missing: -
+P012a | Y | lifelink attacker gains life each turn
+P012b | Y | lifelink flier
+P012c | Y | the named partner
+C012 | wrong: - | missing: -
+P013a | Y | flashback card is good to discard
+P013b | Y | aftermath half castable after discard
+C013 | wrong: - | missing: -
+P014a | Y | Faerie
+P014b | Y | Faerie
+P014c | Y | sac outlet fires its death drain
+P014d | Y | sac outlet fires its death drain
+C014 | wrong: - | missing: -
+P015a | Y | +2/+2 gets it to power 3+
+P015b | W | +1/+0 reaches 3 but indestructible stops dying
+P015c | Y | free sac outlet
+P015d | Y | sac outlet
+C015 | wrong: - | missing: -
+P016a | W | already flies; menace adds little
+P016b | W | already flies with trample; aura adds little evasion
+C016 | wrong: - | missing: sacrifice outlets to cash in the leave trigger
+P017a | W | sacrifices a land into the graveyard, once
+P017b | W | optional kicker sacrifices lands
+P017c | N | card does not want discard
+P017d | N | loot is not something it asks for
+P017e | N | it mills itself; asks for no more milling
+P017f | N | it mills itself; asks for no more milling
+C017 | wrong: discard, mill | missing: -
+P018a | Y | targets own creature, twice with flashback
+P018b | Y | pump spell targets Anthousa
+C018 | wrong: - | missing: -
+P019a | Y | repeatable discard to bin it for flashback
+P019b | Y | discard outlet for flashback
+P019c | W | may put cards in graveyard only if uncast
+P019d | W | mill only on double-faced artifacts entering
+P019e | Y | any color for converge
+P019f | Y | any color for converge
+C019 | wrong: - | missing: -
+P020a | Y | gains life
+P020b | N | stops opponent lifegain; gains you nothing
+P020c | W | one-shot fixing
+P020d | Y | makes B or G
+P020e | W | life loss only if enchantment destroyed
+P020f | Y | repeated life loss each creature
+C020 | wrong: - | missing: -
+P071a | W | makes only red of its three colors
+P071b | Y | fetches a basic land of needed color
+P071c | W | copies one token once, not attacking
+P071d | W | five-color battle; token copy is incidental
+C071 | wrong: - | missing: -
+P072a | Y | extra land each turn
+P072b | Y | land onto battlefield each attack
+C072 | wrong: - | missing: -
+P073a | Y | multiple tokens, doubled
+P073b | W | one small token
+C073 | wrong: - | missing: noncreature token makers (Treasure, Food, Clues)
+P074a | Y | Dinosaur
+P074b | Y | changeling counts as Dinosaur
+C074 | wrong: - | missing: -
+P075a | Y | expensive sorcery made cheaper
+P075b | Y | instant made cheaper
+C075 | wrong: - | missing: high-power creatures to carry it
+P076a | N | nothing gained when sacrificed
+P076b | Y | doomed tokens to sacrifice for cards
+P076c | Y | persist returns after sacrifice
+P076d | Y | dies into an Army
+P076e | W | spawn only on colorless spells
+P076f | W | expensive one-shot two tokens
+C076 | wrong: - | missing: -
+P077a | W | mills three only when it dies
+P077b | W | conditional mill, and itself a reanimation
+P077c | Y | big body to reanimate
+P077d | Y | 5/3 body, cycles itself into graveyard
+P077e | Y | discard outlet bins creatures
+P077f | W | loot only on combat damage
+C077 | wrong: - | missing: creatures with big stats whose abilities do not matter
+P078a | Y | plays cards from exile
+P078b | Y | plays from exile and madness
+P078c | Y | retrace casts from graveyard
+P078d | Y | discover casts from exile
+C078 | wrong: - | missing: -
+P079a | Y | taps opposing creatures
+P079b | Y | repeatable tapper
+C079 | wrong: - | missing: -
+P080a | Y | Wizard
+P080b | Y | Wizard
+P080c | Y | repeatable self-mill
+P080d | W | loot only when creatures die
+P080e | Y | sorcery ends in graveyard
+P080f | W | enchantment rarely reaches the graveyard
+C080 | wrong: - | missing: -
+P081a | Y | repeatedly returns creature cards from graveyard
+P081b | W | only an Aura from graveyard, once
+P081c | W | surveil 1 fills slightly
+P081d | W | loot fills graveyard
+P081e | Y | escape exiles graveyard cards
+P081f | Y | exiles cards from graveyard as cost
+C081 | wrong: - | missing: -
+P082a | W | lifegain only with a Cleric
+P082b | Y | lifelink creature
+C082 | wrong: - | missing: -
+P083a | Y | Elemental tokens to sacrifice
+P083b | Y | Elemental
+P083c | Y | rewards each sacrifice
+P083d | Y | rewards each sacrifice
+P083e | Y | Elemental whose value is in its ETB
+P083f | Y | repeatable Elemental tokens
+C083 | wrong: - | missing: -
+P084a | Y | damages opponent on enter and leave
+P084b | Y | 5 damage each attack
+C084 | wrong: - | missing: -
+P085a | N | re-entering makes you lose 4 life
+P085b | Y | ETB returns a card when it comes back
+C085 | wrong: - | missing: -
+P086a | Y | Vehicle crewed and hasty for free
+P086b | Y | Vehicle
+P086c | Y | Mount saddled on entry
+P086d | W | Mount by changeling; only haste matters
+P086e | Y | Mount with saddled attack trigger
+P086f | W | changeling Mount with no saddle ability
+C086 | wrong: - | missing: -
+P087a | Y | artifact with mana ability to fuel
+P087b | N | tap abilities cost no mana
+P087c | Y | artifact spell
+P087d | Y | artifact spell
+C087 | wrong: - | missing: activated abilities that cost mana
+P088a | Y | escape card worth discarding
+P088b | Y | loot discards and triggers its return
+P088c | Y | makes an artifact to tap
+P088d | Y | artifact to tap
+C088 | wrong: - | missing: -
+P089a | Y | free sac outlet
+P089b | Y | sac outlet
+P089c | Y | strong ETB to redraw
+P089d | W | weak ETB
+C089 | wrong: - | missing: -
+P090a | W | one-shot draw
+P090b | Y | draws on your turn on combat damage
+C090 | wrong: - | missing: -
+P091a | Y | repeatable mill
+P091b | Y | bins two cards
+P091c | Y | repeatable discard outlet
+P091d | W | Blood tokens only via Knight damage
+P091e | W | surveil 1 per attack
+P091f | W | opponent's discard is their choice
+C091 | wrong: - | missing: creatures with keywords to put in the graveyard
+P092a | N | colorless mana only for artifacts
+P092b | Y | makes {C}
+C092 | wrong: - | missing: -
+P093a | Y | repeatable self-mill
+P093b | W | surveil 1 occasionally
+P093c | W | loot only on combat damage
+P093d | Y | discard outlet bins creatures
+P093e | W | mill two once
+P093f | Y | repeatable mill
+C093 | wrong: - | missing: -
+P094a | Y | repeatable discard outlet
+P094b | Y | repeatable discard outlet
+P094c | Y | mills two each attack
+P094d | Y | mills ten
+C094 | wrong: - | missing: -
+P095a | N | opponent discards into their graveyard
+P095b | Y | discards two cards
+P095c | Y | can mill yourself
+P095d | Y | repeatable self-mill
+C095 | wrong: - | missing: -
+P096a | Y | opponent draws extra each turn
+P096b | Y | target opponent draws two
+C096 | wrong: - | missing: -
+P097a | Y | Aura targets own creature
+P097b | Y | pump targets own creature
+C097 | wrong: - | missing: -
+P098a | W | net one card once
+P098b | Y | draws cards on combat damage
+C098 | wrong: - | missing: -
+P099a | Y | unearth creature to mill into
+P099b | Y | flashback spell to mill into
+P099c | N | another self-mill; card does not want a full graveyard
+P099d | N | discard outlet; card asks for none
+C099 | wrong: graveyard | missing: -
+P100a | Y | sac outlet removes the suspected Skeleton
+P100b | Y | sac outlet removes the suspected Skeleton
+C100 | wrong: - | missing: -
+P101a | N | another oil card; adds no counters to this one
+P101b | N | another oil card; adds no counters to this one
+P101c | Y | proliferate adds an oil counter, one more Golem
+P101d | Y | proliferate adds an oil counter, one more Golem
+C101 | wrong: oil | missing: -
+P102a | Y | Human whose value is in its ETB
+P102b | Y | Human that leaves a Treasure when sacrificed
+P102c | Y | rewards each sacrifice
+P102d | Y | loots on each nontoken death
+P102e | Y | Human
+P102f | Y | Human with ETB value
+C102 | wrong: - | missing: -
+P103a | Y | repeatable self-mill
+P103b | Y | mills four
+P103c | N | opponent's choice; fills nothing for you
+P103d | Y | discard outlet bins creatures
+P103e | Y | repeatable self-mill
+P103f | Y | mills three
+C103 | wrong: - | missing: -
+P104a | Y | noncreature spell triggers prowess
+P104b | Y | Aura triggers prowess and recurs
+P104c | Y | bins two cards
+P104d | Y | mills four
+P104e | Y | discard as cost bins it
+P104f | W | connive only when Villains enter
+C104 | wrong: - | missing: ways to deal noncombat damage to the opponent
+P105a | Y | flashback card worth discarding
+P105b | Y | high total mana value, aftermath castable after
+C105 | wrong: - | missing: expensive cards to discard; madness cards
+P106a | W | lifegain only after taking damage
+P106b | Y | repeatable lifelink
+C106 | wrong: - | missing: -
+P107a | N | transforms, but not into a Phyrexian
+P107b | N | transforms Gnomes, not Phyrexians
+C107 | wrong: - | missing: incubate makers
+P108a | Y | black ETB creature to replay
+P108b | W | ETB only if spectacle paid
+P108c | Y | black ETB creature to replay
+P108d | N | ETB is a drawback to repeat
+P108e | W | cheap black body but no ETB
+P108f | Y | black creature re-enters prepared
+C108 | wrong: - | missing: -
+P109a | Y | sorcery to return later
+P109b | Y | instant to return later
+P109c | W | mills three once
+P109d | Y | instant that also bins cards
+C109 | wrong: - | missing: ways to tap your own creatures
+P110a | Y | Treasures to sacrifice
+P110b | Y | makes a Treasure to sacrifice
+P110c | W | Servos only with energy on attack
+P110d | Y | Spawn that sacrifice themselves
+P110e | Y | sac outlet
+P110f | Y | sac outlet
+C110 | wrong: - | missing: -
+P111a | Y | the named partner
+C111 | wrong: - | missing: -
+P112a | Y | manifests a face-down card
+P112b | W | manifest only on blocked combat damage
+C112 | wrong: - | missing: -
+P113a | N | menace only for Humans
+P113b | Y | opponents can't block
+P113c | Y | discard outlet for madness
+P113d | Y | discard on each attack
+C113 | wrong: - | missing: -
+P114a | W | one Clue only when it dies
+P114b | Y | Treasures on each spell
+P114c | Y | instant
+P114d | Y | sorcery
+P114e | Y | artifact to sacrifice
+P114f | Y | artifact that draws when sacrificed
+C114 | wrong: - | missing: -
+P115a | Y | draws a card when sacrificed
+P115b | Y | ETB value then fodder
+P115c | Y | value from graveyard after discard
+P115d | Y | unearth after being discarded
+P115e | Y | Germ token to sacrifice
+P115f | Y | dies into a token
+C115 | wrong: - | missing: -
+P116a | Y | repeatably exiles creature cards from graveyard
+P116b | Y | repeatably exiles graveyard cards
+P116c | Y | aftermath cast leaves graveyard
+P116d | Y | returns itself from graveyard
+P116e | Y | cheap creature to copy, recurs itself
+P116f | Y | cheap creature whose death adds a token
+C116 | wrong: - | missing: -
+P117a | W | shadow already unblockable
+P117b | Y | saboteur without evasion
+C117 | wrong: - | missing: a wide board of attackers
+P118a | Y | multicolored spell
+P118b | Y | multicolored spell
+C118 | wrong: - | missing: -
+P119a | Y | taps and freezes
+P119b | Y | taps a creature at instant speed
+P119c | W | taps only with five cards in graveyard
+P119d | W | taps only after transforming
+C119 | wrong: - | missing: -
+P120a | W | Clue only if damaged this turn
+P120b | Y | repeatable Clues
+P120c | Y | infect adds poison
+P120d | Y | toxic adds poison
+C120 | wrong: - | missing: -

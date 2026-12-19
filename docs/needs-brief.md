@@ -189,6 +189,14 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   with other Learn effects"). Void (a nonland permanent left the battlefield this turn) is the joined need
   `has:card+sac-outlet|blink|kill|artifact-tokens`. A creature type named only in a rider ("if it's a Cat, it gains first
   strike"; "if you control a Squirrel, also create a Food") is not a need.
+- **Added in cycle 021**: `graveyard-types` (a noncreature artifact, enchantment or land that puts itself into your
+  graveyard: Evolving Wilds, Golden Egg, a Saga, a Seal) for delirium and "card types among cards in your graveyard".
+  "If you control a creature with power 4 or greater" (ferocious, formidable) asks for `big-creatures`; a smaller number is
+  `has:creature+pow>=N`. "Whenever a creature you control attacks" and "attacking creatures you control get" ask for
+  `attackers`. Colors among your permanents (vivid) ask for `has:permanent+gold`. A creature card leaving or entering from
+  your graveyard is `has:creature+graveyard-ability`, not any graveyard ability. "Whenever you cast a green spell" is not a
+  need: being green meets it. A full party is one of each role, and the engine counts roles for
+  `tribe-cleric|rogue|warrior|wizard`.
 - **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
 - **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
 - **Cycle 007.** Prowess and "whenever you cast a noncreature spell" want `noncreature` (Auras, Equipment and artifacts

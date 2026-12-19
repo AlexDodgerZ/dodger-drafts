@@ -1,0 +1,359 @@
+P001a | Y | opponent discards a card on entering
+P001b | Y | opponent discards, and it can be replayed
+P001c | N | loots my own hand; does not empty theirs
+P001d | N | my own rummage; opponent's hand untouched
+C001 | wrong: discard | missing: -
+P002a | Y | repeatable discard cost puts it in the graveyard for unearth
+P002b | N | only opponents may discard to it
+P002c | Y | can mill myself eight
+P002d | W | one-shot mill two
+C002 | wrong: - | missing: -
+P003a | Y | attack trigger fires again in the extra combat
+P003b | Y | attack trigger fires in each combat
+P003c | Y | sacrifice outlet turns on morbid
+P003d | Y | sacrifice outlet turns on morbid
+C003 | wrong: - | missing: creatures with tap abilities to reuse after the untap
+P004a | W | one life per sacrifice; hard to reach four
+P004b | W | one-shot two life
+C004 | wrong: - | missing: cheap spells to trigger extort
+P005a | Y | adds energy for a bigger death trigger
+P005b | Y | makes energy each attack
+P005c | Y | sacrifice outlet fires the death trigger
+P005d | Y | sacrifice outlet fires the death trigger
+C005 | wrong: - | missing: -
+P006a | W | delve exiles creature cards only once
+P006b | Y | repeatedly exiles creature cards from my graveyard
+P006c | N | a sorcery leaving, not a creature card
+P006d | Y | creature card returns from graveyard repeatedly
+P006e | Y | returns a creature card from my graveyard
+P006f | W | only returns small Spirits
+C006 | wrong: - | missing: self-mill to stock creature cards in the graveyard
+P007a | Y | returns my own creature to hand
+P007b | Y | ninjutsu returns my attacker to hand
+P007c | W | small enters value to rebuy
+P007d | Y | land-search enters trigger worth rebuying
+C007 | wrong: - | missing: -
+P008a | Y | plays cards from exile
+P008b | W | exile-and-play only off a Dragon hit
+P008c | W | castable from graveyard only after a discard
+P008d | Y | graveyard ability to spend restricted mana on
+C008 | wrong: - | missing: permanents with mana-costed activated abilities
+P009a | Y | Equipment with mana value 3
+P009b | N | mana value 1, outside Frodo's range
+C009 | wrong: - | missing: -
+P010a | W | one loot
+P010b | Y | repeatable loot fills graveyard with creatures
+P010c | W | puts two cards in graveyard once
+P010d | W | conditional, and may target opponent
+P010e | N | only sacrifices Scarecrows
+P010f | Y | sacrifices any creature to trigger undying
+C010 | wrong: - | missing: -
+P011a | Y | sorcery triggers magecraft
+P011b | Y | sorcery triggers magecraft
+P011c | Y | a Spirit
+P011d | Y | changeling counts as Spirit
+C011 | wrong: - | missing: -
+P012a | Y | lifelink gains life most turns
+P012b | Y | lifelink flier
+P012c | Y | the named partner
+C012 | wrong: - | missing: -
+P013a | Y | discard it, cast from graveyard
+P013b | Y | discard it, cast Memory from graveyard
+C013 | wrong: - | missing: -
+P014a | Y | a Faerie
+P014b | Y | a Faerie
+P014c | Y | sacrifice outlet fires the drain
+P014d | Y | sacrifice outlet fires the drain
+C014 | wrong: - | missing: -
+P015a | Y | +2 power reaches three
+P015b | Y | +1 power reaches three at instant speed
+P015c | Y | free sacrifice outlet
+P015d | Y | sacrifice outlet
+C015 | wrong: - | missing: -
+P016a | Y | pays off for hitting the player
+P016b | Y | pays off for hitting the player
+C016 | wrong: - | missing: -
+P017a | W | one land into graveyard
+P017b | W | lands only if kicked, one-shot
+P017c | W | one Blood discard
+P017d | Y | repeatable loot
+P017e | W | mill two only after crafting
+P017f | Y | mills five
+C017 | wrong: mill, discard | missing: -
+P018a | Y | targets my creature
+P018b | Y | targets my creature
+C018 | wrong: - | missing: -
+P019a | Y | repeatable discard puts it in graveyard
+P019b | Y | discard cost puts cards in graveyard
+P019c | W | sometimes puts unplayed cards in graveyard
+P019d | W | mills only with double-faced artifacts
+P019e | Y | any-color mana for converge
+P019f | Y | any-color mana for converge
+C019 | wrong: - | missing: -
+P020a | Y | gains life
+P020b | N | stops opponents gaining life
+P020c | W | one-shot fixing
+P020d | Y | makes both colors
+P020e | W | life loss only off an enchantment kill
+P020f | Y | repeated life loss
+C020 | wrong: - | missing: -
+P021a | Y | discard each end step
+P021b | Y | repeatable discard outlet
+P021c | W | mill two once
+P021d | W | mill two once
+P021e | N | taps creatures, not lands
+P021f | N | taps creatures, not lands
+C021 | wrong: tapper | missing: -
+P022a | Y | flier
+P022b | Y | flier
+C022 | wrong: - | missing: -
+P023a | Y | opponent discards two
+P023b | Y | repeatable opponent discard
+P023c | N | my own discard
+P023d | N | my own loot
+C023 | wrong: discard | missing: -
+P024a | Y | X spell
+P024b | Y | X spell
+C024 | wrong: - | missing: -
+P025a | Y | huge enters trigger to copy
+P025b | W | small enters trigger on a defender
+P025c | Y | sorcery adds a copy
+P025d | Y | sorcery adds a copy
+C025 | wrong: - | missing: -
+P026a | Y | disturb enters transformed
+P026b | W | must defeat the battle first
+C026 | wrong: - | missing: -
+P027a | Y | noncreature spell
+P027b | Y | noncreature spell
+P027c | Y | any-color mana
+P027d | Y | fetches any basic
+C027 | wrong: - | missing: -
+P028a | Y | cheap creature growing counters
+P028b | N | no counters on it; a blocker
+P028c | Y | counters every turn
+P028d | Y | grows counters itself
+C028 | wrong: - | missing: -
+P029a | W | land likely returns from opponent's graveyard
+P029b | Y | returns a creature from my graveyard
+P029c | Y | exiles itself from my graveyard
+P029d | Y | exiles itself from my graveyard
+P029e | W | surveil 1
+P029f | Y | discard each turn fills graveyard
+C029 | wrong: - | missing: -
+P030a | Y | returns cards from my graveyard
+P030b | Y | returns an enchantment from my graveyard
+P030c | W | one wall token
+P030d | Y | two tokens
+P030e | Y | changeling is a Zombie
+P030f | Y | a Zombie
+C030 | wrong: - | missing: -
+P031a | Y | big creature to reanimate
+P031b | Y | big creature to reanimate
+P031c | W | discard hand, rarely
+P031d | W | surveil 2 once
+C031 | wrong: - | missing: -
+P032a | Y | death trigger value
+P032b | Y | death trigger value
+P032c | Y | token with death value
+P032d | W | plain small body
+P032e | Y | two tokens
+P032f | Y | token to sacrifice
+C032 | wrong: - | missing: -
+P033a | Y | strong enters trigger to rebuy
+P033b | W | needs an Aura in a graveyard
+C033 | wrong: - | missing: -
+P034a | W | discard fills, but it eats the graveyard
+P034b | Y | repeatable loot
+P034c | Y | sacrifice outlet turns on void
+P034d | Y | kills creatures, turns on void
+P034e | W | optional single discard
+P034f | W | optional single discard
+C034 | wrong: - | missing: -
+P035a | Y | flier
+P035b | Y | flier
+P035c | Y | flashback card to discard
+P035d | Y | flashback card to discard
+C035 | wrong: - | missing: -
+P036a | N | instant; Helga's mana is for creatures
+P036b | N | not a creature
+P036c | Y | creature mana value 4
+P036d | Y | creature mana value 4
+P036e | Y | any-color mana
+P036f | Y | any-color mana
+C036 | wrong: - | missing: creatures with {X} in their cost
+P037a | Y | an Insect
+P037b | Y | an Insect
+P037c | Y | sacrifice outlet
+P037d | Y | sacrifice outlet
+C037 | wrong: - | missing: edicts that make the opponent sacrifice creatures
+P038a | W | Treasure only with teamwork
+P038b | W | Treasure only off Treasure mana
+P038c | W | only enchanted or equipped deaths
+P038d | Y | rewards each death
+P038e | W | one Treasure
+P038f | Y | repeatable Treasures
+C038 | wrong: - | missing: -
+P039a | N | Ignus sacrifices only itself
+P039b | N | Ignus sacrifices only itself
+P039c | Y | sacrifices the stolen creature
+P039d | Y | sacrifices the stolen creature
+C039 | wrong: sacrifice-fodder | missing: -
+P040a | W | scry 2
+P040b | W | tutor needs named cards
+P040c | W | needs more copies in library
+P040d | Y | counter or flier token again
+P040e | Y | planeswalker gains loyalty
+P040f | Y | planeswalker gains loyalty
+C040 | wrong: - | missing: -
+P041a | Y | repeated loot
+P041b | W | needs Zombies attacking
+P041c | W | mill needs a sacrifice
+P041d | W | mill tied to sacrifice
+C041 | wrong: - | missing: -
+P042a | Y | proliferates its counters
+P042b | Y | counter each land drop
+C042 | wrong: - | missing: bigger creatures to trigger evolve
+P043a | Y | mana value 5
+P043b | Y | mana value 5
+P043c | Y | flashback card it can mill
+P043d | Y | castable from graveyard
+C043 | wrong: - | missing: -
+P044a | Y | graveyard ability after milling
+P044b | Y | escape after milling
+P044c | W | loot needs another artifact
+P044d | Y | puts two in graveyard
+C044 | wrong: graveyard | missing: -
+P045a | W | one scry once
+P045b | Y | repeatable scry
+C045 | wrong: - | missing: -
+P046a | Y | sacrifices creatures into graveyard
+P046b | Y | free sacrifice outlet
+P046c | Y | mills three twice
+P046d | Y | surveil every turn
+P046e | W | optional single discard
+P046f | Y | free repeatable discard
+C046 | wrong: - | missing: -
+P047a | Y | two tokens
+P047b | W | tokens only when cards leave graveyard
+P047c | Y | pays off for hitting the player
+P047d | Y | pays off for hitting the player
+C047 | wrong: - | missing: -
+P048a | Y | Ring tempts you
+P048b | Y | Ring tempts you
+P048c | W | one Blood discard
+P048d | Y | dredge mills three
+P048e | W | mills only if bargained
+P048f | W | mill needs level 2 and sacrifices
+C048 | wrong: - | missing: -
+P049a | Y | opponent discards a card
+P049b | Y | opponent discards two
+C049 | wrong: - | missing: ways to mill the opponent
+P050a | Y | white creature to tap
+P050b | Y | white creature to tap
+P050c | W | conditional, puts two in graveyard
+P050d | W | mills only with double-faced artifacts
+P050e | Y | repeatable discard
+P050f | W | one loot
+C050 | wrong: - | missing: -
+P051a | Y | makes Food
+P051b | Y | makes Food twice
+P051c | Y | repeated life gain
+P051d | W | two life once
+P051e | Y | attacker
+P051f | Y | token that can only attack
+C051 | wrong: - | missing: -
+P052a | Y | death draws a card
+P052b | Y | death draws a card
+P052c | W | tokens only off exiled enemy creatures
+P052d | Y | free token each attack to sacrifice
+P052e | Y | enters value then fodder
+P052f | Y | enters value then fodder
+C052 | wrong: - | missing: -
+P053a | Y | tap ability to reuse
+P053b | Y | tap ability to reuse
+P053c | Y | discard outlet for flashback
+P053d | W | discard only on a hit
+P053e | N | mills the opponent
+P053f | Y | can mill myself repeatedly
+C053 | wrong: - | missing: -
+P054a | N | Heartwood token is not a creature
+P054b | W | token only off a modified creature dying
+C054 | wrong: - | missing: aggressive creatures that attack often
+P055a | Y | fetches any basic
+P055b | W | five-color once, at great cost
+P055c | Y | artifact spell to replicate
+P055d | Y | artifact spell to replicate
+C055 | wrong: - | missing: -
+P056a | Y | repeatable self-mill
+P056b | W | mills only after transforming for eight
+P056c | N | opponent discards, not me
+P056d | W | one-shot, three cards to graveyard
+C056 | wrong: - | missing: -
+P057a | N | Fblthp gains nothing from other plot cards
+P057b | N | Fblthp gains nothing from other plot cards
+P057c | Y | surveil sets up the top card
+P057d | Y | scry sets up the top card
+C057 | wrong: plot | missing: -
+P058a | Y | mills four, often lands
+P058b | W | surveil only off enchantments
+P058c | Y | discards a land card
+P058d | N | discarded land goes to the battlefield
+P058e | Y | discards every upkeep
+P058f | W | one optional discard
+C058 | wrong: - | missing: -
+P059a | Y | opposing creature leaves, keeps the Aura
+P059b | W | rarely kills
+P059c | Y | sacrifice keeps the Aura
+P059d | Y | sacrifice keeps the Aura
+P059e | Y | fodder that leaves a Treasure
+P059f | Y | cheap fodder after its draw
+C059 | wrong: - | missing: -
+P060a | Y | noncreature spell
+P060b | Y | noncreature spell
+P060c | Y | Lesson
+P060d | Y | Lesson
+P060e | Y | discard it, disturb later
+P060f | Y | discard it, flashback later
+C060 | wrong: - | missing: ways to tap her other than attacking, like crew
+P061a | Y | an Illusion
+P061b | Y | an Illusion
+P061c | Y | repeatable second draw
+P061d | W | draw needs charge counters
+C061 | wrong: - | missing: -
+P062a | W | one-shot life loss
+P062b | W | one-shot life loss
+C062 | wrong: - | missing: -
+P063a | Y | enchantment
+P063b | Y | enchantment
+C063 | wrong: - | missing: -
+P064a | Y | token doubled
+P064b | Y | token doubled
+C064 | wrong: - | missing: -
+P065a | Y | Vehicle
+P065b | Y | Vehicle
+C065 | wrong: - | missing: creatures with 3 or more power to crew it
+P066a | Y | enchantment
+P066b | Y | enchantment creature
+C066 | wrong: - | missing: -
+P067a | Y | discard every upkeep
+P067b | W | one discard
+P067c | Y | planeswalker mana value 4
+P067d | Y | planeswalker mana value 6
+P067e | Y | repeatable discard
+P067f | W | discard only at max speed
+C067 | wrong: - | missing: creatures worth reanimating, mana value 5 or 6
+P068a | Y | mills two
+P068b | Y | mills three
+P068c | W | loot needs another artifact
+P068d | W | mill only when it dies
+C068 | wrong: - | missing: creatures with strong enters abilities to loop
+P069a | Y | drains on each death
+P069b | Y | drains on each death
+P069c | Y | three tokens
+P069d | Y | token and returning body
+P069e | W | makes tokens slowly
+P069f | Y | enters value then fodder
+C069 | wrong: - | missing: -
+P070a | Y | big lifelink
+P070b | W | two lifelink, under three a turn
+C070 | wrong: - | missing: -

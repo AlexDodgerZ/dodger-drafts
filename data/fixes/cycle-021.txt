@@ -1,0 +1,117 @@
+# Cycle 021. Pairing audit (the half read in detail) and discovery (needs two or more taggers gave).
+Helga, Skittish Seer | needs-=x-spells needs+=has:creature+x-spells | audit A1: her mana is for creature spells; an X instant does nothing for her
+Xenagos, God of Revels | needs+=big-creatures | two taggers, cycle 021: he doubles another creature's power each combat
+Garruk, Caller of Beasts | needs+=big-creatures | two taggers: his -3 puts a green creature card into play from hand
+Death's Presence | needs+=big-creatures | two taggers: counters equal to the dead creature's power
+Hua Tuo, Honored Physician | needs+=big-creatures | two taggers: he puts a creature card from the graveyard back on top
+Raphael, the Nightwatcher | needs+=evasion | two taggers
+Wrecking Ogre | needs+=evasion | two taggers: double strike from bloodrush wants a creature that connects
+Golbez, Crystal Collector | needs+=artifact-tokens | two taggers
+Sarcatog | needs+=artifact-tokens | two taggers: it eats artifacts and graveyard cards
+# Score panel, cycle 021 (three panelists, blind; a move needs a median 2 away or all three agreeing on 1). Needs the cards already had are kept.
+Intuition | pu=4 ps=6 | panel: 4/6 3/6 4/6 (was 2/4); queued because: annotator marked low confidence
+Nuisance Engine | pu=2 ps=2 | panel: 2/2 2/2 2/4 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Magus of the Disk | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: annotator marked low confidence
+Cayth, Famed Mechanist | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'fixing'
+Nadir Kraken | pu=7 ps=8 | panel: 7/8 7/8 7/8 (was 4/6); queued because: annotator marked low confidence
+Mossfire Egg | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Shadow of Mortality | pu=3 ps=5 needs=pays-life | panel: 3/5 3/5 2/4 (was 3/3); queued because: annotator marked low confidence
+Allosaurus Rider | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Drag to the Roots | pu=6 ps=8 | panel: 6/8 6/8 6/8 (was 6/7); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Student of Elements // Tobita, Master of Winds | pu=1 ps=6 | panel: 1/6 1/6 1/6 (was 1/4); queued because: annotator marked low confidence
+Sylvan Yeti | pu=3 ps=5 | panel: 3/5 3/5 3/5 (was 3/4); queued because: annotator marked low confidence
+Abiding Grace | pu=2 ps=5 | panel: 2/5 2/5 2/5 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'has:creature+mv<=1'
+Arctic Aven | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: discovery taggers disagree with the pipeline about the need 'devotion-W'
+Sliver Legion | pu=6 ps=8 | panel: 6/8 6/8 6/8 (was 6/9); queued because: annotator marked low confidence
+Steeple Roc | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Roar of Reclamation | pu=1 ps=5 | panel: 1/5 1/5 1/5 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+Collision of Realms | pu=1 ps=2 needs=big-creatures | panel: 1/3 1/3 1/1 (was 2/2); queued because: annotator marked low confidence
+Intimidator Initiate | pu=2 ps=3 | panel: 2/3 2/2 2/2 (was 1/3); queued because: Alex spared it in a cull batch at 2 or less
+Horn of the Mark | pu=3 ps=6 | panel: 2/6 3/6 3/6 (was 3/5); queued because: discovery taggers disagree with the pipeline about the need 'attackers'
+Wastescape Battlemage | pu=1 ps=5 | panel: 1/4 1/5 1/5 (was 2/5); queued because: annotator marked low confidence
+Abyssal Gatekeeper | pu=3 ps=5 | panel: 3/5 3/5 3/5 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Koh, the Face Stealer | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 9/9); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Hua Tuo, Honored Physician | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Ion Storm | pu=1 ps=5 | panel: 1/5 1/5 1/5 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+Avengers Assemble! | pu=1 ps=6 | panel: 1/6 1/6 1/6 (was 2/7); queued because: annotator marked low confidence
+Clone Legion | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: annotator marked low confidence
+Golbez, Crystal Collector | pu=3 ps=7 | panel: 3/7 3/7 3/7 (was 3/6); queued because: discovery taggers disagree with the pipeline about the need 'artifact-tokens'
+Koth of the Hammer | pu=5 ps=7 | panel: 5/7 5/7 5/7 (was 6/7); queued because: annotator marked low confidence
+Nashi, Searcher in the Dark | pu=4 ps=5 | panel: 4/5 4/5 4/5 (was 4/6); queued because: discovery taggers disagree with the pipeline about the need 'has:legendary|enchantment'
+Supreme Exemplar | pu=1 ps=7 | panel: 1/8 1/6 1/7 (was 2/7); queued because: Alex spared it in a cull batch at 2 or less
+Ocular Halo | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Sicken | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Myr Superion | pu=1 ps=6 | panel: 1/6 1/6 1/6 (was 1/5); queued because: annotator marked low confidence
+Coerced to Kill | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 6/6); queued because: discovery taggers disagree with the pipeline about the need 'sac-outlet'
+Grim Poppet | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: annotator marked low confidence
+Foster | pu=3 ps=5 | panel: 3/5 3/5 3/5 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Arcane Savant | pu=6 ps=6 | panel: 6/7 6/6 5/6 (was 4/5); queued because: annotator marked low confidence
+Fodder Launch | pu=1 ps=5 | panel: 1/5 1/5 1/5 (was 2/6); queued because: Alex spared it in a cull batch at 2 or less
+Sacred Wolf | pu=3 ps=4 needs=auras | panel: 3/4 3/3 3/4 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Canoptek Wraith | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Soul Foundry | pu=5 ps=5 | panel: 3/5 5/5 5/6 (was 2/4); queued because: annotator marked low confidence
+Bell Borca, Spectral Sergeant | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 4/5); queued because: annotator marked low confidence
+Millicent, Restless Revenant | pu=4 ps=7 | panel: 4/7 4/7 5/7 (was 4/6); queued because: annotator marked low confidence
+Aphotic Wisps | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Bloodbond March | pu=1 ps=1 | panel: 1/1 1/1 1/1 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+# Aimed panel, cycle 021b: token makers whose gap rested on "tokens" with no payoff wording, and cards with needs and equal scores.
+Cataclysmic Prospecting | pu=6 ps=6 | panel: 6/6 5/6 6/6 (was 4/4); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Ooze Garden | pu=1 ps=4 needs=death-trigger | panel: 2/4 1/3 2/4 (was 1/4); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Overlord of the Balemurk | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 8/8); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Custodi Soulbinders | pu=5 ps=6 needs=tokens | panel: 4/5 5/6 5/6 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Malcator, Purity Overseer | pu=5 ps=6 needs=artifact-tokens | panel: 5/6 5/6 5/6 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Magus of the Vineyard | pu=3 ps=3 | panel: 3/3 3/4 3/3 (was 2/2); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Changeling Berserker | pu=3 ps=4 needs+=etb | panel: 3/4 3/4 3/3 (was 4/4); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Djinn of Infinite Deceits | pu=6 ps=7 needs+=tokens | panel: 6/7 6/7 7/7 (was 6/6); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Teysa, Orzhov Scion | pu=3 ps=6 needs=sacrifice-fodder,tokens | panel: 3/6 3/6 3/6 (was 3/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Flameshadow Conjuring | pu=2 ps=5 needs=etb | panel: 3/5 2/5 3/5 (was 2/4); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+On Wings of Gold | pu=2 ps=6 needs=tokens | panel: 2/7 2/6 2/6 (was 3/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Basri's Lieutenant | pu=5 ps=6 needs=counters | panel: 5/6 5/6 5/6 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Force of Savagery | pu=1 ps=3 needs+=counters | panel: 1/4 1/3 1/3 (was 1/1); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Harmonious Archon | pu=5 ps=7 needs=tokens | panel: 5/7 4/7 5/7 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Batroc the Leaper | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 5/5); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Acorn Harvest | pu=3 ps=3 needs-=tokens | panel: 3/3 3/3 3/3 (was 3/4); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Branchsnap Lorian | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Illusory Gains | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Lovestruck Beast // Heart's Desire | pu=7 ps=7 needs-=tokens | panel: 7/7 7/7 7/7 (was 6/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Rakshasa Gravecaller | pu=6 ps=7 needs=sacrifice-fodder | panel: 6/7 5/6 6/7 (was 6/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Requiem Angel | pu=6 ps=7 needs=sac-outlet | panel: 6/7 6/7 6/7 (was 6/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Sheoldred // The True Scriptures | pu=8 ps=9 needs+=opp-mill | panel: 8/8 8/8 8/9 (was 9/9); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Great Hall of Starnheim | pu=4 ps=5 needs=sacrifice-fodder | panel: 4/5 4/5 4/5 (was 3/4); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Exalted Sunborn | pu=7 ps=8 needs=tokens | panel: 7/8 7/8 7/8 (was 8/9); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Daretti, Ingenious Iconoclast | pu=7 ps=8 needs+=artifacts | panel: 8/8 7/8 8/8 (was 7/7); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Dreadfeast Demon | pu=8 ps=9 needs=sacrifice-fodder | panel: 7/8 7/8 8/9 (was 8/9); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Ob Nixilis, the Adversary | pu=5 ps=7 needs=sacrifice-fodder | panel: 6/7 5/7 6/7 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Westvale Abbey // Ormendahl, Profane Prince | pu=4 ps=7 needs=tokens | panel: 4/6 4/6 4/5 (was 5/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Staff of the Storyteller | pu=3 ps=6 needs=tokens | panel: 3/6 3/6 3/6 (was 3/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Slimefoot, the Stowaway | pu=5 ps=6 needs=sac-outlet | panel: 5/6 5/6 5/6 (was 5/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Duskmourn's Domination | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Rin and Seri, Inseparable | pu=4 ps=8 needs=tribe-cat,tribe-dog | panel: 4/7 4/8 4/7 (was 5/8); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Momo's Heist | pu=1 ps=2 needs+=sac-outlet | panel: 1/3 1/2 1/2 (was 2/2); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Decimate | pu=2 ps=4 needs+=artifacts | panel: 3/3 2/5 2/3 (was 4/4); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Securitron Squadron | pu=5 ps=6 needs=tokens | panel: 5/6 5/6 5/6 (was 4/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Bard, King of Dale | pu=4 ps=6 needs=extra-draw,tokens | panel: 3/6 4/6 3/6 (was 4/6); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Legion's Landing // Adanto, the First Fort | pu=4 ps=5 needs=attackers | panel: 4/6 4/6 3/5 (was 4/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Squirrel Nest | pu=4 ps=6 needs+=sac-outlet | panel: 4/4 4/6 5/6 (was 4/4); queued because: has needs and equal scores (Alex, 15 Dec 2026: a card with needs should not have the same two scores)
+Wasteland Raider | pu=6 ps=7 needs=sacrifice-fodder | panel: 5/6 6/6 6/7 (was 6/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Join the Maestros | pu=3 ps=4 needs=sacrifice-fodder | panel: 3/4 3/4 3/4 (was 4/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Doom Foretold | pu=2 ps=5 needs=tokens | panel: 2/4 2/5 2/5 (was 3/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Zurgo Stormrender | pu=7 ps=7 needs-=tokens | panel: 7/7 7/7 7/8 (was 6/7); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+Halo Fountain | pu=3 ps=5 needs=attackers,tap-ability | panel: 3/5 3/6 3/5 (was 3/5); queued because: makes tokens and asks for tokens, with no wording that pays off tokens (critic C06, cycle 020)
+# Critics, cycle 021 (the card's text settles each; two critics on Giant Opportunity).
+Giant Opportunity | ps=6 needs-=lifegain needs+=food | C01+C03 (seeds 593990, 819386): "sacrifice two Foods. If you do, create a 7/7"; it asks for Food, not life gain
+Garnet, Princess of Alexandria | needs-=enchantments | C01: it takes lore counters off Sagas only
+Carnage Wurm | needs+=evasion | C01: bloodthirst 3 turns on with any damage to the opponent that turn
+Safehold Duo | needs-=gold | C02 (seed 584702): "whenever you cast a green spell" is met by being green; it started a gold thread in a BG pool
+Old Rutstein | needs-=noncreature | C02: it only reacts to what it mills
+Skybeast Tracker | needs-=big-creatures | C03: it triggers on spells with mana value 5 or greater, not on power
+Chalk Outline | needs-=graveyard needs-=mill needs-=discard | C03: discard and mill put cards in; it triggers when creature cards leave
+Indominus Rex, Alpha | needs-=reanimation needs-=fliers needs+=has:creature+fliers|first-strike|double-strike|deathtouch|hexproof|haste|indestructible|lifelink|menace|reach|trample|vigilance | C03: it takes keyword counters from the creature cards it discards
+Spider-Man, Web-Slinger | needs+=has:creature+etb | C04 (seed 714511): web-slinging returns your own creature to hand
+Swarm Culler | needs-=vehicles needs+=sacrifice-fodder | C04 (seed 414541): it sacrifices a creature or artifact when it taps
+Drown in the Loch | needs-=mill needs+=opp-mill | C05: it counts the cards in its target's controller's graveyard
+Shortcut to Mushrooms | needs-=ring needs+=sac-outlet | C06 (seed 239744): it tempts the Ring itself; the counter comes when a permanent of yours left the battlefield
+Elspeth, Undaunted Hero | needs-=saboteur | C06: nothing in her text asks for one
+Triumphant Chomp | needs-=tribe-dinosaur needs+=has:dinosaur+pow>=3 | C06 (seed 446588): only a Dinosaur with power 3 or more raises its damage
+Circle of Confinement | needs-=has:vampire | C06: the Vampire clause is about the opponent's spells
+Wonder Man, Hollywood Hero | needs+=has:permanent+power-up | C04 (seed 714511): "each power-up ability of permanents you control can be activated an additional time"

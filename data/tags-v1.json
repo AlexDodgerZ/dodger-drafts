@@ -121,7 +121,8 @@
   "learn": "Has Learn (computed).",
   "attackers": "A creature that is attacking by turn three (mana value 3 or less with power 2 or more, or haste), or a card that makes two or more creature tokens (computed). Broad: never a theme by supply.",
   "hand-size": "Keeps a hand full (computed): no maximum hand size, or draws three or more cards at once. Light unless it lifts the maximum.",
-  "opp-draw": "Makes an opponent draw (computed): \"each player draws\", \"target player draws\". Light unless it does so every turn."
+  "opp-draw": "Makes an opponent draw (computed): \"each player draws\", \"target player draws\". Light unless it does so every turn.",
+  "graveyard-types": "Puts an unusual card type into your graveyard (computed): a noncreature artifact, enchantment, land, planeswalker or battle that sacrifices itself, cycles, or is a Saga."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -248,7 +249,8 @@
   "learn": "Cards that learn, for a card that pays off each time you do (Retriever Phoenix).",
   "attackers": "Creatures that attack early and often, for raid, battalion, \"whenever you attack\" and burn that only goes to the face.",
   "hand-size": "Ways to hold many cards, for a card that counts the cards in your hand.",
-  "opp-draw": "Ways to make the opponent draw or hold cards, for Underworld Dreams and cards that count an opponent's hand."
+  "opp-draw": "Ways to make the opponent draw or hold cards, for Underworld Dreams and cards that count an opponent's hand.",
+  "graveyard-types": "Card types in your graveyard beyond creatures and spells, for delirium and cards that count card types there."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -328,7 +330,11 @@
   "treasures": "treasure",
   "multicolored": "gold",
   "defenders": "defender",
-  "sacrifice": "sacrifice-fodder"
+  "sacrifice": "sacrifice-fodder",
+  "delirium": "graveyard-types",
+  "go-wide": "attackers",
+  "wide-attack": "attackers",
+  "group-attack": "attackers"
  },
  "computedIs": [
   "spells",
@@ -447,7 +453,8 @@
   "learn",
   "attackers",
   "hand-size",
-  "opp-draw"
+  "opp-draw",
+  "graveyard-types"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -542,6 +549,7 @@
   "learn": "Alex, 18 Dec 2026 (issue 21, Retriever Phoenix)",
   "attackers": "cycle 020: about 230 payoffs share an attack clause and no need (tools/trigger_lines.mjs); the score panel of cycle 019 asked for \"a low-curve aggressive deck\"",
   "hand-size": "two taggers, cycle 020 (hand-size, big-hand), and 44 cards sharing the clause with no need",
-  "opp-draw": "three taggers, cycle 020 (opp-draws)"
+  "opp-draw": "three taggers, cycle 020 (opp-draws)",
+  "graveyard-types": "three taggers, cycle 021 (as delirium), on Drag to the Roots: \"these need graveyard fillers that bin varied types\""
  }
 }

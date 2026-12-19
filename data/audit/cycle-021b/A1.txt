@@ -1,0 +1,113 @@
+P002a | Y | repeatable discard-a-card cost bins it for unearth
+P002b | Y | repeatable loot discards it for unearth
+P002c | Y | can target yourself, mills eight to bin it
+P002d | W | mill two rarely hits this one card
+C002 | wrong: - | missing: -
+P004a | W | one life per sacrifice, needs fodder to reach four
+P004b | W | one-shot two life, still a cheap extort trigger
+P004c | Y | two-mana instant triggers extort and gains two life
+P004d | Y | two-mana creature, cheap spell to trigger extort
+C004 | wrong: - | missing: -
+P006a | W | one-shot delve exile; one trigger if a creature card goes
+P006b | Y | repeatable exile of creature cards from graveyard
+P006c | Y | returns a creature card from graveyard, triggers it
+P006d | W | only returns Spirits, narrow and conditional
+P006e | Y | mills three and makes tokens for the mana ability
+P006f | Y | mills three and returns a creature card
+C006 | wrong: - | missing: -
+P008a | Y | plays exiled cards; restricted mana can pay for them
+P008b | W | exile-play is one conditional mode among three
+P008c | Y | mayhem casts from graveyard, uses the restricted mana
+P008d | Y | renew ability from graveyard spends the mana
+P008e | Y | repeatable regenerate soaks the colorless mana
+P008f | N | cast from hand, cannot use the mana; not a sink
+C008 | wrong: - | missing: ways to prepare it again
+P020a | Y | three life in a turn grows a creature
+P020b | W | one life per token attack, very small
+P020c | W | one-shot mana, not a lasting fixer
+P020d | Y | taps for two of Betor's colors
+P020e | W | life loss only if an enchantment is destroyed
+P020f | Y | repeatable life loss feeds the reanimation clause
+C020 | wrong: - | missing: -
+P036a | Y | four-mana creature, triggers Helga and uses her mana
+P036b | Y | four-mana creature, triggers Helga and uses her mana
+P036c | Y | any-color mana for a three-color card
+P036d | Y | any-color mana for a three-color card
+P036e | N | Helga's mana only casts creature spells, not abilities
+P036f | N | not a mana sink; a dig spell
+C036 | wrong: mana-sink | missing: ways to grow Helga's power
+P046a | W | sacrifice only on attack; its exile ability shrinks graveyard
+P046b | W | one-shot sacrifice on enter
+P046c | Y | mills three twice, fills graveyard with creatures
+P046d | Y | surveils every upkeep, fills graveyard
+P046e | W | one-shot loot on death
+P046f | Y | free repeatable discard outlet
+C046 | wrong: - | missing: -
+P047a | W | tokens only after it connects, then it leaves
+P047b | W | tokens only when cards leave graveyard, once a turn
+P047c | Y | pings on every sacrifice
+P047d | Y | drains whenever a creature dies
+P047e | W | already has menace, granting it adds little
+P047f | W | already flies, the menace mode adds little
+C047 | wrong: - | missing: -
+P048a | Y | tempts you with the Ring
+P048b | Y | tempts you with the Ring
+P048c | W | Blood loot and self-sacrifice, slow graveyard filler
+P048d | Y | dredge mills three and it sacrifices itself
+P048e | W | mills only if bargained
+P048f | W | bins artifacts, rarely creature cards
+C048 | wrong: - | missing: -
+P056a | Y | repeatable self-mill fills graveyard for escape
+P056b | W | mill ten needs eight mana to transform first
+P056c | W | one-shot mill one and discard one
+P056d | Y | repeatable loot puts cards in graveyard
+C056 | wrong: - | missing: -
+P080a | Y | a Wizard for the pump chapters
+P080b | Y | a Wizard for the pump chapters
+P080c | Y | repeatable self-mill adds cards to graveyard
+P080d | W | loots only when creatures die, slow
+P080e | W | seven-mana vehicle, mills only on attack
+P080f | Y | repeatable self-mill each turn
+C080 | wrong: - | missing: instants and sorceries to fill the graveyard
+P089a | W | one-shot sacrifice on enter
+P089b | Y | free repeatable sacrifice outlet
+P089c | Y | strong enters trigger worth redrawing
+P089d | W | enters trigger needs counters elsewhere, minor
+C089 | wrong: - | missing: -
+P092a | Y | taps for colorless
+P092b | W | one Spawn from one adapt, one-shot colorless
+C092 | wrong: - | missing: -
+P094a | Y | repeatable loot bins it for flashback
+P094b | Y | repeatable discard bins it for flashback
+P094c | Y | repeated self-mill can bin it
+P094d | N | puts a creature card in graveyard, not this
+C094 | wrong: - | missing: -
+P103a | Y | repeated self-mill puts creatures in graveyard
+P103b | Y | mills four
+P103c | Y | repeatable discard outlet bins creatures
+P103d | Y | repeatable rummage bins creatures
+P103e | Y | mills two on enter and attack
+P103f | Y | mills three
+C103 | wrong: - | missing: big creatures to put in the graveyard
+P109a | Y | a sorcery to return later
+P109b | Y | an instant to return later
+P109c | N | bins Dragon permanents, not instants or sorceries
+P109d | W | mills three, may hit spells, but takes one to hand
+C109 | wrong: - | missing: creatures that attack or tap every turn
+P132a | Y | returns creatures to battlefield from graveyard
+P132b | Y | returns a creature to battlefield from graveyard
+P132c | Y | Treasure every attack fixes three colors
+P132d | Y | three Treasures fix colors
+P132e | N | returns to hand, so it neither enters nor casts from graveyard
+P132f | N | returns to hand, so it neither enters nor casts from graveyard
+C132 | wrong: - | missing: -
+P135a | Y | any-color mana adds colors for converge
+P135b | Y | any-color mana adds colors for converge
+C135 | wrong: - | missing: -
+P154a | Y | unblockable, lets it connect to draw
+P154b | Y | menace helps it connect
+P154c | Y | gold permanent adds colors to count
+P154d | Y | gold permanent adds colors to count
+P154e | Y | discard it, then cast with disturb
+P154f | Y | discard it, then unearth it
+C154 | wrong: - | missing: madness cards to discard

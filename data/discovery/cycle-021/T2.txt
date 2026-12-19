@@ -1,0 +1,311 @@
+== Nashi, Searcher in the Dark
+is: saboteur, mill, graveyard, card-advantage, counters, evasion
+needs: has:legendary|enchantment
+why: Ninja saboteur that turns hits into cards only when the deck runs plenty of legendary and enchantment cards; otherwise it just grows. Signpost for a UB legends/enchantments deck.
+
+== Skycoach Conductor // All Aboard
+is: blink, prepare, flash, fliers
+needs: etb
+why: Flash flier that carries a flicker spell for one of your own creatures; best with enters triggers to reuse.
+
+== Runescale Stormbrood // Chilling Screech
+is: counterspell, fliers
+needs: noncreature
+why: Prowess-style flier that grows on noncreature or Dragon spells, plus a cheap counter on the omen half. UR spells deck.
+
+== Sorin, Grim Nemesis
+is: wincon, card-advantage, drain, removal, lifegain, planeswalkers
+needs: -
+why: Bomb planeswalker that draws, drains and kills on its own.
+
+== Raphael, the Nightwatcher
+is: buff, go-wide, double-strike
+needs: evasion, creatures
+new: go-wide = rewards attacking with several creatures at once (attacking creatures get a bonus, "two or more creatures attack", "attack with N or more", battalion, band); sources: text "attacking creatures you control", "two or more creatures ... attack", "attack with (three|four|eight) or more", "whenever you attack" with per-creature scaling; use: like with like, and these payoffs need tokens or a creature-dense deck, so the engine can offer them together with token makers and cheap attackers
+why: Double strike for every attacker wants a wide board; sneak wants an unblocked attacker to return, so evasive creatures.
+
+== Nightmare
+is: fliers
+needs: has:land+swamp
+why: Only good in a deck heavy on Swamps; devotion-style mono-black payoff.
+
+== Reinterpret
+is: counterspell, card-advantage
+needs: -
+why: A counterspell that also casts a free spell; better with a few expensive spells in hand but needs nothing.
+
+== Maga, Traitor to Mortals
+is: drain, wincon, x-spells, mana-sink
+needs: ramp
+why: X creature that is both body and finisher; real payoff for extra mana.
+
+== Flying Crane Technique
+is: evasion-granting, untap, buff, combat-trick, go-wide
+needs: creatures, tap-ability
+why: Alpha-strike finisher that gives the whole team flying and double strike; also untaps tapped creatures after using their abilities. Wants a wide board.
+
+== Ardbert, Warrior of Darkness
+is: counters, counter-giver, evasion-granting, buff
+needs: has:creature+legendary
+why: Every spell grows each legendary creature you control; a WB legends deck payoff, weak with no other legends.
+
+== Dirge Bat
+is: mutate, removal, kill, flash, fliers
+needs: has:creature+not:human
+why: Fine flash flier alone; mutated onto a non-Human it is removal plus a bigger threat.
+
+== Obelisk Spider
+is: minus-counters, drain, lifegain, high-toughness
+needs: minus-counters
+why: Payoff for every -1/-1 counter you place, its own included; signpost for the BG -1/-1 counters deck.
+
+== Allure of the Unknown
+is: card-advantage, hand-size
+needs: -
+why: Draws five for five at the cost of handing the opponent a free spell.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Grows with each creature and artifact you control; best in a go-wide or artifact-token deck.
+
+== Nahiri's Wrath
+is: sweeper, removal, burn, discard, graveyard
+needs: has:permanent+mv>=4
+why: Damage equals discarded mana value, so it wants expensive cards to pitch (and pairs with madness/reanimation).
+
+== Nykthos Paragon
+is: counter-giver, counters, buff
+needs: lifegain, creatures
+why: Turns each lifegain into team-wide counters once a turn; the payoff for a lifegain deck with a board.
+
+== Invasion of Kylem // Valor's Reach Tag Team
+is: buff, tokens, go-wide, haste
+needs: creatures
+why: Pump and haste for two attackers, then defeated it makes two Warrior tokens that reward attacking with tokens together. RW aggro.
+
+== Istvan, Butcher of Eln
+is: counters
+needs: removal
+why: Grows whenever an opposing creature dies, so it wants kill spells and deathtouch; must attack each combat.
+
+== Hua Tuo, Honored Physician
+is: recursion, tap-ability, top-manipulation
+needs: -
+why: Slow repeatable creature recursion to the top of library; fine in a creature deck, mostly value.
+
+== Damning Verdict
+is: sweeper, removal
+needs: counters
+why: One-sided wrath when your own creatures carry counters; signpost for a +1/+1 counters deck.
+
+== Hovel Hurler
+is: evasion-granting, buff, minus-counters
+needs: -
+why: Big body that trades its counters for evasion on another creature; also likes cards that add counters to keep using it.
+
+== Wrecking Ogre
+is: combat-trick, double-strike, buff
+needs: -
+why: Double striker or a bloodrush trick for any attacker; stands alone.
+
+== Surrak, Elusive Hunter
+is: attackers, trample
+needs: -
+why: Efficient threat that punishes targeting; needs nothing.
+
+== Xenagos, God of Revels
+is: buff, haste, indestructible
+needs: big-creatures, devotion-R, devotion-G
+why: Doubles the power of a creature each turn, best on big creatures; heavy RG permanent count turns it into a 6/5.
+
+== Felidar Retreat
+is: tokens, counter-giver, buff
+needs: landfall
+why: Landfall engine making Cats or team counters every land; wants extra land drops and fetches.
+
+== Garruk, Caller of Beasts
+is: card-advantage, planeswalkers, wincon
+needs: creatures
+why: +1 draws only the creatures in the top five, so it wants a creature-dense deck; emblem cheats creatures from library.
+
+== Chatzuk, Mighty Guitarist
+is: go-wide, buff
+needs: has:creature+banding
+why: Rewards attacking together in bands and discounts banding creatures; it needs other banding creatures to do much.
+
+== Demon of Catastrophes
+is: evasion, big-creatures
+needs: sacrifice-fodder
+why: A 6/6 flying trampler for four if you have a cheap creature or token to sacrifice; ideal with death-trigger fodder.
+
+== Fleetfeather Cockatrice
+is: flash, fliers, deathtouch, mana-sink, counters
+needs: -
+why: Flash flying deathtouch blocker that becomes a late-game threat with spare mana.
+
+== Captain America's Shield
+is: tapper, interaction, equipment, valiant-abilities
+needs: -
+why: Indestructible equipment that makes a wall and taps a blocker each attack; fine in any creature deck.
+
+== Drag to the Roots
+is: removal, interaction
+needs: graveyard
+new: delirium = cares about the number of card types in your graveyard; sources: text "Delirium" or "card types among cards in your graveyard"; use: like with like, and these cards need graveyard fillers that bin varied types (self-mill, lands-in-graveyard, artifacts/enchantments that sacrifice themselves) rather than plain creature-only mill
+why: Universal removal that gets cheap once four card types are in your graveyard; BG self-mill deck.
+
+== Konstrari Charm
+is: removal, kill, counters, ramp, modal, combat-trick, colorless-mana
+needs: -
+why: Flexible charm: kills a flier, pumps, or ramps; stands alone.
+
+== Venomthrope
+is: fliers, evasion, deathtouch, hexproof
+needs: -
+why: Evasive deathtouch body that is a great Aura/Equipment carrier but needs nothing.
+
+== Wrenn and Six
+is: recursion, burn, removal, planeswalkers
+needs: lands-in-graveyard
+why: +1 regrows lands, so it wants fetches, cycling lands and land discard; -1 pings x/1s.
+
+== Hostile Takeover
+is: sweeper, removal, interaction
+needs: -
+why: Flexible board sweep that can save one of yours as a 4/4.
+
+== Coerced to Kill
+is: steal, interaction
+needs: sac-outlet
+why: Permanent steal that shrinks the creature to a 1/1 deathtouch; fine alone, better when you can sacrifice it later.
+
+== Yeva, Nature's Herald
+is: flash
+needs: creatures
+why: Gives green creatures flash; wants a creature-heavy green deck to use it.
+
+== Narset, Jeskai Waymaster
+is: card-advantage, empty-hand
+needs: spells, second-spell
+why: Refills your hand by the number of spells cast that turn; wants cheap spells to dump each turn.
+
+== Cloudblazer
+is: etb, card-advantage, lifegain, fliers
+needs: -
+why: Value flier; a prime blink target but needs nothing.
+
+== Ashenmoor Gouger
+is: attackers
+needs: -
+why: Efficient aggressive body; plain.
+
+== Golbez, Crystal Collector
+is: recursion, top-manipulation, drain
+needs: artifacts, artifact-tokens
+why: Threshold card: surveils per artifact, recurs a creature at four artifacts, drains at eight. Wants many artifacts or artifact-token makers.
+
+== Sporogenesis
+is: tokens, death-payoff
+needs: sac-outlet
+why: Slow token engine on creatures that die; better with ways to sacrifice your own marked creatures.
+
+== Emeritus of Truce // Swords to Plowshares
+is: removal, opp-exile, prepare, tokens, interaction
+needs: -
+why: Body plus a premium removal spell; stands alone.
+
+== Abiding Grace
+is: lifegain, reanimation, recursion
+needs: has:creature+mv=1
+why: Repeatedly reanimates one-drops; needs a supply of mana value 1 creatures, ideally with ETBs or sacrifice uses.
+
+== Minthara, Merciless Soul
+is: buff, ward
+needs: has:sac-outlet|blink|sacrifice-fodder|death-trigger
+why: Gains experience each turn a permanent of yours left play, pumping the team; wants sacrifice fodder, outlets or flicker.
+
+== Silence the Believers
+is: removal, opp-exile, interaction, mana-sink
+needs: -
+why: Instant exile removal that scales into a one-sided sweeper with mana.
+
+== Bast, Panther Goddess
+is: buff, go-wide
+needs: creatures, tokens
+why: Can't fight unless you control three creatures and pumps by creature count; go-wide GW payoff.
+
+== Belisarius Cawl
+is: tokens, card-advantage, tap-ability, taps-own
+needs: artifacts, creatures
+why: Taps artifacts to make tokens and taps creatures to find artifacts; wants a deck full of artifacts.
+
+== Arctic Aven
+is: fliers
+needs: has:land+plains
+why: Better in a WU deck that controls Plains and has white mana for lifelink.
+
+== Tiger Shark, Abyssal Hunter
+is: connive, discard, graveyard, attack-trigger, counters, etb, mana-sink
+needs: -
+why: Repeating looter that grows and goes unblockable late; fuels graveyard decks.
+
+== Neyali, Suns' Vanguard
+is: card-advantage, cast-from-exile, buff
+needs: tokens
+why: Gives attacking tokens double strike and impulse draws when tokens attack; signpost for RW tokens.
+
+== Frontier Warmonger
+is: evasion-granting, go-wide
+needs: creatures
+why: Gives all attackers menace; wants a wide aggressive board.
+
+== Ethersworn Sphinx
+is: card-advantage, fliers, discounted-highcost
+needs: artifacts
+why: Affinity makes it castable only with many artifacts in play; artifact-deck top end.
+
+== Sarcatog
+is: sac-outlet, graveyard-exile, mana-sink
+needs: graveyard, artifact-tokens
+why: Grows by eating your graveyard and sacrificing artifacts; wants Treasure/Clue makers and a full graveyard.
+
+== Selesnya Sagittars
+is: high-toughness, reach
+needs: -
+why: Defensive double-blocker; plain.
+
+== Death's Presence
+is: counter-giver, counters, death-payoff
+needs: big-creatures, sac-outlet
+why: Moves the power of a dying creature onto another as counters; best with big creatures and ways to sacrifice them.
+
+== Storm Fleet Sprinter
+is: evasion, attackers, haste
+needs: -
+why: Unblockable hasty attacker; great carrier for saboteur equipment and auras but needs nothing.
+
+== Champions from Beyond
+is: tokens, x-spells, mana-sink, go-wide, card-advantage, buff
+needs: creatures
+why: X tokens up front, then rewards attacking with four or eight creatures; go-wide finisher.
+
+== Maraleaf Pixie
+is: ramp, fixing, tap-ability, fliers
+needs: -
+why: Flying mana dork; plain.
+
+== Cayth, Famed Mechanist
+is: tokens, artifact-tokens, counters, counter-giver, proliferate, sacrifice-fodder
+needs: creatures
+why: Gives every nontoken creature fabricate and can populate or proliferate; wants many nontoken creatures to cast.
+
+== Horn of the Mark
+is: card-advantage, go-wide
+needs: creatures
+why: Draws a creature whenever two or more creatures attack; a creature-dense attacking deck.
+
+== Black Waltz No. 3
+is: drain, fliers, deathtouch
+needs: noncreature
+why: Pings opponents for each noncreature spell; BR spells deck payoff.
