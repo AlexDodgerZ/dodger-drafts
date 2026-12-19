@@ -65,6 +65,13 @@ Read `compare.md`:
 - **Existing tags the pipeline lacks** on cards where two or more taggers gave them: a text rule is missing cases, or a curated pass never reached the card. Handle these like rule and card findings in step 4.
 - **Needs the pipeline has that no tagger gave** are suspects for the re-score queue, not proof.
 
+**Two more ways to find lines of synergy** (cycle 020; Alex, 18 Dec 2026: "Find different strategies to build around, perhaps by selecting a random rare or mythic rare card, thinking about what kinds of support it needs, and then building out potential new tags from there", and "Feel free to consider and try other approaches"). Use at least one beside the ordinary sample when he asks for more synergy lines or the sample has stopped finding any.
+
+- *Build-arounds first.* Draw the sheet from rares and mythics only: write sixty random names of those rarities to a file and pass it with `--add` on a sample of size zero plus his held-out examples, and ask each tagger, in the launch line, what deck each card wants built around it. Rares carry the build-around text; commons mostly carry the supply.
+- *Shared lines of text.* `node tools/trigger_lines.mjs` groups the pool's payoff clauses by their opening words and writes `data/discovery/trigger-lines.md`: the groups with eight or more cards that share no need are lines many cards print and no tag names. It reads the whole pool in a minute, where a sample reads sixty cards; in cycle 020 it found attack payoffs (about 230 cards with no need for attackers), hand size and opponents' draws. Read each group's cards before naming anything: a clause shared by forty cards can still be forty different wants.
+
+A new need is only as good as its supply rule. Before adopting one, count suppliers and askers, read thirty of each, and set which suppliers are `light` (a card that only technically supplies it), or the new tag fills bundles with faint ties.
+
 Candidates are decided in step 4 together with the other vocabulary proposals.
 
 ### 2b. Audit the pairings
@@ -208,4 +215,5 @@ Lead with what he will notice when he next drafts. Leave out the mechanics of ho
 
 - No flags and few findings is a good result. Spend the budget on the backlog and the re-score queue.
 - If complaints per draft rose after the previous cycle's changes, look at what that cycle shipped before adding more.
+- When Alex says he is offered too much of something (cycle 020: tribal bundles for types he had few creatures of), measure it by stage of the draft first, then find which code path makes the bundles by counting on forty drafts, before touching a weight. The cause was not the tribal packages he named: three in four came from woven bundles using the lead card's own creature type as the second synergy.
 - If the same card or theme has been "fixed" in two earlier cycles and is back, the card isn't the problem: write it up as an offer-logic or vocabulary issue instead of fixing it a third time.

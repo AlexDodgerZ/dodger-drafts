@@ -117,7 +117,11 @@
   "targets-opponent": "Targets an opponent or something of theirs (computed): removal, burn, counterspells, discard, bounce, graveyard hate, and any sweeper that says \"target\". A sweeper that targets nothing does not.",
   "five-color": "Makes mana of any color, or all five at once (computed): Iridescent Tiger, Chromatic Lantern, a land that taps for any color.",
   "protection": "Has protection from something (computed from the keyword).",
-  "blink": "Flickers or bounces your own permanent (computed): exile-and-return, \"return a creature you control to its owner's hand\", ninjutsu, champion."
+  "blink": "Flickers or bounces your own permanent (computed): exile-and-return, \"return a creature you control to its owner's hand\", ninjutsu, champion.",
+  "learn": "Has Learn (computed).",
+  "attackers": "A creature that is attacking by turn three (mana value 3 or less with power 2 or more, or haste), or a card that makes two or more creature tokens (computed). Broad: never a theme by supply.",
+  "hand-size": "Keeps a hand full (computed): no maximum hand size, or draws three or more cards at once. Light unless it lifts the maximum.",
+  "opp-draw": "Makes an opponent draw (computed): \"each player draws\", \"target player draws\". Light unless it does so every turn."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -240,7 +244,11 @@
   "targets-opponent": "Ways to commit a crime.",
   "five-color": "A cost in all five colors, converge or sunburst: looking for mana of any color (Worldheart Phoenix).",
   "recursion": "Returns cards from your graveyard to your hand or to play (the role `recursion`), for \"whenever one or more cards leave your graveyard\" (Alex on Teval's Judgment, 17 Dec 2026).",
-  "blink": "Ways to flicker or bounce your own permanents, for a card that pays off when its own creature leaves without dying or comes back to hand (Three Tree Scribe, Justice). A card that wants enters abilities re-used asks for `etb`."
+  "blink": "Ways to flicker or bounce your own permanents, for a card that pays off when its own creature leaves without dying or comes back to hand (Three Tree Scribe, Justice). A card that wants enters abilities re-used asks for `etb`.",
+  "learn": "Cards that learn, for a card that pays off each time you do (Retriever Phoenix).",
+  "attackers": "Creatures that attack early and often, for raid, battalion, \"whenever you attack\" and burn that only goes to the face.",
+  "hand-size": "Ways to hold many cards, for a card that counts the cards in your hand.",
+  "opp-draw": "Ways to make the opponent draw or hold cards, for Underworld Dreams and cards that count an opponent's hand."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -435,7 +443,11 @@
   "targets-opponent",
   "five-color",
   "protection",
-  "blink"
+  "blink",
+  "learn",
+  "attackers",
+  "hand-size",
+  "opp-draw"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -526,6 +538,10 @@
   "targets-opponent": "Alex, 17 Dec 2026: \"All crime buildarounds care about interaction that targets, which usually isn't sweepers. Maybe sweepers can theoretically commit crimes sometimes (Such as Avengers Disassembled)\"",
   "five-color": "Alex, 17 Dec 2026 (seed 882016): Worldheart Phoenix \"wants you to have access to all five colors of mana and Iridescent Tiger provides it\"",
   "protection": "Alex, 17 Dec 2026: \"just have a tag for each evergreen keyword\"; the other evergreen keywords got theirs in cycle 017",
-  "blink": "critics C03 and C04 and auditors A1 and A2, cycle 019; fourteen readers' ideas before that (marked not sayable in run 018)"
+  "blink": "critics C03 and C04 and auditors A1 and A2, cycle 019; fourteen readers' ideas before that (marked not sayable in run 018)",
+  "learn": "Alex, 18 Dec 2026 (issue 21, Retriever Phoenix)",
+  "attackers": "cycle 020: about 230 payoffs share an attack clause and no need (tools/trigger_lines.mjs); the score panel of cycle 019 asked for \"a low-curve aggressive deck\"",
+  "hand-size": "two taggers, cycle 020 (hand-size, big-hand), and 44 cards sharing the clause with no need",
+  "opp-draw": "three taggers, cycle 020 (opp-draws)"
  }
 }

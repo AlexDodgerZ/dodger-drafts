@@ -1,0 +1,134 @@
+# Cycle 020. Pairing audit (the half read in detail; each line three auditors or the card's text).
+Bessie, the Doctor's Roadster | needs-=saboteur needs+=has:legendary+creature+saboteur | A1+A2+A3: it makes only legendary creatures unblockable, so the saboteur has to be legendary
+Terrific Team-Up | needs-=has:card+mv>=4 needs+=has:permanent+mv>=4 | A1+A2+A3: the discount counts permanents you control with mana value 4 or more; an instant never counts
+Cytoplast Manipulator | needs-=counters | A1+A2+A3: it steals a creature with a +1/+1 counter; your own counters give it nothing to take
+Kaya the Inexorable | needs-=graveyard | A2: none of her abilities uses your graveyard
+Bruna, Light of Alabaster | needs-=fixing | A3: two colors; fixing is not what her text asks for
+Draugr Necromancer | needs-=snow needs+=has:land+snow | A1: it needs snow mana, which is snow lands, not snow creatures or Auras
+Legolas, Master Archer | needs-=interaction needs+=has:instant|sorcery+heroic|removal|bounce|tapper+not:sweeper | A3: both abilities trigger on spells you cast that target
+Cult of the Waxing Moon | needs-=transform needs+=has:creature+day-night | A3: it pays when a permanent transforms into a non-Human creature, which is werewolves; craft cards never transform on the battlefield
+Dreadlight Monstrosity | needs-=cast-from-exile needs+=has:card+graveyard-exile|adventure|plot|cast-from-exile | A1+A2+A3: it asks that you own a card in exile, so anything that exiles your own cards feeds it
+Bant Sureblade | needs-=gold needs+=has:permanent+gold | A3: "another multicolored permanent"
+# Score panel of cycle 019: the need it asked for now has a word.
+Lava Spike | needs+=attackers | panel, cycle 019: "a low-curve aggressive deck" (three panelists)
+Flame Rift | needs+=attackers | panel, cycle 019: the same
+# Critics, cycle 020 (one critic each; the card's text settles it).
+Soul Reap | needs-=devotion-B | C01 (seed 749770): it asks whether you cast another black spell this turn, not for black permanents
+Lay Down Arms | needs-=devotion-W | C04 (seed 583408): it counts Plains, which a white deck's basics are
+Cache Grab | needs-=tribe-squirrel | C05 (seed 597193): "if you control a Squirrel, create a Food" is a rider; it opened a Squirrel bundle on the last pick
+Elemental Bond | needs-=big-creatures needs+=has:creature+pow>=3 | C05: it draws for creatures with power 3 or greater
+Werewolf Pack Leader | needs-=big-creatures needs+=has:creature+pow>=3 | C05: pack tactics is attackers with total power 6; power-3 creatures are what it asks for
+Road // Ruin | needs-=discard needs-=mill | C05: neither half uses your graveyard
+Vaan, Street Thief | needs-=steal | C06 (seed 539681): it is the thief; it asks for Scouts, Pirates and Rogues that connect
+Magda, the Hoardmaster | needs+=treasure | C06: her second ability spends three Treasures
+Annex Sentry | needs-=poison | C06 (seed 669361): toxic 1 on a 1/4 is not a reason to draft poison
+Matsu-Tribe Sniper | roles-=removal roles-=burn | C03 (seed 802960): 1 damage to a flier only
+Kenku Artificer | needs=artifacts | C03: it animates an artifact you control
+Hero of Bretagard | needs+=blink | C04: it grows when cards are put into exile from your hand or the battlefield
+Norn's Inquisitor | needs+=transform | C06: it blinks a Phyrexian that transforms
+# Score panel, cycle 020 (three panelists, blind; a move needs a median 2 away or all three agreeing on 1). Needs the cards already had are kept.
+Angelic Chorus | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Thaumatog | pu=1 ps=2 | panel: 1/2 1/2 1/2 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Sosuke, Son of Seshiro | pu=4 ps=6 | panel: 4/6 5/6 4/6 (was 4/5); queued because: annotator marked low confidence
+Tempestra, Dame of Games | pu=2 ps=4 | panel: 2/5 2/4 2/5 (was 1/4); queued because: discovery taggers disagree with the pipeline about the need 'etb'
+Vitalizing Wind | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Rip-Clan Crasher | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Dust Animus | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: discovery taggers disagree with the pipeline about the need 'plot'
+Mark of the Oni | pu=1 ps=7 | panel: 1/7 1/7 1/6 (was 2/5); queued because: annotator marked low confidence
+Phantatog | pu=2 ps=2 | panel: 2/2 1/2 1/2 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Nine Lives | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: annotator marked low confidence
+Merchant Scroll | pu=3 ps=4 | panel: 3/4 3/5 3/5 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Gods' Eye, Gate to the Reikai | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Yawgmoth's Vile Offering | pu=1 ps=7 | panel: 1/7 1/7 1/7 (was 2/7); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Swallow Whole | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 5/6); queued because: annotator marked low confidence
+Evolutionary Leap | pu=3 ps=6 | panel: 3/6 3/5 3/6 (was 2/4); queued because: annotator marked low confidence
+Copper Carapace | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Shifting Shadow | pu=2 ps=3 needs=tokens | panel: 3/3 2/3 2/3 (was 2/2); queued because: annotator marked low confidence
+The Meep | pu=2 ps=4 | panel: 2/4 2/4 2/4 (was 2/5); queued because: discovery taggers disagree with the pipeline about the need 'death-payoff'
+Rubblehulk | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Gaze of Granite | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/6); queued because: discovery taggers disagree with the pipeline about the need 'fixing'
+Frightcrawler | pu=2 ps=5 | panel: 2/5 2/5 2/5 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Brallin, Skyshark Rider | pu=3 ps=6 | panel: 3/6 3/6 4/6 (was 5/7); queued because: annotator marked low confidence
+Ghostly Pilferer | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'graveyard-ability'
+Cytoplast Manipulator | pu=5 ps=5 | panel: 5/6 6/6 5/6 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps) (gap closed by hand: graft puts the counter on any creature that enters, the opponent's included, so it feeds itself)
+Jace, Memory Adept | pu=7 ps=7 | panel: 7/7 5/5 7/7 (was 4/4); queued because: annotator marked low confidence
+Vodalian Zombie | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Inscription of Insight | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Tarmogoyf Nest | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/6); queued because: annotator marked low confidence
+Council of the Absolute | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: annotator marked low confidence
+Helm of Obedience | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 4/5); queued because: annotator marked low confidence
+Overlord of the Balemurk | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 8/9); queued because: discovery taggers disagree with the pipeline about the need 'graveyard'
+Ichorid | pu=2 ps=5 | panel: 2/5 2/4 2/4 (was 3/5); queued because: annotator marked low confidence
+Mithril Coat | pu=3 ps=4 | panel: 3/4 3/4 3/4 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'has:creature+legendary'
+Scourge of Valkas | pu=7 ps=8 | panel: 7/8 7/8 7/8 (was 6/7); queued because: annotator marked low confidence
+Elegy Acolyte | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 8/9); queued because: discovery taggers disagree with the pipeline about the need 'sac-outlet'
+Golos, Tireless Pilgrim | pu=4 ps=4 | panel: 5/5 4/4 4/4 (was 4/6); queued because: discovery taggers disagree with the pipeline about the need 'multicolor'
+Fiery Bombardment | pu=2 ps=5 | panel: 2/5 2/5 3/5 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'death-trigger'
+Out of the Tombs | pu=1 ps=1 | panel: 1/1 1/1 1/2 (was 2/4); queued because: annotator marked low confidence
+Heartfire Hero | pu=2 ps=5 | panel: 2/6 2/5 2/6 (was 3/5); queued because: annotator marked low confidence
+Kraven the Hunter | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 6/7); queued because: discovery taggers disagree with the pipeline about the need 'interaction'
+Zoraline, Cosmos Caller | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 7/8); queued because: discovery taggers disagree with the pipeline about the need 'mill'
+Ramosian Rally | pu=3 ps=4 | panel: 3/3 3/3 3/4 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Captain Kirk, Boldly Going | pu=5 ps=7 | panel: 5/7 5/7 5/7 (was 5/6); queued because: annotator marked low confidence
+Emeritus of Conflict // Lightning Bolt | pu=4 ps=5 | panel: 4/5 4/5 4/6 (was 6/7); queued because: annotator marked low confidence
+# Aimed panel, cycle 020b: cards that gained one of the cycle's needs (attackers, hand-size, opp-draw, Void) and had equal scores.
+Spiteful Visions | pu=2 ps=4 needs=attackers | panel: 2/4 2/4 2/4 (was 2/2); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Ruinous Rampage | pu=2 ps=3 needs=attackers | panel: 2/3 2/3 2/3 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Defacing Duskmage // Vandal's Edit | pu=4 ps=6 needs=opp-draw | panel: 4/7 4/6 4/6 (was 4/4); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Strongbox Raider | pu=4 ps=5 needs=attackers | panel: 4/5 4/5 3/5 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Consecrated Sphinx | pu=8 ps=9 needs=opp-draw | panel: 8/9 8/8 8/9 (was 9/9); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Gerrard Capashen | pu=3 ps=4 needs=opp-draw | panel: 3/4 3/4 3/4 (was 4/4); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Scrawling Crawler | pu=5 ps=6 needs=opp-draw | panel: 5/6 5/6 5/6 (was 4/4); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Mardu Heart-Piercer | pu=4 ps=6 needs=attackers | panel: 4/6 4/6 3/6 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+War-Name Aspirant | pu=3 ps=4 needs=attackers | panel: 3/4 3/4 3/4 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Unstable Footing | pu=2 ps=3 needs=attackers | panel: 1/3 2/3 2/3 (was 2/2); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Stingerquill Voxmancer // Vicious Verse | pu=3 ps=4 needs=attackers | panel: 3/4 3/4 3/4 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Admiral's Order | pu=4 ps=5 needs=attackers | panel: 4/5 4/5 4/5 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Mr. Orfeo, the Boulder | pu=4 ps=5 needs=big-creatures | panel: 4/6 4/6 4/5 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Bard, Heir of Girion | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 7/7); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Wingmate Roc | pu=7 ps=8 needs=attackers | panel: 6/8 6/8 5/8 (was 7/7); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Searslicer Goblin | pu=4 ps=6 needs=attackers | panel: 4/6 4/6 4/6 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Void Helix | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 5/5); queued because: asks for a permanent leaving play (Void) (need added in cycle 020) and has equal scores
+Phyrexian Ironworks | pu=2 ps=4 needs=attackers | panel: 2/4 2/4 2/4 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Endless Foot Assault | pu=4 ps=5 needs=attackers | panel: 4/5 4/5 4/6 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Storm Fleet Aerialist | pu=3 ps=4 needs=attackers | panel: 3/5 3/4 3/4 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Stable Wormhole | pu=2 ps=3 needs=attackers | panel: 2/4 2/3 2/4 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Gleaming Splendor | pu=2 ps=4 needs=opp-draw | panel: 2/4 2/4 2/3 (was 2/2); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Smothering Tithe | pu=3 ps=5 needs=opp-draw | panel: 3/5 3/5 3/5 (was 3/3); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Razorkin Needlehead | pu=5 ps=7 needs=opp-draw | panel: 5/7 4/6 5/7 (was 3/3); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Skyship Buccaneer | pu=5 ps=6 needs=attackers | panel: 5/6 5/6 5/6 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Archnemesis | pu=5 ps=7 needs=attackers | panel: 6/7 6/7 5/7 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Touch of the Void | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: asks for a permanent leaving play (Void) (need added in cycle 020) and has equal scores
+Ordruun Mentor | pu=4 ps=5 needs=attackers | panel: 4/5 4/5 4/5 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Rigging Runner | pu=2 ps=3 needs=attackers | panel: 2/3 2/3 2/3 (was 2/2); queued because: asks for attackers (need added in cycle 020) and has equal scores
+The Unagi of Kyoshi Island | pu=6 ps=8 needs=opp-draw | panel: 6/8 6/8 6/8 (was 7/7); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Demonic Lore | pu=2 ps=4 needs=has:card+mv<=2 | panel: 2/4 3/5 2/4 (was 4/4); queued because: asks for hand-size (need added in cycle 020) and has equal scores (need written by hand: all three asked for a low curve that empties the hand; it loses 2 life for each card left in it)
+Flame Rift | pu=1 ps=3 needs+=attackers | panel: 1/4 1/3 2/3 (was 1/1); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Black Widow, Agile Avenger | pu=3 ps=6 needs=opp-draw | panel: 3/6 3/6 3/6 (was 3/3); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Castle Locthwain | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: asks for hand-size (need added in cycle 020) and has equal scores
+Sycorax Commander | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Union of the Third Path | pu=3 ps=4 needs=card-draw | panel: 3/4 3/3 3/4 (was 2/2); queued because: asks for hand-size (need added in cycle 020) and has equal scores
+Nekusar, the Mindrazer | pu=4 ps=6 needs=opp-draw | panel: 4/6 4/6 5/6 (was 4/4); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Sorin's Vengeance | pu=3 ps=4 needs=attackers | panel: 3/4 3/4 4/4 (was 3/3); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Heartwarming Redemption | pu=3 ps=4 needs=card-draw | panel: 3/4 3/4 3/4 (was 3/3); queued because: asks for hand-size (need added in cycle 020) and has equal scores
+Storm Fleet Arsonist | pu=3 ps=5 needs=attackers | panel: 4/5 3/4 3/4 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Faerie Mastermind | pu=5 ps=7 needs=opp-draw | panel: 5/7 5/6 5/7 (was 4/4); queued because: asks for opp-draw (need added in cycle 020) and has equal scores
+Repeating Barrage | pu=5 ps=7 needs=attackers | panel: 6/7 5/7 5/6 (was 7/7); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Storm Fleet Spy | pu=3 ps=4 needs=attackers | panel: 3/5 3/5 3/4 (was 4/4); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Meddling Youths | pu=4 ps=5 needs+=attackers | panel: 4/6 4/6 4/5 (was 5/5); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Lava Spike | pu=2 ps=4 needs+=attackers | panel: 2/5 2/4 2/4 (was 2/2); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Boltwave | pu=2 ps=4 needs=attackers | panel: 2/5 2/4 2/4 (was 2/2); queued because: asks for attackers (need added in cycle 020) and has equal scores
+Overbeing of Myth | pu=6 ps=7 needs=card-draw | panel: 6/7 6/7 6/7 (was 7/7); queued because: asks for hand-size (need added in cycle 020) and has equal scores
+Plasma Bolt | pu=5 ps=6 needs+=has:card+sac-outlet|blink|kill|artifact-tokens | panel: 5/6 5/6 5/6 (was 4/4); all three named Void's condition, which the engine writes as this joined need
+Tragic Trajectory | pu=4 ps=6 needs+=has:card+sac-outlet|blink|kill|artifact-tokens | panel: 4/6 4/7 4/6 (was 5/5); all three named Void's condition, which the engine writes as this joined need
+Hymn of the Faller | pu=4 ps=5 needs+=has:card+sac-outlet|blink|kill|artifact-tokens | panel: 3/5 4/5 4/5 (was 4/4); all three named Void's condition, which the engine writes as this joined need
+Temporal Intervention | pu=2 ps=3 needs+=has:card+sac-outlet|blink|kill|artifact-tokens | panel: 2/3 2/3 2/3 (was 2/2); all three named Void's condition, which the engine writes as this joined need
+# Critics, second batch (one critic each; the card's text settles it).
+I Am Iron Man | needs-=artifacts | C01 (seed 295969): it turns an artifact or a creature into a 4/4 flier; any creature will do
+Tavern Ruffian // Tavern Smasher | ps=5 | C02 (seed 364048): a 4-mana 2/5 that is a 6/5 at night had its day-night need and equal scores
+Armored Scrapgorger | ps=5 needs-=vehicles needs-=taps-own | C03 (seed 802960): its own mana ability taps it every turn and fills its oil counters
+Krenko's Command | needs-=tokens needs+=sac-outlet | C06 (seed 539681): a token maker asks for what uses tokens, not for more token makers
+Dragon Fodder | needs-=tokens needs+=sac-outlet | C06: as Krenko's Command
+Imposter Mech | needs-=etb | C06 (seed 669361): it copies the opponent's creature; your own enters-triggers are nothing to it
+Ant-Man, Reformed Rogue | needs-=spells | C02 (seed 51234): "whenever you cast a green spell" is any green card, creatures included
+Peacekeeper | pu=2 ps=4 | C01 and the panel (3/6 2/2 2/4, was 4/4): it stops your own attackers too and costs {1}{W} every upkeep

@@ -1,0 +1,331 @@
+P001a | Y | Equipment makes a creature modified, a legal Umbra target
+P001b | Y | cheap Equipment makes a creature modified
+P001c | Y | +1/+1 counters make the target modified
+P001d | W | only enters with counters if morbid was met
+P001e | Y | another Aura makes the creature modified
+P001f | Y | Aura makes the creature modified
+C001 | wrong: - | missing: -
+P002a | Y | more mill on the opponent toward decking
+P002b | Y | mills the opponent four
+C002 | wrong: - | missing: payoffs that count the opponent's graveyard
+P003a | Y | repeatable lifegain untaps it every turn
+P003b | W | one-shot gain, one untap only
+C003 | wrong: - | missing: -
+P004a | N | not legendary, Bessie cannot make it unblockable
+P004b | N | not legendary, Bessie's trigger cannot target it
+P004c | Y | legendary creature to make unblockable
+P004d | Y | legendary creature to make unblockable
+C004 | wrong: saboteur | missing: legendary creatures that reward hitting the player
+P005a | N | discard outlet fills the yard; Acolyte already fills it
+P005b | N | discard outlet; supplies the same thing Acolyte does
+P005c | Y | milled Rats come back from the graveyard
+P005d | W | returns from graveyard only with three poison on opponent
+C005 | wrong: graveyard | missing: cards that count graveyard cards (delirium, threshold)
+P006a | Y | MV5 permanent enables the discount
+P006b | Y | MV5 creature enables the discount
+P006c | N | a sorcery never stays on the battlefield
+P006d | N | an instant never stays on the battlefield
+C006 | wrong: has:card+mv>=4 | missing: noncreature permanents with mana value 4 or more
+P007a | Y | empties the opponent's hand toward flipping
+P007b | Y | repeatable discard for each player, empties their hand
+P007c | N | discards my cards; Shortfang makes the opponent discard
+P007d | N | self-loot; Shortfang has no self-discard need
+C007 | wrong: discard | missing: -
+P008a | Y | kill a creature first to turn on morbid
+P008b | Y | instant kill turns on morbid
+P008c | Y | sacrifice when attacking, cast Banshee after combat
+P008d | Y | sacrifice outlet turns on morbid on demand
+C008 | wrong: - | missing: -
+P009a | W | flashback is graveyard, not exile; only good discard fodder
+P009b | W | scavenge is from graveyard; only decent discard fodder
+P009c | Y | plays cards from exile, triggers Wolf tokens
+P009d | Y | plays a card from exile, triggers a Wolf
+C009 | wrong: - | missing: plot, foretell or adventure cards cast from exile
+P010a | N | counters on my own creature; it steals the opponent's
+P010b | N | own creature with counters; nothing to steal
+C010 | wrong: counters | missing: ways to put +1/+1 counters on an opponent's creature
+P011a | W | stolen only until end of turn
+P011b | W | steals only Dragons, rarely the opponent's
+C011 | wrong: - | missing: -
+P012a | Y | plotting exiles a card I own
+P012b | W | suspends spells into exile only on opponent's turn
+C012 | wrong: - | missing: ways to exile my own cards (adventure, foretell)
+P013a | Y | repeatable tapper sets up the discount
+P013b | Y | taps opposing creatures as enchantments enter
+C013 | wrong: - | missing: -
+P014a | Y | repeatable scry sets up the miracle draw
+P014b | Y | repeatable scry sets up the miracle draw
+C014 | wrong: - | missing: -
+P015a | W | Hero, but MV4 is above Winter Soldier's power
+P015b | Y | cheap Hero to return with a bonus counter
+P015c | Y | mills four, fills creature cards to return
+P015d | Y | dumps cards into the graveyard
+P015e | Y | cheap creature that dies and loots
+P015f | W | conditional loot puts a card in the graveyard
+C015 | wrong: - | missing: creatures with mana value 3 or less; ways to raise its power
+P016a | Y | gets value when the sacrificed creature dies
+P016b | Y | grows when I sacrifice creatures
+P016c | W | death trigger only if enchanted or equipped
+P016d | Y | dies into a Mite, good sacrifice
+P016e | Y | three tokens to sacrifice
+P016f | Y | Servo every noncreature spell to sacrifice
+C016 | wrong: - | missing: -
+P017a | Y | Aura enchants Krond to turn on exile
+P017b | Y | flash Aura enchants Krond
+P017c | W | any color helps little; two-color card needs heavy pips
+P017d | W | any color helps little; two-color card
+C017 | wrong: fixing | missing: -
+P018a | Y | haste creature returned and recast attacks again
+P018b | Y | haste flier to bounce and recast
+P018c | Y | recast for another token
+P018d | Y | recast for another empower
+P018e | Y | recast for another Powerstone
+P018f | N | an artifact, not a creature; cannot attack
+C018 | wrong: - | missing: -
+P019a | Y | ninjutsu returns an attacker to hand
+P019b | W | one-shot bounce of my creature
+P019c | Y | repeatable sacrifice of other creatures
+P019d | Y | repeatable sacrifice of other creatures
+P019e | Y | four tokens to leave the battlefield
+P019f | W | Incubator token needs mana and targeting spells
+C019 | wrong: - | missing: -
+P020a | Y | more exalted stacks on the lone attacker
+P020b | Y | exalted plus double strike for the lone attacker
+C020 | wrong: - | missing: -
+P071a | Y | mills five, fuels escape
+P071b | Y | mills three, fuels escape
+P071c | Y | discard outlet puts Challenger in the graveyard
+P071d | Y | equip discards Challenger into the yard
+C071 | wrong: - | missing: -
+P072a | Y | adds mana in any colors for converge
+P072b | N | its any-color mana only casts instants and sorceries
+C072 | wrong: - | missing: -
+P073a | Y | creature with flash
+P073b | Y | creature with flash
+P073c | W | only red and green; Sonic needs blue and white
+P073d | Y | Treasure gives any color
+P073e | Y | creature with haste
+P073f | Y | creature with haste
+C073 | wrong: flash | missing: -
+P074a | Y | colorless Robot token to sacrifice
+P074b | Y | five colorless Thopters to sacrifice
+P074c | Y | colorless creature to sacrifice
+P074d | Y | colorless creature to sacrifice
+P074e | Y | untaps when creatures die
+P074f | Y | pings whenever I sacrifice
+C074 | wrong: - | missing: big colorless creatures (Eldrazi, artifact creatures)
+P075a | Y | infect gives poison toward corrupted
+P075b | Y | poison counters toward corrupted
+P075c | Y | puts Wurmquake in the graveyard for flashback
+P075d | W | mills one a turn, slow way to bin it
+P075e | Y | discard two can bin Wurmquake
+P075f | Y | repeatable discard outlet to bin it
+C075 | wrong: - | missing: ramp to pay the flashback
+P076a | Y | morph creature to buff and flip
+P076b | Y | manifests a face-down creature
+C076 | wrong: - | missing: -
+P077a | Y | connives, makes a Robot
+P077b | Y | connives, makes a Robot
+P077c | Y | good discard to connive, works from graveyard
+P077d | Y | flashback card to discard to connive
+C077 | wrong: - | missing: -
+P078a | Y | spell to remove a slumber counter
+P078b | Y | cheap spell to remove a slumber counter
+C078 | wrong: - | missing: -
+P079a | Y | -1/-1 counters on my own creature get reduced
+P079b | N | puts -1/-1 counters on the opponent's creatures
+P079c | Y | persist combo with Vizier
+P079d | Y | persist combo with Vizier
+C079 | wrong: - | missing: -
+P080a | W | gives energy but is a board wipe
+P080b | Y | produces energy
+C080 | wrong: - | missing: -
+P081a | Y | repeatable proliferate adds charge counters
+P081b | W | one-shot proliferate on enter or death
+P081c | Y | sacrifice outlet kills nontoken creatures
+P081d | Y | sacrifice outlet kills nontoken creatures
+P081e | Y | nontoken creature that dies with value
+P081f | Y | nontoken creature that dies with value
+C081 | wrong: - | missing: -
+P082a | Y | discard outlet puts permanents in the graveyard
+P082b | Y | discard outlet puts permanents in the graveyard
+P082c | Y | mills four
+P082d | Y | repeatable self-mill
+P082e | Y | discard outlet
+P082f | Y | dies into the graveyard and loots
+C082 | wrong: - | missing: -
+P083a | Y | 4 toughness becomes 4 loyalty
+P083b | Y | 5 toughness becomes 5 loyalty
+C083 | wrong: - | missing: -
+P084a | Y | sacrifice fodder that grows another creature
+P084b | Y | +1/+1 counters to proliferate
+P084c | Y | dies with value
+P084d | Y | dies with value
+P084e | Y | four tokens to sacrifice
+P084f | Y | squad tokens to sacrifice
+C084 | wrong: - | missing: persist or undying creatures
+P085a | Y | cycling card to replay
+P085b | Y | cycling card to replay
+C085 | wrong: - | missing: -
+P086a | Y | repeatable scry sets the top card
+P086b | Y | repeatable surveil sets the top card
+P086c | W | shares a type only by chance
+P086d | W | shares a type only by chance
+C086 | wrong: - | missing: -
+P087a | N | makes a planeswalker token, not a creature
+P087b | W | two Birds only if tribute is not paid
+C087 | wrong: - | missing: -
+P088a | Y | enters trigger to flicker
+P088b | Y | enters trigger to flicker
+P088c | Y | enters trigger to flicker
+P088d | Y | enters trigger to flicker
+C088 | wrong: - | missing: -
+P089a | W | loots, may bin a noncreature card
+P089b | W | one mode makes a player loot
+P089c | Y | Lesson card for the graveyard
+P089d | Y | Lesson card for the graveyard
+P089e | Y | noncreature card goes to the graveyard
+P089f | Y | noncreature card goes to the graveyard
+C089 | wrong: - | missing: -
+P090a | Y | flier survives the sweep
+P090b | Y | flier survives the sweep
+C090 | wrong: - | missing: -
+P091a | Y | another plot card
+P091b | Y | another plot card
+P091c | W | already flies; hitting gives away my permanent
+P091d | Y | rewards hitting the player
+C091 | wrong: - | missing: -
+P092a | Y | sacrifices the stolen creature on attack
+P092b | Y | sacrifices the stolen creature
+C092 | wrong: - | missing: -
+P093a | Y | Aura to move around
+P093b | Y | Aura to move around
+P093c | Y | creature with counters to move
+P093d | Y | adds counters to move
+C093 | wrong: - | missing: -
+P094a | Y | repeatable targeted trigger
+P094b | Y | repeatable targeted trigger
+C094 | wrong: - | missing: -
+P095a | N | reanimating Phage loses the game
+P095b | N | reanimating Phage loses the game
+P095c | Y | makes Phage unblockable for the win
+P095d | Y | menace for Phage's attack
+C095 | wrong: reanimation | missing: -
+P096a | Y | puts a +1/+1 counter, triggers double strike
+P096b | Y | puts a +1/+1 counter, triggers double strike
+C096 | wrong: - | missing: -
+P097a | W | one slow token needing many spells
+P097b | Y | makes a Zombie token to sacrifice
+P097c | Y | dies with value
+P097d | Y | dies with value
+P097e | W | conditional Horror tokens
+P097f | Y | makes Zombie tokens to sacrifice
+C097 | wrong: - | missing: -
+P098a | Y | exalted on the lone attacker
+P098b | Y | rewards attacking alone
+C098 | wrong: - | missing: -
+P099a | N | no sacrifice involved
+P099b | Y | Food token to sacrifice
+P099c | Y | repeatable sacrifice
+P099d | Y | repeatable sacrifice
+C099 | wrong: - | missing: Food, Treasure or Clue makers
+P100a | N | Kaya does not use my graveyard
+P100b | N | Kaya does not use my graveyard
+C100 | wrong: graveyard | missing: nontoken creatures with enters abilities; legendary spells
+P101a | Y | discards two, enables madness
+P101b | Y | jump-start discards for madness
+C101 | wrong: - | missing: -
+P102a | Y | suspend card with time counters
+P102b | Y | vanishing card with time counters
+C102 | wrong: - | missing: -
+P103a | W | mills one per combat
+P103b | Y | puts two cards in the graveyard
+P103c | N | opponent discards
+P103d | W | one Blood token, one discard
+C103 | wrong: - | missing: -
+P104a | W | face-down creatures only after an 8/8 connects
+P104b | Y | morph face-down creature
+P104c | Y | Horror enters or attacks
+P104d | Y | Nightmare enters or attacks
+P104e | Y | enchantment entering
+P104f | Y | enchantment entering
+C104 | wrong: - | missing: -
+P105a | Y | white creature
+P105b | Y | white creature
+P105c | Y | blue creature
+P105d | Y | blue creature
+C105 | wrong: - | missing: -
+P106a | Y | repeatable sacrifice outlet
+P106b | Y | repeatable sacrifice outlet
+P106c | Y | kills a creature
+P106d | W | slow, kills only fliers
+P106e | Y | dies into a token
+P106f | Y | dies into a token
+C106 | wrong: - | missing: -
+P107a | Y | snow permanent
+P107b | Y | snow permanent
+P107c | Y | snow permanent
+P107d | Y | snow permanent
+C107 | wrong: - | missing: snow lands
+P108a | Y | repeatable mana sink
+P108b | W | expensive spell, not a sink
+C108 | wrong: - | missing: -
+P109a | Y | Vehicle spell draws
+P109b | Y | Vehicle spell draws
+P109c | Y | Aura spell draws
+P109d | Y | Aura spell draws
+P109e | Y | Equipment spell draws
+P109f | Y | Equipment spell draws
+C109 | wrong: - | missing: -
+P110a | Y | Equipment pumps it
+P110b | Y | Equipment pumps it
+C110 | wrong: - | missing: -
+P111a | Y | toxic gives poison
+P111b | Y | infect creature
+P111c | W | +1/+0 adds a poison per hit
+P111d | N | buffs land creatures only
+C111 | wrong: buff | missing: evasion for infect creatures
+P112a | Y | exiles creature cards from the graveyard
+P112b | W | exiles historic cards, not necessarily creatures
+P112c | Y | returns creature cards from the graveyard
+P112d | N | returns an Aura, not a creature card
+P112e | Y | unearth makes a creature card leave
+P112f | Y | reanimates a creature card
+C112 | wrong: - | missing: -
+P113a | N | the tokens go to the opponent
+P113b | Y | tokens to sacrifice
+P113c | Y | rewards sacrificing
+P113d | Y | rewards creatures dying
+P113e | W | one small token
+P113f | Y | two tokens to sacrifice
+C113 | wrong: - | missing: -
+P114c | Y | the named card it asks for
+C114 | wrong: - | missing: -
+P115a | W | draws more; helps empty only when solved
+P115b | Y | hellbent payoff
+P115c | N | nets cards into hand
+P115d | W | one Blood token discard
+C115 | wrong: - | missing: -
+P116a | Y | more tokens for the pump
+P116b | Y | hasty tokens for the pump
+C116 | wrong: - | missing: -
+P117a | Y | day-night card
+P117b | Y | flips day and night
+P117c | Y | daybound creature
+P117d | Y | daybound creature
+C117 | wrong: - | missing: -
+P118a | N | its mana only casts artifact spells
+P118b | Y | Spawn make colorless mana
+P118c | W | 6/7 barely gains from a swap
+P118d | Y | 3/5 swaps into a 5/3 attacker
+C118 | wrong: - | missing: -
+P119a | Y | flying to connect
+P119b | Y | flying to connect
+P119c | Y | ventures
+P119d | Y | ventures
+C119 | wrong: - | missing: -
+P120a | N | one-shot spell, not a mana sink
+P120b | W | limited sink, removes counters only
+P120c | Y | planeswalker
+P120d | Y | planeswalker
+C120 | wrong: - | missing: -

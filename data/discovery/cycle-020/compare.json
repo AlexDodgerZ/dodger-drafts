@@ -1,0 +1,634 @@
+{
+ "run": "cycle-020",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "opp-draws",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Tataru Taru",
+    "Tataru Taru (needs)"
+   ],
+   "defs": [
+    "T1: makes an opponent draw, especially on your turn (group draw, \"target opponent may draw\", Howling Mine effects); sources: \"opponent draws\"/\"each player draws\"; use: Tataru-style and \"whenever an opponent draws\" punishers need it; like with like for a small symmetric-draw deck",
+    "T2: makes an opponent draw cards, or gives them cards on your turn (symmetric draw, Howling Mine, \"target opponent draws\", wheels); sources: text \"each player draws\" / \"target opponent ... draws\" / \"opponent may draw\" (computed); use: payoffs that trigger on opponents drawing (Tataru, Scions' Secretary, Nekusar-style) need it; like with like",
+    "T3: makes an opponent draw cards (symmetrical draw, \"target opponent draws\", Howling Mine, wheels); sources: \"each player draws\", \"target opponent may draw\", \"opponent draws\"; use: some card needs it (Tataru, Nekusar-style punishers, Ghostly Pilferer-style \"whenever an opponent draws\")"
+   ]
+  },
+  {
+   "tag": "forced-attack",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Thantis, the Warweaver",
+    "Don't Move (needs)"
+   ],
+   "defs": [
+    "T1: forces opposing creatures to attack (goad, \"attack each combat if able\", lures to attack); sources: \"goad\", \"attack each combat if able\"; use: pairs with blockers that punish attackers (deathtouch, first strike, high toughness) and with cards that punish tapped creatures; like with like",
+    "T2: makes opposing creatures attack (goad, \"attacks each combat if able\", lure that forces combat); sources: text \"attack(s) each combat if able\" or \"goad\" (computed); use: pairs with deathtouch, first strike and high-toughness blockers and with tapped-creature punishers (Don't Move); like with like for goad decks",
+    "T3: makes opposing creatures attack (goad, \"attack each combat if able\", lure-the-opponent effects); sources: \"attack each combat if able\", \"goad\"; use: asks for blockers that punish attackers (deathtouch, first strike, high toughness) and pays off \"whenever a creature attacks you\""
+   ]
+  },
+  {
+   "tag": "void",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Elegy Acolyte"
+   ],
+   "defs": [
+    "T1: cares whether a nonland permanent left the battlefield this turn or a spell was warped (the Void ability word, warp payoffs); sources: \"Void —\" ability word, \"warped this turn\"; use: like with like, and every void card needs things that make your own permanents leave cheaply (sac outlets, blink, fodder, temporary tokens), which the engine should offer alongside",
+    "T2: cares whether a nonland permanent left the battlefield this turn (or a spell was warped): the Void ability word; sources: the word \"Void —\" in text (computed); use: void cards want each other and want cheap ways to make a permanent leave each turn (sac outlets, fodder, blink, removal), the way crime wants targets-opponent",
+    "T3: rewards a nonland permanent (anyone's) having left the battlefield this turn: void, revolt-style \"left the battlefield this turn\" checks; sources: \"Void —\", \"left the battlefield this turn\"; use: some card needs it (it asks for removal, bounce, blink, sac outlets, temporary creatures), and void cards want each other"
+   ]
+  },
+  {
+   "tag": "counter-carriers",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Deepglow Skate (needs)",
+    "Aven Courier (needs)"
+   ],
+   "defs": [
+    "T1: permanents that carry counters of any kind (+1/+1, loyalty, charge, oil, time, keyword, study, lore); sources: computed union of counters, planeswalkers, charge-counters, oil, keyword-counters and \"with N ... counters\"; use: the need of every counter-doubler, proliferate and counter-mover, which today can only ask for one kind",
+    "T2: a permanent that carries counters of any kind: +1/+1, loyalty, charge, time, oil, lore, study, shield; sources: computed union of counters, planeswalkers, charge-counters, time-counters, oil, Sagas and \"counter on\" text; use: parent tag that proliferate, counter-doubling (Deepglow Skate) and counter-copying (Aven Courier) cards need, so they pair with any counter deck, not only +1/+1"
+   ]
+  },
+  {
+   "tag": "keyword-counters",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Aven Courier (needs)",
+    "Dust Animus"
+   ],
+   "defs": [
+    "T1: puts keyword counters (flying, lifelink, deathtouch, menace and the like) on creatures; sources: \"<keyword> counter\"; use: like with like and a supply for counter-movers and copiers like Aven Courier and proliferate",
+    "T3: puts keyword counters (flying, lifelink, deathtouch, menace, shield, etc.) on permanents; sources: \"a flying counter\", \"lifelink counter\", \"a <keyword> counter\"; use: counter-copying, proliferate and counter-doubling cards (Aven Courier, Deepglow Skate) ask for it, and it is a light supplier to counters payoffs"
+   ]
+  },
+  {
+   "tag": "clones",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Endless Evil",
+    "Tempestra, Dame of Games",
+    "Mizzix, Replica Rider",
+    "Tender Wildguide",
+    "Esika's Chariot",
+    "Soul Foundry",
+    "Shaun, Father of Synths",
+    "Foggy Swamp Visions"
+   ],
+   "defs": [
+    "T3: makes token copies of your own creatures or permanents (copy-of-target, offspring, encore-style); sources: \"token that's a copy of\"; use: like with like, and it asks for creatures worth copying (etb, death-trigger, attack-trigger, legendary)"
+   ]
+  },
+  {
+   "tag": "creature-copy",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Endless Evil",
+    "Tempestra, Dame of Games",
+    "Mizzix, Replica Rider",
+    "Soul Foundry",
+    "Theoretical Duplication",
+    "Shaun, Father of Synths",
+    "Foggy Swamp Visions"
+   ],
+   "defs": [
+    "T1: makes token copies of creatures (clone tokens, temporary copies, imprint copies, \"create a token that's a copy\"); sources: text \"token that's a copy of\" + creature; use: needs creatures worth copying (etb, death-trigger, legendary-safe), and decks with strong ETB creatures look for it the way they look for blink"
+   ]
+  },
+  {
+   "tag": "clone",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Endless Evil",
+    "Tempestra, Dame of Games",
+    "Esika's Chariot",
+    "Soul Foundry",
+    "Shaun, Father of Synths",
+    "Foggy Swamp Visions"
+   ],
+   "defs": [
+    "T2: makes token copies of a creature you control (or a creature card): Esika's Chariot, Tempestra, Soul Foundry, Endless Evil; sources: text \"token that's a copy of\" aimed at your own creature or card (computed); use: clone cards want creatures whose value is in their triggers (etb, death-trigger, attack-trigger) and are offered beside them; a deck with clones should be shown copy targets"
+   ]
+  },
+  {
+   "tag": "any-graveyard",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Grimoire of the Dead",
+    "Emperor of Bones",
+    "Yawgmoth's Vile Offering",
+    "Mnemonic Deluge",
+    "Foggy Swamp Visions"
+   ],
+   "defs": [
+    "T1: uses creature cards from any graveyard, opponents' included (mass reanimation from all graveyards, \"from a graveyard\", exile-and-copy from opponents); sources: \"all graveyards\"/\"from a graveyard\" + creature card; use: needs removal that kills rather than exiles (`kill`) and opp-mill, so the engine pairs it with destroy effects instead of only self-mill"
+   ]
+  },
+  {
+   "tag": "cast-outside-hand",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Mizzix, Replica Rider (needs)",
+    "Faldorn, Dread Wolf Herald (needs)",
+    "Desdemona, Freedom's Edge",
+    "Garruk's Horde",
+    "Underworld Breach"
+   ],
+   "defs": [
+    "T1: lets you cast spells from anywhere but your hand (parent: flashback, escape, foretell, plot, adventure-from-exile, impulse draw, casting from the top of library, cascade); sources: union of graveyard-ability casting, cast-from-exile, plot, adventure, \"cast ... from the top of your library\"; use: parent tag so payoffs like Mizzix, Ghostly Pilferer-style triggers and Faldorn ask once instead of naming each child"
+   ]
+  },
+  {
+   "tag": "temporary-creatures",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Tempestra, Dame of Games",
+    "Fiery Bombardment (needs)",
+    "Emperor of Bones",
+    "Shaun, Father of Synths",
+    "Foggy Swamp Visions"
+   ],
+   "defs": [
+    "T3: puts creatures onto the battlefield that are sacrificed or exiled at end of turn (threaten effects, hasty end-step copies, unearth, Emperor of Bones/Foggy Swamp style reanimation); sources: \"sacrifice it at the beginning of the next end step\", \"exile it at the beginning of the next end step\"; use: asks for sac-outlet and death-payoff to cash in the creature before it goes, and feeds void/revolt"
+   ]
+  },
+  {
+   "tag": "off-hand-casting",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Mizzix, Replica Rider (needs)",
+    "Faldorn, Dread Wolf Herald",
+    "Desdemona, Freedom's Edge",
+    "Garruk's Horde",
+    "Underworld Breach"
+   ],
+   "defs": [
+    "T3: lets you cast cards from anywhere other than your hand: from exile (impulse, foretell, plot, adventure), graveyard (flashback, escape, Underworld Breach), library top (Garruk's Horde), command zone; sources: union of cast-from-exile and the casting half of graveyard-ability, plus \"cast ... from the top of your library\"; use: parent of cast-from-exile; payoffs that say \"a spell from anywhere other than your hand\" ask for it"
+   ]
+  },
+  {
+   "tag": "lord",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Raphael, Fiendish Savior",
+    "Kinsbaile Cavalier"
+   ],
+   "defs": [
+    "T1: gives other creatures of a named type +N/+N or abilities; sources: \"Other <type>s you control get\"; use: like with like; with shared-type it tells the engine a tribe deck has its payoff, so a second tribe isn't offered on top"
+   ]
+  },
+  {
+   "tag": "shared-type",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Metallic Mimic",
+    "Metallic Mimic (needs)"
+   ],
+   "defs": [
+    "T1: a deck with many creatures sharing one creature type, whichever it is (named-type-free tribal: Metallic Mimic, changelings, Coat of Arms, \"choose a creature type\"); sources: \"choose a creature type\", changeling; use: the engine measures the deck's largest tribe and counts that as supply, instead of offering a fresh named tribe package"
+   ]
+  },
+  {
+   "tag": "protects-own",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Mithril Coat",
+    "K'Vort-Class Raider"
+   ],
+   "defs": [
+    "T3: repeatably gives your own creature indestructible, hexproof, protection or ward (Equipment, Auras, activated abilities, static \"during your turn\" hexproof); sources: \"equipped/enchanted creature has indestructible|hexproof\", \"creatures you control have hexproof\"; use: decks that stack value on one creature (auras, equipment, voltron, a single bomb) want one or two"
+   ]
+  },
+  {
+   "tag": "chosen-type",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Metallic Mimic",
+    "Metallic Mimic (needs)"
+   ],
+   "defs": [
+    "T3: rewards whatever creature type you name (Metallic Mimic, Vanquisher's Banner, Cavern of Souls, Kindred Discovery); sources: \"choose a creature type\"; use: the need is met by the deck's largest creature type, not a fixed tribe, so the engine should score it against the pool's biggest tribe and use it to consolidate existing tribal subthemes rather than offer new ones"
+   ]
+  },
+  {
+   "tag": "tribal-lord",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Raphael, Fiendish Savior"
+   ],
+   "defs": [
+    "T2: gives creatures of a named type +N/+N or keywords (a lord); sources: text \"Other <Type>s you control get +\"; use: lords are what make a tribe worth drafting; the engine should only push a tribe after it has a lord or payoff and several bodies, and should prefer cards of the tribe a lord already names"
+   ]
+  },
+  {
+   "tag": "counter-doubler",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Deepglow Skate"
+   ],
+   "defs": [
+    "T2: doubles counters or makes counters you place come in extra (Deepglow Skate, Doubling Season, Hardened Scales); sources: text \"double the number of\" counters / \"that many plus one\" (computed); use: needs counter-carriers; like with like with proliferate"
+   ]
+  },
+  {
+   "tag": "tribal-support",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Metallic Mimic"
+   ],
+   "defs": [
+    "T2: a payoff that works for whatever creature type you choose or name (Metallic Mimic, Vanquisher's Banner, Cavern of Souls, changelings); sources: text \"choose a creature type\" / \"the chosen type\", or changeling (computed); use: offered to any deck that already holds several creatures of one type, without the engine opening a new tribe; it rewards depth in an existing tribe rather than starting another"
+   ]
+  },
+  {
+   "tag": "counter-copier",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Aven Courier"
+   ],
+   "defs": [
+    "T2: puts a counter of a kind already on one permanent onto another (Aven Courier, counter-moving effects); sources: judgment or text \"counter of that kind\"; use: needs counter-carriers, especially unusual counters (shield, lifelink, flying, indestructible keyword counters)"
+   ]
+  },
+  {
+   "tag": "counter-giver|buff",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Faerie Bladecrafter (needs)"
+   ],
+   "defs": []
+  },
+  {
+   "tag": "hand-size",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: rewards holding many cards in hand (power equal to hand size, no maximum hand size, \"seven or more cards in hand\"); sources: \"cards in your hand\" as a count, \"no maximum hand size\"; use: the opposite of empty-hand, wants extra-draw and few cheap discard outlets; like with like"
+   ]
+  },
+  {
+   "tag": "big-hand",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: rewards having many cards in hand (power/toughness or effects equal to hand size, no maximum hand size); sources: \"number of cards in your hand\", \"no maximum hand size\"; use: asks for card-draw, like with like, the opposite of empty-hand"
+   ]
+  }
+ ],
+ "missIs": {
+  "freeze": [
+   "Icebreaker Kraken"
+  ],
+  "indestructible": [
+   "Mithril Coat"
+  ],
+  "reanimation": [
+   "Grimoire of the Dead",
+   "Emperor of Bones"
+  ],
+  "wincon": [
+   "Grimoire of the Dead"
+  ],
+  "hexproof": [
+   "K'Vort-Class Raider"
+  ],
+  "charge-counters": [
+   "K'Vort-Class Raider"
+  ],
+  "buff": [
+   "Dromoka, the Eternal",
+   "The Meep",
+   "Sandsteppe Mastodon",
+   "Kinsbaile Cavalier"
+  ],
+  "attack-trigger": [
+   "Dromoka, the Eternal"
+  ],
+  "counters": [
+   "Thantis, the Warweaver"
+  ],
+  "mana-sink": [
+   "Marshal's Anthem",
+   "Soul Foundry"
+  ],
+  "death-payoff": [
+   "Colfenor, the Last Yew"
+  ],
+  "card-draw": [
+   "Tishana, Voice of Thunder"
+  ],
+  "opp-exile": [
+   "Godsend",
+   "Foggy Swamp Visions"
+  ],
+  "death-trigger": [
+   "Raphael, Fiendish Savior"
+  ],
+  "graveyard-ability": [
+   "Desdemona, Freedom's Edge",
+   "Underworld Breach"
+  ],
+  "double-strike": [
+   "Kinsbaile Cavalier"
+  ],
+  "proliferate": [
+   "Deepglow Skate"
+  ],
+  "pays-life": [
+   "Zoraline, Cosmos Caller"
+  ],
+  "counter-giver": [
+   "Metallic Mimic",
+   "Aven Courier"
+  ],
+  "drain": [
+   "Guiltfeeder"
+  ],
+  "lifelink": [
+   "Dust Animus"
+  ],
+  "taps-own": [
+   "Foggy Swamp Visions"
+  ],
+  "fixing": [
+   "Golos, Tireless Pilgrim"
+  ],
+  "clues": [
+   "Five Hundred Year Diary"
+  ]
+ },
+ "missNeed": {
+  "evasion": [
+   "Elegy Acolyte"
+  ],
+  "has:creature+etb|death-trigger": [
+   "Endless Evil"
+  ],
+  "artifact-tokens": [
+   "Tempestra, Dame of Games",
+   "Luxknight Breacher"
+  ],
+  "has:creature+etb|attack-trigger": [
+   "Tempestra, Dame of Games"
+  ],
+  "devotion-r": [
+   "Fiery Bombardment"
+  ],
+  "has:creature+legendary": [
+   "Mithril Coat"
+  ],
+  "tribe-room": [
+   "Ghostly Dancers"
+  ],
+  "kill": [
+   "Kraven the Hunter"
+  ],
+  "graveyard": [
+   "Raphael, Fiendish Savior"
+  ],
+  "big-creatures": [
+   "Trostani, Three Whispers"
+  ],
+  "has:creature|planeswalker+legendary": [
+   "Yawgmoth's Vile Offering"
+  ],
+  "has:ally+etb|attack-trigger": [
+   "Katara, the Fearless"
+  ],
+  "tapper": [
+   "Don't Move"
+  ],
+  "has:permanent+mv<=3+etb": [
+   "Zoraline, Cosmos Caller"
+  ],
+  "devotion-w": [
+   "Defiler of Faith"
+  ],
+  "creatures": [
+   "Luxknight Breacher"
+  ],
+  "opp-mill": [
+   "Guiltfeeder"
+  ],
+  "second-spell": [
+   "Underworld Breach"
+  ],
+  "has:creature+mv=1": [
+   "Abiding Grace"
+  ],
+  "has:creature+legendary+attack-trigger|etb": [
+   "Shaun, Father of Synths"
+  ],
+  "has:creature+etb": [
+   "Foggy Swamp Visions"
+  ]
+ },
+ "extraNeed": {
+  "sac-outlet": [
+   "Elegy Acolyte"
+  ],
+  "has:card+sac-outlet|artifact-tokens|sacrifice-fodder": [
+   "Elegy Acolyte"
+  ],
+  "etb": [
+   "Endless Evil",
+   "Tempestra, Dame of Games",
+   "Foggy Swamp Visions"
+  ],
+  "artifacts": [
+   "Tempestra, Dame of Games"
+  ],
+  "has:card+treasure|food|clues": [
+   "Tempestra, Dame of Games"
+  ],
+  "death-trigger": [
+   "Fiery Bombardment"
+  ],
+  "tokens": [
+   "Fiery Bombardment",
+   "Colfenor, the Last Yew"
+  ],
+  "death-payoff": [
+   "Fiery Bombardment",
+   "The Meep"
+  ],
+  "graveyard": [
+   "Kaya the Inexorable",
+   "Overlord of the Balemurk"
+  ],
+  "graveyard-ability": [
+   "Grimoire of the Dead",
+   "Mizzix, Replica Rider",
+   "Faldorn, Dread Wolf Herald",
+   "Ghostly Pilferer"
+  ],
+  "mill": [
+   "Grimoire of the Dead",
+   "Marshal's Anthem",
+   "Altar of Bhaal // Bone Offering",
+   "Emperor of Bones",
+   "Yawgmoth's Vile Offering",
+   "Desdemona, Freedom's Edge",
+   "Zoraline, Cosmos Caller",
+   "Guiltfeeder"
+  ],
+  "creatures": [
+   "K'Vort-Class Raider",
+   "Dragon Whisperer"
+  ],
+  "fixing": [
+   "Thantis, the Warweaver",
+   "Colfenor, the Last Yew",
+   "Gaze of Granite",
+   "Katara, the Fearless",
+   "Gorion, Wise Mentor"
+  ],
+  "discard": [
+   "Marshal's Anthem",
+   "Altar of Bhaal // Bone Offering",
+   "Raphael, Fiendish Savior",
+   "Yawgmoth's Vile Offering",
+   "Desdemona, Freedom's Edge",
+   "Underworld Breach"
+  ],
+  "has:room": [
+   "Ghostly Dancers"
+  ],
+  "ramp": [
+   "Gaze of Granite",
+   "Soul Foundry"
+  ],
+  "interaction": [
+   "Kraven the Hunter"
+  ],
+  "has:creature+mv>=4": [
+   "The Meep"
+  ],
+  "sacrifice-fodder": [
+   "The Meep"
+  ],
+  "cast-from-exile": [
+   "Mizzix, Replica Rider"
+  ],
+  "untap": [
+   "Ghostly Pilferer"
+  ],
+  "legendary": [
+   "Yawgmoth's Vile Offering",
+   "Shaun, Father of Synths"
+  ],
+  "big-creatures": [
+   "Yawgmoth's Vile Offering"
+  ],
+  "counters": [
+   "Deepglow Skate",
+   "Aven Courier"
+  ],
+  "has:permanent+mv<=3": [
+   "Zoraline, Cosmos Caller"
+  ],
+  "devotion-W": [
+   "Defiler of Faith"
+  ],
+  "tribe-any": [
+   "Metallic Mimic"
+  ],
+  "has:creature+mv<=1": [
+   "Abiding Grace"
+  ],
+  "plot": [
+   "Dust Animus"
+  ],
+  "has:legendary+creature": [
+   "Shaun, Father of Synths"
+  ],
+  "multicolor": [
+   "Golos, Tireless Pilgrim"
+  ],
+  "five-color": [
+   "Golos, Tireless Pilgrim"
+  ],
+  "mana-sink": [
+   "Five Hundred Year Diary"
+  ]
+ }
+}

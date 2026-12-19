@@ -181,6 +181,14 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   of any color) for converge, sunburst and cards with all five colors in their costs; `blink` (flicker or bounce of your own
   permanent) for "leaves the battlefield without dying"; `land-destruction`, `protection` and `big-creatures` name what a card
   is.
+- **Words added in cycle 020** (use them where the text says so): `attackers` (cheap creatures with power, haste, and cards
+  that make two or more creature tokens) for raid, battalion, battle cry, "whenever you attack" and "for each attacking
+  creature", and for burn that can only hit the player; `hand-size` (no maximum hand size, or draws three or more) for cards
+  that count the cards in your hand; `opp-draw` (makes the opponent draw) for "whenever an opponent draws a card" and cards
+  that count the opponent's hand; `learn` for "whenever you learn" (Alex on Retriever Phoenix: "This card also wants to go
+  with other Learn effects"). Void (a nonland permanent left the battlefield this turn) is the joined need
+  `has:card+sac-outlet|blink|kill|artifact-tokens`. A creature type named only in a rider ("if it's a Cat, it gains first
+  strike"; "if you control a Squirrel, also create a Food") is not a need.
 - **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
 - **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
 - **Cycle 007.** Prowess and "whenever you cast a noncreature spell" want `noncreature` (Auras, Equipment and artifacts

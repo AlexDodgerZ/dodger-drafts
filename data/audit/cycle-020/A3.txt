@@ -1,0 +1,324 @@
+P001a | Y | Equipment makes a creature modified so the Umbra can enchant it
+P001b | Y | Equipment makes the creature modified
+P001c | Y | +1/+1 counters make the target modified for good
+P001d | W | only has counters if a creature died this turn
+P001e | Y | another Aura makes a creature modified
+P001f | Y | Aura makes a creature modified
+C001 | wrong: - | missing: -
+P002a | Y | mills the opponent five, pushing the same mill-out plan
+P002b | Y | mills target player four, more mill-out
+C002 | wrong: - | missing: -
+P003a | Y | repeatable lifegain to untap it each turn
+P003b | W | one-shot life gain for a card that wants it every turn
+C003 | wrong: - | missing: -
+P004a | N | not legendary, so Bessie cannot make it unblockable
+P004b | N | not legendary; Bessie's evasion cannot reach it
+P004c | Y | legendary creature Bessie can make unblockable
+P004d | Y | legendary creature for Bessie's trigger
+C004 | wrong: - | missing: legendary creatures that pay off for hitting the player
+P005a | N | a discard outlet; does nothing with what the Acolyte mills
+P005b | N | discard outlet, no use for a milled graveyard
+P005c | Y | milled into the yard, it returns itself
+P005d | W | returns from the yard only with opponent at three poison
+C005 | wrong: graveyard | missing: lifegain payoffs
+P006a | Y | MV 5 permanent makes it cost less
+P006b | Y | MV 5 creature turns on the discount
+P006c | N | a sorcery never stays on the battlefield to count
+P006d | N | an instant is not a permanent you control
+C006 | wrong: has:card+mv>=4 | missing: -
+P007a | Y | empties the opponent's hand toward the flip
+P007b | Y | repeated opponent discard empties their hand
+P007c | N | discards my own cards; card wants the opponent discarding
+P007d | N | self-loot, not opponent discard
+C007 | wrong: discard | missing: -
+P008a | Y | kills a creature to turn on morbid
+P008b | Y | kills a creature for morbid
+P008c | Y | sacrifice on attack, then cast Banshee post-combat
+P008d | Y | instant-speed sacrifice outlet turns on morbid
+C008 | wrong: - | missing: cheap creatures to sacrifice
+P009a | Y | discard it to Faldorn, then flash it back
+P009b | Y | discarded, it still scavenges from the yard
+P009c | Y | plays cards from exile, making wolves
+P009d | Y | plays the exiled card, triggering Faldorn
+C009 | wrong: - | missing: -
+P010a | N | counters on my own creature; the steal needs opponent creatures with counters
+P010b | N | counters on my own artifact creature, wrong side for the steal
+C010 | wrong: counters | missing: ways to put +1/+1 counters on opponent's creatures
+P011a | W | steal lasts only until end of turn
+P011b | W | only steals Dragons, rarely present
+C011 | wrong: - | missing: -
+P012a | Y | plotting leaves a card I own in exile
+P012b | Y | exiles my spells with suspend, owning cards in exile
+C012 | wrong: - | missing: ways to exile my own cards (delve, foretell, graveyard exile costs)
+P013a | Y | repeatable tapper makes the discount reliable
+P013b | W | taps only when an enchantment enters
+C013 | wrong: - | missing: -
+P014a | Y | repeatable scry to set up the miracle
+P014b | Y | repeatable scry to stack a miracle
+C014 | wrong: - | missing: -
+P015a | W | a Hero but MV 4 exceeds Winter Soldier's base power
+P015b | Y | cheap Hero it can return with an extra counter
+P015c | Y | mills four, filling the yard with targets
+P015d | Y | bins the rest of the top cards
+P015e | Y | cheap creature that dies into the yard and loots
+P015f | W | small occasional loot
+C015 | wrong: - | missing: ways to raise its power; cheap creatures with strong enters effects
+P016a | Y | gains life whenever I sacrifice a creature
+P016b | Y | grows when I sacrifice others
+P016c | W | leaves value only if enchanted or equipped
+P016d | Y | leaves a Mite when sacrificed
+P016e | Y | three tokens to sacrifice
+P016f | Y | steady Servo tokens to sacrifice
+C016 | wrong: - | missing: -
+P017a | Y | Aura turns on the attack exile
+P017b | Y | flash Aura enchants Krond
+P017c | W | any-color mana, but a two-color card needs ramp, not fixing
+P017d | W | mana dork; Krond needs heavy green and white, not fixing
+C017 | wrong: fixing | missing: -
+P018a | Y | bounced, it comes back and attacks at once
+P018b | Y | haste lets the bounced creature attack on recast
+P018c | Y | replaying it remakes the token
+P018d | Y | each recast empowers Jace again
+P018e | Y | recast makes another Powerstone
+P018f | N | front face is a noncreature artifact; cannot attack to be bounced
+C018 | wrong: - | missing: cheap creatures, so the replay costs little
+P019a | Y | ninjutsu returns a creature to hand, triggering the counter
+P019b | Y | bounce mode makes a creature leave
+P019c | Y | repeatable sacrifice outlet
+P019d | Y | sacrifice outlet makes creatures leave
+P019e | Y | four tokens to leave the battlefield
+P019f | W | Incubators are creatures only after paying to transform
+C019 | wrong: - | missing: -
+P020a | Y | exalted stacks on the lone attacker
+P020b | Y | exalted plus double strike on the lone attacker
+C020 | wrong: - | missing: evasive creatures to carry exalted bonuses
+P121a | Y | mills four creature cards into the yard
+P121b | Y | repeated self-mill
+P121c | W | helps only if Insects are the type I stack
+P121d | W | a lone Vampire; helps only if it shares the chosen type
+P121e | Y | discards two of my cards into the yard
+P121f | Y | repeatable loot fills the yard
+C121 | wrong: - | missing: -
+P122a | Y | copying it repeats mill and the steal-cast
+P122b | Y | copy gives another loot
+P122c | Y | copy brings three more energy
+P122d | W | enters effect only finds two named cards
+C122 | wrong: - | missing: -
+P123a | N | untaps creatures only; Key is not a creature
+P123b | N | untaps the equipped creature, not the Key
+P123c | Y | combat damage payoff to make unblockable
+P123d | Y | draws when it connects
+P123e | Y | discard to Key, flash it back
+P123f | Y | discard to Key, flash it back
+C123 | wrong: - | missing: -
+P124a | W | can use its ability after attacking, but only once
+P124b | Y | untapped after attacking, it still taps for mana
+C124 | wrong: - | missing: -
+P125a | W | life only with a Cleric out
+P125b | Y | lifelink creature refills life paid
+C125 | wrong: - | missing: -
+P126a | Y | can target myself to mill
+P126b | Y | mills three of my cards
+P126c | Y | any-color mana for a three-color card
+P126d | Y | fetches basics for the third color
+P126e | W | discard puts cards in yard, but Teval wants them leaving
+P126f | W | discard outlet only loosely feeds the leave trigger
+C126 | wrong: - | missing: -
+P127a | Y | taps two opposing creatures
+P127b | Y | repeatable tapper
+P127c | Y | forecast taps a creature for the kill
+P127d | W | taps only when an enchantment enters
+P127e | Y | changeling counts as a Hero to behold
+P127f | Y | changeling is a Hero
+C127 | wrong: - | missing: -
+P128a | Y | dies into a Treasure, more to sacrifice
+P128b | Y | makes a Treasure to sacrifice
+P128c | Y | leaves value when sacrificed
+P128d | Y | draws when sacrificed
+P128e | Y | drains on each sacrifice
+P128f | Y | counts each creature I sacrifice
+C128 | wrong: - | missing: -
+P129a | Y | enters trigger repeats on return
+P129b | Y | enters trigger repeats on return
+P129c | Y | dies trigger fires on sacrifice
+P129d | Y | dies trigger fires, then it returns
+C129 | wrong: - | missing: -
+P130a | Y | puts a creature in without casting it
+P130b | W | returns a creature only with modified creatures
+C130 | wrong: - | missing: blink effects; ninjutsu or sneak creatures
+P131a | Y | sorcery triggers magecraft
+P131b | Y | sorcery triggers magecraft
+C131 | wrong: - | missing: -
+P132a | W | a single Treasure is one-time fixing
+P132b | Y | fetches a basic for the third color
+P132c | Y | sacrifice before giving it away
+P132d | Y | free sacrifice outlet
+C132 | wrong: - | missing: -
+P133a | Y | rebought enters trigger taps their team
+P133b | Y | enters trigger to reuse
+C133 | wrong: - | missing: -
+P134a | Y | a Spacecraft to turn on 5 damage
+P134b | Y | a Spacecraft for the upgrade
+C134 | wrong: - | missing: -
+P135a | N | a 3/1 that exiles itself; adds little toughness to the yard
+P135b | Y | surveil 3 bins cards
+P135c | Y | three toughness for birds
+P135d | Y | three toughness creature
+P135e | Y | mills two each attack
+P135f | N | mills the opponent, not me
+C135 | wrong: - | missing: -
+P136a | Y | puts an extra land in
+P136b | Y | puts an extra land in
+C136 | wrong: - | missing: -
+P137a | Y | a token every attack to sacrifice
+P137b | W | one token, once, from the yard
+P137c | Y | Human to sacrifice for a counter
+P137d | Y | Human to sacrifice
+P137e | Y | death trigger rewards sacrificing
+P137f | Y | death trigger mana on sacrifice
+C137 | wrong: - | missing: -
+P138a | Y | spell targeting Legolas grows it
+P138b | Y | targets my creature and theirs, both triggers
+P138c | N | creature enters trigger, not a spell that targets
+P138d | N | an ability, not a spell that targets
+C138 | wrong: - | missing: -
+P139a | Y | sacrifices creatures into the yard
+P139b | Y | sacrifice outlet fills yard with creatures
+P139c | Y | discards many cards into the yard
+P139d | Y | mills on hits
+P139e | N | exiles the milled graveyard
+P139f | Y | puts two cards in the yard
+C139 | wrong: - | missing: -
+P140a | N | its {C} only casts colored spells, not abilities
+P140b | Y | taps for {C}
+C140 | wrong: - | missing: -
+P141a | W | an artifact to destroy, nothing more
+P141b | Y | artifact creature to receive modular counters
+P141c | Y | modular gets the extra counter
+P141d | Y | modular 1 becomes 2
+C141 | wrong: - | missing: -
+P142a | Y | connive discards it, then flash back
+P142b | Y | discard via connive, jump-start it
+C142 | wrong: - | missing: -
+P143a | Y | discard it, return from the yard
+P143b | Y | discard it, buy it back
+C143 | wrong: - | missing: expensive spells to spend the burst of black mana
+P144a | Y | noncreature spell pings
+P144b | Y | noncreature spell pings
+P144c | Y | instant pings
+P144d | Y | instant pings
+C144 | wrong: - | missing: -
+P145a | Y | haste creature to make unblockable
+P145b | Y | haste creature
+P145c | N | no haste, so Speed's ability cannot target it
+P145d | Y | Equipment on Speed pays off hits
+P145e | Y | noncreature spell
+P145f | Y | noncreature spell
+C145 | wrong: - | missing: -
+P146a | N | returns transformed from exile; never transforms on the battlefield
+P146b | N | returns transformed into an Equipment, not a creature
+C146 | wrong: - | missing: werewolves or daybound creatures that flip into non-Humans
+P147a | Y | trample carries the big buff through
+P147b | Y | trample carries the buff
+C147 | wrong: - | missing: -
+P148a | Y | instant draw three on their turn
+P148b | W | draws only with a Pirate
+C148 | wrong: - | missing: instant-speed card draw
+P149a | Y | kills a creature into their yard
+P149b | Y | kills a creature into their yard
+C149 | wrong: - | missing: cards that mill the opponent
+P150a | Y | instant to find
+P150b | Y | sorcery to find
+C150 | wrong: - | missing: -
+P151a | Y | connives, villain too
+P151b | Y | connives
+P151c | Y | Villain to grow
+P151d | Y | Villain that makes a creature connive
+C151 | wrong: - | missing: -
+P152a | W | just an expensive spell, not a mana sink
+P152b | W | expensive spell, not a repeatable sink
+P152c | Y | Treefolk
+P152d | Y | Treefolk X spell, a true sink
+C152 | wrong: - | missing: -
+P153a | Y | mills three
+P153b | Y | surveil twice
+P153c | W | discard two only with a board wipe
+P153d | Y | loots
+P153e | Y | mills four
+P153f | Y | mills four on death
+C153 | wrong: - | missing: -
+P154a | Y | sacrifice outlet triggers death
+P154b | Y | sacrifice outlet triggers death
+C154 | wrong: - | missing: -
+P155a | Y | death trigger kills on sacrifice
+P155b | Y | dies into a creature
+P155c | Y | token on sacrifice
+P155d | Y | leaves a token when sacrificed
+P155e | W | only cares about counters on the dead
+P155f | Y | Zombie when a nontoken dies
+C155 | wrong: - | missing: -
+P156a | Y | Aura to attach
+P156b | Y | Aura to attach
+P156c | N | not fixing, a five-color body
+P156d | Y | any-color mana
+C156 | wrong: fixing | missing: -
+P157a | W | discard only with blue or red
+P157b | Y | loot fills the yard
+P157c | Y | mills three
+P157d | Y | mills three
+P157e | Y | loot two
+P157f | W | dredge mills only one
+C157 | wrong: - | missing: expensive spells to cast for free
+P158a | Y | flier shares flying
+P158b | Y | flier shares flying
+C158 | wrong: - | missing: creatures with double strike, first strike or trample
+P159a | Y | noncreature spell
+P159b | Y | noncreature spell
+P159c | W | recover needs a creature dying
+P159d | Y | loot it away, then draw
+C159 | wrong: - | missing: -
+P160a | Y | colorless spell
+P160b | Y | colorless spell
+C160 | wrong: - | missing: -
+P161a | Y | Food makes life
+P161b | W | Food only with a Squirrel
+P161c | Y | repeatable lifegain
+P161d | Y | gains life
+C161 | wrong: - | missing: -
+P162a | Y | mills four
+P162b | Y | mills two
+P162c | Y | discard
+P162d | Y | discard outlet
+P162e | Y | surveil fills the yard
+P162f | Y | loot each attack
+C162 | wrong: - | missing: -
+P163a | Y | survives -2/-2
+P163b | Y | survives -2/-2
+C163 | wrong: - | missing: -
+P164a | Y | pays off when it hits
+P164b | Y | pays off when it hits
+C164 | wrong: - | missing: -
+P165a | Y | mills four to bin it
+P165b | Y | puts cards in the yard
+P165c | Y | loot to discard it
+P165d | Y | discard two
+C165 | wrong: - | missing: ways to exile creature cards from the opponent's graveyard
+P166a | Y | multicolored permanent
+P166b | N | an instant, not a permanent
+C166 | wrong: - | missing: -
+P167a | W | scries only on a high roll
+P167b | Y | scries
+P167c | Y | surveil when tapped
+P167d | Y | surveil each attack
+C167 | wrong: - | missing: -
+P168a | Y | defender
+P168b | Y | defender
+P168c | N | not a mana sink
+P168d | Y | X creature, a true sink
+C168 | wrong: - | missing: -
+P169a | Y | any-color mana
+P169b | Y | any-color mana
+C169 | wrong: - | missing: -
+P170a | Y | sacrifice outlet turns on morbid
+P170b | Y | sacrifice outlet turns on morbid
+C170 | wrong: - | missing: -

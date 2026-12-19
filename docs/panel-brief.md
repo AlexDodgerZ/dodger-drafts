@@ -19,6 +19,7 @@ Read `docs/card-evaluation.md` whole (the `mtg-card-evaluation` skill, if it is 
 - References marked **(Alex)** carry his own scores. Trust those most.
 - The others were scored by agents. They are usually right within a point, and they share the habits below, so let the card's text overrule a reference that looks wrong.
 - Ask "is this card better or worse than that one in a typical deck, and by how much?" rather than scoring from nothing.
+- Need words added in cycle 020, for when a card's text says so: `attackers` (raid, battalion, "whenever you attack", "for each attacking creature": a deck of cheap creatures that attack every turn), `hand-size` (cards that count the cards in your hand), `opp-draw` (cards paid off when the opponent draws), `learn`.
 
 ## Habits to correct for
 

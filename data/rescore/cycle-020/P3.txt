@@ -1,0 +1,169 @@
+# P3: loaded mtg-design-principles via the Skill tool (anthropic-skills:mtg-design-principles), reasoning from its section 3 "Limited card evaluation heuristics"
+Krile Baldesion | 3 5 | spells | met: a 2-mana 2/1 lifelink whose noncreature spells each rebuy a creature card of the same cost once a turn
+Angelic Chorus | 2 2 | -
+Brightfield Mustang | 3 3 | -
+Thaumatog | 1 2 | enchantments | met: a 3-mana 1/2 that can cash in spare enchantments for a bigger hit
+Scourge of Geier Reach | 4 4 | -
+Sosuke, Son of Seshiro | 4 6 | tribe-warrior, tribe-snake | met: a 4-mana 3/4 that gives three other Warriors combat-deathtouch and Snakes +1/+0
+Defiler of Faith | 5 7 | devotion-W | met: a 5-mana 5/5 vigilance that makes a 1/1 for nearly every spell after it and makes them cheaper
+Gray Merchant of Asphodel | 3 8 | devotion-B | met: a 5-mana 2/4 that drains for 5 or 6 when it enters
+Dragon Scales | 2 3 | has:creature+mv>=6 | met: a +1/+2 vigilance Aura that comes back from the graveyard on each big creature
+Marshal's Anthem | 5 6 | tokens | met: a 4-mana anthem over a wide board that late raises one or two creatures
+Hedron-Field Purists | 2 2 | -
+K'Vort-Class Raider | 4 4 | -
+Tempestra, Dame of Games | 2 5 | artifact-tokens | met: a 2-mana 1/3 that turns each Treasure or Clue into a hasty copy of your best creature
+Vitalizing Wind | 2 2 | -
+Endless Evil | 4 6 | etb | met: a 3-mana Aura that copies an enters-the-battlefield creature every upkeep
+Rip-Clan Crasher | 3 3 | -
+Dust Animus | 6 6 | -
+Reaper of the Wilds | 6 6 | -
+Zur's Weirding | 1 1 | -
+Mark of the Oni | 1 6 | tribe-demon, sac-outlet | met: a 3-mana Control Magic beside a Demon, or a stolen creature to sacrifice
+Basilica Guards | 2 2 | -
+Phantatog | 1 2 | enchantments | met: a 3-mana 1/2 that eats spare enchantments and cards for damage
+Marvo, Deep Operative | 4 5 | ?high mana value spells | met: a 5-mana 1/8 that wins most clashes and draws and casts a big spell free
+Shaun, Father of Synths | 3 6 | legendary | met: a 5-mana 3/4 that copies an attacking legendary creature every attack
+Abiding Grace | 1 4 | has:creature+mv<=1, sac-outlet | met: a 3-mana enchantment that returns a sacrificed one-drop every turn
+Sky Diamond | 3 3 | -
+Sadistic Sacrament | 1 1 | -
+Goblin Fireslinger | 2 2 | -
+Grim Poppet | 5 5 | -
+Ostracize | 2 2 | -
+Hull Breach | 2 2 | -
+Tavern Ruffian // Tavern Smasher | 3 3 | -
+Allosaurus Rider | 3 4 | devotion-G | met: a free */* body for two spare green cards on turn two or three
+Lumengrid Sentinel | 2 4 | artifacts | met: a 3-mana 1/2 flier that taps a blocker or attacker for every artifact you play
+Hunted Horror | 3 3 | -
+Elvish Mystic | 6 6 | -
+Nine Lives | 2 2 | -
+Surging Dementia | 1 3 | card:Surging_Dementia | met: a 2-mana discard that ripples into one or two more free discards
+Fyndhorn Elves | 6 6 | -
+Merchant Scroll | 3 5 | ?a strong blue instant to find | met: a 2-mana tutor for the deck's best blue instant
+Desdemona, Freedom's Edge | 5 6 | mill | met: a 4-mana 3/4 vigilance that recasts a cheap creature from a stocked graveyard every attack
+Prized Unicorn | 2 2 | -
+Gods' Eye, Gate to the Reikai | 2 2 | -
+Air Response Unit | 5 5 | -
+Yawgmoth's Vile Offering | 1 7 | legendary | met: 5 mana to reanimate the best creature in any graveyard and destroy another
+Beanstalk Giant // Fertile Footsteps | 5 5 | -
+Swallow Whole | 5 5 | -
+Fecundity | 2 3 | sac-outlet | met: a 3-mana enchantment that draws for each creature you sacrifice
+Evolutionary Leap | 3 6 | sacrifice-fodder | met: a 2-mana outlet that turns every token or chump blocker into a fresh creature card
+Sigil of Sleep | 2 4 | evasion | met: a 1-mana Aura on a flier that bounces a blocker every hit
+Jodah, the Unifier | 6 9 | legendary | met: a 5-mana 7/7-plus that cascades free legends and pumps them
+Hypnotic Cloud | 2 2 | -
+Chatzuk, Mighty Guitarist | 2 4 | ?banding creatures | met: a 3-mana 2/2 that makes banding creatures cheap and pumps a band
+Reverent Hunter | 2 6 | devotion-G | met: a 3-mana 5/5 or bigger
+Copper Carapace | 2 2 | -
+Academy Rector | 2 6 | enchantments, sac-outlet | met: a 4-mana 1/2 that puts the deck's best enchantment into play when it dies
+Ghostly Dancers | 4 7 | enchantments | met: a 5-mana 2/5 flier that rebuys an enchantment and makes a 3/1 flier for each one played
+Aven Courier | 2 4 | counters | met: a 2-mana 1/1 flier that copies a +1/+1 counter onto another creature each attack
+Katara, the Fearless | 3 6 | tribe-ally | met: a 3-mana 3/3 that doubles every Ally trigger
+Goryo's Vengeance | 1 4 | legendary, discard | met: a 2-mana hasty legendary fatty for a turn after a discard
+Shifting Shadow | 2 3 | tokens | met: an Aura on a token that turns it into a random hasty creature each turn
+The Meep | 2 4 | has:creature+mv>=5 | met: a 3-mana 0/4 that sacrifices a big creature to make the team huge for an attack
+Sliver Legion | 6 9 | tribe-sliver | met: a 5-mana 7/7 that gives every other Sliver several +1/+1
+Emperor of Bones | 4 5 | counter-giver | met: a 2-mana 2/2 that reanimates a hasty creature whenever it gets a counter
+End-Blaze Epiphany | 6 6 | -
+Gloryheath Lynx | 4 4 | -
+Intuition | 3 5 | graveyard | met: a 3-mana instant tutor whose two binned cards are value from the graveyard
+Stampede Surfer | 7 7 | -
+Deadpool, Trading Card | 5 5 | -
+Rubblehulk | 4 4 | -
+Trostani, Three Whispers | 6 6 | -
+Zedruu the Greathearted | 4 5 | ?permanents with drawbacks to give away | met: a 4-mana 2/4 that hands over a drawback permanent and draws an extra card every turn
+Underworld Breach | 2 3 | mill | met: a 2-mana enchantment that recasts two or three spells from a full graveyard for a turn
+Gaze of Granite | 6 6 | -
+Curiosity | 2 5 | evasion | met: {U}, draw a card every turn on a flier
+Mardu Devotee | 3 3 | -
+Spectral Adversary | 6 6 | -
+Metallic Mimic | 3 5 | tribe-any | met: a 2-mana 2/1 that makes every later creature of the deck's type enter bigger
+Bloodline Shaman | 2 5 | tribe-any | met: a 2-mana 1/1 that draws a creature most turns in a tribal deck
+Surge of Brilliance | 1 4 | cast-from-exile | met: a 2-mana instant that draws two or three after spells cast from exile
+Itazura, Lingering Wick | 4 4 | -
+Myr Superion | 1 6 | ?mana creatures | met: a 5/6 for two on turn two or three
+Frightcrawler | 2 5 | mill | met: a 2-mana 3/3 fear attacker
+Vigilant Sentry | 2 4 | mill | met: a 3-mana 3/3 that gives +3/+3 in every combat
+Memnarch | 5 5 | -
+Netherborn Phalanx | 3 3 | -
+Copy Artifact | 1 4 | artifacts | met: a 2-mana copy of the deck's best artifact
+Brallin, Skyshark Rider | 4 6 | discard | met: a 4-mana 3/3 that grows and pings for each discard, plus its partner Shark
+Adamaro, First to Desire | 3 3 | -
+Flamestick Courier | 2 4 | tribe-goblin | met: a 3-mana 2/1 that gives a Goblin +2/+2 and haste
+Purify the Grave | 1 1 | -
+Ghostly Pilferer | 4 4 | -
+Magebane Lizard | 3 3 | -
+Filth | 2 2 | -
+Cytoplast Manipulator | 5 6 | counter-giver | met: a 4-mana 2/2 that steals any creature you can put a counter on
+Broadcast Rambler | 4 4 | -
+Jace, Memory Adept | 7 7 | -
+Synthesis Pod | 2 2 | -
+Vodalian Zombie | 3 3 | -
+Inscription of Insight | 6 6 | -
+The Wedding of River Song | 4 4 | -
+Thantis, the Warweaver | 6 6 | -
+Altar of Bhaal // Bone Offering | 5 6 | sacrifice-fodder | met: a 4/1 menace, then an altar that trades each token for the best creature in your graveyard
+Tarmogoyf Nest | 6 6 | -
+Jaws of Defeat | 2 5 | high-toughness | met: a 4-mana enchantment that drains 3 or 4 for each wall or lopsided creature
+Avengers Assemble! | 2 7 | tribe-hero | met: a 5-mana flash anthem of +2/+2 for several Heroes that draws a card every turn
+Council of the Absolute | 3 3 | -
+Helm of Obedience | 4 4 | -
+Mortarion, Daemon Primarch | 7 8 | pays-life | met: a 6-mana 5/6 flier that makes two or three 2/2 menace tokens a turn
+Battlefield Medic | 2 3 | tribe-cleric | met: a 2-mana 1/1 that prevents 3 or 4 damage to a creature each turn
+Raphael, Fiendish Savior | 6 7 | tribe-devil, tribe-demon | met: a 5-mana 4/4 flier that gives other Devils and Demons +1/+1 and lifelink
+Mantle of Tides | 2 3 | extra-draw | met: a free-moving +1/+2 Equipment for one mana
+Overlord of the Balemurk | 8 8 | -
+Daru Warchief | 2 6 | tribe-soldier | met: a 4-mana lord giving several Soldiers +1/+2 and making them cheaper
+Deepglow Skate | 3 6 | counters | met: a 5-mana 3/3 that doubles the +1/+1 counters on two or three creatures
+Collision of Realms | 1 1 | -
+Kaya the Inexorable | 7 7 | -
+Crystal Barricade | 2 2 | -
+Ichorid | 2 4 | mill | met: a 4-mana 3/1 haste that comes back every turn while black creature cards fill the graveyard
+Retriever Phoenix | 4 4 | -
+Mithril Coat | 3 4 | legendary | met: a 3-mana flash Equipment that makes a legend indestructible for free
+Koth of the Hammer | 5 7 | devotion-R | met: a 4-mana walker that attacks with a 4/4 every turn and ramps hard off many Mountains
+The City on the Edge of Forever | 4 4 | -
+Grim Giganotosaurus | 6 6 | -
+Dragon Whisperer | 6 7 | big-creatures | met: a 2-mana firebreathing flier that also makes 4/4 Dragons late
+Five Hundred Year Diary | 2 4 | clues | met: a mana rock that taps for two or three and cycles
+Llanowar Empath | 3 3 | -
+Emrakul, the World Anew | 2 8 | discard | met: Emrakul for six that steals the opponent's board
+Kami of the Crescent Moon | 2 2 | -
+Scourge of Valkas | 7 8 | tribe-dragon | met: a 5-mana 4/4 flier that deals 2 or 3 damage each time a Dragon enters
+Elegy Acolyte | 7 7 | -
+Oath of Mages | 1 1 | -
+Ephara's Dispersal | 4 4 | -
+All Will Be One | 2 7 | counters | met: a 5-mana enchantment that turns every +1/+1 counter into damage at a creature or the opponent
+Primal Surge | 3 4 | ?a deck of nearly all permanents | met: 10 mana for most of your remaining permanents
+Golos, Tireless Pilgrim | 4 4 | -
+Xira Arien | 3 3 | -
+Wild Dogs | 1 2 | lifegain | met: a 1-mana 2/1 that stays yours, with cycling
+Fiery Bombardment | 3 5 | devotion-R, sacrifice-fodder | met: a 2-mana outlet that turns each red creature into 2 or 3 damage
+Foggy Swamp Visions | 2 3 | mill | met: a 3-mana sorcery that brings back two or three creatures for a turn
+Out of the Tombs | 1 2 | mill | met: a self-mill engine that reanimates once the library empties
+Colfenor, the Last Yew | 5 6 | sac-outlet | met: a 6-mana 3/7 reach vigilance that rebuys a creature card each time one dies
+Skyshroud Ridgeback | 2 2 | -
+Karn's Temporal Sundering | 1 5 | legendary | met: a 6-mana extra turn with a bounce
+Psychic Symbiont | 4 4 | -
+Magus of the Disk | 6 6 | -
+Kingpin's Pet | 4 4 | -
+Heartfire Hero | 2 6 | valiant-abilities | met: a 1-mana creature that grows every turn and hits the opponent for its power when it dies
+Wastescape Battlemage | 1 5 | colorless-mana | met: a 2-mana 2/2 that kicks into a bounce or a Disenchant
+Kraven the Hunter | 6 6 | -
+Zoraline, Cosmos Caller | 7 7 | -
+Collective Brutality | 6 6 | -
+Fight with Fire | 6 6 | -
+Niv-Mizzet, Supreme | 8 8 | -
+Ramosian Rally | 3 4 | tokens | met: a free instant +1/+1 to a wide board
+Captain Kirk, Boldly Going | 5 7 | ?Spacecraft | met: a 4-mana 3/4 vigilance that finds lands and gives each Spacecraft +3/+3
+Shadow of Mortality | 3 4 | pays-life | met: a 7/7 for three or four mana
+Soul Foundry | 4 6 | etb | met: a 4-mana artifact that copies an enters-the-battlefield creature every turn
+Dragon Shadow | 2 3 | has:creature+mv>=6 | met: a fear Aura that returns on each big creature
+The Death of Gwen Stacy | 6 6 | -
+Vedalken Infuser | 1 3 | charge-counters | met: a 4-mana 1/4 that adds a charge counter to a key artifact each turn
+Wormhole Warp | 5 5 | -
+Peacekeeper | 2 4 | drain | met: a 3-mana lock on combat while drains finish the game
+Dream Devourer | 4 4 | -
+Armored Scrapgorger | 5 5 | -
+Sword of the Chosen | 1 4 | legendary | met: a 2-mana artifact that gives a legend +2/+2 every turn
+Emeritus of Conflict // Lightning Bolt | 4 6 | second-spell | met: a 2-mana 2/2 first strike that casts a free Lightning Bolt in busy turns
+Hundroog | 2 2 | -

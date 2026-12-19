@@ -1,0 +1,327 @@
+P001a | Y | Equipment makes the creature modified
+P001b | Y | Equipment makes the creature modified
+P001c | Y | lasting +1/+1 counters make the target modified
+P001d | W | counters only if a creature died this turn
+P001e | Y | an Aura makes the creature modified
+P001f | Y | an Aura makes the creature modified
+C001 | wrong: - | missing: -
+P002a | Y | mills a player; adds to the same mill-out plan
+P002b | Y | mills a player; adds to the same mill-out plan
+C002 | wrong: - | missing: -
+P003a | W | repeatable gain but each costs a creature and mana
+P003b | W | one-shot life gain; the Paladin wants it every turn
+C003 | wrong: - | missing: lifelink creatures or repeatable life gain each turn
+P004a | N | not legendary; Bessie only unblocks legendary creatures
+P004b | N | not legendary; Bessie's trigger cannot target it
+P004c | Y | legendary creature Bessie can make unblockable
+P004d | Y | legendary creature Bessie can make unblockable
+C004 | wrong: - | missing: legendary creatures with combat-damage triggers
+P005a | N | discard outlet; the Acolyte needs nothing from a full graveyard
+P005b | N | discard outlet; nothing the Acolyte's text asks for
+P005c | Y | milled into the yard, then returns itself
+P005d | W | returns from the yard only with three poison counters
+C005 | wrong: graveyard | missing: -
+P006a | Y | creature with mana value 4+ makes the spell cheap
+P006b | Y | creature with mana value 4+ makes the spell cheap
+P006c | N | a sorcery is not a permanent; discount needs a permanent
+P006d | N | an instant is not a permanent; discount needs a permanent
+C006 | wrong: has:card+mv>=4 | missing: -
+P007a | Y | makes the opponent discard toward an empty hand
+P007b | Y | repeatable discard for each player empties their hand
+P007c | N | discards my own cards; the card wants the opponent's hand empty
+P007d | N | my own looting; the card wants the opponent to discard
+C007 | wrong: discard | missing: -
+P008a | Y | instant removal kills a creature to turn on morbid
+P008b | Y | instant removal kills a creature to turn on morbid
+P008c | Y | sacrifice on attack, then cast the Banshee after combat
+P008d | Y | sacrifice outlet turns on morbid on demand
+C008 | wrong: - | missing: -
+P009a | Y | flashback card is a good discard for its outlet
+P009b | Y | scavenge card is a good discard for its outlet
+P009c | Y | plays cards from exile to make Wolves
+P009d | Y | plays a card from exile to make a Wolf
+C009 | wrong: - | missing: -
+P010a | N | my own counters; the card steals opposing creatures with counters
+P010b | N | my own counters; nothing to steal
+C010 | wrong: counters | missing: -
+P011a | W | stolen only until end of turn; hard to reach three at once
+P011b | W | steals only Dragons, which opponents rarely have
+C011 | wrong: - | missing: -
+P012a | Y | plotting exiles my own card
+P012b | W | exiles my spells only when cast on the opponent's turn
+C012 | wrong: - | missing: ways to exile my own cards (foretell, adventure, graveyard exile)
+P013a | Y | repeatable tapper sets up the cheap cost
+P013b | W | taps only when an enchantment enters
+C013 | wrong: - | missing: -
+P014a | Y | scry every turn sets up the miracle
+P014b | Y | repeatable scry sets up the miracle
+C014 | wrong: - | missing: -
+P015a | Y | a Hero to return with an extra counter
+P015b | Y | a cheap Hero to return with an extra counter
+P015c | Y | mills four, filling the yard with targets
+P015d | Y | puts several cards into the yard
+P015e | Y | dies cheaply and loots, stocking the graveyard
+P015f | Y | repeatable looting fills the graveyard
+C015 | wrong: - | missing: cheap creatures with enters abilities to return
+P016a | Y | gains life whenever a creature dies
+P016b | Y | grows whenever a creature dies
+P016c | W | leaves a Junk only if it was enchanted or equipped
+P016d | Y | leaves a Mite behind when sacrificed
+P016e | Y | three tokens to sacrifice
+P016f | Y | a Servo for every noncreature spell to sacrifice
+C016 | wrong: - | missing: -
+P017a | Y | an Aura turns on the attack trigger
+P017b | Y | an Aura turns on the attack trigger
+P017c | Y | any-color mana helps cast GGGWWW
+P017d | Y | any-color mana helps cast GGGWWW
+C017 | wrong: - | missing: -
+P018a | Y | bounced and replayed, still attacks at once
+P018b | Y | bounced and replayed, still attacks at once
+P018c | Y | enters trigger to reuse after bouncing it
+P018d | Y | enters trigger to reuse after bouncing it
+P018e | Y | enters trigger to reuse after bouncing it
+P018f | N | front side is not a creature; cannot attack to be bounced
+C018 | wrong: - | missing: cheap creatures to recast
+P019a | Y | ninjutsu returns my attacker, triggering the Officer
+P019b | Y | bounces my creature, triggering the Officer
+P019c | Y | sacrifice outlet makes creatures leave on demand
+P019d | Y | sacrifice outlet makes creatures leave on demand
+P019e | Y | four tokens to send away
+P019f | W | Incubator is not a creature until transformed
+C019 | wrong: - | missing: -
+P020a | Y | another exalted instance
+P020b | Y | big reward for attacking alone
+C020 | wrong: - | missing: -
+P021a | Y | a Treasure to tap
+P021b | N | the opponent gets the Treasure
+P021c | W | one expensive token at six mana
+P021d | Y | four creature tokens to tap
+C021 | wrong: - | missing: -
+P022a | W | tokens only after it dies, too late for devour
+P022b | W | two big tokens; poor devour fodder
+P022c | Y | offspring token plus a death ping to devour
+P022d | Y | returns as an enchantment after being devoured
+C022 | wrong: - | missing: -
+P023a | Y | repeatable mana sink
+P023b | N | one-time mutate cost, not a mana sink
+P023c | W | one proliferate adds a single charge counter
+P023d | W | one proliferate adds a single charge counter
+C023 | wrong: mana-sink | missing: expensive spells or mana sinks to use the extra mana
+P024a | Y | named partner
+P024c | Y | a Human Shabraz can give flying
+P024d | Y | a Human Shabraz can give flying
+P024e | Y | draws every attack, growing Shabraz
+P024f | W | one card drawn, one counter
+C024 | wrong: - | missing: -
+P025a | Y | enters trigger to repeat on the flicker
+P025b | Y | enters trigger to repeat on the flicker
+P025c | Y | changeling counts as a Frog
+P025d | Y | changeling counts as a Frog
+P025e | N | defender cannot attack to deal combat damage and flicker
+P025f | Y | evasive creature with an enters trigger to repeat
+C025 | wrong: - | missing: -
+P026a | Y | five tokens to die for Food
+P026b | W | tokens only when creature cards leave the graveyard
+P026c | Y | makes a Food
+P026d | Y | makes two Foods
+P026e | Y | sacrifice outlet makes creatures die
+P026f | Y | sacrifice outlet makes creatures die
+C026 | wrong: - | missing: -
+P027a | W | little value on dying alone; it exiles itself
+P027b | Y | strong death trigger when sacrificed
+P027c | W | tokens only slowly through suspend
+P027d | Y | steady tokens to sacrifice
+P027e | Y | Food tokens to sacrifice
+P027f | Y | a Clue to sacrifice
+C027 | wrong: - | missing: -
+P028a | Y | another daybound card
+P028b | Y | another daybound card
+C028 | wrong: - | missing: -
+P029a | Y | lifelink gains life every combat
+P029b | W | gains life only at ten mana, once
+P029c | W | one-shot any-color mana
+P029d | N | Treasure only from discarded lands; barely fixing
+C029 | wrong: - | missing: -
+P030a | Y | colorless devoid spell
+P030b | Y | colorless artifact spell
+C030 | wrong: - | missing: -
+P031a | Y | sorcery removal kills before casting the Bear
+P031b | W | fight trigger and morbid check happen together; morbid misses
+P031c | W | sacrifices only Walls
+P031d | Y | sacrifice outlet makes a creature die on demand
+C031 | wrong: - | missing: -
+P032a | Y | repeatable life payment lowers my life total
+P032b | W | one-shot life payment
+C032 | wrong: - | missing: -
+P033a | Y | cheap creature to return
+P033b | Y | menace and death trigger worth returning
+P033c | Y | mills every turn, stocking targets
+P033d | Y | mills every attack, stocking targets
+P033e | W | mills three but is its own reanimation
+P033f | W | loots only when a creature dies
+C033 | wrong: - | missing: creatures with strong enters abilities to return
+P034a | W | tokens only on a second draw each turn
+P034b | W | one token per turn after attacking
+C034 | wrong: - | missing: -
+P035a | Y | sacrifice outlet makes a permanent leave
+P035b | Y | sacrifice outlet makes a permanent leave
+C035 | wrong: - | missing: Food, Clue or Treasure makers to sacrifice
+P036a | Y | repeatable mana sinks
+P036b | W | one big fused cast, not a repeatable sink
+C036 | wrong: - | missing: X spells
+P037a | Y | mills four, mostly permanent cards
+P037b | Y | mills four on entering
+P037c | Y | mills three twice or more
+P037d | Y | mills two every turn
+P037e | W | discards only after cheap spells
+P037f | Y | connives every attack
+C037 | wrong: - | missing: -
+P038a | Y | free sacrifice outlet
+P038b | Y | sacrifice outlet that draws
+C038 | wrong: - | missing: -
+P039a | Y | lifelink gains life every combat
+P039b | W | gains at most 2 life once
+P039c | Y | repeatable discard outlet triggers the 3 life
+P039d | Y | discards your hand, including Titanbones
+C039 | wrong: - | missing: -
+P040a | N | exiles the graveyard instead of filling mine
+P040b | Y | dredge fills the yard; sacrifices itself
+P040c | W | proliferate on death is a small reward
+P040d | Y | two Worms when sacrificed
+P040e | Y | leaves a Zombie when sacrificed
+P040f | Y | makes Elves to sacrifice
+C040 | wrong: - | missing: -
+P041a | Y | mills the opponent, adding creature cards
+P041b | Y | mills the opponent three
+C041 | wrong: - | missing: -
+P042a | Y | enchantment spell
+P042b | Y | enchantment spell
+C042 | wrong: - | missing: -
+P043a | Y | mills the opponent three
+P043b | Y | mills the opponent with each Rogue
+C043 | wrong: - | missing: -
+P044a | W | one-shot 4 life, but only as a mode
+P044b | W | gain needs two Saprolings each time
+C044 | wrong: - | missing: -
+P045a | W | surveil 1 only on turns life changed
+P045b | W | one discarded card, then exiles itself
+P045c | Y | mills four
+P045d | Y | can mill yourself several cards
+C045 | wrong: - | missing: -
+P046a | Y | changeling counts as a Villain
+P046b | Y | a Villain
+C046 | wrong: - | missing: -
+P047a | Y | rewards attacking alone
+P047b | Y | exalted rewards attacking alone
+C047 | wrong: - | missing: -
+P048a | Y | pings the opponent during my turn
+P048b | W | damage only after mutating onto it
+P048c | Y | fetches a basic for a three-color card
+P048d | Y | fetches a basic for a three-color card
+P048e | Y | good card to discard to Kefka
+P048f | Y | flashback card to discard to Kefka
+C048 | wrong: - | missing: -
+P049a | Y | leaves a Robot when sacrificed
+P049b | Y | draws and gains when sacrificed
+P049c | W | one Treasure, only on death
+P049d | N | makes red or green, not black
+P049e | W | tokens only when damaged
+P049f | W | tokens need draws, mana and a tap
+C049 | wrong: - | missing: -
+P050a | Y | repeatable Clue maker
+P050b | W | one Clue on death
+P050c | Y | gives Piper flying to connect
+P050d | W | unblockable only when discarding a creature
+C050 | wrong: - | missing: -
+P051a | Y | kicker spell
+P051b | Y | kicker spell
+C051 | wrong: - | missing: -
+P052a | W | spawn only for four mana on a ten-drop
+P052b | Y | colorless mana source
+C052 | wrong: - | missing: -
+P053a | Y | kills an opposing creature
+P053b | N | cannot kill a creature
+C053 | wrong: - | missing: -
+P054a | Y | mills the opponent too
+P054b | Y | mills the opponent every attack
+P054c | Y | self-mill feeds it, then it works from the yard
+P054d | Y | self-mill feeds it, then it works from the yard
+C054 | wrong: - | missing: -
+P055a | Y | sorcery triggers opus
+P055b | Y | five-mana sorcery gives three counters
+C055 | wrong: - | missing: -
+P056a | W | counters only after a permanent left
+P056b | Y | grows counters over time
+C056 | wrong: - | missing: -
+P057a | N | not a defender; Titan sacrifices only defenders
+P057b | N | not a defender; Titan sacrifices only defenders
+P057c | W | 0/1 tokens add little toughness
+P057d | W | one 1/1 token
+P057e | Y | defender to sacrifice
+P057f | Y | defender with big toughness
+C057 | wrong: death-trigger, death-payoff | missing: -
+P058a | Y | returns a creature card from the graveyard
+P058b | W | returns only a small Spirit card
+P058c | N | not a creature card leaving the graveyard
+P058d | Y | creature card leaves the graveyard on demand
+P058e | Y | delve exiles creature cards from the graveyard
+P058f | Y | exiles creature cards from the graveyard repeatedly
+C058 | wrong: - | missing: -
+P059a | Y | artifact with an enters trigger
+P059b | Y | legendary creature with an enters trigger
+C059 | wrong: - | missing: -
+P060a | Y | dies with a removal trigger
+P060b | Y | goblin tokens to sacrifice
+P060c | Y | grows on each sacrifice
+P060d | Y | pings on each death
+P060e | Y | returns a creature when sacrificed
+P060f | Y | persist returns it to sacrifice again
+C060 | wrong: - | missing: -
+P061a | Y | discards and mills to set up disturb
+P061b | Y | mills three
+P061c | Y | sacrifice outlet triggers the mill and disturb
+P061d | Y | sacrifice outlet that also discards
+P061e | Y | repeatable loot puts it in the yard
+P061f | Y | loots early on
+C061 | wrong: - | missing: -
+P062a | N | snow creature, not a snow mana source
+P062b | N | snow Aura, not a snow mana source
+C062 | wrong: - | missing: snow lands
+P063a | Y | Treasure every time a creature dies
+P063b | Y | Treasure to sacrifice
+P063c | Y | repeatable Gnomes to sacrifice
+P063d | Y | Blood token and itself to sacrifice
+P063e | Y | sacrifice outlet
+P063f | Y | sacrifice outlet
+C063 | wrong: - | missing: -
+P064a | Y | several small tokens
+P064b | Y | two 1/1 tokens
+P064c | Y | power 2 creature
+P064d | W | power 3 when you have another multicolored permanent
+C064 | wrong: - | missing: -
+P065a | Y | planeswalker with a loyalty ability
+P065b | Y | planeswalker with a loyalty ability
+P065c | Y | combat damage reward
+P065d | W | already evasive; unblockable adds little
+C065 | wrong: - | missing: -
+P066a | Y | enters trigger worth copying
+P066b | Y | enters trigger worth copying
+P066c | Y | sacrifice outlet puts a creature in the yard
+P066d | Y | sacrifice on attack, then flash Ezri in
+C066 | wrong: - | missing: -
+P067a | Y | returns my own creature to hand
+P067b | Y | ninjutsu returns my attacker to hand
+P067c | Y | permanent with an enters trigger to replay
+P067d | Y | permanent with an enters trigger to replay
+C067 | wrong: - | missing: -
+P068a | Y | exalted
+P068b | Y | rewards attacking alone
+C068 | wrong: - | missing: -
+P069a | Y | repeatable proliferate
+P069b | W | proliferates only when lands miss
+P069c | Y | puts +1/+1 counters
+P069d | Y | puts +1/+1 counters
+C069 | wrong: - | missing: -
+P070a | Y | modal spell
+P070b | Y | modal spell
+C070 | wrong: - | missing: -

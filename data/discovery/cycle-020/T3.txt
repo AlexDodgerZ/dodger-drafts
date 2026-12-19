@@ -1,0 +1,319 @@
+== Elegy Acolyte
+is: lifegain, extra-draw, tokens, artifact-tokens, void
+needs: evasion, has:removal|bounce|blink|sac-outlet|temporary-creatures
+new: void = rewards a nonland permanent (anyone's) having left the battlefield this turn: void, revolt-style "left the battlefield this turn" checks; sources: "Void —", "left the battlefield this turn"; use: some card needs it (it asks for removal, bounce, blink, sac outlets, temporary creatures), and void cards want each other
+why: Build around it and you want something leaving every turn (removal, a sac outlet, blink, end-step-sacrificed tokens) so the Robot shows up each end step, plus evasive attackers so the draw trigger fires every combat.
+
+== Endless Evil
+is: tokens, clones
+needs: has:creature+etb|death-trigger, tribe-horror
+new: clones = makes token copies of your own creatures or permanents (copy-of-target, offspring, encore-style); sources: "token that's a copy of"; use: like with like, and it asks for creatures worth copying (etb, death-trigger, attack-trigger, legendary)
+why: A 1/1 copy every upkeep is only as good as the creature it copies: ETB and death-trigger creatures turn it into an engine. Horror clause makes Horrors the preferred host.
+
+== Faerie Bladecrafter
+is: drain, lifegain, death-trigger, counters
+needs: tribe-faerie, counter-giver|buff
+why: Grows only off Faeries connecting, and its death drain scales with power, so it wants Faeries and anything that adds counters or power before it dies.
+
+== Peacewalker Colossus
+is: vehicles, taps-own
+needs: vehicles, big-creatures
+why: Crew 4 wants a big crew member, and its activated ability does nothing without other Vehicles; a Vehicle deck's glue.
+
+== Tataru Taru
+is: extra-draw, treasure, artifact-tokens
+needs: opp-draws
+new: opp-draws = makes an opponent draw cards (symmetrical draw, "target opponent draws", Howling Mine, wheels); sources: "each player draws", "target opponent may draw", "opponent draws"; use: some card needs it (Tataru, Nekusar-style punishers, Ghostly Pilferer-style "whenever an opponent draws")
+why: The Treasure trigger needs opponents drawing off-turn; on its own it fires only from its own ETB. Effects that hand opponents cards on your turn are the build-around line.
+
+== Tempestra, Dame of Games
+is: clones, tap-ability, temporary-creatures
+needs: artifact-tokens, has:creature+etb|attack-trigger
+new: temporary-creatures = puts creatures onto the battlefield that are sacrificed or exiled at end of turn (threaten effects, hasty end-step copies, unearth, Emperor of Bones/Foggy Swamp style reanimation); sources: "sacrifice it at the beginning of the next end step", "exile it at the beginning of the next end step"; use: asks for sac-outlet and death-payoff to cash in the creature before it goes, and feeds void/revolt
+why: Every activation eats an artifact, so cheap artifact tokens are fuel; the hasty copy is best of an ETB or attack-trigger creature, and a sac outlet squeezes extra value from the doomed copy.
+
+== Fiery Bombardment
+is: sac-outlet, burn, removal
+needs: devotion-R, sacrifice-fodder, temporary-creatures
+why: Damage counts red pips, so red-heavy creatures (and doomed temporary creatures) are what it wants to throw.
+
+== Icebreaker Kraken
+is: snow, freeze, wincon
+needs: has:land+snow
+why: Uncastable without many snow lands; with them it's a cheap game-ending freeze and an 8/8.
+
+== Mithril Coat
+is: equipment, protects-own
+needs: has:creature+legendary
+new: protects-own = repeatably gives your own creature indestructible, hexproof, protection or ward (Equipment, Auras, activated abilities, static "during your turn" hexproof); sources: "equipped/enchanted creature has indestructible|hexproof", "creatures you control have hexproof"; use: decks that stack value on one creature (auras, equipment, voltron, a single bomb) want one or two
+why: Free attach only to a legend; otherwise a slow indestructible Equipment. Wants legendary creatures and a threat worth protecting.
+
+== Kaya the Inexorable
+is: removal, opp-exile, planeswalkers, tokens, recursion
+needs: has:creature+etb
+why: Ghostform returns the creature to hand to recast, which is best on ETB creatures; the ultimate wants legends but that's far off.
+
+== Grimoire of the Dead
+is: reanimation, discard, wincon
+needs: graveyard, card-draw
+why: Needs a fat graveyard (yours or theirs) and spare cards to discard three times; self-mill and draw make it a mass reanimation finisher.
+
+== K'Vort-Class Raider
+is: protects-own, taps-own, charge-counters, evasion
+needs: big-creatures
+why: Station counts power, so one 4-power creature turns it on in one tap; it then shields your whole team on your turn.
+
+== Dromoka, the Eternal
+is: counter-giver, buff, attack-trigger
+needs: tribe-dragon|dragon_token
+why: Bolsters per attacking Dragon, so other Dragons multiply it.
+
+== Dragon Whisperer
+is: mana-sink, tokens, repeatable-ability
+needs: big-creatures
+why: Formidable needs total power 8, so it wants big bodies on board to start minting Dragons.
+
+== Thantis, the Warweaver
+is: forced-attack, counters
+needs: has:creature+deathtouch|first_strike|high-toughness
+new: forced-attack = makes opposing creatures attack (goad, "attack each combat if able", lure-the-opponent effects); sources: "attack each combat if able", "goad"; use: asks for blockers that punish attackers (deathtouch, first strike, high toughness) and pays off "whenever a creature attacks you"
+why: Forcing everyone to attack is a gift to a deck of deathtouch, first strike and big-butt blockers that eat the forced attackers.
+
+== Marshal's Anthem
+is: buff, reanimation, kicker, mana-sink
+needs: tokens, graveyard
+why: An anthem wants a wide board; late game the multikicker returns creatures, so creature cards in the graveyard add value.
+
+== Colfenor, the Last Yew
+is: recursion, death-payoff
+needs: sac-outlet, has:creature+etb|death-trigger
+why: Every death returns a smaller creature, so a sac outlet and ETB/death-trigger creatures make a recursive value loop.
+
+== Ghostly Dancers
+is: recursion, tokens, enchantments, etb
+needs: enchantments, tribe-room
+why: Eerie fires on each enchantment entering or Room unlock, so enchantment density (especially cheap ones and Rooms) is the line; it also rebuys one.
+
+== Gaze of Granite
+is: sweeper, removal, x-spells
+needs: -
+why: A one-sided sweeper if your own permanents cost more than theirs, which the engine can read from mana value; nothing to tag.
+
+== Tishana, Voice of Thunder
+is: card-advantage, extra-draw, big-hand
+needs: creatures, card-draw
+new: big-hand = rewards having many cards in hand (power/toughness or effects equal to hand size, no maximum hand size); sources: "number of cards in your hand", "no maximum hand size"; use: asks for card-draw, like with like, the opposite of empty-hand
+why: Draws one per creature, then its size is your hand: a creature-heavy deck with extra draw makes it huge.
+
+== Altar of Bhaal // Bone Offering
+is: reanimation, adventure, tokens
+needs: graveyard, tokens
+why: Exiling a creature to reanimate wants cheap token bodies as the cost (the Skeleton itself) and a big creature already in the graveyard.
+
+== Kraven the Hunter
+is: card-advantage, counters
+needs: kill
+why: Draws when the opponent's biggest creature dies, so kill removal (not exile) is what it wants.
+
+== Emperor of Bones
+is: opp-exile, reanimation, temporary-creatures, activated-ability
+needs: counter-giver, has:creature+etb, sac-outlet
+why: Each counter placement reanimates an exiled creature for a turn; extra counter sources make it fire more, ETB creatures make the borrow worth it, and a sac outlet cashes the doomed creature.
+
+== The Meep
+is: attack-trigger, sac-outlet, buff
+needs: tokens, has:creature+mv>=4+death-trigger
+why: Sacrifices a high-mana-value creature to set the team's base size, so it wants a wide board plus a big creature that leaves value when it dies.
+
+== Sandsteppe Mastodon
+is: counter-giver, buff
+needs: -
+why: Bolster 5 on its own is already value; slightly better with small evasive creatures but nothing to build.
+
+== Force of Will
+is: counterspell, interaction
+needs: -
+why: A counterspell; the pitch cost only wants other blue cards, which a blue deck already has.
+
+== Godsend
+is: equipment, removal, buff
+needs: -
+why: Strong on any creature.
+
+== Mizzix, Replica Rider
+is: spells, clones
+needs: off-hand-casting
+new: off-hand-casting = lets you cast cards from anywhere other than your hand: from exile (impulse, foretell, plot, adventure), graveyard (flashback, escape, Underworld Breach), library top (Garruk's Horde), command zone; sources: union of cast-from-exile and the casting half of graveyard-ability, plus "cast ... from the top of your library"; use: parent of cast-from-exile; payoffs that say "a spell from anywhere other than your hand" ask for it
+why: Copies only spells cast from outside the hand, so it wants flashback, escape, foretell, plot, adventures and impulse draw.
+
+== Raphael, Fiendish Savior
+is: buff, tokens, burn, lifegain
+needs: tribe-demon|devil|imp|tiefling, sacrifice-fodder, graveyard
+why: A lord for Demons/Devils/Imps/Tieflings that also makes Devils whenever a creature card hits your graveyard: wants those tribes and creatures dying or being milled/discarded.
+
+== Faldorn, Dread Wolf Herald
+is: cast-from-exile, off-hand-casting, discard, tokens, tap-ability
+needs: cast-from-exile
+why: Its own ability feeds it, but plot, foretell, adventure and impulse cards turn every turn into a Wolf.
+
+== Ghostly Pilferer
+is: extra-draw, discard, evasion
+needs: -
+why: Self-contained tempo card; its discard is an outlet others may want.
+
+== Trostani, Three Whispers
+is: valiant-abilities, targeted-ability, repeatable-ability, mana-sink
+needs: big-creatures, has:creature+trample
+why: Double strike on a big creature and deathtouch on a trampler are the lines; wants large threats to grant to.
+
+== Yawgmoth's Vile Offering
+is: reanimation, removal, kill
+needs: has:creature|planeswalker+legendary
+why: A legendary sorcery: dead without a legendary creature or planeswalker in play.
+
+== Desdemona, Freedom's Edge
+is: recursion, graveyard-ability, off-hand-casting, graveyard-exile, attack-trigger
+needs: graveyard, has:creature+mv<=3+etb|death-trigger
+why: Lets small or artifact creatures escape each attack; wants a full graveyard and cheap ETB/death-trigger creatures worth recasting.
+
+== Tender Wildguide
+is: ramp, fixing, five-color, tap-ability, counters, clones
+needs: -
+why: Mana dork that grows; good alone.
+
+== Kinsbaile Cavalier
+is: buff
+needs: tribe-knight
+why: Gives double strike only to Knights.
+
+== Lutri, the Spellchaser
+is: spells, flash
+needs: spells
+why: Copies an instant or sorcery when it enters, so it wants good spells to hold up with it.
+
+== Deepglow Skate
+is: proliferate
+needs: has:counter-giver|planeswalkers|charge-counters|keyword-counters
+why: Doubling counters needs permanents already loaded with counters: +1/+1 counter decks, planeswalkers, charge-counter artifacts.
+
+== Katara, the Fearless
+is: -
+needs: has:ally+etb|attack-trigger
+why: Doubles Ally triggers only, so it wants Allies whose ETB or attack triggers are worth doubling.
+
+== Overlord of the Balemurk
+is: mill, graveyard, recursion, time-counters, etb, attack-trigger
+needs: -
+why: Self-contained graveyard value; enables graveyard decks rather than needing them.
+
+== Esika's Chariot
+is: tokens, vehicles, clones
+needs: tokens
+why: Copies your best token each attack and crews itself with its Cats; better tokens elsewhere make it better.
+
+== Don't Move
+is: sweeper, removal
+needs: tapper, vigilance
+why: Kills tapped creatures, so tappers turn it one-sided and vigilance keeps your attackers alive through it.
+
+== Soul Foundry
+is: clones, mana-sink
+needs: has:creature+etb
+why: Wants one great creature in hand to imprint, ideally with an ETB, to copy every turn.
+
+== Theoretical Duplication
+is: flash
+needs: -
+why: Reactive trick off the opponent's creature; nothing of yours makes it better.
+
+== Zoraline, Cosmos Caller
+is: recursion, lifegain, pays-life, attack-trigger
+needs: tribe-bat, has:permanent+mv<=3+etb|death-trigger
+why: Returns a cheap nonland permanent each attack, so cheap ETB/death-trigger permanents in the yard and other Bats are the lines.
+
+== Garruk's Horde
+is: off-hand-casting, card-advantage
+needs: creatures, top-manipulation
+why: Casting creatures off the top wants a creature-dense deck and ways to set up the top.
+
+== Mnemonic Deluge
+is: spells
+needs: spells, graveyard
+why: Copies a powerful instant/sorcery from a graveyard three times; wants good spells in the yard.
+
+== Defiler of Faith
+is: tokens, pays-life
+needs: devotion-W
+why: Every white permanent spell makes a Soldier and gets cheaper, so a deck dense in white permanents is the line.
+
+== Gorion, Wise Mentor
+is: spells
+needs: adventure
+why: Copies only Adventure spells.
+
+== Metallic Mimic
+is: counter-giver, chosen-type
+needs: chosen-type
+new: chosen-type = rewards whatever creature type you name (Metallic Mimic, Vanquisher's Banner, Cavern of Souls, Kindred Discovery); sources: "choose a creature type"; use: the need is met by the deck's largest creature type, not a fixed tribe, so the engine should score it against the pool's biggest tribe and use it to consolidate existing tribal subthemes rather than offer new ones
+why: Works with any tribe, so it should be offered to whoever already has the most of one type.
+
+== Luxknight Breacher
+is: counters
+needs: tokens, artifact-tokens
+why: Counts creatures and artifacts, so a go-wide token or artifact-token deck makes it huge.
+
+== Guiltfeeder
+is: evasion, drain, wincon
+needs: opp-mill
+why: Drains per card in the opponent's graveyard, so milling them is the build-around.
+
+== Underworld Breach
+is: graveyard-ability, off-hand-casting
+needs: mill, second-spell, graveyard
+why: Needs a big graveyard to pay escape and cheap spells to recast from it.
+
+== Aven Courier
+is: counter-giver, attack-trigger, evasion
+needs: has:counter-giver|keyword-counters|charge-counters
+new: keyword-counters = puts keyword counters (flying, lifelink, deathtouch, menace, shield, etc.) on permanents; sources: "a flying counter", "lifelink counter", "a <keyword> counter"; use: counter-copying, proliferate and counter-doubling cards (Aven Courier, Deepglow Skate) ask for it, and it is a light supplier to counters payoffs
+why: Copies a counter kind from one permanent to another, so it wants permanents carrying +1/+1, keyword or other counters.
+
+== Abiding Grace
+is: lifegain, reanimation
+needs: has:creature+mv=1, sac-outlet
+why: Returns a one-drop each turn; with a sac outlet that's repeatable fodder.
+
+== Dust Animus
+is: plot, evasion, keyword-counters, lifegain
+needs: -
+why: Good alone; plot cards like each other.
+
+== Shaun, Father of Synths
+is: clones, temporary-creatures
+needs: has:creature+legendary+attack-trigger|etb
+why: Copies attacking legends only, so it wants legendary creatures with ETB or attack triggers.
+
+== Foggy Swamp Visions
+is: clones, temporary-creatures, opp-exile, taps-own
+needs: graveyard, has:creature+etb, sac-outlet
+why: Temporary copies of graveyard creatures are best of ETB creatures, and a sac outlet cashes them before they go.
+
+== Golos, Tireless Pilgrim
+is: ramp, fixing, mana-sink
+needs: fixing
+why: Fetches a land; the activation needs all five colors, so it only becomes an engine in a deck that fixes for everything.
+
+== Five Hundred Year Diary
+is: clues, ramp, extra-draw
+needs: clues
+why: Taps for U per Clue, so investigation is its line.
+
+== The Battle of Bywater
+is: sweeper, removal, food, artifact-tokens, lifegain
+needs: has:creature+pow<=2
+why: One-sided sweeper for a deck of small creatures, which then each make Food.
+
+== Declaration in Stone
+is: removal, opp-exile
+needs: -
+why: Efficient removal.
