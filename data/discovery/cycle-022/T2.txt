@@ -1,0 +1,308 @@
+== Faerie Artisans
+is: tokens, artifact-tokens, fliers
+needs: -
+new: opp-dependent = a card whose whole value hangs on what the opponent plays (copies their creatures, steals their counters, punishes their fliers); sources: judgment, text "an opponent controls enters" / "an opponent casts"; use: the engine can't support it by drafting, so it should score as unsupportable-but-flat rather than look for a need
+why: Copies whatever the opponent plays, so its value is set by their deck, not ours. The copies are artifacts, which feeds artifact counts slightly.
+
+== Dauntless Dismantler
+is: interaction, removal, sweeper, high-toughness
+needs: -
+new: artifact-hate = destroys, exiles or hinders opposing artifacts; sources: text "destroy target artifact", "artifacts your opponents control"; use: a sideboard-style interaction child; decks want one, not several
+why: A 1/4 wall that becomes an artifact sweeper. Mostly a hate card; plain otherwise.
+
+== Noble Ox
+is: flash, high-toughness
+needs: -
+why: Instant-speed fog-like blocker against wide attacks. Defensive, nothing to build around.
+
+== Enlightened Maniac
+is: tokens, etb, sacrifice-fodder
+needs: -
+why: Two bodies for one card; the 0/2 and the 3/2 token both like blink and sacrifice decks a little.
+
+== Conqueror's Pledge
+is: tokens, kicker, wincon, attackers
+needs: buff
+new: go-wide = makes or rewards a board of many small creatures at once (six tokens, "creatures you control get"); sources: text "create N" with N>=3, or anthem text; use: go-wide makers want anthems and mass pump, anthems want makers; like with like
+why: Six or twelve 1/1s want an anthem or mass pump to turn into a kill. With kicker it's a ramp payoff but ramp isn't a real need.
+
+== Highspire Bell-Ringer
+is: fliers, high-toughness
+needs: second-spell
+why: The discount only matters when you cast two spells a turn, so cheap spells make it better, but it's a fine flier alone.
+
+== Tomik, Distinguished Advokist
+is: fliers
+needs: -
+why: A 2/3 flier for two; the land text is nearly blank in Limited.
+
+== Bold Plagiarist
+is: flash, opp-dependent
+needs: -
+why: Only grows when the opponent puts counters on their own creatures; nothing in our deck helps. Tag it opp-dependent.
+
+== Pathbreaker Wurm
+is: evasion-granting, big-creatures
+needs: big-creatures
+why: Soulbond trample is best on another large creature; it gives its partner a way through.
+
+== Spectral Gateguards
+is: high-toughness
+needs: attack-trigger
+why: Vigilance on both bodies; mildly better with attackers that have attack triggers or tap abilities. Mostly plain.
+
+== Sphere Grid
+is: counters, counter-giver, evasion-granting
+needs: evasion, saboteur
+why: Each creature that connects grows; evasive creatures make it reliable, and once they have counters they get trample and reach.
+
+== Tragic Arrogance
+is: sweeper, interaction, removal
+needs: -
+why: You pick what each player keeps, so it's a one-sided sweeper. Strongest when you have one big threat.
+
+== Land Tax
+is: card-advantage
+needs: landfall
+new: lands-to-hand = puts extra land cards into your hand (Land Tax, land-search to hand); sources: text "basic land card" + "into your hand"; use: supplies discard fodder and landfall-from-hand decks; pairs with discard and lands-in-graveyard needs
+why: In Limited, being behind on lands isn't reliable, but when it fires it fuels discard outlets and landfall.
+
+== Oblivion's Hunger
+is: combat-trick, heroic, indestructible
+needs: counters
+why: Protects a creature; draws a card if it has a +1/+1 counter, so it wants counter sources.
+
+== Ominous Harvest
+is: extra-draw, drain
+needs: sac-outlet, death-payoff
+new: storm-count = counts how many things happened this turn (storm, gravestorm, "for each spell cast this turn"); sources: keywords storm, gravestorm, text "this turn" counts; use: needs many enablers in the same turn; engine should value several enablers, and several sac outlets/fodder
+why: Gravestorm wants many permanents dying in one turn: sac outlets plus fodder, or a sweeper. Without that it's a weak cantrip.
+
+== Zodiac Tiger
+is: evasion
+needs: -
+why: Forestwalk is opponent-dependent evasion; otherwise a vanilla 3/4.
+
+== Suppressor Skyguard
+is: fliers, high-toughness
+needs: -
+new: multiplayer-text = text that does nothing in a two-player game ("another opponent who isn't being attacked", "choose two players" when only two exist); sources: text "another opponent", "each other player", "choose two players"; use: engine should score that text as blank in 1v1 draft
+why: The trigger can never fire in 1v1, so it's a 2/4 flier for four.
+
+== Jugan, the Rising Star
+is: death-trigger, counter-giver, counters, wincon
+needs: creatures
+why: A big flier that leaves five counters behind; needs other creatures to receive them.
+
+== Azor's Elocutors
+is: wincon, high-toughness
+needs: -
+new: alt-win = wins the game by its own clock rather than damage (filibuster counters, "you win the game"); sources: text "you win the game"; use: decks want exactly one or two; pairs with defensive cards, fog, removal
+why: Wins in five upkeeps if you take no damage, so it wants a defensive deck: walls, removal, fogs.
+
+== Gearsmith Guardian
+is: high-toughness
+needs: has:creature+blue
+why: A 3/5 colorless body becomes 5/5 with any blue creature.
+
+== Lotleth Giant
+is: drain, etb
+needs: has:creature+graveyard
+why: Undergrowth counts creature cards in your graveyard; self-mill and creatures dying fuel it.
+
+== Sower of Discord
+is: fliers, big-creatures
+needs: -
+why: In 1v1 you must choose yourself and the opponent, so the trigger also hurts you; read as a 6/6 flier.
+
+== Orzhov Advokist
+is: counter-giver, counters, high-toughness
+needs: -
+why: Gives your creature two counters every upkeep; the opponent can take the deal and stop attacking you. Fits a counters deck.
+
+== Pressure Point
+is: tapper, interaction, extra-draw
+needs: -
+why: A cantrip tapper; plain filler.
+
+== Leafdrake Roost
+is: tokens, mana-sink, wincon
+needs: -
+why: Every turn makes a 2/2 flier. A late-game engine that wants a long game.
+
+== Icingdeath, Frost Tyrant
+is: death-trigger, equipment, fliers, wincon
+needs: -
+why: A strong flier that leaves an Equipment when it dies.
+
+== Swindler's Scheme
+is: counterspell, interaction, opp-dependent
+needs: -
+why: Random counter that also hands them a card; weak and not buildable.
+
+== Proctor of Potential
+is: top-manipulation, graveyard, graveyard-ability, recursion
+needs: creatures, scry
+why: Surveils on each creature entering, and comes back from the graveyard if you scried or surveilled; a creature-heavy deck with scry sources.
+
+== Athreos, God of Passage
+is: recursion, death-payoff, indestructible
+needs: devotion-W, devotion-B, death-trigger, sacrifice-fodder
+why: Returns dying creatures; best with ETB and death-trigger creatures you sacrifice. Devotion makes it a creature.
+
+== Sharkey, Tyrant of the Shire
+is: opp-dependent
+needs: -
+why: Steals land abilities from the opponent; in Limited mostly a 2/4 body.
+
+== Spindrift Drake
+is: fliers, evasion
+needs: -
+why: Cheap flier with an upkeep tax; an aggressive tempo card.
+
+== Augur il-Vec
+is: evasion, lifegain, sacrifice-fodder
+needs: -
+why: A shadow body that can be cashed for 4 life; mostly plain.
+
+== Myojin of Seeing Winds
+is: card-advantage, extra-draw, indestructible
+needs: go-wide
+why: Draws a card per permanent, so a board full of tokens makes it a huge draw.
+
+== Everybody Lives!
+is: combat-trick, hexproof, indestructible, protection
+needs: -
+why: Fog-like protection that also stops a lethal turn; plain defensive trick.
+
+== Memory Vessel
+is: card-advantage, cast-from-exile
+needs: -
+new: symmetric = an effect that gives the opponent the same benefit (each player draws/exiles/plays); sources: text "each player"; use: engine should discount it unless the deck is built to win the symmetry (e.g. cheap spells)
+why: Both players get seven cards to play; best for a deck with cheaper cards than the opponent.
+
+== Retriever Phoenix
+is: learn, lessons, fliers, haste, recursion, graveyard-ability
+needs: lessons, discard
+why: Learn returns it from the graveyard; extra learn sources (lessons) bring it back repeatedly.
+
+== Hero of the Games
+is: -
+needs: heroic
+why: Needs spells targeting it to pump the team.
+
+== Vampire Spawn
+is: drain, lifegain, etb
+needs: -
+why: A plain drain body; liked by blink and sacrifice decks.
+
+== Inventive Wingsmith
+is: high-toughness, evasion
+needs: -
+why: Gets a flying counter on a turn you cast nothing from hand; plain.
+
+== Forbidding Spirit
+is: etb
+needs: -
+why: A 3/3 that taxes the opponent's next attack; good for blink.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Grows with each creature and artifact you have, so a wide board makes it big.
+
+== Gaius van Baelsar
+is: removal, interaction, etb, kill
+needs: tokens
+new: edict = makes the opponent sacrifice a creature of their choice; sources: text "each player sacrifices", "target player sacrifices"; use: a child of removal; pairs with token makers so your own sacrifice is cheap
+why: A modal edict; you give up a token or something small, so token makers help.
+
+== Vivien's Arkbow
+is: mana-sink, top-manipulation, discard, tutor
+needs: creatures
+why: Turns spare mana into a creature from the top; wants a creature-heavy deck.
+
+== Bitter Feud
+is: burn
+needs: burn, big-creatures
+why: Doubles damage between you and the opponent; best with big attackers and burn.
+
+== Abiding Grace
+is: lifegain, recursion
+needs: has:creature+mv=1
+why: Returns a creature with mana value 1 every turn.
+
+== Blightbeetle
+is: protection
+needs: -
+why: A 1/1 that shuts off the opponent's +1/+1 counters; hate card.
+
+== Netherborn Phalanx
+is: drain, tutor, etb
+needs: -
+why: Drain body that can transmute into another six-drop.
+
+== Hope-Ender Coatl
+is: counterspell, interaction, fliers, flash, colorless
+needs: -
+why: A flash flier that taxes a spell; plain tempo.
+
+== Dragonfly Suit
+is: fliers
+needs: creatures
+why: A cheap flying vehicle; crew 1 is easy.
+
+== Master of Diversion
+is: tapper, attack-trigger, interaction
+needs: -
+why: Taps a blocker on attack; aggressive.
+
+== Sulfuric Vortex
+is: drain, burn, wincon
+needs: -
+why: Two damage to each player every upkeep; an aggressive deck's finisher.
+
+== Rathi Dragon
+is: fliers, big-creatures
+needs: has:land+mountain
+why: Needs two Mountains to sacrifice; heavy red deck only.
+
+== Dominion Saboteur
+is: etb
+needs: counters
+why: A clone that copies counters, best in a counters deck.
+
+== Goblin Patrol
+is: attackers
+needs: -
+why: A cheap aggressive 2/1.
+
+== Mardu Skullhunter
+is: opp-discard, interaction, etb
+needs: -
+why: A cheap 2/1 with discard on raid.
+
+== Zhao Zilong, Tiger General
+is: evasion
+needs: -
+why: Horsemanship is unblockable in practice.
+
+== Reaper of Flight Moonsilver
+is: fliers, sac-outlet
+needs: graveyard-types, sacrifice-fodder
+why: Delirium wants four card types in the graveyard and fodder to sacrifice.
+
+== Hidden Spider
+is: high-toughness, reach, opp-dependent
+needs: -
+why: Only becomes a creature when the opponent casts a flier.
+
+== Warp World
+is: -
+needs: tokens
+why: Shuffle-up gamble; best with many permanents and tokens.
+
+== Razormane Masticore
+is: removal, kill, wincon, first-strike
+needs: card-draw
+why: Kills a creature every turn, but needs discard fuel each upkeep.

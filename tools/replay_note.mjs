@@ -19,7 +19,7 @@ const log = args[0], notePick = +args[1], N = +opt("n", 60), whyNames = opt("why
 const cfgOver = opt("cfg", "") ? JSON.parse(fs.readFileSync(opt("cfg"), "utf8")) : {};
 if (!log || !notePick) { console.error('usage: replay_note.mjs "<log>" PICK [--why "A; B; C"] [--n 60] [--cfg file] [--theme TAG]'); process.exit(2); }
 const cards = E.prepareCards(JSON.parse(fs.readFileSync(path.join(root, "data/cards.json"), "utf8")));
-const byId = (id) => cards.find((c) => c.id.startsWith(id)), byName = (n) => cards.find((c) => c.name === n) || cards.find((c) => c.name.split(" // ")[0] === n);
+const byId = (id) => cards.find((c) => c.id.startsWith(id)) || (/_\d+$/.test(id) ? ((b) => b && E.duplicateOf(b))(cards.find((c) => c.id.startsWith(id.replace(/_\d+$/, "")))) : undefined), byName = (n) => cards.find((c) => c.name === n) || cards.find((c) => c.name.split(" // ")[0] === n);
 const parts = log.replace(/`/g, "").split("~"), seed = +parts[0].split(".")[1];
 const pool = [], poolBefore = [];
 // Since 18 Dec 2026 the sideboard steers offers. What was benched when the flagged offer was dealt is on that pick (".b.<ids>")

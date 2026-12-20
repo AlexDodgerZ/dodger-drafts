@@ -1,0 +1,352 @@
+P001a | Y | proliferate adds a charge counter, changing which mana value it hits
+P001b | Y | adds a counter of each kind to a target permanent, works on charge counters
+P001c | Y | any-color mana raises sunburst count
+P001d | Y | any-color mana helps sunburst
+C001 | wrong: - | missing: -
+P002a | W | discards to graveyard, but Mairsil can exile from hand anyway
+P002b | N | discard outlet does nothing Mairsil needs
+P002c | W | mills one at a time; Mairsil can already take from hand
+P002d | W | small mill; graveyard access only marginally helps
+P002e | Y | caged, Mairsil gains a repeatable drain ability
+P002f | Y | caged tap ability Mairsil can use
+C002 | wrong: discard | missing: artifacts with strong activated abilities
+P003a | Y | defender creature gains exalted
+P003b | Y | defender creature for exalted
+P003c | Y | cheap instant toward second spell
+P003d | Y | one-mana instant toward second spell
+C003 | wrong: - | missing: -
+P004a | Y | hasty trampler hits the turn it enters
+P004b | W | trample but no haste, cannot connect the turn it enters
+P004c | Y | haste itself and grants haste to new creatures
+P004d | N | stolen creature did not enter this turn; Captor lacks haste
+P004e | N | enters trigger irrelevant to Samut
+P004f | N | enters trigger irrelevant to Samut
+C004 | wrong: etb | missing: effects that give your creatures haste
+P005a | W | one-shot scry on enters, Legolas wants repeated scry
+P005b | W | upkeep scry happens while Legolas is untapped
+P005c | Y | kills small opposing creatures
+P005d | Y | fight kills an opposing creature
+C005 | wrong: - | missing: instant-speed scry after attacking
+P006a | N | vanilla card asks for nothing
+P006b | N | vanilla card asks for nothing
+C006 | wrong: artifacts | missing: -
+P007a | Y | 1/3 survives the 2 damage
+P007b | Y | 4/5 survives the 2 damage
+C007 | wrong: - | missing: creatures that like being dealt damage (enrage)
+P008a | Y | repeatable discard fills the graveyard for escape
+P008b | Y | discards two cards at a time
+P008c | W | can target yourself, but slow two-card mill
+P008d | Y | mills five
+C008 | wrong: - | missing: -
+P009a | W | draws two after combat, too late for June's unblockability
+P009b | Y | 0 ability draws a second card before combat
+P009c | Y | fodder that leaves a token behind
+P009d | Y | fodder that makes a Zombie on death
+P009e | N | tokens only on a far ultimate
+P009f | Y | dies into two more bodies to sacrifice
+C009 | wrong: - | missing: -
+P010a | Y | Aura on your creature, grows affinity
+P010b | Y | Aura for your own creatures
+P010c | N | no counter, Equipment or Aura involved
+P010d | Y | Aura on your own creature
+P010e | Y | enchantment spell benefits from affinity
+P010f | Y | enchantment spell benefits from affinity
+C010 | wrong: - | missing: ways to put +1/+1 counters on your creatures
+P011a | Y | Equipment, gets a living weapon germ
+P011b | Y | cheap Equipment for living weapon
+P011c | Y | Phyrexian gets +1/+1
+P011d | Y | Phyrexian gets +1/+1
+C011 | wrong: - | missing: -
+P012a | Y | repeatedly exiles creature cards from graveyard
+P012b | Y | escape exiles cards and itself leaves graveyard
+P012c | Y | creature card leaving graveyard by its ability
+P012d | Y | returns itself from graveyard repeatedly
+P012e | Y | reanimates a creature card
+P012f | W | can bottom your own creature card, one-shot
+C012 | wrong: - | missing: -
+P013a | W | Treasure only off four-mana noncreature spells
+P013b | W | needs power-4 attackers for Treasure
+P013c | Y | repeatable unblockable
+P013d | Y | equipped creature can't be blocked
+P013e | Y | discard it, flash it back
+P013f | Y | discard it, flash it back; also unblockable
+C013 | wrong: - | missing: cards that want to be discarded (madness)
+P014a | Y | Servo token to sacrifice for kicker
+P014b | Y | Construct tokens to sacrifice
+P014c | W | temporary token, conditional on attacks
+P014d | Y | doomed tokens make free kicker fodder
+P014e | W | Treasure only when nontoken creatures die
+P014f | Y | itself fodder that leaves a Treasure
+C014 | wrong: - | missing: -
+P015a | Y | crewing taps Hateflayer to enable untap ability
+P015b | Y | crewing taps Hateflayer
+C015 | wrong: - | missing: -
+P016a | Y | sacrifice outlet triggers the land search
+P016b | Y | sacrifices a creature on attack
+C016 | wrong: - | missing: -
+P017a | Y | noncreature spell triggers pump
+P017b | Y | noncreature spell, twice with flashback
+C017 | wrong: - | missing: -
+P018a | Y | noncreature spell for prowess
+P018b | Y | noncreature spell for prowess
+P018c | W | equip cost is a small one-time sink
+P018d | Y | repeatable red activations soak extra mana
+C018 | wrong: - | missing: -
+P019a | Y | snow permanent pumps it
+P019b | Y | snow permanent pumps it
+P019c | Y | snow permanent pumps it
+P019d | Y | snow permanent pumps it
+C019 | wrong: - | missing: -
+P020a | Y | cheap fodder with death value
+P020b | Y | dies into opponent discard
+P020c | Y | two tokens to sacrifice
+P020d | Y | cheap fodder with death value
+P020e | W | token only if a Human dies
+P020f | Y | makes Mite tokens repeatedly
+C020 | wrong: - | missing: -
+P071a | Y | puts time counters, triggers Soldier
+P071b | Y | suspend puts time counters on it
+P071c | Y | any color mana
+P071d | W | only red of Kate's three colors
+C071 | wrong: - | missing: -
+P072a | W | plot itself unrewarded; just another plot card
+P072b | W | second-spell token maker; plot irrelevant to Slickshot
+P072c | Y | instant noncreature spell pumps it
+P072d | Y | cheap Aura noncreature spell
+C072 | wrong: plot | missing: -
+P073a | W | pays off only for Samurai or Warriors
+P073b | Y | exalted rewards attacking alone
+C073 | wrong: - | missing: -
+P074a | Y | taps for colorless; is a colorless spell
+P074b | Y | gives colorless mana; colorless creature
+P074c | Y | colorless creature entering pings
+P074d | Y | colorless spell makes Spawn
+C074 | wrong: - | missing: -
+P075a | Y | toxic adds poison alongside infect
+P075b | Y | toxic adds poison alongside infect
+C075 | wrong: - | missing: evasive creatures to carry it
+P076a | Y | Vraska planeswalker
+P076b | Y | Vraska planeswalker
+C076 | wrong: - | missing: -
+P077a | Y | puts +1/+1 counters on your creatures
+P077b | W | gets counters but is rarely a creature at beginning of combat
+P077c | Y | combat damage payoff wanting menace
+P077d | W | already flies and tramples; menace adds little
+C077 | wrong: - | missing: -
+P078a | Y | repeatable scry sets top card
+P078b | Y | repeatable surveil sets top card
+P078c | W | creature with a type, no shared-type density
+P078d | W | creature type rarely shared
+C078 | wrong: - | missing: -
+P079a | W | trample does not make it unblocked
+P079b | Y | skulk then unblockable
+P079c | Y | flier gets in unblocked
+P079d | Y | flier gets in unblocked
+P079e | W | makes a creature a Ninja, costly equip
+P079f | Y | changeling Ninja with enters trigger to rebuy
+C079 | wrong: - | missing: -
+P080a | Y | sorcery in graveyard to copy
+P080b | Y | sorcery in graveyard to copy
+C080 | wrong: - | missing: -
+P081a | Y | artifact creature to sacrifice
+P081b | Y | artifact creature to sacrifice
+P081c | N | not an artifact creature
+P081d | N | not an artifact creature
+P081e | N | Treasures are not creatures
+P081f | N | Treasures are not artifact creatures
+C081 | wrong: death-trigger, has:card+treasure|food|clues | missing: artifact creature tokens
+P082a | Y | X spell spends lots of mana in one cast
+P082b | W | activation is not spent casting spells; only its cast counts
+P082c | Y | Treasure helps reach four mana spent
+P082d | Y | Treasures help reach expend 4
+C082 | wrong: - | missing: -
+P083a | Y | grants flying
+P083b | Y | grants flying
+C083 | wrong: - | missing: -
+P084a | Y | defender creature to sacrifice
+P084b | Y | defender creature to sacrifice
+P084c | N | no defender, can't be sacrificed to it
+P084d | N | no defender
+P084e | N | no defender
+P084f | N | no defender
+C084 | wrong: death-trigger, tokens, sacrifice-fodder | missing: untap effects
+P085a | Y | cheap permanent to sacrifice
+P085b | Y | token and Equipment, two permanents to sacrifice
+C085 | wrong: - | missing: Treasures or other cheap tokens to sacrifice
+P086a | Y | Goblin attacker triggers it
+P086b | Y | Orc triggers it
+P086c | N | not a Goblin or Orc
+P086d | N | not a Goblin or Orc
+C086 | wrong: attackers | missing: Orc Army amass cards
+P087a | Y | Merfolk to make unblockable
+P087b | Y | Merfolk synergy
+P087c | W | draw only off power-4 creatures entering
+P087d | Y | combat draw is a second card on your turn
+C087 | wrong: - | missing: -
+P088a | Y | untap triggers inspired
+P088b | Y | repeatable untap
+C088 | wrong: - | missing: -
+P089a | Y | colorless mana for deathtouch
+P089b | Y | colorless mana for deathtouch
+C089 | wrong: - | missing: -
+P090a | Y | small saboteur that rewards connecting
+P090b | Y | power-2 saboteur with big payoff
+C090 | wrong: - | missing: -
+P091a | Y | proliferates oil every noncreature spell
+P091b | Y | proliferate adds a lasting oil counter
+P091c | Y | instant made cheaper
+P091d | Y | sorcery made cheaper
+C091 | wrong: - | missing: -
+P092a | W | only fixes red and green
+P092b | Y | fetches any basic
+C092 | wrong: - | missing: -
+P093a | Y | artifact to sacrifice
+P093b | Y | artifact to sacrifice
+P093c | Y | Treasure every upkeep
+P093d | Y | Treasure to sacrifice
+C093 | wrong: - | missing: -
+P094a | Y | instant to cast on opponent's turn
+P094b | Y | instant to cast on opponent's turn
+C094 | wrong: - | missing: -
+P095a | Y | exiles cards, noting mana value
+P095b | Y | exiles a permanent, noting mana value
+P095c | Y | high mana value card exiled off top
+P095d | Y | high mana value card exiled off top
+C095 | wrong: - | missing: -
+P096a | Y | gain life attacking, then cast it
+P096b | Y | lifelink enables infusion
+C096 | wrong: - | missing: -
+P097a | Y | cheap instant to recast
+P097b | Y | sorcery to recast
+P097c | Y | repeatable discard puts spells in graveyard
+P097d | Y | loots spells into graveyard
+P097e | Y | mills five
+P097f | Y | puts cards into graveyard
+C097 | wrong: - | missing: -
+P098a | Y | rewards creatures dying
+P098b | Y | rewards sacrificing
+P098c | W | creature type rarely shared
+P098d | W | Walrus type rarely shared
+P098e | Y | three Mites of one type to sacrifice
+P098f | Y | two Mouse tokens to sacrifice
+C098 | wrong: - | missing: -
+P099a | Y | discard it, cast via disturb
+P099b | Y | discard it, flash it back
+P099c | Y | sacrifice triggers reanimation
+P099d | Y | rewards creatures dying
+P099e | W | Incubator is a creature only after paying to transform
+P099f | W | tokens only when creature cards leave graveyard
+C099 | wrong: - | missing: -
+P100a | Y | dredge card rewarded by milling
+P100b | N | discard drawback, no graveyard payoff
+P100c | Y | counts creature cards, flashback from graveyard
+P100d | Y | usable from graveyard after mill
+C100 | wrong: - | missing: -
+P101a | Y | Food sacrifice enables revolt
+P101b | Y | Food and sacrifice outlet
+P101c | Y | free sacrifice outlet
+P101d | Y | sacrifice outlet after attacking
+C101 | wrong: - | missing: Treasures or Clues to crack
+P102a | Y | repeatable discard into graveyard
+P102b | Y | discards and mills
+P102c | W | sorcery-speed outlet, minor setup
+P102d | W | free outlet, minor setup
+P102e | Y | mills three
+P102f | W | mills only after crafting
+C102 | wrong: sac-outlet | missing: big creatures to discard or mill
+P103a | Y | three cards to graveyard
+P103b | Y | mills two
+P103c | Y | repeatable loot
+P103d | W | one discard, rarely cast that way
+P103e | Y | mills four
+P103f | Y | mills two
+C103 | wrong: - | missing: -
+P104a | N | draws then discards same number, no net cards
+P104b | Y | draws many cards
+C104 | wrong: - | missing: -
+P105a | Y | makes Goblin tokens to sacrifice
+P105b | W | one Army token
+P105c | W | own death trigger needs power 4
+P105d | Y | dies into Incubator
+P105e | Y | repeatable Rat tokens with buyback
+P105f | Y | makes two Zombies
+C105 | wrong: - | missing: -
+P106a | Y | repeatable venture
+P106b | Y | ventures and rewards completion
+C106 | wrong: - | missing: -
+P107a | Y | artifact to spend Vibranium mana on
+P107b | Y | artifact spell for Vibranium mana
+C107 | wrong: - | missing: -
+P108a | Y | noncreature spell, four damage
+P108b | Y | noncreature battle spell
+P108c | Y | sorcery to replay from graveyard
+P108d | Y | instant to replay from graveyard
+C108 | wrong: - | missing: Equipment to replay from graveyard
+P109a | Y | artifact type for delirium
+P109b | Y | enchantment type, sacrifices itself
+P109c | Y | mills on damage
+P109d | Y | repeated loot fills graveyard
+P109e | Y | puts four cards into graveyard
+P109f | Y | repeatable mill
+C109 | wrong: - | missing: -
+P110a | Y | fodder that leaves Blood to sacrifice
+P110b | W | plain body to sacrifice
+P110c | Y | doomed tokens to sacrifice
+P110d | Y | two tokens to sacrifice
+P110e | Y | death value
+P110f | Y | death value
+C110 | wrong: - | missing: Treasures, Food or other cheap permanents to sacrifice
+P111a | W | one-shot discard; Dreamstealer gains nothing from it
+P111b | N | reveals hand, no discard
+P111c | Y | mills to set up eternalize
+P111d | Y | mills to set up eternalize
+P111e | Y | Blood discards it for eternalize
+P111f | Y | repeatable loot discards it
+C111 | wrong: opp-discard | missing: -
+P112a | W | Treasures have mana value 0
+P112b | W | Food is mana value 0; body is small
+P112c | Y | mana value 6 and dies into Incubator
+P112d | Y | cheap fodder with death value
+P112e | Y | artifact creature fodder
+P112f | Y | fodder that mills
+C112 | wrong: artifact-tokens | missing: high mana value creatures or artifacts to sacrifice
+P113a | Y | instant to flash back
+P113b | Y | instant to flash back
+P113c | Y | sorcery to flash back
+P113d | Y | sorcery to flash back
+P113e | W | protection from blue only
+P113f | Y | flier connects
+C113 | wrong: - | missing: -
+P114a | Y | two discards empty their hand
+P114b | W | takes one card once
+C114 | wrong: - | missing: -
+P115a | N | counters on lands; no counter payoff
+P115b | Y | rewards creatures with counters
+C115 | wrong: - | missing: payoffs for creature types (changeling)
+P116a | Y | crewing taps them
+P116b | Y | crewing taps them
+P116c | N | its tap ability doesn't tap Tui and La
+P116d | N | its tap ability doesn't tap Tui and La
+C116 | wrong: tap-ability | missing: untap effects
+P117a | Y | repeatable unblockable
+P117b | Y | unblockable attacker
+P117c | Y | skulk and discards creatures
+P117d | Y | Blood discards creature cards
+P117e | Y | big creature to reanimate
+P117f | Y | big creature to reanimate
+C117 | wrong: - | missing: -
+P118a | Y | untap triggers inspired
+P118b | Y | repeatable untap
+C118 | wrong: - | missing: -
+P119a | Y | copy repeats tap enters trigger
+P119b | Y | copy repeats card selection
+P119c | Y | artifact creature enters trigger to copy
+P119d | Y | copy makes another Hero token
+C119 | wrong: - | missing: -
+P120a | Y | returns your creature, makes a Soldier
+P120b | Y | returns your creature
+P120c | Y | enters trigger worth replaying
+P120d | Y | enters trigger worth replaying
+P120e | Y | strong enters trigger to replay
+P120f | Y | enters trigger worth replaying
+C120 | wrong: - | missing: -

@@ -122,7 +122,8 @@
   "attackers": "A creature that is attacking by turn three (mana value 3 or less with power 2 or more, or haste), or a card that makes two or more creature tokens (computed). Broad: never a theme by supply.",
   "hand-size": "Keeps a hand full (computed): no maximum hand size, or draws three or more cards at once. Light unless it lifts the maximum.",
   "opp-draw": "Makes an opponent draw (computed): \"each player draws\", \"target player draws\". Light unless it does so every turn.",
-  "graveyard-types": "Puts an unusual card type into your graveyard (computed): a noncreature artifact, enchantment, land, planeswalker or battle that sacrifices itself, cycles, or is a Saga."
+  "graveyard-types": "Puts an unusual card type into your graveyard (computed): a noncreature artifact, enchantment, land, planeswalker or battle that sacrifices itself, cycles, or is a Saga.",
+  "duplicate": "A second copy of a card already in the draft (computed, on the copy only): what cards that reward two cards of one name ask for."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -454,7 +455,8 @@
   "attackers",
   "hand-size",
   "opp-draw",
-  "graveyard-types"
+  "graveyard-types",
+  "duplicate"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -550,6 +552,7 @@
   "attackers": "cycle 020: about 230 payoffs share an attack clause and no need (tools/trigger_lines.mjs); the score panel of cycle 019 asked for \"a low-curve aggressive deck\"",
   "hand-size": "two taggers, cycle 020 (hand-size, big-hand), and 44 cards sharing the clause with no need",
   "opp-draw": "three taggers, cycle 020 (opp-draws)",
-  "graveyard-types": "three taggers, cycle 021 (as delirium), on Drag to the Roots: \"these need graveyard fillers that bin varied types\""
+  "graveyard-types": "three taggers, cycle 021 (as delirium), on Drag to the Roots: \"these need graveyard fillers that bin varied types\"",
+  "duplicate": "Alex, 19 Dec 2026: \"Harness the Storm and other cards that work around multiples (Like Pyromancer Ascension) should be supportable\""
  }
 }

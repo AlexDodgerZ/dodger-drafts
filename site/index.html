@@ -156,7 +156,7 @@ label.tog{display:flex;gap:6px;align-items:center;font-size:14px;color:var(--mut
   <aside><div id="pool"></div><div id="fb" class="fbp"></div></aside>
 </div>
 <script type="module">
-import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepareCards, explainOffer } from "./engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, buildDeck, prepareCards, explainOffer, cardFromId } from "./engine.js";
 {
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
@@ -547,7 +547,7 @@ function logCards(log) {
   const parts = log.split("~"), head = parts[0].split("."), picks = parts.slice(1).filter((p) => !/^[SB]/.test(p));
   const ids = picks.flatMap((p) => { const [h, ...x] = p.split("."); return x.slice(+h[0] * 3, +h[0] * 3 + 3); });
   const sidePart = parts.find((p) => p.startsWith("S"));
-  return { seed: +head[1], picks: [parts[0], ...picks].join("~"), pool: ids.map((id) => BY_ID.get(id)).filter(Boolean), missing: ids.filter((id) => !BY_ID.has(id)).length, side: sidePart ? sidePart.split(".").slice(1) : [] };
+  return { seed: +head[1], picks: [parts[0], ...picks].join("~"), pool: ids.map((id) => { const c = cardFromId(BY_ID, id); if (c && !BY_ID.has(c.id)) BY_ID.set(c.id, c); return c; }).filter(Boolean), missing: ids.filter((id) => !cardFromId(BY_ID, id)).length, side: sidePart ? sidePart.split(".").slice(1) : [] };
 }
 function saveDraft(force) {
   if (!st || !isDone(st) || (st.logPicks && !st.draftId && !force)) return;
@@ -658,7 +658,7 @@ function renderDeck() {
 
 // Every offer is built for the main deck: the cards in the sideboard at the moment a bundle is taken do not steer the next
 // offer (colors, themes, what the cards ask for, curve). The offer already on the table never changes.
-function deal() { st.bench = new Set(side); return nextOffer(st); }
+function deal() { st.bench = new Set(side); const o = nextOffer(st); for (const b of o.bundles) for (const c of b.cards) if (!BY_ID.has(c.id)) BY_ID.set(c.id, c); return o; } // a second copy of a card is made when it is offered
 function start(seed) {
   const recent = new Set(store.get("bd-recent", []).flat());
   st = createDraft(CARDS, seed, {}, recent);

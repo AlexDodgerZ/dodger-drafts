@@ -1,0 +1,357 @@
+P001a | Y | proliferate adds a charge counter, changing which mana value it hits
+P001b | Y | repeatable counter addition on target permanent works on charge counters
+P001c | Y | any-color mana raises sunburst count
+P001d | Y | any-color mana raises sunburst count
+C001 | wrong: - | missing: -
+P002a | Y | discards put artifact or creature cards into the graveyard for Mairsil
+P002b | W | loot only when another creature dies
+P002c | Y | repeatable self-mill fills graveyard with cage targets
+P002d | Y | mills two of your own cards
+P002e | Y | creature card with a usable activated ability to cage
+P002f | Y | creature card with a tap activated ability to cage
+C002 | wrong: - | missing: artifact cards with strong activated abilities
+P003a | Y | creature with defender gains exalted
+P003b | Y | creature with defender gains exalted
+P003c | Y | one-mana instant helps cast a second spell
+P003d | Y | one-mana instant helps cast a second spell
+C003 | wrong: - | missing: -
+P004a | Y | hasty trampler can hit the turn it enters
+P004b | Y | gives trample to red attackers so hasty creatures connect
+P004c | Y | haste itself and grants haste to new creatures
+P004d | N | stolen creature did not enter this turn; captor lacks haste
+P004e | N | enters trigger irrelevant; no haste so it cannot hit that turn
+P004f | N | enters trigger irrelevant; no haste so it cannot hit that turn
+C004 | wrong: etb | missing: ways to give creatures haste
+P005a | W | one-shot scry; must be cast after combat to untap Legolas
+P005b | N | upkeep scry happens when Legolas is already untapped
+P005c | Y | kills an opposing creature for a counter
+P005d | Y | fight kills an opposing creature
+C005 | wrong: - | missing: instant-speed or post-combat scry
+P006a | N | Memnite's text asks for nothing
+P006b | N | Memnite's text asks for nothing
+C006 | wrong: artifacts | missing: -
+P007a | Y | 1/3 survives the 2 damage
+P007b | Y | 4/5 survives the 2 damage
+C007 | wrong: - | missing: creatures that benefit from being damaged
+P008a | Y | repeatable discard fills the graveyard for escape
+P008b | Y | discards two cards per use
+P008c | Y | can repeatedly mill yourself
+P008d | Y | mills five of your own cards
+C008 | wrong: - | missing: -
+P009a | W | draws two after combat, too late for that turn's attack
+P009b | Y | repeatable draw on your turn makes the second draw
+P009c | Y | death leaves a token, good sacrifice fodder
+P009d | Y | dying leaves a Zombie token
+P009e | N | tokens only on a nine-loyalty ultimate
+P009f | Y | dies into two tokens, fodder for more sacrifices
+C009 | wrong: - | missing: cheap card draw on your own turn
+P010a | Y | Aura lowers enchantment costs and goes on own creature
+P010b | Y | Aura that targets own creature
+P010c | N | no counters, Equipment or Auras at all
+P010d | Y | Aura on own creature, counts for affinity
+P010e | Y | Aura counts for affinity though it goes on opponents
+P010f | Y | Aura counts for affinity though it goes on opponents
+C010 | wrong: - | missing: ways to put +1/+1 counters on my creatures
+P011a | Y | Equipment gets a Germ on entering
+P011b | Y | cheap Equipment gets a Germ on entering
+P011c | Y | Phyrexian gets the anthem
+P011d | Y | Phyrexian gets the anthem
+C011 | wrong: - | missing: -
+P012a | Y | repeatedly exiles creature cards from the graveyard
+P012b | Y | escape removes itself and other cards from the graveyard
+P012c | Y | exiles itself from the graveyard
+P012d | Y | returns itself from the graveyard repeatedly
+P012e | Y | reanimates a creature card
+P012f | W | one card moved, oddly, from graveyard to library
+C012 | wrong: - | missing: -
+P013a | W | Treasure only off four-mana noncreature spells
+P013b | W | Treasure only when attacking with big creatures
+P013c | Y | repeatable unblockable lets it connect
+P013d | Y | Equipment makes it unblockable
+P013e | Y | discard it to pump, then flash it back
+P013f | Y | flashback and unblockable both fit
+C013 | wrong: - | missing: -
+P014a | Y | Servo token to sacrifice for kicker
+P014b | Y | itself an artifact and makes artifact tokens
+P014c | W | temporary token could be sacrificed in response
+P014d | W | temporary tokens can be sacrificed before end step
+P014e | W | Treasure only when nontoken creatures die
+P014f | Y | artifact creature to sacrifice that leaves a Treasure
+C014 | wrong: - | missing: creatures with death triggers
+P015a | Y | crewing taps Hateflayer to enable the untap cost
+P015b | Y | crew 1 taps Hateflayer
+C015 | wrong: - | missing: -
+P016a | Y | sacrifice outlet triggers the land search
+P016b | Y | sacrifices a creature each attack
+C016 | wrong: - | missing: -
+P017a | Y | noncreature instant pumps it
+P017b | Y | noncreature sorcery twice with flashback
+C017 | wrong: - | missing: -
+P018a | Y | enchantment triggers prowess
+P018b | Y | sorcery triggers prowess
+P018c | W | equip cost is a small sorcery-speed sink
+P018d | Y | repeatable mana activations use extra red
+C018 | wrong: - | missing: -
+P019a | Y | snow permanent
+P019b | Y | snow permanent
+P019c | Y | snow permanent
+P019d | Y | snow permanent
+C019 | wrong: - | missing: -
+P020a | Y | cheap creature with death value to sacrifice
+P020b | Y | death trigger makes it good fodder
+P020c | Y | two tokens to sacrifice
+P020d | Y | cheap fodder with death value
+P020e | N | Equipment, not a creature; token only if a Human dies
+P020f | Y | makes Mite tokens to sacrifice
+C020 | wrong: - | missing: -
+P121a | W | ability sacrifices it, so untap rarely matters
+P121b | W | sorcery-speed tap ability can be reused once
+C121 | wrong: - | missing: artifacts worth turning into creatures
+P122a | W | echo discard puts one card in the graveyard
+P122b | Y | discards two, fills graveyard
+P122c | Y | self-mill finds creature targets
+P122d | Y | puts several cards into graveyard
+P122e | Y | cheap creature to reanimate
+P122f | Y | cheap creature with death value to reanimate
+C122 | wrong: - | missing: cheap creatures with strong enters abilities
+P123a | W | one-shot seven-mana sink
+P123b | W | sink limited by its two counters
+C123 | wrong: - | missing: creatures with power 4 or more
+P124a | Y | +2 power doubled by double strike
+P124b | Y | +2/+2 on a double striker
+P124c | Y | flying and +2/+2 on a double striker
+P124d | W | one blocker removed, conditionally
+C124 | wrong: - | missing: pump spells
+P125a | Y | gives flying to connect
+P125b | Y | gives flying to connect
+P125c | N | nothing to do with graveyards
+P125d | W | its ability only works from the graveyard, useless to Rex
+C125 | wrong: - | missing: creature cards with strong activated abilities
+P126a | Y | any-color mana source
+P126b | Y | any-color mana source
+P126c | W | one Treasure
+P126d | W | single use any-color mana
+P126e | N | Jodah's exile is not helped by scry
+P126f | N | Jodah's exile is not helped by scry
+C126 | wrong: top-manipulation | missing: legendary creatures and spells
+P127a | Y | Equipment for free equip on Knights
+P127b | Y | Equipment, double strike on a Knight
+P127c | W | makes two of its three colors
+P127d | Y | any-color mana
+P127e | Y | Knight
+P127f | Y | Knight
+C127 | wrong: - | missing: -
+P128a | Y | the meld partner
+C128 | wrong: - | missing: -
+P129a | Y | changeling counts as Halfling
+P129b | Y | changeling counts as Halfling
+P129c | Y | X spell soaks up the mana
+P129d | W | one-shot four-mana sink
+C129 | wrong: - | missing: -
+P130a | Y | makes an Army token to sacrifice
+P130b | Y | two tokens and an enchantment to sacrifice
+P130c | Y | Germ token to sacrifice
+P130d | Y | makes many Zombie tokens
+P130e | Y | rewards creatures dying
+P130f | Y | rewards sacrificing creatures
+C130 | wrong: - | missing: enchantments worth sacrificing, like spent Sagas
+P131a | Y | counters a spell for Guile to steal
+P131b | W | counters only with seven Merfolk
+C131 | wrong: - | missing: -
+P132a | W | gains only 1 life, needs 3
+P132b | W | lifelink on one creature once
+P132c | N | opponent discards, not you
+P132d | Y | discards your cards repeatedly
+P132e | Y | mills your own cards
+P132f | Y | mills three of your own cards
+C132 | wrong: - | missing: gaining 3 or more life in one turn
+P133a | Y | sacrifice outlet
+P133b | Y | repeatable sacrifice outlet
+P133c | Y | fetches basics for a three-color deck
+P133d | W | fixes only red and green of Korvold's colors
+P133e | Y | repeatable token maker to sacrifice
+P133f | Y | two Knight tokens to sacrifice
+C133 | wrong: - | missing: Treasures and other permanent tokens to sacrifice
+P134a | Y | card leaves a graveyard
+P134b | Y | returns a creature card from your graveyard
+P134c | Y | unearth makes a card leave the graveyard
+P134d | Y | reanimates a creature
+P134e | Y | exiles a creature card from graveyard
+P134f | Y | repeatable graveyard exile
+C134 | wrong: - | missing: -
+P135a | W | earthbend only with enough Lessons
+P135b | Y | makes land creatures
+C135 | wrong: - | missing: -
+P136a | W | one loot only at max speed
+P136b | Y | repeatable discard fills graveyard
+P136c | Y | mills three of your cards
+P136d | Y | puts two cards into graveyard
+P136e | W | optional one-card rummage on death
+P136f | Y | repeatable discard
+C136 | wrong: - | missing: -
+P137a | Y | enters with counters, gets reach
+P137b | Y | puts counters on creatures
+C137 | wrong: - | missing: -
+P138a | Y | puts counter on Star Pupil
+P138b | W | counters only off Spacecraft spells
+P138c | Y | sacrifice outlet
+P138d | Y | sacrifice outlet
+C138 | wrong: - | missing: -
+P139a | Y | tempts the Ring
+P139b | Y | tempts the Ring
+C139 | wrong: - | missing: legendary creatures to search for
+P140a | Y | repeatable scry
+P140b | Y | scry X
+P140c | Y | any-color mana
+P140d | W | Treasure only conditionally at chapter IV
+P140e | W | one token copy on death
+P140f | W | one temporary token per attack
+C140 | wrong: - | missing: surveil cards
+P141a | W | one draw per activation; needs two in a turn
+P141b | W | opponent draws X only on combat damage
+P141c | Y | discard puts it in the graveyard
+P141d | N | opponent discards, not you
+P141e | N | another graveyard card adds nothing to this
+P141f | N | another graveyard card adds nothing to this
+C141 | wrong: graveyard-ability | missing: effects that make the opponent draw cards
+P142a | Y | changeling is a Lhurgoyf
+P142b | Y | changeling Lhurgoyf, unblockable
+P142c | Y | trample helps connect
+P142d | Y | trample helps connect
+P142e | Y | discard puts Lhurgoyf cards in graveyard
+P142f | Y | discard a Lhurgoyf card
+C142 | wrong: - | missing: varied card types in graveyard for Tarmogoyf tokens
+P143a | Y | extra land drop
+P143b | Y | puts a land onto battlefield
+C143 | wrong: - | missing: -
+P144a | Y | creature with death value to sacrifice
+P144b | Y | leaves a token when it dies
+P144c | Y | Ring payoff
+P144d | Y | tempts the Ring
+P144e | Y | discard puts Gollum in graveyard
+P144f | Y | repeatable discard
+C144 | wrong: - | missing: ways to sacrifice Gollum himself
+P145a | Y | Aura on own creature
+P145b | W | Aura shrinks non-Vampires
+C145 | wrong: - | missing: -
+P146a | Y | token plus death payoff
+P146b | Y | sacrifice payoff
+P146c | Y | death trigger fodder
+P146d | Y | death trigger fodder
+P146e | Y | leaves counters behind
+P146f | Y | makes many tokens
+C146 | wrong: - | missing: -
+P147a | Y | Goblin
+P147b | Y | Goblin
+P147c | Y | Goblin with tokens and a team pump
+P147d | W | one pump helps reach six power
+C147 | wrong: - | missing: -
+P148a | Y | toughness greater than power
+P148b | Y | toughness greater than power
+P148c | W | Army token only on excess damage
+P148d | W | tokens only when damaged
+P148e | Y | returns after death
+P148f | Y | death trigger fodder
+C148 | wrong: - | missing: -
+P149a | W | a Human, not tied to any tribe
+P149b | N | random creature type
+C149 | wrong: - | missing: lots of creatures sharing a creature type
+P150a | Y | defender
+P150b | Y | defender
+C150 | wrong: - | missing: -
+P151a | W | discard only after three oil counters
+P151b | Y | discards to empty hand
+P151c | Y | hellbent payoff
+P151d | Y | hellbent payoff
+P151e | Y | changeling is a Sliver
+P151f | Y | Sliver
+C151 | wrong: - | missing: cheap cards to empty the hand
+P152a | Y | puts counter on target creature
+P152b | Y | puts counter on a modified creature like Oak
+P152c | W | conditional one-shot proliferate
+P152d | Y | repeatable proliferate
+C152 | wrong: - | missing: -
+P153a | Y | taps the Faerie Rogue
+P153b | Y | saddle taps creatures
+C153 | wrong: - | missing: -
+C154 | wrong: - | missing: -
+P155a | Y | flier connects
+P155b | N | not evasive itself
+P155c | Y | gives flying
+P155d | Y | gives flying and haste
+C155 | wrong: - | missing: -
+P156a | N | no life paid
+P156b | N | no life paid
+P156c | N | life paid for a spell, not an ability
+P156d | Y | pay-life ability to copy
+C156 | wrong: - | missing: activated abilities that cost life
+P157a | Y | counters to double
+P157b | Y | counter on itself
+P157c | Y | puts cards into graveyard
+P157d | Y | repeatable self-mill
+P157e | W | loot only on combat damage
+P157f | W | loot only on combat damage
+C157 | wrong: - | missing: -
+P158a | Y | spell targeting own Spirit
+P158b | Y | Aura targeting own Spirit
+P158c | Y | Spirit
+P158d | W | Spirit tokens only on death
+C158 | wrong: - | missing: -
+P159a | Y | enters trigger to rebuy
+P159b | Y | enters trigger to rebuy
+P159c | Y | enters trigger to rebuy
+P159d | Y | enters trigger to rebuy
+C159 | wrong: - | missing: -
+P160a | W | one Treasure
+P160b | Y | any-color mana
+P160c | Y | sacrifice outlet
+P160d | Y | sacrifice outlet
+C160 | wrong: - | missing: -
+P161a | N | no graveyard use
+P161b | N | fills graveyard rather than using it
+P161c | Y | returns itself from graveyard
+P161d | N | mayhem needs discard, not mill
+C161 | wrong: graveyard | missing: many creature cards in the deck; reanimation payoffs
+P162a | W | Thopter only after death
+P162b | Y | flier
+C162 | wrong: - | missing: -
+P163a | Y | toxic creature
+P163b | Y | toxic creature
+C163 | wrong: - | missing: -
+P164a | W | token only on second draw
+P164b | Y | token for sacrifice
+P164c | Y | sacrifice outlet
+P164d | Y | sacrifice outlet
+P164e | N | card does not want counters
+P164f | N | card does not want counters
+C164 | wrong: counters | missing: -
+P165a | Y | sacrifice triggers leaves
+P165b | Y | sacrifice outlet
+P165c | Y | fills graveyard
+P165d | Y | can mill yourself
+P165e | W | surveil 1 per turn
+P165f | W | one-card self-mill per legend
+C165 | wrong: - | missing: -
+P166a | W | modest aggressive body
+P166b | W | no attack-focused text
+P166c | Y | Warrior
+P166d | Y | Warrior
+P166e | Y | token maker fodder
+P166f | Y | token maker fodder
+C166 | wrong: - | missing: -
+P167a | Y | death trigger fodder
+P167b | Y | death trigger fodder
+P167c | Y | tokens to sacrifice
+P167d | Y | death trigger fodder
+C167 | wrong: - | missing: ways to sacrifice enchantments
+P168a | Y | any-color mana
+P168b | Y | any-color mana
+C168 | wrong: - | missing: -
+P169a | Y | distributes counters
+P169b | Y | enters with counters
+P169c | Y | proliferate
+P169d | W | conditional one-shot proliferate
+C169 | wrong: - | missing: -
+P170a | W | untap mana creature for a little mana
+P170b | W | untap mana creature for one mana
+C170 | wrong: - | missing: -

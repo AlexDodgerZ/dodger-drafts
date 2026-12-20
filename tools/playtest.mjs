@@ -10,7 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { execSync } from "node:child_process";
-import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, supportFraction, buildDeck, bundleValue, prepareCards } from "../engine/engine.js";
+import { createDraft, nextOffer, pickBundle, isDone, profile, effValue, supportFraction, buildDeck, bundleValue, prepareCards, duplicateOf as E_duplicateOf } from "../engine/engine.js";
 
 const root = new URL("..", import.meta.url).pathname;
 const args = process.argv.slice(2);
@@ -31,14 +31,14 @@ function loadCards() {
 }
 const cards = loadCards();
 const one = (s) => (s || "").replace(/\n/g, " / ");
-const line = (c) => `${c.name} ${c.cost || ""} — ${c.type}${c.pt && c.pt[0] != null ? ` — ${c.pt[0]}/${c.pt[1]}` : ""} [${c.rarity}]`;
+const line = (c) => `${c.name} ${c.cost || ""} — ${c.type}${c.pt && c.pt[0] != null ? ` — ${c.pt[0]}/${c.pt[1]}` : ""} [${c.rarity}]${c.offc ? " | off-color cost: " + c.offc.join("") : ""}${c.dup ? " | a second copy" : ""}`;
 const blind = (c, k) => `  ${k}. ${line(c)}\n     ${one(c.text) || "(no rules text)"}`;
 const tags = (c) => `${c.pu}${c.ps > c.pu ? "→" + c.ps : ""} | is: ${c.enables.join(", ") || "-"} | roles: ${c.roles.join(", ") || "-"} | needs: ${c.requires.join(", ") || "-"}`;
 
 if (cmd === "log") {
   const parts = a1.replace(/`/g, "").split("~");
   const [, seed, ver] = parts[0].split(".");
-  const find = (id) => cards.find((c) => c.id.startsWith(id)) || { name: "?" + id, pu: 0, ps: 0, enables: [], roles: [], requires: [], cost: "", type: "?", rarity: "?" };
+  const find = (id) => cards.find((c) => c.id.startsWith(id)) || (/_\d+$/.test(id) && cards.find((c) => c.id.startsWith(id.replace(/_\d+$/, ""))) ? E_duplicateOf(cards.find((c) => c.id.startsWith(id.replace(/_\d+$/, "")))) : null) || { name: "?" + id, pu: 0, ps: 0, enables: [], roles: [], requires: [], cost: "", type: "?", rarity: "?" };
   const STYLE = { s: "spike", p: "package", t: "toolkit", f: "flex", x: "splash", 3: "tri", o: "?" };
   console.log(`Draft log: seed ${seed}, site version ${ver}. Tags and scores shown are today's, not necessarily the version the player saw.`);
   const pool = [];

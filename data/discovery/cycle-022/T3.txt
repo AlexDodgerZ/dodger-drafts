@@ -1,0 +1,305 @@
+== Faerie Artisans
+is: clone, artifact-tokens, fliers, evasion
+needs: -
+new: clone = makes a copy of a creature or permanent already on the battlefield (as a token or as itself entering as a copy); sources: text "copy of" + "creature"/"artifact" on a permanent or spell, "enter as a copy"; use: etb creatures and creatures with counters are what clones want to copy, and clones go with etb/blink decks like with like
+why: Copies the opponent's creatures as artifact tokens, so it gives artifact count for free; it depends on the opponent's plays, not your deck.
+
+== Dauntless Dismantler
+is: removal, sweeper, high-toughness, targets-opponent
+needs: -
+why: An early wall that taxes artifact decks and becomes a one-sided artifact sweeper later; a sideboard-style hate card with an X sink.
+
+== Noble Ox
+is: fog, flash, high-toughness
+needs: -
+new: fog = stops or blunts an opponent's attack for a turn or more: prevent combat damage, "can't attack you unless", mass-block, forced blocks; sources: text "prevent all combat damage", "can't attack you", "become blocked by", attack taxes; use: control and alt-wincon decks (Azor's Elocutors, slow engines) want a few; parent idea for pillow-fort
+why: A surprise blocker that absorbs a whole alpha strike; a defensive control card.
+
+== Enlightened Maniac
+is: tokens, etb, attackers
+needs: -
+why: Two bodies for four mana; plain value, decent with blink.
+
+== Conqueror's Pledge
+is: tokens, wincon, kicker, attackers, sacrifice-fodder
+needs: buff
+why: Six (or twelve) 1/1s is a go-wide army; an anthem turns it into a game-ender.
+
+== Highspire Bell-Ringer
+is: fliers, evasion, high-toughness
+needs: second-spell
+why: Rewards casting two spells a turn, which wants cheap instants and sorceries.
+
+== Tomik, Distinguished Advokist
+is: fliers, evasion, legendary
+needs: -
+why: A cheap 2/3 flier; its land text is a hate piece against land-recursion that rarely matters in limited.
+
+== Bold Plagiarist
+is: counters
+needs: -
+why: Only grows when the opponent uses counters; it reads the opponent's deck, not yours, so it is a plain flash body with an upside.
+
+== Pathbreaker Wurm
+is: evasion-granting, big-creatures, trample
+needs: creatures
+why: Soulbond wants another creature to pair with; giving trample to a big partner is the payoff.
+
+== Spectral Gateguards
+is: high-toughness, vigilance
+needs: creatures
+why: Soulbond vigilance: wants an attacker to pair with so it can attack and still block.
+
+== Sphere Grid
+is: counters, counter-giver, buff
+needs: evasion, has:creature+counters
+why: Saboteur-style engine that grows creatures that connect; best with evasive creatures and with creatures that already carry +1/+1 counters for the reach/trample half.
+
+== Tragic Arrogance
+is: sweeper, removal, interaction
+needs: -
+why: A one-sided-ish wrath where you pick what everyone keeps; strongest when you have fewer, better permanents than the opponent.
+
+== Land Tax
+is: card-advantage, ramp
+needs: landfall
+new: lands-matter = rewards or depends on having many lands in hand or play (Land Tax, landfall, land-count payoffs); sources: judgment, or "basic land cards" + "put them into your hand"; use: Land Tax fills the hand with lands, which landfall, discard-a-land and cycling-a-land cards want
+why: Draws three lands a turn when behind, which thins the deck and feeds landfall and discard outlets.
+
+== Oblivion's Hunger
+is: combat-trick, heroic, extra-draw
+needs: has:creature+counters
+why: A cheap protection spell that draws only if the creature has a +1/+1 counter; it wants a counters deck.
+
+== Ominous Harvest
+is: extra-draw, drain
+needs: sac-outlet, sacrifice-fodder
+new: permanents-to-graveyard = rewards many permanents going to the graveyard in one turn (gravestorm, "for each creature that died this turn", morbid count); sources: "put into a graveyard from the battlefield this turn", "died this turn"; use: wants sac-outlets and fodder, like death-payoff but counted per turn
+why: Gravestorm makes it one card per permanent that hit the graveyard this turn, so it needs a sacrifice outlet and cheap fodder to be more than a bad Night's Whisper.
+
+== Zodiac Tiger
+is: evasion
+needs: -
+why: A plain 3/4; forestwalk depends on the opponent's lands.
+
+== Suppressor Skyguard
+is: fliers, evasion, high-toughness, multiplayer-only
+needs: -
+new: multiplayer-only = text that does nothing in a two-player game (another opponent who isn't attacked, choose two players other than you, goad-only effects); sources: "another opponent", "each other opponent", "if that player has another opponent"; use: the engine should read such text as blank in a 1v1 draft and score the card as its body
+why: The protection clause never triggers in 1v1; it is a 2/4 flier for four.
+
+== Jugan, the Rising Star
+is: fliers, evasion, death-trigger, counter-giver, counters, big-creatures, wincon
+needs: -
+why: A big flier that leaves five counters behind; good with sacrifice outlets but fine alone.
+
+== Azor's Elocutors
+is: wincon, high-toughness
+needs: fog
+why: An alternative win that loses counters to any damage, so it wants a deck that stops damage: fogs, blockers, pillow-fort effects, removal.
+
+== Gearsmith Guardian
+is: -
+needs: has:creature+blue
+why: A colorless body that wants one blue creature on the battlefield; a light need.
+
+== Lotleth Giant
+is: drain, burn, etb, big-creatures
+needs: has:creature+graveyard
+why: Its damage counts creature cards in your graveyard, so it wants self-mill and creatures dying.
+
+== Sower of Discord
+is: fliers, evasion, big-creatures, multiplayer-only
+needs: -
+why: In 1v1 the two chosen players are you and the opponent, so the trigger is symmetrical and mostly blank; the card is a 6/6 flier for six.
+
+== Orzhov Advokist
+is: counter-giver, counters, fog, high-toughness
+needs: -
+why: Puts two counters on your creature each upkeep; the opponent either lets you grow or grows themselves and can't attack you.
+
+== Pressure Point
+is: tapper, extra-draw, interaction
+needs: -
+why: A cantrip tap; filler.
+
+== Leafdrake Roost
+is: tokens, fliers, auras, mana-sink, wincon
+needs: -
+why: Turns a land into a repeatable flying-token factory; a slow engine that wins long games.
+
+== Icingdeath, Frost Tyrant
+is: fliers, evasion, vigilance, death-trigger, equipment, legendary
+needs: -
+why: Efficient flier that leaves an Equipment behind; good sac-outlet target.
+
+== Swindler's Scheme
+is: counterspell, interaction
+needs: -
+why: Random counter that depends on matching card types; low reliability, nothing to build around.
+
+== Proctor of Potential
+is: top-manipulation, graveyard-ability, recursion
+needs: creatures, tokens
+why: Surveils for each creature entering, then returns itself; wants many creature entries, token makers best.
+
+== Athreos, God of Passage
+is: recursion, indestructible, death-payoff
+needs: devotion-W, devotion-B, sacrifice-fodder
+why: Returns your dying creatures to hand, best with sacrifice fodder and etb creatures; needs white and black devotion to become a creature.
+
+== Sharkey, Tyrant of the Shire
+is: -
+needs: -
+why: Its ability steals opposing land abilities, which depends entirely on the opponent's utility lands; a 2/4 body in limited.
+
+== Spindrift Drake
+is: fliers, evasion, upkeep-cost
+needs: -
+new: upkeep-cost = a permanent that must be paid for or sacrificed each upkeep (echo, cumulative upkeep, "sacrifice unless you pay/discard"); sources: "at the beginning of your upkeep, sacrifice ... unless"; use: these are sacrifice-fodder/death-trigger fuel and feed death-payoff, and decks don't want many of them at once
+why: A one-mana 2/1 flier with an ongoing tax; aggressive filler.
+
+== Augur il-Vec
+is: evasion, lifegain, sac-outlet, high-toughness
+needs: -
+why: Shadow blocker that sacrifices itself for life; defensive filler.
+
+== Myojin of Seeing Winds
+is: card-advantage, extra-draw, hand-size, indestructible, legendary
+needs: tokens
+why: Draws one card per permanent you control, so it wants a board of many permanents; ten mana makes it a ramp-deck finisher.
+
+== Everybody Lives!
+is: fog, combat-trick
+needs: -
+why: A symmetrical fog-plus-protection that can save a game from a lethal turn or a sweeper.
+
+== Memory Vessel
+is: card-advantage, cast-from-exile
+needs: ramp
+why: Gives both players seven cards for a turn; best when you have more mana than the opponent to use them.
+
+== Retriever Phoenix
+is: fliers, evasion, haste, learn, graveyard-ability, recursion
+needs: learn, lessons
+why: Comes back whenever you would learn again, so it wants other learn cards; also a rummage on entry.
+
+== Hero of the Games
+is: buff
+needs: heroic
+why: Pumps the team when you target it, so it wants cheap spells and abilities that target your own creature.
+
+== Vampire Spawn
+is: drain, lifegain, etb
+needs: -
+why: A body with a drain; good with blink.
+
+== Inventive Wingsmith
+is: evasion, high-toughness
+needs: flash
+why: Gains flying if you pass a turn without casting from hand, so it likes instants held up, flash, and cast-from-exile.
+
+== Forbidding Spirit
+is: fog, etb
+needs: -
+why: A 3/3 that taxes the opponent's attack for a turn; better with blink.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts
+why: Grows with each creature and artifact you have; a go-wide or artifact deck makes it big.
+
+== Gaius van Baelsar
+is: removal, kill, etb, interaction
+needs: tokens
+why: A modal edict; you want to keep tokens around so the nontoken edict is one-sided, or have no enchantments.
+
+== Vivien's Arkbow
+is: mana-sink, discard, card-advantage
+needs: creatures, ramp
+why: Puts creatures straight into play with X; a creature-heavy deck with spare mana gets the most from it.
+
+== Bitter Feud
+is: buff, burn
+needs: burn
+why: Doubles damage between you and the opponent; an aggressive deck with burn wants it.
+
+== Abiding Grace
+is: lifegain, recursion, reanimation
+needs: has:creature+mv=1
+why: Returns a one-drop creature every turn, so it wants several mana value 1 creatures, sacrifice fodder best.
+
+== Blightbeetle
+is: protection
+needs: -
+why: A hate piece against green and counters; filler 1/1.
+
+== Netherborn Phalanx
+is: drain, etb, tutor
+needs: -
+why: A drain body that can transmute into any six-drop; flexible.
+
+== Hope-Ender Coatl
+is: counterspell, flash, fliers, evasion, colorless
+needs: -
+why: Flash flier with a small tax counter; tempo filler.
+
+== Dragonfly Suit
+is: fliers
+needs: creatures
+why: A crew 1 Vehicle that any small creature can drive.
+
+== Master of Diversion
+is: tapper, attack-trigger, interaction, targeted-ability
+needs: -
+why: Taps a blocker each attack; aggro filler.
+
+== Sulfuric Vortex
+is: drain, burn, wincon
+needs: attackers
+why: Symmetrical damage each turn that shuts off lifegain; only good in a fast aggressive deck.
+
+== Rathi Dragon
+is: fliers, evasion, big-creatures
+needs: has:land+mountain
+why: Needs two Mountains to sacrifice, so it wants a heavy red mana base.
+
+== Dominion Saboteur
+is: clone, counters
+needs: -
+why: A clone that also copies counters; works off either player's board.
+
+== Goblin Patrol
+is: attackers, upkeep-cost
+needs: -
+why: A two-mana 2/1 split over two turns; aggro filler.
+
+== Mardu Skullhunter
+is: opp-discard, etb, interaction
+needs: -
+why: A two-drop with a discard rider if you attacked; aggro filler.
+
+== Zhao Zilong, Tiger General
+is: evasion, legendary
+needs: -
+why: Horsemanship makes it unblockable in practice; a steady evasive attacker.
+
+== Reaper of Flight Moonsilver
+is: fliers, evasion, sac-outlet
+needs: graveyard-types, sacrifice-fodder
+why: Delirium sacrifice outlet; wants several card types in the graveyard and cheap fodder.
+
+== Hidden Spider
+is: -
+needs: -
+why: Only becomes a creature if the opponent casts a flier; a sideboard card.
+
+== Warp World
+is: -
+needs: tokens, etb
+why: Reshuffles every permanent; best when you have many more permanents than the opponent (tokens count to the number revealed) and etb creatures.
+
+== Razormane Masticore
+is: removal, kill, upkeep-cost, big-creatures, first-strike, interaction
+needs: discard
+why: Kills a creature each turn but needs a card to discard each upkeep; cards that refill the hand or want discard keep it running.

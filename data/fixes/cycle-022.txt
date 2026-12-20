@@ -1,0 +1,85 @@
+# Cycle 022. Alex, 19 Dec 2026: cards that work around multiples "should be supportable" (Harness the Storm, Pyromancer
+# Ascension, Frostpyre Arcanist). The need is a second copy (`duplicate`) of a card of the kind each one names.
+Pyromancer Ascension | supn=2 needs-=graveyard needs+=has:instant|sorcery+duplicate | Alex: it counts instants and sorceries with the same name as a card in your graveyard
+Harness the Storm | ps=4 supn=2 needs+=has:instant|sorcery+duplicate | Alex: it recasts a card with the same name from your graveyard
+Frostpyre Arcanist | supn=1 needs+=has:instant|sorcery+duplicate | Alex: it fetches an instant or sorcery with the same name as a card in your graveyard
+Bloodbond March | supn=2 ps=4 needs=has:creature+duplicate | the same kind: it returns cards with the same name as a creature spell you cast (the panel's 1/1 in cycle 021 assumed no pool can hold two)
+Remembrance | supn=2 ps=4 needs+=has:creature+duplicate | the same kind: it fetches a card with the same name as a creature of yours that died
+Mask of the Mimic | supn=2 needs+=has:creature+duplicate | the same kind
+Echoing Return | supn=2 needs+=has:creature+duplicate | the same kind
+March of Burgeoning Life | supn=2 ps=4 needs+=has:creature+duplicate | the same kind
+Mirror Box | supn=2 needs+=has:creature+duplicate | the same kind: +1/+1 for each other creature you control with the same name
+Mishra, Artificer Prodigy | supn=2 needs+=has:artifact+duplicate | the same kind
+Sphinx of the Chimes | supn=2 ps=7 needs+=has:card+duplicate | the same kind: discard two nonland cards with the same name, draw four
+Chrome Replicator | supn=2 ps=5 needs+=has:permanent+duplicate | the same kind
+Clarion Ultimatum | supn=2 ps=4 needs+=has:permanent+duplicate | the same kind
+# Score panels, cycle 022 (two sheets of 100, three panelists each, blind; a move needs a median 2 away or all three agreeing on 1). Needs the cards already had are kept.
+Futurist Sentinel | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 3/4); queued because: annotator marked low confidence
+Chatzuk, Mighty Guitarist | pu=4 ps=4 | panel: 2/4 4/5 4/5 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'creatures'
+Q, Stacking the Deck | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/5); queued because: annotator marked low confidence
+Xira Arien | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Giant Opportunity | pu=2 ps=6 | panel: 2/5 2/6 2/5 (was 3/6); queued because: critic C03: 'You may sacrifice two Foods. If you do, create a 7/7 green Giant' : with two Foods (Courier, Witchstalker, Trufflesnout, Neelix in pool) it is a 3-mana 7/7, a piece-type payoff; 3->4 compresses it. Its 'lifegain' need is wrong: it supplies Food/lifegain, it asks for Food only.
+Ironshell Beetle | pu=3 ps=3 | panel: 3/4 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Sandwurm Convergence | pu=4 ps=4 | panel: 4/4 5/5 4/4 (was 6/6); queued because: critic C01: An 8-mana enchantment scored 6/6 with no need; the engine's build ranked it second (6.7) in a pool with three mana sources. It does nothing until turn 8 in ordinary decks; with ramp it is a game-winner. Comparable: Sifter Wurm (7 mana) is 5.
+Daredevil, Man Without Fear | pu=6 ps=7 needs=tribe-hero | panel: 6/7 6/7 6/7 (was 6/6); queued because: critic C04: Needs has:hero but scores a flat 6. "If that card is a Hero card, Daredevil gets +2/+1 ... You may play that card this turn" is card advantage plus a pump in a Hero deck and only a peek alone; by the rule that a card with needs has a gap it should open one.
+Go-Shintai of Shared Purpose | pu=4 ps=6 | panel: 4/6 4/6 4/6 (was 3/5); queued because: critic C06: 'pay {1}. If you do, create a 1/1 ... Spirit creature token for each Shrine you control' every end step: with four Shrines that is four bodies a turn for 1 mana. A supported score of 5 matches a one-token-a-turn card.
+Everglades | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Protect the Negotiators | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/3); queued because: has an off-color cost (cycle 022)
+Elvish Hydromancer | pu=4 ps=4 | panel: 3/4 4/4 3/4 (was 4/5); queued because: has an off-color cost (cycle 022)
+Tolarian Geyser | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: has an off-color cost (cycle 022)
+Prism Array | pu=2 ps=4 | panel: 2/4 2/4 2/4 (was 3/4); queued because: has an off-color cost (cycle 022)
+Omniscience | pu=1 ps=1 | panel: 1/1 1/1 1/1 (was 1/3); queued because: annotator marked low confidence
+Hatching Plans | pu=1 ps=5 | panel: 1/5 1/5 1/4 (was 1/3); queued because: Alex spared it in a cull batch at 2 or less
+Barbary Apes | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Tangle Golem | pu=2 ps=4 needs=devotion-G | panel: 2/4 2/4 2/4 (was 3/3); queued because: annotator marked low confidence
+Death's Presence | pu=3 ps=4 | panel: 3/4 3/5 3/4 (was 2/4); queued because: discovery taggers disagree with the pipeline about the need 'tokens'
+Sewer Shambler | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Secret of Bloodbending | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Scepter of Empires | pu=2 ps=5 | panel: 2/5 2/4 2/5 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Ghostform | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Champions from Beyond | pu=4 ps=5 | panel: 4/5 3/5 4/5 (was 4/6); queued because: discovery taggers disagree with the pipeline about the need 'attackers'
+Mantle of Tides | pu=2 ps=4 | panel: 2/4 2/4 2/4 (was 2/3); queued because: annotator marked low confidence
+Surge of Brilliance | pu=2 ps=5 | panel: 2/5 2/5 2/5 (was 2/4); queued because: annotator marked low confidence
+Earthen Ally | pu=3 ps=5 | panel: 3/5 2/4 3/5 (was 1/3); queued because: has an off-color cost (cycle 022)
+Path to the World Tree | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 3/5); queued because: has an off-color cost (cycle 022)
+Burning Cloak | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 2/2); queued because: critic C02: 'Target creature gets +2/+0 until end of turn. Burning Cloak deals 2 damage to that creature' is a 1-mana 2-damage removal spell for creatures (kills x/2s); scored 2, below Shard Volley (3, costs a land) and Spikefield Hazard (4, 1 damage). Comparable to a sorcery-speed Shock.
+Hovel Hurler | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/5); queued because: discovery taggers disagree with the pipeline about the need 'saboteur'
+Piercing Rays | pu=5 ps=6 | panel: 5/5 3/6 5/6 (was 3/4); queued because: critic C01: 3→4, and the engine's build benched it for Shay Cormac (3.6). Exiling a tapped creature for 2 catches anything that attacked last turn, with Forecast to set it up; comparable Deadly Riposte is 4→5.
+Smiting Helix | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 5/6); queued because: has an off-color cost (cycle 022)
+Furnace of Rath | pu=2 ps=4 | panel: 2/4 2/4 2/4 (was 2/3); queued because: annotator marked low confidence
+Swift Maneuver | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Ramosian Lieutenant | pu=2 ps=6 | panel: 2/5 2/6 2/6 (was 1/4); queued because: Alex spared it in a cull batch at 2 or less
+The City on the Edge of Forever | pu=4 ps=4 | panel: 4/6 4/4 4/4 (was 3/3); queued because: annotator marked low confidence
+Agonizing Demise | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 6/6); queued because: has an off-color cost (cycle 022)
+Kingpin's Pet | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Primal Surge | pu=2 ps=4 | panel: 2/3 2/3 2/4 (was 3/4); queued because: annotator marked low confidence
+Oath of Mages | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 1/1); queued because: annotator marked low confidence
+Colossal Growth | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: has an off-color cost (cycle 022)
+Naya Battlemage | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: has an off-color cost (cycle 022)
+Wondrous Revival | pu=1 ps=5 | panel: 1/5 1/5 1/5 (was 1/4); queued because: critic C04: "Return up to three target Hero creature cards from your graveyard to the battlefield": in my 20-Hero pool this is a 6-mana three-for-one late game, yet it is 1->4, and its needs include big-creatures, which nothing in the text asks for (Heroes are any size).
+Silvercoat Lion | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: Alex spared it in a cull batch at 2 or less
+Festering Goblin | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/4); queued because: Alex spared it in a cull batch at 2 or less
+Pestilent Kathari | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: has an off-color cost (cycle 022)
+Mortarion, Daemon Primarch | pu=6 ps=7 needs=pays-life,self-damage | panel: 6/7 6/7 5/7 (was 6/6); queued because: annotator marked low confidence
+Infinite Reflection | pu=4 ps=5 | panel: 4/4 4/5 4/5 (was 3/5); queued because: annotator marked low confidence
+Coastline Chimera | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: has an off-color cost (cycle 022)
+Sejiri Merfolk | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 2/3); queued because: annotator marked low confidence
+Shinewend | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/3); queued because: Alex spared it in a cull batch at 2 or less
+Tin Street Hooligan | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: has an off-color cost (cycle 022)
+Dreadfeast Demon | pu=6 ps=9 | panel: 6/7 6/8 6/8 (was 8/9); queued because: a critic of cycle 021 questioned its score
+Hunted Horror | pu=2 ps=2 | panel: 2/2 2/2 2/2 (was 3/3); queued because: annotator marked low confidence
+# Pairing audit, cycle 022 (three auditors each, from the half read in detail).
+Samut, Vizier of Naktamun | needs-=etb | A1+A2+A3: her text asks for creatures with haste, not enters-triggers
+Memnite | needs-=artifacts | A1+A2+A3: a 1/1 for nothing asks for nothing; it is the artifact
+Mairsil, the Pretender | needs+=has:artifact+activated-ability | A1+A2+A3: he cages a card to take its activated abilities, and artifacts carry the best ones
+# Critics, cycle 022 (one critic each; the card's text settles it).
+Nimraiser Paladin | needs-=poison | C02 (seed 774568): toxic is what it gives, not what it asks for
+Deadly Allure | needs-=has:creature+deathtouch | C02: it gives deathtouch
+Insidious Roots | needs-=tokens | C02: its payoff is creature cards leaving your graveyard; the mana from its tokens is a rider, and it had become the deck's key thread
+Davriel, Rogue Shadowmage | needs-=discard | C02: his discard is the opponent's
+Surgical Suite // Hospital Room | needs-=mill needs-=discard | C03 (seed 269993): it returns a creature card with mana value 3 or less; filling the graveyard is not its ask
+Corpse Augur | needs+=mill | C03: X is the creature cards in a graveyard, which can be yours
+Treacherous Pit-Dweller | needs-=sac-outlet | C05 (seed 989803): when it returns from the graveyard the opponent gains control of it; sacrificing it hands it over
+Pinecone Strike | needs-=artifact-tokens | C05: "destroy target artifact token" is aimed at the opponent's
+Summon: Esper Ramuh | needs+=spells | C05: chapter I counts the noncreature, nonland cards in your graveyard
+Crackling Doom | needs-=attackers | C05: it is an edict

@@ -1,0 +1,412 @@
+{
+ "run": "cycle-022",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 2,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "multiplayer-only",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Suppressor Skyguard",
+    "Sower of Discord",
+    "Orzhov Advokist",
+    "Bitter Feud"
+   ],
+   "defs": [
+    "T1: text that only works with two or more opponents (chooses two players, \"another opponent who isn't being attacked\", goad-style politics); sources: text \"choose two players\", \"another opponent\", \"each player may\"; use: in two-player drafts the engine should score these as their body alone and never offer them as payoffs",
+    "T3: text that does nothing in a two-player game (another opponent who isn't attacked, choose two players other than you, goad-only effects); sources: \"another opponent\", \"each other opponent\", \"if that player has another opponent\"; use: the engine should read such text as blank in a 1v1 draft and score the card as its body"
+   ]
+  },
+  {
+   "tag": "clone",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Faerie Artisans",
+    "Dominion Saboteur"
+   ],
+   "defs": [
+    "T1: makes a copy of a creature, by entering as one or creating a token copy; sources: text \"copy of\" with creature/permanent, \"enter as a copy\"; use: clones want strong etb and counters creatures nearby, and the engine can treat them as a light payoff for etb",
+    "T3: makes a copy of a creature or permanent already on the battlefield (as a token or as itself entering as a copy); sources: text \"copy of\" + \"creature\"/\"artifact\" on a permanent or spell, \"enter as a copy\"; use: etb creatures and creatures with counters are what clones want to copy, and clones go with etb/blink decks like with like"
+   ]
+  },
+  {
+   "tag": "opponent-dependent",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Faerie Artisans",
+    "Dauntless Dismantler",
+    "Tomik, Distinguished Advokist",
+    "Bold Plagiarist",
+    "Land Tax",
+    "Zodiac Tiger",
+    "Sharkey, Tyrant of the Shire",
+    "Blightbeetle",
+    "Hidden Spider"
+   ],
+   "defs": [
+    "T1: does little or nothing unless the opponent plays a certain kind of card or action (their creatures entering, their fliers, their counters, their artifacts, their Forests); sources: judgment, helped by \"an opponent controls ... enters\", landwalk, \"creatures your opponents control can't\"; use: the engine should discount these in solo or pod drafts where the opposing deck is unknown, and avoid offering them as theme cards"
+   ]
+  },
+  {
+   "tag": "pillow-fort",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Noble Ox",
+    "Azor's Elocutors (needs)",
+    "Orzhov Advokist",
+    "Everybody Lives!",
+    "Forbidding Spirit"
+   ],
+   "defs": [
+    "T1: stops, taxes or blunts opposing attacks without killing anything (fogs, \"can't attack you unless\", \"prevent all combat damage\", mass blocking); sources: text \"can't attack you\", \"prevent all combat damage\", \"attacking you become blocked\", \"pays {N} for each\"; use: like with like for slow defensive decks, and what alternate-win and filibuster cards like Azor's Elocutors need"
+   ]
+  },
+  {
+   "tag": "fog",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Noble Ox",
+    "Azor's Elocutors (needs)",
+    "Orzhov Advokist",
+    "Everybody Lives!",
+    "Forbidding Spirit"
+   ],
+   "defs": [
+    "T3: stops or blunts an opponent's attack for a turn or more: prevent combat damage, \"can't attack you unless\", mass-block, forced blocks; sources: text \"prevent all combat damage\", \"can't attack you\", \"become blocked by\", attack taxes; use: control and alt-wincon decks (Azor's Elocutors, slow engines) want a few; parent idea for pillow-fort"
+   ]
+  },
+  {
+   "tag": "opp-dependent",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Bold Plagiarist",
+    "Swindler's Scheme",
+    "Sharkey, Tyrant of the Shire",
+    "Hidden Spider"
+   ],
+   "defs": [
+    "T2: a card whose whole value hangs on what the opponent plays (copies their creatures, steals their counters, punishes their fliers); sources: judgment, text \"an opponent controls enters\" / \"an opponent casts\"; use: the engine can't support it by drafting, so it should score as unsupportable-but-flat rather than look for a need"
+   ]
+  },
+  {
+   "tag": "upkeep-cost",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Spindrift Drake",
+    "Goblin Patrol",
+    "Razormane Masticore"
+   ],
+   "defs": [
+    "T3: a permanent that must be paid for or sacrificed each upkeep (echo, cumulative upkeep, \"sacrifice unless you pay/discard\"); sources: \"at the beginning of your upkeep, sacrifice ... unless\"; use: these are sacrifice-fodder/death-trigger fuel and feed death-payoff, and decks don't want many of them at once"
+   ]
+  },
+  {
+   "tag": "storm-count",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: copies itself or scales with how many things happened earlier this turn (storm, gravestorm, \"for each spell cast this turn\"); sources: keywords storm/gravestorm, text \"for each ... this turn\"; use: these want several enablers in one turn, so the engine should count fodder and outlets, not just presence",
+    "T2: counts how many things happened this turn (storm, gravestorm, \"for each spell cast this turn\"); sources: keywords storm, gravestorm, text \"this turn\" counts; use: needs many enablers in the same turn; engine should value several enablers, and several sac outlets/fodder"
+   ]
+  },
+  {
+   "tag": "artifact-hate",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: destroys, exiles or hinders opposing artifacts; sources: text \"destroy target artifact\", \"artifacts your opponents control\"; use: a sideboard-style interaction child; decks want one, not several"
+   ]
+  },
+  {
+   "tag": "go-wide",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: makes or rewards a board of many small creatures at once (six tokens, \"creatures you control get\"); sources: text \"create N\" with N>=3, or anthem text; use: go-wide makers want anthems and mass pump, anthems want makers; like with like"
+   ]
+  },
+  {
+   "tag": "lands-to-hand",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: puts extra land cards into your hand (Land Tax, land-search to hand); sources: text \"basic land card\" + \"into your hand\"; use: supplies discard fodder and landfall-from-hand decks; pairs with discard and lands-in-graveyard needs"
+   ]
+  },
+  {
+   "tag": "multiplayer-text",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: text that does nothing in a two-player game (\"another opponent who isn't being attacked\", \"choose two players\" when only two exist); sources: text \"another opponent\", \"each other player\", \"choose two players\"; use: engine should score that text as blank in 1v1 draft"
+   ]
+  },
+  {
+   "tag": "alt-win",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: wins the game by its own clock rather than damage (filibuster counters, \"you win the game\"); sources: text \"you win the game\"; use: decks want exactly one or two; pairs with defensive cards, fog, removal"
+   ]
+  },
+  {
+   "tag": "symmetric",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: an effect that gives the opponent the same benefit (each player draws/exiles/plays); sources: text \"each player\"; use: engine should discount it unless the deck is built to win the symmetry (e.g. cheap spells)"
+   ]
+  },
+  {
+   "tag": "edict",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T2: makes the opponent sacrifice a creature of their choice; sources: text \"each player sacrifices\", \"target player sacrifices\"; use: a child of removal; pairs with token makers so your own sacrifice is cheap"
+   ]
+  },
+  {
+   "tag": "lands-matter",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: rewards or depends on having many lands in hand or play (Land Tax, landfall, land-count payoffs); sources: judgment, or \"basic land cards\" + \"put them into your hand\"; use: Land Tax fills the hand with lands, which landfall, discard-a-land and cycling-a-land cards want"
+   ]
+  },
+  {
+   "tag": "permanents-to-graveyard",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T3: rewards many permanents going to the graveyard in one turn (gravestorm, \"for each creature that died this turn\", morbid count); sources: \"put into a graveyard from the battlefield this turn\", \"died this turn\"; use: wants sac-outlets and fodder, like death-payoff but counted per turn"
+   ]
+  }
+ ],
+ "missIs": {
+  "artifact-tokens": [
+   "Faerie Artisans"
+  ],
+  "wincon": [
+   "Conqueror's Pledge",
+   "Jugan, the Rising Star",
+   "Azor's Elocutors",
+   "Leafdrake Roost",
+   "Sulfuric Vortex"
+  ],
+  "counters": [
+   "Bold Plagiarist"
+  ],
+  "evasion-granting": [
+   "Pathbreaker Wurm",
+   "Sphere Grid"
+  ],
+  "trample": [
+   "Pathbreaker Wurm"
+  ],
+  "vigilance": [
+   "Spectral Gateguards"
+  ],
+  "buff": [
+   "Sphere Grid"
+  ],
+  "removal": [
+   "Tragic Arrogance",
+   "Gaius van Baelsar"
+  ],
+  "card-advantage": [
+   "Land Tax"
+  ],
+  "drain": [
+   "Ominous Harvest",
+   "Sulfuric Vortex"
+  ],
+  "counter-giver": [
+   "Orzhov Advokist"
+  ],
+  "mana-sink": [
+   "Leafdrake Roost"
+  ],
+  "counterspell": [
+   "Swindler's Scheme"
+  ],
+  "interaction": [
+   "Swindler's Scheme",
+   "Gaius van Baelsar"
+  ],
+  "death-payoff": [
+   "Athreos, God of Passage"
+  ],
+  "combat-trick": [
+   "Everybody Lives!"
+  ],
+  "cast-from-exile": [
+   "Memory Vessel"
+  ],
+  "kill": [
+   "Gaius van Baelsar"
+  ],
+  "burn": [
+   "Bitter Feud"
+  ],
+  "tutor": [
+   "Netherborn Phalanx"
+  ]
+ },
+ "missNeed": {
+  "buff": [
+   "Conqueror's Pledge"
+  ],
+  "creatures": [
+   "Pathbreaker Wurm",
+   "Spectral Gateguards",
+   "Luxknight Breacher",
+   "Dragonfly Suit"
+  ],
+  "evasion": [
+   "Sphere Grid"
+  ],
+  "saboteur": [
+   "Sphere Grid"
+  ],
+  "landfall": [
+   "Land Tax"
+  ],
+  "sacrifice-fodder": [
+   "Ominous Harvest",
+   "Athreos, God of Passage"
+  ],
+  "has:creature+graveyard": [
+   "Lotleth Giant"
+  ],
+  "devotion-w": [
+   "Athreos, God of Passage"
+  ],
+  "devotion-b": [
+   "Athreos, God of Passage"
+  ],
+  "death-trigger": [
+   "Athreos, God of Passage"
+  ],
+  "tokens": [
+   "Myojin of Seeing Winds",
+   "Gaius van Baelsar",
+   "Warp World"
+  ],
+  "flash": [
+   "Inventive Wingsmith"
+  ],
+  "burn": [
+   "Bitter Feud"
+  ],
+  "has:creature+mv=1": [
+   "Abiding Grace"
+  ],
+  "attackers": [
+   "Sulfuric Vortex"
+  ],
+  "has:land+mountain": [
+   "Rathi Dragon"
+  ],
+  "counters": [
+   "Dominion Saboteur"
+  ],
+  "discard": [
+   "Razormane Masticore"
+  ]
+ },
+ "extraNeed": {
+  "creatures": [
+   "Sphere Grid"
+  ],
+  "evasion-granting": [
+   "Sphere Grid"
+  ],
+  "sac-outlet": [
+   "Jugan, the Rising Star",
+   "Lotleth Giant",
+   "Icingdeath, Frost Tyrant"
+  ],
+  "mill": [
+   "Lotleth Giant",
+   "Proctor of Potential",
+   "Retriever Phoenix"
+  ],
+  "discard": [
+   "Lotleth Giant",
+   "Proctor of Potential"
+  ],
+  "devotion-B": [
+   "Athreos, God of Passage"
+  ],
+  "devotion-W": [
+   "Athreos, God of Passage"
+  ],
+  "etb": [
+   "Athreos, God of Passage"
+  ],
+  "ramp": [
+   "Myojin of Seeing Winds"
+  ],
+  "graveyard-ability": [
+   "Vivien's Arkbow",
+   "Razormane Masticore"
+  ],
+  "has:creature+mv<=1": [
+   "Abiding Grace"
+  ],
+  "graveyard": [
+   "Reaper of Flight Moonsilver"
+  ],
+  "death-trigger": [
+   "Reaper of Flight Moonsilver"
+  ],
+  "tokens": [
+   "Reaper of Flight Moonsilver"
+  ],
+  "death-payoff": [
+   "Reaper of Flight Moonsilver"
+  ]
+ }
+}

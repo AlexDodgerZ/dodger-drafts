@@ -197,6 +197,10 @@ Use the tag names listed at the top of your sheet. They are what the engine can 
   your graveyard is `has:creature+graveyard-ability`, not any graveyard ability. "Whenever you cast a green spell" is not a
   need: being green meets it. A full party is one of each role, and the engine counts roles for
   `tribe-cleric|rogue|warrior|wizard`.
+- **Added in cycle 022**: a card that rewards two cards of one name ("the same name as a card in your graveyard", "with
+  the same name as that creature") asks for a second copy: `has:instant|sorcery+duplicate`, `has:creature+duplicate`,
+  `has:permanent+duplicate`. Only cards that reward *your* duplicates: Maelstrom Pulse and Echoing Truth hit the
+  opponent's and ask for nothing. An off-color cost is not a need: the engine reads it from the mana symbols (`offc`).
 - **Scry and surveil are different words**: "whenever you scry" wants `scry`; "whenever you surveil" wants `has:card+surveil`.
 - **Auras are not any enchantment**: a card that speaks of Auras wants `auras`.
 - **Cycle 007.** Prowess and "whenever you cast a noncreature spell" want `noncreature` (Auras, Equipment and artifacts

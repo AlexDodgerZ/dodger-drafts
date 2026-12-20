@@ -15,7 +15,7 @@ const shortId = (c) => { const [base, copy] = c.id.split("_"); return base.slice
 const images = fs.existsSync("data/images.json") ? JSON.parse(fs.readFileSync("data/images.json", "utf8")) : {};
 // Cards with a picture on their back (tools/card_backs.py): the site shows both faces side by side.
 const backs = new Set(fs.existsSync("data/backs.json") ? JSON.parse(fs.readFileSync("data/backs.json", "utf8")) : []);
-const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "light", "copies", "copyOf", "pairWith", "hybrid", "strong", "two", "fix", "keywords", "paperRem", "companion", "act", "supn", "supk", "riders"];
+const keep = ["name", "cost", "cmc", "colors", "type", "subtypes", "rarity", "pt", "pu", "ps", "roles", "enables", "requires", "land", "creature", "fixAny", "gapNeeds", "changeling", "makes", "light", "copies", "copyOf", "pairWith", "hybrid", "strong", "two", "fix", "keywords", "paperRem", "companion", "act", "supn", "supk", "riders", "offc"];
 const slim = cards.map((c) => {
   const o = { id: shortId(c) };
   for (const k of keep) if (c[k] !== undefined && c[k] !== null && !(Array.isArray(c[k]) && c[k].length === 0) && c[k] !== false) o[k] = c[k];

@@ -1,0 +1,348 @@
+P001a | Y | proliferate adds a charge counter, reaching a higher mana value
+P001b | Y | enters or dies trigger adds another charge counter
+P001c | Y | any-color mana raises the sunburst count
+P001d | Y | any-color mana raises the sunburst count
+C001 | wrong: - | missing: -
+P002a | Y | discards two cards, putting artifacts or creatures in the graveyard to cage
+P002b | W | loots only when other creatures die
+P002c | Y | repeatable self-mill, and it has an activated ability itself
+P002d | Y | mills two cards to find a creature or artifact to cage
+P002e | Y | creature card with a repeatable activated ability to borrow
+P002f | Y | creature card with a tap ability Mairsil can borrow
+C002 | wrong: - | missing: artifacts with strong activated abilities
+P003a | Y | creature with defender gains exalted
+P003b | Y | creature with defender gains exalted
+P003c | Y | one-mana instant to reach the second spell
+P003d | Y | one-mana instant to reach the second spell
+C003 | wrong: - | missing: -
+P004a | Y | trample and haste: connects the turn it enters
+P004b | Y | trample, and gives other red attackers trample
+P004c | Y | has haste and gives haste to a fresh creature
+P004d | N | haste only goes on the stolen creature, which did not enter this turn
+P004e | N | enters trigger does nothing for Samut; it wants haste
+P004f | N | enters trigger does nothing for Samut; it wants haste
+C004 | wrong: etb | missing: ways to give your creatures haste
+P005a | W | one-shot scry; untaps Legolas only if cast after he attacked
+P005b | N | upkeep scry happens while Legolas is already untapped
+P005c | Y | two damage kills an opposing creature, growing Legolas
+P005d | Y | fight kills an opposing creature
+C005 | wrong: - | missing: instant-speed scry to use after attacking
+P006a | N | Memnite's text asks for nothing
+P006b | N | Memnite's text asks for nothing
+C006 | wrong: artifacts | missing: -
+P007a | Y | 1/3 survives the 2 damage
+P007b | Y | 4/5 easily survives the 2 damage
+C007 | wrong: - | missing: creatures that benefit from being dealt damage (enrage)
+P008a | Y | repeatable discard puts cards in the graveyard for escape
+P008b | Y | discards two cards at a time, fuelling escape
+P008c | Y | can target yourself to mill two each turn
+P008d | Y | mills five cards for escape fuel
+C008 | wrong: - | missing: -
+P009a | W | draws two once, after two attacks
+P009b | Y | 0 ability draws a second card each turn
+P009c | Y | dies into a token, good sacrifice fodder
+P009d | Y | leaves a Zombie token when sacrificed
+P009e | N | tokens only from an unrealistic ultimate
+P009f | Y | dies into two tokens, more fodder
+C009 | wrong: - | missing: -
+P010a | Y | Aura cast on your creature triggers draw and cost reduction
+P010b | Y | Aura for your own creatures
+P010c | N | puts no counter, Equipment or Aura on anything
+P010d | Y | Aura for your own creature, counts for affinity
+P010e | Y | enchantment Aura you control reduces costs
+P010f | Y | enchantment Aura you control reduces costs
+C010 | wrong: - | missing: -
+P011a | Y | Equipment that gets a Germ body
+P011b | Y | Equipment that gets a Germ body
+P011c | Y | Phyrexian creature gets the +1/+1
+P011d | Y | Phyrexian creature gets the +1/+1
+C011 | wrong: - | missing: -
+P012a | Y | repeatedly exiles creature cards from your graveyard
+P012b | Y | escape exiles cards and it leaves the graveyard itself
+P012c | Y | creature card exiles itself from the graveyard
+P012d | Y | creature card returns to hand from graveyard repeatedly
+P012e | Y | returns a creature card from graveyard
+P012f | W | one-shot, moves a card to library
+C012 | wrong: - | missing: -
+P013a | W | Treasure only off four-mana noncreature spells
+P013b | W | Treasure only when attacking with power 4
+P013c | Y | repeatable unblockable for the Nephilim
+P013d | Y | Equipment makes it unblockable every turn
+P013e | Y | discard it to the Nephilim, then flash it back
+P013f | Y | unblockable, and flashback after being discarded
+C013 | wrong: - | missing: -
+P014a | Y | Servo token to sacrifice for kicker
+P014b | Y | Construct tokens to sacrifice for kicker
+P014c | W | temporary token only on attack; sacrifice before it is exiled
+P014d | Y | tokens that die anyway make free kicker fodder
+P014e | Y | Treasures to sacrifice for kicker
+P014f | Y | artifact creature to sacrifice, leaves a Treasure
+C014 | wrong: - | missing: -
+P015a | Y | crewing taps Hateflayer so the untap ability is live
+P015b | Y | crew 1 taps Hateflayer for its untap ability
+C015 | wrong: - | missing: -
+P016a | Y | sacrifices a creature on demand
+P016b | Y | sacrifices a creature each attack
+C016 | wrong: - | missing: -
+P017a | Y | cheap noncreature instant pumps it
+P017b | Y | noncreature sorcery with flashback, two triggers
+C017 | wrong: - | missing: -
+P018a | Y | noncreature spell triggers prowess
+P018b | Y | noncreature spell triggers prowess
+P018c | W | equip is sorcery speed; poor outlet for the extra red
+P018d | Y | repeatable red mana sinks
+C018 | wrong: - | missing: -
+P019a | Y | snow permanent pumps it
+P019b | Y | snow permanent pumps it
+P019c | Y | snow permanent pumps it
+P019d | Y | snow permanent pumps it
+C019 | wrong: - | missing: -
+P020a | Y | dying triggers a -1/-1, good fodder
+P020b | Y | dying makes opponent discard
+P020c | Y | two Zombie tokens to sacrifice
+P020d | Y | cheap creature with a death trigger
+P020e | W | token only if a Human dies
+P020f | Y | makes Mite tokens each turn to sacrifice
+C020 | wrong: - | missing: -
+P021a | Y | exiles opponent's cards repeatedly to process
+P021b | Y | ingest exiles opponent's cards
+P021c | Y | instant worth returning
+P021d | Y | instant/sorcery worth returning
+C021 | wrong: - | missing: -
+P022a | Y | Equipment to enable the attack trigger
+P022b | Y | Equipment to enable the attack trigger
+P022c | W | fixes only red of the three colors
+P022d | W | one Treasure, a single fix
+P022e | Y | sorcery cast free off a 3-MV Equipment
+P022f | Y | sorcery cast free off a 4-MV Equipment
+C022 | wrong: - | missing: Equipment with high mana value
+P023a | Y | tempts you, building the Ring
+P023b | Y | tempts you when it dies
+C023 | wrong: - | missing: -
+P024a | W | one Blood token, one discard
+P024b | Y | repeatable discard puts Haunted Dead in the graveyard
+P024c | Y | puts three cards into the graveyard, maybe Haunted Dead
+P024d | Y | repeatable discard and mill
+P024e | W | casts itself only when another Phoenix dies
+P024f | Y | good card to discard, used from graveyard
+C024 | wrong: - | missing: sacrifice outlets to put it in the graveyard
+P025a | Y | opponent's creature leaves the battlefield, keeping the Aura
+P025b | W | kills only X/1s
+P025c | Y | free sacrifice outlet makes a permanent leave
+P025d | Y | sacrifices a creature, the enchantment also leaves
+P025e | Y | dies into a Treasure, more things to sacrifice
+P025f | W | just a body; needs an outlet to leave
+C025 | wrong: - | missing: ways to put creatures in the opponent's graveyard
+P026a | Y | death trigger makes good fodder
+P026b | Y | returns after dying, fodder twice
+P026c | W | tokens only from an expensive activation
+P026d | Y | dies into two Spirits, also a big target
+P026e | Y | seven-drop creature worth reanimating
+P026f | Y | six-drop creature worth reanimating
+C026 | wrong: - | missing: -
+P027a | W | one-shot surveil 2 after a creature dies
+P027b | Y | repeated looting fills the graveyard
+P027c | Y | discard outlet fills the graveyard
+P027d | Y | discard outlet fills the graveyard
+P027e | Y | repeatable self-mill
+P027f | Y | puts two cards in the graveyard each upkeep
+C027 | wrong: - | missing: -
+P028a | Y | can mill yourself to put it in the graveyard
+P028b | Y | puts it into the graveyard from library
+P028c | Y | discard outlet on attack
+P028d | Y | loots each turn
+C028 | wrong: - | missing: cards that reward discarding lands
+P029a | Y | noncreature spell adds oil
+P029b | Y | noncreature spell adds oil
+P029c | N | returns only when you cast a planeswalker
+P029d | Y | discard it, then return to hand from graveyard
+C029 | wrong: - | missing: -
+P030a | Y | discard it, then unearth
+P030b | Y | discard it, then exile for two Bats
+P030c | Y | a Zombie to tap
+P030d | Y | a Zombie to tap
+C030 | wrong: - | missing: -
+P031a | Y | legendary spell is historic, untaps Traxos
+P031b | N | not historic; Treasure tokens are not cast
+C031 | wrong: - | missing: legendary spells and Sagas
+P032a | Y | sacrifices lands into the graveyard
+P032b | Y | sacrifices lands into the graveyard
+P032c | Y | mills four, likely lands
+P032d | Y | mills four, likely lands
+P032e | Y | discard outlet for extra lands
+P032f | Y | discards hand, including lands
+C032 | wrong: - | missing: -
+P033a | Y | Vampire for the craft
+P033b | Y | Vampire for the craft
+P033c | Y | unearth works with the milling
+P033d | Y | returns from the graveyard the Throne fills
+C033 | wrong: - | missing: -
+P034a | Y | enchantment makes it cheaper
+P034b | Y | enchantment makes it cheaper
+P034c | W | not a Spirit; Spirit tokens only conditionally
+P034d | Y | Spirit makes it cheaper
+C034 | wrong: - | missing: -
+P035a | Y | copying repeats an energy enters trigger
+P035b | W | enters trigger needs two specific named cards
+P035c | Y | strong enters trigger to copy
+P035d | Y | enters loot to copy repeatedly
+C035 | wrong: - | missing: -
+P036a | W | mana value 1 reveals only one card
+P036b | W | mana value 2 reveals only two cards
+C036 | wrong: - | missing: expensive spells with high mana value
+P037a | N | toughness pump does nothing for an infect attacker
+P037b | Y | +1/+1 counter means more poison
+P037c | Y | another poison source alongside infect
+P037d | Y | another poison source alongside infect
+C037 | wrong: - | missing: -
+P038a | W | mills each player two, once on death
+P038b | Y | mills the opponent two at instant speed
+C038 | wrong: - | missing: -
+P039a | Y | Elf card to return
+P039b | N | Equipment card in the graveyard is not an Elf
+P039c | Y | sacrifice outlet for the Ritualist
+P039d | Y | sacrifice outlet for the Ritualist
+C039 | wrong: - | missing: -
+P040a | Y | cycling pumps it
+P040b | Y | landcycling counts as cycling
+C040 | wrong: - | missing: -
+P041a | Y | charge counters add mana
+P041b | Y | extra charge counters mean extra draws
+P041c | Y | pays off when made unblockable
+P041d | Y | pays off when made unblockable
+P041e | W | one-shot proliferate after connecting
+P041f | W | one-shot proliferate
+C041 | wrong: - | missing: -
+P042a | Y | enters with counters to move
+P042b | Y | spreads counters to move
+C042 | wrong: - | missing: -
+P043a | Y | planeswalker reduces its cost
+P043b | Y | planeswalker reduces its cost
+C043 | wrong: - | missing: -
+P044a | Y | prepare creature whose spell Codie copies
+P044b | Y | prepare creature whose spell Codie copies
+P044c | Y | any-color mana for the five-color cost
+P044d | Y | any-color mana for the five-color cost
+C044 | wrong: - | missing: -
+P045a | Y | the named card it searches for
+P045c | Y | the named card it searches for
+C045 | wrong: - | missing: -
+P046a | Y | aftermath half cast from graveyard leaves it
+P046b | W | returns only with Goblin or Rogue damage
+P046c | Y | cheap creature to copy, and leaves the graveyard
+P046d | Y | one-drop creature to copy, leaves a token
+P046e | Y | repeatedly exiles cards from graveyard
+P046f | Y | exiles graveyard cards on demand
+C046 | wrong: - | missing: -
+P047a | Y | enters trigger reused by Fortune's blink
+P047b | Y | enters trigger reused by Fortune's blink
+C047 | wrong: - | missing: -
+P048a | Y | enters trigger reused when recast from exile
+P048b | Y | enters trigger reused when recast from exile
+P048c | N | plots instants and sorceries, not creatures
+P048d | N | plotted sorcery is not a creature entering
+C048 | wrong: plot | missing: creatures you can cast from exile
+P049a | Y | repeatable mana sink
+P049b | Y | expensive activation to spend the burst
+C049 | wrong: - | missing: -
+P050a | Y | station taps Medics for a ping
+P050b | Y | crew 1 taps Medics for a ping
+P050c | Y | crewing taps Medics (with help)
+P050d | Y | crew 1 taps Medics for a ping
+C050 | wrong: - | missing: untap effects
+P051a | Y | enchantment it can find
+P051b | Y | enchantment it can find
+P051c | Y | artifact it can find
+P051d | Y | artifact it can find
+C051 | wrong: - | missing: -
+P052a | Y | instant adds storm count, good discard
+P052b | Y | instant adds storm count
+P052c | Y | one-mana spell adds storm count
+P052d | Y | one-mana spell adds storm count
+P052e | W | discarded deals only 1; then exile for mana
+P052f | Y | flashback after being discarded
+C052 | wrong: - | missing: high mana value cards to discard
+P053a | Y | grows when you sacrifice
+P053b | Y | grows when creatures die
+P053c | Y | makes a Goat token each turn to sacrifice
+P053d | W | one token after three deaths
+P053e | Y | death trigger leaves a Clue
+P053f | Y | leaves-battlefield draw rewards sacrificing it
+C053 | wrong: - | missing: high-toughness creatures to sacrifice
+P054a | Y | discard it, then escape
+P054b | Y | discard it, then cast from graveyard
+C054 | wrong: - | missing: -
+P055a | N | needs coin flips to roll dice
+P055b | Y | rolls a d20
+P055c | W | adds one charge counter of 100
+P055d | W | adds one charge counter of 100
+P055e | Y | artifact to fetch
+P055f | Y | artifact to fetch
+C055 | wrong: - | missing: -
+P056a | Y | taps Emmara for a token
+P056b | Y | crewing taps Emmara
+P056c | Y | crewing taps Emmara
+P056d | Y | crewing taps Emmara
+C056 | wrong: - | missing: untap effects
+P057a | Y | evasive attacker draws cards
+P057b | Y | flies on your turn, draws cards
+P057c | Y | enters trigger to replay after bounce
+P057d | Y | enters trigger to replay after bounce
+P057e | Y | grants evasion to connect
+P057f | Y | grants flying to connect
+C057 | wrong: - | missing: -
+P058a | Y | unearths after being milled
+P058b | Y | used from graveyard after being milled
+C058 | wrong: - | missing: -
+P059a | Y | toxic creature gets hexproof
+P059b | W | infect not toxic; no hexproof
+C059 | wrong: - | missing: -
+P060a | Y | Cat to get counters and protection
+P060b | Y | Cat to get counters and protection
+C060 | wrong: - | missing: ways to kill the opponent's 1/1 Rats
+P061a | Y | artifact for improvise
+P061b | Y | artifact for improvise
+P061c | Y | noncreature spell gets improvise
+P061d | Y | noncreature spell gets improvise
+C061 | wrong: - | missing: -
+P062a | Y | discards a land card to graveyard
+P062b | Y | sacrifices a land to graveyard
+P062c | Y | puts land cards into graveyard
+P062d | Y | repeatable mill of lands
+P062e | Y | mills three, often lands
+P062f | Y | mills two, often lands
+C062 | wrong: - | missing: -
+P063a | Y | Vehicle that draws cards
+P063b | Y | becomes a Vehicle after craft
+C063 | wrong: - | missing: -
+P064a | Y | sacrifice outlet makes a Clue and Food
+P064b | Y | sacrifice outlet
+P064c | Y | instant draw for the second card
+P064d | Y | draws a second card each turn
+C064 | wrong: - | missing: -
+P065a | Y | modal spell returns it
+P065b | Y | modal spell returns it
+C065 | wrong: - | missing: -
+P066a | Y | 1/4 deals 4 with Doran
+P066b | Y | 3/4 deals 4 with Doran
+P066c | W | fetches a Plains, single color
+P066d | Y | any-color mana source
+C066 | wrong: - | missing: -
+P067a | W | empty-hand payoff, but does not empty your hand
+P067b | W | empty-hand payoff, but does not empty your hand
+C067 | wrong: - | missing: ways to make the opponent draw cards
+P068a | Y | +2 power reaches 4
+P068b | W | counters only through suspend
+P068c | Y | two counters reach 4
+P068d | N | puts counters on its own token, not Viv
+C068 | wrong: - | missing: -
+P069a | W | Treasure only for smile-art spells
+P069b | Y | Clue and spent Saga to sacrifice
+P069c | Y | payoff for creature sacrifices
+P069d | Y | payoff for creature sacrifices
+P069e | Y | afterlife makes it good fodder
+P069f | Y | makes artifact tokens to sacrifice
+C069 | wrong: - | missing: -
+P070a | Y | sorcery untaps it
+P070b | Y | sorcery untaps it
+C070 | wrong: - | missing: -
