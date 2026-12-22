@@ -1,0 +1,314 @@
+== Unleash Shell
+is: removal, burn, kill, interaction, targets-opponent, flash, drain
+needs: -
+why: Plain instant removal with 2 damage to the controller on the side. Every deck wants it and it asks for nothing.
+
+== Festering Wound
+is: auras, drain, targets-opponent
+needs: proliferate
+why: A slow clock that sits on any creature the opponent keeps, growing each turn. Proliferate adds infection counters, so the damage climbs faster.
+
+== Obosh, the Preypiercer
+is: damage-doubler, wincon
+needs: burn, has:creature+mv=1|mv=3|mv=5
+new: damage-doubler = your sources deal double (or extra) damage; sources: text "deals double that damage" or "deals that much damage plus"; use: burn, pingers and evenly spread attackers need it or are needed by it, and a deck wants one or two as a finisher
+why: It doubles everything dealt by odd-cost sources, itself included, so it hits for six. The deck built for it is full of odd-cost creatures and odd-cost burn; even-cost cards get nothing.
+
+== Standing Troops
+is: high-toughness, vigilance
+needs: -
+why: A cheap wall that can attack without giving up its block. Useful to cards that count toughness or want vigilance, otherwise filler.
+
+== Plasmancer
+is: fliers, evasion, etb, card-advantage
+needs: -
+why: An evasive body that replaces itself with a Swamp, so it keeps land drops coming and is a fine thing to flicker. It fetches only Swamps, so it is not really fixing.
+
+== Sage Aven
+is: fliers, evasion, etb, top-manipulation, high-toughness
+needs: -
+why: A small flier that sets up the next few draws. Better with flicker or cards that care about the top of the library, but playable without them.
+
+== Everybody Lives!
+is: combat-trick, flash, fog
+needs: -
+new: fog = stops a whole combat or a turn's worth of damage or life loss; sources: text "prevent all combat damage", "can't lose life this turn", "end the combat phase", "end the turn"; use: decks usually want at most one or two, and slow decks with a late wincon or planeswalkers want them more than attacking decks
+why: It saves your team from a sweeper or combat and buys a full turn against lethal damage. The protection is symmetrical, so it is best on the opponent's turn or in answer to a sweeper.
+
+== Ribskiff
+is: poison, vehicles, etb, enters-ability, card-advantage, extra-draw, taps-own
+needs: creatures, poison
+why: A Vehicle that replaces itself, so it is never a wasted card. Crew 3 needs bodies, and two poison a hit matters only when other cards also give poison.
+
+== Dapper Shieldmate
+is: -
+needs: -
+why: A sturdy common attacker that survives one fight or removal spell. The shield counter could be proliferated but nobody drafts it for that.
+
+== Pretending Poxbearers
+is: death-trigger, tokens, sacrifice-fodder, attackers
+needs: -
+why: Two bodies for one card, which is what sacrifice decks look for. It is fine as an early drop in any deck.
+
+== Genestealer Locus
+is: pillowfort
+needs: -
+new: pillowfort = makes attacking you worse or impossible for the opponent without killing anything; sources: text "can't attack you", "whenever a creature attacks you", "unless its controller pays"; use: slow decks, planeswalkers and defender decks want a few, aggressive decks do not
+why: Attackers coming at you lose power, so your blockers hold better. The second half helps your own attackers survive in a two-player game.
+
+== Arrow Volley Trap
+is: removal, burn, kill, interaction, targets-opponent, flash, sweeper, discounted-highcost
+needs: -
+why: Flexible instant removal that can kill several attackers. The discount depends on the opponent attacking with four, so it cannot be planned for.
+
+== Weapon Surge
+is: combat-trick, buff, heroic, second-spell, flash
+needs: creatures
+why: A one-mana trick that also serves as a team pump. The overload is best when you attack with many creatures, as in a token deck.
+
+== Luxknight Breacher
+is: counters
+needs: creatures, artifacts, tokens
+why: It counts creatures and artifacts already in play, so it is best late in a deck that spreads cheap permanents. Tokens, including Treasure and Clues, count as well as cards.
+
+== Kiora, the Rising Tide
+is: etb, graveyard, discard, card-advantage, extra-draw, attack-trigger, tokens, wincon
+needs: graveyard
+why: Drawing and discarding two starts filling the graveyard, and at threshold every attack can make an 8/8. Self-mill, cheap spells and more looting get to seven sooner. Threshold is a hard count, so a deck without fillers often misses it.
+
+== Jeskai Banner
+is: ramp, fixing, card-advantage, extra-draw, graveyard-types
+needs: -
+why: A mana rock that fixes three colors and trades itself for a card late. It suits decks with expensive cards but does not require anything.
+
+== Unchained Berserker
+is: protection, attackers, opponent-dependent
+needs: -
+new: opponent-dependent = strong or weak according to what the opponent plays (color hosers, protection, "when an opponent casts"); sources: text "when an opponent casts a creature spell with", protection from a color, "destroy target <color>"; use: the engine should rate these low in general and never want several of them
+why: An aggressive two-drop that attacks as a 3/1. Protection from white is large against white decks and blank against the rest.
+
+== Consul's Shieldguard
+is: energy, etb, attack-trigger, targeted-ability, valiant-abilities
+needs: energy, creatures
+why: It brings two energy, enough for two attacks, then wants other energy makers to continue. The indestructibility goes to another attacker, so it needs company in combat.
+
+== Ainok Guide
+is: etb, counters, fixing, top-manipulation, sacrifice-fodder, attackers
+needs: -
+why: Either a 2/2 for two or a way to find a missing color. The land costs you a draw, so it is fixing rather than card advantage.
+
+== Wild Slash
+is: removal, burn, kill, interaction, targets-opponent, flash, second-spell, drain
+needs: -
+why: One-mana burn is good in every red deck. The ferocious line almost never matters, so it is no reason to want big creatures.
+
+== Kaya, Ghost Assassin
+is: planeswalkers, blink, opp-exile, drain, lifegain, opp-discard, card-advantage, extra-draw, interaction, targets-opponent, pays-life
+needs: etb
+why: The zero either removes a blocker or attacker for a turn cycle or flickers your own creature, so enters triggers make it better. The rest is a slow drain and card edge that works alone.
+
+== Bitter Feud
+is: damage-doubler
+needs: burn, creatures
+why: In a two-player game it doubles damage both ways, so it rewards whoever is ahead on attackers. Burn and evasive attackers make the exchange favor you, and it does nothing on an empty board.
+
+== Strategic Intervention
+is: attacks-alone, tapper, buff, interaction, targets-opponent, targeted-ability
+needs: attacks-alone, evasion
+why: Every turn one attacker grows and a blocker is tapped, so a single good creature keeps getting through. It pairs with exalted-style cards and with an evasive or saboteur creature to send alone.
+
+== Immersturm Battlefield
+is: buff, mana-sink, repeatable-ability, haste-granting, valiant-abilities, targeted-ability
+needs: creatures
+new: haste-granting = gives your other creatures haste; sources: text "creatures you control have haste", "gains haste", "have haste" on others; use: expensive attackers, tap-ability creatures and attack-trigger creatures get better with it, and a deck wants one or two
+why: Each two mana permanently gives another creature +2/+0 and haste. It does nothing without creatures, and it is best with cheap ones, tokens and attack triggers.
+
+== Mandate of Peace
+is: fog, flash, second-spell, counterspell
+needs: -
+why: It ends a combat and exiles whatever is on the stack, tricks and attack triggers included. It buys a turn rather than winning anything, so slow decks want it and most decks do not.
+
+== Awakener Druid
+is: etb, land-creatures, targeted-ability
+needs: has:land+forest
+why: Three mana for five power across two bodies, provided you have a Forest. The Druid is fragile, and losing it shrinks the land back.
+
+== Fallen Askari
+is: attackers
+needs: -
+why: A plain aggressive two-drop that is awkward to block and cannot block. Fits any fast deck.
+
+== Zurgo Bellstriker
+is: attackers, haste, blink
+needs: -
+why: A one-mana attacker in the early turns and a hasty dash later that dodges sorcery-speed removal. It wants an aggressive deck but nothing specific.
+
+== River Kelpie
+is: card-advantage, extra-draw, death-trigger, graveyard-payoff
+needs: reanimation, graveyard-ability, sac-outlet
+new: graveyard-payoff = rewards casting spells from or putting permanents onto the battlefield from a graveyard; sources: text "enters from a graveyard", "casts a spell from a graveyard", "leaves your graveyard"; use: flashback, escape, persist, unearth and reanimation cards should be offered with it
+why: Persist already draws a card when it dies once. Flashback, unearth and reanimation each draw another, and a sacrifice outlet lets you trigger persist when you like.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain, targeted-ability
+needs: has:creature+mv=1, sac-outlet
+why: Returning a one-drop every turn is the reason to play it; one life a turn is the consolation. One-drops with enters or death triggers and a sacrifice outlet turn it into an engine.
+
+== Shessra, Death's Whisper
+is: etb, card-advantage, extra-draw, pays-life, death-payoff, forced-block, targeted-ability, targets-opponent, high-toughness
+needs: removal, sac-outlet, death-trigger
+new: forced-block = makes an opposing creature block or fight in combat; sources: text "blocks this turn if able", "must be blocked", "all creatures able to block"; use: deathtouch creatures and big creatures turn it into removal
+why: It draws a card at the end of any of your turns in which a creature died. Removal, trades, and creatures you sacrifice on purpose all count, and the forced block sets up the first one.
+
+== Quag Feast
+is: removal, kill, interaction, targets-opponent, mill, graveyard, second-spell
+needs: graveyard
+why: Two-mana removal whose reach is the size of your graveyard, starting at two or three cards. Self-mill, looting and cheap spells make it kill anything.
+
+== Unworthy Dead
+is: activated-ability, mana-sink, repeatable-ability, resilient
+needs: -
+new: resilient = a creature that keeps coming through removal and combat by its own text: regeneration, indestructible, returns itself; sources: text "regenerate this creature", "return this card from your graveyard to the battlefield"; use: Auras, Equipment and symmetrical sweepers want such a body
+why: A blocker that holds off one ground attacker for as long as black mana is open. It does not threaten anything alone, but it is a good body for Equipment.
+
+== Defender of the Queue
+is: buff, vigilance-granting
+needs: creatures
+new: vigilance-granting = gives your other creatures vigilance; sources: text "have vigilance" or "gains vigilance" on others; use: tap-ability creatures, crew and convoke cards are better with it
+why: It is a small anthem for up to two neighbors. Two other creatures is all it can use, so any creature deck fills it.
+
+== Zhao Zilong, Tiger General
+is: evasion, wincon
+needs: -
+why: Horsemanship makes it unblockable against almost everyone, so it is a three-power clock each turn. Auras and Equipment help but it does not require them.
+
+== Pulse of the Tangle
+is: tokens, card-advantage
+needs: -
+why: A 3/3 for three that comes back while you are behind on creatures. It is best in a deck with few creatures and no wide board of its own, but it is fine anywhere.
+
+== Future Flight
+is: auras, card-advantage, extra-draw, evasion-granting, buff, enters-ability, heroic
+needs: creatures, saboteur
+why: The two cards cover the usual risk of an Aura. It then makes any creature an evasive attacker, which a combat damage trigger uses best.
+
+== Abbot of the Sacred Meeple
+is: attackers
+needs: -
+why: Its text refers to a board game's tracks and buildings, so in a draft game it plays as a 2/2 for two.
+
+== Cloudskate
+is: fliers, evasion, time-counters, attackers
+needs: blink, proliferate
+why: A cheap flier with a short life, good for about six damage. Flickering or bouncing it resets the counters and proliferate extends them, though a tempo deck plays it regardless.
+
+== Fraying Omnipotence
+is: opp-discard, interaction, removal, symmetrical, pays-life, drain, graveyard
+needs: death-trigger, sacrifice-fodder
+new: symmetrical = hits every player alike, so the work is in arranging to lose less; sources: text "each player loses", "each player sacrifices", "each player discards", "all creatures" on a sweeper; use: pair with tokens, death triggers, recursion and empty hands, and warn a deck full of its own good creatures
+why: Everyone loses half of life, hand and creatures, and you choose what you give up. Tokens, creatures that want to die and an already small hand make it one-sided.
+
+== Screamreach Brawler
+is: haste, blink
+needs: -
+why: Ordinary common that can be cast early or dashed for surprise damage. Nothing to build around.
+
+== Sorin, Lord of Innistrad
+is: planeswalkers, tokens, lifegain, buff, removal, kill, interaction, targets-opponent, steal, reanimation, wincon, sacrifice-fodder
+needs: -
+why: It makes a lifelink token every turn, so it wins alone if unanswered. Go-wide decks use the emblem best, but it supplies its own creatures.
+
+== Boros Fury-Shield
+is: combat-trick, fog, flash, drain, burn
+needs: -
+why: It blanks one creature's combat damage and throws the power back at its controller. It costs a card without always killing anything, so it is a filler trick for a racing deck.
+
+== Faerie Artisans
+is: fliers, evasion, tokens, artifact-tokens, artifacts, copies-creatures
+needs: sac-outlet
+new: copies-creatures = makes a copy of a creature or is one; sources: text "token that's a copy of", "enter as a copy of"; use: enters triggers and bombs are better with it, and legendary creatures are worse
+why: It copies the opponent's creatures as they arrive, enters triggers included. Each new copy exiles the last, so sacrificing or tapping the old one first gets value from it.
+
+== Augury Raven
+is: fliers, evasion, cast-from-exile, discounted-highcost
+needs: -
+why: A solid flier that can be paid for in two installments. It helps cards that look for casts from exile and otherwise is plain good filler.
+
+== Warbringer
+is: dash-payoff, haste, blink
+needs: has:creature+dash
+new: dash-payoff = makes dash or self-returning attackers cheaper or better; sources: text "dash costs", "whenever a creature you control returns to its owner's hand"; use: cards with dash want each other in one fast deck
+why: With it in play the usual dash cards cost two less, often nothing but colored mana. Without them it is still an ordinary 3/3 with dash.
+
+== Hidden Spider
+is: opponent-dependent, reach
+needs: -
+why: A 3/5 for one mana when the opponent casts a flier, and a blank enchantment otherwise. You cannot arrange for it from your own deck.
+
+== Sun Titan
+is: wincon, recursion, reanimation, etb, attack-trigger, vigilance, big-creatures, card-advantage, targeted-ability
+needs: has:permanent+mv<=3, graveyard
+why: It wins alone if unanswered and returns a cheap permanent each time it enters or attacks. Good cheap permanents and ways of getting them into the graveyard make each trigger worth a card.
+
+== Gitaxian Raptor
+is: fliers, evasion, oil, high-toughness
+needs: proliferate
+why: A defensive flier that turns oil into power when it attacks. Extra counters prolong it, but three are enough for normal play.
+
+== Free Borg Revolutionaries
+is: etb, buff, cycling, fixing, discard, graveyard, big-creatures
+needs: creatures
+why: Early it becomes a land, late it is a large body that pumps the team for a turn. It is best with several attackers on the board, and also happy to be cycled and reanimated.
+
+== Malignus
+is: wincon, big-creatures
+needs: evasion-granting, haste-granting
+why: Enormous while the opponent's life is high, usually ending the game in a few hits. It has no evasion, so chump blocks stop it and trample or flying makes it lethal.
+
+== Type-2 Phaser
+is: equipment, tapper, freeze, interaction, targets-opponent, etb, enters-ability, targeted-ability, valiant-abilities, buff
+needs: creatures, evasion
+why: It freezes a blocker or attacker on arrival and then adds three power each turn. Power alone is best on a creature that already gets through.
+
+== Souls of the Lost
+is: discard, sac-outlet, graveyard, wincon
+needs: graveyard, has:permanent+graveyard, sacrifice-fodder
+why: It counts permanent cards in your graveyard, so self-mill in a deck heavy on creatures, lands and other permanents makes it huge. Its extra cost fills the graveyard a little and prefers something cheap to give up.
+
+== New Perspectives
+is: card-advantage, extra-draw, enters-ability, hand-size
+needs: cycling, hand-size
+why: It draws three, then makes cycling free while you hold seven cards. Free cycling replaces each card, so a deck full of cyclers churns through its library; other decks pay six for three cards.
+
+== Breeches, the Blastmaker
+is: menace, evasion, spells, burn, sac-outlet, second-spell-payoff, attackers
+needs: second-spell, artifact-tokens, artifacts
+new: second-spell-payoff = rewards casting your second spell each turn; sources: text "second spell each turn"; use: these cards want each other and the same cheap spells, so like goes with like
+why: Good as a 3/3 menace alone. Its trigger needs both a second spell and an artifact to spare, so cheap instants and Treasure or Clue makers are the deck for it.
+
+== Orzhov Advokist
+is: counters, counter-giver, buff, pillowfort, high-toughness
+needs: creatures
+why: Two counters every upkeep is a strong engine. In a two-player game the opponent may take counters too but then cannot attack you, so it favors you either way.
+
+== Mardu Scout
+is: attackers, haste, blink
+needs: -
+why: A fast red attacker that keeps its use later through dash. Aggressive decks want it and it asks for nothing.
+
+== Goblin Razerunners
+is: counters, lands-in-graveyard, mana-sink, repeatable-ability, activated-ability, drain, wincon
+needs: proliferate, counter-giver, ramp
+why: Spare lands become permanent growth and damage every end step, so it finishes games. Other sources of +1/+1 counters save the lands, and cards that fetch extra lands feed it.
+
+== Sinstriker's Will
+is: auras, removal, burn, kill, interaction, heroic, targets-opponent, grants-tap-ability
+needs: has:creature+pow>=3, untap, vigilance
+new: grants-tap-ability = gives another creature an ability that costs {T}; sources: text 'has "{T}:' or 'have "{T}:' on an Aura, Equipment or anthem; use: untap effects, vigilance and defenders with power want it, as they want tap-ability creatures
+why: It turns one creature into repeatable removal for anything that enters combat. The damage is its power, so a big creature is the best host, and untap effects give extra shots.
+
+== Ronin Cliffrider
+is: attack-trigger, sweeper, removal, burn, kill, interaction
+needs: deathtouch-granting
+new: deathtouch-granting = gives your creatures deathtouch; sources: text "gains deathtouch", "has deathtouch" on others; use: pingers, first strikers and tramplers become much stronger with it
+why: Each attack deals one damage to every defending creature, which clears tokens and small blockers. Deathtouch on it makes that a one-sided sweep, but it is good enough alone against small creatures.

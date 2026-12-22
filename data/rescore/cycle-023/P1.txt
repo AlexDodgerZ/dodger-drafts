@@ -1,0 +1,96 @@
+# mtg-design-principles loaded with the Skill tool (anthropic-skills:mtg-design-principles); section 3 used
+Synthesis Pod | 3 5 | ?cheap or free spells to exile | met: every turn a two-mana spell becomes a free three-drop from the opponent's deck
+Wormhole Warp | 4 4 | -
+Vengeful Possession | 3 5 | sac-outlet | met: three mana, hit with their best creature and then sacrifice it
+Faerie Artisans | 7 7 | -
+Type-2 Phaser | 4 4 | -
+True Polymorph | 4 4 | -
+Take Possession | 5 5 | -
+Marvo, Deep Operative | 5 7 | has:mv>=6, top-manipulation | met: a 1/8 attacker that most turns draws a card and casts a huge spell for free
+Obosh, the Preypiercer | 6 8 | ?sources with odd mana value | met: a five-mana 3/5 hitting for six whose whole team deals double damage
+Mohiam, Imperial Truthsayer | 5 6 | top-manipulation | met: two mana a turn gives you a free spell and leaves the opponent a land or nothing
+Quicksilver Dagger | 6 6 | -
+Vraska's Conquistador | 2 4 | ?Vraska planeswalkers | met: a two-mana 2/1 that drains for 2 on each attack or block
+Niv-Mizzet, Supreme | 7 8 | has:instant+gold, has:sorcery+gold | met: a 5/5 hexproof-ish flier that recasts your gold spells
+Jace's Sentinel | 2 4 | ?Jace planeswalkers | met: a two-mana 2/3 that cannot be blocked
+Jodah, the Unifier | 6 9 | legendary | met: a five-mana 7/7 or bigger that pumps the team and makes each legend bring another free one
+Sarek, Federation Ambassador | 5 7 | ?creatures with several creature types | met: a four-mana 0/5 that draws one or two cards every turn and can grow the team
+Breeches, the Blastmaker | 5 7 | second-spell, artifacts | met: a three-mana 3/3 menace that copies a spell or throws damage when two spells are cast
+Plague Spitter | 4 6 | high-toughness | met: three mana to ping away small creatures every turn while your own survive
+Quag Feast | 5 7 | mill, graveyard | met: two mana, sorcery, destroy nearly any creature
+Bolas's Citadel | 7 8 | lifegain, top-manipulation | met: six mana, play two or three cards off the library each turn
+Kambal, Profiteering Mayor | 4 6 | tokens | met: a three-mana 2/4 that drains 1 each time tokens arrive and copies theirs
+Arrow Volley Trap | 5 5 | -
+Kiora, the Rising Tide | 5 8 | graveyard, mill | met: a three-mana 3/2 that loots two and makes an 8/8 on its attack
+Huatli's Spurring | 2 3 | ?Huatli planeswalkers | met: one mana, +4/+0 at instant speed
+Ribskiff | 5 6 | poison | met: a four-mana 4/4 Vehicle that draws a card and brings two poison counters a hit
+Orzhov Advokist | 6 6 | -
+Anax and Cymede & Kynaios and Tiro | 5 7 | heroic | met: a five-mana 3/8 first strike, vigilance that draws a card and may drop a land on every trick
+Impassioned Orator | 2 3 | tokens | met: a two-mana 2/2 that gains a life or more each turn
+Immersturm Battlefield | 4 5 | attackers | met: two mana gives each cheap attacker a lasting +2/+0 and haste
+Free Borg Revolutionaries | 4 5 | tokens | met: a five-mana 4/5 that pumps a wide team on arrival, or a land early
+Strategic Intervention | 4 5 | attacks-alone, evasion | met: two mana, each turn the lone attacker gets +1/+1 and the best blocker is tapped
+Cloudskate | 3 4 | blink | met: a two-mana 2/2 flier whose fading is reset
+Gitaxian Raptor | 4 5 | ?proliferate | met: a three-mana flier that keeps attacking for three or four
+Frozen Aether | 2 2 | -
+Bitter Feud | 2 4 | burn, attackers | met: five mana, all your damage is doubled while you are ahead in the race
+Sorin, Lord of Innistrad | 8 9 | tokens | met: a stream of lifelinking 1/1s with stacking +1/+0 emblems across a wide board
+Zhao Zilong, Tiger General | 5 5 | -
+Wild Slash | 6 6 | -
+Zedruu the Greathearted | 5 7 | ?permanents worth giving away | met: a four-mana 2/4 that draws two extra cards and gains 2 life every upkeep
+Shessra, Death's Whisper | 4 6 | sac-outlet, sacrifice-fodder | met: a four-mana 1/3 that forces a block and draws a card every turn for 2 life
+Unchained Berserker | 3 3 | -
+Fevered Visions | 5 6 | bounce | met: three mana, an extra card each turn while a full-handed opponent takes 2
+Festering Wound | 4 4 | -
+Graceful Cat | 2 2 | -
+Run Ashore | 4 4 | -
+Llanowar Empath | 4 4 | -
+Pyromantic Pilgrim | 3 3 | -
+Killing Wave | 3 5 | death-trigger | met: X and one black, clears their board or takes a lot of life while your own losses pay you back
+Psychic Symbiont | 6 6 | -
+Enigma Sphinx | 7 7 | -
+Court Cleric | 2 4 | ?Ajani planeswalkers | met: a one-mana 2/2 lifelink
+Goblin Razerunners | 6 7 | counter-giver | met: a four-mana 3/4 that arrives with counters soon after and burns the opponent each turn
+Karplusan Hound | 2 6 | ?Chandra planeswalkers | met: a four-mana 3/3 that deals 2 damage to anything on each attack
+Deadpool, Trading Card | 7 7 | -
+Future Flight | 6 6 | -
+Guildpact Informant | 2 5 | counters | met: a three-mana flier that adds a counter to everything on each hit
+Dissension in the Ranks | 2 3 | attackers | met: five mana, two blocking creatures of theirs fight each other
+Spectral Adversary | 6 6 | -
+Adherent of Hope | 2 5 | ?Basri planeswalkers | met: a two-mana 2/1 that grows by +1/+1 every turn
+Dream Devourer | 3 5 | has:mv>=5 | met: a two-mana 0/3 that lets big spells come down two mana cheaper, with spare mana always used
+Pendulum of Patterns | 2 2 | -
+Defender of the Queue | 6 7 | tokens | met: a four-mana 3/3 that always gives two neighbors +1/+1 and vigilance
+Consul's Shieldguard | 3 4 | energy | met: a four-mana 3/4 that makes another attacker indestructible every turn
+Sinstriker's Will | 4 5 | big-creatures | met: four mana, a big creature shoots an attacker or blocker each turn
+Dark Remedy | 2 2 | -
+Spirit of Malevolence | 3 4 | sac-outlet | met: a two-mana 2/1 that drains 1 whenever you choose to cash it in
+All Will Be One | 2 7 | counter-giver | met: a five-mana enchantment that shoots a creature or the opponent every turn
+Fleshformer | 2 6 | five-color | met: a three-mana 2/2 that each turn kills a small creature and swings as a 4/4 with fear
+Jaws of Defeat | 2 5 | ?creatures whose power and toughness differ widely | met: four mana, each creature drains the opponent for 2 or 3
+Malignus | 5 6 | evasion-granting | met: a five-mana 8/8 or so that gets through
+Purify the Grave | 1 1 | -
+Jenson Carthalion, Druid Exile | 3 6 | five-color, gold | met: a two-mana 2/2 that scries on gold spells, pays for five colors and makes 4/4 fliers
+Teferi's Sentinel | 2 4 | ?Teferi planeswalkers | met: a five-mana 6/6
+Kami of the Crescent Moon | 3 5 | opp-draw | met: a two-mana 1/3 that feeds you a card a turn and punishes the opponent for theirs
+Memnarch | 6 6 | -
+Behold the Sinister Six! | 5 8 | graveyard, mill | met: seven mana, return four to six creatures to the battlefield
+Awakener Druid | 5 6 | devotion-G | met: a three-mana 1/1 that always brings a 4/5 with it
+Magebane Lizard | 3 4 | creatures | met: a two-mana 1/4 that hurts the opponent for each noncreature spell and rarely you
+Tezzeret's Strider | 2 3 | ?Tezzeret planeswalkers | met: a three-mana 3/1 with menace
+Flying Octobot | 2 6 | tribe-villain | met: a two-mana flier that gains +1/+1 most turns
+Krile Baldesion | 4 6 | noncreature | met: a two-mana 2/1 lifelink that returns a creature with every other spell
+Angrath's Ambusher | 2 4 | ?Angrath planeswalkers | met: a three-mana 4/3
+Swimmer in Nightmares | 2 5 | mill, opp-mill, graveyard | met: a three-mana 4/4
+Sun Titan | 9 9 | -
+Glistening Oil | 5 6 | poison, evasion | met: two mana, a reusable Aura that shrinks a creature to death or turns an evasive one into a poison clock
+Jinnie Fay, Jetmir's Second | 4 7 | tokens | met: a three-mana 3/3 that turns every token into a hasty 2/2 or a 3/1
+Jackal, Genius Geneticist | 4 7 | ?cheap creatures along the curve | met: a two-mana trampler that copies a creature spell most turns and grows
+Elven Raft-Steerer | 4 5 | landfall | met: a three-mana 3/2 that taps a blocker most turns
+Souls of the Lost | 3 6 | graveyard, mill, discard | met: a two-mana 4/5 or bigger that keeps growing
+Itazura, Lingering Wick | 2 2 | -
+Warbringer | 4 5 | ?dash creatures | met: a three-mana 3/3 haste that makes other dash creatures cost two less
+Wizard's Spellbook | 3 6 | spells | met: seven mana, recast a spell from any graveyard nearly free every turn
+End-Blaze Epiphany | 6 6 | -
+Vazi, Keen Negotiator | 2 6 | treasure | met: a five-mana 3/3 haste whose gifted Treasures give you a counter and a card each time they are spent
+Reaper of the Wilds | 7 7 | -

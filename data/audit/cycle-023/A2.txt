@@ -1,0 +1,348 @@
+P001a | Y | Cheap cantrip cast first gives an extra copy
+P001b | Y | Two-mana instant cast earlier in the turn gives a copy
+P001c | Y | Two-mana instant, easy to chain before this
+P001d | W | Counts as an instant, but four mana makes the same turn hard
+C001 | wrong: - | missing: -
+P002a | W | Her return happens on the attack, too late for this enchantment's check that turn
+P002b | W | Reanimates only after flipping for seven mana and spending loyalty
+P002c | Y | Exiles cards from my graveyard every turn before attacking
+P002d | Y | Escape takes it and three others out of the graveyard before combat
+P002e | Y | Cheap jump-start leaves the graveyard before I attack
+P002f | Y | Flashback leaves the graveyard and looting fills it
+C002 | wrong: - | missing: -
+P003a | W | Escape counts only if artifact cards are among those exiled
+P003b | W | Escape counts only if artifact cards are among those exiled
+P003c | N | Leaves the graveyard but is not an artifact card
+P003d | N | Returns from the graveyard but is not an artifact card
+P003e | N | Not an artifact creature, so it cannot get the boost and menace
+P003f | N | Not an artifact creature, and it already flies
+C003 | wrong: - | missing: artifact cards that come back from or leave the graveyard themselves; ways to put artifacts into my graveyard
+P004a | Y | Scion supplies the one colorless mana needed
+P004b | W | Makes colorless, but costs six when the Seer costs four
+C004 | wrong: - | missing: -
+P005a | N | Puts a discarded land onto the battlefield; no land dies from the battlefield
+P005b | Y | Sacrifices a land from the battlefield, triggering a counter
+C005 | wrong: - | missing: ways to sacrifice my creatures; creature tokens and other creatures that die easily
+P006a | W | A 2/2 reach body is a defender until eight lands
+P006b | Y | A 3/4 for two mana attacks early and well
+P006c | Y | Flier connects and draws the card
+P006d | Y | A 3/3 flier connects and draws the card
+P006e | Y | Repeatable intimidate gets the attacker through
+P006f | Y | Permanent flying gets the attacker through every turn
+C006 | wrong: - | missing: -
+P007a | W | Food only after a five-mana creature connects
+P007b | Y | Gains three life, twice with flashback, to offset the upkeep payment
+C007 | wrong: - | missing: -
+P008a | Y | Adventure spell worth copying
+P008b | Y | Cheap Adventure spell to copy
+C008 | wrong: - | missing: -
+P009a | Y | Equipment's hit trigger loves a flying wearer
+P009b | W | Has a hit trigger but already flies and tramples
+C009 | wrong: - | missing: sturdy or hexproof creatures to carry the Aura
+P010a | Y | Untap the mana creature for another mana
+P010b | Y | Untap to add another counter
+C010 | wrong: - | missing: lands and artifacts with tap abilities worth using twice
+P011a | Y | Enchantment creature that also rewards enchantment creatures attacking
+P011b | N | Front face is no enchantment; back face is an Aura, not a creature
+P011c | W | Small body that wants spells, not attacks
+P011d | Y | One-mana 2/1 that wants to attack
+C011 | wrong: - | missing: ways to boost a growing team of tokens
+P012a | N | Not a Bird, so its attack does nothing here
+P012b | N | Not a Bird, so its attack does nothing here
+P012c | Y | Noncreature spell makes a Bird
+P012d | Y | Cheap noncreature spell makes a Bird
+P012e | Y | A Bird that attacks for the scry
+P012f | Y | Cheap flying Bird that wants to attack
+C012 | wrong: attackers | missing: cards that reward fliers
+P013a | Y | Free repeatable discard puts any creature in the graveyard
+P013b | W | One-time discard of two, as one mode among four
+P013c | Y | Mill myself for a huge pile of creatures to copy
+P013d | Y | Can mill me two and draws cards
+P013e | W | Fills the graveyard only when somebody draws extra cards
+P013f | Y | Cheap self-mill of three
+C013 | wrong: - | missing: strong creatures worth copying from the graveyard; creatures with good hit triggers or evasion to become
+P014a | Y | Instant to hit among the exiled cards
+P014b | Y | Sorcery to hit, and makes a body to sacrifice
+P014c | Y | Makes Illusions repeatedly, with growing power to sacrifice
+P014d | Y | Two cheap bodies with power from one card
+C014 | wrong: - | missing: high-power creatures to sacrifice; expensive instants and sorceries to cast free
+P015a | Y | Repeatable targeting of opponents' graveyard cards
+P015b | Y | Targets the opponent on entering, a crime
+P015c | Y | Makes any color for the three-color cost
+P015d | Y | Filters mana into any color and replaces itself
+C015 | wrong: - | missing: -
+P016a | Y | Unblockable every turn grows the Slith
+P016b | Y | Flying makes the Slith connect
+C016 | wrong: - | missing: -
+P017a | Y | Hasty attacker that can be made nearly unblockable
+P017b | Y | Has haste, so it is a legal target
+P017c | W | Good hit trigger, but no haste to be targeted
+P017d | Y | Speed can carry it, and it is a noncreature spell too
+P017e | Y | Three-mana noncreature spell triggers it
+P017f | W | Noncreature, but seven mana and it kills my own team
+C017 | wrong: - | missing: ways to give my other creatures haste
+P018a | Y | Repeatable exile from my graveyard prepares Kirol
+P018b | Y | Exiles a card from my graveyard every turn
+P018c | Y | Exiles itself from the graveyard cheaply
+P018d | Y | Exiles itself from the graveyard for value
+P018e | W | A single surveil 1 barely fills the graveyard
+P018f | Y | Lets me discard a card every turn
+C018 | wrong: - | missing: -
+P019a | N | Makes me lose a creature itself; not extra fodder
+P019b | Y | Mobilize tokens die anyway, so sacrifice them for cards
+P019c | Y | Three Spirits to sacrifice
+P019d | W | Tokens only with creatures entering from the graveyard
+P019e | Y | Dies into three more creatures to sacrifice
+P019f | Y | Dies into another body to sacrifice
+C019 | wrong: - | missing: -
+P020a | Y | One spare body turns on flying and trample
+P020b | W | Token costs five mana and needs a creature in the graveyard
+P020c | Y | Deals damage when devoured, and offspring gives a second body
+P020d | Y | Leaves a counter when devoured
+C020 | wrong: - | missing: temporary steal effects, to devour the stolen creature
+P071a | Y | Attacks each turn and loves double strike
+P071b | W | Plain 2/1 body that prefers to be sacrificed
+C071 | wrong: - | missing: high-power or trampling creatures to give double strike; other Rooms and cards that reward unlocking doors
+P072a | Y | Enchants it for a big boost with protection from loss
+P072b | Y | Cheap Aura turns it on and grows it
+C072 | wrong: - | missing: -
+P073a | Y | Kicker creature that triggers it
+P073b | Y | Kicked with a land for no extra mana
+C073 | wrong: - | missing: -
+P074a | N | Shares the keyword, but nothing here rewards other plot cards
+P074b | W | Plot is not rewarded here; at best a body to copy
+P074c | W | Copying a legend loses one of the two to the legend rule
+P074d | Y | Copying it repeats the stun
+C074 | wrong: plot | missing: big or powerful creatures worth copying
+P075a | Y | Cheap flier gets +2/+0 when attacking
+P075b | Y | Flier gets +2/+0 when attacking
+C075 | wrong: - | missing: -
+P076a | W | Drain costs four mana plus a creature card I want back
+P076b | Y | Direct loss of life turns on spectacle
+P076c | Y | Mills four cards into my graveyard
+P076d | Y | Mills four and is a creature itself
+P076e | Y | Surveils on each attack
+P076f | Y | Free repeatable surveil, and puts creatures in the graveyard
+C076 | wrong: - | missing: cheap evasive attackers to make the opponent lose life; creatures with enters abilities worth recasting
+P077a | N | Shares the keyword only; makes 2/1 tokens, not power 4
+P077b | Y | Plotted, it enters as a 5/5 and draws a card
+C077 | wrong: plot | missing: creatures with power 4 or greater
+P078a | Y | Taps for colorless every turn
+P078b | Y | Taps for colorless every turn
+C078 | wrong: - | missing: aggressive creatures to swing when blockers are shut off
+P079a | Y | Instant triggers the boost
+P079b | Y | Instant triggers the boost and adds four power
+C079 | wrong: - | missing: instants and sorceries that cost five or more
+P080a | W | Spare body once its enters ability is used, nothing more
+P080b | W | Spare body after looting, but wants to stay in play
+P080c | Y | Rewards each creature I sacrifice
+P080d | Y | Moves the counters of creatures that die
+P080e | Y | Leaves a second Zombie to sacrifice
+P080f | Y | Sacrificing it returns everything it exiled
+C080 | wrong: - | missing: creatures that keep coming back from the graveyard
+P081a | W | Targets only when I cast an expensive spell
+P081b | Y | Targets a creature with every creature spell I cast
+C081 | wrong: - | missing: -
+P082a | W | Can target their creature, but is meant for mine
+P082b | Y | Repeatable ability aimed at opposing creatures
+P082c | Y | A Rogue, so it gets first strike
+P082d | W | A Rogue, but a 0/1 gains nothing from first strike
+C082 | wrong: - | missing: -
+P083a | W | Its enters ability only redirects a spell, rarely worth repeating
+P083b | Y | Dies, returns to hand and brings back another permanent again
+P083c | Y | Any color every turn
+P083d | W | Makes mana only while crewed
+P083e | Y | Repeatable sacrifice to loop creatures back to hand
+P083f | Y | Sacrifices two at a time for value, and Liesa returns them
+C083 | wrong: - | missing: -
+P084a | Y | Enchantment that also gives the wearer flying
+P084b | Y | Cheap enchantment that stays in play
+P084c | Y | One-mana artifact that also boosts the wearer
+P084d | Y | Artifact that stays in play
+C084 | wrong: - | missing: evasive or hard-to-kill creatures to wear it
+P085a | Y | Repeatable sacrifice, with more life loss
+P085b | W | Sacrifice ability only after three Treasures and a transform
+P085c | Y | Makes a Treasure on every attack
+P085d | Y | Leaves a Treasure to sacrifice for the drain
+C085 | wrong: - | missing: creature tokens and other fodder; artifacts that sacrifice themselves
+P086a | Y | Discards big creatures at will
+P086b | W | Mills two only when a 1/1 connects
+P086c | W | Six mana before the Blood tokens can discard anything
+P086d | Y | Repeatable discard of a creature to bring back
+P086e | W | Only unplayed exiled cards reach the graveyard
+P086f | Y | Mills as many of my cards as I pay for
+C086 | wrong: - | missing: creatures with strong enters, attack or dies abilities
+P087a | Y | Fetches a missing basic land
+P087b | Y | Two extra mana in any colors
+P087c | Y | A Sliver, so it gets cascade
+P087d | Y | A cheap Sliver, so it gets cascade
+P087e | Y | Two-mana source of any color
+P087f | Y | Cheap source of any color
+C087 | wrong: - | missing: -
+P088a | N | Returns only on a natural 20, which nothing here rolls
+P088b | Y | Discard it and buy it back every time
+C088 | wrong: - | missing: cards that are good to discard, such as madness; big creatures and ways to reanimate them
+P089a | W | Leaves the graveyard only when a six-drop enters
+P089b | Y | Unearth takes it out of the graveyard for three mana
+P089c | Y | Exiles itself from the graveyard
+P089d | Y | Two-mana disturb leaves the graveyard and gets the discount
+P089e | Y | Two-mana evoke returns a creature and turns on the discount
+P089f | W | Works, but five mana leaves little for the discounted spell
+C089 | wrong: - | missing: -
+P090a | Y | A Room with two doors to unlock
+P090b | Y | A Room with two cheap doors to unlock
+C090 | wrong: - | missing: -
+P091a | Y | One-mana Lesson that also boosts Aang
+P091b | Y | A Lesson, so Aang gains lifelink
+C091 | wrong: - | missing: my own creatures with enters abilities to airbend and recast
+P092a | Y | Artifact creature worth getting back
+P092b | Y | Cheap artifact creature to get back
+P092c | Y | Mills three cards
+P092d | Y | Puts exactly the artifact creatures I choose into the graveyard
+C092 | wrong: - | missing: ways to sacrifice or discard my artifact creatures
+P093a | W | Fills the graveyard only if bargained
+P093b | W | Mills two, then takes a creature back out
+P093c | Y | Discards any number of creatures at once
+P093d | Y | Loots on every attack
+P093e | Y | Repeatable sacrifice puts creatures in the graveyard
+P093f | Y | Cheap sacrifice each turn puts creatures in the graveyard
+C093 | wrong: - | missing: ways to make her unblockable or give her flying; a high number of creatures
+P094a | Y | Creature that exiles itself from the graveyard cheaply
+P094b | W | Returns only if a Vehicle connects
+P094c | Y | Creature card leaves the graveyard
+P094d | Y | Both itself and the returned creature leave the graveyard
+P094e | Y | Delves creatures away and returns one
+P094f | Y | Exiles a creature card as its cost
+C094 | wrong: - | missing: -
+P095a | Y | Draws two and discards one on each hit
+P095b | W | Discards the hand once, at a high price
+P095c | Y | Surveils every turn
+P095d | Y | Mills two every turn
+P095e | Y | Mills three cards
+P095f | Y | Mills four cards for two mana
+C095 | wrong: - | missing: -
+P096a | N | Mana ability is excluded; the other works from the graveyard, not the battlefield
+P096b | W | Power-up works only once
+P096c | Y | Equip is an artifact ability that triggers it
+P096d | Y | Equip triggers it and the boost is large
+P096e | Y | Non-mana tap ability triggers it on several turns
+P096f | N | Its only ability is a mana ability, which is excluded
+C096 | wrong: - | missing: cheap abilities I can activate many times a turn; ways to give it evasion
+P097a | W | One card per hit, from a four-mana creature
+P097b | Y | Discards on entering and on each attack
+P097c | Y | Puts three cards plus a creature in the graveyard
+P097d | Y | Can mill me four and draws cards
+P097e | W | Discards only with artifact spells
+P097f | W | Discards just one card, once
+C097 | wrong: - | missing: cards with many different mana values
+P098a | Y | Artifact that adds power and stays in play
+P098b | Y | Artifact that adds power and helps cast it
+C098 | wrong: - | missing: ways to give it evasion or trample
+P099a | W | Makes only the one creature wearing it a Zombie
+P099b | Y | A nontoken Zombie
+P099c | N | Sacrifices only white creatures, three at a time; Zombies are black
+P099d | Y | Cheap repeatable sacrifice for Zombies
+C099 | wrong: - | missing: -
+P100a | Y | Choose-one spell triggers the drain
+P100b | Y | Choose-one spell triggers the drain
+C100 | wrong: - | missing: -
+P101a | Y | Kicker spell triggers the boost
+P101b | Y | Kicker spell triggers the boost
+C101 | wrong: - | missing: -
+P102a | Y | Big Vehicle to return, and the Pilot crews it alone
+P102b | Y | A 6/6 Vehicle to return, and the Pilot crews it alone
+P102c | Y | Discards any number of big creatures
+P102d | N | The opponent gets the Blood tokens, not me
+P102e | Y | Loots on every attack, and is a Vehicle to return
+P102f | Y | Connives on every attack
+C102 | wrong: - | missing: big creatures worth bringing back
+P103a | W | Exiles a single graveyard card, once
+P103b | Y | Exiles an opposing creature, which counts for Umbris
+P103c | Y | Changeling triggers it, and can copy a Horror
+P103d | Y | A Horror that can fetch another four-drop
+C103 | wrong: - | missing: ways to give Umbris evasion; ways to blink my Nightmares and Horrors
+P104a | N | A nonartifact spell, which this mana cannot cast
+P104b | Y | Artifact whose activated ability can use the mana
+P104c | Y | Huge artifact creature this mana helps cast
+P104d | Y | Expensive artifact, and its X ability can use the mana
+C104 | wrong: - | missing: -
+P105a | Y | Permanent menace and extra power for more Blood
+P105b | Y | Stops all blockers for one big hit
+P105c | W | A Clue only when there is excess damage
+P105d | Y | Treasure is sacrificed for mana and deals damage
+P105e | Y | Makes a Food and sacrifices itself, both trigger Jaws
+P105f | Y | Food every turn to sacrifice for damage
+C105 | wrong: - | missing: ways to sacrifice artifacts at will; cards that are good to discard to Blood
+P106a | Y | Three energy for more shots
+P106b | Y | Four energy over two chapters
+C106 | wrong: - | missing: ways to untap it; ways to give it deathtouch
+P107a | Y | Unblockable infect Human gets +3/+0
+P107b | Y | A Human that gets the extra power
+C107 | wrong: - | missing: evasive creatures to carry it
+P108a | Y | Three more power means three more poison on a flier
+P108b | W | Only one extra power
+P108c | Y | Infect creature that also proliferates
+P108d | Y | Gives poison and returns when the Drake proliferates
+P108e | W | One counter on a stolen creature that is soon exiled
+P108f | W | At most one counter, once
+C108 | wrong: - | missing: -
+P109a | Y | Repeatable Treasure to sacrifice when attacking
+P109b | Y | Thopter token to sacrifice, though only once
+P109c | Y | Treasure on entering and again when sacrificed
+P109d | Y | A Food with every attack to sacrifice
+C109 | wrong: - | missing: creature tokens and other spare creatures to sacrifice; creatures that leave value when they die
+P110a | N | Scries; the card checks for surveil only
+P110b | N | Scries; the card checks for surveil only
+C110 | wrong: scry | missing: cards that surveil, best every turn; ways to give it evasion
+P111a | W | Returns only when I sacrifice a Clue
+P111b | Y | Good discard, since jump-start casts it later
+P111c | Y | Looter's draw is often the second, which mills three
+P111d | Y | Mills four toward threshold
+P111e | W | Adds only itself and one discard
+P111f | Y | Mills a card every turn
+C111 | wrong: - | missing: Equipment and other boosts for an unblockable creature
+P112a | Y | Can still be cast after the hand is discarded
+P112b | Y | Discarded, it still has flashback
+P112c | Y | Hasty flier is likely to be unblocked for sneak
+P112d | N | Flies only after four levels, which returning it loses
+C112 | wrong: - | missing: creatures with enters abilities worth returning to hand; cheap cards that empty my hand fast
+P113a | W | An Eldrazi, but twelve mana and little to do with this
+P113b | N | Eldrazi only as a changeling; does nothing for this card
+C113 | wrong: - | missing: lots of extra mana to cast it and activate it; cards that reward or sacrifice many tokens
+P114a | Y | Strips two cards toward the empty hand
+P114b | Y | Makes the opponent discard every turn
+P114c | N | Makes me discard; the card wants the opponent's hand empty
+P114d | N | Makes me discard; the card wants the opponent's hand empty
+C114 | wrong: discard | missing: -
+P115a | W | Makes only blue of her three colors
+P115b | W | Makes only black of her three colors
+P115c | Y | Enters with a counter to double
+P115d | W | Gets counters only when fliers die
+P115e | Y | Cheap Aura that modifies and gets copied
+P115f | Y | Aura gets copied, and copies boost every enchanted creature
+C115 | wrong: - | missing: -
+P116a | Y | Grows with every sacrifice
+P116b | Y | Untaps whenever I sacrifice a creature
+P116c | Y | Two bodies to sacrifice from one card
+P116d | W | Six mana for each token
+P116e | Y | Returns to hand to be sacrificed again
+P116f | Y | Sacrifice on demand empties the opponent's hand
+C116 | wrong: - | missing: cards that reward a full graveyard
+P117a | Y | Good discard to connive, since embalm uses it later
+P117b | Y | Good discard to connive, castable from the graveyard
+P117c | Y | Repeatable draw makes the second card each turn
+P117d | W | Extra card only once
+C117 | wrong: - | missing: ways to give him evasion so he attacks safely
+P118a | Y | One-mana artifact lowers the cost
+P118b | Y | Two artifacts from one card
+C118 | wrong: - | missing: -
+P119a | Y | Can make a Treasure every turn
+P119b | Y | Makes me a Treasure every turn
+P119c | W | Makes colors only after it dies and transforms
+P119d | Y | Treasures on each attack fix colors
+P119e | Y | A Rogue that also makes Treasures
+P119f | Y | Counts as an outlaw, and haste suits a 4/2 trampler
+C119 | wrong: - | missing: -
+P120a | Y | Finds two basics of missing colors
+P120b | Y | One-mana source of any color
+C120 | wrong: - | missing: burn spells and other noncreature cards that deal damage

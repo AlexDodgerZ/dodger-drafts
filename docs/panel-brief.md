@@ -20,7 +20,7 @@ Read `docs/card-evaluation.md` whole (the `mtg-card-evaluation` skill, if it is 
 - The others were scored by agents. They are usually right within a point, and they share the habits below, so let the card's text overrule a reference that looks wrong.
 - Ask "is this card better or worse than that one in a typical deck, and by how much?" rather than scoring from nothing.
 - Need words added in cycle 020, for when a card's text says so: `attackers` (raid, battalion, "whenever you attack", "for each attacking creature": a deck of cheap creatures that attack every turn), `hand-size` (cards that count the cards in your hand), `opp-draw` (cards paid off when the opponent draws), `learn`.
-- A card with an off-color cost (Lingering Souls' black flashback, Norman Osborn's {1}{U}{B}{R} to transform) is scored as if the deck has that color, the way a three-color card is scored assuming the deck is in its colors. The engine itself counts the card for less in a deck without the color (since cycle 022), so do not take it off twice.
+- A card with an off-color cost (Lingering Souls' black flashback, Norman Osborn's {1}{U}{B}{R} to transform) is scored as if the deck has that color, the way a three-color card is scored assuming the deck is in its colors. The engine takes the card at that score, as it does a hybrid card (Alex, 21 Dec 2026: "we don't need a third score for off-color cards"), so do not lower a score for a deck that lacks the color.
 
 ## Habits to correct for
 

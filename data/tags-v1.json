@@ -123,7 +123,8 @@
   "hand-size": "Keeps a hand full (computed): no maximum hand size, or draws three or more cards at once. Light unless it lifts the maximum.",
   "opp-draw": "Makes an opponent draw (computed): \"each player draws\", \"target player draws\". Light unless it does so every turn.",
   "graveyard-types": "Puts an unusual card type into your graveyard (computed): a noncreature artifact, enchantment, land, planeswalker or battle that sacrifices itself, cycles, or is a Saga.",
-  "duplicate": "A second copy of a card already in the draft (computed, on the copy only): what cards that reward two cards of one name ask for."
+  "duplicate": "A second copy of a card already in the draft (computed, on the copy only): what cards that reward two cards of one name ask for.",
+  "coin-flip": "Flips a coin (computed)."
  },
  "roles": {
   "removal": "Kills, exiles, bounces or neutralizes opposing permanents.",
@@ -251,7 +252,8 @@
   "attackers": "Creatures that attack early and often, for raid, battalion, \"whenever you attack\" and burn that only goes to the face.",
   "hand-size": "Ways to hold many cards, for a card that counts the cards in your hand.",
   "opp-draw": "Ways to make the opponent draw or hold cards, for Underworld Dreams and cards that count an opponent's hand.",
-  "graveyard-types": "Card types in your graveyard beyond creatures and spells, for delirium and cards that count card types there."
+  "graveyard-types": "Card types in your graveyard beyond creatures and spells, for delirium and cards that count card types there.",
+  "coin-flip": "Cards that flip coins, for a card that rewards a flip won or lost or changes how flips come out (Krark's Thumb, Okaun, Tavern Scoundrel)."
  },
  "computed": {
   "spells (is)": "Type line contains Instant or Sorcery.",
@@ -456,7 +458,8 @@
   "hand-size",
   "opp-draw",
   "graveyard-types",
-  "duplicate"
+  "duplicate",
+  "coin-flip"
  ],
  "computedRoles": [
   "cheap-creature",
@@ -553,6 +556,7 @@
   "hand-size": "two taggers, cycle 020 (hand-size, big-hand), and 44 cards sharing the clause with no need",
   "opp-draw": "three taggers, cycle 020 (opp-draws)",
   "graveyard-types": "three taggers, cycle 021 (as delirium), on Drag to the Roots: \"these need graveyard fillers that bin varied types\"",
-  "duplicate": "Alex, 19 Dec 2026: \"Harness the Storm and other cards that work around multiples (Like Pyromancer Ascension) should be supportable\""
+  "duplicate": "Alex, 19 Dec 2026: \"Harness the Storm and other cards that work around multiples (Like Pyromancer Ascension) should be supportable\"",
+  "coin-flip": "two taggers, cycle 023 (Breeches, the Blastmaker): \"like with like, since cards that fix or reward flips ask for it\""
  }
 }

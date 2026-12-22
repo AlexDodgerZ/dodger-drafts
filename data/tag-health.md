@@ -1,43 +1,14 @@
 # Tag health
 
-25539 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
+25505 nonland cards. Sources = cards that satisfy a need for the tag (as the engine counts them). Payoffs = cards that need it.
 
 ## Needs with no source at all (the payoff can never be supported)
 
 - `has:creature+duplicate`: needed by Mask of the Mimic; Echoing Return; Remembrance; Mirror Box (+2), no card in the pool satisfies it
 - `has:instant|sorcery+duplicate`: needed by Frostpyre Arcanist; Pyromancer Ascension; Harness the Storm, no card in the pool satisfies it
 - `has:permanent+duplicate`: needed by Chrome Replicator; Clarion Ultimatum, no card in the pool satisfies it
-- `card:Vraska,_Scheming_Gorgon`: needed by Vraska's Scorn, no card in the pool satisfies it
 - `has:artifact+duplicate`: needed by Mishra, Artificer Prodigy, no card in the pool satisfies it
 - `has:card+duplicate`: needed by Sphinx of the Chimes, no card in the pool satisfies it
-- `card:Basri,_Devoted_Paladin`: needed by Basri's Aegis, no card in the pool satisfies it
-- `card:Angrath,_Minotaur_Pirate`: needed by Angrath's Fury, no card in the pool satisfies it
-- `card:Vraska,_Regal_Gorgon`: needed by Vraska's Stoneglare, no card in the pool satisfies it
-- `card:Nissa,_Nature's_Artisan`: needed by Verdant Crescendo, no card in the pool satisfies it
-- `card:Jace,_Ingenious_Mind-Mage`: needed by Grasping Current, no card in the pool satisfies it
-- `card:Ajani,_Inspiring_Leader`: needed by Goldmane Griffin, no card in the pool satisfies it
-- `card:Domri,_City_Smasher`: needed by Domri's Nodorog, no card in the pool satisfies it
-- `card:Teferi,_Timebender`: needed by Niambi, Faithful Healer, no card in the pool satisfies it
-- `card:Nicol_Bolas,_the_Deceiver`: needed by Visage of Bolas, no card in the pool satisfies it
-- `card:Vivien,_Nature's_Avenger`: needed by Ethereal Elk, no card in the pool satisfies it
-- `card:Ral,_Caller_of_Storms`: needed by Ral's Dispersal, no card in the pool satisfies it
-- `card:Chandra,_Flame's_Catalyst`: needed by Chandra's Firemaw, no card in the pool satisfies it
-- `card:Sorin,_Vampire_Lord`: needed by Sorin's Guide, no card in the pool satisfies it
-- `card:Chandra,_Bold_Pyromancer`: needed by Chandra's Outburst, no card in the pool satisfies it
-- `card:Mu_Yanling,_Celestial_Wind`: needed by Yanling's Harbinger, no card in the pool satisfies it
-- `card:Chandra,_Flame's_Fury`: needed by Chandra's Flame Wave, no card in the pool satisfies it
-- `card:Garruk,_Savage_Herald`: needed by Garruk's Warsteed, no card in the pool satisfies it
-- `card:Ashiok,_Sculptor_of_Fears`: needed by Ashiok's Forerunner, no card in the pool satisfies it
-- `card:Rowan,_Fearless_Sparkmage`: needed by Rowan's Stalwarts, no card in the pool satisfies it
-- `card:Nissa,_Genesis_Mage`: needed by Nissa's Encouragement, no card in the pool satisfies it
-- `card:Tezzeret,_Master_of_Metal`: needed by Tezzeret's Betrayal, no card in the pool satisfies it
-- `card:Teferi,_Timeless_Voyager`: needed by Teferi's Wavecaster, no card in the pool satisfies it
-- `card:Chandra,_Pyrogenius`: needed by Liberating Combustion, no card in the pool satisfies it
-- `card:Ajani,_Valiant_Protector`: needed by Ajani's Aid, no card in the pool satisfies it
-- `card:Dovin,_Architect_of_Law`: needed by Dovin's Dismissal, no card in the pool satisfies it
-- `card:Huatli,_Dinosaur_Knight`: needed by Sun-Blessed Mount, no card in the pool satisfies it
-- `card:Jace,_Arcane_Strategist`: needed by Jace's Ruse, no card in the pool satisfies it
-- `card:Liliana,_Death_Mage`: needed by Liliana's Scorn, no card in the pool satisfies it
 
 ## Needs with too few sources to draft around (under 15, or under 8 for a creature type)
 
@@ -45,16 +16,16 @@
 
 ## Is-tags and roles the engine has no use for yet (find them a use, or drop them)
 
-- `combat-trick` (1132 cards): nothing needs it and the engine doesn't group or count it
-- `enters-ability` (874 cards): nothing needs it and the engine doesn't group or count it
+- `combat-trick` (1131 cards): nothing needs it and the engine doesn't group or count it
+- `enters-ability` (871 cards): nothing needs it and the engine doesn't group or count it
 - `ward` (183 cards): nothing needs it and the engine doesn't group or count it
 - `protection` (112 cards): nothing needs it and the engine doesn't group or count it
 - `wincon` (6 cards): nothing needs it and the engine doesn't group or count it
 
 ## Very broad is-tags (over a quarter of the pool; fine as support, weak as a theme)
 
-- `noncreature`: 10356 cards (41% of the pool)
-- `mana-sink`: 6904 cards (27% of the pool)
+- `noncreature`: 10334 cards (41% of the pool)
+- `mana-sink`: 6893 cards (27% of the pool)
 
 ## Very small is-tags (under 10 cards)
 
@@ -122,120 +93,121 @@
 
 | Need | Payoffs | With a gap | Sources | Sources by color (W / U / B / R / G) |
 | --- | --- | --- | --- | --- |
-| `mill` | 2120 | 2037 | 500 | 21 / 191 / 211 / 31 / 159 |
-| `discard` | 1847 | 1768 | 917 | 78 / 375 / 212 / 350 / 61 |
-| `creatures` | 1534 | 1486 | 15183 | 3850 / 3448 / 3602 / 3507 / 3813 |
-| `tokens` | 1419 | 1412 | 2851 | 894 / 555 / 641 / 616 / 776 |
-| `sac-outlet` | 1351 | 1318 | 462 | 55 / 25 / 311 / 94 / 67 |
-| `graveyard` | 1115 | 1109 | 1652 | 128 / 666 / 522 / 388 / 260 |
-| `graveyard-ability` | 1104 | 956 | 781 | 130 / 160 / 261 / 186 / 153 |
-| `fixing` | 851 | 587 | 1144 | 117 / 131 / 177 / 306 / 506 |
-| `artifacts` | 786 | 783 | 3798 | 551 / 612 / 539 / 595 / 385 |
-| `ramp` | 766 | 415 | 1920 | 181 / 319 / 252 / 488 / 884 |
-| `big-creatures` | 669 | 662 | 3691 | 667 / 718 / 997 / 1126 / 1205 |
-| `spells` | 607 | 602 | 6046 | 1152 / 1529 / 1477 / 1477 / 1174 |
-| `saboteur` | 546 | 525 | 548 | 74 / 211 / 186 / 133 / 108 |
+| `mill` | 2120 | 2035 | 500 | 21 / 189 / 210 / 31 / 159 |
+| `discard` | 1842 | 1761 | 917 | 78 / 375 / 211 / 350 / 61 |
+| `creatures` | 1532 | 1483 | 15171 | 3846 / 3443 / 3599 / 3502 / 3808 |
+| `tokens` | 1416 | 1408 | 2845 | 892 / 552 / 641 / 614 / 775 |
+| `sac-outlet` | 1351 | 1316 | 468 | 55 / 25 / 315 / 94 / 68 |
+| `graveyard` | 1115 | 1108 | 1652 | 127 / 663 / 520 / 388 / 260 |
+| `graveyard-ability` | 1104 | 955 | 781 | 130 / 160 / 261 / 186 / 153 |
+| `fixing` | 851 | 587 | 1140 | 116 / 130 / 176 / 304 / 503 |
+| `artifacts` | 785 | 782 | 3793 | 550 / 609 / 534 / 593 / 384 |
+| `ramp` | 767 | 416 | 1916 | 180 / 318 / 251 / 486 / 883 |
+| `big-creatures` | 671 | 664 | 3686 | 666 / 718 / 996 / 1122 / 1204 |
+| `spells` | 606 | 601 | 6028 | 1146 / 1520 / 1468 / 1471 / 1167 |
+| `saboteur` | 545 | 522 | 548 | 74 / 211 / 186 / 133 / 108 |
 | `death-trigger` | 515 | 515 | 630 | 143 / 87 / 218 / 116 / 135 |
-| `counters` | 490 | 486 | 2849 | 737 / 468 / 610 / 475 / 1143 |
-| `etb` | 462 | 460 | 3350 | 860 / 793 / 809 / 614 / 834 |
-| `death-payoff` | 450 | 448 | 229 | 43 / 12 / 157 / 41 / 45 |
-| `sacrifice-fodder` | 423 | 420 | 2599 | 837 / 468 / 643 / 486 / 624 |
-| `evasion-granting` | 377 | 367 | 563 | 141 / 195 / 81 / 138 / 33 |
-| `attackers` | 369 | 299 | 5846 | 1676 / 1029 / 1353 / 1647 / 1402 |
-| `noncreature` | 335 | 300 | 10356 | 2031 / 2297 / 2146 / 2165 / 1871 |
-| `landfall` | 286 | 282 | 287 | 11 / 39 / 12 / 29 / 247 |
-| `equipment` | 254 | 252 | 603 | 80 / 34 / 55 / 79 / 33 |
-| `enchantments` | 248 | 246 | 2638 | 725 / 617 / 528 / 511 / 615 |
-| `lifegain` | 238 | 237 | 1997 | 916 / 159 / 819 / 119 / 480 |
-| `multicolor` | 226 | 207 | 5012 | 1865 / 1888 / 1875 / 1979 / 2131 |
-| `tap-ability` | 216 | 201 | 1531 | 331 / 380 / 280 / 346 / 438 |
-| `mana-sink` | 206 | 178 | 6904 | 1268 / 2065 / 1674 / 1591 / 1716 |
-| `legendary` | 203 | 203 | 3898 | 1266 / 1195 / 1143 / 1207 / 1091 |
-| `fliers` | 155 | 154 | 3056 | 1089 / 1198 / 761 / 523 / 200 |
+| `counters` | 491 | 487 | 2847 | 735 / 467 / 610 / 475 / 1142 |
+| `etb` | 462 | 458 | 3338 | 856 / 788 / 806 / 609 / 830 |
+| `death-payoff` | 456 | 454 | 229 | 43 / 12 / 157 / 41 / 45 |
+| `sacrifice-fodder` | 425 | 422 | 2599 | 836 / 466 / 643 / 485 / 624 |
+| `evasion-granting` | 377 | 367 | 563 | 141 / 195 / 80 / 138 / 33 |
+| `attackers` | 355 | 285 | 5844 | 1675 / 1026 / 1352 / 1646 / 1401 |
+| `noncreature` | 329 | 299 | 10334 | 2024 / 2288 / 2136 / 2159 / 1865 |
+| `landfall` | 285 | 281 | 302 | 12 / 41 / 14 / 33 / 255 |
+| `equipment` | 254 | 252 | 603 | 80 / 33 / 54 / 79 / 33 |
+| `enchantments` | 248 | 246 | 2636 | 723 / 617 / 528 / 511 / 614 |
+| `lifegain` | 238 | 237 | 1996 | 916 / 159 / 818 / 119 / 478 |
+| `multicolor` | 226 | 206 | 4994 | 1857 / 1879 / 1867 / 1972 / 2122 |
+| `tap-ability` | 216 | 200 | 1531 | 331 / 380 / 279 / 345 / 438 |
+| `mana-sink` | 206 | 178 | 6893 | 1264 / 2059 / 1669 / 1588 / 1713 |
+| `legendary` | 203 | 203 | 3896 | 1264 / 1193 / 1141 / 1207 / 1091 |
+| `fliers` | 155 | 154 | 3054 | 1088 / 1196 / 761 / 523 / 199 |
 | `proliferate` | 147 | 139 | 95 | 15 / 37 / 16 / 4 / 38 |
-| `burn` | 146 | 146 | 2348 | 235 / 153 / 280 / 1778 / 312 |
-| `extra-draw` | 141 | 140 | 3036 | 478 / 1433 / 664 / 532 / 529 |
+| `burn` | 146 | 146 | 2344 | 235 / 153 / 278 / 1774 / 312 |
+| `extra-draw` | 141 | 140 | 3036 | 476 / 1433 / 662 / 532 / 528 |
 | `auras` | 137 | 137 | 601 | 167 / 124 / 95 / 102 / 163 |
-| `poison` | 136 | 136 | 120 | 22 / 11 / 40 / 4 / 41 |
-| `second-spell` | 134 | 131 | 2422 | 479 / 548 / 512 / 580 / 493 |
-| `card-draw` | 132 | 120 | 5169 | 843 / 2020 / 1181 / 1092 / 1154 |
+| `poison` | 136 | 136 | 118 | 21 / 11 / 39 / 4 / 40 |
+| `second-spell` | 134 | 130 | 2422 | 479 / 547 / 512 / 580 / 493 |
+| `card-draw` | 132 | 120 | 5159 | 839 / 2015 / 1176 / 1090 / 1151 |
 | `vehicles` | 131 | 131 | 199 | 32 / 39 / 27 / 32 / 14 |
 | `five-color` | 128 | 110 | 296 | 10 / 13 / 10 / 25 / 127 |
-| `evasion` | 126 | 117 | 4883 | 1282 / 1539 / 1279 / 1050 / 861 |
-| `artifact-tokens` | 124 | 124 | 985 | 200 / 210 / 214 / 299 / 203 |
+| `evasion` | 126 | 117 | 4879 | 1281 / 1538 / 1279 / 1049 / 858 |
+| `artifact-tokens` | 124 | 124 | 981 | 200 / 209 / 211 / 298 / 202 |
 | `food` | 105 | 105 | 139 | 35 / 9 / 36 / 3 / 76 |
-| `drain` | 97 | 96 | 1332 | 123 / 108 / 526 / 783 / 68 |
-| `top-manipulation` | 96 | 95 | 649 | 130 / 297 / 144 / 70 / 76 |
+| `drain` | 97 | 96 | 1328 | 123 / 108 / 523 / 780 / 68 |
+| `top-manipulation` | 96 | 95 | 649 | 129 / 296 / 144 / 70 / 76 |
 | `heroic` | 92 | 92 | 1098 | 273 / 153 / 147 / 216 / 410 |
 | `lands-in-graveyard` | 89 | 84 | 83 | 7 / 7 / 14 / 38 / 39 |
-| `reanimation` | 87 | 85 | 290 | 108 / 11 / 211 / 23 / 19 |
-| `kill` | 84 | 79 | 3268 | 495 / 188 / 1104 / 1425 / 539 |
-| `graveyard-types` | 78 | 78 | 673 | 129 / 124 / 136 / 140 / 127 |
-| `buff` | 78 | 76 | 2521 | 912 / 227 / 293 / 488 / 763 |
+| `reanimation` | 87 | 85 | 289 | 108 / 11 / 210 / 23 / 19 |
+| `kill` | 85 | 80 | 3261 | 494 / 187 / 1099 / 1421 / 538 |
+| `buff` | 79 | 77 | 2518 | 908 / 226 / 293 / 488 / 760 |
+| `graveyard-types` | 78 | 78 | 672 | 128 / 124 / 136 / 140 / 126 |
 | `energy` | 77 | 77 | 133 | 29 / 40 / 8 / 40 / 24 |
 | `attacks-alone` | 76 | 76 | 67 | 38 / 8 / 14 / 10 / 12 |
 | `hand-size` | 72 | 69 | 534 | 44 / 304 / 103 / 116 / 61 |
-| `planeswalkers` | 72 | 72 | 252 | 68 / 77 / 67 / 72 / 65 |
+| `planeswalkers` | 72 | 72 | 251 | 68 / 77 / 66 / 72 / 65 |
 | `colorless-mana` | 71 | 70 | 188 | 9 / 32 / 20 / 21 / 49 |
-| `tapper` | 70 | 62 | 518 | 189 / 299 / 15 / 31 / 21 |
-| `high-toughness` | 70 | 69 | 2678 | 788 / 924 / 544 / 466 / 620 |
+| `high-toughness` | 70 | 69 | 2676 | 787 / 923 / 544 / 466 / 617 |
+| `tapper` | 69 | 60 | 518 | 189 / 299 / 15 / 31 / 21 |
 | `treasure` | 58 | 53 | 305 | 24 / 39 / 77 / 167 / 47 |
-| `ring` | 57 | 47 | 58 | 11 / 16 / 24 / 9 / 10 |
+| `ring` | 57 | 46 | 58 | 11 / 16 / 24 / 9 / 10 |
 | `taps-own` | 54 | 47 | 574 | 162 / 112 / 76 / 79 / 107 |
-| `opp-mill` | 52 | 51 | 226 | 3 / 161 / 80 / 5 / 6 |
-| `morph` | 52 | 49 | 276 | 51 / 84 / 50 / 52 / 71 |
+| `opp-mill` | 52 | 51 | 226 | 3 / 161 / 79 / 5 / 6 |
+| `morph` | 52 | 48 | 276 | 51 / 84 / 50 / 52 / 71 |
 | `day-night` | 51 | 45 | 48 | 4 / 4 / 4 / 23 / 19 |
-| `cast-from-exile` | 51 | 51 | 526 | 85 / 119 / 76 / 278 / 63 |
+| `cast-from-exile` | 51 | 51 | 655 | 111 / 151 / 98 / 300 / 92 |
 | `self-damage` | 51 | 18 | 347 | 16 / 24 / 25 / 217 / 121 |
 | `opp-draw` | 50 | 29 | 214 | 41 / 106 / 62 / 35 / 23 |
 | `attack-trigger` | 49 | 47 | 1114 | 336 / 204 / 255 / 381 / 254 |
 | `lessons` | 48 | 47 | 76 | 12 / 18 / 11 / 16 / 17 |
-| `recursion` | 48 | 46 | 1813 | 425 / 318 / 847 / 286 / 394 |
+| `recursion` | 48 | 46 | 1810 | 424 / 317 / 845 / 285 / 393 |
 | `graveyard-exile` | 48 | 46 | 239 | 31 / 65 / 98 / 47 / 48 |
 | `opp-discard` | 46 | 45 | 392 | 17 / 46 / 362 / 30 / 7 |
 | `x-spells` | 44 | 44 | 454 | 68 / 120 / 82 / 130 / 133 |
-| `counter-giver` | 43 | 43 | 1032 | 378 / 148 / 127 / 106 / 477 |
+| `counter-giver` | 43 | 43 | 1030 | 376 / 147 / 127 / 106 / 476 |
 | `cycling` | 42 | 42 | 314 | 68 / 81 / 65 / 69 / 64 |
-| `scry` | 37 | 36 | 382 | 100 / 172 / 42 / 54 / 42 |
 | `plot` | 32 | 26 | 41 | 5 / 14 / 7 / 10 / 11 |
-| `flash` | 31 | 31 | 3549 | 825 / 1167 / 641 / 729 / 604 |
-| `activated-ability` | 29 | 29 | 3318 | 726 / 753 / 837 / 793 / 780 |
-| `targets-opponent` | 29 | 28 | 6129 | 1152 / 1702 / 1735 / 1653 / 688 |
+| `flash` | 31 | 31 | 3544 | 823 / 1161 / 639 / 729 / 602 |
+| `scry` | 31 | 30 | 382 | 100 / 172 / 42 / 54 / 42 |
+| `activated-ability` | 29 | 29 | 3318 | 726 / 753 / 836 / 793 / 780 |
+| `targets-opponent` | 29 | 28 | 6116 | 1150 / 1697 / 1728 / 1648 / 687 |
 | `venture` | 29 | 29 | 37 | 14 / 9 / 9 / 2 / 6 |
-| `gold` | 27 | 26 | 3995 | 1778 / 1799 / 1730 / 1766 / 1715 |
-| `minus-counters` | 27 | 26 | 226 | 31 / 18 / 117 / 42 / 46 |
+| `gold` | 27 | 26 | 3985 | 1773 / 1793 / 1725 / 1762 / 1710 |
+| `minus-counters` | 27 | 26 | 224 | 31 / 18 / 115 / 42 / 46 |
 | `snow` | 24 | 24 | 72 | 10 / 24 / 10 / 10 / 21 |
 | `defender` | 23 | 22 | 225 | 50 / 71 / 22 / 24 / 39 |
+| `colorless` | 23 | 23 | 1886 | 5 / 43 / 42 / 33 / 29 |
 | `opp-exile` | 22 | 19 | 550 | 254 / 73 / 204 / 44 / 59 |
-| `colorless` | 22 | 22 | 1886 | 5 / 43 / 42 / 33 / 29 |
-| `pays-life` | 21 | 15 | 520 | 49 / 41 / 421 / 47 / 47 |
-| `empty-hand` | 19 | 17 | 49 | 1 / 6 / 26 / 21 / 1 |
+| `pays-life` | 22 | 16 | 520 | 49 / 41 / 420 / 47 / 47 |
+| `empty-hand` | 19 | 17 | 42 | 1 / 5 / 21 / 20 / 1 |
 | `untap` | 19 | 18 | 135 | 39 / 59 / 2 / 18 / 33 |
-| `adventure` | 17 | 17 | 133 | 27 / 33 / 23 / 24 / 32 |
+| `adventure` | 17 | 17 | 133 | 26 / 32 / 22 / 24 / 31 |
 | `land-creatures` | 16 | 15 | 79 | 11 / 12 / 8 / 13 / 57 |
 | `charge-counters` | 16 | 16 | 103 | 9 / 17 / 3 / 16 / 5 |
-| `clues` | 16 | 13 | 142 | 40 / 68 / 27 / 15 / 32 |
+| `clues` | 16 | 13 | 141 | 40 / 68 / 26 / 15 / 32 |
 | `time-counters` | 14 | 9 | 124 | 31 / 39 / 15 / 26 / 20 |
 | `kicker` | 14 | 14 | 230 | 32 / 47 / 46 / 46 / 59 |
-| `valiant-abilities` | 12 | 11 | 2124 | 597 / 382 / 229 / 358 / 478 |
 | `dice` | 12 | 12 | 68 | 7 / 16 / 9 / 19 / 10 |
-| `interaction` | 11 | 10 | 6182 | 1207 / 1489 / 1772 / 1858 / 712 |
-| `removal` | 11 | 9 | 4429 | 947 / 528 / 1369 / 1587 / 642 |
+| `interaction` | 11 | 10 | 6170 | 1205 / 1484 / 1766 / 1854 / 711 |
+| `removal` | 11 | 9 | 4420 | 945 / 526 / 1363 / 1583 / 641 |
+| `valiant-abilities` | 11 | 10 | 2124 | 597 / 381 / 228 / 358 / 478 |
 | `oil` | 11 | 10 | 47 | 3 / 13 / 4 / 17 / 10 |
-| `lands` | 11 | 7 | 25539 | 5881 / 5745 / 5748 / 5672 / 5684 |
+| `lands` | 11 | 7 | 25505 | 5870 / 5731 / 5735 / 5661 / 5673 |
 | `modal` | 10 | 10 | 419 | 105 / 92 / 111 / 123 / 93 |
 | `transform` | 9 | 8 | 438 | 102 / 90 / 100 / 95 / 103 |
 | `steal` | 8 | 7 | 247 | 8 / 119 / 33 / 116 / 8 |
 | `mutate` | 8 | 5 | 38 | 9 / 13 / 12 / 8 / 13 |
 | `speed` | 8 | 8 | 38 | 11 / 5 / 13 / 12 / 3 |
 | `explore` | 7 | 7 | 52 | 8 / 13 / 10 / 2 / 22 |
-| `bounce` | 6 | 6 | 342 | 18 / 326 / 21 / 11 / 11 |
+| `bounce` | 6 | 6 | 339 | 18 / 323 / 21 / 11 / 11 |
+| `coin-flip` | 6 | 5 | 30 | 0 / 10 / 4 / 22 / 0 |
 | `blink` | 5 | 5 | 186 | 79 / 80 / 24 / 9 / 26 |
 | `blood` | 5 | 3 | 36 | 3 / 1 / 18 / 17 / 2 |
 | `connive` | 4 | 4 | 48 | 7 / 31 / 26 / 1 / 0 |
-| `targeted-ability` | 4 | 4 | 6261 | 1541 / 1343 / 1374 / 1431 / 1119 |
-| `haste` | 2 | 2 | 672 | 78 / 62 / 115 / 551 / 117 |
-| `prepare` | 2 | 2 | 66 | 17 / 21 / 18 / 19 / 15 |
+| `targeted-ability` | 4 | 4 | 6260 | 1541 / 1342 / 1372 / 1431 / 1119 |
+| `haste` | 2 | 2 | 671 | 78 / 62 / 115 / 550 / 117 |
+| `prepare` | 2 | 2 | 66 | 16 / 20 / 17 / 18 / 14 |
 | `freeze` | 1 | 0 | 129 | 8 / 111 / 2 / 3 / 11 |
 | `hexproof` | 1 | 1 | 111 | 23 / 46 / 13 / 8 / 53 |
 | `learn` | 1 | 1 | 21 | 5 / 4 / 5 / 5 / 4 |

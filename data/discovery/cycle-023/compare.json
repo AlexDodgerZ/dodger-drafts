@@ -1,0 +1,756 @@
+{
+ "run": "cycle-023",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "fog",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Everybody Lives!",
+    "Mandate of Peace",
+    "Boros Fury-Shield"
+   ],
+   "defs": [
+    "T1: stops a whole combat or a turn's worth of damage or life loss; sources: text \"prevent all combat damage\", \"can't lose life this turn\", \"end the combat phase\", \"end the turn\"; use: decks usually want at most one or two, and slow decks with a late wincon or planeswalkers want them more than attacking decks",
+    "T2: stops combat damage or ends combat for a turn, buying time without killing anything; sources: \"prevent all combat damage\", \"end the combat phase\", \"can't lose life this turn\"; use: slow decks and alternate win conditions want a few, aggressive decks want none",
+    "T3: blanks a whole attack, or most of its damage, for a turn; sources: text \"prevent all combat damage\", \"end the combat phase\", \"creatures can't attack\"; use: slow decks with inevitability want one or two, and aggressive decks want none"
+   ]
+  },
+  {
+   "tag": "haste-granting",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Immersturm Battlefield",
+    "Malignus (needs)",
+    "Ronin Cliffrider (needs)"
+   ],
+   "defs": [
+    "T1: gives your other creatures haste; sources: text \"creatures you control have haste\", \"gains haste\", \"have haste\" on others; use: expensive attackers, tap-ability creatures and attack-trigger creatures get better with it, and a deck wants one or two",
+    "T2: gives your other creatures haste; sources: \"have haste\", \"gains haste\" on other creatures; use: creatures with tap abilities, attack triggers and large bodies are better with it, so has:creature+attack-trigger and tap-ability cards could want it",
+    "T3: gives your other creatures haste; sources: text \"have haste\" or \"gains haste\" applied to another creature; use: creatures with attack triggers or tap abilities, and expensive threats, want it"
+   ]
+  },
+  {
+   "tag": "damage-doubler",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Obosh, the Preypiercer",
+    "Bitter Feud"
+   ],
+   "defs": [
+    "T1: your sources deal double (or extra) damage; sources: text \"deals double that damage\" or \"deals that much damage plus\"; use: burn, pingers and evenly spread attackers need it or are needed by it, and a deck wants one or two as a finisher",
+    "T2: multiplies damage your sources deal; sources: text \"deals double that damage\", \"deals twice that much\"; use: it needs burn, pingers and hard hitters, and those cards get better next to it",
+    "T3: multiplies or adds to the damage your sources deal; sources: text \"deals double that damage\", \"deals that much damage plus\"; use: needs burn, repeated pings and big or double-striking creatures, and like with like"
+   ]
+  },
+  {
+   "tag": "vigilance-granting",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Defender of the Queue"
+   ],
+   "defs": [
+    "T1: gives your other creatures vigilance; sources: text \"have vigilance\" or \"gains vigilance\" on others; use: tap-ability creatures, crew and convoke cards are better with it",
+    "T2: gives your other creatures vigilance; sources: \"have vigilance\", \"gains vigilance\" on other creatures; use: creatures with tap abilities can attack and still tap, so it helps the tap-ability deck",
+    "T3: gives other creatures vigilance; sources: text \"have vigilance\" or \"gains vigilance\" applied to others; use: creatures with tap abilities and vigilance payoffs want it"
+   ]
+  },
+  {
+   "tag": "symmetrical",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Fraying Omnipotence"
+   ],
+   "defs": [
+    "T1: hits every player alike, so the work is in arranging to lose less; sources: text \"each player loses\", \"each player sacrifices\", \"each player discards\", \"all creatures\" on a sweeper; use: pair with tokens, death triggers, recursion and empty hands, and warn a deck full of its own good creatures",
+    "T2: an effect that hits both players equally and is good only when you break the tie; sources: \"each player sacrifices\", \"each player discards\", \"each player loses\", \"all creatures\"; use: it wants a deck that suffers less, such as few creatures, an empty hand, death triggers or graveyard cards",
+    "T3: hits both players equally, so the deck must be built to suffer less; sources: text \"each player\" with discard, sacrifice, lose or destroy; use: wants cards that profit from the loss, such as fodder, graveyard abilities and low hand sizes"
+   ]
+  },
+  {
+   "tag": "dash",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Zurgo Bellstriker",
+    "Screamreach Brawler",
+    "Warbringer",
+    "Warbringer (needs)",
+    "Mardu Scout"
+   ],
+   "defs": [
+    "T2: a creature that can come down with haste and return to hand each turn; sources: keyword dash (also blitz-like \"return to hand at end step\"); use: like with like, and cost reducers and payoffs for enters triggers or creature spells each turn ask for it",
+    "T3: can be cast for a dash cost, or rewards doing so; sources: the dash keyword; use: like with like when a card discounts dash, and it recasts enters and attack payoffs each turn while dodging sorcery-speed removal"
+   ]
+  },
+  {
+   "tag": "resilient",
+   "taggers": [
+    "T2",
+    "T1"
+   ],
+   "cards": [
+    "Dapper Shieldmate",
+    "River Kelpie",
+    "Unworthy Dead"
+   ],
+   "defs": [
+    "T1: a creature that keeps coming through removal and combat by its own text: regeneration, indestructible, returns itself; sources: text \"regenerate this creature\", \"return this card from your graveyard to the battlefield\"; use: Auras, Equipment and symmetrical sweepers want such a body",
+    "T2: a creature that survives removal or combat that should have killed it: shield counters, regeneration, persist, undying, returning itself; sources: \"shield counter\", \"regenerate this\", persist, undying; use: Auras, Equipment and counters want a body that sticks around, and self-damaging sweepers are better with it"
+   ]
+  },
+  {
+   "tag": "pillowfort",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Genestealer Locus",
+    "Orzhov Advokist"
+   ],
+   "defs": [
+    "T1: makes attacking you worse or impossible for the opponent without killing anything; sources: text \"can't attack you\", \"whenever a creature attacks you\", \"unless its controller pays\"; use: slow decks, planeswalkers and defender decks want a few, aggressive decks do not",
+    "T2: makes attacking you worse or impossible: attack taxes, can't-attack effects, attackers shrinking; sources: \"attacks you\", \"can't attack you\"; use: slow decks and planeswalker decks want a few, and planeswalkers could need it"
+   ]
+  },
+  {
+   "tag": "opponent-dependent",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Unchained Berserker",
+    "Hidden Spider"
+   ],
+   "defs": [
+    "T1: strong or weak according to what the opponent plays (color hosers, protection, \"when an opponent casts\"); sources: text \"when an opponent casts a creature spell with\", protection from a color, \"destroy target <color>\"; use: the engine should rate these low in general and never want several of them",
+    "T3: does nothing unless the opponent plays a certain kind of card; sources: text \"when an opponent casts\", color or type hosers, plus judgment; use: the engine should rate it lower for a main deck since no deck can support it"
+   ]
+  },
+  {
+   "tag": "forced-block",
+   "taggers": [
+    "T1",
+    "T2"
+   ],
+   "cards": [
+    "Shessra, Death's Whisper"
+   ],
+   "defs": [
+    "T1: makes an opposing creature block or fight in combat; sources: text \"blocks this turn if able\", \"must be blocked\", \"all creatures able to block\"; use: deathtouch creatures and big creatures turn it into removal",
+    "T2: makes an opposing creature block or fight in combat; sources: \"blocks this turn if able\", \"must be blocked\", lure text; use: pairs with deathtouch and large attackers, which turn it into removal"
+   ]
+  },
+  {
+   "tag": "coin-flip",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Breeches, the Blastmaker"
+   ],
+   "defs": [
+    "T2: flips coins or rewards flipping them; sources: text \"flip a coin\"; use: like with like, since cards that fix or reward flips ask for it",
+    "T3: flips coins or rewards flipping them; sources: text \"flip a coin\", \"win the flip\"; use: like with like, as payoffs for won flips want many flippers"
+   ]
+  },
+  {
+   "tag": "tap-ability-granting",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Sinstriker's Will"
+   ],
+   "defs": [
+    "T2: gives a creature of yours a tap ability; sources: Auras, Equipment and anthems with \"has \"{T}:\"; use: wants untappers and vigilance-granting, and suits a creature that was not attacking well",
+    "T3: gives a creature a {T} ability; sources: text \"enchanted/equipped creature has\" or \"creatures you control have\" followed by a quoted \"{T}:\" ability; use: wants untappers, vigilance and haste, and high power when the ability uses power"
+   ]
+  },
+  {
+   "tag": "cant-block",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Fallen Askari",
+    "Zurgo Bellstriker"
+   ],
+   "defs": [
+    "T2: a creature that cannot block or blocks badly; sources: \"can't block\"; use: fits only a deck that is attacking, so the engine can group aggressive cards and steer slow decks away"
+   ]
+  },
+  {
+   "tag": "cost-reducer",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Warbringer",
+    "New Perspectives"
+   ],
+   "defs": [
+    "T2: makes a class of your other cards or abilities cheaper; sources: \"cost {N} less\" on other cards; use: it needs that class in number, and it helps second-spell and storm-like decks"
+   ]
+  },
+  {
+   "tag": "attack-deterrent",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Genestealer Locus",
+    "Orzhov Advokist"
+   ],
+   "defs": [
+    "T3: makes attacking you worse or impossible without killing anything; sources: text \"can't attack you\", \"creature attacks you, it gets -\"; use: slow decks, planeswalkers and inevitability cards want one or two"
+   ]
+  },
+  {
+   "tag": "graveyard-payoff",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "River Kelpie"
+   ],
+   "defs": [
+    "T1: rewards casting spells from or putting permanents onto the battlefield from a graveyard; sources: text \"enters from a graveyard\", \"casts a spell from a graveyard\", \"leaves your graveyard\"; use: flashback, escape, persist, unearth and reanimation cards should be offered with it"
+   ]
+  },
+  {
+   "tag": "copies-creatures",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Faerie Artisans"
+   ],
+   "defs": [
+    "T1: makes a copy of a creature or is one; sources: text \"token that's a copy of\", \"enter as a copy of\"; use: enters triggers and bombs are better with it, and legendary creatures are worse"
+   ]
+  },
+  {
+   "tag": "dash-payoff",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Warbringer"
+   ],
+   "defs": [
+    "T1: makes dash or self-returning attackers cheaper or better; sources: text \"dash costs\", \"whenever a creature you control returns to its owner's hand\"; use: cards with dash want each other in one fast deck"
+   ]
+  },
+  {
+   "tag": "second-spell-payoff",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Breeches, the Blastmaker"
+   ],
+   "defs": [
+    "T1: rewards casting your second spell each turn; sources: text \"second spell each turn\"; use: these cards want each other and the same cheap spells, so like goes with like"
+   ]
+  },
+  {
+   "tag": "grants-tap-ability",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Sinstriker's Will"
+   ],
+   "defs": [
+    "T1: gives another creature an ability that costs {T}; sources: text 'has \"{T}:' or 'have \"{T}:' on an Aura, Equipment or anthem; use: untap effects, vigilance and defenders with power want it, as they want tap-ability creatures"
+   ]
+  },
+  {
+   "tag": "deathtouch-granting",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Ronin Cliffrider (needs)"
+   ],
+   "defs": [
+    "T1: gives your creatures deathtouch; sources: text \"gains deathtouch\", \"has deathtouch\" on others; use: pingers, first strikers and tramplers become much stronger with it"
+   ]
+  },
+  {
+   "tag": "slow-clock",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Festering Wound"
+   ],
+   "defs": [
+    "T2: a noncreature permanent that keeps damaging the opponent turn after turn once it is down; sources: judgment, or noncreature permanents with \"at the beginning of ... upkeep\" plus damage or life loss; use: decks want a few as a way to win, and it wants the deck to stall (sweepers, fog, high-toughness)"
+   ]
+  },
+  {
+   "tag": "odd-mana-value",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Obosh, the Preypiercer (needs)"
+   ],
+   "defs": [
+    "T2: nonland cards with an odd mana value; sources: computed from mana value (1, 3, 5, 7); use: a need only, since has: has no way to ask for odd; cards that count odd or even costs ask for it"
+   ]
+  },
+  {
+   "tag": "buyback",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Pulse of the Tangle"
+   ],
+   "defs": [
+    "T2: a spell that can return to your hand and be cast again; sources: keyword buyback, \"return this spell to its owner's hand\"; use: spell payoffs want repeatable casts, and slow decks want one as a late-game engine"
+   ]
+  },
+  {
+   "tag": "copy-creature",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Faerie Artisans"
+   ],
+   "defs": [
+    "T2: makes or becomes a copy of a creature; sources: \"copy of that creature\", \"copy of target creature\", clone text; use: creatures with strong enters triggers want it when it copies yours, and it is a flexible threat when it copies theirs"
+   ]
+  },
+  {
+   "tag": "inevitability",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Festering Wound (needs)"
+   ],
+   "defs": [
+    "T3: wins or deals growing damage by itself if the game goes long; sources: judgment, helped by text that adds a counter every upkeep and scales with them; use: like with like, and pairs with stall and removal in slow decks"
+   ]
+  },
+  {
+   "tag": "heroic-mass",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Everybody Lives!"
+   ],
+   "defs": [
+    "T3: protects your whole team at once from destruction or targeting; sources: text \"creatures (you control) gain indestructible/hexproof\"; use: pairs with your own sweepers and wide boards, and decks want one or two"
+   ]
+  },
+  {
+   "tag": "lose-proof",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Everybody Lives!"
+   ],
+   "defs": [
+    "T3: for a time you can't lose life or can't lose the game; sources: text \"can't lose the game\", \"can't lose life\", \"life total can't change\"; use: pairs with cards that carry a large life cost or a lose-the-game drawback"
+   ]
+  },
+  {
+   "tag": "shield-counters",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Dapper Shieldmate"
+   ],
+   "defs": [
+    "T3: enters with or hands out shield counters; sources: text \"shield counter\"; use: proliferate supplies it, and cards that sweep or damage their own board like it"
+   ]
+  },
+  {
+   "tag": "modal-creature",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Ainok Guide"
+   ],
+   "defs": [
+    "T3: a creature whose enters ability offers a choice between modes; sources: text \"enters, choose one\"; use: blink and copy effects gain more from it, and it fills either of two roles in a deck"
+   ]
+  },
+  {
+   "tag": "regeneration",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Unworthy Dead"
+   ],
+   "defs": [
+    "T3: a creature that can regenerate, or gives it; sources: text \"regenerate\"; use: a lasting blocker or Equipment carrier that survives your own destroy and damage sweepers"
+   ]
+  },
+  {
+   "tag": "rebuy-spell",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Pulse of the Tangle"
+   ],
+   "defs": [
+    "T3: a spell that can return itself to hand and be cast again; sources: text \"return [this] to its owner's hand\", buyback, retrace; use: spell-cast payoffs want it, and slow decks can use it as a mana sink"
+   ]
+  },
+  {
+   "tag": "copy",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Faerie Artisans"
+   ],
+   "defs": [
+    "T3: makes a copy of a creature or other permanent; sources: text \"copy of\" a creature or permanent, clone wording; use: wants strong enters abilities, and like with like in legend and token decks"
+   ]
+  },
+  {
+   "tag": "one-hit-kill",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Malignus"
+   ],
+   "defs": [
+    "T3: a creature so large that connecting once or twice ends the game; sources: power 8 or more for its cost, or power scaling with life totals, plus judgment; use: wants trample, evasion, haste, fling effects and double strike"
+   ]
+  }
+ ],
+ "missIs": {
+  "drain": [
+   "Unleash Shell",
+   "Festering Wound",
+   "Fraying Omnipotence",
+   "Boros Fury-Shield",
+   "Goblin Razerunners"
+  ],
+  "auras": [
+   "Festering Wound"
+  ],
+  "targets-opponent": [
+   "Festering Wound",
+   "Shessra, Death's Whisper"
+  ],
+  "wincon": [
+   "Obosh, the Preypiercer",
+   "Kiora, the Rising Tide",
+   "Zhao Zilong, Tiger General",
+   "Sorin, Lord of Innistrad",
+   "Sun Titan",
+   "Malignus",
+   "Goblin Razerunners"
+  ],
+  "card-advantage": [
+   "Plasmancer",
+   "Sun Titan"
+  ],
+  "combat-trick": [
+   "Everybody Lives!"
+  ],
+  "etb": [
+   "Ribskiff",
+   "Type-2 Phaser"
+  ],
+  "sweeper": [
+   "Arrow Volley Trap",
+   "Fraying Omnipotence"
+  ],
+  "attackers": [
+   "Unchained Berserker",
+   "Ainok Guide"
+  ],
+  "counters": [
+   "Ainok Guide"
+  ],
+  "fixing": [
+   "Ainok Guide"
+  ],
+  "top-manipulation": [
+   "Ainok Guide"
+  ],
+  "blink": [
+   "Kaya, Ghost Assassin"
+  ],
+  "buff": [
+   "Immersturm Battlefield",
+   "Defender of the Queue",
+   "Sorin, Lord of Innistrad",
+   "Orzhov Advokist"
+  ],
+  "mana-sink": [
+   "Immersturm Battlefield"
+  ],
+  "repeatable-ability": [
+   "Immersturm Battlefield"
+  ],
+  "valiant-abilities": [
+   "Immersturm Battlefield"
+  ],
+  "targeted-ability": [
+   "Immersturm Battlefield"
+  ],
+  "land-creatures": [
+   "Awakener Druid"
+  ],
+  "haste": [
+   "Zurgo Bellstriker",
+   "Screamreach Brawler",
+   "Warbringer",
+   "Mardu Scout"
+  ],
+  "death-payoff": [
+   "Shessra, Death's Whisper"
+  ],
+  "kill": [
+   "Quag Feast",
+   "Fraying Omnipotence",
+   "Sinstriker's Will"
+  ],
+  "opp-discard": [
+   "Fraying Omnipotence"
+  ],
+  "pays-life": [
+   "Fraying Omnipotence"
+  ],
+  "discard": [
+   "Fraying Omnipotence",
+   "Free Borg Revolutionaries"
+  ],
+  "steal": [
+   "Sorin, Lord of Innistrad"
+  ],
+  "artifact-tokens": [
+   "Faerie Artisans"
+  ],
+  "discounted-highcost": [
+   "Augury Raven"
+  ],
+  "reach": [
+   "Hidden Spider"
+  ],
+  "reanimation": [
+   "Sun Titan"
+  ],
+  "graveyard": [
+   "Free Borg Revolutionaries"
+  ],
+  "big-creatures": [
+   "Malignus"
+  ],
+  "freeze": [
+   "Type-2 Phaser"
+  ],
+  "sac-outlet": [
+   "Souls of the Lost"
+  ],
+  "card-draw": [
+   "New Perspectives"
+  ],
+  "counter-giver": [
+   "Orzhov Advokist"
+  ]
+ },
+ "missNeed": {
+  "proliferate": [
+   "Festering Wound",
+   "Cloudskate",
+   "Gitaxian Raptor",
+   "Goblin Razerunners"
+  ],
+  "burn": [
+   "Obosh, the Preypiercer",
+   "Bitter Feud"
+  ],
+  "has:creature+mv=1|mv=3|mv=5": [
+   "Obosh, the Preypiercer"
+  ],
+  "creatures": [
+   "Ribskiff",
+   "Luxknight Breacher",
+   "Immersturm Battlefield",
+   "Defender of the Queue",
+   "Future Flight",
+   "Free Borg Revolutionaries",
+   "Type-2 Phaser",
+   "Orzhov Advokist"
+  ],
+  "equipment": [
+   "Unchained Berserker",
+   "Zhao Zilong, Tiger General"
+  ],
+  "energy": [
+   "Consul's Shieldguard"
+  ],
+  "attackers": [
+   "Consul's Shieldguard",
+   "Bitter Feud"
+  ],
+  "evasion": [
+   "Strategic Intervention",
+   "Type-2 Phaser"
+  ],
+  "has:land+forest": [
+   "Awakener Druid"
+  ],
+  "has:creature+mv=1": [
+   "Abiding Grace"
+  ],
+  "sac-outlet": [
+   "Abiding Grace",
+   "Shessra, Death's Whisper",
+   "Faerie Artisans"
+  ],
+  "removal": [
+   "Shessra, Death's Whisper"
+  ],
+  "death-trigger": [
+   "Shessra, Death's Whisper",
+   "Fraying Omnipotence"
+  ],
+  "blink": [
+   "Cloudskate"
+  ],
+  "sacrifice-fodder": [
+   "Fraying Omnipotence",
+   "Souls of the Lost"
+  ],
+  "has:creature+dash": [
+   "Warbringer"
+  ],
+  "graveyard": [
+   "Sun Titan"
+  ],
+  "oil": [
+   "Gitaxian Raptor"
+  ],
+  "tokens": [
+   "Free Borg Revolutionaries"
+  ],
+  "evasion-granting": [
+   "Malignus"
+  ],
+  "artifact-tokens": [
+   "Breeches, the Blastmaker"
+  ],
+  "counter-giver": [
+   "Goblin Razerunners"
+  ],
+  "ramp": [
+   "Goblin Razerunners"
+  ],
+  "landfall": [
+   "Goblin Razerunners"
+  ],
+  "has:creature+pow>=3": [
+   "Sinstriker's Will"
+  ],
+  "tap-ability": [
+   "Sinstriker's Will"
+  ]
+ },
+ "extraNeed": {
+  "creatures": [
+   "Arrow Volley Trap",
+   "Sorin, Lord of Innistrad"
+  ],
+  "graveyard-ability": [
+   "Kiora, the Rising Tide",
+   "Souls of the Lost"
+  ],
+  "mill": [
+   "Kiora, the Rising Tide",
+   "Quag Feast",
+   "Sun Titan"
+  ],
+  "big-creatures": [
+   "Wild Slash"
+  ],
+  "has:creature+mv<=1": [
+   "Abiding Grace"
+  ],
+  "has:card+kill|sac-outlet": [
+   "Shessra, Death's Whisper"
+  ],
+  "discard": [
+   "Sun Titan"
+  ],
+  "hand-size": [
+   "New Perspectives"
+  ],
+  "has:card+treasure|food|clues": [
+   "Breeches, the Blastmaker"
+  ]
+ }
+}
