@@ -1,0 +1,134 @@
+keyword: Trample | ok
+keyword: Vigilance | ok
+keyword: Equip | ok
+keyword: Mill | ok
+keyword: Scry | ok
+keyword: Treasure | is+=five-color | a Treasure is one mana of any color | all
+keyword: First strike | ok
+keyword: Defender | ok
+type: Vehicle | needs+=creatures | it does nothing without creatures to crew it | all
+type: Vehicle | needs+=big-creatures | one creature with high power crews it alone | only: Vehicles with Crew 3 or more
+keyword: Flashback | is+=graveyard-exile | cast from the graveyard and then exiled, so a card leaves your graveyard | all
+keyword: Flashback | new:cast-from-graveyard | spells cast from your graveyard | supply: flashback, escape, disturb, jump-start, retrace, Beam me up | asks: "whenever you cast a spell from your graveyard" (Burning Vengeance, Secrets of the Dead) and "from anywhere other than your hand" (Vega, the Watcher; Kellan, the Kid)
+keyword: Food | ok
+keyword: Devoid | ok
+keyword: Investigate | is+=extra-draw | each Clue is a card drawn at a time you choose, often the second draw of a turn | all
+keyword: Convoke | needs+=tokens | each creature token taps to pay for it | all
+keyword: Prowess | ok
+keyword: Hexproof | needs+=auras | opponents cannot answer the creature with targeted removal, so Auras on it are safe | only: creatures with hexproof
+keyword: Prepared | is+=noncreature | the prepared copy is cast as an instant or sorcery, so it triggers noncreature-spell payoffs | all
+keyword: Prepared | is+=second-spell | the prepared copy is cast, a cheap extra spell in a turn | only: those whose prepare spell has mana value 2 or less
+keyword: Suspend | ok
+keyword: Changeling | new:every-type | it is every creature type, though its type line says only Shapeshifter; if tribe needs read the type line alone, they miss it | supply: every card with changeling | asks: every tribe-<type> need ("other Goblins you control")
+keyword: Madness | is+=cast-from-exile | it is discarded into exile and cast from there | all
+keyword: Partner with | ok
+keyword: Connive | is+=extra-draw | conniving draws a card before the discard, so it counts for "second card each turn" | all
+keyword: Bestow | is+=auras | cast for its bestow cost it is an Aura spell and stays an Aura while attached | all
+keyword: Bestow | is+=heroic | bestowed, it is an Aura spell that targets a creature | only: those you would put on your own creature (not Hypnotic Siren)
+keyword: Disguise | is+=colorless | cast face down it is a colorless creature spell and a colorless creature | all
+keyword: Basic landcycling | is+=graveyard | it discards itself, putting a card in your graveyard early | all
+keyword: Basic landcycling | is+=fixing | it finds a basic land of any type | all
+keyword: Basic landcycling | needs+=reanimation | it puts itself in the graveyard early, ready to be reanimated | only: creatures with mana value 5 or more
+keyword: Power-up | ok
+keyword: Venture into the dungeon | needs+=venture | rooms add up, so each venture card wants others to finish a dungeon | all
+keyword: Exhaust | ok
+keyword: Exert | needs+=untap | an exerted creature stays tapped through your next untap step unless something else untaps it | all
+keyword: Mutate | needs+=has:creature+not:human | the mutate cost needs a non-Human creature you own as its target | all
+keyword: Monstrosity | ok
+keyword: Warp | needs+=blink | flickered, it comes back as a new object that is not exiled at end step | all
+keyword: Warp | is+=discounted-highcost | the warp cost is a cheaper alternative cost | only: mana value 4 or more with a warp cost below the mana cost
+keyword: Escape | needs+=graveyard | escaping exiles several other cards from your graveyard | all
+keyword: Escape | new:cast-from-graveyard | an escaped card is cast from the graveyard | supply: flashback, escape, disturb, jump-start, retrace, Beam me up | asks: "whenever you cast a spell from your graveyard", "from anywhere other than your hand"
+keyword: Megamorph | is+=colorless | cast face down it is a colorless creature spell and a colorless creature | all
+keyword: Saddle | needs+=creatures | only other creatures can saddle it | all
+keyword: Saddle | needs+=big-creatures | one creature with high power saddles it alone | only: Saddle 3 or more
+keyword: Morbid | needs+=kill | it counts any creature that died, including an opponent's | all
+type: Room | ok
+keyword: Converge | ok
+keyword: Discover | is+=cast-from-exile | the discovered card is cast from exile | all
+keyword: Discover | is+=second-spell | the free cast is a second spell in the turn | only: those that discover as they are cast, resolve or enter
+keyword: Firebending | is+=attack-trigger | firebending is itself a "whenever this creature attacks" trigger | all
+keyword: Bushido | ok
+keyword: Level Up | is+=activated-ability | level up is an activated ability paid with mana | all
+keyword: Level Up | is+=mana-sink | it can be activated any number of times in your main phase, with no tap | all
+keyword: Level Up | needs+=proliferate | proliferate adds a level counter | all
+keyword: Overload | ok
+keyword: Shroud | ok
+keyword: Improvise | ok
+keyword: Devour | is+=sac-outlet | it sacrifices any number of your creatures as it enters (once) | only: those that devour creatures, not Food
+keyword: Devour | needs+=sacrifice-fodder | cheap bodies become its counters | only: those that devour creatures, not Food
+keyword: Devour | needs+=death-trigger | the creatures it eats die, so their death triggers pay you | only: those that devour creatures, not Food
+keyword: Alliance | ok
+keyword: Collect evidence | ok
+keyword: Persist | needs+=counter-giver | a +1/+1 counter cancels the -1/-1 counter, so it can persist again | all
+keyword: Imprint | ok
+keyword: Spree | ok
+keyword: Islandwalk | ok
+keyword: Offspring | ok
+keyword: Mentor | needs+=attackers | it needs another, smaller creature attacking beside it | all
+keyword: Battalion | ok
+keyword: Cumulative upkeep | needs+=blink | a flickered or replayed permanent has no age counters, so the cost starts over | all
+keyword: Cumulative upkeep | is+=graveyard-types | unpaid, it sacrifices itself and puts an enchantment or artifact in your graveyard | only: noncreature ones
+keyword: Split second | ok
+keyword: Support | is+=heroic | the spell targets your own creatures | only: instants and sorceries that support
+keyword: Support | needs+=creatures | each counter goes on a different creature | all
+keyword: Miracle | ok
+keyword: Adamant | ok
+keyword: Blitz | is+=death-trigger | blitzed, it has "when this creature dies, draw a card" | all
+keyword: Blitz | is+=extra-draw | blitzed, it draws a card when it is sacrificed at end step | all
+keyword: Vanishing | needs+=blink | a flickered permanent comes back with all its time counters | all
+keyword: Vanishing | needs+=proliferate | proliferate adds a time counter, so it stays a turn longer | all
+keyword: Vanishing | is+=graveyard-types | it sacrifices itself and puts an enchantment or artifact in your graveyard | only: noncreature ones
+keyword: Fabricate | is+=artifact-tokens | the Servo is an artifact creature token | all
+keyword: Fabricate | is+=artifacts | the Servo is an artifact | all
+keyword: Umbra armor | ok
+keyword: Reconfigure | is+=activated-ability | it is a creature with an activated ability paid with mana | all
+keyword: Embalm | is+=graveyard-exile | the cost exiles the card from your graveyard | all
+keyword: Skulk | ok
+keyword: Annihilator | ok
+keyword: Bloodthirst | needs+=attackers | an earlier attacker that connects turns it on the same turn | all
+keyword: Formidable | ok
+type: Omen | is+=noncreature | the Omen half is cast as an instant or sorcery, so it triggers noncreature-spell payoffs | all
+type: Omen | is+=second-spell | the Omen half is a cheap instant or sorcery | only: those whose Omen has mana value 2 or less
+type: Omen | is+=flash | the Omen half can be cast on the opponent's turn | only: those whose Omen is an instant
+keyword: Survival | needs+=taps-own | it must be tapped in your second main phase; crewing, saddling or convoking does that without an attack | all
+keyword: Unleash | ok
+keyword: Undergrowth | ok
+keyword: Inspired | needs+=taps-own | it must be tapped before it can untap; tapping it for a cost avoids attacking | all
+type: Case | ok
+keyword: Plainscycling | is+=graveyard | it discards itself, putting a card in your graveyard early | all
+keyword: Plainscycling | needs+=reanimation | it puts itself in the graveyard early, ready to be reanimated | only: creatures with mana value 5 or more
+keyword: Eternalize | is+=graveyard-exile | the cost exiles the card from your graveyard | all
+keyword: Eternalize | is+=big-creatures | the eternalized token is a 4/4 | all
+keyword: Infusion | ok
+keyword: Enlist | needs+=creatures | it needs another creature that stays home to tap | all
+keyword: Champion | needs+=etb | the championed creature re-enters when the champion leaves, so its enters trigger happens again | all
+keyword: Conspire | needs+=creatures | copying it taps two creatures that share a color with it | all
+keyword: Companion | ok
+keyword: Islandcycling | is+=graveyard | it discards itself, putting a card in your graveyard early | all
+keyword: Islandcycling | needs+=reanimation | it puts itself in the graveyard early, ready to be reanimated | only: creatures with mana value 5 or more
+keyword: Afterlife | ok
+keyword: Forestcycling | is+=graveyard | it discards itself, putting a card in your graveyard early | all
+keyword: Forestcycling | needs+=reanimation | it puts itself in the graveyard early, ready to be reanimated | only: creatures with mana value 5 or more
+keyword: Graft | needs+=creatures | a counter moves only when another creature enters | all
+keyword: Addendum | ok
+keyword: Transmute | is+=graveyard | the cost discards the card itself | all
+keyword: Web-slinging | is+=blink | the cost returns a creature you control to its owner's hand | all
+keyword: Web-slinging | needs+=etb | the returned creature is cast again, so its enters trigger happens again | all
+keyword: Web-slinging | is+=discounted-highcost | web-slinging is a cheaper alternative cost | only: mana value 4 or more
+keyword: Beam me up | is+=blink | the cost returns a creature you control to its owner's hand | all
+keyword: Beam me up | new:cast-from-graveyard | it is cast from the graveyard | supply: flashback, escape, disturb, jump-start, retrace, Beam me up | asks: "whenever you cast a spell from your graveyard", "from anywhere other than your hand"
+keyword: Cohort | ok
+keyword: Sunburst | ok
+keyword: Disappear | needs+=blink | a flickered or bounced permanent has left the battlefield | all
+keyword: Disappear | new:leaves-battlefield | your own permanents leave the battlefield easily, by any route | supply: blink effects, sac outlets, Treasure, Food, Clue and Blood makers, warp, blitz, evoke, vanishing | asks: "if a permanent left the battlefield under your control this turn" (Disappear, revolt) and void ("if a nonland permanent left the battlefield this turn")
+keyword: Escalate | ok
+keyword: Time Travel | ok
+keyword: Cloak | is+=colorless | a cloaked card is a colorless 2/2 creature while face down | all
+keyword: Chroma | ok
+keyword: Fathomless descent | ok
+keyword: Tiered | ok
+keyword: Meld | ok
+keyword: Ripple | ok
+keyword: Triple | ok
+keyword: Recover | needs+=sac-outlet | it comes back only when a creature goes to your graveyard from the battlefield | all

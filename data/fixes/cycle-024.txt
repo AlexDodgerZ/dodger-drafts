@@ -1,0 +1,141 @@
+# Cycle 024 card fixes (23 Dec 2026). Format: data/fixes/README.md.
+
+# Pairing audit (cycle-024, the half read in detail): what two or three auditors said is missing, settled by the card's text.
+Splinter, Aging Champion | needs+=blink | A1+A2+A3: flicker or bounce reuses both its enters and its leaves ability
+Savage Beating | needs+=attackers | A1+A2+A3: double strike or a second combat for a wide or big board of attackers
+Samwise the Stouthearted | needs+=sac-outlet | A1+A2+A3: returns a permanent card put into the graveyard from the battlefield this turn
+Seraph of New Capenna // Seraph of New Phyrexia | needs+=death-trigger | A1+A3: sacrifices another creature or artifact on each attack
+Magistrate's Scepter | needs-=mana-sink | A3: it is the place to put mana, not a card that looks for one
+
+# Score panel A (evidence queue: critics of cycle 023, low-confidence annotations). Three panelists, scores hidden.
+Ashling, the Limitless | pu=2 ps=6 needs=etb,tribe-elemental | panel: 2/7 2/6 2/6 (was 2/6); queued because: annotator marked low confidence
+Jaxis, the Troublemaker | pu=5 ps=6 needs=death-trigger,etb | panel: 5/7 5/6 5/7 (was 4/6); queued because: annotator marked low confidence
+Slith Ascendant | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 3/3); queued because: a critic of cycle 023 questioned its score or its support at medium confidence
+Form of the Dragon | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 4/4); queued because: annotator marked low confidence
+Solitary Sanctuary | pu=4 ps=6 needs=tapper | panel: 3/6 4/6 4/6 (was 4/5); queued because: critic C03: "Whenever you tap an untapped creature an opponent controls, put a +1/+1 counter": one repeatable tapper turns it on every turn. My final pool had Greatsword of Tyr (taps on each attack) and Tyrant's Machine ({4}, {T}: Tap), yet it reads 29% supported.
+Timberland Guide | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 3/4); queued because: critic C02: Dauntless Survivor and Timberland Guide are the same card: {1}{G}, 1/1, "When this creature enters, put a +1/+1 counter on target creature." They score 2->3 and 3->4. Guardian Gladewalker has the same line plus changeling and is also 2->3.
+Borrowing the East Wind | pu=2 ps=2 | panel: 2/3 2/4 2/2 (was 1/1); queued because: annotator marked low confidence
+Year of Hell | pu=3 ps=6 needs=burn,opp-draw | panel: 3/6 4/6 4/5 (was 3/3); queued because: annotator marked low confidence
+Perplexing Chimera | pu=5 ps=5 | panel: 5/6 5/5 5/5 (was 3/3); queued because: annotator marked low confidence
+Song of Creation | pu=3 ps=7 needs=has:mv<=2 | panel: 4/7 4/7 5/7 (was 3/5); queued because: annotator marked low confidence
+Gwyndala, the Progeny | pu=3 ps=6 needs=equipment | panel: 4/6 3/5 4/6 (was 3/4); queued because: annotator marked low confidence
+Porphyry Nodes | pu=5 ps=7 needs=big-creatures | panel: 4/6 5/7 5/7 (was 3/5); queued because: annotator marked low confidence
+Magda, the Hoardmaster | pu=4 ps=7 needs=crime,treasure | panel: 4/7 4/7 4/7 (was 4/6); queued because: annotator marked low confidence
+Pinkie Pie | pu=3 ps=5 needs=tokens | panel: 3/5 3/5 3/5 (was 2/3); queued because: annotator marked low confidence
+Throne of Geth | pu=1 ps=3 needs=artifact-tokens,counters,poison | panel: 1/4 1/5 1/4 (was 1/3); queued because: critic C01: Called 50% supported in a pool holding no counters, poison or planeswalkers. 'Sacrifice an artifact: Proliferate' does nothing without counters, so artifacts to sacrifice should not raise support by themselves: it needs both halves.
+Soul Warden | pu=2 ps=4 needs=tokens | panel: 2/3 2/5 2/5 (was 2/4); queued because: critic C04: Both score 1→2, while Essence Warden, with the same trigger on a one-mana 1/1, is 2→4. Sanctifier has the better body (1/2), and gaining life per creature turned on Lyra, Exemplar of Light, Aerith, Trelasarra and Cleric Class in my pool, yet the engine benched it.
+Spectra Ward | pu=4 ps=6 needs=heroic | panel: 5/6 5/6 6/6 (was 4/5); queued because: a critic of cycle 023 questioned its score or its support at medium confidence
+Disciples of Gix | pu=2 ps=5 needs=graveyard,reanimation,recursion | panel: 2/5 2/5 2/5 (was 3/5); queued because: critic C02: Called 100% supported at 5 because the pool has artifacts, but it puts them into the graveyard, not into play. Only an artifact that works from there pays it back; mine was one Clay Revenant. Counting any artifact overstates a six-mana 4/4.
+Empyrial Armor | pu=5 ps=7 needs=card-draw,evasion | panel: 5/7 5/7 4/7 (was 2/4); queued because: critic C01: Called 100% supported for card-draw and hand-size when my nine cards held one draw spell, Romantic Rendezvous, that nets no extra cards after itself. '+1/+1 for each card in your hand' wants a steady flow of cards, so support should have been low.
+Sothera, the Supervoid | pu=4 ps=7 needs=death-trigger,sac-outlet,sacrifice-fodder | panel: 4/7 4/7 4/7 (was 3/6); queued because: annotator marked low confidence
+Minion Missile | pu=5 ps=6 needs=sacrifice-fodder | panel: 5/7 5/7 5/6 (was 5/6); queued because: a critic of cycle 023 questioned its score or its support at medium confidence
+Gev, Scaled Scorch | pu=5 ps=7 needs=burn,drain,tribe-lizard | panel: 5/7 5/7 5/7 (was 4/5); queued because: annotator marked low confidence
+Adamaro, First to Desire | pu=3 ps=5 needs=bounce,opp-draw | panel: 3/5 3/5 2/5 (was 3/3); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Incremental Growth | pu=6 ps=7 needs=counters,tokens | panel: 6/7 6/7 6/7 (was 5/5); queued because: critic C02: Flat 5 with no need, but the text asks for three separate targets ("target creature... another target creature... a third target creature"). It is much worse on a thin board and better with tokens or cheap creatures.
+Elbrus, the Binding Blade // Withengar Unbound | pu=2 ps=5 needs=evasion | panel: 2/5 2/6 2/5 (was 1/3); queued because: critic C06: Seven mana plus equip {1} for +1/+0, then the wearer must connect. The annotation says it becomes 13/13 on a hit, but Withengar is a 6/6 and gets thirteen counters only "Whenever a player loses the game". The engine rated it 6.0 at 100% support in my deck, above Gand
+Sanctum Prelate | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 2/2); queued because: annotator marked low confidence
+Lyra, Archangel of Dawn | pu=7 ps=8 needs=lifegain,tribe-angel | panel: 7/8 7/8 7/8 (was 6/8); queued because: critic C04: Scored 5→6, two under Exemplar of Light (5→8). Lyra is a 3/3 flier one mana cheaper, and each lifegain puts a counter on "each Angel you control", herself included; Exemplar grows only itself (and draws). In this deck of Angels and lifegain she was the best card.
+Clay Revenant | pu=2 ps=5 needs=discard,sac-outlet | panel: 2/5 2/5 2/5 (was 2/3); queued because: a critic of cycle 023 questioned its score or its support at medium confidence
+The Wedding of River Song | pu=4 ps=6 needs=time-counters | panel: 4/6 4/6 4/5 (was 4/4); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Tyvar, Jubilant Brawler | pu=5 ps=6 needs=has:creature+mv<=2,tap-ability | panel: 4/6 5/7 5/7 (was 5/6); queued because: annotator marked low confidence
+Guardian Gladewalker | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 3/4); queued because: critic C02: Dauntless Survivor and Timberland Guide are the same card: {1}{G}, 1/1, "When this creature enters, put a +1/+1 counter on target creature." They score 2->3 and 3->4. Guardian Gladewalker has the same line plus changeling and is also 2->3.
+Yggdrasil, Rebirth Engine | pu=4 ps=7 needs=big-creatures | panel: 5/7 5/7 6/7 (was 4/5); queued because: annotator marked low confidence
+Insurrection | pu=6 ps=6 needs=sac-outlet | panel: 6/7 6/7 6/6 (was 4/6); queued because: annotator marked low confidence
+Shielded by Faith | pu=2 ps=4 needs=big-creatures | panel: 2/4 2/4 2/4 (was 3/3); queued because: annotator marked low confidence
+Fight with Fire | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: build-around wording but equal scores (annotator known to compress gaps)
+Princess Irulan Corrino | pu=6 ps=7 needs=extra-draw,opp-draw,tap-ability | panel: 6/7 6/7 6/7 (was 6/7); queued because: annotator marked low confidence
+Saproling Burst | pu=7 ps=7 | panel: 7/7 7/8 7/7 (was 5/6); queued because: annotator marked low confidence
+Guff Rewrites History | pu=3 ps=6 needs=artifact-tokens,tokens | panel: 4/6 5/7 4/6 (was 3/3); queued because: annotator marked low confidence
+Nullstone Gargoyle | pu=2 ps=4 needs=reanimation | panel: 2/4 2/4 2/4 (was 2/2); queued because: annotator marked low confidence
+Goblin Sharpshooter | pu=6 ps=8 needs=sac-outlet,sacrifice-fodder | panel: 6/8 6/8 7/8 (was 4/5); queued because: critic C03: "{T}: This creature deals 1 damage to any target" and it untaps whenever a creature dies. Scored 4 to 5, while Prodigal Pyromancer, the same mana value and ping without the untap that keeps it firing, is 6. The missed natural untap costs something, but killing one x/1 refun
+Dauntless Survivor | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 3/4); queued because: critic C02: Dauntless Survivor and Timberland Guide are the same card: {1}{G}, 1/1, "When this creature enters, put a +1/+1 counter on target creature." They score 2->3 and 3->4. Guardian Gladewalker has the same line plus changeling and is also 2->3.
+Yasova Dragonclaw | pu=6 ps=8 needs=sac-outlet | panel: 6/8 6/8 6/7 (was 5/6); queued because: annotator marked low confidence
+Rex, Cyber-Hound | pu=3 ps=6 needs=activated-ability,energy,evasion | panel: 3/6 3/6 3/6 (was 3/4); queued because: annotator marked low confidence
+Mayor of Avabruck // Howlpack Alpha | pu=6 ps=8 needs=tribe-human,tribe-werewolf,tribe-wolf | panel: 7/8 7/8 8/9 (was 6/8); queued because: critic C03: For two mana, any quiet turn flips it into "at the beginning of your end step, create a 2/2 green Wolf", each one pumped to 3/3, with no support needed. It is scored 4 to 5, below Ranger Class at 6 to 7, which makes one Wolf.
+Whispering Madness | pu=4 ps=6 needs=evasion,opp-draw | panel: 4/6 4/7 4/6 (was 2/4); queued because: annotator marked low confidence
+Okaun, Eye of Chaos | pu=3 ps=6 needs=coin-flip,evasion | panel: 3/6 4/6 3/5 (was 3/4); queued because: annotator marked low confidence
+Glimmervoid | pu=2 ps=6 needs=artifacts | panel: 2/6 2/6 2/5 (was 1/4); queued because: a critic of cycle 023 questioned its score or its support at medium confidence
+Storm, Force of Nature | pu=7 ps=8 needs=spells | panel: 7/8 7/8 7/8 (was 6/7); queued because: annotator marked low confidence
+
+# Score panel B (cards the mechanic sweep gave a need while their two scores were equal). Where the card had no need written
+# on it, the need the panel named (or, failing that, the one the sweep's rule gives) is written, because the build closes a
+# gap on a card with no need written on it.
+Volatile Arsonist // Dire-Strain Anarchist | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 7/7); queued because: the mechanic sweep (cycle 024) gave it the need flash; its two scores are equal
+Citadel Castellan | pu=5 ps=6 needs=evasion-granting | panel: 5/5 5/6 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Hinterland Logger // Timber Shredder | pu=4 ps=5 needs=day-night,flash | panel: 4/5 4/4 4/5 (was 2/2); queued because: the mechanic sweep (cycle 024) gave it the need flash; its two scores are equal
+Invasion of Ravnica // Guildpact Paragon | pu=6 ps=7 needs=gold | panel: 6/7 6/7 6/7 (was 7/7); queued because: the mechanic sweep (cycle 024) gave it the need attackers; its two scores are equal
+Red Tiger Mechan | pu=4 ps=4 | panel: 4/4 4/4 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need blink; its two scores are equal
+Cautious Survivor | pu=3 ps=4 needs=evasion-granting,vehicles | panel: 3/4 3/4 3/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need taps-own; its two scores are equal
+Clockwork Droid | pu=4 ps=5 needs=tap-ability | panel: 4/5 5/5 4/5 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need untap; its two scores are equal
+Whirlpool Whelm | pu=4 ps=4 | panel: 4/4 4/5 4/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need top-manipulation; its two scores are equal
+Spotter Thopter | pu=5 ps=5 | panel: 5/5 5/5 5/5 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need blink; its two scores are equal
+Acrobatic Cheerleader | pu=3 ps=5 needs=evasion-granting,vehicles | panel: 4/5 4/5 3/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need taps-own; its two scores are equal
+Pyrrhic Strike | pu=6 ps=7 needs=sacrifice-fodder | panel: 6/7 6/6 6/7 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need sacrifice-fodder; its two scores are equal
+Blightsteel Colossus | pu=3 ps=7 | panel: 3/8 3/7 2/7 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Pouncing Shoreshark | pu=4 ps=5 needs=has:creature+not:human | panel: 4/6 4/5 4/5 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Illuna, Apex of Wishes | pu=8 ps=9 needs=has:creature+not:human | panel: 8/9 8/9 8/9 (was 8/8); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Wild Unraveling | pu=4 ps=5 needs=sacrifice-fodder | panel: 4/5 4/4 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need sacrifice-fodder; its two scores are equal
+Caravan Escort | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need proliferate; its two scores are equal
+Angel of Condemnation | pu=8 ps=9 needs=etb | panel: 8/9 8/9 8/8 (was 7/7); queued because: the mechanic sweep (cycle 024) gave it the need untap; its two scores are equal
+Skyhunter Skirmisher | pu=3 ps=7 needs=auras,counters,equipment | panel: 4/7 4/6 5/7 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Faith's Shield | pu=3 ps=4 needs=heroic,valiant-abilities | panel: 3/4 3/3 3/4 (was 2/2); queued because: the mechanic sweep (cycle 024) gave it the need pays-life; its two scores are equal
+Bushi Tenderfoot // Kenzo the Hardhearted | pu=2 ps=5 needs=equipment | panel: 2/5 2/5 2/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Four Knocks | pu=6 ps=6 | panel: 6/6 6/6 6/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need blink; its two scores are equal
+Malamet Battle Glyph | pu=5 ps=6 needs=big-creatures | panel: 5/6 6/6 5/6 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+deathtouch; its two scores are equal
+Dreamtail Heron | pu=4 ps=6 needs=has:creature+not:human | panel: 4/6 5/6 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Invasion of Alara // Awaken the Maelstrom | pu=7 ps=7 | panel: 7/8 7/7 7/7 (was 6/6); queued because: the mechanic sweep (cycle 024) gave it the need attackers; its two scores are equal
+Gemrazer | pu=6 ps=7 needs=has:creature+not:human | panel: 6/7 6/7 6/7 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need mutate; its two scores are equal
+Glimmer Seeker | pu=5 ps=6 needs=evasion-granting,vehicles | panel: 5/7 5/6 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need taps-own; its two scores are equal
+Steward of Solidarity | pu=6 ps=7 needs=tap-ability,tokens | panel: 6/7 6/6 5/7 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need untap; its two scores are equal
+Gatstaf Shepherd // Gatstaf Howler | pu=4 ps=5 needs=day-night,flash | panel: 4/5 4/4 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need flash; its two scores are equal
+Blitz Automaton | pu=4 ps=4 | panel: 4/4 4/4 4/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need reanimation; its two scores are equal
+Crocanura | pu=3 ps=5 needs=big-creatures | panel: 3/5 4/5 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need big-creatures; its two scores are equal
+Cavern Whisperer | pu=3 ps=5 needs=has:creature+not:human | panel: 3/5 4/5 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need mutate; its two scores are equal
+Lightkeeper of Emeria | pu=5 ps=6 needs=lifegain | panel: 5/6 5/5 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need ramp; its two scores are equal
+Arcbound Slasher | pu=4 ps=6 needs=has:artifact+creature | panel: 4/6 4/6 4/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need sac-outlet; its two scores are equal
+Kapow! | pu=5 ps=6 needs=big-creatures | panel: 5/6 5/5 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need big-creatures; its two scores are equal
+Scuzzback Scrounger | pu=4 ps=6 needs=sacrifice-fodder | panel: 5/7 5/6 4/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need sacrifice-fodder; its two scores are equal
+Breakneck Rider // Neck Breaker | pu=5 ps=6 needs=attackers,day-night | panel: 5/6 5/6 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need flash; its two scores are equal
+Parcelbeast | pu=7 ps=7 | panel: 6/7 7/8 7/7 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Adder-Staff Boggart | pu=3 ps=3 | panel: 3/3 3/4 3/3 (was 2/2); queued because: the mechanic sweep (cycle 024) gave it the need top-manipulation; its two scores are equal
+Trumpeting Gnarr | pu=4 ps=7 needs=has:creature+not:human | panel: 5/7 4/6 6/7 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Huntmaster Liger | pu=4 ps=6 needs=has:creature+not:human,tokens | panel: 3/6 4/5 4/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Benthic Infiltrator | pu=3 ps=5 needs=auras,equipment,opp-exile | panel: 3/5 3/3 3/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Graven Dominator | pu=5 ps=7 needs=tokens | panel: 6/7 6/7 7/8 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need sac-outlet; its two scores are equal
+Fallen Ferromancer | pu=6 ps=7 | panel: 6/7 6/7 6/7 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need proliferate; its two scores are equal
+Zealot il-Vec | pu=5 ps=5 | panel: 5/6 5/5 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Crater Hellion | pu=7 ps=7 | panel: 7/7 7/7 7/7 (was 6/6); queued because: the mechanic sweep (cycle 024) gave it the need sac-outlet; its two scores are equal
+Chittering Harvester | pu=5 ps=6 needs=has:creature+not:human | panel: 3/6 4/6 4/6 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need mutate; its two scores are equal
+Mindstab Thrull | pu=4 ps=5 needs=evasion-granting,removal | panel: 4/5 4/6 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Snapdax, Apex of the Hunt | pu=7 ps=9 needs=has:creature+not:human | panel: 7/9 8/9 7/9 (was 7/7); queued because: the mechanic sweep (cycle 024) gave it the need has:creature+not:human; its two scores are equal
+Terror of Mount Velus | pu=8 ps=8 | panel: 8/8 8/8 8/8 (was 7/7); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Sludge Crawler | pu=4 ps=4 | panel: 4/4 4/4 3/4 (was 2/2); queued because: the mechanic sweep (cycle 024) gave it the need evasion-granting; its two scores are equal
+Barging Sergeant | pu=4 ps=5 needs=attackers,tokens | panel: 4/5 4/5 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need attackers; its two scores are equal
+Release the Ants | pu=3 ps=5 needs=top-manipulation | panel: 3/5 3/5 3/4 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need top-manipulation; its two scores are equal
+Village Survivors | pu=3 ps=3 | panel: 3/3 3/3 3/3 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need pays-life; its two scores are equal
+Shrike Force | pu=6 ps=7 needs=auras,counters,equipment | panel: 6/8 6/7 6/7 (was 5/5); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Aven Sunstriker | pu=5 ps=7 needs=auras,counters,equipment | panel: 5/7 5/6 5/7 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Combat Thresher | pu=5 ps=6 needs=blink,counters,equipment | panel: 5/6 5/6 5/6 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need buff; its two scores are equal
+Convicted Killer // Branded Howler | pu=2 ps=3 needs=day-night,flash | panel: 2/3 3/3 2/3 (was 2/2); queued because: the mechanic sweep (cycle 024) gave it the need flash; its two scores are equal
+Raven Familiar | pu=5 ps=5 | panel: 5/6 5/5 5/5 (was 4/4); queued because: the mechanic sweep (cycle 024) gave it the need sac-outlet; its two scores are equal
+House Cartographer | pu=4 ps=5 needs=evasion-granting,landfall,vehicles | panel: 4/5 4/5 4/5 (was 3/3); queued because: the mechanic sweep (cycle 024) gave it the need taps-own; its two scores are equal
+
+# Playtest critics (cycle-024): one critic each, high confidence, settled by the card's text.
+Eject the Warp Core | pu=4 ps=6 | C01 seed 594473: the same text and cost as Vayne's Treachery, Stomped by the Foot and Final Flourish, all 4/6
+Final Vengeance | ps=6 | C02 seed 791772: Bone Splinters (3/6) that also takes an enchantment and exiles
+Sacrifice | needs-=tokens needs-=sacrifice-fodder needs+=has:creature+mv>=4 | C02 seed 791772: the mana is the sacrificed creature's mana value; a token gives none
+Illuminor Szeras | needs-=tokens needs-=sacrifice-fodder needs+=has:creature+mv>=4 | C02 seed 791772: the mana is the sacrificed creature's mana value; a token gives none
+Pack Guardian | needs-=graveyard-ability needs-=discard | C02 seed 116632: it discards a land card only
+Short Sword | needs-=equipment ps=2 | C02 seed 791772: +1/+1 and equip; other Equipment does nothing for it
+Gran-Gran | needs+=taps-own | C02 seed 791772: "Whenever Gran-Gran becomes tapped", as Rescue Leopard
+Archfiend of the Dross | needs-=oil | C03 seed 335667: it needs its own oil counters topped up (proliferate), not other oil cards
+Evolving Adaptive | needs+=proliferate | C03 seed 335667: +1/+1 for each oil counter on it
+Battle Brawler | needs-=devotion-W needs+=has:permanent+red|white | C03 seed 335667: "as long as you control a red or white permanent"
+Second Harvest | needs+=big-tokens | C03 seed 335667: copies every token you control
+Queen Kayla bin-Kroog | needs+=has:creature+mv<=3 | C04 seed 502288: returns discarded artifact or creature cards with mana value 1, 2 and 3
+Namor the Sub-Mariner | needs-=noncreature needs+=has:card+noncreature+blue | C05 seed 975892: counts blue mana symbols in the noncreature spell's cost
+Sahagin | needs-=noncreature needs+=has:card+noncreature+mv>=4 | C05 seed 975892: only a noncreature spell that four or more mana was spent on
+Smelt-Ward Ignus | needs-=sacrifice-fodder | C05 seed 435963: it sacrifices itself
+Thirsting Shade | needs-=lifegain needs+=evasion-granting | C05 seed 975892: lifelink and a pump; no reward for gaining life
+Master Skald | needs+=mill | C06 seed 936504: exiles a creature card from your graveyard to return an artifact or enchantment card from it
+Body of Jukai | needs+=tribe-spirit | C06 seed 769085: soulshift 8 returns a Spirit card

@@ -74,6 +74,21 @@ A new need is only as good as its supply rule. Before adopting one, count suppli
 
 Candidates are decided in step 4 together with the other vocabulary proposals.
 
+**Sweep the mechanics.** Alex, 23 Dec 2026, on every Adventure counting as cast from exile: "that is an excellent improvement to note, look for more changes like that"; and of the tagger exercise above, "this process only came up with one new tag so maybe there's a better way to approach it". Reading sample cards finds what one card lacks. Going through mechanics finds what a rule lacks, and one rule reaches every card with the keyword (cycle 024: about 75 rules reached 4,700 cards and three new tags came out of it, against one from 60 sampled cards the cycle before).
+
+```
+node tools/mechanic_sheet.mjs cycle-NNN 3        # every keyword and card structure with 4+ cards: what its cards supply and ask today, three samples
+```
+
+Two readers (Opus) per sheet, each alone: `You are reader M2a. In /path/to/dodger-drafts read docs/mechanic-brief.md, then go through every mechanic on data/discovery/cycle-NNN/mechanics-P2.md as the brief describes. Write your answers to data/discovery/cycle-NNN/M2a.txt and write no other file.` Then `node tools/mechanic_compare.mjs cycle-NNN` groups what both readers of a mechanic said, what one said that reaches eight or more cards, and the ideas for new tags.
+
+- Write a rule for what both readers said, or one said and the rules of the game settle, and only when it is true of every card with the mechanic. Put it in the "Mechanic sweep" block of `prepareCards`, which sits before the card's `out` object is assembled: a supply tag added after that line never lands (cycle 024 lost every supply tag of its first attempt that way). Mark a supply that happens once as light (`give(tag, true)`).
+- A new mechanic needs the sweep only for the keywords that joined the pool since the last one, so later runs are small: pass the sheet tool a run name and read only the mechanics whose card counts changed.
+- Check Alex's examples after every batch of rules (`node tools/check_examples.mjs`): a rule that contradicts an example is narrowed, the example stands (Station cards were given a want for proliferate; his H.M.S. Bounty example lists only the Whale).
+- Queue the cards a new need reached whose two scores are equal for the second score panel (step 6): the need is the reason a gap may be due.
+
+**Mine the payoffs.** `node tools/payoff_mine.mjs /home/claude/payoffs.md 5` groups the payoff clauses in card text ("whenever you ...", "for each ...", "as long as you ...") and lists the groups whose cards carry no need. In cycle 024 only 38 groups of five or more cards had none, so expect a few small rules from it, not a vocabulary: most explicit payoffs are already read.
+
 ### 2b. Audit the pairings
 
 The readers say what each card looks for; the audit checks that what the engine *brings* for it is what a player would mean. It is the direct measure of the synergy logic, and where its systematic mistakes show (the first audit found that half of what was brought for "a full graveyard" was the opponent's discard, and that cards asking to sacrifice a creature were handed Treasure makers).

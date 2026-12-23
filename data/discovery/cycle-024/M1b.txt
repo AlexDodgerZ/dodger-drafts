@@ -1,0 +1,165 @@
+keyword: Flying | ok
+type: Aura | ok
+type: Equipment | new:modified | a creature with a counter, an Equipment or your Aura on it is modified | supply: Equipment, Auras for your own creature, cards that put counters on creatures | asks: "modified creatures you control" (Chishiro, the Shattered Blade; Kodama of the West Tree; Akki Ember-Keeper)
+keyword: Flash | ok
+keyword: Reach | ok
+keyword: Lifelink | ok
+keyword: Cycling | is+=graveyard | cycling discards the card into your graveyard, and the tag's own definition names cycling | all
+keyword: Cycling | is+=extra-draw | cycling draws a card at instant speed, so it can be the second draw of a turn (light) | only: plain cycling, not typecycling
+keyword: Cycling | needs+=reanimation | the creature puts itself in the graveyard early for a reanimation spell | only: creatures with mana value 5 or more
+keyword: Surveil | is+=mill | it moves cards from the top of the library to the graveyard, which cards asking for `mill` (disturb, aftermath, flashback) want | all
+keyword: Kicker | ok
+keyword: Landfall | ok
+keyword: Regenerate | ok
+type: Adventure | is+=second-spell | the Adventure half is a cheap instant or sorcery cast on its own | only: Adventure half costs 2 or less
+type: Adventure | is+=flash | the Adventure half can be cast on the opponent's turn | only: Adventure half is an instant
+type: Adventure | is+=heroic | the Adventure half is a spell that targets your own creature | only: Adventure half targets a creature to help it
+keyword: Double | needs+=big-creatures | doubling is worth more the higher the power it starts from | only: cards that double the power of another creature
+keyword: Protection | ok
+keyword: Typecycling | is+=graveyard | the cycled card is discarded into your graveyard | all
+keyword: Typecycling | is+=landfall | it finds a land, which keeps land drops coming | only: landcycling of any kind
+keyword: Typecycling | is+=fixing | it finds a land of the color you lack | only: basic landcycling, or landcycling for a type outside the card's own color
+keyword: Typecycling | needs+=reanimation | the creature puts itself in the graveyard early for a reanimation spell | only: creatures with mana value 5 or more
+keyword: Proliferate | needs+=has:saga | proliferating a lore counter moves a Saga on a chapter | all
+keyword: Affinity | needs+=artifact-tokens | each Treasure, Clue or Food token takes {1} off | only: affinity for artifacts
+keyword: Threshold | ok
+type: Spacecraft | is+=charge-counters | station puts charge counters on it and its abilities switch on by their number | all
+type: Spacecraft | needs+=has:card+proliferate | proliferate adds a charge counter toward the next station level | all
+keyword: Manifest | is+=graveyard | manifest dread puts the card not chosen into your graveyard | only: manifest dread
+keyword: Manifest | is+=sacrifice-fodder | it makes a 2/2 body out of a card from the library | all
+keyword: Manifest | needs+=blink | a flickered face-down permanent card comes back face up without its cost being paid | all
+keyword: Manifest | needs+=top-manipulation | setting up the top card chooses what is manifested | only: plain manifest from the top of the library, not manifest dread
+keyword: Explore | is+=graveyard | a nonland card revealed may be put into your graveyard (light) | all
+keyword: Explore | is+=top-manipulation | you see the top card and choose to keep or bin a nonland (light) | all
+keyword: Foretell | is+=discounted-highcost | the foretell cost is an alternative cost, lower on the turn it is cast | only: mana value 4 or more with a foretell cost below the mana cost
+keyword: Foretell | is+=second-spell | once foretold it is cheap enough to cast beside another spell | only: foretell cost of 2 or less
+keyword: Raid | ok
+keyword: Heroic | ok
+keyword: Echo | is+=sac-outlet | leave the echo cost unpaid and it is sacrificed, as with evoke | all
+keyword: Echo | is+=sacrifice-fodder | its enters ability has already paid for the card by the time echo is due | only: those with an enters ability
+keyword: Echo | needs+=sac-outlet | sacrifice it for value in place of paying echo | only: those with an enters ability
+keyword: Start your engines! | needs+=attackers | speed goes up only on your own turn when an opponent loses life, and early attacks do that | all
+keyword: Cascade | is+=cast-from-exile | the cascaded card is cast from exile | all
+keyword: Cascade | is+=second-spell | one card casts two spells in the same turn, for "your second spell each turn" payoffs | all
+keyword: Cascade | needs+=top-manipulation | the order of the top cards decides what is cascaded into | all
+type: Battle | is+=cast-from-exile | a defeated Siege is exiled, then its back face is cast from exile | all
+type: Battle | needs+=attackers | it is defeated by attacking it, usually early | all
+type: Battle | needs+=evasion | evasive attackers get the damage onto the battle | all
+keyword: Rebound | ok
+keyword: Ninjutsu | needs+=etb | the unblocked attacker returns to hand, so its enters ability is used again | all
+keyword: Ninjutsu | is+=discounted-highcost | ninjutsu puts it onto the battlefield for less than its mana cost | only: mana value 4 or more with a ninjutsu cost below the mana cost
+type: Class | ok
+keyword: Incubate | is+=artifact-tokens | the Incubator token is an artifact on both faces | all
+keyword: Incubate | is+=artifacts | the Incubator token is an artifact on both faces | all
+keyword: Max speed | needs+=attackers | max speed takes an opponent losing life on several of your turns, and early attacks do that | all
+keyword: Constellation | ok
+keyword: Manifest dread | is+=graveyard | the card not chosen goes into your graveyard | all
+keyword: Manifest dread | is+=sacrifice-fodder | it makes a 2/2 body out of a card from the library | all
+keyword: Manifest dread | needs+=blink | a flickered face-down permanent card comes back face up without its cost being paid | all
+keyword: Magecraft | ok
+keyword: Delve | ok
+keyword: Exalted | needs+=evasion | the whole bonus lands on one attacker, which has to get past blockers | all
+keyword: Aftermath | is+=graveyard-exile | the second half is cast from your graveyard, so a card leaves it, and is then exiled | all
+keyword: Aftermath | is+=second-spell | each half is cast alone, so a cheap half fits beside another spell | only: those with a half that costs 2 or less
+keyword: Ferocious | ok
+keyword: Blight | needs+=sacrifice-fodder | the -1/-1 counters go on your own creature, best a small or spent one | all
+keyword: Blight | needs+=death-trigger | the counters can kill a small creature of yours that leaves value behind | all
+keyword: Gift | is+=opp-draw | the promised gift has an opponent draw a card (light) | only: "Gift a card"
+keyword: Backup | ok
+keyword: Disturb | is+=graveyard-exile | it is cast from your graveyard, so a card leaves it | all
+keyword: Disturb | needs+=sac-outlet | sacrificing the front face puts it where disturb can be used | all
+keyword: Entwine | ok
+keyword: Bolster | ok
+keyword: Enrage | new:fight | a fight deals damage to your own creature and so triggers enrage | supply: spells and abilities that make your creature fight (not one-sided "deals damage equal to its power") | asks: "whenever this creature is dealt damage" (Ripjaw Raptor, Ravenous Daggertooth, Bellowing Aegisaur)
+keyword: Soulbond | needs+=creatures | it does nothing without another unpaired creature to pair with | all
+keyword: Dash | is+=haste | dashed, it gains haste | all
+keyword: Dash | is+=attackers | dashed, it attacks the turn it is cast | all
+keyword: Dash | is+=blink | dashed, it returns to its owner's hand at the end step | all
+keyword: Intimidate | ok
+keyword: Modular | is+=death-trigger | when it dies its +1/+1 counters move to another artifact creature | all
+keyword: Modular | needs+=sac-outlet | sacrificing it moves the counters when you choose | all
+keyword: Undying | needs+=minus-counters | a -1/-1 counter cancels the +1/+1 counter, so undying works again | all
+keyword: Wither | ok
+keyword: Multikicker | is+=mana-sink | the kicker can be paid any number of times, like an X | all
+keyword: Multikicker | needs+=ramp | every bit of extra mana is another kick | all
+keyword: Prototype | is+=discounted-highcost | the prototype cost is a cheaper way to cast an expensive card | only: mana value 4 or more
+keyword: Prototype | is+=colorless | the full card has a generic cost and no color | all
+keyword: Prototype | needs+=blink | cast as a prototype and flickered, it returns at full size | all
+keyword: Prototype | needs+=reanimation | returned from the graveyard it enters at full size | all
+keyword: Soulshift | is+=death-trigger | when it dies it returns a Spirit card to your hand | all
+keyword: Soulshift | is+=recursion | it returns a card from your graveyard to your hand | all
+keyword: Soulshift | needs+=sac-outlet | sacrificing it triggers the return when you choose | all
+keyword: Boast | ok
+keyword: Revolt | needs+=blink | flickering or bouncing your own permanent makes it leave the battlefield | all
+keyword: Revolt | needs+=artifact-tokens | cracking a Treasure, Clue or Food is a permanent leaving the battlefield | all
+keyword: Living weapon | ok
+keyword: Retrace | is+=discard | casting it from the graveyard discards a land card as a cost | all
+keyword: Retrace | is+=lands-in-graveyard | the discarded card is a land | all
+keyword: Retrace | is+=graveyard-exile | it is cast from your graveyard, so a card leaves it (it is not exiled) | all
+keyword: Fuse | is+=second-spell | each half can be cast alone, so a cheap half fits beside another spell | only: those with a half that costs 2 or less
+keyword: Teamwork | is+=taps-own | the additional cost taps your own creatures | all
+keyword: Teamwork | needs+=creatures | creatures have to be there to tap for the cost | all
+keyword: Teamwork | needs+=big-creatures | one large creature pays the whole cost | only: Teamwork 4 or more
+keyword: Suspect | is+=evasion-granting | a suspected creature has menace | only: cards that can suspect another creature you control
+keyword: Suspect | is+=menace | it gives itself menace | only: creatures that suspect themselves
+keyword: Extort | is+=drain | each payment makes each opponent lose 1 life | all
+keyword: Eerie | ok
+keyword: Mayhem | is+=discounted-highcost | the mayhem cost is a cheaper way to cast it | only: mana value 4 or more with a mayhem cost below the mana cost
+keyword: Mayhem | is+=graveyard-exile | it is cast from your graveyard, so a card leaves it (it is not exiled) | all
+keyword: Awaken | ok
+keyword: Horsemanship | ok
+keyword: Void | needs+=bounce | any nonland permanent leaving counts, an opponent's returned to hand included | all
+keyword: Casualty | is+=sac-outlet | it sacrifices a creature as the spell is cast | all
+keyword: Casualty | needs+=sacrifice-fodder | a small creature or token pays the cost | only: Casualty 1 or 2
+keyword: Casualty | needs+=death-trigger | the sacrificed creature leaves value behind | all
+keyword: Riot | is+=haste | it can enter with haste | all
+keyword: Riot | is+=attackers | with haste it attacks the turn it is cast | all
+keyword: Scavenge | is+=graveyard-exile | the cost exiles the card from your graveyard | all
+keyword: Hexproof from | ok
+keyword: Seek out | ok
+keyword: Airbend | is+=blink | your own permanent can be exiled and cast again for {2} | only: those that can airbend something you control
+keyword: Airbend | is+=cast-from-exile | your own airbent card is cast from exile | only: those that can airbend something you control
+keyword: Solved | ok
+keyword: Mobilize | needs+=death-payoff | the tokens are sacrificed every turn it attacks | all
+keyword: Mobilize | needs+=sac-outlet | the tokens are lost at the end step anyway, so sacrifice them for value first | all
+keyword: Mobilize | is+=attackers | it makes two or more attacking tokens | only: Mobilize 2 or more
+keyword: More Than Meets the Eye | is+=discounted-highcost | the converted cost is a cheaper way to cast it | only: mana value 4 or more with a converted cost below the mana cost
+keyword: Training | needs+=big-creatures | it triggers only beside an attacker with greater power | all
+keyword: Cleave | ok
+keyword: Bloodrush | is+=graveyard | the creature card is discarded into your graveyard | all
+keyword: Bloodrush | needs+=attackers | it can only target an attacking creature | all
+keyword: Bloodrush | needs+=reanimation | the creature puts itself in the graveyard for a reanimation spell | only: creatures with mana value 5 or more
+keyword: Harmonize | is+=taps-own | you may tap a creature you control to cut the cost | all
+keyword: Harmonize | needs+=big-creatures | the cost drops by the tapped creature's power | all
+keyword: Harmonize | is+=graveyard-exile | it is cast from your graveyard, so a card leaves it, and is then exiled | all
+keyword: Surge | ok
+keyword: Jump-start | is+=graveyard-exile | it is cast from your graveyard, so a card leaves it, and is then exiled | all
+keyword: Fading | needs+=has:card+proliferate | another fade counter is another turn or another use | all
+keyword: Fading | needs+=blink | flickered, it returns with all its fade counters | all
+keyword: Swampcycling | is+=graveyard | the cycled card is discarded into your graveyard | all
+keyword: Swampcycling | is+=landfall | it finds a land, which keeps land drops coming | all
+keyword: Swampcycling | needs+=reanimation | the creature puts itself in the graveyard early for a reanimation spell | only: creatures with mana value 5 or more
+keyword: Afflict | is+=drain | the defending player loses life when it is blocked, with no damage getting through | all
+keyword: Valiant | ok
+keyword: Recruit | is+=extra-draw | each recruit draws a card before the discard | all
+keyword: Kinship | needs+=top-manipulation | it looks at the top card each upkeep and pays off only if the type matches | all
+keyword: Opus | needs+=has:instant|sorcery+mv>=5 | the larger effect needs five or more mana spent on the spell | all
+keyword: Opus | needs+=x-spells | an X spell can take five or more mana | all
+keyword: Opus | needs+=ramp | extra mana reaches the five-mana mark sooner | all
+keyword: Hideaway | is+=cast-from-exile | the hidden card is played from exile | all
+keyword: Dethrone | needs+=pays-life | in a two-player game it triggers only while the opponent's life is at least yours, so paying life keeps it on | all
+keyword: Increment | needs+=has:card+mv>=4 | the mana spent must be greater than its power or toughness, so it needs costlier spells as it grows | all
+keyword: Ingest | is+=saboteur | it triggers on combat damage to a player | all
+keyword: Ingest | needs+=evasion-granting | it has to connect to exile the card | only: those without evasion of their own
+keyword: Tribute | ok
+keyword: Pack tactics | needs+=attackers | it needs total attacking power of 6, which usually takes several attackers | all
+keyword: Paradox | ok
+keyword: Grandeur | ok
+keyword: Assimilate | is+=reanimation | it puts a creature card from a graveyard onto the battlefield | only: those that assimilate from a graveyard
+keyword: Assimilate | is+=artifacts | the assimilated creature becomes an artifact creature | all
+keyword: Assimilate | needs+=kill | a creature has to be in an opponent's graveyard first | only: those that assimilate from an opponent's graveyard
+keyword: Federation | new:creature-types | it counts the different creature types among your creatures | supply: changelings and creatures with three or more creature types | asks: "the number of creature types among non-Borg creatures you control" (Hoshi Sato, Exolinguist; Sarek, Federation Ambassador; Saavik, Stoic Student)
+keyword: Impending | is+=discounted-highcost | the impending cost is a cheaper way to cast an expensive card | all
+keyword: Impending | needs+=blink | flickered, it returns as a creature at once and its enters ability triggers again | all
+keyword: Amplify | needs+=hand-size | it grows by the cards of its type revealed from your hand | all
+keyword: Epic | ok

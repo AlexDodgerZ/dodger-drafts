@@ -1,0 +1,72 @@
+# Loaded mtg-design-principles with the Skill tool (anthropic-skills:mtg-design-principles); section 3 used as the method, with docs/card-evaluation.md read whole.
+Ashling, the Limitless | 2 6 | tribe-elemental, etb | met: a 2/3 that turns each Elemental in hand into a four-mana spell with its enter trigger twice and a hasty body for a turn
+Jaxis, the Troublemaker | 5 6 | etb, death-trigger | met: every turn one mana and a spare card become a hasty copy with its enter trigger, and the card is drawn back
+Slith Ascendant | 5 5 | -
+Netherborn Phalanx | 3 3 | -
+Form of the Dragon | 6 6 | -
+Solitary Sanctuary | 4 6 | ?cards that tap opposing creatures | met: stuns a creature on entering, then every tap of a blocker also puts a +1/+1 counter on your attacker
+Timberland Guide | 3 3 | -
+Borrowing the East Wind | 2 4 | lifegain | met: a face-only X burn spell that ends the game from a safe life lead
+Year of Hell | 4 6 | extra-draw, opp-draw | met: three mana for three cards and 6 damage to the opponent, with a draw payoff triggered each turn
+Perplexing Chimera | 5 5 | -
+Song of Creation | 4 7 | has:mv<=2 | met: each cheap spell draws two more and the chain empties the hand before the discard
+Possibility Storm | 1 3 | ?cheap spells beside a few very expensive cards of the same type | met: a cheap spell is traded for a random, much larger one for free
+Gwyndala, the Progeny | 3 5 | equipment | met: a two-mana 2/2 whose spare Equipment token becomes a second copy of the best Equipment for {2}
+Legerdemain | 5 7 | tokens, artifact-tokens, sacrifice-fodder | met: four mana, take their best creature for good and give them a token
+Frozen Aether | 2 2 | -
+Porphyry Nodes | 5 7 | ?a deck with few creatures of its own | met: one mana, destroy an opposing creature every turn
+Rosethorn Halberd | 4 4 | -
+Magda, the Hoardmaster | 4 7 | crime, treasure | met: a two-mana 2/2 that makes a Treasure most turns and turns three of them into a 4/4 hasty flier
+Pinkie Pie | 3 5 | ?party payoffs, ?spells with a smile in their art | met: a two-mana 2/2 that makes a Treasure now and then and keeps every party card at full strength
+Throne of Geth | 1 5 | artifact-tokens, poison, charge-counters, counters | met: two mana, proliferate every turn for a spare artifact token
+Soul Warden | 2 5 | tokens, ?lifegain payoffs | met: a one-mana 1/1 that gains several life and triggers the lifegain payoff nearly every turn
+Grim Giganotosaurus | 6 6 | -
+Behold the Sinister Six! | 4 8 | mill, discard, big-creatures | met: seven mana, put five or six good creatures onto the battlefield
+Spectra Ward | 5 6 | heroic | met: a near-unblockable, untouchable +2/+2 that also triggers the creature it targets
+Brightfield Mustang | 4 5 | tokens | met: a 4-mana 3/3 that attacks as a 4/4, untaps to block and grows every turn, saddled by a token
+Serra Ascendant | 2 5 | lifegain, counter-giver | met: a one-mana lifelinker that carries counters well and sometimes becomes a 6/6 flier
+Disciples of Gix | 2 5 | recursion, reanimation, ?ways to return artifacts from the graveyard | met: a 4/4 that tutors three artifacts straight to where the deck can use them
+Empyrial Armor | 5 7 | evasion, hand-size, card-draw | met: three mana, a flier gets +4/+4 or more and ends the game in a few attacks
+Sothera, the Supervoid | 4 7 | sac-outlet, sacrifice-fodder, death-trigger | met: each fodder creature sacrificed exiles an opposing creature, then the best one comes back bigger on your side
+Minion Missile | 5 7 | sacrifice-fodder | met: two mana, kill anything and deal 2 for the price of a token
+Consign to the Pit | 4 4 | -
+Catapult Master | 2 5 | tribe-soldier | met: a 3/3 that exiles a creature every turn once five Soldiers are out
+Gev, Scaled Scorch | 5 7 | tribe-lizard, burn, drain, attackers | met: a two-mana 3/2 with ward whose later creatures all enter a size larger, each Lizard pinging the opponent
+Elven Raft-Steerer | 4 6 | landfall, lands | met: a three-mana 3/2 that taps the best blocker every turn
+Adamaro, First to Desire | 3 5 | bounce, ?cards that make the opponent draw | met: a three-mana 5/5 that stays that size
+Incremental Growth | 6 7 | tokens, counters | met: five mana, six power across three creatures, always with three targets and counter payoffs
+True Polymorph | 4 5 | tokens, artifact-tokens, big-creatures | met: at instant speed a token becomes the best creature on the battlefield for good
+Elbrus, the Binding Blade // Withengar Unbound | 2 6 | evasion | met: seven mana and equip {1}, one hit from an evasive creature gives a 13/13 flying trampler
+Sanctum Prelate | 3 3 | -
+Ephara's Dispersal | 4 4 | -
+Lyra, Archangel of Dawn | 7 8 | lifegain, tribe-angel | met: a three-mana 3/3 flier that grows every turn
+Clay Revenant | 2 5 | sac-outlet, discard | met: a body or discard that never runs out, three mana each time
+The Wedding of River Song | 4 6 | time-counters, has:mv>=6 | met: draw two for three mana and suspend a huge spell for free, one turn sooner
+Tyvar, Jubilant Brawler | 5 7 | tap-ability, has:creature+mv<=2 | met: a three-mana planeswalker that uses a tap ability twice each turn and returns a two-drop
+Guardian Gladewalker | 3 3 | -
+Yggdrasil, Rebirth Engine | 5 7 | big-creatures, mill | met: a three-mana artifact that puts a large hasty creature onto the battlefield for four mana every other turn
+Insurrection | 6 7 | sac-outlet | met: take every creature, attack for the win or sacrifice what is left
+Scourge of Geier Reach | 6 6 | -
+Run Ashore | 5 5 | -
+Shielded by Faith | 2 4 | big-creatures | met: three mana, the best attacker cannot be destroyed, and the Aura moves on when a better one arrives
+Fight with Fire | 7 7 | -
+Princess Irulan Corrino | 6 7 | extra-draw, opp-draw, untap | met: a four-mana 3/3 that each turn draws two, drains for 2 and triggers the draw payoffs
+Saproling Burst | 7 8 | sac-outlet, death-trigger | met: five mana for several large bodies at once, each cashed in before the enchantment leaves
+Bolas's Citadel | 6 8 | lifegain, top-manipulation | met: several free spells a turn off the library with the life to pay for them
+Guff Rewrites History | 5 7 | tokens, artifact-tokens | met: three mana at instant speed, swap their best permanent for a random card and a token for a free spell
+Lich's Mastery | 1 5 | lifegain | met: each lifegain card draws that many cards while you cannot lose
+Lyna, Veil of Vengeance | 7 8 | saboteur | met: a three-mana near-unblockable 2/3 that draws every turn and lends shadow to a creature with a hit trigger
+Take Possession | 5 5 | -
+Nullstone Gargoyle | 2 4 | reanimation, ?ways to put artifacts onto the battlefield without paying | met: an early 4/5 flier that counters the first noncreature spell each turn
+Goblin Sharpshooter | 6 8 | sacrifice-fodder, sac-outlet, untap | met: a pinger that fires several times a turn and clears small creatures
+Hinterland Sanctifier | 2 5 | tokens, ?lifegain payoffs | met: a one-mana 1/2 that gains life and triggers the lifegain payoff nearly every turn
+Mind Sludge | 4 7 | devotion-B | met: five mana, the opponent discards the whole hand
+Air Response Unit | 6 6 | -
+Dauntless Survivor | 3 3 | -
+Yasova Dragonclaw | 6 8 | sac-outlet, counter-giver | met: a three-mana 4/2 trampler that steals a creature each turn and sacrifices it
+Rex, Cyber-Hound | 3 6 | evasion-granting, energy, activated-ability | met: a three-mana 2/2 that connects and picks up the best activated abilities from both graveyards
+Mayor of Avabruck // Howlpack Alpha | 7 8 | tribe-human, tribe-werewolf, tribe-wolf | met: a two-mana lord for the team that flips into a 2/2 every turn
+Whispering Madness | 4 7 | evasion, opp-draw | met: a four-mana refill that an evasive creature repeats on every hit
+Okaun, Eye of Chaos | 4 6 | coin-flip, ?its partner Zndrsplt | met: a five-mana 3/3 that fetches a partner and flips twice each combat, usually doubling to 6/6 or more
+Glimmervoid | 2 6 | artifacts | met: an untapped land for every color at no cost
+Storm, Force of Nature | 7 8 | spells | met: a four-mana 3/4 vigilant flier whose hits copy the next cheap spell

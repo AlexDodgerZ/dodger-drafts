@@ -1,0 +1,134 @@
+keyword: Trample | ok
+keyword: Vigilance | ok
+keyword: Equip | ok
+keyword: Mill | ok
+keyword: Scry | ok
+keyword: Treasure | is+=five-color | a Treasure is sacrificed for one mana of any color | only: cards that make Treasure tokens for you
+keyword: First strike | ok
+keyword: Defender | ok
+type: Vehicle | needs+=creatures | crewing taps creatures, and without them the Vehicle does nothing | only: Vehicles with crew
+keyword: Flashback | new:leaves-graveyard | a card of yours moves out of your graveyard, whether cast, exiled or returned; `graveyard-exile` names only the exiling half | supply: flashback, escape, disturb, embalm, eternalize, unearth, recover, delve, recursion | asks: "whenever one or more cards leave your graveyard"
+keyword: Flashback | new:cast-outside-hand | the spell is cast from somewhere other than the hand, here the graveyard; `cast-from-exile` names only the exile half | supply: flashback, escape, disturb, and every card tagged cast-from-exile | asks: Paradox cards and Vega, the Watcher ("whenever you cast a spell from anywhere other than your hand"); not cards that say "from exile"
+keyword: Food | ok
+keyword: Devoid | ok
+keyword: Investigate | is+=extra-draw | the Clue is sacrificed to draw a card, on any turn | all
+keyword: Convoke | needs+=tokens | every creature token taps for one mana of the cost | all
+keyword: Prowess | ok
+keyword: Hexproof | ok
+keyword: Prepared | is+=noncreature | the copy of the prepare spell is cast, so it triggers prowess and "whenever you cast a noncreature spell" | all
+keyword: Prepared | is+=second-spell | the copy is a cheap instant or sorcery you cast | only: prepare spells with mana value 2 or less
+keyword: Suspend | ok
+keyword: Changeling | ok
+keyword: Madness | is+=cast-from-exile | the discarded card goes to exile and is cast from there | all
+keyword: Partner with | ok
+keyword: Connive | is+=extra-draw | each connive draws a card before the discard | all
+keyword: Bestow | is+=auras | cast for its bestow cost it is an Aura spell, and stays an Aura while attached | all
+keyword: Bestow | is+=heroic | the bestowed spell targets a creature, your own in the usual case | all
+keyword: Bestow | is+=noncreature | cast for its bestow cost it is not a creature spell, so prowess triggers | all
+keyword: Disguise | is+=colorless | cast face down it is a colorless creature spell, then a colorless 2/2 | all
+keyword: Basic landcycling | is+=graveyard | it discards itself, as cycling does | all
+keyword: Basic landcycling | is+=fixing | it finds a basic land of whichever color is missing | all
+keyword: Basic landcycling | needs+=reanimation | cycled early, the big creature waits in the graveyard | only: creatures with mana value 5 or more
+keyword: Power-up | ok
+keyword: Venture into the dungeon | ok
+keyword: Exhaust | ok
+keyword: Exert | needs+=untap | an exerted creature stays tapped through your next untap step unless something else untaps it | all
+keyword: Mutate | needs+=has:creature+not:human | the mutate cost must target a non-Human creature you own | all
+keyword: Mutate | is+=heroic | cast for its mutate cost, the spell targets your own creature | all
+keyword: Mutate | is+=discounted-highcost | mutate is an alternative cost | only: mana value 4 or more with a mutate cost below the mana cost
+keyword: Monstrosity | ok
+keyword: Warp | is+=discounted-highcost | warp is an alternative cost, usually far cheaper | only: mana value 4 or more with a warp cost below the mana cost
+keyword: Warp | needs+=blink | a warped permanent that is flickered returns as a new object and is not exiled at end of turn | all
+keyword: Escape | ok
+keyword: Megamorph | is+=colorless | cast face down it is a colorless creature spell, then a colorless 2/2 | all
+keyword: Saddle | needs+=creatures | saddling taps other creatures | all
+keyword: Morbid | needs+=kill | any creature dying counts, the opponent's too | all
+type: Room | ok
+keyword: Converge | ok
+keyword: Discover | is+=cast-from-exile | the discovered card is exiled and may be cast from exile | all
+keyword: Firebending | is+=attack-trigger | firebending is itself a "whenever this creature attacks" trigger | only: creatures that have firebending
+keyword: Bushido | ok
+keyword: Level Up | is+=activated-ability | level up is an activated ability paid with mana | all
+keyword: Level Up | is+=mana-sink | level up can be activated any number of times in a turn, with no tap | all
+keyword: Level Up | needs+=proliferate | proliferating adds a level counter | all
+keyword: Overload | ok
+keyword: Shroud | ok
+keyword: Improvise | ok
+keyword: Devour | is+=sac-outlet | it sacrifices any number of your creatures as it enters | only: those that devour creatures (not Devour Food and the like)
+keyword: Devour | needs+=death-trigger | the devoured creatures die, so their death triggers happen | only: those that devour creatures
+keyword: Devour | needs+=sacrifice-fodder | cheap creatures and small tokens are what it eats | only: those that devour creatures
+keyword: Alliance | ok
+keyword: Collect evidence | ok
+keyword: Persist | needs+=counter-giver | a +1/+1 counter cancels the -1/-1 counter, so persist works again | all
+keyword: Imprint | ok
+keyword: Spree | ok
+keyword: Islandwalk | ok
+keyword: Offspring | ok
+keyword: Mentor | needs+=attackers | the counter goes only on another attacking creature with lesser power | all
+keyword: Battalion | ok
+keyword: Cumulative upkeep | is+=graveyard-types | it sacrifices itself when the upkeep is not paid | only: noncreature permanents
+keyword: Cumulative upkeep | needs+=blink | flickered, it returns with no age counters, so the upkeep starts over | all
+keyword: Split second | ok
+keyword: Support | needs+=creatures | the counters go on up to N creatures, so it needs a board | all
+keyword: Miracle | ok
+keyword: Adamant | new:one-color | a deck with most of its mana in one color | supply: mono-colored cards and mana sources of the asking card's color | asks: Adamant ("if at least three red mana was spent to cast this spell")
+keyword: Blitz | is+=death-trigger | blitzed, it draws a card when it dies | all
+keyword: Blitz | is+=sac-outlet | blitzed, it is sacrificed at the next end step | all
+keyword: Blitz | is+=haste | blitzed, it has haste | all
+keyword: Blitz | is+=extra-draw | blitzed, it draws a card when it dies | all
+keyword: Vanishing | needs+=blink | flickered, it returns with its full time counters | all
+keyword: Vanishing | is+=graveyard-types | it sacrifices itself when the last counter is removed | only: noncreature permanents
+keyword: Fabricate | is+=artifacts | the Servo is an artifact creature token | all
+keyword: Fabricate | is+=artifact-tokens | the Servo is an artifact creature token | all
+keyword: Umbra armor | ok
+keyword: Reconfigure | ok
+keyword: Embalm | is+=graveyard-exile | the cost exiles this card from your graveyard | all
+keyword: Skulk | ok
+keyword: Annihilator | ok
+keyword: Bloodthirst | needs+=burn | it checks that an opponent was dealt damage; life loss alone does not count | all
+keyword: Bloodthirst | needs+=attackers | an early attacker that connects turns it on after combat | all
+keyword: Formidable | ok
+type: Omen | is+=noncreature | the Omen half is cast as an instant or sorcery | all
+type: Omen | is+=second-spell | the Omen half is a cheap instant or sorcery | only: Omen halves with mana value 2 or less
+keyword: Survival | needs+=taps-own | it must be tapped in your second main phase; crewing or convoking does that without an attack | all
+keyword: Unleash | ok
+keyword: Undergrowth | ok
+keyword: Inspired | needs+=taps-own | it must be tapped before it can untap; crewing or convoking does that without an attack | all
+type: Case | ok
+keyword: Plainscycling | is+=graveyard | it discards itself, as cycling does | all
+keyword: Plainscycling | needs+=reanimation | cycled early, the big creature waits in the graveyard | only: creatures with mana value 5 or more
+keyword: Eternalize | is+=graveyard-exile | the cost exiles this card from your graveyard | all
+keyword: Eternalize | is+=big-creatures | the eternalized token is 4/4 whatever the card's size | all
+keyword: Infusion | ok
+keyword: Enlist | needs+=creatures | it taps another, nonattacking creature | all
+keyword: Champion | needs+=etb | the championed creature re-enters when the champion leaves, so its enters trigger happens again | all
+keyword: Conspire | needs+=creatures | copying the spell taps two creatures that share a color with it | all
+keyword: Companion | ok
+keyword: Islandcycling | is+=graveyard | it discards itself, as cycling does | all
+keyword: Islandcycling | needs+=reanimation | cycled early, the big creature waits in the graveyard | only: creatures with mana value 5 or more
+keyword: Afterlife | ok
+keyword: Forestcycling | is+=graveyard | it discards itself, as cycling does | all
+keyword: Forestcycling | needs+=reanimation | cycled early, the big creature waits in the graveyard | only: creatures with mana value 5 or more
+keyword: Graft | needs+=creatures | a counter moves each time another creature enters | all
+keyword: Addendum | ok
+keyword: Transmute | is+=graveyard | it discards itself, as cycling does | all
+keyword: Web-slinging | is+=blink | the cost returns a tapped creature of yours to hand | all
+keyword: Web-slinging | is+=discounted-highcost | web-slinging is an alternative cost | only: mana value 4 or more with a web-slinging cost below the mana cost
+keyword: Beam me up | is+=blink | the cost returns a creature of yours to hand | all
+keyword: Cohort | ok
+keyword: Sunburst | ok
+keyword: Disappear | needs+=sac-outlet | sacrificing any permanent of yours turns it on | all
+keyword: Disappear | needs+=artifact-tokens | Treasure, Food and Clues leave the battlefield when used | all
+keyword: Disappear | needs+=blink | a flickered or bounced permanent has left the battlefield | all
+keyword: Disappear | new:permanent-leaves | a permanent of yours leaves the battlefield by itself or at will | supply: Treasure, Food, Clue and Blood makers, sacrifice outlets, blink, warp, evoke, blitz, vanishing, lands that sacrifice themselves | asks: Disappear and Revolt ("if a permanent left the battlefield under your control this turn")
+keyword: Escalate | ok
+keyword: Time Travel | ok
+keyword: Cloak | is+=colorless | the cloaked card is a colorless 2/2 creature | only: cards that cloak a card
+keyword: Chroma | ok
+keyword: Fathomless descent | needs+=lands-in-graveyard | it counts permanent cards in your graveyard, lands included | all
+keyword: Tiered | ok
+keyword: Meld | ok
+keyword: Ripple | ok
+keyword: Triple | ok
+keyword: Recover | needs+=sac-outlet | it returns only when a creature is put into your graveyard from the battlefield | all
+keyword: Recover | needs+=sacrifice-fodder | cheap creatures that die bring it back | all

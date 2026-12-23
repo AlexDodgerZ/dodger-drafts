@@ -1,0 +1,180 @@
+keyword: Enchant | is+=auras | every card with an Enchant ability is an Aura, or an Aura on its other face or when bestowed | all
+structure: two-faced or split | is+=cast-from-exile | a defeated Siege is exiled, then its back face is cast from exile | only: Battles (Sieges)
+structure: two-faced or split | needs+=attackers | a Siege's back face is reached only by attacking the battle | only: Battles (Sieges)
+keyword: Haste | ok
+keyword: Transform | is+=cast-from-exile | a defeated Siege is exiled, then its back face is cast from exile | only: Battles (Sieges)
+keyword: Menace | ok
+keyword: Deathtouch | ok
+type: Planeswalker | needs+=has:card+proliferate | proliferating adds a loyalty counter | all
+type: Saga | is+=enters-ability | its first lore counter arrives as it enters, so chapter I happens again when it is flickered or replayed | all
+type: Saga | needs+=blink | returned to hand or flickered, it starts again from chapter I instead of being sacrificed | all
+keyword: Ward | ok
+keyword: Crew | needs+=creatures | without creatures to tap it never attacks or blocks | all
+keyword: Crew | new:crew-power | bodies that crew a big Vehicle alone | supply: creatures with power 3+ and low cost, and creatures or tokens that crew "as though its power were 2 greater" | asks: Vehicles with Crew 3 or more
+keyword: Fight | needs+=has:creature+deathtouch | any fight damage from a deathtouch creature destroys the other creature | only: ones where a creature of your choice fights
+keyword: Fight | needs+=big-creatures | the damage dealt equals your creature's power | only: ones where a creature of your choice fights
+keyword: Morph | is+=colorless | cast face down it is a colorless creature spell and a colorless creature | all
+keyword: Morph | is+=discounted-highcost | it can be cast face down for {3} and has its full mana value once face up | only: mana value 4 or more
+keyword: Morph | needs+=blink | a face-down creature that is exiled and returned comes back face up without its morph cost | only: big creatures with an expensive morph cost
+keyword: Double strike | needs+=buff | each point of added power is dealt twice | all
+keyword: Indestructible | ok
+keyword: Landcycling | is+=graveyard | it discards itself, as other cycling cards do | all
+keyword: Landcycling | is+=fixing | it searches for a land of the type you need | all
+keyword: Landcycling | needs+=reanimation | it puts a large creature into the graveyard early | only: creatures with mana value 6 or more
+keyword: Delirium | needs+=has:artifact|enchantment+creature | one card adds two types to the graveyard | all
+keyword: Amass | ok
+keyword: Station | is+=charge-counters | stationing puts charge counters on it and its abilities depend on their number | all
+keyword: Station | needs+=creatures | only tapping other creatures stations it | all
+keyword: Station | needs+=has:card+proliferate | proliferating adds a charge counter | all
+keyword: Landwalk | ok
+keyword: Unearth | is+=graveyard-exile | unearthing makes the card leave your graveyard, which leave-the-graveyard payoffs see | all
+keyword: Unearth | needs+=blink | an unearthed creature that is exiled and returned is a new object and stays for good | all
+keyword: Partner | ok
+keyword: Domain | needs+=fixing | land search and dual lands add basic land types | all
+keyword: Infect | needs+=evasion-granting | poison counters need the damage to reach the player | all
+keyword: Infect | needs+=has:card+proliferate | proliferating adds poison and -1/-1 counters | all
+keyword: Plot | is+=second-spell | the plotted card is cast for no mana on a later turn, leaving mana for another spell | all
+keyword: Plot | is+=discounted-highcost | the plot cost replaces a higher mana cost | only: mana value 4 or more with a cheaper plot cost
+keyword: Role token | is+=auras | a Role is an Aura token | all
+keyword: Role token | is+=buff | these Roles make the creature bigger | only: ones that put a Monster, Royal, Sorcerer, Wicked or Young Hero Role on your creature
+keyword: Toxic | needs+=evasion-granting | poison counters need combat damage to a player | all
+keyword: Toxic | needs+=has:card+proliferate | proliferating adds poison counters without another hit | all
+keyword: Daybound | needs+=has:instant|flash|repeatable-ability | night comes when you cast no spell on your own turn, so you want mana uses for the opponent's turn or abilities | all
+keyword: Nightbound | needs+=has:instant|flash|repeatable-ability | turning to night and staying there means holding spells back on your own turn | all
+keyword: Earthbend | is+=sacrifice-fodder | the land is a creature that returns to the battlefield when it dies | all
+keyword: Empower Jace | is+=planeswalkers | it makes a Jace planeswalker token (which is not a creature token) | all
+keyword: Empower Jace | is+=extra-draw | the token's -3 draws a card | only: Empower Jace 3 or more
+keyword: Empower Jace | needs+=has:card+proliferate | proliferating adds loyalty to the token | all
+keyword: Evoke | is+=graveyard | evoked, the creature card goes to your graveyard at once | all
+keyword: Evoke | is+=sacrifice-fodder | evoked, it is sacrificed when it enters, so a creature dies for little mana | all
+keyword: Evoke | needs+=blink | flickered with the sacrifice trigger waiting, it returns to stay and enters again | all
+keyword: Evoke | needs+=recursion | the evoked creature is in the graveyard, ready to be cast or returned again | all
+keyword: Fear | ok
+keyword: Shadow | ok
+keyword: Channel | is+=graveyard | channel discards the card itself, as cycling does | all
+keyword: Channel | is+=graveyard-types | channelled, it puts an artifact, enchantment or land card into the graveyard | only: artifacts, enchantments (enchantment creatures too) and lands
+keyword: Storm | needs+=second-spell | each cheap spell cast before it adds a copy | all
+keyword: Storm | new:copies-spells | storm copies the spell | supply: storm, replicate, casualty, conspire, "copy target instant or sorcery spell" | asks: magecraft and other "whenever you cast or copy an instant or sorcery spell" cards
+keyword: Metalcraft | needs+=artifact-tokens | Treasure, Clue and Food tokens count toward three artifacts | all
+keyword: Waterbend | is+=taps-own | paying the cost taps your creatures and artifacts | all
+keyword: Waterbend | needs+=artifacts | each untapped artifact pays {1} | all
+keyword: Waterbend | needs+=creatures | each untapped creature pays {1} | all
+keyword: Waterbend | needs+=artifact-tokens | each spare artifact token pays {1} | all
+keyword: Sneak | is+=blink | it returns your own attacker to hand, as ninjutsu does | all
+keyword: Sneak | is+=discounted-highcost | the sneak cost replaces a higher mana cost | only: mana value 4 or more with a cheaper sneak cost
+keyword: Sneak | needs+=evasion | it takes an unblocked attacker | all
+keyword: Sneak | needs+=etb | the returned creature can be cast again for its enters ability | all
+keyword: Buyback | is+=mana-sink | with spare mana the same spell is cast every turn or several times a turn | only: buyback paid with mana
+keyword: Buyback | needs+=ramp | the card returns only when the extra mana is paid | only: buyback paid with mana
+keyword: Buyback | is+=discard | the buyback cost discards cards | only: buyback paid by discarding
+keyword: Buyback | is+=lands-in-graveyard | the buyback cost sacrifices a land | only: buyback paid by sacrificing a land
+keyword: Heal | ok
+keyword: Ascend | needs+=artifact-tokens | every Treasure, Clue or Food counts toward ten permanents | all
+keyword: Populate | new:big-token | a creature token worth copying | supply: cards that make a creature token with power 3 or more | asks: populate and "create a token that's a copy of target token you control"
+keyword: Adapt | ok
+keyword: Craft | is+=graveyard-exile | its materials can be exiled from your graveyard | all
+keyword: Craft | needs+=graveyard | cards in the graveyard pay for it without costing a permanent | all
+keyword: Corrupted | needs+=has:card+proliferate | after the first poison counter, proliferating reaches three | all
+keyword: Exploit | is+=sac-outlet | it sacrifices a creature of yours when it enters | all
+keyword: Exploit | needs+=death-trigger | the sacrificed creature should leave value behind | all
+keyword: Exploit | needs+=sacrifice-fodder | it wants a cheap creature to give up | all
+type: Shrine | ok
+keyword: Splice | ok
+keyword: Behold | ok
+keyword: Learn | ok
+keyword: Renown | is+=saboteur | renown is a payoff for dealing combat damage to a player | all
+keyword: Renown | needs+=evasion-granting | it must connect once to become renowned | all
+keyword: Evolve | needs+=creatures | only another creature entering makes it grow | all
+keyword: Evolve | needs+=big-creatures | the entering creature must be larger than this one | all
+keyword: Evolve | needs+=high-toughness | greater toughness alone is enough to evolve it | all
+keyword: Bargain | needs+=artifact-tokens | a Treasure, Food or Clue is the cheapest thing to sacrifice | all
+keyword: Bargain | needs+=has:artifact|enchantment+etb | an artifact or enchantment that already gave its enters value is free to sacrifice | all
+keyword: Coven | needs+=creatures | it counts three creatures | all
+keyword: Coven | needs+=buff | raising one creature's power makes the powers differ | all
+keyword: Clash | is+=top-manipulation | you may put the revealed top card on the bottom | all
+keyword: Clash | needs+=top-manipulation | knowing or setting the top card wins the clash | all
+keyword: Job select | is+=tokens | it creates a 1/1 Hero creature token | all
+keyword: Job select | is+=sacrifice-fodder | the Hero is a 1/1 token | all
+keyword: Job select | is+=enters-ability | the Hero comes from an enters trigger | all
+keyword: Spell mastery | needs+=graveyard | it counts instants and sorceries in your graveyard | all
+keyword: Spell mastery | needs+=second-spell | cheap instants and sorceries reach the graveyard soonest | all
+keyword: Strange new worlds | needs+=has:land+not:basic | it counts differently named lands | all
+keyword: Strange new worlds | needs+=landfall | extra lands on the battlefield raise the count | all
+keyword: Flanking | ok
+keyword: Hellbent | needs+=has:card+mv<=2 | cheap cards empty the hand | all
+keyword: Descend | needs+=lands-in-graveyard | a land card is a permanent card in the graveyard | all
+keyword: Squad | is+=mana-sink | the squad cost can be paid any number of times | all
+keyword: Squad | needs+=ramp | each extra payment is another copy | all
+keyword: Replicate | is+=mana-sink | the replicate cost can be paid any number of times | only: replicate paid with mana
+keyword: Replicate | needs+=ramp | each extra payment is another copy | only: replicate paid with mana
+keyword: Replicate | new:copies-spells | replicate copies the spell | supply: storm, replicate, casualty, conspire, "copy target instant or sorcery spell" | asks: magecraft and other "whenever you cast or copy an instant or sorcery spell" cards
+keyword: Forestwalk | ok
+keyword: Swampwalk | ok
+keyword: Vivid | needs+=fixing | permanents of more colors have to be cast first | all
+keyword: Emerge | is+=sac-outlet | the emerge cost sacrifices a creature | all
+keyword: Emerge | needs+=has:creature+etb | a creature that already gave its enters value is the one to sacrifice | all
+keyword: Emerge | needs+=has:creature+discounted-highcost | the sacrificed creature's mana value is the discount, whatever was paid for it | all
+keyword: Battle Cry | is+=buff | each other attacker gets +1/+0 | all
+keyword: Battle Cry | needs+=attackers | the bonus counts only creatures attacking beside it | all
+keyword: Battle Cry | needs+=tokens | each token that attacks gets the bonus | all
+keyword: Jump | is+=graveyard-exile | cast with jump-start it leaves your graveyard and is exiled | only: jump-start cards
+keyword: Jump | needs+=graveyard-ability | a card that works from the graveyard is the best one to discard | only: jump-start cards
+keyword: Jump | is+=fliers | it has flying during your turn | only: creatures with "Jump"
+keyword: Rally | is+=etb | it triggers when it enters itself | all
+keyword: Rally | needs+=blink | an Ally that re-enters triggers every rally again | all
+keyword: Dredge | is+=mill | dredging mills that many cards | all
+keyword: Dredge | is+=graveyard-exile | the card leaves your graveyard each time, which leave-the-graveyard payoffs see | all
+keyword: Dredge | needs+=extra-draw | every draw can be replaced with a dredge | all
+keyword: Cipher | is+=cast-from-exile | the copy of the encoded card is made in exile and cast from there | all
+keyword: Cipher | is+=saboteur | it gives a creature a payoff for combat damage to a player | all
+keyword: Cipher | needs+=evasion | the encoded creature must connect | all
+keyword: Seek | needs+=cycling | cycling a card on your turn draws the second card | all
+keyword: Seek | needs+=clues | a Clue draws the second card when wanted | all
+keyword: Mountaincycling | is+=graveyard | it discards itself, as other cycling cards do | all
+keyword: Mountaincycling | is+=fixing | it searches for a Mountain, basic or not | all
+keyword: Mountaincycling | needs+=reanimation | it puts a large creature into the graveyard early | only: creatures with mana value 6 or more
+keyword: For Mirrodin! | ok
+keyword: Strive | is+=mana-sink | spare mana buys more targets | all
+keyword: Strive | is+=heroic | it targets any number of your creatures at once | only: ones that help the creatures they target
+keyword: Strive | needs+=creatures | each extra target needs another creature | only: ones that help the creatures they target
+keyword: Convert | is+=discounted-highcost | More Than Meets the Eye is a cheaper alternative cost | only: mana value 4 or more with a cheaper converted cost
+keyword: Renew | is+=graveyard-exile | the cost exiles the card from your graveyard | all
+keyword: Renew | is+=valiant-abilities | the ability targets a creature of yours to put a counter on it | only: ones whose counter helps the creature
+keyword: Renew | is+=counter-giver | the ability puts +1/+1 counters on another creature | only: ones that give +1/+1 counters
+keyword: Outlast | is+=activated-ability | outlast is a creature ability with a mana cost | all
+keyword: Outlast | needs+=untap | outlast taps the creature, so untapping it lets it attack, block or outlast again | all
+keyword: Repartee | ok
+keyword: Ravenous | ok
+keyword: Celebration | needs+=artifact-tokens | a Treasure, Food or Clue entering is a nonland permanent | all
+keyword: Celebration | needs+=has:permanent+mv<=2 | two cheap permanents in one turn turn it on | all
+keyword: Celebration | needs+=blink | a permanent that re-enters counts again | all
+keyword: Detain | ok
+keyword: Spectacle | needs+=attackers | early combat damage makes the opponent lose life | all
+keyword: Flurry | needs+=has:card+mv<=2 | two spells in a turn needs cheap spells | all
+keyword: Flurry | needs+=has:card+plot | a plotted card is a free spell on the turn you choose | all
+keyword: Living metal | ok
+keyword: Reinforce | is+=graveyard | reinforcing discards the card itself | all
+keyword: Reinforce | is+=counter-giver | it puts +1/+1 counters on target creature | all
+keyword: Reinforce | is+=buff | the counters make another creature bigger | all
+keyword: Read Ahead | is+=enters-ability | the chosen chapter happens as it enters, and again when it is flickered or replayed | all
+keyword: Read Ahead | needs+=blink | on re-entering you choose the chapter again, the last one included | all
+keyword: Parley | ok
+keyword: Endure | is+=sacrifice-fodder | it can make a Spirit token of 2/2 or smaller | only: endure 1 or 2
+keyword: Prowl | needs+=evasion-granting | a creature of the right type must deal combat damage to a player first | all
+keyword: Forecast | ok
+keyword: Storied | needs+=artifact-tokens | a Treasure, Food or Clue counts as one of the three artifacts | all
+keyword: Face a dilemma | new:modal-ability | choosing modes for a permanent's ability is a dilemma too, and `modal` holds only instants and sorceries | supply: permanents with a "choose one" enters, triggered or activated ability | asks: "whenever you face a dilemma"
+keyword: Haunt | is+=graveyard-exile | it exiles itself from your graveyard | all
+keyword: Haunt | is+=death-trigger | when it dies it haunts a creature and its effect happens once more | only: creatures
+keyword: Haunt | needs+=sac-outlet | sacrificing the haunted creature brings the second effect when you want it | all
+keyword: Fateful hour | needs+=pays-life | it turns on at 5 or less life | all
+keyword: Provoke | is+=targets-opponent | the trigger targets a creature the defending player controls | all
+keyword: Provoke | needs+=buff | it chooses its fight and has to win it | all
+keyword: Mountainwalk | ok
+keyword: Compleated | needs+=has:card+proliferate | proliferating restores the loyalty that paying life costs | all
+keyword: Forage | is+=graveyard-exile | foraging can exile three cards from your graveyard | all
+keyword: Offering | is+=sac-outlet | the offering sacrifices a creature of yours | only: offerings that name a creature type
+keyword: Offering | is+=flash | with the offering it is cast any time you could cast an instant | all
+keyword: Paradigm | is+=cast-from-exile | each turn a copy of it is cast from exile | all
+keyword: Paradigm | is+=second-spell | the copy is a free spell every turn, so one more spell is the second | all
+keyword: Radiance | ok

@@ -1,0 +1,360 @@
+P001a | Y | makes a Food and is itself a Food, both pay for forage
+P001b | Y | can make a Food on entry to pay for forage
+P001c | Y | changeling is a Squirrel, so the search finds it
+P001d | Y | changeling is a Squirrel, a large body to search up
+P001e | Y | four cards in the graveyard pay for a forage
+P001f | Y | three cards in the graveyard pay for a forage
+C001 | wrong: - | missing: -
+P002a | Y | 4/4 at mana value 3 is an excellent return target
+P002b | Y | strong mana value 3 creature to return
+P002c | Y | puts several of my own cards into the graveyard
+P002d | Y | repeatable mill that can target me
+P002e | Y | free, repeatable discard outlet for a cheap creature
+P002f | Y | discards a creature on the way in, which Revival then returns
+C002 | wrong: - | missing: -
+P003a | W | just a small body, spare only once its spell copy is used
+P003b | W | brings one extra body, not a crowd to devour
+P003c | Y | comes back as an Equipment after being devoured
+P003d | Y | leaves a second Spider when devoured
+P003e | W | makes 4/4 flying Dragons, which I would not feed to a Wurm
+P003f | W | one Army token, spare after the damage but only one body
+C003 | wrong: - | missing: -
+P004a | Y | discarding it is no loss, since jump-start casts it from the graveyard
+P004b | Y | discard it, then buy it back from the graveyard
+C004 | wrong: - | missing: madness cards or others that like being discarded
+P005a | W | token only with two same-named permanents, rare in limited
+P005b | Y | leaves a 6/6 trample token, ideal to populate
+P005c | Y | leaves two 2/2 vigilance tokens to copy
+P005d | Y | 9/9 token is a dream populate target, though slow
+C005 | wrong: - | missing: creature cards in graveyards to exile (mill, creature trades)
+P006a | Y | removing a blocker lets its damage trigger make Spawn
+P006b | Y | removing a blocker helps the equipped creature connect for Treasures
+P006c | Y | three energy on entry for the attack trigger
+P006d | Y | two energy on entry for the attack trigger
+C006 | wrong: - | missing: -
+P007a | W | can be tapped for waterbend, but a six-mana artifact is hardly why
+P007b | Y | cheap artifact creature to tap for waterbend
+P007c | Y | steady stream of Birds to tap for waterbend
+P007d | W | twelve mana for one token
+C007 | wrong: - | missing: -
+P008a | Y | its own attack trigger happens twice under Mardu
+P008b | Y | doubled attack trigger casts two free spells
+C008 | wrong: - | missing: ways to use a Goblin token every turn (sacrifice outlets, go-wide payoffs)
+P009a | Y | repeatable creature sacrifice
+P009b | Y | repeatable sacrifice of another creature that draws a card
+P009c | W | one 4/4 flying token that I would rather keep
+P009d | Y | sacrifice it, then sacrifice the token it leaves for a counter
+C009 | wrong: - | missing: creatures with enters abilities to sacrifice and get back
+P010a | W | a single point of damage, once
+P010b | Y | fight deals damage to the Hydra, which grows if it survives
+C010 | wrong: - | missing: extra mana for a big X
+P011a | Y | planeswalker card the upkeep look can take
+P011b | Y | planeswalker card the upkeep look can take
+P011c | Y | makes any color for a three-color cost
+P011d | Y | makes any color for a three-color cost
+C011 | wrong: - | missing: a high count of creatures; ways to set up the top card of the library
+P012a | W | taps only when I cycle, so it needs cycling cards too
+P012b | Y | forecast taps a creature in my upkeep, then Splinter destroys it
+P012c | Y | taps a creature on attack, Splinter follows after combat
+P012d | Y | repeatable tap of any creature
+P012e | Y | sacrifices Splinter on demand for the leaves trigger
+P012f | Y | sacrifices Splinter on demand for the leaves trigger
+C012 | wrong: - | missing: flicker or bounce to reuse the enters and leaves abilities
+P013a | N | an artifact I would never sacrifice, and it has no way to be
+P013b | N | an artifact that stays put and is not sacrificed
+P013c | Y | repeatable Treasures, each one a counter when spent
+P013d | W | Treasures only from combat damage on one turn
+P013e | Y | makes a token artifact that sacrifices itself
+P013f | Y | Food and the artifact itself both get sacrificed
+C013 | wrong: - | missing: ways to sacrifice artifacts
+P014a | W | Food only when a saddled creature attacks, needs specific creature types
+P014b | Y | makes a pile of Clues to sacrifice on attacks
+P014c | Y | two spare Mite tokens to sacrifice
+P014d | W | ordinary small creature, passes on counters only if it trained
+P014e | Y | grows with each creature sacrificed
+P014f | Y | grows with each permanent sacrificed
+C014 | wrong: - | missing: creatures that leave value when they die
+P015a | Y | pings the Chimera up to three times for lands
+P015b | Y | fight deals damage to the Chimera and fetches lands
+C015 | wrong: - | missing: -
+P016a | Y | gives four energy toward the six
+P016b | Y | makes energy when blocking, though it also wants to spend it
+P016c | Y | extra land drop every turn for energy
+P016d | W | one extra land, once
+C016 | wrong: - | missing: -
+P017a | Y | plotting exiles a card from hand and makes a Spirit
+P017b | Y | plotting exiles a card from hand and makes a Spirit
+P017c | N | Adventure exiles from the stack, not from hand or battlefield
+P017d | Y | foretell exiles it from hand, and Ranar makes that free
+C017 | wrong: cast-from-exile | missing: foretell cards; flicker and exile-based removal
+P018a | Y | extra combat gives a second attack trigger
+P018b | Y | extra combat gives a second attack trigger
+C018 | wrong: - | missing: a wide board of attackers; creatures that trigger on combat damage
+P019a | Y | Equipment the attack trigger can find
+P019b | Y | Equipment the attack trigger can find
+P019c | Y | Lesson the attack trigger can find
+P019d | Y | Lesson the trigger can find, and it gives an Ally flying
+P019e | Y | Ally the trigger can find
+P019f | Y | Ally the trigger can find
+C019 | wrong: - | missing: -
+P020a | Y | another Ring temptation, and good to return
+P020b | Y | another Ring temptation
+P020c | Y | dies for value, then Samwise returns it the same turn
+P020d | Y | evoke it for the leaves trigger, then Samwise returns it
+C020 | wrong: - | missing: ways to sacrifice my own permanents
+P021a | Y | discard it, then return it from the graveyard
+P021b | Y | discard it, then flash it back
+P021c | Y | daybound keeps the day and night cycle moving
+P021d | Y | daybound keeps the day and night cycle moving
+P021e | Y | daybound keeps the day and night cycle moving
+P021f | Y | daybound keeps the day and night cycle moving
+C021 | wrong: - | missing: cheap spells to cast two in a turn; madness cards
+P022a | Y | discards it every turn for a later jump-start
+P022b | Y | one discard is enough to set up jump-start
+P022c | W | three cards milled once, on a five-mana counterspell
+P022d | Y | mills two every turn, may turn up the jump-start
+P022e | Y | copying it steals another creature
+P022f | Y | copy repeats the scry on entry
+C022 | wrong: - | missing: big creatures worth copying
+P023a | W | makes the opponent lose life once, two turns later
+P023b | Y | repeatable damage before the second main phase
+P023c | N | cares about life loss too, but causes none itself
+P023d | N | cares about life loss too, but causes none itself
+C023 | wrong: speed | missing: evasive attackers that connect every turn
+P024a | Y | draws a card when sacrificed
+P024b | Y | puts a creature back on top when sacrificed
+P024c | Y | drains with each sacrifice
+P024d | Y | grows with each sacrifice
+P024e | W | tokens only when cards leave the graveyard, needs other support
+P024f | Y | one body becomes three sacrifices
+C024 | wrong: - | missing: -
+P025a | W | one token where the card needs three
+P025b | Y | two tokens at once toward three
+C025 | wrong: - | missing: Treasure, Food and Clue makers, since any token counts
+P026a | W | gives poison only when the opponent is already poisoned
+P026b | Y | cheap toxic creature toward three counters
+P026c | Y | repeatable discard puts it in the graveyard for flashback
+P026d | Y | connive can discard it for flashback
+P026e | Y | can add poison repeatedly when damaged
+P026f | N | needs five colors and planeswalkers to proliferate at all
+C026 | wrong: - | missing: -
+P027a | Y | two Powerstones to sacrifice
+P027b | Y | makes Treasures to sacrifice
+P027c | Y | grows when the Club sacrifices something
+P027d | Y | gains life and loots when a nontoken creature is sacrificed
+P027e | Y | sacrificed on my turn, it leaves a Clue
+P027f | Y | Treasure and an Army, either one pays the cost
+C027 | wrong: - | missing: -
+P028a | Y | puts a basic in hand for the Rootgrazer to drop
+P028b | N | empties the hand of lands and does the same job
+C028 | wrong: landfall | missing: payoffs for lands entering; ways to put extra basics in hand
+P029a | Y | jump-start is a cast from outside the hand
+P029b | Y | flashback is a cast from outside the hand
+P029c | Y | retrace casts it from the graveyard repeatedly for four damage
+P029d | Y | discover casts a spell from exile
+P029e | Y | casts a card from exile every turn
+P029f | Y | plays cards from exile, and madness casts from exile too
+C029 | wrong: - | missing: -
+P030a | Y | its counter makes another creature modified
+P030b | Y | enters with a counter, so it is already modified
+P030c | W | a single optional sacrifice on entry
+P030d | W | a single sacrifice on entry
+P030e | Y | puts counters on every other creature each turn
+P030f | Y | its counter makes another creature modified
+C030 | wrong: - | missing: -
+P031a | Y | copying it repeats the mill on entry
+P031b | W | copy investigates, but legend rule makes me lose one
+C031 | wrong: - | missing: big creatures worth copying
+P032a | N | my crime; the card triggers when the opponent commits one
+P032b | N | my crime; the card triggers when the opponent commits one
+P032c | Y | charge counters to proliferate
+P032d | Y | toxic Mites give poison counters to proliferate
+P032e | Y | puts counters on a creature to proliferate
+P032f | Y | spreads counters over many creatures to proliferate
+C032 | wrong: targets-opponent | missing: -
+P033a | Y | cheap instant to copy
+P033b | Y | burn sorcery to copy
+C033 | wrong: - | missing: -
+P034a | Y | unblockable, so it draws a card each turn
+P034b | Y | flying helps it connect and draw
+C034 | wrong: - | missing: power boosts to push trample damage through
+P035a | Y | adds a Food to every token made, including the Doctor's own
+P035b | N | an artifact creature, not a noncreature token
+P035c | N | makes creature tokens; only noncreature tokens count
+P035d | N | makes creature tokens; only noncreature tokens count
+P035e | Y | makes a Food, which counts
+P035f | Y | makes two Foods, which count
+C035 | wrong: artifacts, tokens | missing: Treasure and Clue makers
+P036a | Y | useful card to surveil into the graveyard
+P036b | Y | useful card to surveil into the graveyard
+C036 | wrong: - | missing: -
+P037a | Y | unblockable makes sure its damage trigger happens
+P037b | Y | unblockable infect damage
+C037 | wrong: - | missing: high-power attackers
+P038a | W | an instant, but makes more mana with little to spend it on in combat
+P038b | Y | instant-speed mana sink for the firebending mana
+P038c | Y | puts two of three cards into the graveyard, may find the flashback
+P038d | W | seven mana, and it exiles cards from the graveyard again
+P038e | Y | repeatable discard outlet for a flashback card
+P038f | Y | discards the hand, flashback card included
+C038 | wrong: - | missing: team pump or sacrifice outlets for the Soldiers
+P039a | Y | a 2/2 token to trade for a better creature
+P039b | W | small tokens arrive only after a good 4/4 dies
+C039 | wrong: - | missing: cheap, weak creatures to trade away; cheap artifacts or enchantments to trade
+P040a | Y | flying lets it attack unblocked and draw every turn
+P040b | W | seven mana for one turn of flying
+C040 | wrong: - | missing: -
+P041a | Y | kills several creatures at instant speed
+P041b | Y | cheap instant that kills a small creature
+P041c | Y | repeatable cheap sacrifice each turn
+P041d | W | a single sacrifice on entry
+C041 | wrong: - | missing: tokens and cheap creatures that die easily
+P042a | Y | makes creature tokens repeatedly for the bonus
+P042b | W | tokens only for Forests, on a five-color sorcery
+C042 | wrong: - | missing: -
+P043a | Y | surveils every turn to bin creatures
+P043b | N | not a creature card, so Recover cannot return it
+P043c | Y | discards a creature each turn to get back
+P043d | Y | loots a creature away each turn to get back
+P043e | Y | mills two and is itself a target later
+P043f | Y | mills four, likely to hit a creature
+C043 | wrong: - | missing: creatures with enters or death abilities worth playing twice
+P044a | Y | an Elf that also makes an Elf token
+P044b | Y | changeling counts as an Elf and is safe
+C044 | wrong: - | missing: spare tokens to feed my own upkeep sacrifice
+P045a | Y | discards the Altar, which returns itself to hand
+P045b | Y | repeatable discard for the Altar, which returns itself
+P045c | Y | gains life and draws when the Altar's creature is sacrificed
+P045d | Y | grows when the Altar's creature is sacrificed
+P045e | Y | mills two to find the Altar or creatures for craft
+P045f | Y | mills three each turn, feeding craft
+C045 | wrong: - | missing: high-power creatures to sacrifice; creatures with flying and other keywords to craft with
+P046a | Y | sacrificing a nontoken creature leaves another body
+P046b | Y | pumps the team with each sacrifice
+P046c | Y | makes a spare token from the graveyard
+P046d | W | one 1/1 token on a five-mana sorcery
+P046e | Y | proliferates Nita's counters when sacrificed
+P046f | W | six mana, and soulshift needs other Spirits
+C046 | wrong: - | missing: ways to cast the opponent's cards; ways to put their spells in their graveyard
+P047a | Y | grows and gains life with each sacrifice
+P047b | Y | draws a card with each creature sacrificed
+P047c | Y | leaves a Clue when sacrificed
+P047d | Y | makes the opponent discard when sacrificed
+P047e | Y | Germ is free fodder and the Equipment stays
+P047f | Y | two Scions every turn to sacrifice
+C047 | wrong: - | missing: -
+P048a | Y | an enchantment entering triggers the loot
+P048b | Y | cheap flash enchantment triggers the loot
+C048 | wrong: - | missing: cards worth discarding (flashback and the like)
+P049a | Y | changeling is a Wolf and Werewolf, gets the bonus
+P049b | Y | a Wolf, gets the bonus
+P049c | Y | instant for the opponent's turn, so my turn passes with no spell
+P049d | W | instant, but rebound casts a spell in my own upkeep
+P049e | Y | a daybound Werewolf wants night too
+P049f | Y | makes it night at once
+C049 | wrong: - | missing: things to spend the attack mana on
+P050a | Y | white creature gains the tap ability
+P050b | Y | cheap white creature gains the tap ability
+P050c | Y | adds to every life gain and turns it into counters
+P050d | Y | adds one to every tap
+C050 | wrong: - | missing: white creature tokens; payoffs for gaining life
+P051a | Y | Treasure toward the three needed
+P051b | Y | Treasure toward the three needed
+P051c | Y | grows when the Dragon's ability sacrifices a creature
+P051d | Y | makes an Insect when the Dragon's ability sacrifices a nontoken creature
+P051e | W | Food only when the equipped creature damages a creature
+P051f | W | makes tokens only with -1/-1 counters in the deck
+C051 | wrong: - | missing: removal that kills the opponent's creatures
+P052a | Y | cheap creature that attacks early
+P052b | W | 2/3 support creature for Mounts and Vehicles, not much of an attacker
+C052 | wrong: - | missing: a wide board of small creatures; evasive creatures
+P053a | Y | ventures toward the same dungeon
+P053b | Y | ventures and rewards completing the dungeon
+P053c | Y | stops a blocker every turn
+P053d | Y | makes it nearly unblockable every turn
+C053 | wrong: - | missing: -
+P054a | N | proliferate adds a -1/-1 counter, the wrong kind for persist
+P054b | Y | +1/+1 counters cancel the -1/-1 counter and reset persist
+P054c | Y | repeatable sacrifice uses persist
+P054d | Y | cheap repeatable sacrifice uses persist
+C054 | wrong: - | missing: payoffs for creatures dying
+P055a | Y | cheap spell with an affordable kicker
+P055b | Y | kicker creature, triggers when kicked
+C055 | wrong: - | missing: -
+P056a | Y | flips coins every turn until it loses one
+P056b | Y | flips a coin and may return to do it again
+P056c | Y | trampling Vehicle that connects for a coin flip
+P056d | Y | cheap Vehicle that can connect for a coin flip
+C056 | wrong: - | missing: payoffs for artifacts and Treasures
+P057a | Y | explores every turn, doubled
+P057b | W | rewards exploring but does not explore itself
+C057 | wrong: - | missing: -
+P058a | Y | a Dwarf entering triggers the loot
+P058b | Y | a Dwarf entering triggers the loot
+P058c | Y | power on a double striker, and an Equipment entering
+P058d | Y | +2/+0 counts twice with double strike
+P058e | Y | an Equipment entering triggers the loot
+P058f | Y | an Equipment entering triggers the loot, and adds power
+C058 | wrong: - | missing: -
+P059a | W | convoke taps it once
+P059b | W | convoke taps it once
+P059c | Y | crewing taps it every turn
+P059d | Y | crewing taps it every turn
+C059 | wrong: - | missing: evasion so it can attack safely
+P060a | Y | cycles a creature card straight into the graveyard
+P060b | W | one explore may put one card in the graveyard
+P060c | Y | free, repeatable discard of creatures
+P060d | W | discards only after connecting, on a six-mana creature or a morph
+P060e | Y | two cards into the graveyard every turn
+P060f | Y | mills three and is a creature card itself
+C060 | wrong: - | missing: creatures with high power or strong abilities to copy
+P061a | W | one more counter toward fifty
+P061b | W | one more counter toward fifty
+P061c | W | spends the mana, but becoming a creature mid-combat does little
+P061d | Y | cheap instant to cast with the combat mana
+C061 | wrong: - | missing: evasive creatures that can attack safely with the bonus
+P062a | Y | makes any color for the five-color ability
+P062b | Y | makes any color for the five-color ability
+C062 | wrong: - | missing: -
+P063a | N | trample does not make it unblocked, which ninjutsu needs
+P063b | Y | skulk gets through early to enable ninjutsu
+P063c | Y | flier gets through, and its enters ability is good to repeat
+P063d | Y | flier gets through, and its enters ability is good to repeat
+P063e | N | its enters ability gives the opponent Goblins; I never want it repeated
+P063f | Y | scry 3 again when returned by ninjutsu
+C063 | wrong: - | missing: -
+P064a | N | sacrificing the Champion gives the opponent the 6 life back
+P064b | N | sacrificing the Champion gives the opponent the 6 life back
+C064 | wrong: sac-outlet | missing: burn and drain to finish the opponent while they are down 6 life
+P065a | W | Treasures only when nontoken creatures die
+P065b | Y | makes any color for his abilities
+C065 | wrong: - | missing: lots of extra mana; big creatures in graveyards to bring back
+P066a | Y | enchantment creature gets the bonus
+P066b | Y | enchantment creature gets the bonus
+P066c | W | no activated or triggered ability to copy, and not a creature
+P066d | Y | upkeep surveil trigger can be copied
+C066 | wrong: - | missing: enchantments with activated or triggered abilities to copy
+P067a | W | one extra land, once; the card wants one every turn
+P067b | W | one extra land, once; the card wants one every turn
+C067 | wrong: - | missing: lands that become creatures
+P068a | Y | infect adds poison counters
+P068b | Y | toxic 2, and it pumps other toxic attackers
+P068c | Y | flying gets the toxic damage through
+P068d | Y | gives it flying on each attack
+P068e | Y | proliferates poison, and can be bounced to do it again
+P068f | Y | proliferates poison, and can be bounced to do it again
+C068 | wrong: - | missing: -
+P069a | N | mana value 3 or less; this is 7 in the graveyard
+P069b | Y | can return the full 3/3 double striker and draw
+P069c | W | returns it to hand only through the sneak cost
+P069d | Y | flicker brings back the 3/3 and draws again
+P069e | W | pump works only when I am being attacked
+P069f | Y | repeatable pump counts twice with double strike
+C069 | wrong: - | missing: Equipment and Auras to put on a double striker
+P070a | Y | equip targets it each turn, and adds a lot of power
+P070b | Y | targets it on entry and for one mana each turn
+P070c | Y | targets it and adds four power
+P070d | Y | targets it every turn for one mana
+P070e | Y | sacrifices it on demand for the damage
+P070f | Y | sacrifices it on demand for the damage
+C070 | wrong: - | missing: ways to raise its power before it dies

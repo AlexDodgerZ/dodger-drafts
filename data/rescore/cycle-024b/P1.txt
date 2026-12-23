@@ -1,0 +1,101 @@
+# mtg-design-principles loaded with the Skill tool (anthropic-skills:mtg-design-principles); section 3 used with docs/card-evaluation.md
+Volatile Arsonist // Dire-Strain Anarchist | 8 8 | -
+Citadel Castellan | 5 5 | -
+Oketra's Avenger | 4 4 | -
+Hinterland Logger // Timber Shredder | 4 5 | day-night, flash | met: a 2-mana creature that is a 4/2 trampler most turns because the deck passes with instants and flash
+Swift Kick | 4 5 | big-creatures | met: 4-mana instant that kills nearly anything and keeps the fighter alive
+Invasion of Ravnica // Guildpact Paragon | 6 7 | multicolor | met: 5-mana exile a permanent, then a 5/5 that draws a gold card with each gold spell
+Red Tiger Mechan | 4 4 | -
+Warbriar Blessing | 6 7 | big-creatures | met: 2-mana removal that leaves +0/+2 on a creature big enough to survive
+Hexdrinker | 8 8 | -
+Cautious Survivor | 3 4 | vehicles, evasion-granting | met: a 4-mana 4/4 that gains 2 life every turn
+Clockwork Droid | 4 5 | untap | met: a 2-mana 3 power unblockable attacker with scry 1 every turn
+Ruthless Predation | 5 6 | big-creatures | met: 2-mana sorcery that kills most creatures and keeps the fighter alive
+Whirlpool Whelm | 4 4 | -
+U.S.S. Enterprise-D, Galaxy-Class | 5 7 | big-creatures, has:creature+power>=3 | met: 3 mana for an extra card every turn and soon a 4/5 vigilant flier
+Spotter Thopter | 5 5 | -
+Acrobatic Cheerleader | 4 5 | vehicles, evasion-granting | met: a 2-mana 2/2 flier from turn three on
+Pyrrhic Strike | 6 7 | sacrifice-fodder, tokens | met: 3-mana instant that kills a real creature and an artifact or enchantment, paid with a spare body
+Blightsteel Colossus | 3 8 | ?ways to put a creature from hand or library onto the battlefield | met: an indestructible trampling 11/11 on turn five that wins in one hit
+Bitterblade Warrior | 4 5 | untap | met: a 2-mana 3/2 deathtouch attacker every turn
+Pouncing Shoreshark | 4 6 | has:creature+not:human | met: 4-mana instant-speed 4/3 upgrade with haste that bounces a creature
+Illuna, Apex of Wishes | 8 9 | has:creature+not:human | met: a hasty 6/6 flying trampler that also puts a free permanent onto the battlefield
+Legerdemain | 5 7 | tokens, artifact-tokens, sacrifice-fodder | met: 4 mana, trade a token for the best creature on the board
+Wild Unraveling | 4 5 | sacrifice-fodder, counters | met: a two-mana hard counterspell
+Caravan Escort | 4 4 | -
+Solitude | 9 9 | -
+Angel of Condemnation | 8 9 | etb, untap | met: a 4-mana 3/3 flier that reuses enter abilities or exiles a creature every other turn
+Run Ashore | 4 4 | -
+Skyhunter Skirmisher | 4 7 | equipment, auras, counters | met: a 3-mana flying double striker carrying +2 power, hitting for 6 a turn
+Time to Feed | 4 5 | big-creatures | met: 3-mana sorcery that kills most creatures and gains 3 life
+Knight of the Pilgrim's Road | 3 4 | evasion-granting, removal | met: a 3-mana 4/3 after one hit
+Hermit of the Natterknolls // Lone Wolf of the Natterknolls | 3 4 | day-night, flash | met: a 3-mana 3/5 most turns that taxes opposing tricks
+Gnarlid Pack | 4 5 | counters | met: a body at any point on the curve that carries counters for the deck to count
+Phyrexian Fleshgorger | 9 9 | -
+Faith's Shield | 3 4 | heroic, valiant-abilities, auras | met: {W} instant that saves the creature the deck is built on and triggers it
+Pitiless Fists | 5 6 | big-creatures | met: 4-mana removal that leaves +2/+2 behind
+Glorybringer | 9 9 | -
+Invasion of Muraganda // Primordial Plasm | 5 6 | big-creatures, attackers | met: 5-mana removal and a counter, then a 4/4 that shrinks or pumps each turn
+Apprentice Sharpshooter | 3 4 | has:creature+power>=3 | met: a 3-mana 1/4 reach that grows every attack
+Bushi Tenderfoot // Kenzo the Hardhearted | 2 5 | equipment, burn | met: a one-drop that kills something and becomes a 3/4 double striker with bushido 2
+Hope Tender | 3 4 | ?lands that tap for more than one mana | met: a 2-mana 2/2 that untaps lands making more than one mana
+Bone Shredder | 7 8 | blink, recursion, sac-outlet | met: 3 mana, kill a creature, and do it again when the 1/1 flier is reused
+Temur Charm | 6 7 | big-creatures | met: 3-mana instant that kills a creature, counters a spell or ends the game
+Four Knocks | 6 6 | -
+Malamet Battle Glyph | 5 6 | big-creatures | met: one-mana sorcery that kills most creatures
+Iron-Craw Crusher | 5 5 | -
+Dreamtail Heron | 4 6 | has:creature+not:human | met: 4 mana, a hasty 3/4 flier that draws a card
+Invasion of Alara // Awaken the Maelstrom | 7 8 | attackers | met: five mana for a free spell and a card, then a back side that does five things
+Spider-Man, Web-Spinner | 6 8 | equipment, auras, counters | met: a 4-mana hasty double striker with +2 power that removes a blocker each attack
+Gemrazer | 6 7 | has:creature+not:human | met: 3 mana for a hasty 4/4 reach trampler that destroys an artifact or enchantment
+Glimmer Seeker | 5 7 | vehicles, evasion-granting | met: a 3-mana 3/3 that makes a body and then draws a card each turn
+Sourbread Auntie | 6 7 | tribe-goblin, sacrifice-fodder, tokens | met: 4 mana for a full 4/3 and two Goblins
+Pulling Teeth | 4 4 | -
+Spell Contortion | 3 3 | -
+Epic Fight | 5 6 | big-creatures | met: 3-mana sorcery where a doubled creature kills anything and survives
+Steward of Solidarity | 6 7 | tokens, untap | met: a 2-mana token maker feeding a deck that uses every body
+Gatstaf Shepherd // Gatstaf Howler | 4 5 | day-night, flash | met: a 2-mana 3/3 that can rarely be blocked
+Frozen Aether | 2 3 | attackers | met: opposing creatures never block the turn they arrive while a fast deck attacks
+Blitz Automaton | 4 4 | -
+Crocanura | 3 5 | has:creature+power>=3, big-creatures | met: a 3-mana reach body that is a 3/5 or bigger by turn six
+Wispmare | 3 3 | -
+Tavern Ruffian // Tavern Smasher | 3 4 | day-night, flash | met: a 4-mana 6/5 on most turns
+Cavern Whisperer | 3 5 | has:creature+not:human | met: 4 mana, a hasty 4/4 menace and a discard
+Vengeful Possession | 3 6 | sac-outlet | met: 3-mana removal that hits for damage first and can loot
+Lightkeeper of Emeria | 5 6 | lifegain | met: a 4-mana 2/4 flier that sets off lifegain payoffs when kicked
+Arcbound Slasher | 4 6 | has:artifact+creature, counters | met: a 5-mana 5/5 or hasty 4/4 whose counters all pass on when it dies
+Kapow! | 5 6 | big-creatures | met: 3-mana sorcery that kills most creatures and leaves a counter
+Scuzzback Scrounger | 5 7 | sacrifice-fodder, tokens, counters | met: a 2-mana 3/2 that turns spare toughness into a Treasure each turn
+Elven Raft-Steerer | 5 6 | landfall, lands | met: a 3-mana 3/2 that taps a blocker nearly every turn, sometimes twice
+Breakneck Rider // Neck Breaker | 5 6 | day-night, attackers | met: a 3-mana 4/3 whose flip gives a wide attack +1/+0 and trample
+Parcelbeast | 6 7 | has:creature+not:human | met: 2 mana, a hasty body that draws a card or ramps a land every turn
+Behold the Sinister Six! | 3 8 | graveyard, mill, discard | met: 7 mana, return four to six good creatures at once
+Take Possession | 5 5 | -
+Adder-Staff Boggart | 3 3 | -
+Trumpeting Gnarr | 5 7 | has:creature+not:human | met: 5 mana for a hasty 3/3 and a second 3/3, again with each later mutation
+Huntmaster Liger | 3 6 | has:creature+not:human, tokens, creatures | met: 3 mana, a hasty 3/4 upgrade and +1/+1 or +2/+2 for the whole team
+Keldon Champion | 5 6 | blink, burn | met: 4 mana for 6 damage in a deck racing to finish
+Benthic Infiltrator | 3 5 | equipment, auras, saboteur, opp-exile | met: a 3-mana unblockable body carrying an Equipment or feeding exile payoffs
+Savage Smash | 6 7 | big-creatures | met: 3-mana sorcery that kills nearly anything and survives
+Graven Dominator | 6 7 | tokens, sac-outlet | met: a 6-mana 4/4 flier that makes the opposing team 1/1 while a wide board of small creatures attacks, then again when it dies
+Fallen Ferromancer | 6 7 | poison, equipment | met: a pinger whose shots are poison or lasting -1/-1 counters in a poison deck
+Catharsis | 5 7 | tokens, creatures | met: 6 mana for three bodies and a hasty +1/+1 swing with a wide board
+Zealot il-Vec | 5 6 | equipment, auras, saboteur | met: a 3-mana repeat pinger that can also carry Equipment unblocked
+Seize the Soul | 7 8 | sac-outlet, death-trigger | met: 4-mana instant, two kills and two 1/1 fliers on demand
+Crater Hellion | 7 7 | -
+Chittering Harvester | 3 6 | has:creature+not:human | met: 5 mana, a hasty 4/6 and an edict
+Mindstab Thrull | 4 5 | evasion-granting, removal | met: a 3-mana creature that trades itself for three cards
+Snapdax, Apex of the Hunt | 7 9 | has:creature+not:human | met: 5 mana, a hasty 3/5 double striker, 4 damage to a creature and 4 life
+Terror of Mount Velus | 8 8 | -
+Courageous Resolve | 4 5 | heroic, valiant-abilities | met: 3-mana instant that saves or unblocks the key creature, triggers it and draws
+Sludge Crawler | 4 4 | -
+Barging Sergeant | 4 5 | has:creature+power<=3, tokens, attackers | met: a 5-mana hasty 4/2 that adds a lasting counter to a small attacker each turn
+Release the Ants | 3 5 | top-manipulation, scry | met: 2-mana instant for 1 damage that keeps coming back
+Mechanozoa | 5 5 | -
+Village Survivors | 3 3 | -
+Shrike Force | 6 8 | equipment, auras, counters | met: a 3-mana flying, vigilant double striker with +2 power, hitting for 6 a turn
+Aven Sunstriker | 5 7 | equipment, auras, counters | met: a 3-mana flying double striker with +2 power, or a morph that flips to one
+Combat Thresher | 5 6 | equipment, blink, counters | met: 3 mana, draw a card, and a double striker to carry Equipment
+Convicted Killer // Branded Howler | 2 3 | day-night, flash | met: a 3-mana 4/4 on most turns
+Raven Familiar | 5 6 | blink | met: 3 mana, a flier and the best of three cards, repeated when it is blinked
+House Cartographer | 4 5 | vehicles, evasion-granting, landfall | met: a 2-mana 2/2 that puts a land in hand every turn

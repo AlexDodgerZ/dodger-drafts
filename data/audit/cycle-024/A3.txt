@@ -1,0 +1,341 @@
+P001a | Y | makes a Food and is a Food itself, both pay for forage
+P001b | Y | can make a Food on arrival to pay for forage
+P001c | Y | changeling is a Squirrel card the search can find
+P001d | Y | changeling is a Squirrel card the search can find
+P001e | Y | four cards into my graveyard pays for forage
+P001f | Y | mills three, exactly one forage
+C001 | wrong: - | missing: -
+P002a | Y | strong three-mana body worth returning for two mana
+P002b | Y | powerful three-mana creature to bring back
+P002c | Y | puts several of my own cards into the graveyard
+P002d | Y | can mill myself two cards every turn
+P002e | Y | free repeatable discard puts a creature in the graveyard
+P002f | Y | discarding a creature as a cost sets up one cheap return
+C002 | wrong: - | missing: -
+P003a | W | just a body whose spell may be used up, not real fodder
+P003b | Y | two bodies from one card, one a token to devour
+P003c | Y | comes back as an Equipment when devoured
+P003d | Y | leaves a full-size replacement when devoured
+P003e | W | one 4/4 Dragon at five mana, which I would not feed to devour
+P003f | W | only one Army token, not a wide board
+C003 | wrong: - | missing: -
+P004a | Y | discard it to the cost, then cast it with jump-start
+P004b | Y | discard it to the cost, then buy it back
+C004 | wrong: - | missing: madness cards; big creatures to discard with ways to reanimate them
+P005a | W | big token, but needs two same-named permanents, rare in limited
+P005b | Y | 6/6 trample token is excellent to populate
+P005c | Y | leaves two 2/2 tokens to copy
+P005d | Y | slow, but a 9/9 token is a great copy target
+C005 | wrong: - | missing: creature cards in graveyards to exile (self-mill, trades)
+P006a | Y | removing a blocker lets its damage trigger pay out
+P006b | Y | rewards connecting, which stopping a blocker helps
+P006c | Y | brings three energy that I can spend on attacks
+P006d | Y | brings two energy, though it also wants to spend it
+C006 | wrong: - | missing: -
+P007a | W | an artifact to tap, but six mana arrives far too late to help
+P007b | Y | cheap artifact creature taps to pay for waterbend
+P007c | Y | steady stream of bodies to tap for waterbend
+P007d | W | six-mana Equipment that needs six more for one token
+C007 | wrong: - | missing: -
+P008a | Y | its attack trigger would double, once delirium is on
+P008b | Y | strong attack trigger to double
+C008 | wrong: - | missing: uses for a Goblin token every turn (sacrifice outlets, go-wide rewards)
+P009a | Y | repeatable creature sacrifice
+P009b | Y | repeatable sacrifice of another creature for a card
+P009c | W | one large Angel token I would rather keep
+P009d | Y | sacrifice the creature, then the token it leaves
+C009 | wrong: - | missing: creatures with enters or dies abilities to sacrifice and get back
+P010a | W | one damage, once, at the cost of a creature
+P010b | Y | fight deals it damage, which becomes counters
+C010 | wrong: - | missing: ramp or extra mana for a big X
+P011a | Y | planeswalker card the trigger can take
+P011b | Y | planeswalker card the trigger can take
+P011c | Y | filters mana into any color each turn
+P011d | Y | taps for any color
+C011 | wrong: - | missing: a high creature count so the reveal hits; ways to set up the top of my library
+P012a | W | taps a creature only when I cycle something
+P012b | Y | forecast taps a creature in upkeep before I cast this
+P012c | Y | taps a creature in combat, then cast this afterwards
+P012d | Y | taps a target creature on demand every turn
+P012e | Y | sacrifices a creature each turn for value
+P012f | Y | repeatable creature sacrifice
+C012 | wrong: - | missing: ways to flicker or bounce it to reuse both abilities
+P013a | W | an artifact by type, but never one I would sacrifice
+P013b | W | an artifact by type that gives nothing to sacrifice
+P013c | Y | repeatable Treasures to sacrifice
+P013d | Y | can make several Treasures in one attack
+P013e | Y | makes a Food, Clue or Treasure to sacrifice
+P013f | Y | Food token plus an artifact that sacrifices itself
+C013 | wrong: - | missing: outlets that sacrifice artifacts
+P014a | W | needs a saddled creature attacking before it makes any Food
+P014b | Y | makes a pile of Clues to sacrifice
+P014c | Y | two artifact creature tokens to feed the attack
+P014d | W | a small body with only a minor bonus for dying
+P014e | Y | grows whenever I sacrifice another creature
+P014f | Y | grows with each sacrifice of another permanent
+C014 | wrong: - | missing: creatures that leave value when they die
+P015a | Y | can ping it several times, one land each
+P015b | Y | fight deals it damage and it survives easily
+C015 | wrong: - | missing: landfall rewards; expensive things to spend all the lands on
+P016a | Y | four energy on arrival, if I keep it
+P016b | Y | makes energy by blocking, though it has its own use for it
+P016c | Y | extra land drop every turn
+P016d | W | one extra land once, though it draws toward more
+C016 | wrong: - | missing: -
+P017a | Y | plotting exiles a card from hand and makes a Spirit
+P017b | Y | plotting exiles a card from hand and makes a Spirit
+P017c | N | adventure exiles from the stack, not from my hand
+P017d | Y | foretell exiles from hand, and the first costs nothing
+C017 | wrong: cast-from-exile | missing: foretell cards; flicker effects and exile removal
+P018a | Y | attack trigger again in the extra combat
+P018b | Y | attack trigger happens twice with an extra combat, given delirium
+C018 | wrong: - | missing: a wide board of attackers; creatures that pay off for hitting the player
+P019a | Y | Equipment card the attack trigger can find
+P019b | Y | Equipment card the attack trigger can find
+P019c | Y | Lesson card the attack trigger can find
+P019d | Y | cheap Lesson that also protects an attacking Ally
+P019e | Y | Ally card, and it wants other Allies too
+P019f | Y | Ally card the attack trigger can find
+C019 | wrong: - | missing: -
+P020a | Y | the Ring tempts me again, and it can be returned
+P020b | Y | the Ring tempts me again
+P020c | Y | dies for value, then comes back to hand
+P020d | Y | evoke it, then return it to hand
+C020 | wrong: - | missing: sacrifice outlets and permanents that sacrifice themselves
+P121c | N | makes a Dragon token; the search needs a Dragon creature card
+P121d | N | a planeswalker, not a Dragon creature card to search for
+P121e | N | a mana creature, not an early attacker
+P121f | Y | hasty attacker that also burns the opponent
+C121 | wrong: - | missing: other burn that goes to the face
+P122a | Y | cheap Human to avoid the life loss
+P122b | Y | cheap Human to avoid the life loss
+C122 | wrong: - | missing: -
+P123a | Y | cheap mill of four finds a basic early
+P123b | Y | puts lands in the graveyard cheaply before this
+P123c | Y | five cards deep, most into the graveyard
+P123d | Y | mills five, likely leaving a basic
+P123e | Y | can discard a basic each turn
+P123f | W | a discarded land goes to the battlefield, not left in the graveyard
+C123 | wrong: - | missing: -
+P124a | Y | repeatable proliferate adds charge counters
+P124b | W | one proliferate only, on an expensive sorcery
+P124c | N | also wants mana; does nothing for this artifact
+P124d | N | uses mana on something else and gives no counters
+C124 | wrong: mana-sink | missing: lots of extra mana; ways to untap an artifact or add charge counters
+P125a | Y | flier gets in unblocked to enable ninjutsu
+P125b | Y | flier with an enters ability worth replaying
+P125c | W | gives flying, but the Aura is lost when the creature returns to hand
+P125d | W | menace only on a Human, after it has died
+P125e | Y | cheap menace creature, better when replayed with kicker
+P125f | Y | evasive and has an enters ability to reuse
+C125 | wrong: - | missing: cheap early creatures that slip through unblocked
+P126a | Y | life again every turn it is flickered
+P126b | Y | makes a creature unblockable again each flicker
+C126 | wrong: - | missing: removal that exiles creatures
+P127a | Y | Aura that boosts it and gives it haste
+P127b | Y | makes an Aura token attached to it
+P127c | Y | Equipment attached means an extra Elemental each turn
+P127d | Y | cheap Equipment to attach
+C127 | wrong: - | missing: sacrifice outlets for the temporary Elementals
+P128a | Y | evasive lifelinker gains life each attack
+P128b | Y | lifelink body gains life repeatedly
+P128c | Y | Gideon planeswalker for the loyalty ability
+P128d | Y | Gideon planeswalker for the loyalty ability
+C128 | wrong: - | missing: -
+P129a | Y | wants to connect and has no evasion of its own
+P129b | W | already nearly unblockable, so flying adds little
+P129c | Y | can put several lands down with each Bird attack
+P129d | Y | two lands from one card, two tokens
+C129 | wrong: - | missing: creatures with high power to station it
+P130a | Y | puts a -1/-1 counter to proliferate
+P130b | W | counters sit on my own creature, though they are fuel
+P130c | Y | leaves +1/+1 counters that proliferate grows
+P130d | Y | counters on a land to keep growing
+P130e | Y | energy, stun and lore counters all proliferate
+P130f | Y | loyalty goes up with each proliferate
+C130 | wrong: - | missing: -
+P131a | N | sacrifices itself, so untapping it gives nothing
+P131b | Y | untap it for another 3/3 Elephant
+C131 | wrong: - | missing: landfall rewards for replaying the Forest; plenty of Forests
+P132a | Y | noncreature card that discards itself for the fight trigger
+P132b | Y | noncreature card to discard, and a discard outlet every turn
+P132c | Y | discard outlet every turn
+P132d | Y | discard triggers it, and it replaces the cards
+C132 | wrong: - | missing: cards worth discarding (flashback, madness, abilities in the graveyard)
+P133a | N | fills my hand, which reduces the cards drawn
+P133b | N | draws me cards, the opposite of a small hand
+P133c | W | both players draw, so the difference does not change
+P133d | W | both players draw, so the gap barely moves
+P133e | W | draws then discards, so my hand gets no smaller
+P133f | W | draws then discards, so my hand gets no smaller
+C133 | wrong: hand-size | missing: big creatures to put onto the battlefield from hand; cheap spells that empty my hand
+P134a | W | a five-mana spell uses some mana but does not scale
+P134b | Y | X absorbs all the extra colorless mana
+C134 | wrong: - | missing: expensive spells with mostly generic costs
+P135a | Y | finds any basic I am missing
+P135b | Y | makes two of its three colors and is historic
+P135c | Y | free historic spell that makes a Soldier
+P135d | Y | cheap historic spell that replaces itself
+C135 | wrong: - | missing: legendary cards; Sagas
+P136a | N | exiles the card instead of discarding it
+P136b | Y | opponent discards, perhaps a permanent I get
+C136 | wrong: - | missing: effects that make the opponent sacrifice
+P137a | Y | gains five life again when it returns
+P137b | Y | its enters mill happens again when it returns
+P137c | N | no black mana is spent when it returns, so nothing triggers
+P137d | Y | team boost again at my upkeep
+P137e | Y | free sacrifice of paired creatures that come back
+P137f | Y | sacrifices a paired creature for a card, then it returns
+C137 | wrong: - | missing: creatures with dies abilities
+P138a | W | discards only when a Pirate and a Vehicle attack together
+P138b | Y | loots this into the graveyard for the second half
+P138c | Y | can put this into the graveyard while drawing
+P138d | Y | mill myself eight to find it in the graveyard
+C138 | wrong: - | missing: -
+P139a | Y | extra land onto the battlefield
+P139b | Y | two extra lands, four life
+C139 | wrong: - | missing: rewards for gaining life
+P140a | Y | 3/3 tokens worth populating
+P140b | Y | a 3/2 body is a decent token to copy
+P140c | Y | gives it flying each attack
+P140d | Y | gives it flying each attack
+P140e | Y | a 2/2 token every turn grows it
+P140f | Y | two flying tokens add size and copy well
+C140 | wrong: - | missing: -
+P141a | W | one untap once, for one more ping
+P141b | W | untaps it only twice over the game
+C141 | wrong: - | missing: ways to give it deathtouch
+P142a | Y | two extra bodies to die, two edicts
+P142b | Y | makes a stream of bodies to die
+P142c | Y | repeatable sacrifice of other creatures
+P142d | Y | sacrifices a creature every attack
+C142 | wrong: - | missing: creatures that leave value when they die
+P143a | Y | mills two and is a fair body
+P143b | Y | mills four and is a creature
+P143c | W | only one card into the graveyard, once
+P143d | Y | sacrifices creatures and explores cards into the graveyard
+P143e | Y | can discard my hand of creatures each turn
+P143f | W | discards only when I target it with a spell
+C143 | wrong: - | missing: -
+C144 | wrong: - | missing: -
+P145a | Y | point it at the opponent to draw two
+P145b | Y | make the opponent draw two on any turn
+C145 | wrong: - | missing: -
+P146a | Y | Adventure card to return from exile
+P146b | Y | Adventure card to return from exile
+C146 | wrong: - | missing: -
+P147a | W | makes only one of its three colors
+P147b | Y | Lander token fetches whichever basic is missing
+C147 | wrong: - | missing: -
+P148a | Y | flashback moves it out of the graveyard
+P148b | Y | exiles a card from my graveyard every turn
+P148c | Y | discards twice to stock the graveyard
+P148d | Y | discards a card every turn
+P148e | Y | mills and moves a card out of the graveyard at once
+P148f | Y | four cards into the graveyard, if I choose that mode
+C148 | wrong: - | missing: big creatures or artifacts in the graveyard to copy
+P149a | N | the opponent casts it from exile, not me
+P149b | Y | suspend casts it from exile again and again
+C149 | wrong: - | missing: expensive spells to discount; ways to set up the top of my library
+P150a | W | draws only one card
+P150b | Y | draws a whole hand of cards at once
+P150c | Y | sacrifice it to draw, and draws three itself
+P150d | Y | sacrifices it at will, and proliferates before that
+P150e | Y | the named partner, which adds extra counters
+C150 | wrong: - | missing: ways to flicker or bounce it; proliferate and other ways to add counters
+P151a | Y | cheap sorcery triggers magecraft
+P151b | Y | sorcery triggers magecraft, though costly
+P151c | Y | a Spirit that can tap for the damage
+P151d | Y | changeling counts as a Spirit
+C151 | wrong: - | missing: -
+P152a | Y | the burst of mana pays for a big X
+P152b | Y | the burst of mana makes it much larger
+C152 | wrong: - | missing: expensive spells to cast early
+P153a | Y | keeps making Army bodies to sacrifice
+P153b | W | one 5/5 token I would not sacrifice
+P153c | W | only returns nontoken creatures that are enchanted or equipped
+P153d | Y | untaps whenever I sacrifice another creature
+P153e | Y | Treasure to sacrifice
+P153f | Y | a Treasure most turns to sacrifice
+C153 | wrong: - | missing: -
+P154a | Y | five-mana Dragon made cheaper
+P154b | Y | five-mana Dragon made cheaper
+C154 | wrong: - | missing: -
+P155a | Y | three damage to it, which it survives for three mana
+P155b | W | one damage at most every other turn
+P155c | Y | expensive red spell with X uses the red mana
+P155d | W | its ability needs white, which the red mana cannot pay
+C155 | wrong: - | missing: -
+P156a | N | puts counters on creatures it fights, not on my Demon
+P156b | W | removal; I would rarely aim it at my own Demon
+P156c | Y | sacrifices the Demon for removal, then it returns
+P156d | Y | repeatable sacrifice that uses undying
+P156e | Y | two cheap bodies to feed the enters cost
+P156f | N | phases out my creatures and keeps them out; one 0/1 token
+C156 | wrong: - | missing: -
+P157a | Y | discard it, then retrace it
+P157b | Y | discard it, then discover from the graveyard
+P157c | Y | cheap flier carries it to the player
+P157d | Y | lifelinking flier carries it to the player
+C157 | wrong: - | missing: expensive cards to discard for the life loss
+P158a | Y | sacrifices a permanent for one mana before this enters
+P158b | N | an ordinary creature with no reason to be sacrificed
+P158c | Y | free creature sacrifice before this enters
+P158d | Y | cheap creature sacrifice before this enters
+P158e | W | makes a Food only after connecting, and costs five
+P158f | Y | free creature sacrifice before this enters
+C158 | wrong: - | missing: -
+P159a | Y | puts a +1/+1 counter to proliferate
+P159b | Y | keeps placing counters to proliferate
+P159c | Y | loyalty to proliferate
+P159d | Y | infect gives poison to proliferate
+C159 | wrong: - | missing: -
+P160a | Y | flying lets it connect and become renowned
+P160b | Y | hard to block, so it becomes renowned
+C160 | wrong: - | missing: -
+P161a | Y | empties my hand for free at any time
+P161b | W | draws then discards, so my hand stays the same size
+P161c | N | draws cards into hand, which shrinks this creature
+P161d | N | fills my hand, which shrinks this creature
+P161e | W | wants an empty hand too, but does not empty it
+P161f | N | cares about the opponent's hand, not mine
+C161 | wrong: hand-size | missing: cheap spells to empty my hand quickly
+P162a | Y | planeswalker loyalty can crew it
+P162b | Y | planeswalker with plenty of loyalty to crew it
+C162 | wrong: - | missing: creatures with power 3 or more to crew it
+P163a | Y | artifact that stays on the battlefield
+P163b | Y | cheap artifact in play early
+P163c | Y | enchantment that stays on the battlefield
+P163d | Y | cheap enchantment in play early
+C163 | wrong: - | missing: ways to tap the opponent's creatures
+P164a | Y | discards a creature for me to return later
+P164b | Y | free repeatable discard of a big creature
+P164c | Y | mills two and draws two
+P164d | Y | mills three of my cards
+P164e | Y | instant that can target a creature, even for free
+P164f | Y | instant that targets a creature
+C164 | wrong: - | missing: -
+P165a | W | attacks alone, but is no Samurai or Warrior for the free attach
+P165b | Y | exalted rewards the same lone attacker
+P165c | W | makes Warriors only by giving up my own creature
+P165d | Y | evasive Warrior to carry it
+C165 | wrong: - | missing: -
+P166a | N | it counters noncreature spells; it does not want mine
+P166b | N | it counters noncreature spells; it does not want mine
+C166 | wrong: noncreature | missing: instants, flash or abilities to use the untapped lands
+P167a | Y | three cards, three counters
+P167b | W | cycling draws only one card
+C167 | wrong: - | missing: -
+P168a | Y | kicked, it puts counters on every creature
+P168b | W | has counters only when not cast from hand
+C168 | wrong: - | missing: -
+P169a | Y | mills two with every attack
+P169b | Y | mills every turn and is a small creature itself
+P169c | Y | useful small creature to return
+P169d | Y | small creature with an enters ability to return
+P169e | N | exiles from a graveyard rather than filling mine
+P169f | Y | discards creatures every turn and is a small body itself
+C169 | wrong: - | missing: small creatures with enters or dies abilities; sacrifice outlets
+P170a | Y | a Warrior that makes more Warriors
+P170b | Y | changeling counts as a Warrior
+C170 | wrong: - | missing: -
