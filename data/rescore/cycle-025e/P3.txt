@@ -1,0 +1,113 @@
+# mtg-design-principles loaded with the Skill tool (anthropic-skills:mtg-design-principles); section 3 used as the method
+Grief | 6 7 | blink, reanimation | met: a 4-mana 3/2 menace that takes the best card in hand two times, or does it for free on turn one
+Vengeful Possession | 3 5 | sac-outlet | met: 3 mana, take their best creature, hit with it, sacrifice it, and swap a spare card
+Parallax Nexus | 3 3 | -
+Shadrix Silverquill | 8 8 | -
+True Polymorph | 4 4 | -
+Mercurial Chemister | 8 8 | -
+Darksteel Angel | 4 7 | cheat-into-play | met: an indestructible 4/4 flier on turn four or five that stops you from losing
+Domri, Anarch of Bolas | 7 7 | -
+Myojin of Grim Betrayal | 3 6 | ?sweepers, sac-outlet, opp-mill | met: an 8-mana 5/2 that returns every creature that died or was milled this turn to your side
+Cloudthresher | 7 7 | -
+Chronozoa | 7 7 | -
+Reality Acid | 5 7 | bounce, blink | met: 3 mana, make them sacrifice any permanent at once, and again each time the Aura is returned to hand
+Pack Rat | 10 10 | -
+Skyshroud Ridgeback | 2 2 | -
+Seasoned Hallowblade | 5 6 | has:card+madness, graveyard | met: a 2-mana 3/1 that cannot be killed and whose discards are cards you want in the graveyard
+Rootwise Survivor | 5 6 | ?ways to tap it without attacking (crew or convoke), evasion | met: a 5-mana 3/4 haste that makes a 3/3 haste land every turn without risking itself
+Parhelion Patrol | 5 6 | attackers, tokens | met: a 4-mana 2/3 vigilant flier that adds a +1/+1 counter to a small attacker every turn
+Loot, the Pathfinder | 8 8 | -
+Phantatog | 2 5 | enchantments, has:card+madness, graveyard | met: a 3-mana creature that turns spare enchantments and cards you want discarded into a large attacker for free
+Bloodfire Colossus | 5 5 | -
+Magmatic Force | 8 8 | -
+Disciplined Duelist | 6 8 | equipment, auras, counters | met: a 3-mana double striker with 4 or more power that survives the first removal spell
+Consign to Memory | 1 1 | -
+Crimson Hellkite | 6 7 | devotion-R | met: a 9-mana 6/6 flier that kills almost any creature every turn off a board of Mountains
+Blood Feud | 4 4 | -
+Patron of the Arts | 4 5 | sac-outlet, artifacts | met: a 3-mana 3/1 that leaves two Treasures the deck uses as artifacts as well as mana
+Rhox Maulers | 4 5 | evasion-granting | met: a 5-mana 4/4 trampler that connects once and is a 6/6 trampler
+Mulldrifter | 7 8 | blink, reanimation | met: 3 mana to draw two and then a 2/2 flier with two more cards
+Dromoka's Command | 7 7 | -
+Invasion of Dominaria // Serra Faithkeeper | 5 6 | attackers, evasion | met: 3 mana, gain 4, draw a card, and soon after a 4/4 vigilant flier for free
+Keldon Vandals | 3 3 | -
+Rhonas's Stalwart | 3 4 | untap | met: a 2-mana 3/3 that is hard to block and attacks every turn
+Ephemeral Shields | 2 2 | -
+Village Ironsmith // Ironfang | 2 3 | day-night, flash | met: a 2-mana 3/1 first striker in most turns of the game
+Dread Cacodemon | 5 6 | ramp | met: a one-sided sweeper with an 8/8 body, cast two or three turns early
+Soul of Migration | 5 6 | blink, reanimation, tokens | met: two 1/1 fliers for 4 mana and then a 2/4 flier with two more
+Waning Wurm | 2 5 | sac-outlet, ?proliferate | met: a 4-mana 7/6 that hits once and is then sacrificed for value or kept alive another turn
+Blind Hunter | 5 6 | sac-outlet, blink | met: a 4-mana 2/2 flier that drains 2 on entering and 2 more or better when it is sacrificed
+Dismissive Pyromancer | 7 8 | graveyard, has:card+madness | met: a 2-mana 2/2 whose discards are worth a card each and that kills a creature later
+Hada Spy Patrol | 5 6 | equipment, auras | met: an unblockable 2/2 on turn three that carries an Equipment or Aura every turn
+Boros Swiftblade | 3 6 | equipment, auras, counters | met: a 2-mana double striker with +2 power that hits for 6 a turn
+Domri Rade | 6 8 | creatures | met: a 3-mana planeswalker that draws a creature more than half of the time and fights with a real body
+Ulamog's Crusher | 6 7 | cheat-into-play, ramp | met: an 8/8 that takes two permanents each attack, on the battlefield by turn five
+Take Possession | 6 6 | -
+Titan's Revenge | 6 7 | top-manipulation | met: an X burn spell that usually comes back to hand and kills something again
+Invasion of Innistrad // Deluge of the Dead | 7 8 | attackers, evasion | met: an instant-speed kill for 4 that later gives two 2/2s and a steady flow of Zombies
+Boulderbranch Golem | 4 4 | -
+Scrapwork Mutt | 4 5 | graveyard, artifacts, sacrifice-fodder | met: a 2-mana artifact body that loots a card you want in the graveyard and comes back for a second use
+Divining Witch | 2 4 | graveyard, has:card+madness | met: 2 mana and a card you want discarded each turn to find the best card in the deck, at the cost of the library
+Rivals' Duel | 5 5 | -
+Research the Deep | 4 5 | top-manipulation | met: 2 mana to draw a card that often returns to hand and does it again
+Frozen Aether | 2 2 | -
+Sphinx of the Steel Wind | 9 9 | -
+Sicarian Infiltrator | 6 7 | artifacts, blink | met: a flash cantrip body or two for 5 mana, each one an artifact that draws a card
+Behold the Sinister Six! | 3 8 | mill, discard, has:creature+mv>=5 | met: 7 mana, return four to six creatures, the best of them large, in one turn
+Fervent Paincaster | 6 7 | untap, ?ways to give it deathtouch | met: a 3-mana pinger that kills any creature it damages
+Hero of Bladehold | 10 10 | -
+Iron Hills Blacksmith | 5 6 | equipment, counters, artifacts | met: a 2-mana double striker with its own Axe and better Equipment to carry
+Watchful Naga | 5 6 | evasion-granting, untap | met: a 3-mana 2/2 that draws a card on most turns
+Mondronen Shaman // Tovolar's Magehunter | 4 5 | day-night, flash | met: a 4-mana 5/5 that deals 2 for every spell the opponent casts
+Run Ashore | 4 4 | -
+Huntmaster of the Fells // Ravager of the Fells | 8 9 | flash, day-night | met: two bodies and 2 life for 4 mana, then flips again and again for damage and more Wolves
+Sunhome Stalwart | 5 6 | attackers, tokens | met: a 2-mana 2/2 first striker that adds a +1/+1 counter to a small attacker each turn
+Mirran Crusader | 7 8 | equipment, counters, auras | met: a 3-mana double striker with 4 power, 8 damage a turn
+Zetalpa, Primal Dawn | 8 9 | cheat-into-play, ramp | met: an indestructible flier that hits for 8 a turn, on the battlefield turns early
+Vacuumelt | 3 3 | -
+Briarhorn | 7 7 | -
+Nulldrifter | 7 8 | reanimation, blink | met: draw two for 3 mana and then a 4/4 annihilator flier from the graveyard
+Novel Nunchaku | 6 7 | big-creatures | met: 3 mana, kill nearly any creature with a large body and keep a +1/+1 trample Equipment
+Undercity Troll | 5 5 | -
+Decommission | 2 2 | -
+Marvo, Deep Operative | 5 8 | top-manipulation, has:mv>=6 | met: a 5-mana 1/8 that on most attacks draws a card and casts a huge spell for free
+Vampiric Dragon | 7 7 | -
+Cayth, Famed Mechanist | 6 8 | creatures, tokens, counters | met: a 4-mana 3/3 that gives each creature an extra body and copies the best token every turn
+Armaggon, Future Shark | 9 9 | -
+Iona, Shield of Emeria | 7 9 | cheat-into-play, reanimation | met: a 7/7 flier on turn five that shuts off half of the opponent's deck
+Outmuscle | 5 6 | devotion-G, big-creatures | met: 4 mana, a counter and a fight your creature always survives
+Thraben Doomsayer | 7 8 | sac-outlet, tribe-human, tokens | met: a 3-mana creature that makes a body each turn, each one fed to an outlet or pumped
+Stonehoof Chieftain | 6 7 | cheat-into-play, attackers | met: an indestructible 8/8 trampler that makes the whole attack safe
+Souvenir Snatcher | 5 6 | has:creature+not:human | met: a 4/4 flier with haste in effect on an older body, and now and then an artifact taken
+Grozoth | 3 5 | has:mv>=9 | met: a 3-mana tutor for a nine-drop, or a 9/9 body that brings a hand of them
+Brandywine Farmer | 3 5 | food, sac-outlet, blink, lifegain | met: a 3-mana body that leaves two Food tokens the deck turns into cards or counters
+Cityscape Leveler | 7 8 | ramp, reanimation, discard | met: an 8/8 trampler that destroys a permanent each turn and comes back for more
+Yavimaya Granger | 4 5 | landfall, blink, sac-outlet | met: a 3-mana 2/2 that ramps a land, triggers landfall and is happily sacrificed
+Lighthouse Chronologist | 6 7 | counters, mana-sink, ?proliferate | met: a 2-mana 1/3 that reaches its last level early and takes every other turn twice
+Nef-Crop Entangler | 3 4 | untap, equipment | met: a 2-mana 3/3 trampler that attacks every turn
+Shard of the Nightbringer | 8 8 | -
+Vilis, Broker of Blood | 9 9 | -
+Apex Altisaur | 7 8 | ramp, cheat-into-play | met: a 10/10 that fights its way through the board, on the battlefield turns early
+The Walls of Ba Sing Se | 2 4 | ?creatures that attack with toughness or let defenders attack, ?sweepers | met: a 0/30 that attacks for 30 or leaves only your board after a sweeper
+Breaker of Armies | 5 6 | attackers, ramp | met: a 10/8 that pulls every blocker aside so the rest of the team connects
+Cloudskate | 3 4 | ?proliferate, bounce, blink | met: a 2-mana 2/2 flier that stays for the whole game
+Shambleshark | 5 6 | creatures, big-creatures | met: a 2-mana flash body that is a 4/3 by turn five
+Absolute Virtue | 9 9 | -
+Archfiend of Despair | 9 9 | -
+Dawnfluke | 3 3 | -
+Darksteel Colossus | 3 8 | cheat-into-play | met: an 11/11 indestructible trampler on turn four or five
+Bloodhusk Ritualist | 5 5 | -
+Archipelagore | 4 6 | has:creature+not:human | met: a 6-mana 7/7 that attacks at once and freezes one or two blockers
+Fury | 9 9 | -
+U.S.S. Enterprise-D, Galaxy-Class | 5 7 | creatures, big-creatures, charge-counters, ?proliferate | met: 3 mana, an extra card every turn and in two or three turns a 4/5 vigilant flier
+Cubwarden | 6 7 | has:creature+not:human | met: a 4-mana 3/5 lifelinker that can attack at once and brings two 1/1 lifelinkers
+Arco-Flagellant | 4 6 | sac-outlet, attackers | met: two 3/1 attackers for 5 mana or three for 7, each hard to kill and good to sacrifice
+Elven Raft-Steerer | 4 5 | landfall, lands | met: a 3-mana 3/2 that taps a blocker nearly every turn
+Samut, Voice of Dissent | 8 8 | -
+Kazandu Tuskcaller | 8 8 | -
+Truefire Captain | 6 7 | attackers, tokens, burn | met: a 4-mana 4/3 that grows a small attacker each turn and turns your own damage into damage to the player
+It That Betrays | 2 8 | cheat-into-play | met: an 11/11 on turn five that takes two permanents for your side each attack
+War Oracle | 6 7 | evasion-granting, equipment | met: a 4-mana 4/4 lifelinker that connects every turn
+Ghostblade Eidolon | 4 6 | evasion, big-creatures, enchantments | met: +1/+1 and double strike on a flier or a large body, with a creature left when it dies
+Kithkin Spellduster | 5 6 | sac-outlet, counters | met: a 2/3 flier that comes back each time it dies because the -1/-1 counter is cancelled
+Porcuparrot | 5 7 | has:creature+not:human | met: a 3-mana mutate that can ping any target at once and for 2 after the next mutation

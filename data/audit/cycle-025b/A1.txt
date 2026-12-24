@@ -1,0 +1,88 @@
+P002a | W | sacrifices creatures only once, as it enters; the card wants a death every turn
+P002b | W | one-time devour, not an outlet you can use turn after turn
+P002c | Y | is itself a Food and sacrifices creatures repeatedly to trigger more
+P002d | Y | makes a Food and is a Squirrel
+P002e | Y | makes one or more Squirrels that would get the bonus
+P002f | Y | changeling counts as a Squirrel for the bonus
+C002 | wrong: - | missing: -
+P006a | Y | repeatable surveil puts creatures into the graveyard
+P006b | W | one discard per three noncreature spells is a very slow way to fill it
+P006c | Y | expensive 5/5 with an enters bonus, good to return
+P006d | W | expensive but only a 3/1 when returned; cascade needs casting
+P006e | Y | landcycling finds a needed land and leaves a big creature in the graveyard
+P006f | Y | taps for any color every turn
+C006 | wrong: - | missing: -
+P012a | Y | the Treasure fixes a color and is a token entering
+P012b | Y | an artifact that gives one mana of any color
+P012c | Y | two Food tokens entering draw a card
+P012d | W | one Treasure, and only if the chosen creature dies that turn
+P012e | Y | extra power counts twice on a double striker
+P012f | Y | lasting +2/+2 on a double striker
+C012 | wrong: - | missing: ways to give it evasion or trample; extra mana for the six-mana ability
+P020a | Y | toughness 4 gains a good chunk of life
+P020b | W | toughness 3 is ordinary, so only a small life gain
+P020c | W | a 1/1 token every three turns gains very little life
+P020d | Y | two 3/3 tokens entering gain six life
+C020 | wrong: - | missing: ways to flicker or re-enter creatures; extra mana to reach seven
+P028a | W | scries only once, when it enters
+P028b | Y | scries every turn, though on upkeep
+P028c | Y | fight can kill an opposing creature
+P028d | Y | one-sided damage kills an opposing creature
+C028 | wrong: - | missing: ways to tap it for value, such as granted tap abilities
+P033a | Y | cheap Food that also draws a card when sacrificed
+P033b | Y | makes a Food to sacrifice
+C033 | wrong: - | missing: ways to flicker or replay it to fight again
+P040a | N | has no defender, so it cannot be sacrificed to this
+P040b | N | neither it nor its Saprolings have defender
+P040c | Y | creature with defender that can be sacrificed
+P040d | Y | cheap creature with defender
+P040e | Y | gives a 3/1 token whenever a nontoken defender is sacrificed
+P040f | Y | drains whenever a defender is sacrificed
+C040 | wrong: tokens, sacrifice-fodder | missing: -
+P050a | Y | repeatedly makes Treasures that give any color
+P050b | Y | makes three mana in any colors, at the cost of a creature
+P050c | Y | taps for any color every turn
+P050d | Y | up to two Treasures for missing colors
+P050e | Y | cheap Mutant that triggers the damage ability
+P050f | Y | a Mutant that also makes any color
+C050 | wrong: - | missing: ways to give Mutants, Ninjas and Turtles evasion
+P054a | Y | escaping takes several cards out of the graveyard on my turn
+P054b | Y | flashback takes it out of the graveyard on my turn
+P054c | Y | returns a card from my graveyard to hand on my turn
+P054d | Y | returns a card from my graveyard when it enters
+P054e | Y | mills seven cards and moves a creature out
+P054f | Y | repeatable surveil fills the graveyard
+C054 | wrong: - | missing: -
+P066a | Y | can mill me four cards to find a creature
+P066b | Y | can mill me two cards again and again
+P066c | Y | surveil 2 can put a creature into the graveyard
+P066d | Y | discards a big creature on demand
+P066e | Y | free discard each turn puts a big creature in the graveyard
+P066f | W | discards only when recast from the graveyard, so it must get there first
+C066 | wrong: - | missing: creatures with strong enters abilities
+P073a | Y | aggressive creature that likes attacking and gets the power bonus
+P073b | Y | cheap creature that wants to attack alongside others
+P073c | Y | discover can cast a spell straight from exile
+P073d | W | cast from exile only if I also have a way to discard it
+C073 | wrong: - | missing: creature tokens to attack alongside it
+P082a | Y | eternalize exiles itself from my graveyard
+P082b | Y | flashback makes it leave my graveyard
+P082c | W | a single surveil 1 barely fills the graveyard
+P082d | Y | can discard a card every turn
+P082e | Y | escape removes cards from my graveyard, and can repeat
+P082f | Y | flashback makes it leave my graveyard
+C082 | wrong: - | missing: -
+P109a | W | repeatable, but only returns artifact creatures
+P109b | Y | returns a cheap creature or artifact, triggering the damage
+P109c | Y | delve exiles cards from my graveyard, triggering the damage
+P109d | Y | jump-start leaves the graveyard and gets the discount
+P109e | Y | two cards playable from exile, with the discount
+P109f | Y | gives a card to play from exile when it dies
+C109 | wrong: - | missing: -
+P157a | Y | sacrifices creatures each turn and leaves Food to sacrifice as well
+P157b | Y | a cheap Food that can be sacrificed
+P157c | Y | repeatedly sacrifices artifacts and makes artifact tokens
+P157d | Y | makes a Clue to sacrifice on every attack
+P157e | Y | sacrifices a creature every turn and makes Food
+P157f | Y | sacrifices creatures at will and makes Treasures to sacrifice
+C157 | wrong: - | missing: creatures that leave value behind when they die

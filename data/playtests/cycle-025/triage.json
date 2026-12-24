@@ -1,0 +1,69 @@
+{
+ "run": "cycle-025",
+ "drafts": 12,
+ "findings": 145,
+ "complaints_per_draft": 10.0,
+ "agreed": [
+  {
+   "card": "Triarch Praetorian",
+   "type": "tag",
+   "findings": [
+    {
+     "critic": "C01",
+     "seed": 856006,
+     "pick": 3,
+     "type": "tag",
+     "cards": [
+      "Triarch Praetorian"
+     ],
+     "claim": "\"When this creature enters from a graveyard, you draw two cards\" is a reanimation payoff, but needs are only discard, mill, sac-outlet, blink. Breathless Knight and Archfiend's Vessel ask for reanimation; blink does nothing here, since a flickered creature returns from exile.",
+     "fix": "needs=reanimation needs-=blink",
+     "confidence": "high"
+    },
+    {
+     "critic": "C02",
+     "seed": 224425,
+     "pick": 8,
+     "type": "tag",
+     "cards": [
+      "Triarch Praetorian"
+     ],
+     "claim": "\"When this creature enters from a graveyard, you draw two cards\": I took it to bring back with Claim, Diabolic Servitude and Apprentice Necromancer, but its needs are only discard, mill, sac-outlet and blink. Breathless Knight and Prized Amalgam have the same trigger and do ask for reanimation; Canoptek Tomb Sentinel misses it too.",
+     "fix": "needs+=reanimation",
+     "confidence": "high"
+    }
+   ]
+  },
+  {
+   "card": "Cauldron Haze",
+   "type": "tag",
+   "findings": [
+    {
+     "critic": "C01",
+     "seed": 878345,
+     "pick": 11,
+     "type": "tag",
+     "cards": [
+      "Cauldron Haze"
+     ],
+     "claim": "Persist returns each creature to the battlefield, so enters abilities happen again. Undying Evil and Undying Malice ask for etb for the same effect; this asks only for death triggers and an outlet. Cauldron of Souls has the same hole.",
+     "fix": "needs=etb",
+     "confidence": "high"
+    },
+    {
+     "critic": "C04",
+     "seed": 776179,
+     "pick": 11,
+     "type": "tag",
+     "cards": [
+      "Cauldron Haze"
+     ],
+     "claim": "Gives creatures persist, which returns them to the battlefield, so enters abilities trigger again; it asks only for death triggers and an outlet. Feign Death, the same effect on one creature, does ask for etb. Persist or undying granted to creatures should want enters abilities. Also missing on Cauldron of Souls.",
+     "fix": "needs+=has:creature+etb|death-trigger",
+     "confidence": "high"
+    }
+   ]
+  }
+ ],
+ "rejected": []
+}

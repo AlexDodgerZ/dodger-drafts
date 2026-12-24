@@ -12,7 +12,7 @@ Read `docs/card-evaluation.md` whole (the `mtg-card-evaluation` skill, if it is 
 
 - **Unsupported**: how good the card is in an ordinary deck of its colors that was not built around it.
 - **Supported**: how good it is in a deck that gives it what it wants. If that is no better, both scores are the same.
-- A gap needs a reason: name the need (a tag from `needs` in `data/tags-v1.json`; also `tribe-<type>`, `devotion-<color>`, `card:Card_Name`, `has:type+mv<=N`). An expensive card does not "need ramp"; the engine reads mana value.
+- A gap needs a reason: name the need (a tag from `needs` in `data/tags-v1.json`; also `tribe-<type>`, `devotion-<color>`, `card:Card_Name`, `has:type+mv<=N`). An expensive card does not "need ramp"; the engine reads mana value. A keyword or a card type can be joined to a tag when no plain tag says it: `has:card+madness` (a madness card), `has:creature+not:human` (what a mutate card goes onto), `has:creature+deathtouch`, `has:artifact+creature`. `card:Name` means more copies of that very card, never "cards like it". A creature that costs eight or more may name `cheat-into-play` (a way onto the battlefield without casting it) when that, not just more mana, is what makes it good.
 
 ## Using the references
 

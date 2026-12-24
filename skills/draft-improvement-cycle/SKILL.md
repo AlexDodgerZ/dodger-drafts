@@ -87,6 +87,9 @@ Two readers (Opus) per sheet, each alone: `You are reader M2a. In /path/to/dodge
 - Check Alex's examples after every batch of rules (`node tools/check_examples.mjs`): a rule that contradicts an example is narrowed, the example stands (Station cards were given a want for proliferate; his H.M.S. Bounty example lists only the Whale).
 - Queue the cards a new need reached whose two scores are equal for the second score panel (step 6): the need is the reason a gap may be due.
 
+- Claims only one reader made get a second reading the next cycle: `docs/mechanic-verify-brief.md`, two verifiers on one sheet of the claims with the readers' names left off. Second readers pass most of what they are shown (cycle 025: 125 of 148), so their yes is not enough; adopt the claims that are facts about the mechanic and leave the guesses about play.
+- When a rule would give one of Alex's example cards a tag or need his example lacks, the example stands and the rule skips that card (`!c.example`), and the card goes under "Decisions for Alex" (23 Dec 2026: "feel free to double check with me if any cards that I've tagged are missing a new tag or need that you want to add"). `node tools/example_gaps.mjs` lists such cards.
+
 **Mine the payoffs.** `node tools/payoff_mine.mjs /home/claude/payoffs.md 5` groups the payoff clauses in card text ("whenever you ...", "for each ...", "as long as you ...") and lists the groups whose cards carry no need. In cycle 024 only 38 groups of five or more cards had none, so expect a few small rules from it, not a vocabulary: most explicit payoffs are already read.
 
 ### 2b. Audit the pairings

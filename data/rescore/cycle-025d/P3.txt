@@ -1,0 +1,113 @@
+# mtg-design-principles loaded with the Skill tool (anthropic-skills:mtg-design-principles), section 3 used as the method; docs/card-evaluation.md read whole
+Mythos of Illuna | 6 6 | -
+Firefiend Elemental | 3 3 | -
+Knight Luminary | 4 5 | etb, tokens | met: a two-mana warp that leaves a 1/1, then a four-mana 3/2 that leaves another, each body fed to a go-wide or flicker deck
+Bolrac-Clan Basher | 4 4 | -
+Iroas's Champion | 5 6 | equipment, heroic | met: a 3-mana double striker carrying +2/+2, so it hits for 8 a turn
+Ulamog's Dreadsire | 6 8 | cheat-into-play | met: a 10/10 on turn five that makes another 10/10 every turn
+Ancient Silver Dragon | 7 8 | cheat-into-play | met: an 8/8 flier in play early that draws about ten cards on its first hit
+Invasion of Zendikar // Awakened Skyclave | 5 6 | attackers | met: four mana for two lands, and early attackers flip it into a 4/4 vigilance haste land
+Knight of Cliffhaven | 5 5 | -
+Run Ashore | 4 4 | -
+Behold the Sinister Six! | 2 7 | has:creature+mv>=4, mill, discard | met: seven mana, return four or five good creatures from a filled graveyard to the battlefield
+Skarrg Goliath | 5 5 | -
+Regal Leosaur | 4 6 | has:creature+not:human, tokens | met: a 3-mana mutation that gives a wide board +2/+1 the turn it lands, or a 2-mana 2/2
+Null Champion | 3 3 | -
+Village Messenger // Moonrise Intruder | 3 4 | flash, tribe-werewolf | met: a one-mana haste creature that flips to a 2/2 menace on the turn you pass with flash cards up
+Epic Confrontation | 5 5 | -
+Marisi's Twinclaws | 5 6 | equipment, counter-giver | met: a 4-mana double striker whose power is raised to 4, hitting for 8
+Glowstone Recluse | 4 5 | has:creature+not:human | met: four mana, a creature already in play gains reach and two +1/+1 counters and attacks at once
+Llanowar Mentor | 4 6 | discard, has:card+madness, has:card+flashback | met: a one-drop that turns lands, flashback and madness cards into a mana Elf every turn
+Outland Colossus | 6 6 | -
+U.S.S. Enterprise-D, Galaxy-Class | 4 7 | creatures, has:proliferate, big-creatures | met: a 3-mana artifact that plays an extra card each turn and soon is a 4/5 flying vigilance attacker
+Invasion of Ergamon // Truga Cliffcharger | 4 5 | attackers, has:card+flashback | met: two mana for a Treasure and a rummage that fills the graveyard, then attackers turn it into a trampler that draws
+Gatstaf Arsonists // Gatstaf Ravagers | 3 4 | flash, tribe-werewolf | met: a five-mana 5/4 that becomes a 6/5 menace on a turn passed with flash cards up
+Cut Short | 5 6 | creatures, tokens | met: a one- or two-mana instant that kills an attacker
+Reckless Waif // Merciless Predator | 4 5 | flash, tribe-werewolf | met: a one-drop that is a 3/2 from turn two when the opponent stumbles or you pass with flash cards
+Ill-Tempered Loner // Howlpack Avenger | 6 7 | self-damage, day-night | met: a 4-mana 3/3 that turns each fight or ping on your own creatures into damage to any target
+Germinating Wurm | 4 4 | -
+Invasion of Fiora // Marchesa, Resolute Monarch | 7 7 | -
+Scrapper Champion | 4 5 | energy, equipment | met: a 4-mana double striker that grows on every attack
+Daybreak Ranger // Nightfall Predator | 5 6 | flash, tribe-werewolf | met: a 3-mana creature that flips on a turn passed with flash and then fights a creature every turn for one mana
+Murmuring Volume | 3 4 | discard, has:card+madness, has:card+flashback | met: a mana rock that turns flashback and madness cards into new cards every turn
+Endurance | 6 6 | -
+Gather the Townsfolk | 3 4 | tokens | met: two bodies for two mana that carry team pumps and feed sacrifice outlets
+Cry of Contrition | 3 4 | sac-outlet | met: one mana, the opponent discards two cards, the second when you sacrifice the haunted creature
+Myojin of Seeing Winds | 3 6 | cheat-into-play, ramp | met: ten mana cast on ramp for an indestructible body that draws ten or more cards
+Casey Jones, Asphalt Hooligan | 5 6 | equipment, heroic | met: a 3-mana double striker with +2/+2, and four spare mana doubles it again for a kill
+Treacherous Pit-Dweller | 5 7 | sac-outlet, counter-giver | met: a two-mana 4/3 that, with a +1/+1 counter on it, never comes back for the opponent, or is sacrificed while it is stolen from them
+Annex Sentry | 6 6 | -
+Afflicted Deserter // Werewolf Ransacker | 3 4 | flash, tribe-werewolf | met: a four-mana creature that flips to a 5/4 on a turn passed with flash and may smash an artifact
+Ulvenwald Mystics // Ulvenwald Primordials | 4 5 | flash, tribe-werewolf | met: a 4-mana 3/3 that flips to a 5/5 with one-mana regeneration on a turn passed with flash
+Mist Intruder | 3 4 | ?processors that spend exiled cards | met: a two-mana flier that feeds an exiled card to a processor each hit
+Steel Seraph | 7 7 | -
+Invasion of Kylem // Valor's Reach Tag Team | 4 6 | attackers, tokens | met: four mana that lets two attackers defeat it at once and leaves two 3/2 Warriors that grow beside other tokens
+Goblin Vandal | 2 2 | -
+Earth Rumble | 5 5 | -
+Chelonian Tackle | 4 5 | big-creatures | met: a 3-mana removal spell that kills nearly anything while the creature with 4 power survives
+Quicksilver, Speedster | 6 7 | equipment, counter-giver, flash | met: a 5-mana flash haste double striker that hits for 10 or more with an Equipment, then lets you cast on their turn
+Tidal Kraken | 5 5 | -
+Apex Witchstalker | 5 5 | -
+Nath's Elite | 3 5 | has:creature+deathtouch, evasion, attackers | met: five mana, attack with the team while every blocker has to go to the Elf
+Stain the Mind | 1 1 | -
+Dirge Bat | 6 8 | has:creature+not:human | met: six mana at instant speed, destroy a creature and turn a creature in play into a flier that can attack
+Aven Riftwatcher | 4 5 | etb, blink, lifegain | met: a 3-mana 2/3 flier that gains 4 life and sets off lifegain payoffs twice
+Empyrial Archangel | 8 8 | -
+Skeletal Wurm | 4 4 | -
+Take Possession | 6 6 | -
+Student of Warfare | 8 8 | -
+Culling Drone | 2 3 | ?processors that spend exiled cards | met: a two-mana 2/2 whose hits feed exiled cards to processors
+Blighted Blackthorn | 4 5 | minus-counters, sacrifice-fodder, has:creature+persist | met: a 5-mana 3/7 that draws a card on entry and each attack by shrinking a token
+Nova Hellkite | 8 8 | -
+Shriekmaw | 8 8 | -
+Eldrazi Devastator | 4 5 | cheat-into-play, colorless-mana | met: an 8/9 trampler down several turns early
+Sinister Gnarlbark | 5 7 | tokens, sacrifice-fodder, minus-counters | met: a three-mana wall that draws a card every turn while tokens take the -1/-1 counters
+Aethersnipe | 5 6 | etb, blink | met: three mana to bounce, or a 4/4 whose bounce is used again and again
+Bridgeworks Battle // Tanglespan Bridgeworks | 5 5 | -
+Invasion of Kamigawa // Rooftop Saboteurs | 4 5 | attackers, evasion | met: four mana to freeze a blocker for a turn or two, then attackers turn it into a flier that draws a card each hit
+Primal Might | 6 6 | -
+Akroma, Angel of Wrath | 8 9 | cheat-into-play | met: a 6/6 flying, trampling, hasty attacker in play far ahead of eight mana
+Solitary Hunter // One of the Pack | 3 4 | flash, tribe-werewolf | met: a 4-mana 3/4 that becomes a 5/6 on a turn passed with flash
+Void Winnower | 6 8 | cheat-into-play | met: an 11/9 in play early that stops half of the opponent's spells and blockers
+Shrewd Storyteller | 5 6 | taps-own, evasion, vehicles | met: a 3-mana 3/3 that puts a +1/+1 counter on something every turn because it taps safely
+Shattering Spree | 1 1 | -
+Arcbound Bruiser | 2 5 | has:artifact+creature | met: a 5-mana 3/3 whose three counters move to another artifact creature when it dies, so removal gains nothing
+Scab-Clan Berserker | 4 5 | evasion-granting | met: a 3-mana haste creature that connects on turn three, becomes a 3/3 and punishes each noncreature spell
+Ashen Rider | 8 9 | cheat-into-play, sac-outlet, blink | met: a 5/5 flier in play early that exiles the best permanent when it comes and again when it goes
+Notorious Assassin | 5 7 | discard, has:card+madness, has:card+flashback | met: a creature that kills something each turn by discarding flashback, madness or spare cards
+Skywatcher Adept | 5 5 | -
+Accorder Paladin | 4 6 | attackers, tokens | met: a two-mana 3/1 that gives two or three other attackers +1/+0 each turn
+Curse of the Werefox | 5 5 | -
+Progenitus | 4 8 | cheat-into-play, five-color | met: an unblockable, untouchable 10/10 in play that ends the game in two attacks
+Emrakul, the Exigent Doom | 6 8 | cheat-into-play, ramp | met: a 12/12 flying trampler with ward on about turn six, from its own extra mana and ramp or a cheat effect
+Sphinx Sovereign | 7 7 | -
+Inner-Flame Acolyte | 3 4 | has:creature+mv>=4, etb, tribe-elemental | met: one mana to give a big creature haste and +2/+0, or a 2/2 that attacks for four at once
+Hunt the Weak | 4 4 | -
+Esika's Chariot | 9 9 | -
+Nimraiser Paladin | 4 6 | has:creature+mv<=3, poison | met: a 5-mana 4/4 that returns a good cheap creature and brings the opponent two poison nearer to ten
+U.S.S. Enterprise-A, Free Spirit | 7 8 | tokens, creatures, has:proliferate | met: five mana for three bodies that, with other creatures, make it a 5/5 flying lifelinker within a turn or two
+Undercity Uprising | 4 5 | tokens, attackers | met: four mana, a token kills any creature in a fight and the rest of the team attacks with deathtouch
+Rust Goliath | 4 5 | cheat-into-play, ramp, artifacts | met: a five-mana 3/5 reach trampler that is a 10/10 later or when returned from the graveyard whole
+Legerdemain | 5 7 | has:creature+mv<=2, artifact-tokens, tokens | met: four mana to swap a token for the opponent's best creature
+Broken Ambitions | 3 3 | -
+Ulrich of the Krallenhorde // Ulrich, Uncontested Alpha | 7 8 | flash, tribe-werewolf | met: a 5-mana 4/4 with +4/+4 on entry that flips on a turn passed with flash and fights as a 6/6
+Halimar Wavewatch | 3 4 | has:proliferate | met: a two-mana wall that proliferate and spare mana carry to a 6/6
+Weed Strangle | 4 5 | ?ways to win a clash: high mana values and top-of-library setup | met: five mana, destroy a creature and gain about four life
+Ridgetop Raptor | 3 5 | equipment, heroic, counter-giver | met: a 4-mana double striker wearing +2/+1, hitting for 8 a turn
+Hooded Brawler | 4 5 | untap, has:creature+vigilance | met: a 3-mana creature that attacks as a 5/4 every turn because it is untapped again
+Archetype of Endurance | 4 5 | big-creatures, auras | met: a 6/5 for eight that keeps a board of big or enchanted creatures safe from all targeted removal
+Deceit | 7 7 | -
+Bolas's Citadel | 3 7 | top-manipulation, lifegain, pays-life | met: six mana, then two or three extra cards cast free from the top each turn, paid for by gained life
+Aerie Ouphes | 4 5 | sac-outlet, counter-giver | met: a 5-mana body that trades twice and shoots down two fliers, reset by a +1/+1 counter
+Vengeful Possession | 3 6 | sac-outlet | met: three mana, take the best blocker, hit with it, sacrifice it for value: removal with damage
+Fathom Feeder | 5 6 | ?processors that spend exiled cards | met: a two-mana deathtouch body that draws in the late game and stocks exile for processors
+Living Inferno | 6 7 | counter-giver | met: an eight-mana 8/5 that wipes several small creatures each turn, its toughness raised so it lives
+Sawtusk Demolisher | 6 7 | has:creature+not:human | met: four mana, a small creature becomes a 6/6 trampler that attacks at once and swaps away their best noncreature permanent
+Thawbringer | 3 4 | graveyard, sac-outlet | met: a three-mana 4/2 that puts two useful cards into the graveyard
+Bushwhack | 6 6 | -
+Defender en-Vec | 2 2 | -
+Frozen Aether | 2 2 | -
+Crack in Time | 6 7 | blink, has:proliferate | met: four mana, exile a creature each turn for three turns, and proliferate or flicker stretches the time
+Meeting of Minds | 4 5 | creatures, tokens | met: an instant draw-two for one or two mana with tokens tapped to help
+Spirit of the Night | 7 8 | cheat-into-play | met: a 6/5 flying haste trampler with first strike in play far ahead of nine mana
+Absolver Thrull | 2 3 | sac-outlet, blink | met: a 4-mana 2/3 that destroys an enchantment on entry and again when flickered or sacrificed
