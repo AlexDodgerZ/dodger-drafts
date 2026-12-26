@@ -56,3 +56,7 @@ guardrail does not ship, and whether a run across different themes of one deck i
 to so many themes (artifacts, discard, graveyard, unearth) that it is dealt in one draft in ten either way.
 
 **To turn it on or off.** `wholeRun: { startRate: 0.5, run: 1, any: true }` (`overrides.json` in this folder) or `any: false`.
+
+**Closed, 25 Dec 2026.** Asked whether a run across different themes of one deck (graveyard, Zombies, graveyard) is the
+pattern he does not want, Alex said: "No that pattern is good, we should have some amount of that". The setting stays
+off, critics no longer report such a run, and the simulator keeps printing the figure for reference.

@@ -259,7 +259,9 @@
     "coin-flip": "Cards that flip coins, for a card that rewards a flip won or lost or changes how flips come out (Krark's Thumb, Okaun, Tavern Scoundrel).",
     "cast-from-graveyard": "Spells cast from your graveyard, for \"whenever you cast a spell from your graveyard\", \"from anywhere other than your hand\" and \"whenever one or more cards leave your graveyard\".",
     "big-tokens": "A creature token worth copying, for populate and \"create a token that's a copy of target token you control\".",
-    "cheat-into-play": "A way onto the battlefield without being cast, for creatures that cost eight or more."
+    "cheat-into-play": "A way onto the battlefield without being cast, for creatures that cost eight or more.",
+    "creature-types": "Creatures of many different creature types (the Federation cards count the types among your creatures; five is the usual mark). Computed: the count is the number of different creature types in the deck, and a creature with two or more types is what brings it up.",
+    "devotion-any": "Devotion to whichever one color the deck is heaviest in (Nykthos, Shrine to Nyx). Computed like the devotion-<color> needs: colored permanents of the deck's strongest color."
   },
   "computed": {
     "spells (is)": "Type line contains Instant or Sorcery.",
@@ -290,7 +292,8 @@
       "scry",
       "venture",
       "x-spells"
-    ]
+    ],
+    "creature-types (need)": "Text counts \"creature types among creatures you control\". Support is the number of different creature types among the deck's creatures (Borg left out, as the cards say)."
   },
   "parents": {
     "removal": "interaction",
@@ -569,6 +572,7 @@
     "coin-flip": "two taggers, cycle 023 (Breeches, the Blastmaker): \"like with like, since cards that fix or reward flips ask for it\"",
     "cast-from-graveyard": "mechanic sweep, cycle 024: three readers on Flashback, Escape and Jump-start (\"cast-from-exile names only the exile half\")",
     "big-tokens": "mechanic sweep, cycle 024: both readers of Populate (\"a creature token worth copying\")",
-    "cheat-into-play": "score panel, cycle 024: three panelists on Blightsteel Colossus (\"ways to put a creature onto the battlefield without casting it\")"
+    "cheat-into-play": "score panel, cycle 024: three panelists on Blightsteel Colossus (\"ways to put a creature onto the battlefield without casting it\")",
+    "creature-types": "cycle 026: the mechanic sweep of cycle 024 (three askers), then two score panels on Sarek, Federation Ambassador"
   }
 }

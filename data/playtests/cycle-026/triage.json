@@ -1,0 +1,39 @@
+{
+ "run": "cycle-026",
+ "drafts": 12,
+ "findings": 168,
+ "complaints_per_draft": 11.083333333333334,
+ "agreed": [
+  {
+   "card": "Mirror Entity",
+   "type": "score",
+   "findings": [
+    {
+     "critic": "C01",
+     "seed": 430157,
+     "pick": 5,
+     "type": "score",
+     "cards": [
+      "Mirror Entity"
+     ],
+     "claim": "5 to 6 is too low for '{X}: Until end of turn, creatures you control have base power and toughness X/X'. With any three creatures it turns all spare mana into a lethal attack every turn, and it asks only for creatures, which every deck has. The same draft's Earthshaker Giant does this once, for six mana, at 7 to 8.",
+     "fix": "pu=6 ps=8 needs=creatures",
+     "confidence": "high"
+    },
+    {
+     "critic": "C06",
+     "seed": 169501,
+     "pick": 3,
+     "type": "score",
+     "cards": [
+      "Mirror Entity"
+     ],
+     "claim": "5 to 6 is far too low for this rare. '{X}: creatures you control have base power and toughness X/X' at no tap cost wins the game by itself with any three creatures and spare mana, and it is a 3-mana play. It sits below Gingerbread Hunter (7) and level with Nameless Inversion.",
+     "fix": "pu=6 ps=8",
+     "confidence": "high"
+    }
+   ]
+  }
+ ],
+ "rejected": []
+}

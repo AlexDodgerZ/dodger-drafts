@@ -17,7 +17,7 @@ const args = process.argv.slice(2);
 const opt = (name, d) => { const i = args.indexOf("--" + name); return i >= 0 ? args.splice(i, 2)[1] : d; };
 const run = opt("run", "adhoc"), why = opt("why", "");
 const [cmd, a1, a2] = args;
-if (!cmd || !a1) { console.error("usage: playtest.mjs start|pick|show|reveal SEED [A|B|C] [--run NAME] [--why TEXT]  |  playtest.mjs log LOGSTRING"); process.exit(2); }
+if (!cmd || !a1) { console.error("usage: playtest.mjs start|pick|show|reveal|bench SEED [A|B|C | 'Card; Card'] [--run NAME] [--why TEXT]  |  playtest.mjs log LOGSTRING"); process.exit(2); }
 
 // Preparing 30,000 cards takes half a minute, and a critic calls this tool some thirty times: keep the prepared list
 // beside the data, keyed by the card file and the engine, and reuse it while neither has changed.
@@ -77,6 +77,22 @@ if (cmd === "pick") {
   state.picks.push(i); state.why.push(why);
 }
 
+// The sideboard (cycle 026; Alex drafts this way on the site): `bench SEED "Card; Card"` names the cards of the pool that sit
+// in the sideboard from the next offer on, until bench is called again ("" brings everything back). The offer on the table
+// is dealt again for the main deck that is left.
+if (cmd === "bench") {
+  if (state.picks.length >= 12) { console.error("draft is already complete"); process.exit(2); }
+  (state.bench ||= {})[state.picks.length] = (a2 || "").split(";").map((x) => x.trim()).filter(Boolean);
+  fs.writeFileSync(file, JSON.stringify(state));
+}
+let curBench = [];
+const applyBench = (st, n) => {
+  if (state.bench && state.bench[n]) curBench = state.bench[n];
+  const unknown = curBench.filter((x) => !st.pool.some((c) => c.name === x || c.name.split(" // ")[0] === x));
+  if (unknown.length && n === state.picks.length) console.log(`NOTE: not in your pool, so not benched: ${unknown.join("; ")}`);
+  st.bench = new Set(st.pool.filter((c) => curBench.includes(c.name) || curBench.includes(c.name.split(" // ")[0])).map((c) => c.id));
+};
+
 // Replay the draft up to the current pick. The engine is deterministic for a seed, but only for one version of the engine
 // and card data, so each pick also records the card names that were actually offered; a mismatch means the version changed.
 const st = createDraft(cards, seed);
@@ -84,6 +100,7 @@ const seen = [];
 let drift = false;
 state.offered ||= [];
 state.picks.forEach((i, n) => {
+  applyBench(st, n);
   const offer = nextOffer(st);
   const names = offer.bundles.map((b) => b.cards.map((c) => c.name));
   if (state.offered[n]) { if (JSON.stringify(state.offered[n]) !== JSON.stringify(names)) drift = true; }
@@ -123,8 +140,9 @@ if (cmd === "reveal") {
   printPool();
   console.log(`\nDraft complete. Write your blind notes first, then run: node tools/playtest.mjs reveal ${seed} --run ${run}`);
 } else {
+  applyBench(st, state.picks.length);
   const offer = nextOffer(st);
-  console.log(`Seed ${seed} — pick ${st.pick + 1} of 12. Take one bundle of three cards.`);
+  console.log(`Seed ${seed} — pick ${st.pick + 1} of 12. Take one bundle of three cards.` + (st.bench.size ? ` (Dealt for your main deck; in the sideboard: ${st.pool.filter((c) => st.bench.has(c.id)).map((c) => c.name).join("; ")})` : ""));
   offer.bundles.forEach((b, k) => { console.log(`\nBundle ${"ABC"[k]}`); b.cards.forEach((c, j) => console.log(blind(c, j + 1))); });
   printPool();
   console.log(`\nNext: node tools/playtest.mjs pick ${seed} A|B|C --run ${run} --why "one line"`);

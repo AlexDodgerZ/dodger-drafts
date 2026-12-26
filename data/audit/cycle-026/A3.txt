@@ -1,0 +1,366 @@
+P001a | W | an artifact to emerge from, but mana value 1 barely reduces the cost
+P001b | Y | three-mana artifact creature that has done its job is ideal emerge fodder
+P001c | N | not an artifact; emerge here only sacrifices artifacts
+P001d | N | not an artifact, so its enters ability does nothing for this card
+C001 | wrong: has:creature+etb | missing: artifacts with a higher mana value that are fine to sacrifice
+P002a | W | card on hit, but it is Equipment that grants its own evasion already
+P002b | W | big hit trigger, but it already flies
+P002c | W | an early attacker, but it already flies
+P002d | Y | ground attacker that gains flying when the Vehicle attacks
+C002 | wrong: - | missing: -
+P003a | Y | one-mana instant makes a second spell easy
+P003b | Y | one-mana instant makes a second spell easy
+P003c | Y | mills three on entering, likely hitting a cheap permanent
+P003d | Y | surveil 2 can bin a cheap permanent to return
+P003e | W | a two-drop that can channel into the graveyard, but for six mana
+P003f | Y | cheap repeatable discard outlet, and a cheap permanent itself
+C003 | wrong: - | missing: -
+P004a | Y | makes a Blood token
+P004b | Y | makes a Blood token
+P004c | W | huge hit trigger, but already flies and tramples
+P004d | W | hit trigger helped by removing a blocker, but it already has fear
+C004 | wrong: - | missing: -
+P005a | N | puts time counters on an exiled card, not a permanent you control
+P005b | N | time counters sit on a card in exile, not on a permanent
+P005c | Y | any color for a three-color card
+P005d | W | gives only red of the three colors needed
+C005 | wrong: - | missing: permanents that carry time counters (vanishing, impending); a wide board of attackers
+P006a | W | X spell, but mana past three does nothing
+P006b | Y | X spell that uses any amount of green mana
+P006c | W | three mana for one turn of a 5/5 is a small sink
+P006d | W | very expensive, but needs colorless mana the enchantment cannot make
+C006 | wrong: - | missing: card draw to refill the hand it exiles
+P007a | Y | white creature, cheaper and brings a token
+P007b | Y | white creature, and its pump likes the tokens
+C007 | wrong: - | missing: payoffs for a wide board of tokens
+P008a | Y | repeatable mill can put it in the graveyard for jump-start
+P008b | W | surveil 1 once is very little
+P008c | Y | Blood tokens discard cards, adding to the life gained
+P008d | Y | repeatable discard the same turn adds life
+P008e | Y | good discard since it casts from the graveyard
+P008f | Y | good discard with a graveyard ability
+C008 | wrong: - | missing: -
+P009a | Y | makes Fungus tokens to sacrifice, especially with mill
+P009b | Y | repeatable token maker for the sacrifice cost
+P009c | Y | big body with an enters ability worth returning
+P009d | Y | big flying trampler worth returning
+P009e | Y | sacrificing it drains three from each player
+P009f | Y | leaves a Horror when sacrificed
+C009 | wrong: - | missing: -
+P010a | W | makes artifact tokens only when casting Phyrexians or artifact creatures
+P010b | Y | sacrifice it, then sacrifice the Treasure
+P010c | Y | leaves a counter when sacrificed
+P010d | Y | cheap fodder that shrinks a creature
+P010e | Y | drains each time a creature is sacrificed
+P010f | Y | gains charge counters from each sacrificed creature
+C010 | wrong: - | missing: temporary steal effects to sacrifice the creature
+P011a | Y | cheap creature with defender
+P011b | Y | one-mana creature with defender
+P011c | Y | X spell uses all the extra mana
+P011d | W | deathtouch only needs one activation, so it uses little mana
+C011 | wrong: - | missing: -
+P012a | Y | it is a Hero
+P012b | Y | it is a Soldier
+C012 | wrong: - | missing: -
+P013a | Y | makes an Otter each turn to sacrifice
+P013b | Y | cheap token, twice
+P013c | W | rewards deaths for one turn only
+P013d | Y | one damage for each creature sacrificed
+C013 | wrong: - | missing: temporary steal effects to sacrifice the creature
+P014a | Y | mills six toward threshold
+P014b | Y | mills three toward threshold
+P014c | Y | repeatable discard fills the graveyard
+P014d | W | one explore puts at most one card there
+C014 | wrong: - | missing: expensive spells or mana sinks; lands that tap for more than one mana
+P015a | Y | daybound card that gains from night too
+P015b | Y | daybound card that can also be cast on the opponent's turn
+P015c | Y | instant lets you pass your turn without casting
+P015d | Y | instant lets you pass your turn without casting
+C015 | wrong: - | missing: -
+P016a | Y | returns a creature to the library when sacrificed
+P016b | Y | fetches lands when sacrificed
+P016c | Y | Treasure when a creature is sacrificed
+P016d | Y | extra damage for each creature sacrificed
+P016e | W | evoked body can be sacrificed first, but it is one creature
+P016f | Y | several tokens to sacrifice, each untapping it
+C016 | wrong: - | missing: temporary steal effects to sacrifice the creature
+P017a | Y | instant, draws a card
+P017b | Y | cheap sorcery, draws a card
+C017 | wrong: - | missing: -
+P018a | Y | two-mana Spirit to return
+P018b | Y | three-mana Spirit to return
+P018c | Y | sacrificing it to pay the cost triggers soulshift
+P018d | Y | exploits it for soulshift and a Zombie
+C018 | wrong: - | missing: -
+P019a | Y | kills a creature, convoke leaves mana for the same turn
+P019b | W | kills, but five mana makes the same turn very late
+P019c | Y | repeatable sacrifice in combat before casting it
+P019d | Y | sacrifices a creature or kills one the same turn
+C019 | wrong: - | missing: -
+P020a | Y | artifact card, and its equip cost discards others
+P020b | N | not an artifact card; its token never counts in the graveyard
+P020c | Y | Aura that lands in the graveyard with its creature
+P020d | W | enchantment, but stays on a land unless milled
+P020e | Y | artifact that mills you every turn
+P020f | Y | puts three or more cards into the graveyard
+C020 | wrong: - | missing: discard outlets; artifacts that sacrifice themselves
+P121a | Y | two artifact creatures enter at once
+P121b | Y | two artifacts entering from one cheap card
+P121c | N | not an artifact and puts none onto the battlefield
+P121d | Y | an artifact entering, helped by the Golem
+P121e | N | Humans are not artifacts
+P121f | N | Spirits are not artifacts, and she makes them only on deaths
+C121 | wrong: tokens | missing: ways to flicker it for another Golem; cheap artifacts
+P122a | W | gets counters only after exiling opposing cards
+P122b | Y | energy counter to proliferate for more taps
+C122 | wrong: - | missing: -
+P123a | Y | cheap attacker with extort makes them lose life
+P123b | N | drain works only with a Liliana planeswalker
+C123 | wrong: - | missing: -
+P124a | Y | makes a Food each turn
+P124b | Y | makes a Food and is a Food
+P124c | Y | repeatedly puts cards into the graveyard
+P124d | Y | cheap surveil 2 and goes there itself
+P124e | W | mills only when other Insects die
+P124f | Y | repeatable discard fills the graveyard
+C124 | wrong: - | missing: -
+P125a | Y | gains life on demand by sacrificing, also fills the graveyard
+P125b | Y | lifelink every attack
+P125c | Y | discards a creature at any time to return
+P125d | Y | discards three cards, including creatures
+P125e | Y | mills three
+P125f | Y | can mill you a lot each turn
+C125 | wrong: - | missing: -
+P126a | Y | Treasure gives the missing color for the turn it is cast
+P126b | W | gives only red of the three colors
+P126c | Y | a Construct to put in
+P126d | Y | a Robot to put in
+P126e | W | a Vehicle, but too cheap to be worth putting in free
+P126f | Y | seven-mana Vehicle put in for free
+C126 | wrong: - | missing: expensive Vehicles, Constructs and Robots; ways to empty the opponent's hand
+P127a | Y | menace and no damage help it hit for renown
+P127b | Y | menace helps its strong hit trigger
+C127 | wrong: - | missing: creatures that attack; red and white mana symbols for devotion
+P128a | Y | bigger with menace, so more Blood
+P128b | W | clears blockers for one turn only
+P128c | W | Incubator is an artifact token, but it cannot sacrifice itself
+P128d | Y | can make a Clue to sacrifice
+P128e | Y | noncreature artifact that sacrifices itself
+P128f | Y | noncreature artifact that sacrifices itself
+C128 | wrong: - | missing: ways to sacrifice artifacts
+P129a | W | one Treasure, only after it dies
+P129b | Y | any color every turn
+P129c | Y | any color once, enough for a one-time ability
+P129d | Y | any color every turn
+P129e | Y | Scion gives the colorless mana
+P129f | Y | taps for colorless every turn
+C129 | wrong: - | missing: -
+P130a | Y | changeling is a Lhurgoyf and gets trample
+P130b | Y | changeling is a Lhurgoyf and gets trample
+P130c | Y | rewards the same lone attacker
+P130d | Y | attacks alone and discards into the graveyard
+P130e | Y | mills two cards
+P130f | W | one card in the graveyard if cycled
+C130 | wrong: - | missing: evasive creatures to attack alone; different card types in graveyards
+P131a | Y | Treasure each attack can leave the battlefield on demand
+P131b | Y | Lander tokens sacrifice themselves
+P131c | Y | sacrifices an artifact or creature every turn
+P131d | W | sacrifices only after it connects
+C131 | wrong: - | missing: -
+P132a | Y | brings back the discarded creature
+P132b | Y | brings back the discarded creature
+P132c | Y | a creature card to discard
+P132d | Y | a creature card to discard
+P132e | Y | discarded creature that can return later
+P132f | Y | discarded creature that buys itself back
+C132 | wrong: - | missing: expensive creatures worth reanimating
+P133a | Y | cheap flying Detective
+P133b | Y | changeling is a Detective
+P133c | W | draws only while attacking with total power ten
+P133d | Y | draws several cards in one turn
+C133 | wrong: - | missing: -
+P134a | Y | cheap Dragon
+P134b | W | Dragon token only after paying six twice
+C134 | wrong: - | missing: ways to damage your own Dragons, such as sweepers and fight spells
+P135a | Y | puts it onto the battlefield from hand
+P135b | W | hits it only on a roll of eight
+C135 | wrong: - | missing: mana ramp
+P136a | Y | cheap enchantment that triggers constellation
+P136b | Y | cheap enchantment that triggers constellation
+P136c | Y | another counter each time it is flickered
+P136d | Y | another card each time it is flickered
+C136 | wrong: - | missing: -
+P137a | Y | opponent draws two more each turn
+P137b | W | one card for each player, once
+P137c | W | plain body that is not an especially good attacker
+P137d | Y | hasty attacker pressures their life
+C137 | wrong: - | missing: life gain to offset the damage to you
+P138a | Y | cheap enters ability to replay, with flash
+P138b | W | six mana, so hardly anything can return it
+P138c | Y | changeling is a Frog and makes mana
+P138d | Y | a Frog that makes mana
+P138e | Y | two-drop with an enters ability to replay
+P138f | Y | two-drop that gains life each time
+C138 | wrong: - | missing: cheap creatures to return
+P139a | N | damaging it makes you sacrifice permanents, the opposite of what you want
+P139b | N | damaging it makes you sacrifice permanents, the opposite of what you want
+P139c | W | two bodies, but the Demon is not something to give up
+P139d | Y | leaves a token, so two cheap permanents to sacrifice
+P139e | W | makes tokens only when Spirits get targeted
+P139f | Y | cheap body that leaves value when sacrificed
+C139 | wrong: self-damage | missing: ways to make it hard to block
+P140a | W | one extra Goblin for one turn
+P140b | Y | lasting power means an extra Goblin every attack
+P140c | N | counters go only on itself
+P140d | N | one counter, only on itself
+C140 | wrong: - | missing: haste or evasion so a small body can attack; payoffs for Goblins or many tokens
+P141a | Y | 3/3 flying token to populate
+P141b | W | 3/3 token only if it gets damaged
+P141c | Y | leaves two counters to proliferate
+P141d | Y | gathers counters to proliferate
+P141e | Y | any color for a three-color card
+P141f | W | Treasure only after a creature connects
+C141 | wrong: - | missing: flicker to reuse fabricate
+P142a | W | sacrifices one creature, once
+P142b | W | needs another legendary creature to sacrifice
+P142c | Y | steady Servo tokens
+P142d | Y | Goblin on many attacks
+P142e | Y | sweeper kills several creatures at once
+P142f | Y | sweeper kills several creatures at once
+C142 | wrong: - | missing: -
+P143a | Y | extra land drop and lands to play
+P143b | Y | extra lands from hand every turn
+C143 | wrong: - | missing: -
+P144a | Y | planeswalker that gets the Cadet ability
+P144b | Y | planeswalker that gets the Cadet ability
+C144 | wrong: - | missing: proliferate or other ways to add loyalty
+P145a | Y | artifact creature, fine to return
+P145b | Y | sacrifices itself, so good to return
+P145c | Y | discards an artifact for free
+P145d | Y | repeatable looting can discard an artifact
+P145e | Y | exploits him for the dies ability
+P145f | N | sacrifices only Scarecrows
+C145 | wrong: - | missing: artifacts that sacrifice themselves; flicker to reuse the return
+P146a | Y | cheap noncreature spell
+P146b | Y | one-mana noncreature spell
+P146c | Y | pump again each flicker, and a noncreature spell
+P146d | Y | draws a card each flicker, and a noncreature spell
+C146 | wrong: - | missing: -
+P147a | Y | a Detective
+P147b | Y | changeling is a Detective
+P147c | Y | cycling gives the second draw cheaply
+P147d | Y | draws two
+C147 | wrong: - | missing: tokens such as Clues and Treasures to reach ten permanents
+P148a | Y | a Zombie
+P148b | W | Zombie token only if it dies with three power
+P148e | W | one discard, five mana, from the graveyard
+P148f | Y | free discard outlet at any time
+C148 | wrong: - | missing: other snow creatures
+P149a | W | equip targets him, but copies just move the one Equipment
+P149b | W | equip targets him, but copies just move the one Equipment
+P149c | N | copied equip only moves it, and the damage ability would hurt him
+P149d | Y | copied pump gives the other creatures +3/+0
+C149 | wrong: equipment | missing: abilities that pump or give keywords to a target creature; a wide board of creatures
+P150a | Y | dies for a Spirit and a new creature
+P150b | Y | dies for an Elf and a new creature
+P150c | N | sacrifices only Foods
+P150d | Y | cheap repeatable sacrifice that also draws
+C150 | wrong: - | missing: -
+P151a | Y | flier gets in unblocked for sneak
+P151b | W | menace only with four creature cards in the graveyard
+P151c | Y | flier gets in unblocked for sneak
+P151d | Y | flier with an enters ability worth recasting
+P151e | N | its enters ability is a drawback you would not repeat
+P151f | W | enters ability is situational and costs five to repeat
+C151 | wrong: - | missing: creatures with trample or first strike for the deathtouch
+P152a | Y | a Rogue
+P152b | Y | a Rogue
+P152c | W | crime only if you give deathtouch to an opposing creature
+P152d | Y | repeatedly targets opposing creatures
+C152 | wrong: - | missing: -
+P153a | Y | choosing a mode is a dilemma
+P153b | Y | choosing a mode is a dilemma
+P153c | W | Blood only when Vampires attack
+P153d | Y | loots every attack
+P153e | W | mills only after crafting the back side
+P153f | W | surveils one card a turn, twice
+C153 | wrong: - | missing: -
+P154a | Y | attacks well and has lesser power
+P154b | Y | attacks and has lesser power
+P154c | N | Wall has defender and cannot attack
+P154d | Y | two small attackers to mentor
+C154 | wrong: - | missing: small creatures with power 3 or less
+P155a | Y | counters on two other creatures
+P155b | Y | counters on two other creatures
+C155 | wrong: - | missing: -
+P156a | Y | gains life one at a time, many triggers
+P156b | Y | lifelink whenever you can discard
+C156 | wrong: - | missing: -
+P157a | Y | exiles a creature card on any turn
+P157b | Y | unearth leaves the graveyard
+P157c | Y | returns creature cards from the graveyard
+P157d | Y | returns itself every time it dies
+P157e | Y | mills two
+P157f | Y | surveils when enchantments, Horrors and Rooms appear
+C157 | wrong: - | missing: -
+P158a | Y | repeatable discard of a permanent to return
+P158b | W | one discard, once
+P158c | Y | mills two every time it is saddled
+P158d | W | surveils one card a turn, twice
+C158 | wrong: - | missing: sacrifice outlets for the second mode; creatures with enters abilities to bring back
+P159a | Y | Clue when a creature is sacrificed
+P159b | Y | counter for each sacrificed creature
+P159c | Y | steady tokens to sacrifice and attack with
+P159d | Y | body has done its job and can be sacrificed
+P159e | Y | passes its counters on when sacrificed
+P159f | Y | leaves a Mercenary when sacrificed
+C159 | wrong: - | missing: cheap creatures that attack alongside her
+P160a | Y | lasting flying for a growing creature
+P160b | W | evasion for one turn only
+P160c | N | counters go only on itself
+P160d | Y | puts a counter on him to be doubled
+C160 | wrong: - | missing: -
+P161a | Y | cycles for the basic you lack
+P161b | W | gives only red, not blue
+C161 | wrong: - | missing: ramp or extra mana for X
+P162a | W | one scry at sorcery speed
+P162b | W | scries only when you target it
+C162 | wrong: - | missing: cards with high mana value to win clashes
+P163a | N | nothing on this card rewards other plotted cards
+P163b | N | nothing on this card rewards other plotted cards
+C163 | wrong: plot | missing: -
+P164a | Y | another planeswalker for damage and mana
+P164b | Y | another planeswalker for damage and mana
+P164c | W | modest use for the one or two extra red mana
+P164d | W | eight mana is far beyond what she adds
+C164 | wrong: - | missing: permanents with counters to remove; creatures to protect her
+P165a | W | seven mana, too costly to return and recast
+P165b | Y | cheap attacker, another Treasure when recast
+P165c | Y | one-mana flier for sneak
+P165d | W | unblockable only against Swamps
+P165e | Y | lasting flying and a bigger hit
+P165f | Y | lasting intimidate helps him connect
+C165 | wrong: - | missing: -
+P166a | Y | 4/1 menace token worth copying
+P166b | Y | several 3/3 menace tokens worth copying
+P166c | Y | steady Zombie tokens to sacrifice or copy
+P166d | N | makes no tokens, only rewards them
+P166e | Y | leaves a token to populate when sacrificed
+P166f | Y | cheap fodder that shrinks a creature
+C166 | wrong: - | missing: rewards for creatures dying
+P167a | Y | many Myr tokens share a type and pay convoke
+P167b | W | one Army only
+P167c | W | any creature counts, but nothing about it helps a shared type
+P167d | W | body for convoke, but uncommon types to share
+C167 | wrong: - | missing: many creatures sharing one type, including changelings
+P168a | Y | early body and two more damage to the face
+P168b | Y | early attacker that adds damage each attack
+C168 | wrong: - | missing: other burn that can hit the player
+P169a | Y | artifact that puts itself in the graveyard
+P169b | Y | artifact that puts itself in the graveyard
+P169c | Y | loots each attack and is an artifact
+P169d | Y | repeatable looting fills the graveyard
+C169 | wrong: - | missing: -
+P170a | N | extra lands and cards, nowhere to spend mana
+P170b | W | ability costs little and is needed only once
+C170 | wrong: - | missing: expensive spells to cast with the mana

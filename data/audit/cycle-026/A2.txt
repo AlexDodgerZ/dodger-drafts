@@ -1,0 +1,362 @@
+P001a | W | an artifact to emerge from, but mana value 1 barely cuts the cost
+P001b | Y | three-mana artifact that already gave its value, ideal to emerge from
+P001c | N | not an artifact, so it cannot be sacrificed for this emerge cost
+P001d | N | not an artifact, so it cannot be sacrificed for this emerge cost
+C001 | wrong: has:creature+etb | missing: artifacts with a high mana value to sacrifice; artifact creatures with enters abilities
+P002a | W | makes a creature want to connect, but brings its own evasion
+P002b | W | pays off for connecting but already flies
+P002c | W | attacks well but already flies, so the granted flying does nothing
+P002d | Y | a ground attacker that gains from being given flying
+C002 | wrong: - | missing: big ground creatures that would love to fly
+P003a | Y | one-mana instant makes the second spell easy
+P003b | Y | one-mana instant makes the second spell easy
+P003c | Y | mills three, likely to hit a cheap permanent to return
+P003d | Y | surveil 2 can put a cheap permanent in the graveyard
+P003e | W | only reaches the graveyard early by paying six mana
+P003f | Y | repeatable discard, and itself a cheap permanent to return
+C003 | wrong: - | missing: ways to flicker or bounce it to reuse the return
+P004a | Y | makes a Blood token to sacrifice
+P004b | Y | makes a Blood token to sacrifice
+P004c | W | wants to connect but already has flying and trample
+P004d | W | wants to connect but already has fear
+C004 | wrong: - | missing: aggressive creatures that profit from a blocker being removed
+P005a | N | counters go on an exiled card, not on a permanent you control
+P005b | N | suspend counters sit on a card in exile, not on a permanent
+P005c | Y | any color of mana for a three-color cost
+P005d | W | makes only one of the three colors needed
+C005 | wrong: - | missing: permanents that hold time counters on the battlefield (vanishing, impending); ways to add time counters to permanents
+P006a | W | X stops mattering at three, so it uses little of the mana
+P006b | Y | X spell in its colors turns extra cards into size
+P006c | W | one three-mana activation; repeating it adds nothing
+P006d | W | huge cost, but the two colorless symbols cannot be paid with this mana
+C006 | wrong: - | missing: card draw to keep a full hand to exile
+P007a | Y | white creature gets the discount and the token
+P007b | Y | white creature gets the discount and the token
+C007 | wrong: - | missing: payoffs for a wide board of tokens
+P008a | Y | mills two every turn, can put the jump-start card in the graveyard
+P008b | W | surveil 1 once is a small chance
+P008c | Y | makes Blood, which discards cards
+P008d | Y | repeatable draw then discard
+P008e | Y | castable from the graveyard after being discarded
+P008f | Y | useful ability in the graveyard after being discarded
+C008 | wrong: - | missing: madness cards to discard
+P009a | Y | makes creature tokens repeatedly for the sacrifice cost
+P009b | Y | makes a token whenever mana is spare, fodder for the cost
+P009c | Y | big body with an enters ability to reanimate
+P009d | Y | 7/7 flying trampler well worth cheating out
+P009e | Y | leaves value when sacrificed
+P009f | Y | leaves a token behind when sacrificed
+C009 | wrong: - | missing: -
+P010a | Y | Incubator tokens are artifacts to sacrifice
+P010b | Y | dies into a Treasure, two pieces of fodder
+P010c | Y | leaves a counter behind when sacrificed
+P010d | Y | shrinks a creature when sacrificed
+P010e | Y | drains whenever a creature is sacrificed
+P010f | Y | gains counters each time a creature is sacrificed
+C010 | wrong: - | missing: -
+P011a | Y | cheap creature with defender
+P011b | Y | cheap creature with defender
+P011c | Y | X creature takes all the mana
+P011d | W | repeating the deathtouch ability does nothing, so it absorbs three mana at most
+C011 | wrong: - | missing: -
+P012a | Y | a Hero, so it gains indestructible
+P012b | Y | a Soldier, so it gains indestructible
+C012 | wrong: - | missing: -
+P013a | Y | makes an Otter each turn to sacrifice
+P013b | Y | token twice from one cheap card
+P013c | W | rewards deaths for a single turn only
+P013d | Y | pings every time a creature is sacrificed
+C013 | wrong: - | missing: something to spend the extra red mana on
+P014a | Y | mills six, most of the way to threshold
+P014b | Y | mills three toward threshold
+P014c | Y | loots every turn, adding to the graveyard
+P014d | W | one explore adds a card at most
+C014 | wrong: - | missing: lands that tap for more than one mana, or Auras that make them do so; expensive things to spend the mana on
+P015a | Y | another daybound card that wants night
+P015b | Y | daybound, and can be cast on the opponent's turn
+P015c | Y | instant lets you pass your turn without a spell
+P015d | Y | instant lets you pass your turn without a spell
+C015 | wrong: - | missing: -
+P016a | Y | returns a creature to the library when sacrificed
+P016b | Y | fetches lands when sacrificed
+P016c | Y | makes a Treasure when a creature is sacrificed
+P016d | Y | extra damage for each sacrifice
+P016e | Y | evoke it, then sacrifice it to the Station with the trigger waiting
+P016f | Y | several tokens at once, each untapping the Station
+C016 | wrong: - | missing: -
+P017a | Y | an instant, draws a card
+P017b | Y | a cheap sorcery, draws a card
+C017 | wrong: - | missing: -
+P018a | Y | Spirit with mana value 2 to return
+P018b | Y | Spirit with mana value 3 to return
+P018c | Y | sacrifices the Kami to trigger soulshift
+P018d | Y | exploits the Kami to trigger soulshift
+C018 | wrong: - | missing: -
+P019a | Y | kills a creature, turning on morbid
+P019b | Y | kills nearly any creature, turning on morbid
+P019c | Y | sacrifice in combat, then cast the Banshee after
+P019d | Y | sacrifices a creature before the Banshee is cast
+C019 | wrong: - | missing: -
+P020a | Y | an artifact that also discards cards into the graveyard
+P020b | N | not an artifact card; its artifact token never becomes a graveyard card
+P020c | W | an enchantment card that reaches the graveyard only if the creature dies
+P020d | W | an enchantment that normally stays on its land, not in the graveyard
+P020e | Y | mills two cards a turn, and an artifact itself
+P020f | Y | puts at least three cards in the graveyard
+C020 | wrong: - | missing: artifacts and enchantments that sacrifice themselves; discard outlets
+P071a | Y | cheap spell that targets it, making a token
+P071b | Y | targets it twice, thanks to flashback
+C071 | wrong: - | missing: -
+P072a | N | a multicolored sorcery cannot carry the Equipment
+P072b | Y | two-color creature gets +2/+0
+P072c | Y | two-color creature gets +2/+0
+P072d | Y | two-color creature gets +2/+0
+C072 | wrong: - | missing: -
+P073a | Y | grows and cards flow as creatures are sacrificed
+P073b | Y | deals damage for each creature sacrificed
+P073c | Y | leaves a 4/4 Army when sacrificed
+P073d | Y | finds a card when sacrificed
+P073e | Y | boosts infect creatures and adds poison
+P073f | Y | evasive creature adding poison counters
+C073 | wrong: - | missing: -
+P074a | Y | castable from the graveyard after being milled
+P074b | Y | flashback after being milled
+P074e | Y | land half makes green or blue
+P074f | Y | makes two of its three colors
+C074 | wrong: - | missing: cards that count or return cards from a full graveyard
+P075a | Y | X spell uses all the tripled mana
+P075b | Y | double X uses all the tripled mana
+P075c | W | cheap abilities that do little when repeated
+P075d | Y | X spell uses all the tripled mana
+C075 | wrong: - | missing: -
+P076a | Y | lifelink on every hit, each one increased
+P076b | Y | gains life every time it untaps
+P076c | W | one Treasure, and only when behind on lands
+P076d | Y | gives a permanent source of any color
+C076 | wrong: - | missing: -
+P077a | Y | evasive creature that attacks safely
+P077b | W | just a small body that would rather hold mana for its abilities
+C077 | wrong: - | missing: token makers or cheap creatures for a wide attack
+P078a | Y | artifact that sacrifices itself into the graveyard
+P078b | Y | artifact that sacrifices itself into the graveyard
+P078c | Y | mills every turn, then becomes an artifact in the graveyard
+P078d | Y | mills two cards toward delirium
+P078e | Y | discards a creature every turn
+P078f | Y | mills four cards of mixed types
+C078 | wrong: - | missing: -
+P079a | Y | can come back from the graveyard after being discarded
+P079b | Y | strong flashback after being discarded
+P079c | Y | madness gives a cheap kill from the discard
+P079d | Y | madness gives a cheap burn spell from the discard
+C079 | wrong: - | missing: reanimation for the big creatures it discards
+P080a | Y | instant adds a charge counter
+P080b | Y | cheap instant adds a charge counter
+P080c | Y | Wizard spell, and castable twice
+P080d | Y | Wizard spell adds a charge counter
+P080e | Y | repeatable proliferate grows the charge counters
+P080f | W | proliferates once, for a single counter
+C080 | wrong: - | missing: -
+P081a | N | puts only artifact cards in the graveyard, not Slivers
+P081b | W | surveil 1 only when an attacker dies
+P081c | Y | discards Slivers to unearth
+P081d | Y | loots a Sliver into the graveyard each turn
+P081e | Y | a Sliver to give unearth
+P081f | Y | changeling counts as a Sliver
+C081 | wrong: - | missing: -
+P082a | Y | bestowing it targets your creature and draws
+P082b | Y | Aura spell targets your creature and draws
+C082 | wrong: - | missing: cheap creatures or token makers for the repeated scry
+P083a | N | transforms itself; the Weird gains nothing from it
+P083b | N | transforms itself; the Weird gains nothing from it
+C083 | wrong: transform | missing: -
+P084a | N | power 1, too small for casualty 3
+P084b | N | its tokens have power 2, too small for casualty 3
+P084c | N | power 1, too small for casualty 3
+P084d | Y | power 3 for two mana and leaves a Food
+C084 | wrong: - | missing: creatures with power 3 or greater to sacrifice; lots of mana for X
+P085a | Y | hasty flier attacks beside it for battle cry
+P085b | Y | attacks alongside and boosts the team too
+C085 | wrong: - | missing: tokens and a wide board of small creatures
+P086a | N | takes creatures from the opponent's library, not yours
+P086b | Y | puts it from hand onto the battlefield for six
+P086c | Y | any color of mana, and an artifact to count
+P086d | Y | makes a chosen missing color, and an artifact to count
+P086e | Y | an artifact on the battlefield to count
+P086f | Y | an artifact on the battlefield to count
+C086 | wrong: - | missing: ways to flicker it for more life
+P087a | Y | mills two cards toward forage
+P087b | Y | surveils on every attack
+P087c | Y | discards creature cards every turn
+P087d | Y | discards creature cards at will
+P087e | Y | surveil 2 plus itself in the graveyard
+P087f | W | cycles itself for one forage card, but otherwise exiles graveyard cards
+C087 | wrong: - | missing: creatures with enters or death abilities worth casting again
+P088a | Y | one-mana noncreature spell with flash
+P088b | Y | one-mana noncreature spell that replaces itself
+C088 | wrong: - | missing: very cheap spells and mana to cast four in one turn
+P089a | W | a single Treasure, only once it dies
+P089b | W | a single Treasure, and only when no land is milled
+P089c | Y | a token on entering, giving a counter
+P089d | W | makes tokens only if you have Foods to sacrifice
+C089 | wrong: - | missing: -
+P090a | Y | pays life as often as you like
+P090b | W | costs life only if you choose to keep creatures, once
+C090 | wrong: - | missing: -
+P091a | Y | makes a Blood token to sacrifice
+P091b | Y | makes two Blood tokens to sacrifice
+C091 | wrong: - | missing: ways to attack safely, such as evasion or combat tricks
+P092a | Y | mills four cards each time, can bin Brawn
+P092b | Y | mills five cards, twice with flashback
+P092c | Y | discards the whole hand, Brawn included
+P092d | Y | loots Brawn away each turn
+C092 | wrong: - | missing: ways to sacrifice it once it is on the battlefield
+P093a | Y | puts a land in the graveyard to return
+P093b | Y | cycling puts a land in the graveyard to return
+P093c | Y | dredge mills three cards repeatedly
+P093d | Y | puts four or five cards in the graveyard
+P093e | Y | discards a creature or land each turn
+P093f | Y | discards a creature or land each turn
+C093 | wrong: - | missing: strong creatures worth getting back
+C094 | wrong: - | missing: -
+P095a | Y | returns a creature to the battlefield, attaching the Claw free
+P095b | Y | repeatable reanimation attaches the Claw free
+P095c | W | wants to connect but already flies
+P095d | Y | no evasion of its own, so menace helps it connect
+P095e | W | fills the graveyard but puts no creature onto the battlefield from there
+P095f | W | discards one card and puts no creature onto the battlefield from there
+C095 | wrong: - | missing: creatures that return from the graveyard by themselves
+P096a | W | flickering it gains just 2 life
+P096b | Y | two more Thopters each time it is flickered
+P096c | Y | explores again when flickered
+P096d | Y | another counter when flickered
+C096 | wrong: - | missing: -
+P097a | Y | cheap Equipment, very strong at instant speed
+P097b | Y | instant-speed equip makes surprise blockers
+C097 | wrong: - | missing: -
+P098a | N | returns only itself, not the artifacts put in the graveyard
+P098b | N | returns enchantments, not artifacts
+P098c | Y | returns the artifact creatures it put in the graveyard
+P098d | Y | reanimates a big artifact creature it put in the graveyard
+P098e | N | not an artifact, so the search cannot find it
+P098f | N | not an artifact, so the search cannot find it
+C098 | wrong: - | missing: artifacts with unearth or other graveyard abilities; big artifact creatures to reanimate
+P099a | Y | two Soldiers, exactly the cost, and it repeats
+P099b | Y | replaces sacrificed creatures with Pests
+P099c | Y | cheap token for half the cost
+P099d | W | needs creature cards in the graveyard first and makes one body at a time
+P099e | Y | scry for each creature sacrificed
+P099f | Y | opponent sacrifices one creature for each of yours
+C099 | wrong: - | missing: -
+P100a | Y | sacrifices creatures into the graveyard every turn
+P100b | W | sacrifices only after flipping with ten creatures
+P100c | Y | surveils on every attack
+P100d | N | only bins itself, which is not a creature card
+P100e | Y | mills two cards on every attack
+P100f | Y | mills three and may leave creatures there
+C100 | wrong: - | missing: ways to discard creature cards; creatures that put themselves in the graveyard, like cycling ones
+P101a | Y | repeatable sacrifice, drawing twice
+P101b | Y | cheap repeatable sacrifice
+P101c | Y | makes a creature token every turn
+P101d | W | only one Army body that grows, so few deaths
+C101 | wrong: - | missing: creatures that die easily or leave value behind; life gain to offset the loss
+P102a | Y | mills two a turn, may bin the flashback card
+P102b | W | surveil 2 once, on a six-mana half
+P102c | Y | wants a hit, which the no-block effect gives
+P102d | Y | wants a hit, which the no-block effect gives
+P102e | Y | discards it every turn for a card
+P102f | Y | makes Blood, which discards it for a card
+C102 | wrong: - | missing: aggressive creatures to swing past the missing blockers
+P103a | N | drawing cards shrinks the Strider
+P103b | N | filling your hand shrinks the Strider
+P103c | Y | empties the hand for free at will
+P103d | W | looting leaves the hand the same size
+P103e | W | likes an empty hand too, but does little to empty it
+P103f | N | cares about the opponent's hand, not yours
+C103 | wrong: hand-size | missing: cheap spells to empty your hand fast
+P104a | Y | free sacrifice outlet for the Food
+P104b | Y | repeatable sacrifice outlet for the Food
+C104 | wrong: - | missing: cards that use Food
+P105a | W | makes tokens only after it grows and dies
+P105b | W | one token, and only mana value 0 to sacrifice
+P105c | W | discards only when other Villains enter
+P105d | Y | discards two cards on each hit
+P105e | Y | landcycles itself into the graveyard as a target
+P105f | Y | discards a creature every turn
+C105 | wrong: - | missing: creatures one mana value above the ones you sacrifice; ways to untap it
+P106a | N | nothing here uses your own Food
+P106b | N | nothing here uses your own Food
+P106c | Y | draws a big handful for level 3
+P106d | Y | refills the hand for level 3
+C106 | wrong: food | missing: ways to destroy the opponent's artifacts; evasive attackers for the big pump
+P107a | Y | makes any color, though only a few times
+P107b | Y | makes any color every turn
+P107c | Y | Equipment to put onto the battlefield
+P107d | Y | Equipment to put onto the battlefield
+P107e | W | a Vehicle, but enters with X as 0
+P107f | Y | a Vehicle that also makes any color
+C107 | wrong: - | missing: strong Hero creatures to find
+P108a | Y | gives infect for poison counters
+P108b | Y | evasive infect builds poison before the attack
+P108c | Y | puts it from hand onto the battlefield
+P108d | Y | puts it from the library onto the battlefield
+P108e | N | its mana works only on the opponent's turn
+P108f | Y | the Scion gives a colorless mana
+C108 | wrong: - | missing: proliferate; ramp toward ten mana
+P109a | N | another X spell competes for the same mana
+P109b | N | another X spell competes for the same mana
+C109 | wrong: x-spells | missing: lots of mana for X; effects that add damage to each copy
+P110a | Y | extra power means more poison
+P110b | Y | extra power means more poison
+P110c | Y | adds a poison counter
+P110d | Y | adds a poison counter on every attack
+P110e | Y | another infect creature, and evasive
+P110f | Y | evasive creature adding poison counters
+C110 | wrong: - | missing: -
+P111a | Y | trades or dies, and its 2 damage can kill too
+P111b | W | 2 damage only on attack, may not kill
+P111c | Y | repeatable sacrifice turns on morbid
+P111d | Y | sacrifices on each attack, turning on morbid
+C111 | wrong: - | missing: -
+P112a | Y | Aura safe on a hexproof flier that attacks
+P112b | Y | bestow is safe on a hexproof flier
+P112c | Y | a flying Dragon that attacks for the trigger
+P112d | Y | changeling is a Dragon, so attacking triggers it
+C112 | wrong: - | missing: -
+P113a | Y | makes Foods and sacrifices two for free
+P113b | Y | a Food every turn to sacrifice
+C113 | wrong: - | missing: ways to sacrifice your own permanents; Treasures, Clues, Blood and other things that sacrifice themselves
+P114a | Y | planeswalker with the discount
+P114b | Y | planeswalker with the discount
+C114 | wrong: - | missing: tokens and a wide board for the counters
+P115a | Y | plots it from the library, so it is cast without mana and gets counters
+P115b | N | has plot itself but does nothing for the Commando
+C115 | wrong: - | missing: ways to flicker, reanimate or put it onto the battlefield without casting it
+P116a | Y | filters any color toward the five-color cost
+P116b | Y | makes any color every turn
+P116c | Y | artifact creature that dies easily and returns
+P116d | Y | artifact creature worth returning
+C116 | wrong: - | missing: artifacts that sacrifice themselves; ways to put artifacts in your graveyard
+P117a | Y | surveils on every attack
+P117b | Y | loots a creature away on every attack
+P117c | Y | mills four, and discards lands later
+P117d | W | mills two only when it dies
+P117e | Y | discards on each hit, triggering the second ability
+P117f | Y | free discard outlet for it or a big creature
+C117 | wrong: - | missing: -
+P118a | Y | cheap +1/+1 counter to copy
+P118b | Y | puts a +1/+1 counter on a creature to copy
+C118 | wrong: - | missing: cards with other kinds of counters (keyword, shield, charge, oil)
+P119a | Y | strong sorcery to cast again
+P119b | Y | noncreature card to return, and it discards one too
+P119c | Y | mills three possible targets
+P119d | Y | mills three for each Clue sacrificed
+P119e | W | discards only at three cards with different names, and late
+P119f | Y | learn can discard, and the instant itself can return
+C119 | wrong: - | missing: ways to flicker or bounce it to reuse the return
+P120a | Y | becomes a second body to sacrifice
+P120b | W | makes tokens only if something else already did
+P120c | W | its counter moves only to another artifact creature
+P120d | Y | leaves a counter behind when sacrificed
+P120e | Y | grows with every sacrifice
+P120f | Y | card or damage for each sacrifice
+C120 | wrong: - | missing: ways to raise its power, so the Horror is bigger

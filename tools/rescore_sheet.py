@@ -16,11 +16,13 @@ kind = lambda c: "land" if c.get("land") else "creature" if c.get("creature") el
 line = lambda c: f"{c['name']} {c.get('cost', '')} — {c['type']}" + (f" — {c['pt'][0]}/{c['pt'][1]}" if c.get("pt") and c["pt"][0] is not None else "") + f" [{c['rarity']}]"
 text = lambda c: (c.get("text") or "(no rules text)").replace("\n", " / ")
 L, key, missing = ["# Re-score sheet", "", "Place each card on the 1-10 scale by comparing it with its reference cards. Give unsupported and supported scores and the needs that justify any gap.", ""], {}, []
+inq = set(names)
 for n in names:
     c = by.get(n)
     if not c: missing.append(n); continue
     key[n] = {"pu": c["pu"], "ps": c["ps"], "needs": c.get("needs", []), "reviewed": c.get("reviewed")}
-    peers = [x for x in cards if x is not c and kind(x) == kind(c) and abs(x.get("cmc", 0) - c.get("cmc", 0)) <= 1 and not x.get("land")]
+    # A card on the sheet is never a reference for another one: its score would no longer be hidden (nine panelists, cycle 026).
+    peers = [x for x in cards if x is not c and x["name"] not in inq and kind(x) == kind(c) and abs(x.get("cmc", 0) - c.get("cmc", 0)) <= 1 and not x.get("land")]
     trusted = [x for x in peers if x.get("reviewed")]
     rnd.shuffle(trusted)
     refs = trusted[:3]

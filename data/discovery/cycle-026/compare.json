@@ -1,0 +1,660 @@
+{
+ "run": "cycle-026",
+ "taggers": [
+  "T1",
+  "T2",
+  "T3"
+ ],
+ "calibration": [
+  {
+   "id": "T1",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T2",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  },
+  {
+   "id": "T3",
+   "isHit": 3,
+   "isAll": 3,
+   "needOk": 0,
+   "needAll": 2
+  }
+ ],
+ "newTags": [
+  {
+   "tag": "clone",
+   "taggers": [
+    "T1",
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Dominion Saboteur"
+   ],
+   "defs": [
+    "T1: a creature or permanent that enters as, becomes or makes a copy of a creature or permanent; sources: text \"enter as a copy\", \"becomes a copy\", \"token that's a copy\"; use: wants strong enters triggers and big creatures to copy",
+    "T2: becomes or makes a copy of a creature or permanent on the battlefield; sources: text \"enter as a copy of\", \"create a token that's a copy of\"; use: rises with strong enters triggers and big creatures, and most decks want only one or two",
+    "T3: becomes or makes a copy of a permanent; sources: text \"enter as a copy of\", \"becomes a copy of\", \"token that's a copy of\"; use: it needs strong targets (etb, big-creatures), and a deck wants one or two; legend-rule and enters payoffs look for it"
+   ]
+  },
+  {
+   "tag": "protects-player",
+   "taggers": [
+    "T1",
+    "T3"
+   ],
+   "cards": [
+    "Seht's Tiger",
+    "Haze Frog",
+    "Aurification"
+   ],
+   "defs": [
+    "T1: prevents damage to you or your losing for a turn or more (fogs, player protection, \"can't attack you\"); sources: text \"prevent all combat damage\", \"you gain protection\", \"can't attack you\"; use: slow and stalling decks want one or two, aggressive decks none",
+    "T3: saves you, not your creatures, from an attack or a spell (fog, protection for you, prevent all damage to you); sources: text \"you gain protection from\", \"prevent all combat damage\", \"prevent all damage that would be dealt to you\"; use: slow decks racing toward an engine or alternate win want one or two"
+   ]
+  },
+  {
+   "tag": "protects-own",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Elgaud Shieldmate",
+    "Privileged Position",
+    "Fey Steed"
+   ],
+   "defs": [
+    "T2: gives your other permanents hexproof, indestructible, protection or the like; sources: text \"you control have/gains hexproof|indestructible|protection|shroud|ward\" and similar grants to a target or paired creature; use: decks that load Auras, Equipment or counters onto one creature, or lean on one key creature, should be offered one or two",
+    "T3: keeps your other permanents safe from the opponent's removal (grants hexproof, indestructible, protection or ward to something else, lasting or on demand); sources: text \"creatures/permanents you control have hexproof\", \"both creatures have hexproof\", \"target creature you control gains indestructible/hexproof/protection\"; use: a need of decks built on one key creature, Auras or a fragile engine; a deck wants one or two"
+   ]
+  },
+  {
+   "tag": "forces-block",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Disturbed Slumber",
+    "Dread Slaver (needs)",
+    "Lowland Tracker"
+   ],
+   "defs": [
+    "T2: makes an opposing creature block, or must be blocked itself; sources: text \"blocks ... if able\", \"must be blocked\", \"able to block ... do so\", provoke; use: pairs with deathtouch, first strike and damage-trigger creatures, and works as soft removal",
+    "T3: makes an opposing creature block; sources: provoke, \"must be blocked\", \"block it if able\", \"all creatures able to block\"; use: wants pump, deathtouch and first strike on the creature, works as removal"
+   ]
+  },
+  {
+   "tag": "no-lifegain",
+   "taggers": [
+    "T2",
+    "T3"
+   ],
+   "cards": [
+    "Sulfuric Vortex",
+    "Sunspine Lynx"
+   ],
+   "defs": [
+    "T2: stops players gaining life, you included; sources: text \"can't gain life\" or \"gains no life instead\"; use: an anti-synergy, so do not offer it to a deck built on lifegain",
+    "T3: stops players from gaining life; sources: text \"can't gain life\", \"gains no life instead\"; use: an anti-pair with your own lifegain cards, and a small plus for burn decks"
+   ]
+  },
+  {
+   "tag": "protects-team",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Elgaud Shieldmate",
+    "Privileged Position",
+    "Fey Steed",
+    "Awakening of Vitu-Ghazi (needs)"
+   ],
+   "defs": [
+    "T1: keeps your other creatures or permanents safe from opposing removal (grants hexproof, indestructible, ward or protection, or makes targeting them costly); sources: text \"you control have/gain hexproof|indestructible|protection|ward\", \"both creatures have hexproof\"; use: decks built on one important creature (Auras, big threats) want a few, so a need for voltron and Aura payoffs"
+   ]
+  },
+  {
+   "tag": "forces-blocks",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Disturbed Slumber",
+    "Dread Slaver (needs)",
+    "Lowland Tracker"
+   ],
+   "defs": [
+    "T1: makes an opposing creature block (provoke, lure, \"must be blocked if able\"); sources: text \"must be blocked\", \"block it if able\", \"able to block ... do so\"; use: pairs with deathtouch, first strike, trample and big creatures, and acts as pseudo-removal"
+   ]
+  },
+  {
+   "tag": "pinger",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Vraska's Finisher (needs)",
+    "Dread Slaver (needs)",
+    "Dawnray Archer"
+   ],
+   "defs": [
+    "T2: can deal a small amount of damage again and again; sources: a permanent with an activated or repeating trigger \"deals 1|2 damage to target creature|any target\"; use: finishes creatures already hurt and turns on \"was dealt damage this turn\", and combines with deathtouch"
+   ]
+  },
+  {
+   "tag": "stops-lifegain",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Sulfuric Vortex",
+    "Sunspine Lynx"
+   ],
+   "defs": [
+    "T1: players or opponents can't gain life; sources: text \"can't gain life\", \"gains no life instead\"; use: when it hits both sides it clashes with your own lifegain cards, so the engine should not pair them"
+   ]
+  },
+  {
+   "tag": "fog",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Seht's Tiger",
+    "Haze Frog"
+   ],
+   "defs": [
+    "T2: prevents a turn's combat damage or protects you from it; sources: text \"prevent all combat damage\", \"you gain protection from\"; use: buys slow decks a turn, and a deck wants one at most"
+   ]
+  },
+  {
+   "tag": "free-spells",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "As Foretold",
+    "Kellan, the Kid"
+   ],
+   "defs": [
+    "T3: lets you cast cards without paying their mana cost, turn after turn; sources: text \"without paying its mana cost\" or \"pay {0} rather than pay the mana cost\" on a permanent; use: wants card draw to keep up and expensive cards to cheat; like cards with costs that are hard to pay"
+   ]
+  },
+  {
+   "tag": "tutor-basics",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Land Tax"
+   ],
+   "defs": [
+    "T1: repeatedly or in bulk puts basic lands into your hand (not onto the battlefield); sources: text \"search your library for ... basic land cards ... into your hand\"; use: hand-filling fodder for discard outlets, retrace and hand-size payoffs, and a deck with it should run real basics"
+   ]
+  },
+  {
+   "tag": "turns-lands-into-type",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Swampbenders"
+   ],
+   "defs": [
+    "T1: gives lands a basic land type; sources: text \"lands you control are <type>\", \"is a <type> in addition\"; use: switches on cards that count Swamps, Islands and so on, and landwalk"
+   ]
+  },
+  {
+   "tag": "self-damage-player",
+   "taggers": [
+    "T1"
+   ],
+   "cards": [
+    "Sulfuric Vortex"
+   ],
+   "defs": [
+    "T1: deals repeated damage to you as well as the opponent; sources: text \"each player ... damage\", \"deals N damage to you\"; use: wants a fast deck that is ahead, and conflicts with slow decks"
+   ]
+  },
+  {
+   "tag": "cost-reducer",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "As Foretold"
+   ],
+   "defs": [
+    "T2: makes your OTHER spells cheaper or free, turn after turn; sources: text \"spells you cast cost {N} less\", \"rather than pay the mana cost for a spell\"; not cards that only discount themselves (discounted-highcost); use: decks with many spells or much card draw want one, and it acts as ramp without adding mana"
+   ]
+  },
+  {
+   "tag": "name-lock",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Voidstone Gargoyle"
+   ],
+   "defs": [
+    "T2: names a card or type and stops it from being cast or used; sources: text \"choose a ... card name\" with \"can't be cast\" or \"can't be activated\"; use: light disruption, a weak child of interaction that should not count as removal"
+   ]
+  },
+  {
+   "tag": "land-spell",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Sea Gate Restoration // Sea Gate, Reborn"
+   ],
+   "defs": [
+    "T2: a spell whose other face is a land; sources: double-faced layout with one land face and one nonland face; use: counts as part of a land, so the deck can run fewer lands"
+   ]
+  },
+  {
+   "tag": "deters-attacks",
+   "taggers": [
+    "T2"
+   ],
+   "cards": [
+    "Aurification"
+   ],
+   "defs": [
+    "T2: makes attacking you costly or impossible without killing anything; sources: text \"can't attack you\", \"whenever a creature deals damage to you\", attack taxes; use: slow and evasive decks want one or two to stay alive"
+   ]
+  },
+  {
+   "tag": "extra-lands-in-hand",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Land Tax"
+   ],
+   "defs": [
+    "T3: puts several land cards into your hand rather than onto the battlefield; sources: text \"land cards ... put them into your hand\", \"return ... land ... to its owner's hand\"; use: discard outlets, retrace and extra-land-drop cards want it (a need), and it wants them"
+   ]
+  },
+  {
+   "tag": "sleeping-enchantment",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Opal Guardian"
+   ],
+   "defs": [
+    "T3: a noncreature permanent that turns into a creature by itself once an opponent does something; sources: text \"if this permanent is an enchantment, ... becomes a\"; use: judge it as a delayed creature, and count it for enchantment decks but not as a reliable early body"
+   ]
+  },
+  {
+   "tag": "hate-card",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Blightbeetle"
+   ],
+   "defs": [
+    "T3: mostly text that only matters against certain opposing decks; sources: judgment, or \"creatures your opponents control can't\", \"protection from <color>\" on a very small body; use: score it low by default and do not offer it as a synergy card"
+   ]
+  },
+  {
+   "tag": "etb-copy",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Dominion Saboteur"
+   ],
+   "defs": [
+    "T3: a clone whose copy also triggers enters abilities; sources: text \"enter as a copy of\"; use: narrower child of clone, pairs with etb creatures"
+   ]
+  },
+  {
+   "tag": "ramp-payoff",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Swampbenders"
+   ],
+   "defs": [
+    "T3: a creature or spell that grows with the number of lands you have; sources: text \"equal to the number of lands/Swamps/Forests\"; use: needs ramp and extra lands, and a ramp deck wants a few"
+   ]
+  },
+  {
+   "tag": "dies-to-targeting",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Skulking Knight"
+   ],
+   "defs": [
+    "T3: is sacrificed when anything targets it; sources: text \"becomes the target of a spell or ability, sacrifice it\"; use: an anti-pair: do not offer it with Auras, Equipment, tricks or heroic cards as if it were a good body for them"
+   ]
+  },
+  {
+   "tag": "flexible-land",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Sea Gate Restoration // Sea Gate, Reborn"
+   ],
+   "defs": [
+    "T3: a spell that can be played as a land instead; sources: modal double-faced cards with a land back face, or landcycling; use: count it as part of a land in the mana base so a deck can run fewer lands, and never as a dead expensive card"
+   ]
+  },
+  {
+   "tag": "joke-text",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Abbot of the Sacred Meeple"
+   ],
+   "defs": [
+    "T3: rules text that does nothing in a real game of Magic; sources: judgment; use: score it by its body only and give it no needs"
+   ]
+  },
+  {
+   "tag": "big-land",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Awakening of Vitu-Ghazi"
+   ],
+   "defs": [
+    "T3: turns one of your lands into a large permanent threat; sources: text \"+1/+1 counters on target land\", awaken, earthbend with high numbers; use: child of land-creatures; a deck wants one or two as a finisher, and cards that protect your permanents look good with it"
+   ]
+  },
+  {
+   "tag": "pillowfort",
+   "taggers": [
+    "T3"
+   ],
+   "cards": [
+    "Aurification"
+   ],
+   "defs": [
+    "T3: discourages or stops creatures from attacking you without killing them; sources: text \"can't attack you\", \"whenever a creature deals damage to you\", \"creatures can't attack you unless\"; use: slow decks and decks winning without combat want one or two; does not count as removal"
+   ]
+  },
+  {
+   "tag": "free-cast",
+   "taggers": [],
+   "cards": [],
+   "defs": [
+    "T1: lets you cast spells without paying their mana cost; sources: text \"without paying its mana cost\", \"pay {0} rather than pay the mana cost\"; use: wants expensive spells and a full hand, and supplies second-spell and cast-trigger payoffs"
+   ]
+  }
+ ],
+ "missIs": {
+  "card-advantage": [
+   "Land Tax",
+   "Cryptic Coat"
+  ],
+  "land-creatures": [
+   "Living Terrain",
+   "Awakening of Vitu-Ghazi"
+  ],
+  "protection": [
+   "Opal Guardian"
+  ],
+  "counter-giver": [
+   "Trickster's Stratagem",
+   "Growing Dread"
+  ],
+  "hexproof": [
+   "Elgaud Shieldmate",
+   "Privileged Position"
+  ],
+  "removal": [
+   "Disturbed Slumber",
+   "Visions of Brutality"
+  ],
+  "interaction": [
+   "Disturbed Slumber",
+   "Visions of Brutality"
+  ],
+  "ramp": [
+   "Hydro-Man, Fluid Felon"
+  ],
+  "wincon": [
+   "Coral Colony",
+   "Cryptic Coat",
+   "Sulfuric Vortex",
+   "Drakuseth, Maw of Flames",
+   "Awakening of Vitu-Ghazi",
+   "Scalpelexis",
+   "Kellan, the Kid"
+  ],
+  "repeatable-ability": [
+   "Cryptic Coat"
+  ],
+  "mana-sink": [
+   "Cryptic Coat"
+  ],
+  "counters": [
+   "Hungry Graffalon",
+   "Awakening of Vitu-Ghazi"
+  ],
+  "sacrifice-fodder": [
+   "Prosperous Pirates"
+  ],
+  "big-creatures": [
+   "Swampbenders"
+  ],
+  "steal": [
+   "Dread Slaver"
+  ],
+  "reanimation": [
+   "Dread Slaver"
+  ],
+  "card-draw": [
+   "Sea Gate Restoration // Sea Gate, Reborn"
+  ],
+  "drain": [
+   "Sulfuric Vortex",
+   "Sunspine Lynx"
+  ],
+  "targets-opponent": [
+   "Lowland Tracker",
+   "Visions of Brutality"
+  ],
+  "death-payoff": [
+   "Tallyman of Nurgle"
+  ],
+  "buff": [
+   "Dawnray Archer"
+  ],
+  "auras": [
+   "Visions of Brutality"
+  ],
+  "discard": [
+   "Steal the Show"
+  ],
+  "graveyard": [
+   "Steal the Show"
+  ],
+  "kill": [
+   "Steal the Show"
+  ],
+  "haste": [
+   "Awakening of Vitu-Ghazi"
+  ],
+  "opp-exile": [
+   "Scalpelexis"
+  ]
+ },
+ "missNeed": {
+  "discard": [
+   "Land Tax"
+  ],
+  "has:land+basic": [
+   "Land Tax"
+  ],
+  "has:creature+mv=1": [
+   "Abiding Grace"
+  ],
+  "sac-outlet": [
+   "Abiding Grace",
+   "Osai Vultures"
+  ],
+  "big-creatures": [
+   "Elgaud Shieldmate",
+   "Dominion Saboteur",
+   "Privileged Position"
+  ],
+  "flash": [
+   "As Foretold",
+   "Hydro-Man, Fluid Felon"
+  ],
+  "proliferate": [
+   "As Foretold",
+   "Gitaxian Raptor"
+  ],
+  "extra-draw": [
+   "As Foretold"
+  ],
+  "vehicles": [
+   "Erica Ortegas, Plucky Pilot"
+  ],
+  "taps-own": [
+   "Erica Ortegas, Plucky Pilot"
+  ],
+  "creatures": [
+   "Luxknight Breacher"
+  ],
+  "sacrifice-fodder": [
+   "Osai Vultures",
+   "Tallyman of Nurgle"
+  ],
+  "removal": [
+   "Osai Vultures",
+   "Tallyman of Nurgle"
+  ],
+  "has:card+blue": [
+   "Hydro-Man, Fluid Felon"
+  ],
+  "has:land+island": [
+   "Waterlogged Hulk // Watertight Gondola"
+  ],
+  "graveyard": [
+   "Waterlogged Hulk // Watertight Gondola",
+   "Steal the Show"
+  ],
+  "counters": [
+   "Dominion Saboteur"
+  ],
+  "etb": [
+   "Dominion Saboteur"
+  ],
+  "lands": [
+   "Swampbenders"
+  ],
+  "ramp": [
+   "Swampbenders"
+  ],
+  "auras": [
+   "Privileged Position"
+  ],
+  "artifact-tokens": [
+   "Breya's Apprentice"
+  ],
+  "self-damage": [
+   "Stormwild Capridor"
+  ],
+  "burn": [
+   "Stormwild Capridor",
+   "Sulfuric Vortex"
+  ],
+  "attackers": [
+   "Sulfuric Vortex",
+   "Fey Steed"
+  ],
+  "buff": [
+   "Lowland Tracker"
+  ],
+  "equipment": [
+   "Lowland Tracker"
+  ],
+  "deathtouch": [
+   "Lowland Tracker"
+  ],
+  "reanimation": [
+   "Drakuseth, Maw of Flames"
+  ],
+  "cheat-into-play": [
+   "Drakuseth, Maw of Flames"
+  ],
+  "cast-from-exile": [
+   "Kellan, the Kid"
+  ],
+  "cast-from-graveyard": [
+   "Kellan, the Kid"
+  ],
+  "adventure": [
+   "Kellan, the Kid"
+  ],
+  "plot": [
+   "Kellan, the Kid"
+  ]
+ },
+ "extraNeed": {
+  "has:creature+mv<=1": [
+   "Abiding Grace"
+  ],
+  "graveyard-ability": [
+   "Trickster's Stratagem",
+   "Waterlogged Hulk // Watertight Gondola",
+   "Steal the Show",
+   "Kellan, the Kid"
+  ],
+  "mill": [
+   "Gathering of Darkness",
+   "Waterlogged Hulk // Watertight Gondola"
+  ],
+  "discard": [
+   "Gathering of Darkness"
+  ],
+  "saboteur": [
+   "Cryptic Coat"
+  ],
+  "has:card+treasure|food|clues": [
+   "Breya's Apprentice"
+  ],
+  "card-draw": [
+   "Sea Gate Restoration // Sea Gate, Reborn"
+  ],
+  "hand-size": [
+   "Sea Gate Restoration // Sea Gate, Reborn"
+  ],
+  "kill": [
+   "Tallyman of Nurgle"
+  ],
+  "plot": [
+   "Longhorn Sharpshooter"
+  ],
+  "has:card+cast-from-exile|cast-from-graveyard": [
+   "Kellan, the Kid"
+  ],
+  "fixing": [
+   "Kellan, the Kid"
+  ]
+ }
+}

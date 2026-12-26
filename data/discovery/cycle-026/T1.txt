@@ -1,0 +1,308 @@
+== Land Tax
+is: card-advantage, tutor-basics
+needs: discard, has:land+basic, landfall
+new: tutor-basics = repeatedly or in bulk puts basic lands into your hand (not onto the battlefield); sources: text "search your library for ... basic land cards ... into your hand"; use: hand-filling fodder for discard outlets, retrace and hand-size payoffs, and a deck with it should run real basics
+why: Three basics a turn is only a flood of land unless something turns cards in hand into value, so rummaging and discard outlets are its best friends. It wants a deck of actual basics and works best on the draw or with a low land count.
+
+== Abiding Grace
+is: recursion, reanimation, lifegain
+needs: has:creature+mv=1
+why: The life is filler; the engine is a one-drop coming back every turn. One-drops that sacrifice themselves or have an enters trigger are best.
+
+== Living Terrain
+is: auras, land-creatures, big-creatures
+needs: -
+why: Really a 5/6 for four that costs you a land when it dies. Goes with other cards that care about land creatures.
+
+== Curator of Sun's Creation
+is: -
+needs: has:card+discover
+why: A plain 3/3 without discover cards, a second free spell each turn with them. Needs several, because it does nothing on its own.
+
+== No-Regrets Egret
+is: fliers, evasion, attackers
+needs: -
+why: A two-mana 2/2 flier; the mulligan text helps the opening hand and asks nothing of the deck.
+
+== Opal Guardian
+is: fliers, evasion, protection
+needs: -
+why: A three-mana 3/4 flier that waits for the opponent to cast a creature. Counts as an enchantment for enchantment decks, but wants nothing itself.
+
+== Trickster's Stratagem
+is: removal, interaction, targets-opponent, connive, graveyard, discard, counters, counter-giver, heroic, card-advantage
+needs: -
+why: Tuck removal with a small loot stapled on. It handles anything and helps a graveyard deck a little.
+
+== Charging Griffin
+is: fliers, evasion, attack-trigger
+needs: -
+why: A plain evasive attacker.
+
+== Rethink
+is: counterspell, interaction, flash, targets-opponent
+needs: -
+why: Close to a hard counter for most of the game. Fine in any blue deck that can leave mana up.
+
+== Skyhunter Prowler
+is: fliers, evasion, vigilance, high-toughness
+needs: -
+why: Attacks and blocks in the air; a good body for Equipment and counters but does not depend on them.
+
+== Elgaud Shieldmate
+is: hexproof, protects-team
+needs: big-creatures, auras
+new: protects-team = keeps your other creatures or permanents safe from opposing removal (grants hexproof, indestructible, ward or protection, or makes targeting them costly); sources: text "you control have/gain hexproof|indestructible|protection|ward", "both creatures have hexproof"; use: decks built on one important creature (Auras, big threats) want a few, so a need for voltron and Aura payoffs
+why: Hexproof is worth most on a creature you have invested in: a big threat or one wearing Auras.
+
+== Disturbed Slumber
+is: land-creatures, flash, heroic, kill, removal, interaction, forces-blocks
+needs: -
+new: forces-blocks = makes an opposing creature block (provoke, lure, "must be blocked if able"); sources: text "must be blocked", "block it if able", "able to block ... do so"; use: pairs with deathtouch, first strike, trample and big creatures, and acts as pseudo-removal
+why: Plays as a two-mana surprise blocker or a forced fight with a 4/4, at the risk of a land. Goes with land-creature payoffs.
+
+== As Foretold
+is: time-counters, free-cast
+needs: flash, proliferate, extra-draw
+new: free-cast = lets you cast spells without paying their mana cost; sources: text "without paying its mana cost", "pay {0} rather than pay the mana cost"; use: wants expensive spells and a full hand, and supplies second-spell and cast-trigger payoffs
+why: A free spell every turn, including the opponent's, so instants double its use. Proliferate speeds up the time counters and card draw keeps the free spells coming.
+
+== Grendel, Spawn of Knull
+is: fliers, evasion, deathtouch
+needs: -
+why: An efficient evasive body that trades with anything; needs no help.
+
+== Blightbeetle
+is: protection
+needs: -
+why: A sideboard hoser for green and +1/+1 counters. Main deck it is only a 1/1.
+
+== Gathering of Darkness
+is: recursion, counters, tokens, card-advantage
+needs: has:creature+death-trigger|etb
+why: A two-for-one: a creature back and a 3/3 Army. Good creatures to rebuy make it better but almost any will do.
+
+== Erica Ortegas, Plucky Pilot
+is: haste, landfall, ramp, attackers
+needs: landfall, vehicles, taps-own
+why: Attacking or crewing with her puts an extra land in, and the land bounced later can be replayed, so she is a repeating landfall source. Vehicles let her tap without risking combat.
+
+== Luxknight Breacher
+is: counters, big-creatures
+needs: creatures, tokens, artifacts
+why: A four-drop whose size counts your board, so cheap creatures, tokens and artifacts all make it bigger. Poor on an empty board.
+
+== Osai Vultures
+is: fliers, evasion, death-payoff
+needs: sacrifice-fodder, sac-outlet
+why: A small flier that stores deaths as pump. Steady deaths on both turns help, though the payoff is slight.
+
+== Voidstone Gargoyle
+is: fliers, evasion
+needs: -
+why: A solid five-mana flier with a hate clause that shuts off one known card.
+
+== Hydro-Man, Fluid Felon
+is: ramp, tap-ability, attackers
+needs: has:blue+instant|flash
+why: Attacks on your turn, then becomes an Island-like land giving one blue on the opponent's turn. That mana wants instants and flash, and any blue spell pumps him, so he is best in nearly mono-blue tempo.
+
+== Waterlogged Hulk // Watertight Gondola
+is: mill, graveyard, transform, vehicles, tap-ability, vigilance, evasion
+needs: has:land+island, graveyard, creatures
+why: Fills the graveyard every turn from turn one, then becomes a Vehicle. Crafting needs an Island and the unblockable half needs eight permanents in the graveyard.
+
+== Coral Colony
+is: defender, mill, opp-mill, tap-ability, activated-ability, high-toughness, targets-opponent, wincon
+needs: defender
+why: One blocker mills one; four or five defenders make it a real way to win. Wants many defenders in the deck.
+
+== Cryptic Coat
+is: morph, equipment, evasion-granting, repeatable-ability, mana-sink, tokens, card-advantage, wincon
+needs: -
+why: Brings its own unblockable body, and bouncing it makes another every turn. It wins alone, and pairs well with saboteur creatures and face-down payoffs.
+
+== Hungry Graffalon
+is: reach, counters
+needs: has:card+mv>=5
+why: A fair body that grows only when you spend four or more on a spell, so a top-heavy curve helps. Playable without it.
+
+== Seht's Tiger
+is: flash, etb, protects-player
+needs: -
+new: protects-player = prevents damage to you or your losing for a turn or more (fogs, player protection, "can't attack you"); sources: text "prevent all combat damage", "you gain protection", "can't attack you"; use: slow and stalling decks want one or two, aggressive decks none
+why: An ambush blocker that also stops a burn spell or an attack by one color.
+
+== Dominion Saboteur
+is: clone, counters
+needs: counters, etb, big-creatures
+new: clone = a creature or permanent that enters as, becomes or makes a copy of a creature or permanent; sources: text "enter as a copy", "becomes a copy", "token that's a copy"; use: wants strong enters triggers and big creatures to copy
+why: Copies the best creature or artifact in play and matches its counters, so a counters deck gets double value. A target with an enters trigger is copied in full.
+
+== Prosperous Pirates
+is: etb, treasure, artifacts, artifact-tokens, ramp, fixing, sacrifice-fodder
+needs: -
+why: A decent body with two Treasures: ramp, fixing and artifact count. Good to flicker.
+
+== Swampbenders
+is: big-creatures, turns-lands-into-type
+needs: lands, ramp
+new: turns-lands-into-type = gives lands a basic land type; sources: text "lands you control are <type>", "is a <type> in addition"; use: switches on cards that count Swamps, Islands and so on, and landwalk
+why: Usually at least a 6/6, since it counts your lands and the opponent's Swamps, and extra lands grow it. Switches on every card that counts Swamps.
+
+== Privileged Position
+is: hexproof, protects-team
+needs: big-creatures, auras, planeswalkers
+why: Does nothing alone; it protects a board worth protecting. Best with a few powerful permanents that removal would otherwise answer.
+
+== Haze Frog
+is: flash, etb, protects-player
+needs: -
+why: A fog on a body that still deals its own damage, so it can ambush an attacker. Flicker effects can repeat it.
+
+== Rebuke
+is: removal, kill, interaction, flash, targets-opponent
+needs: -
+why: Cheap unconditional removal for anything that attacks.
+
+== Vraska's Finisher
+is: etb, removal, kill, interaction, targeted-ability, targets-opponent, attackers
+needs: burn, has:creature+tap-ability+burn, first-strike
+why: A two-for-one if something was damaged first. Pingers, small burn and combat set it up; without them it can be a plain 3/2.
+
+== Skulking Knight
+is: attackers
+needs: -
+why: An efficient attacker that dies to any targeting, your own included, so it is a bad home for Equipment, Auras and tricks.
+
+== Breya's Apprentice
+is: etb, tokens, artifacts, artifact-tokens, fliers, tap-ability, cast-from-exile, card-advantage, buff, sacrifice-fodder, targeted-ability, valiant-abilities
+needs: artifacts, artifact-tokens
+why: Two bodies for three, then turns spare artifacts into cards. Treasures, Clues and the like are ideal fuel. Its outlet takes artifacts only.
+
+== Growing Dread
+is: flash, enters-ability, morph, tokens, graveyard, counters, counter-giver
+needs: morph
+why: Makes a 2/2 at instant speed for two mana. The lasting text rewards other face-down cards, so it wants several.
+
+== Dread Slaver
+is: steal, reanimation, death-payoff, high-toughness
+needs: evasion-granting, forces-blocks, first-strike
+why: Opponents won't block a 3/5 that takes what it kills, so ways to force a block or let it deal damage safely help. Still a sturdy body alone.
+
+== Stormwild Capridor
+is: fliers, evasion, counters, high-toughness
+needs: self-damage, has:instant|sorcery+burn
+why: A fine flying blocker that becomes huge when your own burn or damage sweeper hits it. Damage sweepers that leave it standing and larger are the dream.
+
+== Sea Gate Restoration // Sea Gate, Reborn
+is: card-advantage, extra-draw, hand-size, mana-sink, pays-life
+needs: -
+why: A land early and a full refill late, so it costs nothing to include. Better in slow decks that keep a hand.
+
+== Abbot of the Sacred Meeple
+is: attackers
+needs: -
+why: The rules text refers to a board game and does nothing in a draft game. Treat it as a plain 2/2 for two.
+
+== Balduvian Bears
+is: attackers
+needs: -
+why: A vanilla 2/2 for two.
+
+== Sulfuric Vortex
+is: drain, burn, self-damage-player, stops-lifegain, wincon
+needs: attackers, burn
+new: stops-lifegain = players or opponents can't gain life; sources: text "can't gain life", "gains no life instead"; use: when it hits both sides it clashes with your own lifegain cards, so the engine should not pair them
+new: self-damage-player = deals repeated damage to you as well as the opponent; sources: text "each player ... damage", "deals N damage to you"; use: wants a fast deck that is ahead, and conflicts with slow decks
+why: Symmetrical damage every turn, so it belongs in a fast deck that got ahead first. It also shuts off your own lifegain.
+
+== Lowland Tracker
+is: first-strike, attack-trigger, targeted-ability, targets-opponent, forces-blocks
+needs: buff, equipment, deathtouch
+why: Picks which creature must fight it, but a 2/2 first striker kills little for five mana. Any power boost or deathtouch turns it into removal every turn.
+
+== Stream of Acid
+is: removal, kill, interaction, land-destruction, targets-opponent
+needs: -
+why: Removal for most creatures that can also hit a problem land.
+
+== Tallyman of Nurgle
+is: lifelink, card-advantage, extra-draw, death-payoff, pays-life
+needs: sacrifice-fodder, sac-outlet, removal
+why: A card each turn a creature died, so it wants fodder, an outlet and removal. The seven-death mode is a bonus after a sweeper.
+
+== Tomik, Distinguished Advokist
+is: fliers, evasion, attackers
+needs: -
+why: A two-mana 2/3 flier. The land text matters rarely, though it protects creature lands from targeting.
+
+== Voice of Resurgence
+is: death-trigger, tokens, sacrifice-fodder, attackers
+needs: creatures, tokens, sac-outlet
+why: Strong alone, since it replaces itself when it dies. The token counts your creatures, so a wide board makes it large, and an outlet cashes it in.
+
+== Gitaxian Raptor
+is: fliers, evasion, oil, high-toughness
+needs: -
+why: A flying blocker that can turn oil into damage. Supplies oil counters, and proliferate gives it a little extra.
+
+== Fey Steed
+is: big-creatures, attack-trigger, targeted-ability, valiant-abilities, protects-team, card-advantage
+needs: attackers
+why: A 4/4 for four that makes attacking safer and taxes removal with a card. Wants another creature attacking beside it.
+
+== Dawnray Archer
+is: attacks-alone, tap-ability, burn, removal, interaction, targeted-ability, targets-opponent, activated-ability, buff
+needs: attacks-alone, evasion
+why: Stays home, helps a lone attacker and pings in combat. Other exalted cards stack with it and an evasive attacker carries the bonus.
+
+== Drakuseth, Maw of Flames
+is: wincon, fliers, evasion, big-creatures, attack-trigger, burn, removal, interaction, targeted-ability, targets-opponent, mana-sink
+needs: reanimation, cheat-into-play
+why: Ends the game in two attacks and clears the board as it does. Seven mana is the only catch, so cheating it out is the best support.
+
+== Visions of Brutality
+is: auras, removal, interaction, targets-opponent, colorless, enchantments
+needs: -
+why: Stops a creature from blocking and makes its attacks hurt its owner. Removal for an aggressive deck, weak on defense. It is colorless through devoid.
+
+== Together as One
+is: burn, removal, interaction, card-advantage, extra-draw, lifegain, targets-opponent, drain
+needs: multicolor, five-color
+why: Converge sets every number on it, so it is weak in two colors and huge in four or five. Cards that make mana of any color are what it looks for.
+
+== Steal the Show
+is: removal, burn, interaction, discard, graveyard, modal, targets-opponent, card-advantage
+needs: spells, graveyard
+why: The damage counts instants and sorceries in the graveyard, and the first mode helps put them there. A spell-heavy deck makes both halves good.
+
+== Sunspine Lynx
+is: big-creatures, etb, drain, burn, stops-lifegain
+needs: -
+why: A 5/4 for four that punishes greedy mana and turns off lifegain. Your own nonbasics hurt you too, so it likes a deck of basics.
+
+== Longhorn Sharpshooter
+is: plot, reach, cast-from-exile, burn, removal, interaction, targets-opponent, attackers
+needs: -
+why: A two-for-one if plotted, a fair body if not. Plotting it also sets up a free cast on a turn with another spell.
+
+== Awakening of Vitu-Ghazi
+is: land-creatures, counters, flash, haste, wincon, heroic
+needs: protects-team, evasion-granting
+why: A 9/9 haste at instant speed for five, all resting on one land. Protection and evasion or trample carry it over the line.
+
+== Scalpelexis
+is: fliers, evasion, saboteur, opp-exile, opp-mill, high-toughness, wincon
+needs: evasion-granting, double-strike
+why: A flying 1/5 that exiles four cards a hit, so a 40-card library runs out fast. An extra hit each turn is worth more than extra power.
+
+== Aurification
+is: interaction, protects-player, defender
+needs: -
+why: Each creature gets to hit you once and then cannot attack again. Holds off ground and air for a slow deck, and does nothing for a fast one.
+
+== Kellan, the Kid
+is: fliers, evasion, lifelink, free-cast, ramp, attackers
+needs: cast-from-exile, cast-from-graveyard, adventure, plot
+why: Each spell cast from exile or the graveyard brings a free permanent or a land with it. Plot, foretell, flashback and adventure creatures all trigger him; a 3/3 flying lifelinker is good regardless.

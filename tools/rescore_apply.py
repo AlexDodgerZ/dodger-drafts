@@ -5,6 +5,7 @@ Usage: python3 tools/rescore_apply.py KEY.json PANEL1.txt PANEL2.txt PANEL3.txt 
 KEY.json is written by tools/rescore_sheet.py (current scores). Each panel file has one line per card:  Card Name | pu ps | need, need
 Rules: a score changes when the panel's median differs from the current score by 2 or more, or by 1 when every panelist gave the same number.
 Needs kept are those two or more panelists named. A card the panel splits on by 3 or more is reported as contested and left alone.
+When the two scores end equal and two or more panelists gave a gap, both scores take the panel's medians (a gap is not closed by rounding).
 Fix lines are appended to --out (or printed)."""
 import collections, json, os, statistics, sys
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -54,6 +55,11 @@ for name, cur in key.items():
         return med if abs(med - now) >= 2 or (abs(med - now) == 1 and len(set(vals)) == 1) else now
     pu, ps = decide(pus, cur["pu"]), decide(pss, cur["ps"])
     ps = max(ps, pu)
+    # Moving one score and not the other can close a gap the panel gave (cycle 026: votes of 6/7, 6/8, 6/7 on a card at 5/6
+    # came out 6/6). When the two scores end equal and two or more panelists gave a gap, both scores take the panel's medians.
+    if ps == pu and sum(1 for a, b_, _ in v if b_ > a) >= 2:
+        mu, ms = round(statistics.median(pus)), round(statistics.median(pss))
+        if ms > mu: pu, ps = mu, ms
     cnt = collections.Counter(t for _, _, ns in v for t in set(ns))
     needs = [t for t, k in cnt.items() if k >= 2 and ok_need(t)]
     if ps > pu and not needs: needs = [t for t in cur.get("needs", [])] or []
